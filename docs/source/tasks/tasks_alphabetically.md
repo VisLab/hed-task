@@ -1,6 +1,6 @@
 # Tasks and variants alphabetically
 
-All 103 tasks and 563 variants in name order, one sentence each. A
+All 102 tasks and 562 variants in name order, one sentence each. A
 variant links to its row on its task's page. [Tasks by base task](by_base_task.md) lists
 the same variants under their task, and [Tasks by family](tasks_by_family.md) groups the
 tasks by family.
@@ -220,7 +220,7 @@ tasks by family.
 - <a href="hedtsk_biological_motion_perception.html#variation-emotion-from-body-motion">Emotion from Body Motion</a>, variant of [Biological Motion Perception Task](hedtsk_biological_motion_perception.md): A point-light figure moves in an emotional style, such as happy, sad or angry, and the participant names the emotion from the movement alone.
 - [Emotion Regulation Task](hedtsk_emotion_regulation.md): View affective images under instructions to reappraise or passively view; self-reported affect, physiological responses, and neural activity index emotion regulation ability.
 - <a href="hedtsk_emotion_regulation.html#variation-emotion-regulation-task-original-form">Emotion Regulation Task, original form</a>, variant of [Emotion Regulation Task](hedtsk_emotion_regulation.md): Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-- <a href="hedtsk_facial_emotion_recognition.html#variation-emotion-in-context">Emotion-in-Context</a>, variant of [Facial Emotion Recognition Task](hedtsk_facial_emotion_recognition.md): A body posture or scene that agrees or conflicts with the expression accompanies the face, so there is now a neighbouring item to disregard while labelling the face.
+- <a href="hedtsk_eriksen_flanker.html#variation-emotion-in-context">Emotion-in-Context</a>, variant of [Eriksen Flanker Task](hedtsk_eriksen_flanker.md): A body posture or scene that agrees or conflicts with the expression accompanies the face, so there is now a neighbouring item to disregard while labelling the face.
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-emotion-induced-blindness">Emotion-Induced Blindness</a>, variant of [Rapid Serial Visual Presentation Task](hedtsk_rapid_serial_visual_presentation.md): A stream of pictures is shown rapidly, with one target picture.
 - <a href="hedtsk_anti_saccade.html#variation-emotional-anti-saccade">Emotional Anti-Saccade</a>, variant of [Anti-Saccade Task](hedtsk_anti_saccade.md): The stimulus that appears in the periphery is an emotional face or picture instead of a dot, and the participant looks to the mirror-opposite side.
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-emotional-attentional-blink">Emotional Attentional Blink</a>, variant of [Rapid Serial Visual Presentation Task](hedtsk_rapid_serial_visual_presentation.md): The two targets in the stream are emotional words or faces, and the participant reports them.
@@ -480,8 +480,7 @@ tasks by family.
 - <a href="hedtsk_delayed_match_to_sample.html#variation-picture-dmts">Picture DMTS</a>, variant of [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md): A picture or pattern is shown and then removed.
 - [Picture Naming Task](hedtsk_picture_naming.md): Naming of pictured objects; RT and errors index lexical retrieval and are sensitive to name agreement, frequency, and age of acquisition.
 - <a href="hedtsk_picture_naming.html#variation-picture-naming-task-original-form">Picture Naming Task, original form</a>, variant of [Picture Naming Task](hedtsk_picture_naming.md): Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-- [Picture-Word Interference Task](hedtsk_picture_word_interference.md): Naming of pictures while ignoring a written or spoken distractor word; a word related in meaning slows naming and one similar in sound speeds it.
-- <a href="hedtsk_picture_word_interference.html#variation-picture-word-interference-task-original-form">Picture-Word Interference Task, original form</a>, variant of [Picture-Word Interference Task](hedtsk_picture_word_interference.md): Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+- <a href="hedtsk_stroop.html#variation-picture-word-interference">Picture-Word Interference</a>, variant of [Stroop Task](hedtsk_stroop.md): Provisional: name and description still to be written.
 - <a href="hedtsk_priming.html#variation-picture-word-priming">Picture-Word Priming</a>, variant of [Priming Task](hedtsk_priming.md): The prime is a picture and the target a word, or the reverse, so the relation is conceptual rather than lexical.
 - <a href="hedtsk_biological_motion_perception.html#variation-point-light-walker">Point-Light Walker</a>, variant of [Biological Motion Perception Task](hedtsk_biological_motion_perception.md): A walking person is shown as about a dozen points of light on the joints, intact, scrambled or upside down.
 - <a href="hedtsk_self_referential_encoding.html#variation-positive-negative-valence-split">Positive/Negative Valence Split</a>, variant of [Self-Referential Encoding Task](hedtsk_self_referential_encoding.md): The adjective set is balanced between positive and negative traits and endorsement and recall are analysed by valence.
@@ -504,8 +503,7 @@ tasks by family.
 - <a href="hedtsk_probabilistic_selection.html#variation-probabilistic-selection-task-original-form">Probabilistic Selection Task, original form</a>, variant of [Probabilistic Selection Task](hedtsk_probabilistic_selection.md): Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
 - <a href="hedtsk_wisconsin_card_sorting.html#variation-probabilistic-wcst">Probabilistic WCST</a>, variant of [Wisconsin Card Sorting Task](hedtsk_wisconsin_card_sorting.md): The feedback is wrong on a proportion of trials, so a "wrong" may be noise rather than a rule change.
 - <a href="hedtsk_multiple_object_tracking.html#variation-probe-based-mot">Probe-Based MOT</a>, variant of [Multiple Object Tracking Task](hedtsk_multiple_object_tracking.md): The participant tracks the targets as in the classic form.
-- <a href="hedtsk_effort_based_decision_making.html#variation-progressive-ratio">Progressive Ratio</a>, variant of [Effort-Based Decision-Making Task](hedtsk_effort_based_decision_making.md): The two-offer choice is replaced by a single escalating response requirement that the participant may abandon at any time; the breakpoint is the measure.
-- <a href="hedtsk_instrumental_conditioning.html#variation-progressive-ratio">Progressive Ratio</a>, variant of [Instrumental Conditioning Task](hedtsk_instrumental_conditioning.md): The response requirement rises after each reward and the participant may quit at any time, so the schedule becomes a single escalating option with a stop decision; progressive ratio is not among the listed schedule levels.
+- <a href="hedtsk_effort_based_decision_making.html#variation-progressive-ratio">Progressive Ratio</a>, variant of [Effort-Based Decision-Making Task](hedtsk_effort_based_decision_making.md): A single response requirement that rises after each reward, which the participant may abandon at any time, replaces the two-offer choice; the breakpoint, the last requirement met, is the measure.
 - <a href="hedtsk_priming.html#variation-pronunciation-naming">Pronunciation/Naming</a>, variant of [Priming Task](hedtsk_priming.md): The participant reads the target word aloud instead of judging its valence, so the response names the word itself rather than its category.
 - <a href="hedtsk_ultimatum_game.html#variation-proposer-competition">Proposer Competition</a>, variant of [Ultimatum Game Task](hedtsk_ultimatum_game.md): Several proposers each make an offer to one responder, who may accept at most one.
 - <a href="hedtsk_anti_saccade.html#variation-prosaccade-control-condition">Prosaccade (Control Condition)</a>, variant of [Anti-Saccade Task](hedtsk_anti_saccade.md): The same display as the anti-saccade task, but the participant looks toward the dot.
@@ -804,7 +802,6 @@ Paired Associates Learning <hedtsk_paired_associates_learning>
 Pavlovian Fear Conditioning <hedtsk_pavlovian_fear_conditioning>
 Phonological Awareness <hedtsk_phonological_awareness>
 Picture Naming <hedtsk_picture_naming>
-Picture-Word Interference <hedtsk_picture_word_interference>
 Posner Spatial Cueing <hedtsk_posner_spatial_cueing>
 Priming <hedtsk_priming>
 Prisoner's Dilemma <hedtsk_prisoners_dilemma>

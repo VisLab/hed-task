@@ -1,1 +1,1 @@
-315 Atlas entries correspond to something in the Catalog, covering 90 of its 103 tasks; 30 of them resolve to a variant rather than to the task itself, which is how the Atlas's habit of registering each implementation separately is absorbed.
+315 Atlas entries correspond to something in the Catalog, covering 89 of its 102 tasks; 31 of them resolve to a variant rather than to the task itself, which is how the Atlas's habit of registering each implementation separately is absorbed.

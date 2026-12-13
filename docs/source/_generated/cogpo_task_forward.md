@@ -60,7 +60,6 @@
 | [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md) | close | [Classical Conditioning Paradigm](http://www.wiki.cogpo.org/index.php?title=Classical_Conditioning_Paradigm) | Classical Conditioning Paradigm is the class; fear conditioning is one member. |
 | [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md) | exact | [Phonological Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Phonological_Discrimination_Paradigm) | Phonological Discrimination lists rhyming, syllable counting and homophones. |
 | [Picture Naming Task](../tasks/hedtsk_picture_naming.md) | exact | [Naming (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Naming_%28Overt%29_Paradigm) | Naming (Overt); CogPO also has a covert class the Catalog does not split off. |
-| [Picture-Word Interference Task](../tasks/hedtsk_picture_word_interference.md) | none | - | No CogPO class names this task. |
 | [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md) | exact | [Posner Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Posner_Task_Paradigm) | Same paradigm. |
 | [Priming Task](../tasks/hedtsk_priming.md) | related | [Semantic Monitor/Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Semantic_Monitor_or_Discrimination_Paradigm) | Priming with a lexical or semantic judgement; CogPO has no priming class. |
 | [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md) | none | - | No economic-game class in CogPO. |

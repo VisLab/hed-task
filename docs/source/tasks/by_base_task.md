@@ -9,7 +9,7 @@ explains the parts.
 
 ## Respond under a rule
 
-A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 41 tasks.
+A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 40 tasks.
 
 ### [AX Continuous Performance](hedtsk_ax_continuous_performance.md)
 
@@ -90,6 +90,7 @@ Base game `respond_to_rule[competitor=neighbouring_items]`. *What competes with 
 - <a href="hedtsk_eriksen_flanker.html#variation-numerical-flanker">Numerical Flanker</a>
 - <a href="hedtsk_eriksen_flanker.html#variation-combined-flanker-go-no-go">Combined Flanker + Go/No-Go</a> - another game: response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a> (base: always respond)
 - <a href="hedtsk_eriksen_flanker.html#variation-hybrid-simon-flanker">Hybrid Simon-Flanker</a>
+- <a href="hedtsk_eriksen_flanker.html#variation-emotion-in-context">Emotion-in-Context</a>
 
 ### [Facial Emotion Recognition](hedtsk_facial_emotion_recognition.md)
 
@@ -97,7 +98,6 @@ Base game `respond_to_rule`. Same base game as [Biological Motion Perception Tas
 
 - <a href="hedtsk_facial_emotion_recognition.html#variation-facial-emotion-recognition-task-original-form">Facial Emotion Recognition Task, original form</a>
 - <a href="hedtsk_facial_emotion_recognition.html#variation-dynamic-expressions">Dynamic Expressions</a>
-- <a href="hedtsk_facial_emotion_recognition.html#variation-emotion-in-context">Emotion-in-Context</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a> (base: none)
 - <a href="hedtsk_facial_emotion_recognition.html#variation-expression-matching">Expression Matching</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a> (base: classify)
 - <a href="hedtsk_facial_emotion_recognition.html#variation-dimensional-ratings">Dimensional Ratings</a>
 
@@ -244,12 +244,6 @@ Base game `respond_to_rule[rule_asks=identify]`. *What does the rule ask about e
 - <a href="hedtsk_picture_naming.html#variation-bilingual-picture-naming">Bilingual Picture Naming</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a> (base: none); rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a> (base: fixed)
 - <a href="hedtsk_picture_naming.html#variation-tip-of-the-tongue-tot-paradigm">Tip-of-the-Tongue (TOT) Paradigm</a> - another game: combined with <a href="vocabulary.html#game-report-on-self">report on self</a> (inserted)
 - <a href="hedtsk_picture_naming.html#variation-naming-with-phonological-semantic-cues">Naming with Phonological/Semantic Cues</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a> (base: none)
-
-### [Picture-Word Interference](hedtsk_picture_word_interference.md)
-
-Base game `respond_to_rule[competitor=neighbouring_items,rule_asks=identify]`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *What does the rule ask about each stimulus?* Say which one the stimulus is, by name.
-
-- <a href="hedtsk_picture_word_interference.html#variation-picture-word-interference-task-original-form">Picture-Word Interference Task, original form</a>
 
 ### [Posner Spatial Cueing](hedtsk_posner_spatial_cueing.md)
 
@@ -399,6 +393,7 @@ Base game `respond_to_rule[competitor=irrelevant_dimension]`. Same base game as 
 - <a href="hedtsk_stroop.html#variation-priming-stroop">Priming Stroop</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a> (base: none)
 - <a href="hedtsk_stroop.html#variation-spatial-stroop">Spatial Stroop</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a> (base: classify)
 - <a href="hedtsk_stroop.html#variation-subliminal-emotional-stroop">Subliminal Emotional Stroop</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-distractor">preceding distractor</a> (base: irrelevant dimension)
+- <a href="hedtsk_stroop.html#variation-picture-word-interference">Picture-Word Interference</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> (base: classify)
 
 ### [Task Switching](hedtsk_task_switching.md)
 
@@ -723,7 +718,7 @@ Base game `choose_for_payoff[option_set=two_described,outcome_knowledge=describe
 - <a href="hedtsk_effort_based_decision_making.html#variation-cognitive-effort-discounting">Cognitive Effort Discounting</a>
 - <a href="hedtsk_effort_based_decision_making.html#variation-grip-force-effort">Grip-Force Effort</a>
 - <a href="hedtsk_effort_based_decision_making.html#variation-effort-discounting-titration">Effort Discounting Titration</a>
-- <a href="hedtsk_effort_based_decision_making.html#variation-progressive-ratio">Progressive Ratio</a> - another game: option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a> (base: two described)
+- <a href="hedtsk_effort_based_decision_making.html#variation-progressive-ratio">Progressive Ratio</a> - another game: option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a> (base: two described); outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a> (base: described)
 - <a href="hedtsk_effort_based_decision_making.html#variation-demand-selection">Demand Selection</a> - another game: option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a> (base: two described); outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a> (base: described)
 - <a href="hedtsk_effort_based_decision_making.html#variation-apple-gathering">Apple-Gathering</a> - another game: option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a> (base: two described); outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a> (base: described)
 
@@ -732,7 +727,6 @@ Base game `choose_for_payoff[option_set=two_described,outcome_knowledge=describe
 Base game `choose_for_payoff[tradeoff=amount_vs_effort]`. *What is traded against what?* A bigger reward against more effort.
 
 - <a href="hedtsk_instrumental_conditioning.html#variation-instrumental-conditioning-task-original-form">Instrumental Conditioning Task, original form</a>
-- <a href="hedtsk_instrumental_conditioning.html#variation-progressive-ratio">Progressive Ratio</a> - another game: option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a> (base: k hidden outcome)
 - <a href="hedtsk_instrumental_conditioning.html#variation-concurrent-choice">Concurrent Choice</a>
 - <a href="hedtsk_instrumental_conditioning.html#variation-devaluation-paradigm">Devaluation Paradigm</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-devaluation">devaluation</a>, <a href="vocabulary.html#phase-test">test</a>
 - <a href="hedtsk_instrumental_conditioning.html#variation-contingency-degradation">Contingency Degradation</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>

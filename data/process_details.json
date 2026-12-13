@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 103,
+  "total_tasks": 102,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -3810,6 +3810,10 @@
           "canonical_name": "Cambridge Face Memory Task"
         },
         {
+          "hedtsk_id": "hedtsk_eriksen_flanker",
+          "canonical_name": "Eriksen Flanker Task"
+        },
+        {
           "hedtsk_id": "hedtsk_face_processing",
           "canonical_name": "Face Processing Task"
         },
@@ -3842,7 +3846,7 @@
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 10,
+      "task_count": 11,
       "references": [
         {
           "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception",
@@ -4354,12 +4358,12 @@
           "canonical_name": "Picture Naming Task"
         },
         {
-          "hedtsk_id": "hedtsk_picture_word_interference",
-          "canonical_name": "Picture-Word Interference Task"
-        },
-        {
           "hedtsk_id": "hedtsk_priming",
           "canonical_name": "Priming Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         },
         {
           "hedtsk_id": "hedtsk_visual_search",
@@ -5134,10 +5138,6 @@
           "canonical_name": "Eriksen Flanker Task"
         },
         {
-          "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Emotion Recognition Task"
-        },
-        {
           "hedtsk_id": "hedtsk_go_no_go",
           "canonical_name": "Go/No-Go Task"
         },
@@ -5158,10 +5158,6 @@
           "canonical_name": "Operation Span Task"
         },
         {
-          "hedtsk_id": "hedtsk_picture_word_interference",
-          "canonical_name": "Picture-Word Interference Task"
-        },
-        {
           "hedtsk_id": "hedtsk_simon",
           "canonical_name": "Simon Task"
         },
@@ -5178,7 +5174,7 @@
           "canonical_name": "Task Switching Task"
         }
       ],
-      "task_count": 13,
+      "task_count": 11,
       "references": [
         {
           "title": "Effects of noise letters upon the identification of a target letter in a nonsearch task",
@@ -5835,8 +5831,8 @@
           "canonical_name": "Picture Naming Task"
         },
         {
-          "hedtsk_id": "hedtsk_picture_word_interference",
-          "canonical_name": "Picture-Word Interference Task"
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         },
         {
           "hedtsk_id": "hedtsk_verb_generation",
@@ -5900,16 +5896,16 @@
           "canonical_name": "Picture Naming Task"
         },
         {
-          "hedtsk_id": "hedtsk_picture_word_interference",
-          "canonical_name": "Picture-Word Interference Task"
-        },
-        {
           "hedtsk_id": "hedtsk_priming",
           "canonical_name": "Priming Task"
         },
         {
           "hedtsk_id": "hedtsk_remote_associates",
           "canonical_name": "Remote Associates Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         },
         {
           "hedtsk_id": "hedtsk_verb_generation",
@@ -5974,8 +5970,8 @@
           "canonical_name": "Picture Naming Task"
         },
         {
-          "hedtsk_id": "hedtsk_picture_word_interference",
-          "canonical_name": "Picture-Word Interference Task"
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         }
       ],
       "task_count": 2,
@@ -6395,16 +6391,16 @@
           "canonical_name": "Picture Naming Task"
         },
         {
-          "hedtsk_id": "hedtsk_picture_word_interference",
-          "canonical_name": "Picture-Word Interference Task"
-        },
-        {
           "hedtsk_id": "hedtsk_priming",
           "canonical_name": "Priming Task"
         },
         {
           "hedtsk_id": "hedtsk_remote_associates",
           "canonical_name": "Remote Associates Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         },
         {
           "hedtsk_id": "hedtsk_verb_generation",
@@ -6715,12 +6711,12 @@
           "canonical_name": "Picture Naming Task"
         },
         {
-          "hedtsk_id": "hedtsk_picture_word_interference",
-          "canonical_name": "Picture-Word Interference Task"
-        },
-        {
           "hedtsk_id": "hedtsk_priming",
           "canonical_name": "Priming Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         },
         {
           "hedtsk_id": "hedtsk_trail_making",
@@ -9988,6 +9984,10 @@
           "canonical_name": "Artificial Grammar Learning Task"
         },
         {
+          "hedtsk_id": "hedtsk_eriksen_flanker",
+          "canonical_name": "Eriksen Flanker Task"
+        },
+        {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
           "canonical_name": "Facial Emotion Recognition Task"
         },
@@ -10020,7 +10020,7 @@
           "canonical_name": "Wisconsin Card Sorting Task"
         }
       ],
-      "task_count": 9,
+      "task_count": 10,
       "references": [
         {
           "title": "Natural categories",
@@ -11037,15 +11037,11 @@
           "canonical_name": "Incentive Delay Task"
         },
         {
-          "hedtsk_id": "hedtsk_instrumental_conditioning",
-          "canonical_name": "Instrumental Conditioning Task"
-        },
-        {
           "hedtsk_id": "hedtsk_multi_armed_bandit",
           "canonical_name": "Multi-Armed Bandit Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 3,
       "references": [
         {
           "title": "Effort-related functions of nucleus accumbens dopamine and associated forebrain circuits",
@@ -14187,6 +14183,10 @@
           "canonical_name": "Biological Motion Perception Task"
         },
         {
+          "hedtsk_id": "hedtsk_eriksen_flanker",
+          "canonical_name": "Eriksen Flanker Task"
+        },
+        {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
           "canonical_name": "Facial Emotion Recognition Task"
         },
@@ -14207,7 +14207,7 @@
           "canonical_name": "Wason Selection Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": "Social perception from visual cues: role of the STS region",

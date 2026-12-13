@@ -52,7 +52,7 @@ Tendency to disengage from stimuli associated with negative outcomes.
 
 Decision to expend physical or cognitive effort as a function of expected reward and cost.
 
-**Tasks that engage this process:** [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
+**Tasks that engage this process:** [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
 
 **Fundamental references**
 

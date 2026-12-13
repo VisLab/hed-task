@@ -6997,6 +6997,48 @@
           "eccentricity"
         ],
         "material": "A colored central shape with flanking shapes, at the left or the right of the screen."
+      },
+      {
+        "variant_id": "hedvar_eriksen_flanker__emotion_in_context",
+        "name": "Emotion-in-Context",
+        "note": "A body posture or scene that agrees or conflicts with the expression accompanies the face, so there is now a neighbouring item to disregard while labelling the face.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ],
+          "stimulus_type": [
+            "faces",
+            "scenes",
+            "pictures"
+          ]
+        },
+        "settings": [
+          "stimulus_intensity"
+        ],
+        "material": "Photographs of faces of varying race and gender showing one of six basic emotions or a neutral expression, from validated sets such as Ekman and Friesen's.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_face_perception",
+          "hed_categorization",
+          "hed_social_perception"
+        ]
       }
     ],
     "source_task_numbers": [
@@ -7697,24 +7739,6 @@
             "video"
           ]
         }
-      },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__emotion_in_context",
-        "name": "Emotion-in-Context",
-        "note": "A body posture or scene that agrees or conflicts with the expression accompanies the face, so there is now a neighbouring item to disregard while labelling the face.",
-        "rules": {
-          "competitor": "neighbouring_items"
-        },
-        "task_facets": {
-          "stimulus_type": [
-            "faces",
-            "scenes",
-            "pictures"
-          ]
-        },
-        "hed_process_ids": [
-          "hed_interference_control"
-        ]
       },
       {
         "variant_id": "hedvar_facial_emotion_recognition__expression_matching",
@@ -10849,7 +10873,8 @@
     },
     "material": "Choice options whose responses are followed, on a reinforcement schedule, by rewards (food, money, points) or losses.",
     "candidates": [
-      "cand_choose_for_payoff__option_set__single_response_schedule"
+      "cand_choose_for_payoff__option_set__single_response_schedule",
+      "cand_choose_for_payoff__tradeoff__action_outcome_learning"
     ],
     "variants": [
       {
@@ -10877,38 +10902,6 @@
             "computer_screen"
           ]
         }
-      },
-      {
-        "variant_id": "hedvar_instrumental_conditioning__progressive_ratio",
-        "name": "Progressive Ratio",
-        "note": "The response requirement rises after each reward and the participant may quit at any time, so the schedule becomes a single escalating option with a stop decision; progressive ratio is not among the listed schedule levels.",
-        "rules": {
-          "option_set": "one_option_with_stop"
-        },
-        "motivators": {
-          "sign": "gain",
-          "what": [
-            "food",
-            "money",
-            "points"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "value_amounts",
-            "food"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ]
-        },
-        "hed_process_ids": [
-          "hed_effort_allocation"
-        ]
       },
       {
         "variant_id": "hedvar_instrumental_conditioning__concurrent_choice",
@@ -19670,116 +19663,6 @@
     ]
   },
   {
-    "hedtsk_id": "hedtsk_picture_word_interference",
-    "canonical_name": "Picture-Word Interference Task",
-    "aliases": [
-      "PWI",
-      "Picture-Word Interference (PWI)"
-    ],
-    "short_definition": "Naming of pictures while ignoring a written or spoken distractor word; a word related in meaning slows naming and one similar in sound speeds it.",
-    "description": "A written or spoken word is presented with each picture, and the participant names the picture while ignoring the word. A word related in meaning (cat for a picture of a dog) slows naming; a word that sounds similar (doll) speeds it.",
-    "inclusion_test": {
-      "procedure": [
-        "A picture of an object is presented together with a written or spoken distractor word.",
-        "Participants name the picture aloud as quickly as possible while ignoring the word."
-      ],
-      "manipulations": [
-        "Distractor relation to the picture name (related in meaning, similar in sound, unrelated)",
-        "Distractor modality (written vs. spoken)"
-      ],
-      "measurements": [
-        "Naming latency",
-        "Naming errors"
-      ]
-    },
-    "game_type": "respond_to_rule",
-    "rules": {
-      "competitor": "neighbouring_items",
-      "rule_asks": "identify"
-    },
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "pictures",
-        "words"
-      ],
-      "task_io_device": [
-        "computer_screen",
-        "microphone"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "Pictures of objects, each with a written or spoken distractor word related in meaning, similar in sound, or unrelated.",
-    "variants": [
-      {
-        "variant_id": "hedvar_picture_word_interference__original_form",
-        "name": "Picture-Word Interference Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written."
-      }
-    ],
-    "source_task_numbers": [],
-    "status": "complete",
-    "families": [
-      {
-        "family_id": "language",
-        "role": "primary",
-        "confidence": "high",
-        "rationale": "Name pictures while ignoring a distractor word"
-      }
-    ],
-    "hed_process_ids": [
-      "hed_naming",
-      "hed_lexical_access",
-      "hed_language_production",
-      "hed_visual_object_recognition",
-      "hed_semantic_processing",
-      "hed_speech_production",
-      "hed_interference_control"
-    ],
-    "references": [
-      {
-        "title": "Exploring the time course of lexical access in language production: Picture-word interference studies",
-        "authors": "Schriefers, H., Meyer, A. S., & Levelt, W. J. M.",
-        "year": 1990,
-        "journal": "Journal of Memory and Language",
-        "venue": "Journal of Memory and Language",
-        "venue_type": "journal",
-        "volume": "29",
-        "issue": "1",
-        "pages": "86-102",
-        "ids": {
-          "doi": "10.1016/0749-596x(90)90011-n",
-          "openalex_id": null,
-          "pmid": null,
-          "pmcid": null,
-          "s2_id": null,
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1016/0749-596x(90)90011-n",
-        "oa_status": "unknown",
-        "citation_string": "Schriefers, H., Meyer, A. S., & Levelt, W. J. M. (1990). Exploring the time course of lexical access in language production: Picture-word interference studies. *Journal of Memory and Language*, 29(1), 86-102.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-11-19",
-        "roles": [
-          "historical"
-        ]
-      }
-    ]
-  },
-  {
     "hedtsk_id": "hedtsk_posner_spatial_cueing",
     "canonical_name": "Posner Spatial Cueing Task",
     "aliases": [
@@ -27634,7 +27517,10 @@
     "canonical_name": "Stroop Task",
     "aliases": [
       "Stroop",
-      "Stroop Paradigm"
+      "Stroop Paradigm",
+      "Picture-Word Interference Task",
+      "PWI",
+      "Picture-Word Interference (PWI)"
     ],
     "short_definition": "Responding to one feature of an item while ignoring another part of it that is processed automatically; slowing when the ignored part conflicts with the response or carries emotional content measures interference.",
     "description": "The participant responds to one feature of an item, such as its ink color, and ignores another part of it that is processed automatically, such as the meaning of the word. When the ignored part conflicts with the response, or carries emotional content, responses slow down; the slowing measures how well attention stays on the relevant feature. The slowing on conflicting trials is one of the most robust findings in cognitive psychology.",
@@ -27649,13 +27535,17 @@
         "Blocked or mixed presentation",
         "Trial sequence (the ignored part becomes the next trial's answer)",
         "Response modality (vocal, manual)",
-        "Task rule (name, count, localize, compare)"
+        "Task rule (name, count, localize, compare)",
+        "Distractor relation to the picture name (related in meaning, similar in sound, unrelated)",
+        "Distractor modality (written vs. spoken)"
       ],
       "measurements": [
         "Interference: slowing on trials whose ignored part is of the kind under study, against neutral trials",
         "Facilitation (neutral - congruent)",
         "Error rate",
-        "Conflict adaptation (Gratton effect)"
+        "Conflict adaptation (Gratton effect)",
+        "Naming latency",
+        "Naming errors"
       ],
       "comparison": "Trials on which the ignored part is of the kind under study (it conflicts with the response, or it carries emotional content) against trials on which it is neutral."
     },
@@ -28120,6 +28010,43 @@
           "hed_emotion_recognition",
           "hed_conflict_monitoring"
         ]
+      },
+      {
+        "variant_id": "hedvar_stroop__picture_word_interference",
+        "name": "Picture-Word Interference",
+        "note": "Provisional: name and description still to be written. Before the 2026-12-13 merge the Picture-Word Interference Task record described this form: A written or spoken word is presented with each picture, and the participant names the picture while ignoring the word. A word related in meaning (cat for a picture of a dog) slows naming; a word that sounds similar (doll) speeds it.",
+        "rules": {
+          "competitor": "irrelevant_dimension",
+          "rule_asks": "identify"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures",
+            "words"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Pictures of objects, each with a written or spoken distractor word related in meaning, similar in sound, or unrelated.",
+        "hed_process_ids": [
+          "hed_naming",
+          "hed_lexical_access",
+          "hed_language_production",
+          "hed_visual_object_recognition",
+          "hed_semantic_processing",
+          "hed_speech_production"
+        ]
       }
     ],
     "source_task_numbers": [
@@ -28133,6 +28060,12 @@
         "role": "primary",
         "confidence": "high",
         "rationale": "Canonical interference task"
+      },
+      {
+        "family_id": "language",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "From the Picture-Word Interference Task, merged into this task on 2026-12-13"
       }
     ],
     "hed_process_ids": [
@@ -28502,6 +28435,34 @@
         "verified_on": "2026-04-20",
         "roles": [
           "unknown"
+        ]
+      },
+      {
+        "title": "Exploring the time course of lexical access in language production: Picture-word interference studies",
+        "authors": "Schriefers, H., Meyer, A. S., & Levelt, W. J. M.",
+        "year": 1990,
+        "journal": "Journal of Memory and Language",
+        "venue": "Journal of Memory and Language",
+        "venue_type": "journal",
+        "volume": "29",
+        "issue": "1",
+        "pages": "86-102",
+        "ids": {
+          "doi": "10.1016/0749-596x(90)90011-n",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/0749-596x(90)90011-n",
+        "oa_status": "unknown",
+        "citation_string": "Schriefers, H., Meyer, A. S., & Levelt, W. J. M. (1990). Exploring the time course of lexical access in language production: Picture-word interference studies. *Journal of Memory and Language*, 29(1), 86-102.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-11-19",
+        "roles": [
+          "historical"
         ]
       }
     ]
@@ -35525,10 +35486,9 @@
       {
         "variant_id": "hedvar_effort_based_decision_making__progressive_ratio",
         "name": "Progressive Ratio",
-        "note": "The two-offer choice is replaced by a single escalating response requirement that the participant may abandon at any time; the breakpoint is the measure.",
+        "note": "A single response requirement that rises after each reward, which the participant may abandon at any time, replaces the two-offer choice; the breakpoint, the last requirement met, is the measure. Before 2026-12-13 the Instrumental Conditioning Task held a copy of this form.",
         "rules": {
-          "option_set": "one_option_with_stop",
-          "outcome_knowledge": "described"
+          "option_set": "one_option_with_stop"
         },
         "motivators": {
           "incentive": [
@@ -35537,12 +35497,15 @@
           "sign": "gain",
           "what": [
             "money",
-            "effort_cost"
+            "effort_cost",
+            "food",
+            "points"
           ]
         },
         "task_facets": {
           "stimulus_type": [
-            "value_amounts"
+            "value_amounts",
+            "food"
           ],
           "task_io_device": [
             "keys_or_buttons",

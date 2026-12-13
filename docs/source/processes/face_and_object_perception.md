@@ -75,7 +75,7 @@ Identification of an individual from face-specific features.
 
 Recognition and processing of faces as a specialized perceptual category; N170-sensitive, FFA-dependent.
 
-**Tasks that engage this process:** [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Mnemonic Similarity Task](../tasks/hedtsk_mnemonic_similarity.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Priming Task](../tasks/hedtsk_priming.md), [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
+**Tasks that engage this process:** [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Mnemonic Similarity Task](../tasks/hedtsk_mnemonic_similarity.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Priming Task](../tasks/hedtsk_priming.md), [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
 
 **Fundamental references**
 
@@ -192,7 +192,7 @@ Assignment of visual input to a shape category prior to semantic identification.
 
 Identification of objects from visual input, invariant over viewpoint, size, and lighting.
 
-**Tasks that engage this process:** [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Picture-Word Interference Task](../tasks/hedtsk_picture_word_interference.md), [Priming Task](../tasks/hedtsk_priming.md), [Visual Search Task](../tasks/hedtsk_visual_search.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
+**Tasks that engage this process:** [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Priming Task](../tasks/hedtsk_priming.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Visual Search Task](../tasks/hedtsk_visual_search.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
 
 **Further references**
 

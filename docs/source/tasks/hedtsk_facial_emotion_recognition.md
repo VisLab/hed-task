@@ -14,7 +14,6 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: Participants view face photographs displaying basic emotions and identify the expressed emotion from a fixed set (happy, sad, angry, fearful, disgusted, surprised, neutral).
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
-- Competitor: Depends on the variation
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
 - Rule asks: Depends on the variation
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
@@ -56,8 +55,6 @@ Every variation of the task is designed to engage:
 - [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
 - [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 
-Each variation lists the further processes it engages.
-
 ## Variations
 
 The forms of the task that studies use, each described in full.
@@ -77,12 +74,6 @@ The forms of the task that studies use, each described in full.
   - The face is a short video unfolding from neutral to full expression instead of a still photograph.
   - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
-* - <span id="variation-emotion-in-context"></span>Emotion-in-Context
-  - A body posture or scene that agrees or conflicts with the expression accompanies the face, so there is now a neighbouring item to disregard while labelling the face.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
-    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-    - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
 * - <span id="variation-expression-matching"></span>Expression Matching
   - The participant decides whether two faces show the same expression, or picks the match to a target face, instead of naming a category.
   - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>

@@ -86,7 +86,7 @@ Resolution of conflict among thoughts, feelings, and responses; one of Posner's 
 
 Resistance to interference from task-irrelevant stimuli or competing response representations, measured by Stroop, Flanker, and Simon effects.
 
-**Tasks that engage this process:** [Attention Network Task](../tasks/hedtsk_attention_network.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Navon Task](../tasks/hedtsk_navon.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Picture-Word Interference Task](../tasks/hedtsk_picture_word_interference.md), [Simon Task](../tasks/hedtsk_simon.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Task Switching Task](../tasks/hedtsk_task_switching.md)
+**Tasks that engage this process:** [Attention Network Task](../tasks/hedtsk_attention_network.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Navon Task](../tasks/hedtsk_navon.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Simon Task](../tasks/hedtsk_simon.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Task Switching Task](../tasks/hedtsk_task_switching.md)
 
 **Fundamental references**
 

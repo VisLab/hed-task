@@ -58,7 +58,6 @@ hedtsk_paired_associates_learning	Paired Associates Learning Task	exact	COGPO_00
 hedtsk_pavlovian_fear_conditioning	Pavlovian Fear Conditioning Task	close	COGPO_00042	Classical Conditioning Paradigm	owl	238	1	Classical Conditioning Paradigm is the class; fear conditioning is one member.
 hedtsk_phonological_awareness	Phonological Awareness Task	exact	COGPO_00080	Phonological Discrimination Paradigm	owl	245	1	Phonological Discrimination lists rhyming, syllable counting and homophones.
 hedtsk_picture_naming	Picture Naming Task	exact	Naming_(Overt)_Paradigm	Naming (Overt) Paradigm	owl	154	2	Naming (Overt); CogPO also has a covert class the Catalog does not split off.
-hedtsk_picture_word_interference	Picture-Word Interference Task	none						No CogPO class names this task.
 hedtsk_posner_spatial_cueing	Posner Spatial Cueing Task	exact	COGPO_00083	Posner Task Paradigm	owl	372	1	Same paradigm.
 hedtsk_prisoners_dilemma	Prisoner's Dilemma Task	none						No economic-game class in CogPO.
 hedtsk_probabilistic_classification_learning	Probabilistic Classification Learning Task	none						No category-learning class in CogPO.

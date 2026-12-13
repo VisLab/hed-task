@@ -15,7 +15,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: Participants perform actions (button presses, lever responses) that produce contingent outcomes (rewards or punishments) according to defined reinforcement schedules. Optional: After training, the earned outcome is made less desirable and responding is tested without reward.
 - Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
 - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
-- Option set: Depends on the variation
+- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
 - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
 - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-effort">amount vs effort</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
@@ -67,8 +67,7 @@ The forms of the task that studies use, each described in full.
   - Variation differences
 * - <span id="variation-avoidance-learning"></span>Avoidance Learning
   - The response prevents an unpleasant outcome (shock, noise, loss of money) instead of earning a reward.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
+  - - Sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
     - What: <a href="vocabulary.html#motivator-what-aversive">aversive</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-noise">noise</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>
@@ -76,8 +75,7 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Somatosensory perception](../processes/face_and_object_perception.md#hed-somatosensory-perception)
 * - <span id="variation-concurrent-choice"></span>Concurrent Choice
   - Two or more response options are available at once, each on its own schedule, so the participant allocates responses among options with hidden payoff rates.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+  - - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-food">food</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-points">points</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-food">food</a>
@@ -85,8 +83,7 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
 * - <span id="variation-contingency-degradation"></span>Contingency Degradation
   - After training, the reward is delivered whether or not the participant responds.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+  - - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-food">food</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-points">points</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-food">food</a>
@@ -94,8 +91,7 @@ The forms of the task that studies use, each described in full.
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>
 * - <span id="variation-devaluation-paradigm"></span>Devaluation Paradigm
   - After training, the earned outcome is made less desirable and responding is tested without reward.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+  - - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-food">food</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-points">points</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-food">food</a>
@@ -103,31 +99,20 @@ The forms of the task that studies use, each described in full.
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-devaluation">devaluation</a>, <a href="vocabulary.html#phase-test">test</a>
 * - <span id="variation-instrumental-conditioning-task-original-form"></span>Instrumental Conditioning Task, original form
   - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+  - - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-food">food</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-points">points</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-food">food</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-outcome-specific-pavlovian-instrumental-transfer-pit"></span>Outcome-Specific Pavlovian-Instrumental Transfer (PIT)
   - A separate Pavlovian phase of cue-outcome pairings is added, and a final transfer test presents the cues during free responding.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+  - - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-food">food</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-points">points</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-food">food</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
     - Also engages: [Pavlovian conditioning](../processes/associative_learning_and_reinforcement.md#hed-pavlovian-conditioning)
-* - <span id="variation-progressive-ratio"></span>Progressive Ratio
-  - The response requirement rises after each reward and the participant may quit at any time, so the schedule becomes a single escalating option with a stop decision; progressive ratio is not among the listed schedule levels.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
-    - What: <a href="vocabulary.html#motivator-what-food">food</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-points">points</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-food">food</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Also engages: [Effort allocation](../processes/reward_anticipation_and_motivation.md#hed-effort-allocation)
 ```
 
 ## Key references

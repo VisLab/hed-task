@@ -31,7 +31,7 @@ Mapping of relational structure from a source domain to a target domain.
 
 Assignment of instances to categories according to their features.
 
-**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Priming Task](../tasks/hedtsk_priming.md), [Probabilistic Classification Learning Task](../tasks/hedtsk_probabilistic_classification_learning.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
+**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Priming Task](../tasks/hedtsk_priming.md), [Probabilistic Classification Learning Task](../tasks/hedtsk_probabilistic_classification_learning.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
 
 **Fundamental references**
 

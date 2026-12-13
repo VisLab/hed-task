@@ -60,7 +60,6 @@
 | [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md) | `close` | [pavlovian conditioning task](https://www.cognitiveatlas.org/task/id/trm_4c898acd1f28e) | Atlas entry is Pavlovian conditioning generally, not fear conditioning |
 | [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md) | `related` | [rhyme verification task](https://www.cognitiveatlas.org/task/id/trm_4d949c5b0e380) | Rhyme verification is one component; no general phonological awareness entry |
 | [Picture Naming Task](../tasks/hedtsk_picture_naming.md) | `exact` | [picture naming task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949cfb) | - |
-| [Picture-Word Interference Task](../tasks/hedtsk_picture_word_interference.md) | `close` | [picture-word Stroop test](https://www.cognitiveatlas.org/task/id/trm_4dadbfd771a54) | Line drawings paired with congruent or incongruent names; the Atlas definition does not say what is named |
 | [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md) | `exact` | [Posner cueing task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d17) | - |
 | [Priming Task](../tasks/hedtsk_priming.md) | `close` | [contextual semantic priming task](https://www.cognitiveatlas.org/task/id/trm_553e73e29cf7d) | Atlas entry is contextual semantic priming, a narrower paradigm |
 | [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md) | `exact` | [prisoner's dilemma (PD)](https://www.cognitiveatlas.org/task/id/tsk_KRl3zbyaJcKWM) | 1366-char definition but zero concepts |

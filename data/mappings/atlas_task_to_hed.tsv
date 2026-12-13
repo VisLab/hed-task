@@ -560,7 +560,7 @@ trm_4c89922cb6402	phonological discrimination	165	4	paradigm	none						Experimen
 trm_4f241b751c5a0	phonological task	75		paradigm	related	task	hedtsk_phonological_awareness	Phonological Awareness Task			Generic phonological task
 trm_5206bf053acf4	Piaget's Water Jar Task	378	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_4a57abb949cfb	picture naming task	74	3	paradigm	exact	task	hedtsk_picture_naming	Picture Naming Task			Primary match from hed_task_to_atlas.tsv
-trm_4dadbfd771a54	picture-word Stroop test	203		paradigm	close	task	hedtsk_picture_word_interference	Picture-Word Interference Task			Picture-word Stroop: line drawings with congruent or incongruent names, the paradigm usually called picture-word interference; the Atlas definition does not say what is named
+trm_4dadbfd771a54	picture-word Stroop test	203		paradigm	close	variant	hedtsk_stroop	Stroop Task	hedvar_stroop__picture_word_interference	Picture-Word Interference	Picture-word Stroop: the Picture-Word Interference variation of the Stroop Task
 trm_4c89924414c69	pitch/monitor discrimination	333	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_5585c83d15fad	Pittsburgh Sleep Quality Index	494	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 tsk_U9gDp8utahAfO	Pittsburgh Stress Battery	441	1	battery	none						Standardized test battery, outside the catalog's scope

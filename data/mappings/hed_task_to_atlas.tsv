@@ -58,7 +58,6 @@ hedtsk_paired_associates_learning	Paired Associates Learning Task	exact	trm_4da8
 hedtsk_pavlovian_fear_conditioning	Pavlovian Fear Conditioning Task	close	trm_4c898acd1f28e	pavlovian conditioning task	450	5	3	Atlas entry is Pavlovian conditioning generally, not fear conditioning
 hedtsk_phonological_awareness	Phonological Awareness Task	related	trm_4d949c5b0e380	rhyme verification task	146	6	2	Rhyme verification is one component; no general phonological awareness entry
 hedtsk_picture_naming	Picture Naming Task	exact	tsk_4a57abb949cfb	picture naming task	74	3	5	
-hedtsk_picture_word_interference	Picture-Word Interference Task	close	trm_4dadbfd771a54	picture-word Stroop test	203		1	Line drawings paired with congruent or incongruent names; the Atlas definition does not say what is named
 hedtsk_posner_spatial_cueing	Posner Spatial Cueing Task	exact	tsk_4a57abb949d17	Posner cueing task	309	5	1	
 hedtsk_prisoners_dilemma	Prisoner's Dilemma Task	exact	tsk_KRl3zbyaJcKWM	prisoner's dilemma (PD)	1366		1	1366-char definition but zero concepts
 hedtsk_probabilistic_classification_learning	Probabilistic Classification Learning Task	exact	trm_4cacf22a22d80	Probabilistic classification task	386	9	5	Three weather-prediction variants exist separately
@@ -83,7 +82,7 @@ hedtsk_simon	Simon Task	exact	tsk_4a57abb949dbb	Simon task	264	7	1
 hedtsk_source_memory	Source Memory Task	exact	tsk_4a57abb949dd6	source memory test	386	4	1	
 hedtsk_sternberg_item_recognition	Sternberg Item Recognition Task	exact	trm_551f0a8b5ba2c	Sternberg Item Recognition Task	278	3	4	Four Sternberg variants exist; none is marked canonical
 hedtsk_stop_signal	Stop-Signal Task	exact	tsk_4a57abb949e1a	stop signal task	369	8	7	Eight stop-signal entries exist
-hedtsk_stroop	Stroop Task	exact	tsk_4a57abb949e27	Stroop task	176	4	7	The Atlas's general Stroop task; its color-word stroop task (trm_4b1968619b00b) matches the Color-Word Stroop variation
+hedtsk_stroop	Stroop Task	exact	tsk_4a57abb949e27	Stroop task	176	4	8	The Atlas's general Stroop task; its color-word stroop task (trm_4b1968619b00b) matches the Color-Word Stroop variation
 hedtsk_take_questionnaire	Take Questionnaire Task	close					107	Atlas lists self-report instruments, not the act of answering one; each instrument is narrower than the task
 hedtsk_task_switching	Task Switching Task	exact	tsk_4a57abb949e8a	task-switching 	172	2	5	Set-shifting and alternating-runs exist as separate entries
 hedtsk_think_no_think	Think/No-Think Task	exact	trm_54f93101b2fd8	think/no-think task	131		1	Zero concepts

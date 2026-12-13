@@ -1143,6 +1143,18 @@
       "promote_when": "Used in a second task."
     },
     {
+      "candidate_id": "cand_choose_for_payoff__tradeoff__action_outcome_learning",
+      "kind": "rule_value",
+      "definition": "Learning what an action earns, and adjusting responding when the outcome or its link to the action changes.",
+      "status": "candidate",
+      "issue": "single use",
+      "discussion": "Proposed 2026-12-13. The Instrumental Conditioning Task has tradeoff amount_vs_effort on its base form, but none of its forms weighs effort once Progressive Ratio moved to the Effort-Based Decision-Making Task: responding on a schedule, concurrent schedules, outcome devaluation, contingency degradation, Pavlovian-instrumental transfer and avoidance all turn on learning what a response earns. probability_learning fits only concurrent schedules.",
+      "seen_in": [
+        "Instrumental Conditioning Task"
+      ],
+      "promote_when": "Accepted on review; it then replaces amount_vs_effort on the Instrumental Conditioning Task."
+    },
+    {
       "candidate_id": "cand_interact_with_agent__communication__allowed",
       "kind": "rule_value",
       "definition": "Yes.",

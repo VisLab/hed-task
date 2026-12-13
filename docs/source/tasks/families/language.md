@@ -3,7 +3,7 @@
 
 Words, sentences or pictures are read, heard, named or generated; reading time, naming latency, lexical decision speed and fluency counts are the measures.
 
-This family contains 8 tasks and cross-lists 1 more.
+This family contains 7 tasks and cross-lists 2 more.
 
 ## [Language Comprehension](../hedtsk_language_comprehension.md)
 
@@ -20,10 +20,6 @@ Rhyme judgment, phoneme deletion, or phoneme blending tasks index sensitivity to
 ## [Picture Naming](../hedtsk_picture_naming.md)
 
 Naming of pictured objects; RT and errors index lexical retrieval and are sensitive to name agreement, frequency, and age of acquisition. Engages <span class="pop" tabindex="0">6 processes<span class="pop-card"><span><a href="../../processes/language_comprehension_and_production.html#hed-naming">Naming</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-lexical-access">Lexical access</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-language-production">Language production</a></span><span><a href="../../processes/face_and_object_perception.html#hed-visual-object-recognition">Visual object recognition</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-semantic-processing">Semantic processing</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-speech-production">Speech production</a></span></span></span>. <span class="pop" tabindex="0">2 aliases<span class="pop-card"><span>Object Naming</span><span>Confrontation Naming</span></span></span>, <span class="pop" tabindex="0">6 variants<span class="pop-card"><span><a href="../hedtsk_picture_naming.html#variation-picture-naming-task-original-form">Picture Naming Task, original form</a></span><span><a href="../hedtsk_picture_naming.html#variation-blocked-cyclic-naming">Blocked-Cyclic Naming</a></span><span><a href="../hedtsk_picture_naming.html#variation-object-action-naming">Object + Action Naming</a></span><span><a href="../hedtsk_picture_naming.html#variation-bilingual-picture-naming">Bilingual Picture Naming</a></span><span><a href="../hedtsk_picture_naming.html#variation-tip-of-the-tongue-tot-paradigm">Tip-of-the-Tongue (TOT) Paradigm</a></span><span><a href="../hedtsk_picture_naming.html#variation-naming-with-phonological-semantic-cues">Naming with Phonological/Semantic Cues</a></span></span></span>.
-
-## [Picture-Word Interference](../hedtsk_picture_word_interference.md)
-
-Naming of pictures while ignoring a written or spoken distractor word; a word related in meaning slows naming and one similar in sound speeds it. Engages <span class="pop" tabindex="0">7 processes<span class="pop-card"><span><a href="../../processes/language_comprehension_and_production.html#hed-naming">Naming</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-lexical-access">Lexical access</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-language-production">Language production</a></span><span><a href="../../processes/face_and_object_perception.html#hed-visual-object-recognition">Visual object recognition</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-semantic-processing">Semantic processing</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-speech-production">Speech production</a></span><span><a href="../../processes/inhibitory_control_and_conflict_monitoring.html#hed-interference-control">Interference control</a></span></span></span>. <span class="pop" tabindex="0">2 aliases<span class="pop-card"><span>PWI</span><span>Picture-Word Interference (PWI)</span></span></span>, <span class="pop" tabindex="0">1 variant<span class="pop-card"><span><a href="../hedtsk_picture_word_interference.html#variation-picture-word-interference-task-original-form">Picture-Word Interference Task, original form</a></span></span></span>.
 
 ## [Priming](../hedtsk_priming.md)
 
@@ -44,6 +40,7 @@ These tasks are filed under another family and cross-listed here; the note says 
 | Task | Filed under | Note |
 |---|---|---|
 | [Remote Associates](../hedtsk_remote_associates.md) | [Rule use, planning and reasoning tasks](executive_and_reasoning.md) | Insight problem solving over words; could be filed under language |
+| [Stroop](../hedtsk_stroop.md) | [Conflict and interference tasks](conflict_and_interference.md) | From the Picture-Word Interference Task, merged into this task on 2026-12-13 |
 
 ## Marked for review
 
@@ -56,6 +53,7 @@ the alternative or the doubt. Comments go to the
 | Task | Membership | Note |
 |---|---|---|
 | [Remote Associates](../hedtsk_remote_associates.md) | cross-listed | Insight problem solving over words; could be filed under language |
+| [Stroop](../hedtsk_stroop.md) | cross-listed | From the Picture-Word Interference Task, merged into this task on 2026-12-13 |
 
 ```{toctree}
 :hidden:
@@ -65,7 +63,6 @@ Language Comprehension <../hedtsk_language_comprehension>
 Lexical Decision <../hedtsk_lexical_decision>
 Phonological Awareness <../hedtsk_phonological_awareness>
 Picture Naming <../hedtsk_picture_naming>
-Picture-Word Interference <../hedtsk_picture_word_interference>
 Priming <../hedtsk_priming>
 Verb Generation <../hedtsk_verb_generation>
 Verbal Fluency <../hedtsk_verbal_fluency>
