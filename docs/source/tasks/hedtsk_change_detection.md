@@ -5,14 +5,15 @@
 
 **Also known as:** Luck-Vogel Task, VWM Capacity Task
 
-The Change Detection Task, developed by Luck and Vogel (1997), is the standard paradigm for measuring visual working memory capacity. Participants briefly view a memory array of colored squares (typically 100-500 ms), followed by a blank retention interval (~900 ms), then a test array. On half the trials, one item changes color; participants report whether a change occurred. Performance is converted to a capacity estimate (K) using Cowan's formula: K = set size x (hit rate - false alarm rate). The task established that visual WM capacity is approximately 3-4 items in healthy adults and has been instrumental in research linking WM capacity to attention, intelligence, and neural oscillations.
+The participant sees an array of items, such as colored squares, for a moment. After a blank pause the array, or one item from it, comes back, and the participant reports whether something changed, or what the item looked like. How many items can be held at once, and how precisely, is estimated from how accurate the reports are as the number of items grows.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A brief memory array of colored squares (or oriented bars) is followed by a retention interval and a test array. Participants indicate whether a change occurred.
+- Does: A brief array of items, such as colored squares or oriented bars, is shown and then removed. After a retention interval the array, or one item from it, is shown again. The participant reports whether a change occurred, or what the probed item looked like.
+- Compares: Arrays with more items against arrays with fewer, and trials with a change against trials without one, in the accuracy of the report.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
@@ -21,14 +22,9 @@ What every variation of the task has. The terms of the game are defined in the
 - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
 - Study instruction: Depends on the variation
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
-- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
+- Test form: Depends on the variation
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-set-size">set size</a>
-- Material: Arrays of colored squares (or oriented bars) in which one item may change color between the memory array and the test array.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -56,6 +52,13 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -63,21 +66,29 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-change-detection-task-original-form"></span>Change Detection Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-change-detection-with-filtering"></span>Change Detection with Filtering
-  - The array includes items the participant is told by a feature cue to ignore (remember the red bars, not the blue), so the study instruction selects a cued subset of the array.
-  - - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
+  - The array holds items of two kinds, marked by a feature such as color, and the participant is told to remember only one kind, such as the red bars and not the blue ones. The participant presses a key to say whether one of the items to be remembered changed.
+  - - Compares: Arrays with items to ignore against arrays with only items to remember, in the accuracy of detecting a change.
+    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-color-square-change-detection"></span>Color Square Change Detection
+  - A few colored squares flash on the screen and disappear. After a blank pause of about a second they return, and on half the trials one of them has changed color. The participant presses a key to say whether anything changed.
+  - - Compares: Arrays in which one square changed against arrays that stayed the same, at different numbers of squares.
+    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-continuous-report-precision"></span>Continuous Report / Precision
-  - One location is probed and the participant reproduces the remembered feature on a continuous scale such as a color wheel, instead of judging whether it changed; the spread of the errors measures memory precision.
-  - - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+  - One place in the array is probed and the participant reproduces the remembered color on a continuous scale such as a color wheel, instead of judging whether it changed.
+  - - Compares: Errors of the reproduced color at different numbers of items, as a measure of precision.
+    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
 * - <span id="variation-single-probe-change-detection"></span>Single-Probe Change Detection
-  - Only one square reappears at one of the original locations and the same/different judgment is about that item alone rather than the whole array.
-  - - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+  - After the pause only one square comes back, at one of the original places, and the participant presses a key to say whether that square is the same color as before.
+  - - Compares: Probed squares that changed against probed squares that stayed the same.
+    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 

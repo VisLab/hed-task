@@ -5,14 +5,15 @@
 
 **Also known as:** Corsi, Block Tapping, Corsi Span
 
-The Corsi Block-Tapping Task measures visuospatial short-term and working memory. Nine blocks are arranged irregularly on a board (or screen). The examiner taps a sequence of blocks, and the participant reproduces the sequence. Sequence length increases from 2 blocks upward until the participant fails two consecutive sequences at a given length. The maximum reliably reproduced length defines the Corsi span, typically around 5-6 for healthy adults. The backward version requires reproducing sequences in reverse order, adding executive demands. The task is the spatial counterpart of Digit Span and is critical for understanding the visuospatial sketchpad component of working memory.
+Blocks are set out in an irregular pattern, and a sequence of them is tapped one after another. The participant taps the same blocks in the same order, or in some versions in the reverse order. The sequences get longer until the participant can no longer reproduce them, and the longest sequence reproduced is the span, a measure of memory for places and their order.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: The experimenter (or computer) taps a sequence of blocks on a board. The participant reproduces the sequence in the same (or reverse) order. Sequence length increases until recall fails.
+- Does: A sequence of blocks in an irregular layout is tapped, one block at a time. The participant reproduces the sequence in the same order, or in some versions in reverse. The sequences get longer until recall fails.
+- Compares: Longer sequences against shorter ones, to find the longest sequence the participant reproduces.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: Depends on the variation
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
@@ -23,12 +24,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-serial-recall">serial recall</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-list-length">list length</a>
-- Material: Nine blocks arranged irregularly on a board or screen, tapped in sequences of increasing length.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -54,6 +50,13 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -62,24 +65,29 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-computerized-ecorsi"></span>Computerized (eCorsi)
-  - Squares on a screen light up in sequence and are touched or clicked in order, with each touch timed.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - Squares on a screen light up one after another, and the participant touches or clicks them in the same order. Each touch is timed.
+  - - Compares: Longer sequences against shorter ones, on a screen instead of a board, with timed responses.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
-* - <span id="variation-corsi-block-tapping-task-original-form"></span>Corsi Block-Tapping Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+* - <span id="variation-corsi-board"></span>Corsi Board
+  - Nine blocks are fixed in an irregular pattern on a board. The examiner taps a sequence of them one at a time, and the participant taps the same blocks in the same order. The sequences get longer until the participant fails two in a row.
+  - - Compares: Longer sequences against shorter ones, to find the longest the participant reproduces.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
 * - <span id="variation-sequential-vs-simultaneous-presentation"></span>Sequential vs. Simultaneous Presentation
-  - In the simultaneous condition all blocks of a set are highlighted at once with numbers or arrows giving the order, instead of being tapped one after another, and the participant still reproduces them in order.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - All the blocks of a set are highlighted at once, with numbers or arrows giving the order, instead of being tapped one after another. The participant still taps them in that order.
+  - - Compares: Blocks shown all at once with their order marked against blocks shown one after another.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
 * - <span id="variation-supra-span-corsi"></span>Supra-Span Corsi
-  - One sequence longer than span is presented repeatedly until it is reproduced correctly, and the number of attempts is the score.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
+  - A single sequence longer than the participant can reproduce is tapped again and again until it is reproduced correctly. The number of attempts needed is the score.
+  - - Compares: Repeated presentations of one long sequence, to see how quickly it is learned, against single presentations of new sequences.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
 * - <span id="variation-walking-corsi-large-scale"></span>Walking Corsi (large-scale)
-  - The blocks become tiles on the floor of a room, the examiner walks a route over them and the participant walks the same route.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - The blocks are tiles on the floor of a room. The examiner walks a route over some of them and the participant walks the same route.
+  - - Compares: Large-scale routes walked on the floor against sequences tapped on a small board.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
 ```
 

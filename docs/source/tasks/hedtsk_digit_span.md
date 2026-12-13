@@ -5,14 +5,15 @@
 
 **Also known as:** DS, Forward/Backward Span, Digit Span
 
-The Digit Span task measures verbal short-term and working memory capacity. In the Forward condition, participants listen to sequences of digits presented at a rate of one per second and immediately repeat them in the same order; sequence length increases until recall fails. In the Backward condition, participants repeat digits in reverse order, adding a manipulation component. The Sequencing condition (from WAIS-IV) requires reordering digits numerically. Digit Span is one of the oldest and most widely administered neuropsychological measures, embedded in the Wechsler intelligence and memory scales. Forward span primarily indexes the phonological loop, while backward span engages central executive processes.
+A sequence of items, usually digits, is presented one at a time, and the participant repeats it back right away, in the same order or in some versions in reverse or reordered. The sequences get longer until the participant fails, and the longest sequence reproduced is the span. Forward span mainly shows short-term storage, and backward span adds the work of manipulating the items.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Sequences of digits are presented at a rate of one per second. Participants reproduce the sequence in forward, backward, or sequencing order. Length increases until two consecutive failures.
+- Does: A sequence of items, usually digits, is presented one at a time. The participant reproduces the sequence immediately, in the same order or in a changed order. The sequences get longer until recall fails.
+- Compares: Longer sequences against shorter ones, and recall that needs reordering against recall in the order presented, to find the longest sequence reproduced.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: Depends on the variation
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
@@ -23,9 +24,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-serial-recall">serial recall</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-list-length">list length</a>
-- Material: Spoken sequences of digits, one per second, growing longer until recall fails.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -58,6 +57,10 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -66,43 +69,39 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-adaptive-staircase-versions"></span>Adaptive Staircase Versions
-  - A computer sets each list length from recent accuracy instead of running the fixed ascending series, and span is read from where performance settles.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - The length of each list is set from how the last lists went, longer after a correct recall and shorter after an error, instead of running up a fixed series. Span is read from where performance settles.
+  - - Compares: Span found by adjusting the length to the participant's performance against stepping up through a fixed series.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
 * - <span id="variation-auditory-vs-visual-presentation"></span>Auditory vs. Visual Presentation
-  - The digits are shown one at a time on a screen instead of being spoken, and are said or typed back.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - The digits are shown one at a time on a screen instead of being read out, and the participant says or types them back in order.
+  - - Compares: Digits seen against digits heard.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
     - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-* - <span id="variation-digit-span-task-original-form"></span>Digit Span Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
-    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-letter-number-sequencing"></span>Letter-Number Sequencing
 
     Cognitive Atlas: [letter number sequencing](https://www.cognitiveatlas.org/task/id/trm_4c3e0a9576c3b)
-  - The list mixes letters and digits and the participant reports the digits in ascending order then the letters in alphabetical order, the sequencing direction applied twice to one list.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - The examiner reads a mixed list of letters and digits. The participant says the digits first in ascending order and then the letters in alphabetical order.
+  - - Compares: Reordering a mixed list against repeating a list as heard.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-matrix-span"></span>Matrix Span
-  - A sequence of cells lights up in a grid and the participant indicates the cells in the order shown, a spatial counterpart of digit span.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - A sequence of cells lights up one at a time in a grid on a screen, and the participant clicks the cells in the order shown.
+  - - Compares: Remembering a sequence of places against remembering a sequence of digits.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
@@ -110,8 +109,9 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
     - Also engages: [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 * - <span id="variation-running-digit-span"></span>Running Digit Span
-  - Lists stop at an unpredictable point and only the last few digits are reported, so the participant keeps only the most recent items and drops older ones as new ones arrive.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - The list stops at a point the participant cannot predict, and the participant reports only the last few digits, so older digits must be dropped as new ones come in.
+  - - Compares: Reporting the last few digits of a list of unknown length against reporting a whole list of known length.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
@@ -119,19 +119,30 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
     - Also engages: [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
 * - <span id="variation-spatial-digit-span"></span>Spatial Digit Span
-  - Each digit appears at a different screen position and the participant reproduces the digits in order, sometimes also reporting where each one appeared, which binds a location to each item.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - Each digit appears at a different position on the screen. The participant gives the digits in order, and sometimes also says where each one appeared.
+  - - Compares: Remembering each digit together with its place against remembering the digits alone.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
     - Also engages: [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+* - <span id="variation-spoken-digit-span"></span>Spoken Digit Span
+  - The examiner reads out digits at about one a second and the participant says them back at once in the same order, or in the backward version in reverse. The lists get longer until the participant fails two lists of the same length.
+  - - Compares: Longer lists against shorter ones, and backward recall against forward recall.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-supra-span-lists"></span>Supra-Span Lists
 
     Cognitive Atlas: [span/supra-span test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949de3) (close match)
-  - One list longer than span is repeated until recalled perfectly, so the study-test cycle repeats to a criterion and the number of repetitions is the score.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
+  - One list longer than the participant can repeat is read again and again until it is recalled perfectly. The number of readings needed is the score.
+  - - Compares: Repeated readings of one long list, to see how quickly it is learned, against single readings of new lists.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>

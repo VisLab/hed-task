@@ -5,14 +5,15 @@
 
 **Also known as:** N-Back
 
-The N-Back task is a continuous performance paradigm in which participants view a sequence of stimuli (letters, numbers, or spatial locations) and judge whether each current stimulus matches the one presented n trials earlier. Difficulty scales parametrically with n (1-back, 2-back, 3-back). The task engages working memory maintenance, updating, and comparison processes. Performance typically shows decreased accuracy and increased RT with higher n values. The N-back is the most widely used working memory paradigm in neuroimaging, consistently activating dorsolateral prefrontal cortex and parietal regions.
+A stream of items is presented one at a time, and the participant responds whenever the current item is the same as the one shown n items earlier. The value of n sets the memory load, so the participant must keep the last n items in mind and update them with every new item. Accuracy and response time fall as n rises.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A continuous stream of stimuli is presented. Participants indicate when the current item matches the one presented N items back.
+- Does: A stream of items is presented one at a time. The participant responds when the current item matches the item presented n items earlier, and does not respond otherwise.
+- Compares: Items that match the one n back against items that do not, at different levels of n.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
@@ -22,8 +23,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: A stream of letters (or numbers, spatial locations or sounds), some of which match the item n back.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -55,6 +54,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -65,18 +69,24 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-adaptive-n-back"></span>Adaptive N-Back
 
     Cognitive Atlas: [adaptive n-back task](https://www.cognitiveatlas.org/task/id/trm_56674133b666c)
-  - The level n rises or falls between blocks to hold each participant near a target accuracy.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+  - Letters appear one at a time and the participant presses a key whenever a letter matches the one n back. Between blocks n goes up after a block done well and down after a block done poorly, to keep each participant near a set level of accuracy.
+  - - Compares: Blocks at a level of n that follows the participant's performance against blocks at a fixed n.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
 * - <span id="variation-auditory-n-back"></span>Auditory N-Back
-  - The items are heard (tones or spoken letters) rather than seen.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - Tones or spoken letters are heard one at a time. The participant presses a key whenever the current one is the same as the one n steps back.
+  - - Compares: Sounds that match the one n back against sounds that do not.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
 * - <span id="variation-emotional-n-back"></span>Emotional N-Back
-  - The items are emotional faces or words and the match n back is on identity or on expression.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - Emotional faces or words appear one at a time. The participant presses a key whenever the current one matches the one n steps back, in who it is or in the expression it shows.
+  - - Compares: Emotional faces or words that match the one n back against those that do not.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -86,20 +96,26 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-fractal-object-n-back"></span>Fractal/Object N-Back
 
     Cognitive Atlas: [object n-back](https://www.cognitiveatlas.org/task/id/trm_4ebd477ab5a11)
-  - The items are unnameable patterns so they cannot be rehearsed verbally.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - Unnameable patterns appear one at a time, so they cannot be rehearsed in words. The participant presses a key whenever the pattern matches the one n steps back.
+  - - Compares: Patterns that match the one n back against patterns that do not.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
-* - <span id="variation-n-back-task-original-form"></span>N-Back Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-letter-n-back"></span>Letter N-Back
+  - Letters appear one at a time. The participant presses a key whenever the letter on the screen is the same as the one shown n letters earlier, for example two back, and does not respond otherwise.
+  - - Compares: Letters that match the one n back against letters that do not, at different levels of n.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-spatial-n-back"></span>Spatial N-Back
 
     Cognitive Atlas: [spatial n-back task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949df1)
-  - A square appears at grid positions and the match is on position n back rather than identity.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - A square appears at one grid position after another. The participant presses a key whenever the square is at the same position as n steps earlier.
+  - - Compares: Positions that match the one n back against positions that do not.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
@@ -109,7 +125,7 @@ The forms of the task that studies use, each described in full.
 ## Studies compared with this task
 
 - [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), N-back task, 1- to 3-back (dataset label NB): base form; 1 difference (draft model)
-- [Moerel et al. (2025)](../papers/moerel_2025_collaborative_rule_learning.md), Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): new variant; 4 differences (draft model)
+- [Moerel et al. (2025)](../papers/moerel_2025_collaborative_rule_learning.md), Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): new variant; 6 differences (draft model)
 
 ## Key references
 

@@ -5,14 +5,15 @@
 
 **Also known as:** Sternberg Memory Scanning, Memory Search Task
 
-The Sternberg task measures the speed of short-term memory scanning. On each trial, participants encode a brief study list of 1-6 items, then after a retention interval, judge whether a test probe was in the studied list. The critical finding is that RT increases linearly with memory set size for both positive and negative probes, suggesting serial exhaustive scanning. The slope of the RT-by-set-size function indexes memory scanning speed, while the intercept indexes stimulus encoding and response execution time.
+The participant studies a small set of items, such as digits, and after a short delay a single probe item appears. The participant says whether the probe was in the set. Response time rises with the size of the set, and the slope shows how fast the memory set is scanned.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants memorize a small set of items (1-6 digits or letters), then a probe appears and they indicate whether it was in the memory set.
+- Does: The participant studies a small set of items, one to six digits or letters. After a short delay a probe item appears, and the participant says whether it was in the set.
+- Compares: Larger memory sets against smaller ones, and probes that were in the set against probes that were not, in response time.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
 - Interval filler: Depends on the variation
@@ -23,10 +24,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
-- Material: A memory set of 1-6 digits or letters, shown or spoken, followed by a single probe item.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -57,6 +55,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -65,16 +68,18 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-auditory-sternberg"></span>Auditory Sternberg
-  - The set and the probe are spoken through headphones instead of displayed.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+  - The memory set and the probe are spoken through headphones instead of shown, and the participant presses a key to say whether the probe was in the set.
+  - - Compares: Spoken sets and probes against shown ones.
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
 * - <span id="variation-cross-modal-sternberg"></span>Cross-Modal Sternberg
-  - The set is presented in one modality and the probe in the other, so the match is made on identity rather than on the item's look or sound.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+  - The set is shown in one sense and the probe is given in the other, for example seen digits and a spoken probe, so the match has to be made on identity and not on how the item looks or sounds.
+  - - Compares: Sets and probes in different senses against sets and probes in the same sense.
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
@@ -83,40 +88,50 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-recent-probes-sternberg"></span>Recent-Probes Sternberg
 
     Cognitive Atlas: [Sternberg Recent Probes](https://www.cognitiveatlas.org/task/id/trm_56674987c8f0c)
-  - Some negative probes were members of the previous trial's set, so rejecting them is slower; a negative-probe subtype rather than a change in structure.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+  - The participant studies a set and judges a probe as usual, but some probes that are not in the present set were in the set of the trial before, which makes them harder to reject.
+  - - Compares: Probes that were in the previous trial's set against probes that were not, among probes that are not in the present set.
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Also engages: [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference)
-* - <span id="variation-sternberg-item-recognition-task-original-form"></span>Sternberg Item Recognition Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
 * - <span id="variation-sternberg-with-delay-distractors"></span>Sternberg with Delay Distractors
-  - Extra items that are not to be remembered are shown during the delay, and some probes match them.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+  - Extra items that are not to be remembered are shown during the delay, and the participant says whether the probe was in the memory set. Some probes match the extra items.
+  - - Compares: Probes that match an item shown during the delay against probes that match no item shown.
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
 * - <span id="variation-sternberg-with-ignored-items"></span>Sternberg with Ignored Items
-  - Items to be ignored are mixed into the study series and marked by a cue such as their color; some probes may match them.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+  - Some items in the study series are marked, for example by their color, as items to ignore. The participant remembers the others and says whether the probe was one of them, although some probes match an ignored item.
+  - - Compares: Probes that match an ignored item against probes that match no item shown.
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
+* - <span id="variation-visual-digit-sternberg"></span>Visual Digit Sternberg
+  - On each trial a set of one to six digits is shown one at a time and then removed. After a short pause a single digit appears, and the participant presses one key if it was in the set and another if it was not.
+  - - Compares: Larger memory sets against smaller ones, and probes that were in the set against probes that were not.
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 
 ## Studies compared with this task
 
-- [Dzianok and Kublik (2024)](../papers/dzianok_2024_pearl_neuro_database.md), Sternberg memory task (dataset label sternberg): new variant; 1 difference (draft model)
-- [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued item-presence memory task (online): new variant; 1 difference (draft model)
-- [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Modified Sternberg task (dataset label sternberg): base form; 0 differences (draft model)
+- [Dzianok and Kublik (2024)](../papers/dzianok_2024_pearl_neuro_database.md), Sternberg memory task (dataset label sternberg): new variant; 2 differences (draft model)
+- [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued item-presence memory task (online): new variant; 2 differences (draft model)
+- [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Modified Sternberg task (dataset label sternberg): base form; 1 difference (draft model)
 - [Onton et al. (2005)](../papers/onton_2005_frontal_midline_theta.md), Modified Sternberg task (dataset label WorkingMemory): the variant "Sternberg with Ignored Items"; 3 differences (draft model)
-- [Pavlov and Kotchoubey (2020)](../papers/pavlov_2020_electrophysiological_underpinnings_variation.md), Retention task: new variant; 2 differences (draft model)
-- [Pavlov and Kotchoubey (2020)](../papers/pavlov_2020_electrophysiological_underpinnings_variation.md), Manipulation task: new variant; 2 differences (draft model)
+- [Pavlov and Kotchoubey (2020)](../papers/pavlov_2020_electrophysiological_underpinnings_variation.md), Retention task: new variant; 4 differences (draft model)
+- [Pavlov and Kotchoubey (2020)](../papers/pavlov_2020_electrophysiological_underpinnings_variation.md), Manipulation task: new variant; 4 differences (draft model)
 
 ## Key references
 
