@@ -5,21 +5,20 @@
 
 **Also known as:** MMN, Mismatch Negativity Paradigm, Mismatch Negativity
 
-Participants are passively exposed to repetitive acoustic stimuli (standard tones, 80%) occasionally interrupted by deviant tones (20%) differing in pitch, duration, or location. The MMN can be elicited without active attention. Recorded via EEG, the MMN appears as a negative deflection peaking at 100-250 ms after deviance onset at frontocentral sites. It reflects automatic, pre-attentive comparison between incoming input and a neural representation of the standard stimulus stored in sensory (echoic) memory. MMN is used as a biomarker of auditory processing capacity and has clinical applications in schizophrenia, coma prognosis, and language development research.
+The participant is given nothing to do with a stream of repeated events (usually sounds), which is now and then interrupted by a deviant event, and instead attends to something else, such as a silent video. Brain recordings show an automatic response to the deviant even though it is ignored, which shows that the brain keeps track of the repeated pattern and notices a break in it.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A repetitive standard tone is occasionally replaced by a deviant tone differing in frequency, duration, or intensity. Participants typically ignore the sounds while reading or watching a silent video.
+- Does: A repeated standard event is occasionally replaced by a deviant that differs in some feature. The participant ignores the stream, typically reading or watching a silent video.
+- Compares: Rare deviant events against the repeated standard event.
 - Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
 - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
 - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-none">none</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
-- Material: A repeated standard tone occasionally replaced by a deviant tone differing in pitch, duration, intensity or location.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -49,6 +48,10 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -57,44 +60,50 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-complex-pattern-mmn"></span>Complex Pattern MMN
-  - The regularity is a multi-tone pattern (alternation, rising pair) and the deviant breaks the pattern although every individual tone is familiar.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - The repeated regularity is a pattern of several tones, such as an alternation or a rising pair, and the deviant breaks the pattern although every single tone is familiar. The participant ignores the sounds while reading or watching a silent video.
+  - - Compares: Patterns that break the regularity against patterns that keep it.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
 * - <span id="variation-location-spatial-mmn"></span>Location/Spatial MMN
-  - The deviant comes from a different direction, which may mean loudspeakers instead of headphones.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - A tone is repeated and is occasionally replaced by the same tone coming from a different direction. The participant ignores the sounds while reading or watching a silent video.
+  - - Compares: Tones from a deviant direction against tones from the standard direction.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
-* - <span id="variation-mismatch-negativity-task-original-form"></span>Mismatch Negativity Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
 * - <span id="variation-multi-feature-mmn-optimum"></span>Multi-Feature MMN (Optimum)
-  - Several deviant types alternate with the standard in one sequence so that all are collected in one short run.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - Several kinds of deviant tone, such as a change of pitch, duration, loudness or direction, alternate with the standard tone in one sequence, so that all of them are collected in one short run. The participant ignores the sounds while reading or watching a silent video.
+  - - Compares: Each kind of deviant tone against the standard tone.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
 * - <span id="variation-phoneme-speech-mmn"></span>Phoneme/Speech MMN
-  - The standard and deviant are speech syllables rather than tones.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - A speech syllable is repeated and is occasionally replaced by a different syllable. The participant ignores the sounds while reading or watching a silent video.
+  - - Compares: Deviant syllables against the repeated standard syllable.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-syllables">syllables</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
     - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+* - <span id="variation-tone-mmn"></span>Tone MMN
+  - A tone is repeated, about 80 percent of the time, and is occasionally replaced by a deviant tone that differs in pitch, duration or loudness. The participant hears the tones through headphones while reading or watching a silent video, and does not respond. This form is also called the passive oddball.
+  - - Compares: Deviant tones against the repeated standard tone.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
 * - <span id="variation-visual-mmn-vmmn"></span>Visual MMN (vMMN)
-  - The ignored stream is visual, shown at the edge of the screen while an unrelated central task occupies the participant.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - A stream of shapes or faces is shown at the edge of the screen, with one standard that is occasionally replaced by a deviant. The participant does an unrelated task at the center of the screen and ignores the stream.
+  - - Compares: Deviant visual items against the repeated standard, while attention is on the central task.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>

@@ -5,14 +5,15 @@
 
 **Also known as:** P300 Task, Auditory Oddball, Visual Oddball
 
-Participants are presented with a stimulus stream containing frequent standard stimuli (80% of trials) and infrequent target (oddball) stimuli (20%) that differ in some dimension (pitch, color, shape). Participants respond (button press) to targets. Target detection elicits the P3b ERP component (300-600 ms, parietal maximum), reflecting stimulus evaluation and working memory updating. Novel or unexpected stimuli also elicit the P3a component (frontocentral), reflecting automatic attention capture. The paradigm is widely used as a biomarker of cognitive function and has clinical applications in ADHD, schizophrenia, and traumatic brain injury.
+A stream of frequent standard items is now and then interrupted by rare items that differ from them. The participant responds to the rare targets or counts them. The rare items evoke a larger brain response than the standards, which shows how attention is drawn to them and how expectations are updated.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A sequence of frequent standard stimuli is occasionally interrupted by rare target (and sometimes novel) stimuli. Participants count or respond to targets.
+- Does: A sequence of frequent standard items is occasionally interrupted by rare items that differ from them. The participant responds to or counts the rare targets.
+- Compares: Rare items against frequent standard items.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Reference: Depends on the variation
 - Response demand: Depends on the variation
@@ -22,10 +23,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-target-probability">target probability</a>
-- Material: A stream of frequent standard items and rare target items that differ in pitch, shape or another feature - usually tones through headphones, or shapes or letters on a screen - sometimes with novel non-target events.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -35,7 +33,7 @@ one of the variables and records at least one of the measures below.
   - Stimulus modality (auditory, visual)
   - Inclusion of novel non-target deviants
   - ISI
-  - Response requirement (none vs. count or respond)
+  - Response requirement (count vs. respond)
   - Standard tone (roving vs. fixed)
 - Measures:
   - P3b amplitude and latency to targets
@@ -59,6 +57,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -67,30 +70,34 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-active-counting-vs-button-press-response"></span>Active Counting vs. Button-Press Response
-  - The participant keeps a silent count of the rare events and reports the total at the end instead of pressing to each one; the standard procedure already allows either.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a>
+  - The participant keeps a silent count of the rare tones and reports the total at the end, instead of pressing a key to each one.
+  - - Compares: Rare tones, counted silently, against common tones.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
 * - <span id="variation-cross-modal-oddball"></span>Cross-Modal Oddball
-  - Common and rare events come in different senses, or the stream mixes senses and the participant responds to rare events in either.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+  - The common and the rare events come in different senses, for example tones common and flashes rare, or the stream mixes tones and shapes. The participant presses a key for the rare events in either sense.
+  - - Compares: Rare events against common events, across senses.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 * - <span id="variation-duration-deviance-oddball"></span>Duration Deviance Oddball
-  - The rare tone differs from the common one in duration rather than pitch.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+  - The rare tone differs from the common tone in how long it lasts, not in pitch. The participant presses a key for the rare tone.
+  - - Compares: Rare tones of a different duration against the common tone.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
 * - <span id="variation-emotional-oddball"></span>Emotional Oddball
-  - The rare events are emotional pictures or faces in a stream of neutral ones, shown on a screen.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+  - Pictures or faces appear one at a time on a screen, mostly neutral ones with a few emotional ones. The participant presses a key for the rare emotional ones.
+  - - Compares: Rare emotional pictures or faces against common neutral ones.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
@@ -98,35 +105,32 @@ The forms of the task that studies use, each described in full.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-* - <span id="variation-oddball-task-original-form"></span>Oddball Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
-* - <span id="variation-passive-oddball"></span>Passive Oddball
-  - No response or count is required and the participant may do something else while the sounds play, so there is no job at all.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
 * - <span id="variation-roving-paradigm"></span>Roving Paradigm
-  - A tone repeats and is then replaced by a new tone that becomes the new standard, so any response is to a change from the preceding tone rather than to a fixed rare stimulus; the description does not say whether a response is required.
-  - - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
+  - A tone is repeated several times and is then replaced by a different tone, which is repeated in its turn and becomes the new standard. The participant detects the change from the tone before.
+  - - Compares: The first tone after a change against later repetitions of the same tone.
+    - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+* - <span id="variation-target-detection-oddball"></span>Target-Detection Oddball
+  - Items of one kind appear on most trials and items of another kind, differing in one feature such as pitch or shape, on a minority. The participant presses a key for the rare items and does nothing for the common ones.
+  - - Compares: The rare target items against the common standard items.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
 * - <span id="variation-three-stimulus-novelty-oddball"></span>Three-Stimulus Novelty Oddball
-  - Rare, varied novel sounds are added as a third event type that the participant ignores while still responding to the rare target.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+  - A third kind of event, rare and varied novel sounds, is added to the common tone and the rare target tone. The participant presses a key for the target tone and ignores the novel sounds.
+  - - Compares: Novel sounds and target tones against the common standard tone.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
 * - <span id="variation-visual-oddball"></span>Visual Oddball
-  - The common and rare events are shapes or letters on a screen instead of tones.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+  - Shapes or letters appear one at a time on a screen, one kind on most trials and another kind on a minority. The participant presses a key for the rare kind.
+  - - Compares: The rare target shape or letter against the common one.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>

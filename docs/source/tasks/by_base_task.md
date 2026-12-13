@@ -15,7 +15,7 @@ A stimulus appears; the player applies a rule they were given and responds. Game
 
 Base game `respond_to_rule[reference=held_in_mind,rule_asks=detect]`. *Is something held in mind to compare against?* The stimulus is compared with something the player keeps in memory, such as the item n steps back. *What does the rule ask about each stimulus?* Say whether a target is there.
 
-- <a href="hedtsk_ax_continuous_performance.html#variation-ax-continuous-performance-task-original-form">AX Continuous Performance Task, original form</a>
+- <a href="hedtsk_ax_continuous_performance.html#variation-letter-ax-cpt">Letter AX-CPT</a>
 
 ### [Affective Priming](hedtsk_affective_priming.md)
 
@@ -43,7 +43,7 @@ Base game `respond_to_rule[response_demand=respond_opposite,rule_asks=localize] 
 
 Base game `respond_to_rule[competitor=neighbouring_items,cue=location_cue] + hedtsk_fixate(throughout)`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *Does a cue come before the target?* A cue says where the target will appear. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played).
 
-- <a href="hedtsk_attention_network.html#variation-attention-network-task-original-form">Attention Network Task, original form</a>
+- <a href="hedtsk_attention_network.html#variation-arrow-ant">Arrow ANT</a>
 - <a href="hedtsk_attention_network.html#variation-ant-i-callejas-et-al">ANT-I (Callejas et al.)</a>
 - <a href="hedtsk_attention_network.html#variation-child-ant">Child ANT</a>
 - <a href="hedtsk_attention_network.html#variation-ant-with-emotional-stimuli">ANT with Emotional Stimuli</a>
@@ -71,7 +71,7 @@ Base game `respond_to_rule`. Same base game as [Facial Emotion Recognition Task]
 
 Base game `respond_to_rule[competitor=neighbouring_items,rule_source=hidden_regularity]`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *Where does the rule come from?* A sequence or layout repeats and the player is not told.
 
-- <a href="hedtsk_contextual_cueing.html#variation-contextual-cueing-task-original-form">Contextual Cueing Task, original form</a>
+- <a href="hedtsk_contextual_cueing.html#variation-letter-array-contextual-cueing">Letter-Array Contextual Cueing</a>
 - <a href="hedtsk_contextual_cueing.html#variation-configuration-based-vs-association-based-cc">Configuration-Based vs. Association-Based CC</a>
 - <a href="hedtsk_contextual_cueing.html#variation-semantic-contextual-cueing">Semantic Contextual Cueing</a>
 - <a href="hedtsk_contextual_cueing.html#variation-cross-modal-contextual-cueing">Cross-Modal Contextual Cueing</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a> (base: none)
@@ -82,11 +82,9 @@ Base game `respond_to_rule[competitor=neighbouring_items,rule_source=hidden_regu
 
 Base game `respond_to_rule[response_demand=withhold_on_some,rule_asks=detect,target_stimulus_rate=rare]`. Same base game as [Oddball Task](hedtsk_oddball.md). *Must the player ever hold back?* The player makes no response on some trials (no-go trials). *What does the rule ask about each stimulus?* Say whether a target is there. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
 
-- <a href="hedtsk_continuous_performance.html#variation-continuous-performance-task-original-form">Continuous Performance Task, original form</a>
+- <a href="hedtsk_continuous_performance.html#variation-letter-cpt">Letter CPT</a>
 - <a href="hedtsk_continuous_performance.html#variation-identical-pairs-cpt-ip-cpt">Identical Pairs CPT (IP-CPT)</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a> (base: none); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a> (base: detect)
-- <a href="hedtsk_continuous_performance.html#variation-gradual-onset-cpt-gradcpt">Gradual-Onset CPT (gradCPT)</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials)
 - <a href="hedtsk_continuous_performance.html#variation-auditory-cpt">Auditory CPT</a>
-- <a href="hedtsk_continuous_performance.html#variation-conners-cpt-3">Conners&#x27; CPT-3</a>
 - <a href="hedtsk_continuous_performance.html#variation-tova-test-of-variables-of-attention">TOVA (Test of Variables of Attention)</a>
 - <a href="hedtsk_continuous_performance.html#variation-cpt-with-emotional-distractors">CPT with Emotional Distractors</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-distractor">distractor</a> (base: none)
 - <a href="hedtsk_continuous_performance.html#variation-mackworth-clock">Mackworth Clock</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials)
@@ -105,7 +103,7 @@ Base game `respond_to_rule[rule_asks=generate,stream=continuous]`. *What does th
 
 Base game `respond_to_rule[cue=location_cue,rule_asks=localize] + hedtsk_fixate(throughout)`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say where the stimulus is. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played).
 
-- <a href="hedtsk_dot_probe.html#variation-dot-probe-task-original-form">Dot-Probe Task, original form</a>
+- <a href="hedtsk_dot_probe.html#variation-face-dot-probe">Face Dot-Probe</a>
 - <a href="hedtsk_dot_probe.html#variation-word-dot-probe">Word Dot-Probe</a>
 - <a href="hedtsk_dot_probe.html#variation-pictorial-dot-probe">Pictorial Dot-Probe</a>
 - <a href="hedtsk_dot_probe.html#variation-detection-vs-classification-probe">Detection vs. Classification Probe</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a> (base: localize)
@@ -231,10 +229,9 @@ Base game `respond_to_rule[competitor=irrelevant_dimension,rule_stability=change
 
 Base game `respond_to_rule[response_demand=withhold_on_some,rule_asks=detect,target_stimulus_rate=rare]`. Same base game as [Continuous Performance Task](hedtsk_continuous_performance.md). *Must the player ever hold back?* The player makes no response on some trials (no-go trials). *What does the rule ask about each stimulus?* Say whether a target is there. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
 
-- <a href="hedtsk_oddball.html#variation-oddball-task-original-form">Oddball Task, original form</a>
+- <a href="hedtsk_oddball.html#variation-target-detection-oddball">Target-Detection Oddball</a>
 - <a href="hedtsk_oddball.html#variation-three-stimulus-novelty-oddball">Three-Stimulus Novelty Oddball</a>
 - <a href="hedtsk_oddball.html#variation-visual-oddball">Visual Oddball</a>
-- <a href="hedtsk_oddball.html#variation-passive-oddball">Passive Oddball</a>
 - <a href="hedtsk_oddball.html#variation-active-counting-vs-button-press-response">Active Counting vs. Button-Press Response</a> - another game: response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a> (base: withhold on some); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a> (base: detect)
 - <a href="hedtsk_oddball.html#variation-duration-deviance-oddball">Duration Deviance Oddball</a>
 - <a href="hedtsk_oddball.html#variation-cross-modal-oddball">Cross-Modal Oddball</a>
@@ -277,7 +274,7 @@ Base game `respond_to_rule[competitor=neighbouring_items,rule_asks=identify]`. *
 
 Base game `respond_to_rule[cue=location_cue,rule_asks=detect] + hedtsk_fixate(throughout)`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say whether a target is there. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played).
 
-- <a href="hedtsk_posner_spatial_cueing.html#variation-posner-spatial-cueing-task-original-form">Posner Spatial Cueing Task, original form</a>
+- <a href="hedtsk_posner_spatial_cueing.html#variation-peripheral-spatial-cueing">Peripheral Spatial Cueing</a>
 - <a href="hedtsk_posner_spatial_cueing.html#variation-double-cue-paradigm">Double-Cue Paradigm</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-alerting-cue">alerting cue</a> (base: location cue)
 - <a href="hedtsk_posner_spatial_cueing.html#variation-feature-based-cueing">Feature-Based Cueing</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a> (base: location cue)
 - <a href="hedtsk_posner_spatial_cueing.html#variation-object-based-cueing">Object-Based Cueing</a>
@@ -307,7 +304,7 @@ Base game `respond_to_rule + respond_to_rule(in_quick_succession)`. Every rule t
 
 Base game `respond_to_rule[rule_asks=detect]`. *What does the rule ask about each stimulus?* Say whether a target is there.
 
-- <a href="hedtsk_psychomotor_vigilance.html#variation-psychomotor-vigilance-task-original-form">Psychomotor Vigilance Task, original form</a>
+- <a href="hedtsk_psychomotor_vigilance.html#variation-visual-pvt">Visual PVT</a>
 - <a href="hedtsk_psychomotor_vigilance.html#variation-palm-pvt-mobile-pvt">Palm PVT / Mobile PVT</a>
 - <a href="hedtsk_psychomotor_vigilance.html#variation-auditory-pvt">Auditory PVT</a>
 
@@ -323,11 +320,11 @@ Base game `respond_to_rule[competitor=noise_or_mask] + hedtsk_fixate(throughout)
 
 Base game `respond_to_rule[competitor=neighbouring_items,rule_asks=identify,stream=rapid_stream,target_stimulus_rate=rare]`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *What does the rule ask about each stimulus?* Say which one the stimulus is, by name. *How do the stimuli arrive?* Items follow one another rapidly, at one place or several, faster than one response per item. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
 
-- <a href="hedtsk_rapid_serial_visual_presentation.html#variation-rapid-serial-visual-presentation-task-original-form">Rapid Serial Visual Presentation Task, original form</a>
+- <a href="hedtsk_rapid_serial_visual_presentation.html#variation-dual-target-rsvp">Dual-Target RSVP</a>
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-emotion-induced-blindness">Emotion-Induced Blindness</a>
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-rapid-scene-categorization">Rapid Scene Categorization</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a> (base: identify)
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-rsvp-image-triage-bci">RSVP Image Triage (BCI)</a> - another game: response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a> (base: always respond); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a> (base: identify)
-- <a href="hedtsk_rapid_serial_visual_presentation.html#variation-whole-report-rsvp">Whole-Report RSVP</a>
+- <a href="hedtsk_rapid_serial_visual_presentation.html#variation-whole-report-rsvp">Whole-Report RSVP</a> - another game: target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-rsvp-with-task-switch">RSVP with Task Switch</a> - another game: rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a> (base: fixed)
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-detection-vs-identification">Detection vs. Identification</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a> (base: identify)
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-cross-modal-attentional-blink">Cross-Modal Attentional Blink</a>
@@ -416,6 +413,8 @@ Base game `respond_to_rule[response_demand=withhold_on_some]`. Same base game as
 - <a href="hedtsk_sustained_attention_to_response.html#variation-perceptual-sart">Perceptual SART</a>
 - <a href="hedtsk_sustained_attention_to_response.html#variation-sustained-attention-with-response-switching">Sustained Attention with Response Switching</a> - another game: rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a> (base: fixed)
 - <a href="hedtsk_sustained_attention_to_response.html#variation-child-adapted-sart">Child-Adapted SART</a>
+- <a href="hedtsk_sustained_attention_to_response.html#variation-gradual-onset-cpt-gradcpt">Gradual-Onset CPT (gradCPT)</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials)
+- <a href="hedtsk_sustained_attention_to_response.html#variation-conners-cpt-3">Conners&#x27; CPT-3</a>
 
 ### [Task Switching](hedtsk_task_switching.md)
 
@@ -442,7 +441,7 @@ Base game `respond_to_rule[reference=held_in_mind,rule_asks=localize,stream=cont
 
 Base game `respond_to_rule[competitor=noise_or_mask] + hedtsk_fixate(throughout)`. Same base game as [Random Dot Kinematogram Task](hedtsk_random_dot_kinematogram.md). *What competes with the correct response?* Noise or a mask degrades the target.
 
-- <a href="hedtsk_useful_field_of_view.html#variation-useful-field-of-view-task-original-form">Useful Field of View Task, original form</a>
+- <a href="hedtsk_useful_field_of_view.html#variation-subtest-1-processing-speed">Subtest 1: Processing Speed</a>
 - <a href="hedtsk_useful_field_of_view.html#variation-subtest-2-divided-attention">Subtest 2: Divided Attention</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without [Fixate Task](hedtsk_fixate.md) (throughout)
 - <a href="hedtsk_useful_field_of_view.html#variation-subtest-3-selective-attention">Subtest 3: Selective Attention</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a> (base: noise or mask); combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without [Fixate Task](hedtsk_fixate.md) (throughout)
 
@@ -472,7 +471,7 @@ Base game `respond_to_rule[competitor=noise_or_mask,rule_asks=detect]`. Same bas
 
 Base game `respond_to_rule[competitor=neighbouring_items,rule_asks=detect]`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *What does the rule ask about each stimulus?* Say whether a target is there.
 
-- <a href="hedtsk_visual_search.html#variation-visual-search-task-original-form">Visual Search Task, original form</a>
+- <a href="hedtsk_visual_search.html#variation-feature-and-conjunction-search">Feature and Conjunction Search</a>
 - <a href="hedtsk_visual_search.html#variation-absent-trials-and-target-present-absent-ratio">Absent Trials and Target-Present/Absent Ratio</a>
 - <a href="hedtsk_visual_search.html#variation-multiple-target-search-foraging">Multiple-Target Search (Foraging)</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a> (base: detect); combined with <a href="vocabulary.html#game-choose-for-payoff">choose for payoff</a> (throughout)
 - <a href="hedtsk_visual_search.html#variation-real-world-naturalistic-search">Real-World/Naturalistic Search</a>
@@ -623,7 +622,7 @@ Base game `study_then_test[study_job=incidental_judgment]`. *What does the playe
 
 Base game `study_then_test[retention_interval=seconds,test_form=forced_choice] + hedtsk_fixate(throughout)`. *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played).
 
-- <a href="hedtsk_multiple_object_tracking.html#variation-multiple-object-tracking-task-original-form">Multiple Object Tracking Task, original form</a>
+- <a href="hedtsk_multiple_object_tracking.html#variation-classic-mot">Classic MOT</a>
 - <a href="hedtsk_multiple_object_tracking.html#variation-identity-mot-mit">Identity-MOT (MIT)</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a> (base: items); test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a> (base: forced choice)
 - <a href="hedtsk_multiple_object_tracking.html#variation-3d-mot-neurotracker">3D MOT (NeuroTracker)</a>
 - <a href="hedtsk_multiple_object_tracking.html#variation-probe-based-mot">Probe-Based MOT</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a> (base: forced choice)
@@ -1046,7 +1045,7 @@ Base game `experience_passively[report_after=none] + respond_to_rule(throughout)
 
 Base game `experience_passively[instruction=none,report_after=none] + experience_passively(throughout)`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it. *Is anything asked afterwards?* Nothing is asked afterwards.
 
-- <a href="hedtsk_mismatch_negativity.html#variation-mismatch-negativity-task-original-form">Mismatch Negativity Task, original form</a>
+- <a href="hedtsk_mismatch_negativity.html#variation-tone-mmn">Tone MMN</a>
 - <a href="hedtsk_mismatch_negativity.html#variation-location-spatial-mmn">Location/Spatial MMN</a>
 - <a href="hedtsk_mismatch_negativity.html#variation-complex-pattern-mmn">Complex Pattern MMN</a>
 - <a href="hedtsk_mismatch_negativity.html#variation-multi-feature-mmn-optimum">Multi-Feature MMN (Optimum)</a>

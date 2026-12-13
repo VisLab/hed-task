@@ -5,14 +5,15 @@
 
 **Also known as:** Visual Probe Task, Attentional Probe
 
-The Dot-Probe Task measures attentional bias toward or away from emotionally salient stimuli. On each trial, a pair of stimuli (e.g., one threatening face and one neutral face) appears briefly (typically 500 ms), followed by a probe (dot or arrow) at the location of one stimulus. Participants respond to the probe (detect or classify it). Attentional bias is inferred from faster responses to probes replacing the emotional stimulus (vigilance toward threat) versus slower responses (avoidance). The task is a cornerstone of research on anxiety-related attentional biases and has been central to Attentional Bias Modification (ABM) treatments.
+Two items, one of them emotionally salient (such as a threatening face) and the other neutral, appear side by side briefly. They disappear and a probe appears where one of them was; the participant responds to the probe. Faster responses when the probe replaces the salient item show attention drawn to it, and slower responses show attention turned away from it.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Two stimuli (e.g., a threatening face and a neutral face) appear briefly on screen. One is replaced by a probe (dot or letter) that participants locate or classify.
+- Does: Two items, one emotionally salient and one neutral, appear briefly at different places on the screen. A probe appears at the place of one of them and the participant responds to it.
+- Compares: Probes that replace the salient item against probes that replace the neutral item.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
@@ -22,13 +23,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
-- Material: Pairs of stimuli, typically a threatening and a neutral face (threat, positive or neutral), followed by a dot or arrow probe at the location of one of them.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -56,6 +51,14 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -64,22 +67,26 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-detection-vs-classification-probe"></span>Detection vs. Classification Probe
-  - The probe job is either a single press when the probe appears (detect) or a report of which of two probe forms appeared (classify), replacing the standard localization.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+  - After a pair of faces, one emotional and one neutral, a probe appears at the place of one of them. The participant does not say where it was: they either press one key as soon as the probe appears, or say which of two probe forms it was.
+  - - Compares: Probes replacing the emotional face against probes replacing the neutral face, when the response is detecting or classifying the probe.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-* - <span id="variation-dot-probe-task-original-form"></span>Dot-Probe Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
+* - <span id="variation-face-dot-probe"></span>Face Dot-Probe
+  - A threatening (or other emotional) face and a neutral face appear side by side for about half a second. A dot then appears where one of the faces was and the participant presses the key for the side on which it appeared.
+  - - Compares: Probes replacing the emotional face against probes replacing the neutral face.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 * - <span id="variation-pictorial-dot-probe"></span>Pictorial Dot-Probe
-  - Emotional and neutral photographs of scenes or objects form the pair instead of faces or words.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
+  - An emotional and a neutral photograph of a scene or an object appear together briefly. A probe then appears where one of the photographs was and the participant presses the key for its side.
+  - - Compares: Probes replacing the emotional photograph against probes replacing the neutral photograph.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
 * - <span id="variation-word-dot-probe"></span>Word Dot-Probe
-  - A threat word and a neutral word form the pair instead of faces.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
+  - A threat word and a neutral word appear together briefly. A probe then appears where one of the words was and the participant presses the key for the side on which it appeared.
+  - - Compares: Probes replacing the threat word against probes replacing the neutral word.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
 ```
 

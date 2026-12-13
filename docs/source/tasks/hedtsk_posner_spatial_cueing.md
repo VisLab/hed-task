@@ -5,14 +5,15 @@
 
 **Also known as:** Posner Task, Spatial Cueing Task
 
-The Posner Spatial Cueing Task measures covert orienting of visual attention. Participants fixate on a central point with two peripheral locations marked. A cue stimulus appears (exogenous: at the target location; or endogenous: a central arrow) followed by a target stimulus at one of the peripheral locations. Cues can be valid (same location as target) or invalid (opposite location). The cueing effect (faster RT to validly cued targets vs. invalidly cued) reflects the cost and benefit of attentional orienting. The task dissociates different components of attention: engaging, disengaging, and shifting.
+A cue comes before a target. It may say where the target will appear, what it will look like, or only that it is about to come, and the participant responds to the target. When the cue is right on most trials, responses are faster after a correct cue than after a misleading one, which shows how attention is moved to a place, a feature or an object before the eyes move.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A cue (peripheral flash or central arrow) indicates a likely target location. The target then appears at the cued or uncued location and participants detect or discriminate it.
+- Does: A cue comes before a target and gives information about where the target will appear, what it will look like, or that it is about to come. The target then appears and the participant detects or discriminates it.
+- Compares: Targets that a cue predicted correctly against targets that a cue predicted wrongly or not at all.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Cue: Depends on the variation
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
@@ -22,11 +23,8 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
 - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
-- Material: A central fixation point with two marked peripheral locations, a cue (a peripheral flash or a central arrow), and a target at the cued or the other location.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -60,6 +58,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -68,46 +71,52 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-cross-modal-cueing"></span>Cross-Modal Cueing
-  - The cue is a sound from one side or a touch on one hand while the target stays visual; only the cue's modality and device change.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
+  - A sound from one side or a touch on one hand cues that side. A visual target then appears on the cued side or on the other side, and the participant presses a key as soon as it appears.
+  - - Compares: Visual targets on the side of the sound or touch against targets on the other side.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Somatosensory perception](../processes/face_and_object_perception.md#hed-somatosensory-perception)
 * - <span id="variation-detection-vs-discrimination-targets"></span>Detection vs. Discrimination Targets
-  - The target job is either a single press for any target, as in the base form, or a report of which of two target forms appeared.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
+  - A cue flashes at one place and the target then appears there or at another place. The participant either presses for any target, or reports which of two target forms appeared.
+  - - Compares: Targets at the cued place against targets at another place, when the response is detecting or discriminating the target.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-double-cue-paradigm"></span>Double-Cue Paradigm
-  - Both boxes flash at once, so the cue warns that a target is coming without saying where; the cue becomes an alerting cue.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-alerting-cue">alerting cue</a>
+  - Both boxes flash at once before the target, so the cue warns that a target is coming without saying where. The participant presses a key as soon as the target appears in one of the boxes.
+  - - Compares: Targets after a warning that gives no location against targets after no warning.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-alerting-cue">alerting cue</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-feature-based-cueing"></span>Feature-Based Cueing
-  - The cue indicates a feature of the target (color, orientation) rather than its location.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a>
+  - Before the target, a cue tells the participant which color or orientation the target will have, instead of where it will be. The participant presses a key as soon as the target appears.
+  - - Compares: Targets whose feature the cue named against targets with another feature.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Also engages: [Feature-based attention](../processes/selective_and_sustained_attention.md#hed-feature-based-attention)
 * - <span id="variation-object-based-cueing"></span>Object-Based Cueing
-  - Two elongated objects replace the boxes and the cue sits at one end of one object, so the comparison is within versus between objects; the cue and response are unchanged.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
+  - Two elongated bars are shown, and a cue flashes at one end of one bar. The target then appears at the cued end, at the other end of the same bar, or at an end of the other bar at the same distance from the cue. The participant presses a key as soon as it appears.
+  - - Compares: Targets in the cued object but at an uncued place against targets in the other object at the same distance from the cue.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Also engages: [Object-based attention](../processes/selective_and_sustained_attention.md#hed-object-based-attention)
-* - <span id="variation-posner-spatial-cueing-task-original-form"></span>Posner Spatial Cueing Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
+* - <span id="variation-peripheral-spatial-cueing"></span>Peripheral Spatial Cueing
+  - Two boxes stand left and right of a fixation point. One box flashes as a cue, and then a target appears in the flashed box (valid cue) or in the other box (invalid cue). The participant presses a key as soon as the target appears.
+  - - Compares: Targets in the cued box against targets in the other box.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
