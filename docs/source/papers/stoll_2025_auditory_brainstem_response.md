@@ -60,7 +60,7 @@ Two audiobooks, one read by a man and one by a woman, play at once, mixed into b
 
 ### Relation to the catalog
 
-**New task.** No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_sentence_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening).
+**New task.** No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_language_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening).
 
 ### Game model
 
@@ -154,7 +154,7 @@ The same two audiobooks play at once, now one in each ear. Before each 64-s tria
 
 ### Relation to the catalog
 
-**New task.** No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_sentence_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening). Here the two talkers come to separate ears.
+**New task.** No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_language_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening). Here the two talkers come to separate ears.
 
 ### Game model
 

@@ -18,7 +18,7 @@ This category contains 2 processes.
 
 Memory expressed without conscious recollection, measurable by priming, skill learning, and conditioning.
 
-**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md)
+**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md), [Priming Task](../tasks/hedtsk_priming.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md)
 
 **Fundamental references**
 

@@ -41,7 +41,7 @@ The participant sits in a booth and listens through earphones to a recording of 
 
 ### Relation to the catalog
 
-**New task.** Nearest is hedtsk_sentence_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test requires sentences with a temporary syntactic ambiguity read word by word, and its facets are visual, keys_or_buttons and self-paced trials. Here a continuous natural story is heard with no manipulated sentences. None of the other experience_passively tasks in the catalog (affective picture viewing, emotion regulation, face processing, mismatch negativity, Pavlovian fear conditioning, causal learning, body ownership illusion) is naturalistic listening or viewing, and no catalog task mentions naturalistic, audiobook, story or movie material. Proposed new task: naturalistic story listening.
+**New task.** Nearest is hedtsk_language_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test requires sentences with a temporary syntactic ambiguity read word by word, and its facets are visual, keys_or_buttons and self-paced trials. Here a continuous natural story is heard with no manipulated sentences. None of the other experience_passively tasks in the catalog (affective picture viewing, emotion regulation, face processing, mismatch negativity, Pavlovian fear conditioning, causal learning, body ownership illusion) is naturalistic listening or viewing, and no catalog task mentions naturalistic, audiobook, story or movie material. Proposed new task: naturalistic story listening.
 
 ### Game model
 

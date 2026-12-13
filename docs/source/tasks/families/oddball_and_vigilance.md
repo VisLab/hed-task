@@ -11,7 +11,7 @@ Cue-probe pairs in which one probe is the target only after one cue; errors on t
 
 ## [Continuous Performance](../hedtsk_continuous_performance.md)
 
-A long stream of items in which a rare target is to be responded to; omission and commission errors show sustained attention and response control. Engages <span class="pop" tabindex="0">5 processes<span class="pop-card"><span><a href="../../processes/selective_and_sustained_attention.html#hed-sustained-attention">Sustained attention</a></span><span><a href="../../processes/selective_and_sustained_attention.html#hed-alerting">Alerting</a></span><span><a href="../../processes/inhibitory_control_and_conflict_monitoring.html#hed-response-inhibition">Response inhibition</a></span><span><a href="../../processes/selective_and_sustained_attention.html#hed-selective-attention">Selective attention</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-mind-wandering">Spontaneous thought</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>CPT</span><span>CPT-II</span><span>Continuous Performance</span></span></span>, <span class="pop" tabindex="0">6 variants<span class="pop-card"><span><a href="../hedtsk_continuous_performance.html#variation-letter-cpt">Letter CPT</a></span><span><a href="../hedtsk_continuous_performance.html#variation-identical-pairs-cpt-ip-cpt">Identical Pairs CPT (IP-CPT)</a></span><span><a href="../hedtsk_continuous_performance.html#variation-auditory-cpt">Auditory CPT</a></span><span><a href="../hedtsk_continuous_performance.html#variation-tova-test-of-variables-of-attention">TOVA (Test of Variables of Attention)</a></span><span><a href="../hedtsk_continuous_performance.html#variation-cpt-with-emotional-distractors">CPT with Emotional Distractors</a></span><span><a href="../hedtsk_continuous_performance.html#variation-mackworth-clock">Mackworth Clock</a></span></span></span>.
+A long stream of items in which a rare target is to be responded to; omission and commission errors show sustained attention and response control. Engages <span class="pop" tabindex="0">5 processes<span class="pop-card"><span><a href="../../processes/selective_and_sustained_attention.html#hed-sustained-attention">Sustained attention</a></span><span><a href="../../processes/selective_and_sustained_attention.html#hed-alerting">Alerting</a></span><span><a href="../../processes/inhibitory_control_and_conflict_monitoring.html#hed-response-inhibition">Response inhibition</a></span><span><a href="../../processes/selective_and_sustained_attention.html#hed-selective-attention">Selective attention</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-mind-wandering">Spontaneous thought</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>CPT</span><span>CPT-II</span><span>Continuous Performance</span></span></span>, <span class="pop" tabindex="0">5 variants<span class="pop-card"><span><a href="../hedtsk_continuous_performance.html#variation-letter-cpt">Letter CPT</a></span><span><a href="../hedtsk_continuous_performance.html#variation-auditory-cpt">Auditory CPT</a></span><span><a href="../hedtsk_continuous_performance.html#variation-tova-test-of-variables-of-attention">TOVA (Test of Variables of Attention)</a></span><span><a href="../hedtsk_continuous_performance.html#variation-cpt-with-emotional-distractors">CPT with Emotional Distractors</a></span><span><a href="../hedtsk_continuous_performance.html#variation-mackworth-clock">Mackworth Clock</a></span></span></span>.
 
 ## [Mismatch Negativity](../hedtsk_mismatch_negativity.md)
 
@@ -35,7 +35,7 @@ These tasks are filed under another family and cross-listed here; the note says 
 
 | Task | Filed under | Note |
 |---|---|---|
-| [Sustained Attention to Response](../hedtsk_sustained_attention_to_response.md) | [Response inhibition and stopping tasks](response_inhibition.md) | Go/no-go structure with rare withhold targets; also a vigilance measure |
+| [Go/No-Go](../hedtsk_go_no_go.md) | [Response inhibition and stopping tasks](response_inhibition.md) | From the Sustained Attention to Response Task, merged into this task on 2026-12-13 |
 
 ## Marked for review
 
@@ -47,7 +47,7 @@ the alternative or the doubt. Comments go to the
 
 | Task | Membership | Note |
 |---|---|---|
-| [Sustained Attention to Response](../hedtsk_sustained_attention_to_response.md) | cross-listed | Go/no-go structure with rare withhold targets; also a vigilance measure |
+| [Go/No-Go](../hedtsk_go_no_go.md) | cross-listed | From the Sustained Attention to Response Task, merged into this task on 2026-12-13 |
 
 ```{toctree}
 :hidden:

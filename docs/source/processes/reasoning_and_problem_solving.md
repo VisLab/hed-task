@@ -31,7 +31,7 @@ Mapping of relational structure from a source domain to a target domain.
 
 Assignment of instances to categories according to their features.
 
-**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Probabilistic Classification Learning Task](../tasks/hedtsk_probabilistic_classification_learning.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
+**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Priming Task](../tasks/hedtsk_priming.md), [Probabilistic Classification Learning Task](../tasks/hedtsk_probabilistic_classification_learning.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
 
 **Fundamental references**
 
@@ -147,7 +147,7 @@ Manipulation of numerical and algebraic quantities and relations.
 
 Iterative problem-solving strategy in which the distance between the current state and the goal state is reduced by selecting operators that diminish the largest remaining difference.
 
-**Tasks that engage this process:** [Tower of Hanoi Task](../tasks/hedtsk_tower_of_hanoi.md), [Tower of London Task](../tasks/hedtsk_tower_of_london.md)
+**Tasks that engage this process:** [Tower Task](../tasks/hedtsk_tower.md)
 
 **Fundamental references**
 
@@ -165,7 +165,7 @@ Iterative problem-solving strategy in which the distance between the current sta
 
 Mental formulation of a sequence of actions toward a goal before execution.
 
-**Tasks that engage this process:** [Tower of Hanoi Task](../tasks/hedtsk_tower_of_hanoi.md), [Tower of London Task](../tasks/hedtsk_tower_of_london.md)
+**Tasks that engage this process:** [Tower Task](../tasks/hedtsk_tower.md)
 
 **Fundamental references**
 
@@ -178,7 +178,7 @@ Mental formulation of a sequence of actions toward a goal before execution.
 
 Decomposition of a goal into an ordered sequence of subgoals whose satisfaction advances the overall task; dissociable from means-ends search and often studied through hierarchical task analysis.
 
-**Tasks that engage this process:** [Tower of Hanoi Task](../tasks/hedtsk_tower_of_hanoi.md), [Tower of London Task](../tasks/hedtsk_tower_of_london.md)
+**Tasks that engage this process:** [Tower Task](../tasks/hedtsk_tower.md)
 
 **Fundamental references**
 

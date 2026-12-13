@@ -1,6 +1,6 @@
 | Match type | Tasks | Share |
 |---|---|---|
-| exact | 25 | 22% |
-| close | 22 | 20% |
-| related | 26 | 23% |
-| none | 39 | 35% |
+| exact | 24 | 23% |
+| close | 21 | 20% |
+| related | 25 | 24% |
+| none | 35 | 33% |

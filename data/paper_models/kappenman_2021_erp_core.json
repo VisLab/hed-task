@@ -4766,7 +4766,7 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_semantic_priming",
+        "hedtsk_id": "hedtsk_priming",
         "hedvar_id": "",
         "note": "Prime-target pairs related or unrelated, as in the catalog task, but the participant judges the relation itself (explicit relatedness judgment) instead of making a lexical decision or naming the target; there are no nonwords. Because relatedness is the task-relevant answer, the prime is the reference held in mind rather than a competitor. This could equally be argued a separate task (word pair relatedness judgment)."
       },

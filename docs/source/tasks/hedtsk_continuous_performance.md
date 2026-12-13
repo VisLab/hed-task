@@ -16,9 +16,8 @@ What every variation of the task has. The terms of the game are defined in the
 - Compares: Responses to the rare target items against responses withheld for the frequent non-target items.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Competitor: Depends on the variation
-- Reference: Depends on the variation
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-- Rule asks: Depends on the variation
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
 - Stream: Depends on the variation
@@ -60,6 +59,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
 - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
@@ -72,7 +72,6 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-auditory-cpt"></span>Auditory CPT
   - Spoken letters or tones are played through headphones one at a time. The participant presses a key for the rare target and does nothing for the other sounds.
   - - Compares: The rare target sound against the frequent other sounds.
-    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
@@ -83,7 +82,6 @@ Every variation listed here also has, beyond the base form:
   - The participant detects a rare target letter in a stream of letters. Emotional pictures or faces appear in the background or between the letters and are to be ignored.
   - - Compares: Detection of the rare target while ignoring emotional distractors against while ignoring neutral ones.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-distractor">distractor</a>
-    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
@@ -92,27 +90,14 @@ Every variation listed here also has, beyond the base form:
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
-* - <span id="variation-identical-pairs-cpt-ip-cpt"></span>Identical Pairs CPT (IP-CPT)
-  - Digits or shapes appear one at a time. The participant presses a key whenever an item is identical to the one just before it, so each item is compared with the previous one.
-  - - Compares: Items identical to the one before against items that differ from it.
-    - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
-    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
-    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
 * - <span id="variation-letter-cpt"></span>Letter CPT
   - Letters appear one at a time at a steady pace for many minutes. The participant presses a key each time the target letter, usually X, appears and does nothing for the other letters.
   - - Compares: The rare target letter against the frequent other letters.
-    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-mackworth-clock"></span>Mackworth Clock
   - A clock hand advances in regular steps and sometimes takes a double step. The participant presses a key only for the double step.
   - - Compares: The rare double step, to which the participant responds, against the frequent single steps.
-    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
@@ -123,7 +108,6 @@ Every variation listed here also has, beyond the base form:
     Cognitive Atlas: [test of variables of attention](https://www.cognitiveatlas.org/task/id/trm_4da86cdbd9eeb)
   - A square appears briefly at the top or the bottom of a frame. The participant presses a key for a square at one position and holds back for a square at the other. The target is rare in one half of the test and frequent in the other half. This is a commercial test.
   - - Compares: The target position against the other position, when targets are rare and when they are frequent.
-    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>

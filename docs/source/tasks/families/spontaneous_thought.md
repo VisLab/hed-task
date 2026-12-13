@@ -19,7 +19,7 @@ These tasks are filed under another family and cross-listed here; the note says 
 
 | Task | Filed under | Note |
 |---|---|---|
-| [Sustained Attention to Response](../hedtsk_sustained_attention_to_response.md) | [Response inhibition and stopping tasks](response_inhibition.md) | Thought probes inserted in the stream sample mind wandering |
+| [Go/No-Go](../hedtsk_go_no_go.md) | [Response inhibition and stopping tasks](response_inhibition.md) | From the Sustained Attention to Response Task, merged into this task on 2026-12-13 |
 
 ## Marked for review
 
@@ -32,6 +32,7 @@ the alternative or the doubt. Comments go to the
 | Task | Membership | Note |
 |---|---|---|
 | [Meditation](../hedtsk_meditation.md) | filed here | A held mental state with nothing presented, usually compared with rest or mind wandering |
+| [Go/No-Go](../hedtsk_go_no_go.md) | cross-listed | From the Sustained Attention to Response Task, merged into this task on 2026-12-13 |
 
 ```{toctree}
 :hidden:

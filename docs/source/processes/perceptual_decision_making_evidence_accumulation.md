@@ -16,7 +16,7 @@ This category contains 1 processes.
 
 Integration of noisy sensory evidence toward a decision criterion, modeled by sequential-sampling frameworks (drift-diffusion, race models) and indexed by accuracy and response-time distributions.
 
-**Tasks that engage this process:** [Auditory Masking Task](../tasks/hedtsk_auditory_masking.md), [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
+**Tasks that engage this process:** [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md), [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
 
 **Fundamental references**
 

@@ -55,7 +55,7 @@ The participant sits in a soundproof booth with insert earphones, eyes open, and
 
 ### Relation to the catalog
 
-**New task.** No catalog task is listening to continuous natural speech for minutes with no judgment during it. The nearest, hedtsk_sentence_comprehension, is also experience_passively with a comprehension question afterwards, but its inclusion test needs sentences with a temporary syntactic ambiguity presented word by word. The same gap is recorded for the story listening of brennan_2019_alice_listening; both would be one new task, naturalistic speech listening.
+**New task.** No catalog task is listening to continuous natural speech for minutes with no judgment during it. The nearest, hedtsk_language_comprehension, is also experience_passively with a comprehension question afterwards, but its inclusion test needs sentences with a temporary syntactic ambiguity presented word by word. The same gap is recorded for the story listening of brennan_2019_alice_listening; both would be one new task, naturalistic speech listening.
 
 ### Game model
 
@@ -220,7 +220,7 @@ The participant hears short Dutch sentences of five words (name, verb, number, c
 
 ### Relation to the catalog
 
-**Variant "Speech-in-noise" of [Auditory Masking Task](../tasks/hedtsk_auditory_masking.md).** Sentences in noise, identified word by word, with an adaptive threshold: the speech-in-noise variant of the masking task. The checker's three differences are small: the variant lists words as well as text (here the words come in fixed five-word sentences, coded as text); the response device is not stated in the paper, so only the earphones are listed; and the next sentence is taken to wait for the answer (self-paced) where the variant has fixed-time trials.
+**Variant "Speech-in-noise" of [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md).** Sentences in noise, identified word by word, with an adaptive threshold: the speech-in-noise variant of the masking task. The checker's three differences are small: the variant lists words as well as text (here the words come in fixed five-word sentences, coded as text); the response device is not stated in the paper, so only the earphones are listed; and the next sentence is taken to wait for the answer (self-paced) where the variant has fixed-time trials.
 
 The model differs from that variant on 3 answers; they are marked in the table below.
 
@@ -287,8 +287,8 @@ The source says who links the process to the task: the **authors** of the paper,
 | Process | Source | Evidence |
 |---|---|---|
 | [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception) | catalog | 2.2.1 Behavioral: "speech reception threshold (SRT, the signal-to-noise ratio (SNR) at which 50% speech"<br>Linked to the speech-in-noise variant. |
-| [Masking](../processes/awareness_agency_and_metacognition.md#hed-masking) | catalog | Linked to hedtsk_auditory_masking. |
-| [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception) | catalog | Linked to hedtsk_auditory_masking. |
+| [Masking](../processes/awareness_agency_and_metacognition.md#hed-masking) | catalog | Linked to hedtsk_sensory_masking. |
+| [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception) | catalog | Linked to hedtsk_sensory_masking. |
 
 ### Participants and recording
 
@@ -307,7 +307,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Listening to stories and podcasts with a question after each (dataset label listeningActive): 1 answers are still `assumed`
 - Resting state at the start and end of the EEG part (dataset label restingState): 0 differences from the base form of hedtsk_rest
 - Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files): 3 answers are still `assumed`
-- Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files): 3 differences from hedvar_auditory_masking__speech_in_noise
+- Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files): 3 differences from hedvar_sensory_masking__speech_in_noise
 - Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files):   facet stimulus_type: ['noise', 'text'], catalog ['noise', 'text', 'words']
 - Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files):   facet task_io_device: ['headphones'], catalog ['computer_screen', 'headphones', 'keys_or_buttons', 'microphone']
 - Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files):   facet trial_structure: ['adaptive_trials', 'self_paced_trials'], catalog ['adaptive_trials', 'fixed_time_trials']

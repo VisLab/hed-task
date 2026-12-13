@@ -718,7 +718,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Natural reading of whole sentences with eye tracking and occasional control questions. The nearest catalog record is hedvar_sentence_comprehension__eye_tracking_reading, but hedtsk_sentence_comprehension requires sentences with a temporary syntactic ambiguity, and none is manipulated here; hedtsk_self_paced_reading reveals one word or phrase per key press."
+        "note": "Natural reading of whole sentences with eye tracking and occasional control questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but hedtsk_language_comprehension requires sentences with a temporary syntactic ambiguity, and none is manipulated here; hedtsk_language_comprehension reveals one word or phrase per key press."
       },
       "processes": [
         {
@@ -1288,7 +1288,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Same form as Task 1 with neutral factual sentences and multiple-choice comprehension questions. The nearest catalog record is hedvar_sentence_comprehension__eye_tracking_reading, but no syntactic ambiguity is manipulated."
+        "note": "Same form as Task 1 with neutral factual sentences and multiple-choice comprehension questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but no syntactic ambiguity is manipulated."
       },
       "processes": [
         {
@@ -2009,7 +2009,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Reading natural sentences to detect a given semantic relation, with a yes or no answer for every sentence. No catalog task matches its procedure; the reading side is closest to hedvar_sentence_comprehension__eye_tracking_reading."
+        "note": "Reading natural sentences to detect a given semantic relation, with a yes or no answer for every sentence. No catalog task matches its procedure; the reading side is closest to hedvar_language_comprehension__eye_tracking_reading."
       },
       "processes": [
         {

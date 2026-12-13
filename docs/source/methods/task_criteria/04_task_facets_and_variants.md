@@ -123,9 +123,9 @@ does not tell its history.
 Four forms were promoted on 2026-11-17: the
 [AX Continuous Performance Task](../../tasks/hedtsk_ax_continuous_performance.md) from
 the Continuous Performance Task, the
-[Dual N-Back Task](../../tasks/hedtsk_dual_n_back.md) from the N-Back Task, the
+Dual N-Back Task from the N-Back Task, the
 [Picture-Word Interference Task](../../tasks/hedtsk_picture_word_interference.md) from
-the Picture Naming Task, and the [Tower of Hanoi Task](../../tasks/hedtsk_tower_of_hanoi.md)
+the Picture Naming Task, and the Tower of Hanoi Task
 from the Tower of London Task. Hybrid Search and the First-Person Shooter Task were
 considered and stayed on their parents as variants.
 

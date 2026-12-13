@@ -664,7 +664,7 @@ Mathewson, K. E., Gratton, G., Fabiani, M., Beck, D. M., & Ro, T. (2009). To see
 **Metacontrast masking target detection**
 
 - Game type: Respond under a rule
-- Catalog: base form of [Visual Masking Task](../tasks/hedtsk_visual_masking.md)
+- Catalog: base form of [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md)
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: detect; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: shapes; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials
@@ -686,7 +686,7 @@ Del Cul, A., Baillet, S., & Dehaene, S. (2007). Brain dynamics underlying the no
 **Masked digit: comparison with 5, then subjective visibility rating**
 
 - Game type: Respond under a rule
-- Catalog: new variant of [Visual Masking Task](../tasks/hedtsk_visual_masking.md)
+- Catalog: new variant of [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md)
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: numbers, letters; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials

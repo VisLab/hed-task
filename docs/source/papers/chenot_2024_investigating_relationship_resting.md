@@ -47,7 +47,7 @@ Chenot, Q., Hamery, C., Truninger, M., Langer, N., De boissezon, X., &amp; Scann
 | 6 | Stroop with keyboard responses | not modeled here; catalog task [Stroop Task](../tasks/hedtsk_stroop.md) | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |
 | 7 | keep track (update the last word of each of several categories) | not modeled here | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |
 | 8 | 5-min break | not modeled here | - |
-| 9 | dual 2-back (square positions and spoken letters) | not modeled here; catalog task [Dual N-Back Task](../tasks/hedtsk_dual_n_back.md) | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |
+| 9 | dual 2-back (square positions and spoken letters) | not modeled here; catalog task [N-Back Task](../tasks/hedtsk_n_back.md) | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |
 | 10 | category switch (living or size judgment by cue) | not modeled here; catalog task [Task Switching Task](../tasks/hedtsk_task_switching.md) | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |
 | 11 | stop signal (arrow keys, auditory stop signal) | not modeled here; catalog task [Stop-Signal Task](../tasks/hedtsk_stop_signal.md) | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |
 

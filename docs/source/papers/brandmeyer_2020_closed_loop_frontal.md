@@ -273,9 +273,9 @@ Digits from 0 to 9 appear one at a time, every 2 s. The participant presses the 
 
 ### Relation to the catalog
 
-**Base form of [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md).** The standard SART with 3 as the no-go digit. Digits run from 0 to 9 rather than 1 to 9, and the pace is slower (2 s between digits) than the usual 1150 ms; both are settings, not a different form.
+**Variant "Digit SART" of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md).** The Digit SART form of the Go/No-Go Task (the standard SART with 3 as the no-go digit. Digits run from 0 to 9 rather than 1 to 9, and the pace is slower (2 s between digits) than the usual 1150 ms; both are settings, not a different form).
 
-The model does not differ from the base form on any answer.
+The model does not differ from that variant on any answer.
 
 ### Game model
 
@@ -465,7 +465,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - N-back task, 1- to 3-back (dataset label NB): 1 differences from the base form of hedtsk_n_back
 - N-back task, 1- to 3-back (dataset label NB):   facet trial_structure: ['blocked_trials', 'deadline_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
 - Sustained Attention to Response Task, SART (dataset label SART): 2 answers are still `assumed`
-- Sustained Attention to Response Task, SART (dataset label SART): 0 differences from the base form of hedtsk_sustained_attention_to_response
+- Sustained Attention to Response Task, SART (dataset label SART): 0 differences from hedvar_go_no_go__digit_sart
 - Local-global task (dataset label LG): 2 answers are still `assumed`
 - Local-global task (dataset label LG): 1 differences from the base form of hedtsk_navon
 - Local-global task (dataset label LG):   facet trial_structure: ['blocked_trials', 'self_paced_trials'], catalog ['blocked_trials', 'fixed_time_trials']

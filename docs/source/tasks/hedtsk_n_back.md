@@ -3,9 +3,9 @@
 
 **Family:** [Short-term and working memory tasks](families/working_memory_span.md)
 
-**Also known as:** N-Back
+**Also known as:** N-Back, Dual N-Back Task, Dual N-Back
 
-A stream of items is presented one at a time, and the participant responds whenever the current item is the same as the one shown n items earlier. The value of n sets the memory load, so the participant must keep the last n items in mind and update them with every new item. Accuracy and response time fall as n rises.
+A stream of items is presented one at a time, and the participant responds whenever the current item is the same as the one shown n items earlier. The value of n sets the memory load, so the participant must keep the last n items in mind and update them with every new item. Accuracy and response time fall as n rises. In some forms two streams run at once, such as places on a grid and spoken letters, and each is matched separately.
 
 ## Base form
 
@@ -31,12 +31,15 @@ one of the variables and records at least one of the measures below.
   - Load level (N = 0, 1, 2, 3)
   - Stimulus type (letters, locations, faces)
   - Lure trials (N+/-1 matches)
+  - Load level (N)
 - Measures:
   - Hit rate
   - False alarm rate
   - D-prime
   - RT
   - Load-dependent accuracy decline
+  - Hit rate for each stream
+  - False alarm rate for each stream
 
 ## Cognitive processes
 
@@ -45,8 +48,6 @@ Every variation of the task is designed to engage:
 - [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
 - [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
 - [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
-- [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
 
 Each variation lists the further processes it engages.
 
@@ -75,6 +76,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+    - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control), [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
 * - <span id="variation-auditory-n-back"></span>Auditory N-Back
   - Tones or spoken letters are heard one at a time. The participant presses a key whenever the current one is the same as the one n steps back.
   - - Compares: Sounds that match the one n back against sounds that do not.
@@ -82,7 +84,15 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+    - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control), [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+* - <span id="variation-dual-n-back"></span>Dual N-Back
+  - On every trial a square appears at one of several places on a grid and a letter is spoken. The participant responds separately when the position is the one shown n trials back and when the letter is the one spoken n trials back.
+  - - Compares: Positions and letters that match the item n back against those that do not, at different levels of n.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control), [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection), [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
 * - <span id="variation-emotional-n-back"></span>Emotional N-Back
   - Emotional faces or words appear one at a time. The participant presses a key whenever the current one matches the one n steps back, in who it is or in the expression it shows.
   - - Compares: Emotional faces or words that match the one n back against those that do not.
@@ -92,7 +102,7 @@ Every variation listed here also has, beyond the base form:
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
+    - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control), [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection), [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
 * - <span id="variation-fractal-object-n-back"></span>Fractal/Object N-Back
 
     Cognitive Atlas: [object n-back](https://www.cognitiveatlas.org/task/id/trm_4ebd477ab5a11)
@@ -102,7 +112,16 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
+    - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control), [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection), [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
+* - <span id="variation-identical-pairs-cpt"></span>Identical Pairs CPT
+  - Digits or shapes appear one at a time. The participant presses a key whenever an item is identical to the one just before it, so each item is compared with the previous one.
+  - - Compares: Items identical to the one before against items that differ from it.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
+    - Also engages: [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention), [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
 * - <span id="variation-letter-n-back"></span>Letter N-Back
   - Letters appear one at a time. The participant presses a key whenever the letter on the screen is the same as the one shown n letters earlier, for example two back, and does not respond otherwise.
   - - Compares: Letters that match the one n back against letters that do not, at different levels of n.
@@ -110,6 +129,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control), [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
 * - <span id="variation-spatial-n-back"></span>Spatial N-Back
 
     Cognitive Atlas: [spatial n-back task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949df1)
@@ -119,7 +139,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
+    - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control), [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection), [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
 ```
 
 ## Studies compared with this task
@@ -131,6 +151,7 @@ Every variation listed here also has, beyond the base form:
 
 - Jonides, J., Schumacher, E. H., Smith, E. E., Koeppe, R. A., Awh, E., Minoshima, S., & Mintun, M. A. (1997). The role of parietal cortex in verbal working memory. *Journal of Neuroscience*, 17(13), 5282-5288. ([DOI](https://doi.org/10.1523/jneurosci.18-13-05026.1998))
 - Owen, A. M., McMillan, K. M., Laird, A. R., & Bullmore, E. (2005). N-back working memory paradigm: A meta-analysis of normative functional neuroimaging studies. *Human Brain Mapping*, 25(1), 46-59. ([DOI](https://doi.org/10.1002/hbm.20131), [PubMed](https://pubmed.ncbi.nlm.nih.gov/15846822/))
+- Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. *Proceedings of the National Academy of Sciences*, 105(19), 6829-6833. ([DOI](https://doi.org/10.1073/pnas.0801268105))
 
 ## Further references
 

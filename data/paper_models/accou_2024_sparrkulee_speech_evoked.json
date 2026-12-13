@@ -914,7 +914,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is listening to continuous natural speech for minutes with no judgment during it. The nearest, hedtsk_sentence_comprehension, is also experience_passively with a comprehension question afterwards, but its inclusion test needs sentences with a temporary syntactic ambiguity presented word by word. The same gap is recorded for the story listening of brennan_2019_alice_listening; both would be one new task, naturalistic speech listening."
+        "note": "No catalog task is listening to continuous natural speech for minutes with no judgment during it. The nearest, hedtsk_language_comprehension, is also experience_passively with a comprehension question afterwards, but its inclusion test needs sentences with a temporary syntactic ambiguity presented word by word. The same gap is recorded for the story listening of brennan_2019_alice_listening; both would be one new task, naturalistic speech listening."
       },
       "processes": [
         {
@@ -1803,8 +1803,8 @@
       ],
       "catalog_match": {
         "relation": "variant",
-        "hedtsk_id": "hedtsk_auditory_masking",
-        "hedvar_id": "hedvar_auditory_masking__speech_in_noise",
+        "hedtsk_id": "hedtsk_sensory_masking",
+        "hedvar_id": "hedvar_sensory_masking__speech_in_noise",
         "note": "Sentences in noise, identified word by word, with an adaptive threshold: the speech-in-noise variant of the masking task. The checker's three differences are small: the variant lists words as well as text (here the words come in fixed five-word sentences, coded as text); the response device is not stated in the paper, so only the earphones are listed; and the next sentence is taken to wait for the answer (self-paced) where the variant has fixed-time trials."
       },
       "processes": [
@@ -1824,13 +1824,13 @@
           "process_id": "hed_masking",
           "source": "catalog",
           "evidence": [],
-          "reasoning": "Linked to hedtsk_auditory_masking."
+          "reasoning": "Linked to hedtsk_sensory_masking."
         },
         {
           "process_id": "hed_auditory_perception",
           "source": "catalog",
           "evidence": [],
-          "reasoning": "Linked to hedtsk_auditory_masking."
+          "reasoning": "Linked to hedtsk_sensory_masking."
         }
       ],
       "participants": {

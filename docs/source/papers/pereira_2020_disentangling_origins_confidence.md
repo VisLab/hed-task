@@ -63,7 +63,7 @@ Two boxes of dots flash for 60 ms on either side of a fixation cross and the par
 
 ### Relation to the catalog
 
-**New task; compared with [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md).** No catalog task judges which of two arrays holds more dots, and none adds a confidence rating to a perceptual choice. The nearest is the Random Dot Kinematogram Task: a speeded two-choice perceptual decision about a dot field, analyzed with an evidence-accumulation model. Its inclusion test needs moving dots with a coherence level, which this static numerosity display does not have, so the relation is new_task. The Visual Masking Task was also considered; there the mask is placed to reduce the visibility of the target, while here it follows the response.
+**New task; compared with [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md).** No catalog task judges which of two arrays holds more dots, and none adds a confidence rating to a perceptual choice. The nearest is the Random Dot Kinematogram Task: a speeded two-choice perceptual decision about a dot field, analyzed with an evidence-accumulation model. Its inclusion test needs moving dots with a coherence level, which this static numerosity display does not have, so the relation is new_task. The Sensory Masking Task (then the Visual Masking Task) was also considered; there the mask is placed to reduce the visibility of the target, while here it follows the response.
 
 The model differs from the base form on 10 answers; they are marked in the table below.
 

@@ -34,7 +34,7 @@ A digit (1, 4, 6 or 9) flashes for 16 ms at one of four places around a fixation
 
 ### Relation to the catalog
 
-**New variant of [Visual Masking Task](../tasks/hedtsk_visual_masking.md).** A backward masking task (an alias of the catalog Visual Masking Task, whose references include this paper) with the target-mask SOA varied in six small steps, but the objective response is a classification of the masked digit against 5 rather than detection, every trial adds a visibility rating, and mask-only trials are mixed in. No variant has the comparison or the rating; Pattern Masking at Threshold has a mask over the target's own place, which this mask does not cover.
+**New variant of [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md).** A backward masking task (an alias of the catalog Sensory Masking Task, whose references include this paper) with the target-mask SOA varied in six small steps, but the objective response is a classification of the masked digit against 5 rather than detection, every trial adds a visibility rating, and mask-only trials are mixed in. No variant has the comparison or the rating; Pattern Masking at Threshold has a mask over the target's own place, which this mask does not cover.
 
 The model differs from the base form on 4 answers; they are marked in the table below.
 
@@ -139,7 +139,7 @@ Not stated in the paper: which keys gave the comparison answer and whether a pro
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Masked digit: comparison with 5, then subjective visibility rating: 2 answers are still `assumed`
-- Masked digit: comparison with 5, then subjective visibility rating: 4 differences from the base form of hedtsk_visual_masking
+- Masked digit: comparison with 5, then subjective visibility rating: 4 differences from the base form of hedtsk_sensory_masking
 - Masked digit: comparison with 5, then subjective visibility rating:   rule rule_asks: 'classify', catalog 'detect'
 - Masked digit: comparison with 5, then subjective visibility rating:   facet stimulus_type: ['letters', 'numbers'], catalog ['shapes']
 - Masked digit: comparison with 5, then subjective visibility rating:   facet trial_structure: ['interleaved_trials', 'self_paced_trials'], catalog ['fixed_time_trials']
