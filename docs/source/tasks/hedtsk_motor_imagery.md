@@ -110,13 +110,6 @@ The forms of the task that studies use, each described in full.
 - [Stieger et al. (2021)](../papers/stieger_2021_continuous_sensorimotor_rhythm.md), Up/down cursor control (UD): the variant "Cursor Control"; 1 difference (draft model)
 - [Stieger et al. (2021)](../papers/stieger_2021_continuous_sensorimotor_rhythm.md), Two-dimensional cursor control (2D): the variant "Cursor Control"; 1 difference (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Motor planning](../processes/motor_preparation_timing_and_execution.md#hed-motor-planning)
-- [Motor preparation](../processes/motor_preparation_timing_and_execution.md#hed-motor-preparation)
-
 ## External links
 
 - Cognitive Atlas: [imagined movement](https://www.cognitiveatlas.org/task/id/trm_4c899005b11d5)
@@ -129,15 +122,10 @@ Datasets on [NEMAR](https://nemar.org) that run the task, from the task models o
 
 - Eye-BCI multimodal MI/ME dataset from Guttmann-Flury et al 2025: [10.82901/nemar.nm000235](https://doi.org/10.82901/nemar.nm000235)
 - Dreyer et al. 2023 - A large EEG database with users' profile information for motor imagery brain-computer interface research: [10.82901/nemar.nm000250](https://doi.org/10.82901/nemar.nm000250) (variation [With Neurofeedback](#variation-with-neurofeedback))
+- Ortiz2023: Motor imagery during walking with a lower-limb exoskeleton: [10.82901/nemar.nm000320](https://doi.org/10.82901/nemar.nm000320)
 - Lee et al. 2019 (Motor Imagery) - EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy: [10.82901/nemar.nm000338](https://doi.org/10.82901/nemar.nm000338) (variation [With Neurofeedback](#variation-with-neurofeedback))
 - Stieger et al. 2021 - Continuous sensorimotor rhythm based brain computer interface learning in a large population: [10.82901/nemar.nm000339](https://doi.org/10.82901/nemar.nm000339) (variation [Cursor Control](#variation-cursor-control))
 - A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP1: [10.82901/nemar.on002336](https://doi.org/10.82901/nemar.on002336) (variation [With Neurofeedback](#variation-with-neurofeedback))
-- A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP1: [10.82901/nemar.on002336](https://doi.org/10.82901/nemar.on002336) (variation [With Neurofeedback](#variation-with-neurofeedback))
-- A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP1: [10.82901/nemar.on002336](https://doi.org/10.82901/nemar.on002336) (variation [With Neurofeedback](#variation-with-neurofeedback))
-- A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP1: [10.82901/nemar.on002336](https://doi.org/10.82901/nemar.on002336) (variation [With Neurofeedback](#variation-with-neurofeedback))
-- A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP1: [10.82901/nemar.on002336](https://doi.org/10.82901/nemar.on002336) (variation [With Neurofeedback](#variation-with-neurofeedback))
 - A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP2: [10.82901/nemar.on002338](https://doi.org/10.82901/nemar.on002338) (variation [With Neurofeedback](#variation-with-neurofeedback))
-- A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP2: [10.82901/nemar.on002338](https://doi.org/10.82901/nemar.on002338) (variation [With Neurofeedback](#variation-with-neurofeedback))
-- A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP2: [10.82901/nemar.on002338](https://doi.org/10.82901/nemar.on002338) (variation [With Neurofeedback](#variation-with-neurofeedback))
-- A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP2: [10.82901/nemar.on002338](https://doi.org/10.82901/nemar.on002338) (variation [With Neurofeedback](#variation-with-neurofeedback))
+- EEG Motor Movement/Imagery Dataset: [10.82901/nemar.on004362](https://doi.org/10.82901/nemar.on004362)
 

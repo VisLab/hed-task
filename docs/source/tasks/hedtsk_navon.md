@@ -5,14 +5,15 @@
 
 **Also known as:** Global-Local Task, Navon Letters
 
-The Navon Task investigates hierarchical processing in vision using compound stimuli - large (global) letters composed of smaller (local) letters (e.g., a large "H" made of small "S" letters). Participants identify either the global or local letter depending on instruction. The robust finding of global precedence shows faster identification of global than local forms, with global-to-local interference exceeding local-to-global interference. The task dissociates dorsal/ventral visual stream contributions and is sensitive to hemispheric specialization (left hemisphere for local, right for global processing).
+The participant reports a letter or shape at one level of a hierarchical figure - a large form made of small forms - and ignores the form at the other level. The forms at the two levels are the same or different, so the ignored level agrees with the response or conflicts with it. Reporting the large form is usually faster than reporting the small ones, and a conflicting large form disturbs the report of the small ones more than the reverse; the task shows the order in which the levels of a scene are processed.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A large letter (global) composed of small letters (local) is presented. Participants identify the letter at the designated level (global or local).
+- Does: A hierarchical figure is shown: a whole made of smaller parts. The participant responds to the figure at the designated level, the whole or the parts, and ignores the other level.
+- Compares: Reports of the whole against reports of the parts, and trials on which the other level conflicts with the response against trials on which it agrees.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
 - Cue: Depends on the variation
@@ -23,8 +24,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: Large letters made of small letters (such as an H made of S's), the same or a different letter at the two levels.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -58,6 +57,10 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -66,16 +69,18 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-auditory-navon-analogs"></span>Auditory Navon Analogs
-  - The hierarchy is a melody built from short note patterns and the participant judges either the contour or the local pattern.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
+  - A melody is built from short patterns of notes. The participant judges either the overall contour of the melody or the pattern of the short note groups.
+  - - Compares: Judgments of the contour of the whole melody against judgments of the local note pattern.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-music">music</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 * - <span id="variation-divided-attention-navon"></span>Divided Attention Navon
-  - The target may appear at either level, or both levels must be reported, so attention is divided across both levels instead of set to one.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+  - The target letter may be at the large level or at the small level, or both levels must be reported, so the participant attends to both levels at once.
+  - - Compares: Targets at the large level against targets at the small level, when either is possible.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -83,8 +88,9 @@ The forms of the task that studies use, each described in full.
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (The target may be at the global or the local level, and both are monitored)
     - Also engages: [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
 * - <span id="variation-emotional-navon"></span>Emotional Navon
-  - The compound figure is a large expressive face built from small expressive faces and the participant reports the emotion at the cued level.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
+  - A large face made of small faces is shown, each expressing an emotion, and the participant reports the emotion shown at the cued level.
+  - - Compares: Trials on which the emotions at the two levels differ against trials on which they agree.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
@@ -92,9 +98,18 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
     - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
+* - <span id="variation-letter-navon"></span>Letter Navon
+  - A large letter made of small letters is shown. In each block the participant names the large letter or the small letters, and the letter at the other level is the same or a different one.
+  - - Compares: Trials on which the letters at the two levels differ against trials on which they are the same, for reports of the large letter and of the small letters.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 * - <span id="variation-mixed-cued-navon"></span>Mixed/Cued Navon
-  - A cue on each trial says which level to report, so the level switches trial by trial instead of being fixed per block.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+  - A cue before each figure says whether to report the large letter or the small letters, so the level to report changes from trial to trial.
+  - - Compares: Trials on which the level to report changes against trials on which it repeats.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
@@ -102,22 +117,17 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
     - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
 * - <span id="variation-navon-figures-with-shapes"></span>Navon Figures with Shapes
-  - Geometric shapes replace letters at both levels so reading plays no part.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
+  - A large shape made of small shapes is shown, and the participant reports the large shape or the small ones, so that reading plays no part.
+  - - Compares: Trials on which the shapes at the two levels differ against trials on which they are the same.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-* - <span id="variation-navon-task-original-form"></span>Navon Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 * - <span id="variation-sparse-vs-dense-local-elements"></span>Sparse vs. Dense Local Elements
-  - The number and spacing of the small letters is varied, which weakens the global advantage when elements are sparse.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
+  - The number and spacing of the small letters that make up the large letter vary, and the participant reports the large letter or the small letters.
+  - - Compares: Figures made of few, widely spaced small letters against figures made of many, closely spaced ones.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -127,15 +137,6 @@ The forms of the task that studies use, each described in full.
 ## Studies compared with this task
 
 - [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Local-global task (dataset label LG): base form; 1 difference (draft model)
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-- [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-- [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict)
 
 ## Key references
 

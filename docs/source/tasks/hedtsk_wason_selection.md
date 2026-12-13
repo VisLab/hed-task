@@ -61,7 +61,7 @@ The forms of the task that studies use, each described in full.
   - The rule is a benefit-for-requirement exchange and the participant looks for cheaters.
   - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-* - <span id="variation-wason-2-4-6-task-related"></span>Wason 2-4-6 Task (Related)
+* - <span id="variation-wason-2-4-6-related"></span>Wason 2-4-6 (Related)
   - A different rule-discovery task: the participant proposes number triples, is told whether each fits a hidden rule, and finally states the rule.
   - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
@@ -70,14 +70,6 @@ The forms of the task that studies use, each described in full.
   - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
   - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
 ```
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Deductive reasoning](../processes/reasoning_and_problem_solving.md#hed-deductive-reasoning)
-- [Hypothesis testing](../processes/reasoning_and_problem_solving.md#hed-hypothesis-testing)
-- [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 
 ## Key references
 

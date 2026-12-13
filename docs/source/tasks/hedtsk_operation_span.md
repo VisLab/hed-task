@@ -95,16 +95,6 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
-- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
-- [Verbal working memory](../processes/short_term_and_working_memory.md#hed-verbal-working-memory)
-- [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
-- [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-
 ## Key references
 
 - Turner, M. L., & Engle, R. W. (1989). Is working memory capacity task dependent? *Journal of Memory and Language*, 28(2), 127-154. ([DOI](https://doi.org/10.1016/0749-596x(89)90040-5))

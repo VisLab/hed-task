@@ -88,14 +88,6 @@ The forms of the task that studies use, each described in full.
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N170: new variant; 1 difference (draft model)
 - [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FacePerception: new variant; 3 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
-- [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-
 ## Key references
 
 - Kanwisher, N., McDermott, J., & Chun, M. M. (1997). The fusiform face area: A module in human extrastriate cortex specialized for face perception. *Journal of Neuroscience*, 17(11), 4302-4311. ([DOI](https://doi.org/10.1523/jneurosci.17-11-04302.1997), [PubMed](https://pubmed.ncbi.nlm.nih.gov/9151747/))

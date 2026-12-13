@@ -109,15 +109,6 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-children">children</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Phonological awareness](../processes/language_comprehension_and_production.md#hed-phonological-awareness)
-- [Phonological encoding](../processes/language_comprehension_and_production.md#hed-phonological-encoding)
-- [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
-- [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
-
 ## Key references
 
 - Shaywitz, S. E., Shaywitz, B. A., Pugh, K. R., et al. (1998). Functional disruption in the organization of the brain for reading in dyslexia. *Proceedings of the National Academy of Sciences*, 95(5), 2636-2641. ([DOI](https://doi.org/10.1073/pnas.95.5.2636), [PubMed](https://pubmed.ncbi.nlm.nih.gov/9482939/))

@@ -55,16 +55,6 @@ The forms of the task that studies use, each described in full.
   - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Planning](../processes/reasoning_and_problem_solving.md#hed-planning)
-- [Means-ends analysis](../processes/reasoning_and_problem_solving.md#hed-means-ends-analysis)
-- [Subgoaling](../processes/reasoning_and_problem_solving.md#hed-subgoaling)
-- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
-- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
-
 ## Key references
 
 - Simon, H. A. (1975). The functional equivalence of problem solving skills. *Cognitive Psychology*, 7(2), 268-288. ([DOI](https://doi.org/10.1016/0010-0285(75)90012-2))

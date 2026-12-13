@@ -71,7 +71,7 @@ The forms of the task that studies use, each described in full.
   - The array includes items the participant is told by a feature cue to ignore (remember the red bars, not the blue), so the study instruction selects a cued subset of the array.
   - - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-* - <span id="variation-continuous-report-precision-task"></span>Continuous Report / Precision Task
+* - <span id="variation-continuous-report-precision"></span>Continuous Report / Precision
   - One location is probed and the participant reproduces the remembered feature on a continuous scale such as a color wheel, instead of judging whether it changed; the spread of the errors measures memory precision.
   - - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
@@ -85,15 +85,6 @@ The forms of the task that studies use, each described in full.
 
 - [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued working memory task in virtual reality: new variant; 4 differences (draft model)
 - [Vogel and Machizawa (2004)](../papers/vogel_2004_neural_activity_predicts.md), Lateralized visual change detection (cued hemifield): the variant "Change Detection with Filtering"; 2 differences (draft model)
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
-- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
 
 ## Key references
 

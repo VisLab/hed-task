@@ -92,16 +92,6 @@ The forms of the task that studies use, each described in full.
 - [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Inter-block arithmetic problems: base form; 1 difference (draft model)
 - [Zyma et al. (2019)](../papers/zyma_2019_electroencephalograms_mental_arithmetic.md), Mental serial subtraction (dataset label mentalArithmetic): base form; 3 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
-- [Verbal working memory](../processes/short_term_and_working_memory.md#hed-verbal-working-memory)
-- [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
-
 ## Further references
 
 - Ashcraft, M. H. (1992). Cognitive arithmetic: A review of data and theory. *Cognition*, 44(1-2), 75-106. ([DOI](https://doi.org/10.1016/0010-0277(92)90051-i))
@@ -111,4 +101,11 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [mental arithmetic task](https://www.cognitiveatlas.org/task/id/trm_4f24179122380)
 
 - CogPO: [Counting or Calculation Paradigm](http://www.wiki.cogpo.org/index.php?title=Counting_or_Calculation_Paradigm) (close match)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- EEG During Mental Arithmetic Tasks: [10.82901/nemar.nm000109](https://doi.org/10.82901/nemar.nm000109)
+- FACED - Finer-grained Affective Computing EEG Dataset: [10.82901/nemar.nm000112](https://doi.org/10.82901/nemar.nm000112)
 

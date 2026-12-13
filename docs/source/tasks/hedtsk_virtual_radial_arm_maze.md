@@ -81,15 +81,6 @@ The forms of the task that studies use, each described in full.
   - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-motion-capture">motion capture</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
-- [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-
 ## Key references
 
 - Olton, D. S., & Samuelson, R. J. (1976). Remembrance of places passed: Spatial memory in rats. *Journal of Experimental Psychology: Animal Behavior Processes*, 2(2), 97-116. ([DOI](https://doi.org/10.1037/0097-7403.2.2.97))

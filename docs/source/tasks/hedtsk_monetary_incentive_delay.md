@@ -92,15 +92,6 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Reward anticipation](../processes/reward_anticipation_and_motivation.md#hed-reward-anticipation)
-- [Incentive salience](../processes/reward_anticipation_and_motivation.md#hed-incentive-salience)
-- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
-- [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
-
 ## Key references
 
 - Knutson, B., Westdorp, A., Kaiser, E., & Hommer, D. (2000). FMRI visualization of brain activity during a monetary incentive delay task. *NeuroImage*, 12(1), 20-27. ([DOI](https://doi.org/10.1006/nimg.2000.0593), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10875899/))

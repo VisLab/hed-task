@@ -100,16 +100,6 @@ The forms of the task that studies use, each described in full.
 - [Frank et al. (2005)](../papers/frank_2005_error_related_negativity.md), Probabilistic selection task (probabilistic cognitive reinforcement learning task): base form; 2 differences (draft model)
 - [Pirrung et al. (2025)](../papers/pirrung_2024_hypoactivation_ventromedial_frontal.md), Probabilistic selection task (PST): base form; 2 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
-- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
-- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
-- [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
-- [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
-
 ## Key references
 
 - Frank, M. J., Seeberger, L. C., & O'Reilly, R. C. (2004). By carrot or by stick: Cognitive reinforcement learning in parkinsonism. *Science*, 306(5703), 1940-1943. ([DOI](https://doi.org/10.1126/science.1102941), [PubMed](https://pubmed.ncbi.nlm.nih.gov/15528409/))

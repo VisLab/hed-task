@@ -101,16 +101,6 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Affective priming](../processes/emotion_perception_and_regulation.md#hed-affective-priming)
-- [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
-- [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing)
-- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
-- [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict)
-
 ## Key references
 
 - Fazio, R. H., Sanbonmatsu, D. M., Powell, M. C., & Kardes, F. R. (1986). On the automatic activation of attitudes. *Journal of Personality and Social Psychology*, 50(2), 229-238. ([DOI](https://doi.org/10.1037/0022-3514.50.2.229))

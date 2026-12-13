@@ -91,14 +91,6 @@ The forms of the task that studies use, each described in full.
 
 - [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Observation condition: confidence rating for an observed decision (dataset task label main): new task, compared with the base form; 2 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Interoceptive awareness](../processes/awareness_agency_and_metacognition.md#hed-interoceptive-awareness)
-- [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring)
-- [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
-
 ## Key references
 
 - Schandry, R. (1981). Heart beat perception and emotional experience. *Psychophysiology*, 18(4), 483-488. ([DOI](https://doi.org/10.1111/j.1469-8986.1981.tb02486.x), [PubMed](https://pubmed.ncbi.nlm.nih.gov/7267933/))
@@ -110,4 +102,12 @@ This task is designed to engage the following processes:
 - Murphy, J., Brewer, R., Catmur, C., & Bird, G. (2017). Interoception and psychopathology: A developmental neuroscience perspective. *Developmental Cognitive Neuroscience*, 23, 45-56. ([DOI](https://doi.org/10.1016/j.dcn.2016.12.006), [PubMed](https://pubmed.ncbi.nlm.nih.gov/28081519/))
 - Zamariola, G., Maurage, P., Luminet, O., & Corneille, O. (2018). Interoceptive accuracy scores from the heartbeat counting task are problematic: Evidence from simple bivariate correlations. *Biological Psychology*, 137, 12-17. ([DOI](https://doi.org/10.1016/j.biopsycho.2018.06.006), [PubMed](https://pubmed.ncbi.nlm.nih.gov/29944964/))
 - Desmedt, O., Luminet, O., & Corneille, O. (2018). The heartbeat counting task largely measures non-interoceptive processes: Better alternatives exist. *Biological Psychology*, 137, 80-84. ([DOI](https://doi.org/10.1016/j.biopsycho.2018.09.004), [PubMed](https://pubmed.ncbi.nlm.nih.gov/30218689/))
+
+## External links
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Disentangling the origins of confidence in speeded perceptual judgments through multimodal imaging: [10.82901/nemar.on002158](https://doi.org/10.82901/nemar.on002158)
 

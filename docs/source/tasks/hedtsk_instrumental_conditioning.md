@@ -130,16 +130,6 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Effort allocation](../processes/reward_anticipation_and_motivation.md#hed-effort-allocation)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Instrumental conditioning](../processes/associative_learning_and_reinforcement.md#hed-instrumental-conditioning)
-- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
-- [Goal-directed behavior](../processes/associative_learning_and_reinforcement.md#hed-goal-directed-behavior)
-- [Habit](../processes/associative_learning_and_reinforcement.md#hed-habit)
-- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
-
 ## Key references
 
 - Schultz, W., Dayan, P., & Montague, P. R. (1997). A neural substrate of prediction and reward. *Science*, 275(5306), 1593-1599. ([DOI](https://doi.org/10.1126/science.275.5306.1593), [PubMed](https://pubmed.ncbi.nlm.nih.gov/9054347/))

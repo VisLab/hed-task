@@ -171,16 +171,6 @@ Every variation listed here also has, beyond the base form:
 - [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Go/no-go task (dataset label gonogo): base form; 2 differences (draft model)
 - [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Simple reaction time task with 10% catch trials (Experiment II, simple RT task): new variant; 3 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
-- [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
-- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
-
 ## Key references
 
 - Donders, F. C. (1969/1868). On the speed of mental processes. *Acta Psychologica*, 30, 412-431. ([DOI](https://doi.org/10.1016/0001-6918(69)90065-1), [PubMed](https://pubmed.ncbi.nlm.nih.gov/5811531/))

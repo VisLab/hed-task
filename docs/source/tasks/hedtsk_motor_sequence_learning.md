@@ -67,7 +67,7 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-* - <span id="variation-finger-opposition-task"></span>Finger Opposition Task
+* - <span id="variation-finger-opposition"></span>Finger Opposition
   - The thumb touches the other fingers in a fixed order with no keys or screen; the sequence is given by instruction.
   - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
     - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest possible</a>
@@ -89,16 +89,6 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
     - Phases: <a href="vocabulary.html#phase-transfer">transfer</a>
 ```
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Motor sequence learning](../processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning)
-- [Procedural memory](../processes/implicit_and_statistical_learning.md#hed-procedural-memory)
-- [Motor planning](../processes/motor_preparation_timing_and_execution.md#hed-motor-planning)
-- [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
-- [Consolidation](../processes/long_term_memory.md#hed-consolidation)
 
 ## Key references
 

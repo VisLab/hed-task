@@ -122,15 +122,6 @@ The forms of the task that studies use, each described in full.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
-- [Reciprocity](../processes/social_cognition_and_strategic_social_choice.md#hed-reciprocity)
-- [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
-- [Valuation](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-valuation)
-
 ## Key references
 
 - Guth, W., Schmittberger, R., & Schwarze, B. (1982). An experimental analysis of ultimatum bargaining. *Journal of Economic Behavior & Organization*, 3(4), 367-388. ([DOI](https://doi.org/10.1016/0167-2681(82)90011-7))

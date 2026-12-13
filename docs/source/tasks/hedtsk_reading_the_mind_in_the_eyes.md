@@ -64,7 +64,7 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-dynamic-eyes-task"></span>Dynamic Eyes Task
+* - <span id="variation-dynamic-eyes"></span>Dynamic Eyes
   - Short video clips of the eye region in motion replace the still photographs; the four-word choice is unchanged.
   - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
 * - <span id="variation-full-face-vs-eyes-only"></span>Full-Face vs. Eyes-Only
@@ -74,15 +74,6 @@ The forms of the task that studies use, each described in full.
   - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
   - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
 ```
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
-- [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
-- [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
-- [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
 
 ## Key references
 

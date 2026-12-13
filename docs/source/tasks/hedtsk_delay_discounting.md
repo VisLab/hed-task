@@ -84,7 +84,7 @@ The forms of the task that studies use, each described in full.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-* - <span id="variation-experiential-discounting-task"></span>Experiential Discounting Task
+* - <span id="variation-experiential-discounting"></span>Experiential Discounting
   - Delays are seconds to a minute and are actually waited out, with the reward delivered after each wait, so outcomes are experienced rather than only described.
   - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
     - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-delay">amount vs delay</a>
@@ -126,16 +126,6 @@ The forms of the task that studies use, each described in full.
 ## Studies compared with this task
 
 - [Valdebenito-Oyarzo et al. (2024)](../papers/valdebenito_oyarzo_2024_ambiguity.md), Probabilistic decision-making task under risk and ambiguity (dataset label pdm): new task, compared with the variant "Probabilistic Discounting"; 4 differences (draft model)
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Delay discounting](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-delay-discounting)
-- [Intertemporal choice](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-intertemporal-choice)
-- [Valuation](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-valuation)
-- [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
-- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
 
 ## Key references
 

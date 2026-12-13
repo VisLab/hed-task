@@ -78,16 +78,6 @@ The forms of the task that studies use, each described in full.
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-- [Spatial attention](../processes/selective_and_sustained_attention.md#hed-spatial-attention)
-
 ## Key references
 
 - Ball, K., Owsley, C., Sloane, M. E., Roenker, D. L., & Bruni, J. R. (1993). Visual attention problems as a predictor of vehicle crashes in older drivers. *Investigative Ophthalmology & Visual Science*, 34(11), 3110-3123.

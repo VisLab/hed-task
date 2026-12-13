@@ -205,13 +205,6 @@ Every variation listed here also has, beyond the base form:
 - [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Colour-word go/no-go choice reaction time task (Experiment I): new variant; 3 differences (draft model)
 - [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Three-choice word-meaning reaction time task (Experiment II, choice RT task): new task, compared with the base form; 3 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-
 ## Key references
 
 - Stroop, J. R. (1935). Studies of interference in serial verbal reactions. *Journal of Experimental Psychology*, 18(6), 643-662. ([DOI](https://doi.org/10.1037/h0054651))

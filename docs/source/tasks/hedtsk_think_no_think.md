@@ -83,16 +83,6 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Directed forgetting](../processes/long_term_memory.md#hed-directed-forgetting)
-- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-- [Recall](../processes/long_term_memory.md#hed-recall)
-- [Metacognitive control](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-control)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-
 ## Key references
 
 - Anderson, M. C., & Green, C. (2001). Suppressing unwanted memories by executive control. *Nature*, 410, 366-369. ([DOI](https://doi.org/10.1038/35066572), [PubMed](https://pubmed.ncbi.nlm.nih.gov/11268212/))

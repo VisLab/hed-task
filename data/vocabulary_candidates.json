@@ -1873,12 +1873,12 @@
     {
       "candidate_id": "cand_respond_to_rule__response_demand__change_on_signal",
       "kind": "rule_value",
-      "definition": "Change on signal. For Stop-Signal Task / Stop-Change Task.",
+      "definition": "Change on signal. For Stop-Signal Task / Stop-Change.",
       "status": "candidate",
       "issue": "single use",
       "discussion": "",
       "seen_in": [
-        "Stop-Signal Task :: Stop-Change Task"
+        "Stop-Signal Task :: Stop-Change"
       ],
       "promote_when": "Used in a second task."
     },

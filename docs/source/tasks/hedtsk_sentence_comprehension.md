@@ -76,17 +76,6 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Syntactic parsing](../processes/language_comprehension_and_production.md#hed-syntactic-parsing)
-- [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension)
-- [Language comprehension](../processes/language_comprehension_and_production.md#hed-language-comprehension)
-- [Reading](../processes/language_comprehension_and_production.md#hed-reading)
-- [Error detection](../processes/inhibitory_control_and_conflict_monitoring.md#hed-error-detection)
-- [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
-
 ## Key references
 
 - Frazier, L., & Rayner, K. (1982). Making and correcting errors during sentence comprehension: Eye movements in the analysis of structurally ambiguous sentences. *Cognitive Psychology*, 14(2), 178-210. ([DOI](https://doi.org/10.1016/0010-0285(82)90008-1))

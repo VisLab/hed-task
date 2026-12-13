@@ -72,16 +72,6 @@ The forms of the task that studies use, each described in full.
   - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Planning](../processes/reasoning_and_problem_solving.md#hed-planning)
-- [Means-ends analysis](../processes/reasoning_and_problem_solving.md#hed-means-ends-analysis)
-- [Subgoaling](../processes/reasoning_and_problem_solving.md#hed-subgoaling)
-- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
-- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
-
 ## Key references
 
 - Shallice, T. (1982). Specific impairments of planning. *Philosophical Transactions of the Royal Society of London, Series B*, 298(1089), 199-209. ([DOI](https://doi.org/10.1098/rstb.1982.0082), [PubMed](https://pubmed.ncbi.nlm.nih.gov/6125971/))

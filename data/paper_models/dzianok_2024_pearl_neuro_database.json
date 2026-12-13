@@ -909,9 +909,9 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_simon",
+        "hedtsk_id": "hedtsk_eriksen_flanker",
         "hedvar_id": "",
-        "note": "The MSIT (Bush and colleagues) is not in the catalog by name. Its incongruent trials combine the two conflicts of the Hybrid Simon-Flanker variant of the Simon task: the odd digit's position conflicts with the position of its key, and the flanking digits name another key. The Simon inclusion test fits: a non-spatial attribute (the digit's value) decides the key, keys are spatially mapped, and on incongruent trials the stimulus position conflicts with the response position. The nearest alternative, hedtsk_eriksen_flanker, holds only the flanker conflict. The congruent trials use zeros as neutral flankers, so congruent and incongruent differ in both sources at once. It is closest to the Hybrid Simon-Flanker variant (hedvar_simon__hybrid_simon_flanker) but differs from it in the digits, the three keys whose numbers the digits name (identify rather than classify), the neutral zeros of the congruent trials and the mixed trial order, so it is proposed as a new variant of the Simon task named Multi-Source Interference Task. If the MSIT is wanted as a task of its own, it would be a new task in the conflict and interference family."
+        "note": "The MSIT (Bush and colleagues) is not in the catalog by name. Its incongruent trials combine two conflicts: the flanking digits name another key, and the odd digit's position conflicts with the position of its key. This is the combination of the Hybrid Simon-Flanker variant of the Eriksen Flanker task (hedvar_eriksen_flanker__hybrid_simon_flanker): the competitor is the neighbouring items, as in every flanker form, with a position conflict added. It differs from that variant in the digits, the three keys whose numbers the digits name (identify rather than classify), the neutral zeros of the congruent trials and the mixed trial order, so it is proposed as a new variant of the Eriksen Flanker task named Multi-Source Interference Task. If the MSIT is wanted as a task of its own, it would be a new task in the conflict and interference family."
       },
       "processes": [
         {
@@ -947,19 +947,19 @@
           "process_id": "hed_response_conflict",
           "source": "catalog",
           "evidence": [],
-          "reasoning": "Linked to the Simon task."
+          "reasoning": "Linked to the Eriksen Flanker task."
         },
         {
           "process_id": "hed_conflict_monitoring",
           "source": "catalog",
           "evidence": [],
-          "reasoning": "Linked to the Simon task."
+          "reasoning": "Linked to the Eriksen Flanker task."
         },
         {
           "process_id": "hed_response_selection",
           "source": "catalog",
           "evidence": [],
-          "reasoning": "Linked to the Simon task."
+          "reasoning": "Linked to the Eriksen Flanker task."
         }
       ],
       "participants": {

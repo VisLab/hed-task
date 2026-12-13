@@ -74,16 +74,6 @@ The forms of the task that studies use, each described in full.
   - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Language production](../processes/language_comprehension_and_production.md#hed-language-production)
-- [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access)
-- [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing)
-- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
-- [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
-
 ## Key references
 
 - Petersen, S. E., Fox, P. T., Posner, M. I., Mintun, M., & Raichle, M. E. (1988). Positron emission tomographic studies of the cortical anatomy of single-word processing. *Nature*, 331(6157), 585-589. ([DOI](https://doi.org/10.1038/331585a0), [PubMed](https://pubmed.ncbi.nlm.nih.gov/3277066/))

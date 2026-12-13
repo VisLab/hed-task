@@ -98,17 +98,6 @@ The forms of the task that studies use, each described in full.
 - [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Delayed free recall of word lists (PEERS Experiment 4): the variant "Delayed Free Recall (DFR)"; 8 differences (draft model)
 - [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Long-delay final free recall (PEERS Experiment 5): new variant; 7 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Recall](../processes/long_term_memory.md#hed-recall)
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
-- [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing)
-- [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
-
 ## Key references
 
 - Polyn, S. M., Natu, V. S., Cohen, J. D., & Norman, K. A. (2005). Category-specific cortical activity precedes retrieval during memory search. *Science*, 310(5749), 1963-1966. ([DOI](https://doi.org/10.1126/science.1117645), [PubMed](https://pubmed.ncbi.nlm.nih.gov/16373577/))
@@ -131,7 +120,8 @@ This task is designed to engage the following processes:
 
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
 
-- Penn Electrophysiology of Encoding and Retrieval Study (PEERS): [10.82901/nemar.on004395](https://doi.org/10.82901/nemar.on004395) (variation [Delayed Free Recall (DFR)](#variation-delayed-free-recall-dfr))
+- Penn Electrophysiology of Encoding and Retrieval Study (PEERS): [10.82901/nemar.on004395](https://doi.org/10.82901/nemar.on004395)
+- Spatial memory and non-invasive closed-loop stimulus timing: [10.82901/nemar.on004706](https://doi.org/10.82901/nemar.on004706)
 - Delayed Free Recall of Word Lists: [10.82901/nemar.on004789](https://doi.org/10.82901/nemar.on004789) (variation [Delayed Free Recall (DFR)](#variation-delayed-free-recall-dfr))
 - Categorized Free Recall: Delayed Free Recall of Word Lists Organized by Semantic Categories: [10.82901/nemar.on004809](https://doi.org/10.82901/nemar.on004809) (variation [Delayed Free Recall (DFR)](#variation-delayed-free-recall-dfr))
 

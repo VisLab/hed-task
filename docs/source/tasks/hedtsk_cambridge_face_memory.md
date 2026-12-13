@@ -76,16 +76,6 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Face identity recognition](../processes/face_and_object_perception.md#hed-face-identity-recognition)
-- [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
-- [Recognition](../processes/long_term_memory.md#hed-recognition)
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-
 ## Key references
 
 - Duchaine, B., & Nakayama, K. (2006). The Cambridge Face Memory Test: Results for neurologically intact individuals and an investigation of its validity using inverted face stimuli and prosopagnosic participants. *Neuropsychologia*, 44(4), 576-585. ([DOI](https://doi.org/10.1016/j.neuropsychologia.2005.07.001), [PubMed](https://pubmed.ncbi.nlm.nih.gov/16169565/))

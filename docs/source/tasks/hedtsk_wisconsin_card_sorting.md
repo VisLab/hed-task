@@ -96,16 +96,6 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-- [Hypothesis testing](../processes/reasoning_and_problem_solving.md#hed-hypothesis-testing)
-- [Error detection](../processes/inhibitory_control_and_conflict_monitoring.md#hed-error-detection)
-- [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
-- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
-
 ## Key references
 
 - Nyhus, E., & Barcelo, F. (2009). The Wisconsin Card Sorting Test and the cognitive assessment of prefrontal executive functions: A critical update. *Brain and Cognition*, 71(3), 437-451. ([DOI](https://doi.org/10.1016/j.bandc.2009.03.005), [PubMed](https://pubmed.ncbi.nlm.nih.gov/19375839/))

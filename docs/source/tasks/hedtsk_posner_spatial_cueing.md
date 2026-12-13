@@ -118,16 +118,6 @@ The forms of the task that studies use, each described in full.
 
 - [Busch and VanRullen (2010)](../papers/busch_2010_spontaneous_eeg_oscillations.md), Cued detection of threshold light flashes: new variant; 4 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Spatial attention](../processes/selective_and_sustained_attention.md#hed-spatial-attention)
-- [Orienting](../processes/selective_and_sustained_attention.md#hed-orienting)
-- [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
-- [Attention shifting](../processes/selective_and_sustained_attention.md#hed-attention-shifting)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-
 ## Key references
 
 - Posner, M. I. (1980). Orienting of attention. *Quarterly Journal of Experimental Psychology*, 32(1), 3-25. ([DOI](https://doi.org/10.1080/00335558008248231), [PubMed](https://pubmed.ncbi.nlm.nih.gov/7367577/))

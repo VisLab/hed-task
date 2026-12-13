@@ -98,17 +98,6 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-children">children</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting)
-- [Orienting](../processes/selective_and_sustained_attention.md#hed-orienting)
-- [Executive attention](../processes/inhibitory_control_and_conflict_monitoring.md#hed-executive-attention)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-- [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
-
 ## Key references
 
 - Fan, J., McCandliss, B. D., Sommer, T., Raz, A., & Posner, M. I. (2002). Testing the efficiency and independence of attentional networks. *Journal of Cognitive Neuroscience*, 14(3), 340-347. ([DOI](https://doi.org/10.1162/089892902317361886), [PubMed](https://pubmed.ncbi.nlm.nih.gov/11970796/))

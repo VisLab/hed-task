@@ -87,16 +87,6 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-- [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
-- [Motor planning](../processes/motor_preparation_timing_and_execution.md#hed-motor-planning)
-- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
-
 ## Key references
 
 - Reitan, R. M. (1958). Validity of the Trail Making Test as an indicator of organic brain damage. *Perceptual and Motor Skills*, 8(3), 271-276. ([DOI](https://doi.org/10.2466/pms.1958.8.3.271))

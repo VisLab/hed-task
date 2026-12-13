@@ -90,15 +90,6 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Verbal fluency](../processes/language_comprehension_and_production.md#hed-verbal-fluency)
-- [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access)
-- [Semantic knowledge](../processes/language_comprehension_and_production.md#hed-semantic-knowledge)
-- [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring)
-
 ## Key references
 
 - Benton, A. L., Hamsher, K., & Sivan, A. B. (1983). *Multilingual Aphasia Examination* (3rd ed.). Iowa City: AJA Associates.

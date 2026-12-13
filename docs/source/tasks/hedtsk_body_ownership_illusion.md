@@ -110,14 +110,6 @@ The forms of the task that studies use, each described in full.
     - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Body ownership](../processes/awareness_agency_and_metacognition.md#hed-body-ownership)
-- [Interoceptive awareness](../processes/awareness_agency_and_metacognition.md#hed-interoceptive-awareness)
-- [Self-referential processing](../processes/awareness_agency_and_metacognition.md#hed-self-referential-processing)
-
 ## Key references
 
 - Botvinick, M., & Cohen, J. (1998). Rubber hands 'feel' touch that eyes see. *Nature*, 391(6669), 756. ([DOI](https://doi.org/10.1038/35784), [PubMed](https://pubmed.ncbi.nlm.nih.gov/9486643/))

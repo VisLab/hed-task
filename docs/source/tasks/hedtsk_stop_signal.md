@@ -5,14 +5,15 @@
 
 **Also known as:** SST, Stop Task, Stop-Signal, Stop Signal
 
-The Stop-Signal Task measures the ability to inhibit a prepotent motor response after it has been initiated. Participants perform a primary go task (button press to go signals) but on a subset of trials, a stop signal (auditory tone or visual cue) appears after a variable delay (stop-signal delay, SSD), instructing them to cancel their response. SSD is adjusted dynamically using a staircase procedure converging on 50% inhibition probability. The key measure is stop-signal reaction time (SSRT), estimated using the race model framework, which indexes the latency of the internal inhibitory process.
+On most trials the participant makes a speeded response to a go stimulus. On some trials a stop signal follows after a delay and the participant must cancel the response. Because the response is already under way, stopping is a race between going and stopping, and the time a participant needs to stop - the stop-signal reaction time - is estimated from how stopping becomes less successful as the delay grows.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: On most trials, participants make a speeded response to a go stimulus. On a minority of trials, a stop signal (tone or visual cue) appears after the go stimulus, instructing them to withhold their response.
+- Does: On most trials, the participant makes a speeded response to a go stimulus. On a minority of trials, a stop signal appears after a delay and tells the participant to cancel the response.
+- Compares: Trials on which a stop signal requires the response to be cancelled against trials on which there is no stop signal.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Cue: Depends on the variation
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-cancel-on-signal">cancel on signal</a>
@@ -22,11 +23,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-target-probability">target probability</a>
-- Material: A go stimulus on every trial and, on a minority of trials, a stop signal (a tone or a visual cue) after a variable delay.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -59,6 +56,12 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -67,51 +70,47 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-context-dependent-stop-signal"></span>Context-Dependent Stop-Signal
-  - A display feature such as background color is paired with a stop probability, and the participant learns the pairing rather than being told it.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-demand-probability-cue">demand probability cue</a>
+  - A display feature, such as the background color, goes with a probability of a stop signal that the participant is not told and learns from experience.
+  - - Compares: Responses in contexts that predict a stop signal against contexts that do not.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-demand-probability-cue">demand probability cue</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
     - Also engages: [Proactive control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-proactive-control), [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
 * - <span id="variation-fixed-ssd-procedure"></span>Fixed SSD Procedure
-  - The stop signal comes at a few preset delays instead of a delay adjusted to the participant's performance.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - The stop signal comes at a few preset delays that do not depend on the participant's performance.
+  - - Compares: Stop trials at each preset delay against go trials.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-proactive-vs-reactive-inhibition-manipulation"></span>Proactive vs. Reactive Inhibition Manipulation
-  - A cue or block instruction announces how likely a stop signal is on coming trials, the same demand-probability cue proposed for Cued Go/No-Go.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-demand-probability-cue">demand probability cue</a>
+  - A cue or a block instruction says how likely a stop signal is on the coming trials, and the participant otherwise does the stop-signal task.
+  - - Compares: Responses when a stop signal is likely against responses when it is unlikely.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-demand-probability-cue">demand probability cue</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
     - Also engages: [Proactive control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-proactive-control)
-* - <span id="variation-stop-change-task"></span>Stop-Change Task
+* - <span id="variation-staircase-stop-signal"></span>Staircase Stop-Signal
+  - The participant presses a key quickly for each go stimulus. On a minority of trials a tone or visual signal comes after a delay that is lengthened after a successful stop and shortened after a failed one, so that stopping succeeds about half the time.
+  - - Compares: Stop trials against go trials, at delays set by the participant's performance.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+* - <span id="variation-stop-change"></span>Stop-Change
 
     Cognitive Atlas: [stop-change task](https://www.cognitiveatlas.org/task/id/trm_4f2447dfa5947)
-  - On signal trials the planned response is cancelled and a different one made instead, a response demand the vocabulary lacks (cancel and replace rather than cancel).
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - On signal trials the participant cancels the planned response and makes a different one instead.
+  - - Compares: Trials on which the response is cancelled and replaced against go trials.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
     - Also engages: [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
 * - <span id="variation-stop-signal-in-reaching-saccade-tasks"></span>Stop-Signal in Reaching/Saccade Tasks
-  - The response to be cancelled is an arm reach or a saccade rather than a key press; only effector and recording change.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-* - <span id="variation-stop-signal-task-original-form"></span>Stop-Signal Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+  - The response to be cancelled is an arm reach or an eye movement instead of a key press, and a stop signal tells the participant to cancel it.
+  - - Compares: Stop trials against go trials, for reaches or saccades.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
 ```
 
 ## Studies compared with this task
 
 - [Diesburg et al. (2021)](../papers/diesburg_2021_stop_signal_dbs.md), Stop-signal task (dataset label stopsignal): new variant; 5 differences (draft model)
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-- [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
-- [Motor preparation](../processes/motor_preparation_timing_and_execution.md#hed-motor-preparation)
-- [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
-- [Reactive control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-reactive-control)
 
 ## Key references
 

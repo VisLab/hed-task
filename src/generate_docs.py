@@ -565,6 +565,39 @@ def clear_generated(docs_dir: Path) -> int:
     return removed
 
 
+def _task_datasets(data_dir: Path) -> dict[str, list[dict]]:
+    """Return the NEMAR datasets linked to each catalog task, with their titles and DOIs.
+
+    A row of data/mappings/nemar_task_to_hed.tsv whose label is modeled by several task
+    entries lists their tasks and variants separated by "; ", "-" for an entry with none.
+    Each task gets a dataset once: from the row whose link is surest (a task model before
+    a first-pass guess), with the variant of that entry.
+
+    Parameters:
+        data_dir: The data/ directory.
+    """
+    info = {r["dataset_id"]: r for r in read_tsv(data_dir / "mappings" / "nemar_datasets.tsv")}
+    surest = ("own_paper", "same_battery", "same_kind", "first_pass")
+    best: dict[tuple[str, str], dict] = {}
+    for row in read_tsv(data_dir / "mappings" / "nemar_task_to_hed.tsv"):
+        if not row["hedtsk_id"] or row["basis"] not in surest:
+            continue
+        task_ids = row["hedtsk_id"].split("; ")
+        variant_ids = row["hed_variant_id"].split("; ") if row["hed_variant_id"] else []
+        for i, tid in enumerate(task_ids):
+            if tid == "-":
+                continue
+            vid = variant_ids[i] if len(variant_ids) == len(task_ids) else ""
+            link = {**info.get(row["dataset_id"], {}), **row, "hedtsk_id": tid, "hed_variant_id": "" if vid == "-" else vid}
+            key = (tid, row["dataset_id"])
+            if key not in best or surest.index(row["basis"]) < surest.index(best[key]["basis"]):
+                best[key] = link
+    datasets: dict[str, list[dict]] = collections.defaultdict(list)
+    for (tid, _), link in best.items():
+        datasets[tid].append(link)
+    return datasets
+
+
 def main() -> None:
     repo_root = _HERE.parent
     parser = argparse.ArgumentParser(description="Validate the catalog and generate the catalog pages.")
@@ -612,12 +645,7 @@ def main() -> None:
         row["cogpo_wiki_title"] = wiki_titles.get(row["cogpo_id"], "")
         cogpo_map[row["hedtsk_id"]] = row
 
-    # The NEMAR datasets linked to each catalog task, with their titles and DOIs.
-    dataset_info = {r["dataset_id"]: r for r in read_tsv(data_dir / "mappings" / "nemar_datasets.tsv")}
-    datasets: dict[str, list[dict]] = collections.defaultdict(list)
-    for row in read_tsv(data_dir / "mappings" / "nemar_task_to_hed.tsv"):
-        if row["hedtsk_id"]:
-            datasets[row["hedtsk_id"]].append({**dataset_info.get(row["dataset_id"], {}), **row})
+    datasets = _task_datasets(data_dir)
 
     tasks_by_id: dict[str, dict] = {t["hedtsk_id"]: t for t in tasks}
     processes_by_id: dict[str, dict] = {p["process_id"]: p for p in processes}

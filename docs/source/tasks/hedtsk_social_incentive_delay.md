@@ -98,15 +98,6 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Reward anticipation](../processes/reward_anticipation_and_motivation.md#hed-reward-anticipation)
-- [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
-- [Incentive salience](../processes/reward_anticipation_and_motivation.md#hed-incentive-salience)
-- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
-
 ## Key references
 
 - Spreckelmeyer, K. N., Krach, S., Kohls, G., Rademacher, L., Irmak, A., Konrad, K., ... & Gründer, G. (2009). Anticipation of monetary and social reward differently activates mesolimbic brain structures in men and women. *Social Cognitive and Affective Neuroscience*, 4(2), 158-165. ([DOI](https://doi.org/10.1093/scan/nsn051), [PubMed](https://pubmed.ncbi.nlm.nih.gov/19174537/))

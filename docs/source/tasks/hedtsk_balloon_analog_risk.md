@@ -96,16 +96,6 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Risk processing](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing)
-- [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
-- [Reward anticipation](../processes/reward_anticipation_and_motivation.md#hed-reward-anticipation)
-- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
-- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-
 ## Key references
 
 - Lejuez, C. W., Read, J. P., Kahler, C. W., et al. (2002). Evaluation of a behavioral measure of risk taking: The Balloon Analogue Risk Task (BART). *Journal of Experimental Psychology: Applied*, 8(2), 75-84. ([DOI](https://doi.org/10.1037/1076-898x.8.2.75), [PubMed](https://pubmed.ncbi.nlm.nih.gov/12075692/))

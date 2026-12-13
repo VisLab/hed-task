@@ -88,15 +88,6 @@ The forms of the task that studies use, each described in full.
     - Combined with: <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A second speeded classification whose stimulus follows the first at a varied short interval)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
-- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
-- [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
-- [Motor preparation](../processes/motor_preparation_timing_and_execution.md#hed-motor-preparation)
-
 ## Key references
 
 - Pashler, H. (1994). Dual-task interference in simple tasks: Data and theory. *Psychological Bulletin*, 116(2), 220-244. ([DOI](https://doi.org/10.1037/0033-2909.116.2.220), [PubMed](https://pubmed.ncbi.nlm.nih.gov/7972591/))

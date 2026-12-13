@@ -74,17 +74,6 @@ The forms of the task that studies use, each described in full.
 - [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Image rating task: base form; 3 differences (draft model)
 - [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Emotion elicitation by film clips with ratings: base form; 5 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
-- [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
-- [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
-
 ## Key references
 
 - Sabatinelli, D., Bradley, M. M., Fitzsimmons, J. R., & Lang, P. J. (2005). Parallel amygdala and inferotemporal activation reflect emotional intensity and fear relevance. *NeuroImage*, 24(4), 1265-1270. ([DOI](https://doi.org/10.1016/j.neuroimage.2004.12.015), [PubMed](https://pubmed.ncbi.nlm.nih.gov/15670706/))
@@ -100,4 +89,10 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [International Affective Picture System](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949aca) (close match)
 
 - CogPO: [Subjective Emotional Picture Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Subjective_Emotional_Picture_Discrimination_Paradigm) (close match)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- FACED - Finer-grained Affective Computing EEG Dataset: [10.82901/nemar.nm000112](https://doi.org/10.82901/nemar.nm000112)
 

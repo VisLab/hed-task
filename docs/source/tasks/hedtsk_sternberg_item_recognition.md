@@ -118,16 +118,6 @@ The forms of the task that studies use, each described in full.
 - [Pavlov and Kotchoubey (2020)](../papers/pavlov_2020_electrophysiological_underpinnings_variation.md), Retention task: new variant; 2 differences (draft model)
 - [Pavlov and Kotchoubey (2020)](../papers/pavlov_2020_electrophysiological_underpinnings_variation.md), Manipulation task: new variant; 2 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
-- [Verbal working memory](../processes/short_term_and_working_memory.md#hed-verbal-working-memory)
-- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
-
 ## Key references
 
 - Sternberg, S. (1966). High-speed scanning in human memory. *Science*, 153(3736), 652-654. ([DOI](https://doi.org/10.1126/science.153.3736.652), [PubMed](https://pubmed.ncbi.nlm.nih.gov/5939936/))

@@ -143,16 +143,6 @@ The forms of the task that studies use, each described in full.
 
 - [Pavlov et al. (2022)](../papers/pavlov_2022_pupillometry_electroencephalography_digit.md), Digit span task, memory condition: base form; 4 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Verbal working memory](../processes/short_term_and_working_memory.md#hed-verbal-working-memory)
-- [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
-- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
-- [Manipulation](../processes/short_term_and_working_memory.md#hed-manipulation)
-- [Chunking](../processes/short_term_and_working_memory.md#hed-chunking)
-
 ## Key references
 
 - Baddeley, A. D. (1986). *Working Memory*. Oxford University Press. ([DOI](https://doi.org/10.1016/s0166-4115(08)61202-9))
@@ -165,4 +155,10 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a0d)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- EEG, pupillometry, ECG and photoplethysmography, and behavioral data in the digit span task and rest: [10.82901/nemar.on003838](https://doi.org/10.82901/nemar.on003838)
 

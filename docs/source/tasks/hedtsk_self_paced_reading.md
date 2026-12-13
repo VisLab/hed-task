@@ -72,25 +72,16 @@ The forms of the task that studies use, each described in full.
   - Earlier words stay on screen after each press so the reader can look back.
   - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-* - <span id="variation-maze-task"></span>Maze Task
-  - At every position two words are shown and the participant chooses the one that continues the sentence correctly, so choice time replaces reading time.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A two-alternative continuation choice at every word)
 * - <span id="variation-self-paced-reading-task-original-form"></span>Self-Paced Reading Task, original form
   - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
   - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-sentence-maze"></span>Sentence Maze
+  - At every position two words are shown and the participant chooses the one that continues the sentence correctly, so choice time replaces reading time.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A two-alternative continuation choice at every word)
 ```
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Discourse processing](../processes/language_comprehension_and_production.md#hed-discourse-processing)
-- [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing)
-- [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access)
-- [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition)
 
 ## Key references
 

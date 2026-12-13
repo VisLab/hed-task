@@ -90,16 +90,6 @@ The forms of the task that studies use, each described in full.
 
 - [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Two-world reward learning task (dataset label rew): new variant; 5 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Model-based learning](../processes/associative_learning_and_reinforcement.md#hed-model-based-learning)
-- [Model-free learning](../processes/associative_learning_and_reinforcement.md#hed-model-free-learning)
-- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
-- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
-- [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
-
 ## Key references
 
 - Daw, N. D., Gershman, S. J., Seymour, B., Dayan, P., & Dolan, R. J. (2011). Model-based influences on humans' choices and striatal prediction errors. *Neuron*, 69(6), 1204-1215. ([DOI](https://doi.org/10.1016/j.neuron.2011.02.027), [PubMed](https://pubmed.ncbi.nlm.nih.gov/21435563/))

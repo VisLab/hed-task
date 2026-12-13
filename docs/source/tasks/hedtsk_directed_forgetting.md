@@ -105,16 +105,6 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Recognition](../processes/long_term_memory.md#hed-recognition)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Directed forgetting](../processes/long_term_memory.md#hed-directed-forgetting)
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-- [Metacognitive control](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-control)
-
 ## Key references
 
 - Bjork, R. A. (1970). Positive forgetting: The noninterference of items intentionally forgotten. *Journal of Verbal Learning and Verbal Behavior*, 9(3), 255-268. ([DOI](https://doi.org/10.1016/s0022-5371(70)80059-7))

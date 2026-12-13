@@ -153,16 +153,6 @@ The forms of the task that studies use, each described in full.
 - [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Symbol search (dataset label symbolSearch): new variant; 5 differences (draft model)
 - [Shirazi et al. (2024)](../papers/shirazi_2024_hbn_eeg_fair.md), Symbol Search (dataset label symbolSearch): new variant; 5 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Feature-based attention](../processes/selective_and_sustained_attention.md#hed-feature-based-attention)
-- [Spatial attention](../processes/selective_and_sustained_attention.md#hed-spatial-attention)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-- [Object-based attention](../processes/selective_and_sustained_attention.md#hed-object-based-attention)
-
 ## Key references
 
 - Treisman, A., & Gelade, G. (1980). A feature-integration theory of attention. *Cognitive Psychology*, 12(1), 97-136. ([DOI](https://doi.org/10.1016/0010-0285(80)90005-5), [PubMed](https://pubmed.ncbi.nlm.nih.gov/7351125/))

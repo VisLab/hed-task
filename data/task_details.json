@@ -579,12 +579,12 @@
       "Antisaccade",
       "Anti-Saccade"
     ],
-    "short_definition": "Participants must suppress a prepotent saccade toward a peripheral cue and generate a voluntary saccade to the opposite location; errors and saccade latency index oculomotor inhibition.",
-    "description": "The Anti-Saccade Task measures voluntary control over reflexive eye movements. Participants fixate centrally while a peripheral stimulus suddenly appears in the left or right visual field. Instead of looking toward the stimulus (the reflexive prosaccade), participants must look in the opposite direction (antisaccade). This requires inhibiting the automatic orienting response and generating a volitional saccade. Performance is measured by antisaccade accuracy, latency, and the rate of prosaccadic intrusions (errors). The task indexes voluntary oculomotor control and prefrontal inhibitory function.",
+    "short_definition": "Looking away from a suddenly appearing peripheral stimulus, against looking toward it; errors toward the stimulus and their latencies measure voluntary control over reflexive eye movements.",
+    "description": "The participant fixates a central point while a stimulus appears suddenly in the periphery, and must look away from it, to the mirror-opposite place, instead of at it. Looking at the stimulus is the reflexive response and has to be suppressed; the share of errors toward the stimulus and the time taken to look away measure voluntary control over eye movements. Forms add a control in which the participant looks toward the stimulus.",
     "inclusion_test": {
       "procedure": [
-        "A peripheral cue appears.",
-        "Participants must suppress the reflexive saccade toward it and instead generate a voluntary saccade to the mirror-opposite location."
+        "The participant holds gaze on a central fixation point.",
+        "A stimulus appears in the periphery and the participant moves their eyes by a rule that is set in advance or cued: usually to the mirror-opposite place (antisaccade), or toward the stimulus (prosaccade)."
       ],
       "manipulations": [
         "Prosaccade vs. antisaccade blocks or interleaved trials",
@@ -599,7 +599,8 @@
         "Saccade direction errors (% erroneous prosaccades on antisaccade trials)",
         "Saccade latency",
         "Corrective saccade latency"
-      ]
+      ],
+      "comparison": "Eye movements made away from the stimulus (antisaccades) against eye movements made toward it (prosaccades)."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -610,22 +611,10 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "computer_screen",
-        "eye_tracker"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "eccentricity"
     ],
-    "material": "A central fixation point and a stimulus that appears suddenly in the left or right periphery.",
     "combined_with": [
       {
         "task": "hedtsk_fixate",
@@ -636,51 +625,87 @@
     "variants": [
       {
         "variant_id": "hedvar_anti_saccade__original_form",
-        "name": "Anti-Saccade Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Dot Anti-Saccade",
+        "description": "A central point is fixated and a dot appears suddenly at the left or the right. The participant looks to the mirror-opposite side.",
+        "comparison": "Saccades away from the dot against reflexive saccades toward it, which are the errors.",
         "rules": {
           "response_demand": "respond_opposite"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes"
           ],
+          "task_io_device": [
+            "computer_screen",
+            "eye_tracker"
+          ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A central fixation point and a dot that appears suddenly in the left or right periphery."
       },
       {
         "variant_id": "hedvar_anti_saccade__prosaccade_control_condition",
         "name": "Prosaccade (Control Condition)",
-        "note": "The same display but the participant looks toward the cue, so the opposite-response demand is dropped.",
+        "description": "The same display as the anti-saccade task, but the participant looks toward the dot.",
+        "comparison": "Saccades toward the dot, as the baseline for saccades away from it in the other forms.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes"
           ],
+          "task_io_device": [
+            "computer_screen",
+            "eye_tracker"
+          ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A central fixation point and a dot that appears suddenly in the left or right periphery."
       },
       {
         "variant_id": "hedvar_anti_saccade__interleaved_pro_anti_saccade",
         "name": "Interleaved Pro/Anti-Saccade",
-        "note": "Look-toward and look-away trials are mixed in one block and a per-trial cue (often fixation color) says which rule applies.",
+        "description": "Look-toward and look-away trials are mixed in one block, and on each trial a cue, often the color of the fixation point, says which to do.",
+        "comparison": "Look-away trials against look-toward trials, mixed in one block.",
         "rules": {
           "cue": "rule_cue",
           "response_demand": "respond_opposite",
           "rule_stability": "switches_on_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "eye_tracker"
           ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A fixation point whose color cues the rule, and a dot that appears in the periphery.",
         "hed_process_ids": [
           "hed_set_shifting"
         ]
@@ -688,37 +713,64 @@
       {
         "variant_id": "hedvar_anti_saccade__blocked_pro_anti_saccade",
         "name": "Blocked Pro/Anti-Saccade",
-        "note": "Prosaccade and antisaccade trials are run in separate blocks, so within each block the rule is fixed and the task alternates between the base form and the prosaccade control.",
+        "description": "Look-toward trials and look-away trials are run in separate blocks, so the rule is fixed within each block.",
+        "comparison": "Blocks in which the participant looks away against blocks in which the participant looks toward.",
         "rules": {
           "response_demand": "respond_opposite",
           "rule_stability": "changes_by_block"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "eye_tracker"
           ],
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A central fixation point and a dot that appears in the periphery, in separate blocks for each rule."
       },
       {
         "variant_id": "hedvar_anti_saccade__emotional_anti_saccade",
         "name": "Emotional Anti-Saccade",
-        "note": "The peripheral cue is an emotional face or picture instead of a dot; the look-away rule is unchanged.",
+        "description": "The stimulus that appears in the periphery is an emotional face or picture instead of a dot, and the participant looks to the mirror-opposite side.",
+        "comparison": "Looks away from emotional stimuli against looks away from neutral ones.",
         "rules": {
           "response_demand": "respond_opposite"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "faces",
             "pictures"
           ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "eye_tracker"
+          ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Emotional and neutral faces or pictures that appear in the periphery.",
         "hed_process_ids": [
           "hed_attentional_capture"
         ]
@@ -726,19 +778,31 @@
       {
         "variant_id": "hedvar_anti_saccade__memory_guided_anti_saccade",
         "name": "Memory-Guided Anti-Saccade",
-        "note": "The cue disappears, its location is held in memory through a delay, and the look-away saccade is made to the remembered mirror location on a later signal.",
+        "description": "The stimulus disappears, and after a delay and a signal the participant looks to the remembered mirror-opposite location.",
+        "comparison": "Looks away made from memory against looks away made while the stimulus is visible.",
         "rules": {
           "reference": "held_in_mind",
           "response_demand": "respond_opposite"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes"
           ],
+          "task_io_device": [
+            "computer_screen",
+            "eye_tracker"
+          ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A central fixation point and a dot that disappears, with a delay before the signal to look.",
         "hed_process_ids": [
           "hed_spatial_working_memory"
         ],
@@ -749,18 +813,30 @@
       {
         "variant_id": "hedvar_anti_saccade__double_step_anti_saccade",
         "name": "Double-Step Anti-Saccade",
-        "note": "A second cue arrives, or the target jumps, while the first saccade is being planned or executed, so the participant must re-program a response already under way.",
+        "description": "A second stimulus appears, or the target jumps, while the first look is being planned or has begun, and the participant must redirect the look.",
+        "comparison": "Looks after a jump or a second stimulus against looks without one.",
         "rules": {
           "response_demand": "respond_opposite"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes"
           ],
+          "task_io_device": [
+            "computer_screen",
+            "eye_tracker"
+          ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A central fixation point and a dot that jumps or is followed by a second one.",
         "hed_process_ids": [
           "hed_motor_planning"
         ],
@@ -1058,7 +1134,7 @@
       },
       {
         "variant_id": "hedvar_artificial_grammar_learning__production",
-        "name": "Production Task",
+        "name": "String Production",
         "note": "After training the participant writes or types new strings they believe follow the grammar, instead of judging whether given strings follow it.",
         "task_facets": {
           "stimulus_modality": [
@@ -3079,7 +3155,7 @@
       },
       {
         "variant_id": "hedvar_change_detection__continuous_report_precision",
-        "name": "Continuous Report / Precision Task",
+        "name": "Continuous Report / Precision",
         "note": "One location is probed and the participant reproduces the remembered feature on a continuous scale such as a color wheel, instead of judging whether it changed; the spread of the errors measures memory precision.",
         "task_facets": {
           "task_io_device": [
@@ -3939,6 +4015,32 @@
         "hed_process_ids": [
           "hed_attentional_capture"
         ]
+      },
+      {
+        "variant_id": "hedvar_continuous_performance__mackworth_clock",
+        "name": "Mackworth Clock",
+        "description": "A clock hand advances in regular steps and sometimes takes a double step. The participant presses a key only for the double step.",
+        "comparison": "The rare double step, to which the participant responds, against the frequent single steps.",
+        "rules": {
+          "rule_asks": "detect",
+          "stream": "continuous"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ]
+        },
+        "material": "A clock hand that advances in regular steps, with occasional double steps."
       }
     ],
     "source_task_numbers": [
@@ -4654,7 +4756,7 @@
       },
       {
         "variant_id": "hedvar_delay_discounting__experiential_discounting",
-        "name": "Experiential Discounting Task",
+        "name": "Experiential Discounting",
         "note": "Delays are seconds to a minute and are actually waited out, with the reward delivered after each wait, so outcomes are experienced rather than only described.",
         "rules": {
           "tradeoff": "amount_vs_delay"
@@ -7289,11 +7391,12 @@
       "Flanker",
       "Flanker Task"
     ],
-    "short_definition": "A central target flanked by congruent or incongruent distractors; RT and error differences index selective attention and conflict resolution.",
-    "description": "The Eriksen Flanker Task measures selective attention and the ability to inhibit responses to irrelevant flanking stimuli. Participants view a brief display of five items arranged horizontally, with a central target flanked by two non-target items on each side. The central target requires a specific response, while flanking items may be congruent (same response), incongruent (opposite response), or neutral. Participants respond via speeded button press while ignoring flankers. The flanker compatibility effect (slowed RT and increased errors on incongruent trials) indexes the degree of response competition and the efficiency of attentional filtering.",
+    "short_definition": "Responding to a central target while ignoring flanking items that agree with it, conflict with it or are neutral; the cost of conflicting flankers measures selective attention.",
+    "description": "The participant responds to a central target item and ignores the items that flank it. The flankers call for the same response as the target, for a different one, or for none. Responses are slower and less accurate when the flankers conflict with the target, and the size of that cost shows how well attention is focused on the target. Forms differ in what the items are: arrows, letters, colors, digits or emotional faces.",
     "inclusion_test": {
       "procedure": [
-        "Participants identify a central target (arrow or letter) flanked by congruent, incongruent, or neutral distractors."
+        "A target item is shown in the middle of a row of flanking items.",
+        "The participant responds to the target by a fixed rule and ignores the flankers."
       ],
       "manipulations": [
         "Flanker congruency",
@@ -7301,14 +7404,16 @@
         "Proportion congruent",
         "Response deadline",
         "Stimulus type (arrows, letters, color patches, digits, emotional faces or pictures)",
-        "Added no-go signal on a minority of trials"
+        "Added no-go signal on a minority of trials",
+        "Target display shown to one side (added location conflict)"
       ],
       "measurements": [
         "RT and accuracy",
         "Congruency effect (incongruent - congruent RT)",
         "Delta plots (interference across RT distribution)",
         "Conflict adaptation (Gratton effect)"
-      ]
+      ],
+      "comparison": "Trials on which the flankers call for a different response than the target against trials on which they call for the same response or for none."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -7319,58 +7424,99 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials",
-        "deadline_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "proportion_congruent",
       "spatial_separation"
     ],
-    "material": "A row of five items, a central arrow or letter between flankers that call for the same response, the opposite response or neither.",
     "variants": [
       {
         "variant_id": "hedvar_eriksen_flanker__original_form",
-        "name": "Eriksen Flanker Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written."
+        "name": "Arrow Flanker",
+        "description": "A row of five arrows is shown. The participant presses the key for the direction of the central arrow while the arrows on each side point the same way, point the other way, or are replaced by neutral marks.",
+        "comparison": "Flankers pointing the other way against flankers pointing the same way or neutral.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "symbols"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A row of five items: a central arrow between flankers that point the same way, point the other way, or are neutral marks."
       },
       {
         "variant_id": "hedvar_eriksen_flanker__letter_flanker",
         "name": "Letter Flanker",
-        "note": "Letters replace arrows with an arbitrary letter-to-key mapping; the original 1974 form.",
+        "description": "A row of letters is shown. The participant presses one key for the central letters assigned to it and the other key for the rest, while the flanking letters are assigned to the same key, to the other key, or to neither.",
+        "comparison": "Flanking letters assigned to the other key against flanking letters assigned to the same key or to neither.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A central letter between flanking letters that are assigned to the same response, the other response or neither."
       },
       {
         "variant_id": "hedvar_eriksen_flanker__color_flanker",
         "name": "Color Flanker",
-        "note": "The response is to the color of a central patch while flanking patches share the color or carry the other response's color.",
+        "description": "A central colored patch is shown between flanking patches. The participant responds to the color of the central patch while the flanking patches show the same color or the color assigned to the other response.",
+        "comparison": "Flanking patches in the other response's color against flanking patches in the same color.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A central colored patch between flanking patches of the same color or of the other response's color."
       },
       {
         "variant_id": "hedvar_eriksen_flanker__emotional_flanker",
         "name": "Emotional Flanker",
-        "note": "The central item and flankers are expressive faces or pictures and the participant classifies the central emotion.",
+        "description": "A central expressive face or picture is shown between flanking faces or pictures. The participant classifies the emotion of the central one while the flankers show the same emotion or a different one.",
+        "comparison": "Flankers showing a different emotion against flankers showing the same emotion.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "faces",
             "pictures"
@@ -7381,8 +7527,20 @@
           ],
           "social_aspect": [
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Expressive faces or pictures in a row, the central one flanked by the same or another emotion.",
         "hed_process_ids": [
           "hed_emotion_recognition"
         ]
@@ -7390,23 +7548,88 @@
       {
         "variant_id": "hedvar_eriksen_flanker__numerical_flanker",
         "name": "Numerical Flanker",
-        "note": "Digits replace arrows and the participant classifies the central digit against a boundary (larger or smaller than 5) while flanking digits fall on the same or the other side.",
+        "description": "A central digit is shown between flanking digits. The participant decides whether the central digit is larger or smaller than 5 while the flanking digits fall on the same side of 5 or on the other.",
+        "comparison": "Flanking digits on the other side of 5 against flanking digits on the same side.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "numbers"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A central digit between flanking digits that are larger or smaller than 5."
       },
       {
         "variant_id": "hedvar_eriksen_flanker__combined_flanker_go_no_go",
         "name": "Combined Flanker + Go/No-Go",
-        "note": "On a minority of trials a display feature signals that no response should be made, so responding is withheld under flanker conflict.",
+        "description": "A row of arrows is shown as in the arrow flanker, but on a minority of trials a feature of the display says that no response is to be made. Otherwise the participant responds to the central arrow and ignores the flankers.",
+        "comparison": "Trials on which the response is withheld, and trials with conflicting and with agreeing flankers on which it is made, against one another.",
         "rules": {
           "response_demand": "withhold_on_some"
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "symbols"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Rows of arrows, a display feature marking the trials on which no response is made.",
         "hed_process_ids": [
           "hed_response_inhibition"
         ]
+      },
+      {
+        "variant_id": "hedvar_eriksen_flanker__hybrid_simon_flanker",
+        "name": "Hybrid Simon-Flanker",
+        "description": "A colored shape appears at one side with flanking shapes around it. The participant responds to the color of the central shape and ignores both where it is and the flankers.",
+        "comparison": "Trials on which the location and the flankers conflict with the response against trials on which they agree with it.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "eccentricity"
+        ],
+        "material": "A colored central shape with flanking shapes, at the left or the right of the screen."
       }
     ],
     "source_task_numbers": [
@@ -10035,12 +10258,12 @@
       "Brief IAT",
       "BIAT"
     ],
-    "short_definition": "Speeded categorization of stimuli belonging to two target concepts and two evaluative attributes using shared response keys; congruence-condition RT difference indexes implicit association.",
-    "description": "Participants rapidly classify stimuli from four categories using two response keys. Two categories are target concepts (e.g., \"flowers\" vs. \"insects\") and two are evaluative attributes (e.g., \"pleasant\" vs. \"unpleasant\"). In the critical comparison, one block pairs congruent categories on the same key (flowers + pleasant) and another pairs incongruent categories (flowers + unpleasant). The IAT effect - faster responding in the congruent block - is interpreted as reflecting the strength of automatic associations between the concepts and attributes. Greenwald et al. (1998) introduced the IAT as a measure of implicit attitudes, and it has become one of the most widely administered psychological tests, with applications spanning racial bias, self-esteem, clinical anxiety, consumer preferences, and political attitudes.",
+    "short_definition": "Sorting items from two concepts and two attributes under pairings that fit or oppose the participant's associations; the difference in speed measures the strength of those associations.",
+    "description": "The participant sorts items from four categories - two target concepts and two attributes - with two response keys. In some blocks each target concept shares a key with one attribute, and in others with the other attribute. Responding is faster when the pairing fits the participant's associations, and the difference in speed between the pairings is read as the strength of the association between concept and attribute.",
     "inclusion_test": {
       "procedure": [
-        "Participants sort stimuli from two target categories (e.g., Black/White faces) and two attribute categories (e.g., pleasant/unpleasant words) using two response keys.",
-        "Critical comparison is between compatible and incompatible pairings."
+        "Items from two target categories and two attribute categories are shown one at a time.",
+        "The participant assigns each item to its category by a response, under a pairing of target and attribute categories that is set one way in some blocks or trials and the other way in others."
       ],
       "manipulations": [
         "Target-attribute pairing (compatible vs. incompatible blocks)",
@@ -10054,7 +10277,8 @@
       "measurements": [
         "IAT D-score (standardized RT difference between incompatible and compatible blocks)",
         "Error rates"
-      ]
+      ],
+      "comparison": "Responding under the pairing of each target category with the attribute expected to go with it (compatible) against responding under the opposite pairing (incompatible)."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -10062,28 +10286,23 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "trial_structure": [
-        "fixed_time_trials",
-        "blocked_trials"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_trials"
     ],
-    "material": "Exemplars of two target categories (such as flowers and insects, or Black and White faces) and two attribute categories (pleasant and unpleasant words).",
     "variants": [
       {
         "variant_id": "hedvar_implicit_association__original_form",
-        "name": "Implicit Association Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Race IAT",
+        "description": "Black and White faces and pleasant and unpleasant words appear one at a time. The participant presses one key for Black faces and pleasant words together and the other key for White faces and unpleasant words, and in other blocks the pairing is reversed.",
+        "comparison": "Pairing each racial group with pleasant words against pairing it with unpleasant words.",
         "rules": {
           "rule_stability": "changes_by_block"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words",
             "faces"
@@ -10098,19 +10317,28 @@
             "keys_or_buttons",
             "computer_screen"
           ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Black and White faces, and pleasant and unpleasant words."
       },
       {
         "variant_id": "hedvar_implicit_association__gender_science_iat",
         "name": "Gender-Science IAT",
-        "note": "Male and female names or faces are paired with science and liberal-arts words, so the contrast measures a gender-field stereotype rather than valence.",
+        "description": "Male and female names or faces and science and liberal-arts words appear one at a time. The participant presses one key for male items together with science words and the other for female items together with them, in separate blocks.",
+        "comparison": "Pairing male with science and female with liberal arts against the reverse pairing.",
         "rules": {
           "rule_stability": "changes_by_block"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words",
             "faces"
@@ -10122,19 +10350,28 @@
             "keys_or_buttons",
             "computer_screen"
           ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Male and female names or faces, and words about science and about the liberal arts."
       },
       {
         "variant_id": "hedvar_implicit_association__self_esteem_iat",
         "name": "Self-Esteem IAT",
-        "note": "Self and other pronouns replace the social target categories, paired with pleasant and unpleasant words.",
+        "description": "Words for the self (such as I, me) and for others (such as they, them) appear with pleasant and unpleasant words. The participant sorts them with self sharing a key with pleasant words in some blocks and with unpleasant words in others.",
+        "comparison": "Pairing self with pleasant words against pairing self with unpleasant words.",
         "rules": {
           "rule_stability": "changes_by_block"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words"
           ],
@@ -10145,23 +10382,32 @@
             "keys_or_buttons",
             "computer_screen"
           ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "Self and other pronouns, and pleasant and unpleasant words.",
         "hed_process_ids": [
           "hed_self_referential_processing"
         ]
       },
       {
         "variant_id": "hedvar_implicit_association__go_no_go_association_task_gnat",
-        "name": "Go/No-Go Association Task (GNAT)",
-        "note": "The participant presses one key for items in the target pairing and withholds for everything else, so detection sensitivity replaces the two-key sort.",
+        "name": "Go/No-Go Association (GNAT)",
+        "description": "Items appear one at a time. The participant presses a key for items that belong to a target pairing, for example a category together with pleasant words, and makes no response to all other items.",
+        "comparison": "Hits and false alarms when a target category is paired with pleasant words against when it is paired with unpleasant words.",
         "rules": {
           "response_demand": "withhold_on_some",
           "rule_stability": "changes_by_block"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words",
             "faces"
@@ -10176,10 +10422,15 @@
             "keys_or_buttons",
             "computer_screen"
           ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "Items of a target category and of attribute categories (faces and words), one at a time.",
         "hed_process_ids": [
           "hed_response_inhibition"
         ]
@@ -10187,12 +10438,16 @@
       {
         "variant_id": "hedvar_implicit_association__recoding_free_iat_iat_rf",
         "name": "Recoding-Free IAT (IAT-RF)",
-        "note": "Four keys, one per category, and a per-trial instruction says which keys are relevant, so the mapping is cued trial by trial instead of fixed for a block.",
+        "description": "Four keys are used, one for each category. A prompt on every trial says which keys apply, so the pairing of target and attribute changes from trial to trial instead of from block to block.",
+        "comparison": "Responses under one pairing of a target category with an attribute against the other pairing, changing trial by trial.",
         "rules": {
           "cue": "rule_cue",
           "rule_stability": "switches_on_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words",
             "faces"
@@ -10207,10 +10462,15 @@
             "keys_or_buttons",
             "computer_screen"
           ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "Items of two target and two attribute categories, with a prompt before each item naming the keys that apply.",
         "hed_process_ids": [
           "hed_set_shifting"
         ]
@@ -10218,11 +10478,15 @@
       {
         "variant_id": "hedvar_implicit_association__developmental_child_iat",
         "name": "Developmental / Child IAT",
-        "note": "All categories are pictures, instructions are spoken, there are fewer trials, and children sort on large buttons or a touch screen.",
+        "description": "Children sort pictures with spoken instructions, on large buttons or a touch screen, in fewer trials. The pairing of target and attribute categories is reversed between blocks.",
+        "comparison": "Pairing a target category with pleasant pictures against pairing it with unpleasant pictures.",
         "rules": {
           "rule_stability": "changes_by_block"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
           ],
@@ -10237,10 +10501,15 @@
             "keys_or_buttons",
             "touch_surface"
           ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
           "population": [
             "children"
           ]
-        }
+        },
+        "material": "Pictures for every category, with spoken instructions."
       }
     ],
     "source_task_numbers": [
@@ -11007,7 +11276,7 @@
       },
       {
         "variant_id": "hedvar_iowa_gambling__soochow_gambling_task_sgt",
-        "name": "Soochow Gambling Task (SGT)",
+        "name": "Soochow Gambling (SGT)",
         "note": "A named redesign whose only change is a payoff schedule that pits win frequency against win amount.",
         "task_facets": {
           "stimulus_type": [
@@ -13547,7 +13816,7 @@
       },
       {
         "variant_id": "hedvar_motor_sequence_learning__finger_opposition",
-        "name": "Finger Opposition Task",
+        "name": "Finger Opposition",
         "note": "The thumb touches the other fingers in a fixed order with no keys or screen; the sequence is given by instruction.",
         "rules": {
           "movement": "sequence",
@@ -15027,12 +15296,12 @@
       "Global-Local Task",
       "Navon Letters"
     ],
-    "short_definition": "Hierarchical letters in which large letters are composed of small ones; RT differences between global and local identification index attentional scope.",
-    "description": "The Navon Task investigates hierarchical processing in vision using compound stimuli - large (global) letters composed of smaller (local) letters (e.g., a large \"H\" made of small \"S\" letters). Participants identify either the global or local letter depending on instruction. The robust finding of global precedence shows faster identification of global than local forms, with global-to-local interference exceeding local-to-global interference. The task dissociates dorsal/ventral visual stream contributions and is sensitive to hemispheric specialization (left hemisphere for local, right for global processing).",
+    "short_definition": "Reporting the whole or the parts of a hierarchical figure while ignoring the other level; the cost of conflict between the levels measures global and local processing.",
+    "description": "The participant reports a letter or shape at one level of a hierarchical figure - a large form made of small forms - and ignores the form at the other level. The forms at the two levels are the same or different, so the ignored level agrees with the response or conflicts with it. Reporting the large form is usually faster than reporting the small ones, and a conflicting large form disturbs the report of the small ones more than the reverse; the task shows the order in which the levels of a scene are processed.",
     "inclusion_test": {
       "procedure": [
-        "A large letter (global) composed of small letters (local) is presented.",
-        "Participants identify the letter at the designated level (global or local)."
+        "A hierarchical figure is shown: a whole made of smaller parts.",
+        "The participant responds to the figure at the designated level, the whole or the parts, and ignores the other level."
       ],
       "manipulations": [
         "Target level (global, local, divided across both)",
@@ -15048,7 +15317,8 @@
         "Global precedence effect (faster global)",
         "Asymmetric interference (global disrupts local more than reverse)",
         "Congruency effect"
-      ]
+      ],
+      "comparison": "Reports of the whole against reports of the parts, and trials on which the other level conflicts with the response against trials on which it agrees."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -15059,17 +15329,13 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "Large letters made of small letters (such as an H made of S's), the same or a different letter at the two levels.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_navon__original_form",
-        "name": "Navon Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Letter Navon",
+        "description": "A large letter made of small letters is shown. In each block the participant names the large letter or the small letters, and the letter at the other level is the same or a different one.",
+        "comparison": "Trials on which the letters at the two levels differ against trials on which they are the same, for reports of the large letter and of the small letters.",
         "rules": {
           "rule_stability": "changes_by_block"
         },
@@ -15087,13 +15353,18 @@
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Large letters made of small letters (such as an H made of S's), the same or a different letter at the two levels."
       },
       {
         "variant_id": "hedvar_navon__mixed_cued_navon",
         "name": "Mixed/Cued Navon",
-        "note": "A cue on each trial says which level to report, so the level switches trial by trial instead of being fixed per block.",
+        "description": "A cue before each figure says whether to report the large letter or the small letters, so the level to report changes from trial to trial.",
+        "comparison": "Trials on which the level to report changes against trials on which it repeats.",
         "rules": {
           "cue": "rule_cue",
           "rule_stability": "switches_on_cue"
@@ -15112,8 +15383,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Large letters made of small letters, each preceded by a cue naming the level to report.",
         "hed_process_ids": [
           "hed_set_shifting"
         ]
@@ -15121,7 +15396,15 @@
       {
         "variant_id": "hedvar_navon__divided_attention_navon",
         "name": "Divided Attention Navon",
-        "note": "The target may appear at either level, or both levels must be reported, so attention is divided across both levels instead of set to one.",
+        "description": "The target letter may be at the large level or at the small level, or both levels must be reported, so the participant attends to both levels at once.",
+        "comparison": "Targets at the large level against targets at the small level, when either is possible.",
+        "combined_with": [
+          {
+            "game_type": "respond_to_rule",
+            "how": "throughout",
+            "note": "The target may be at the global or the local level, and both are monitored."
+          }
+        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -15135,15 +15418,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "The target may be at the global or the local level, and both are monitored."
-          }
-        ],
+        "material": "Large letters made of small letters, with the target at either level.",
         "hed_process_ids": [
           "hed_divided_attention"
         ]
@@ -15151,7 +15431,8 @@
       {
         "variant_id": "hedvar_navon__sparse_vs_dense_local_elements",
         "name": "Sparse vs. Dense Local Elements",
-        "note": "The number and spacing of the small letters is varied, which weakens the global advantage when elements are sparse.",
+        "description": "The number and spacing of the small letters that make up the large letter vary, and the participant reports the large letter or the small letters.",
+        "comparison": "Figures made of few, widely spaced small letters against figures made of many, closely spaced ones.",
         "rules": {
           "rule_stability": "changes_by_block"
         },
@@ -15169,8 +15450,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Large letters made of sparse or dense small letters.",
         "candidates": [
           "cand_uncaptured__navon_task__sparse_vs_dense_local_elements"
         ]
@@ -15178,7 +15463,8 @@
       {
         "variant_id": "hedvar_navon__emotional_navon",
         "name": "Emotional Navon",
-        "note": "The compound figure is a large expressive face built from small expressive faces and the participant reports the emotion at the cued level.",
+        "description": "A large face made of small faces is shown, each expressing an emotion, and the participant reports the emotion shown at the cued level.",
+        "comparison": "Trials on which the emotions at the two levels differ against trials on which they agree.",
         "rules": {
           "rule_stability": "changes_by_block"
         },
@@ -15190,6 +15476,13 @@
             "faces",
             "pictures"
           ],
+          "emotional_aspect": [
+            "emotional_stimuli",
+            "explicit_emotion_task"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
@@ -15198,14 +15491,11 @@
             "fixed_time_trials",
             "blocked_trials"
           ],
-          "emotional_aspect": [
-            "emotional_stimuli",
-            "explicit_emotion_task"
-          ],
-          "social_aspect": [
-            "social_stimuli"
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Large expressive faces made of small expressive faces.",
         "hed_process_ids": [
           "hed_emotion_recognition"
         ]
@@ -15213,7 +15503,8 @@
       {
         "variant_id": "hedvar_navon__auditory_navon_analogs",
         "name": "Auditory Navon Analogs",
-        "note": "The hierarchy is a melody built from short note patterns and the participant judges either the contour or the local pattern.",
+        "description": "A melody is built from short patterns of notes. The participant judges either the overall contour of the melody or the pattern of the short note groups.",
+        "comparison": "Judgments of the contour of the whole melody against judgments of the local note pattern.",
         "rules": {
           "rule_stability": "changes_by_block"
         },
@@ -15232,8 +15523,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Melodies built from short note patterns.",
         "hed_process_ids": [
           "hed_auditory_perception"
         ]
@@ -15241,7 +15536,8 @@
       {
         "variant_id": "hedvar_navon__navon_figures_with_shapes",
         "name": "Navon Figures with Shapes",
-        "note": "Geometric shapes replace letters at both levels so reading plays no part.",
+        "description": "A large shape made of small shapes is shown, and the participant reports the large shape or the small ones, so that reading plays no part.",
+        "comparison": "Trials on which the shapes at the two levels differ against trials on which they are the same.",
         "rules": {
           "rule_stability": "changes_by_block"
         },
@@ -15259,8 +15555,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Large geometric shapes made of small geometric shapes."
       }
     ],
     "source_task_numbers": [
@@ -21706,7 +22006,7 @@
       },
       {
         "variant_id": "hedvar_reading_the_mind_in_the_eyes__dynamic_eyes",
-        "name": "Dynamic Eyes Task",
+        "name": "Dynamic Eyes",
         "note": "Short video clips of the eye region in motion replace the still photographs; the four-word choice is unchanged.",
         "task_facets": {
           "stimulus_type": [
@@ -24076,13 +24376,12 @@
       "Simon Effect Task",
       "Spatial Compatibility"
     ],
-    "short_definition": "Non-spatial feature (e.g. color) dictates a left/right response while task-irrelevant stimulus location varies; RT cost on incongruent trials indexes spatial response conflict.",
-    "description": "The Simon Task measures the effect of spatial stimulus-response correspondence on performance. Participants respond to a non-spatial stimulus attribute (e.g., color: press left for red, right for blue) while the stimulus appears on either the left or right side of the screen. When stimulus location corresponds with the assigned response side (congruent), responses are faster and more accurate than when they do not correspond (incongruent). The Simon effect reflects automatic activation of a spatially corresponding response that must be overridden when incongruent. The task is a foundational paradigm for studying stimulus-response compatibility and dimensional overlap.",
+    "short_definition": "Responding by a non-spatial feature of a stimulus that appears on the left or right; the cost of a stimulus on the side opposite the response measures spatial response conflict.",
+    "description": "The participant responds with a key on the left or the right to a feature of a stimulus that has nothing to do with where it is, such as its color or pitch, while the stimulus appears on one side or the other. Responses are faster and more accurate when the stimulus is on the same side as the response key than when it is on the opposite side, although its location is irrelevant; the difference shows how strongly the location of a stimulus pulls on the response.",
     "inclusion_test": {
       "procedure": [
-        "Stimuli varying on a non-spatial attribute (color, shape) appear on the left or right.",
-        "Participants respond with spatially mapped keys.",
-        "On incongruent trials, stimulus location conflicts with response location."
+        "Stimuli that differ in a non-spatial feature appear on the left or the right.",
+        "The participant responds to the non-spatial feature with a key on the left or the right, so that the location of the stimulus agrees or conflicts with the response side."
       ],
       "manipulations": [
         "Spatial congruency (stimulus side matches or conflicts with response side)",
@@ -24092,50 +24391,60 @@
         "Accessory tone (same side, opposite side, center)",
         "Prior stimulus-response mapping (reversed training or instruction)",
         "Number of participants (joint vs. individual)",
-        "Added flankers around the lateral stimulus",
         "Stimulus type (emotional faces or words)"
       ],
       "measurements": [
         "Simon effect (RT difference: incongruent - congruent)",
         "Accuracy",
         "Delta-plot analysis of time-course of interference"
-      ]
+      ],
+      "comparison": "Trials on which the stimulus is on the side opposite the response key against trials on which it is on the same side."
     },
     "game_type": "respond_to_rule",
+    "rules": {
+      "competitor": "irrelevant_dimension"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "eccentricity",
       "proportion_congruent"
     ],
-    "material": "Stimuli that differ in color, shape or pitch and appear on the left or the right of the screen, or sound in the left or the right ear.",
     "variants": [
       {
         "variant_id": "hedvar_simon__original_form",
-        "name": "Simon Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
-        "rules": {
-          "competitor": "irrelevant_dimension"
-        }
+        "name": "Visual Simon",
+        "description": "A colored shape appears on the left or the right of the screen. The participant presses the left key for one color and the right key for the other, and ignores where the shape is.",
+        "comparison": "Shapes on the side opposite the response key against shapes on the same side.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Colored shapes appearing on the left or the right of the screen."
       },
       {
         "variant_id": "hedvar_simon__auditory_simon",
-        "name": "Auditory Simon Task",
-        "note": "A tone in the left or right ear is classified by pitch, so the irrelevant location is the ear of presentation.",
-        "rules": {
-          "competitor": "irrelevant_dimension"
-        },
+        "name": "Auditory Simon",
+        "description": "A tone sounds in the left or the right ear. The participant presses the left or the right key according to the pitch of the tone and ignores the ear it came to.",
+        "comparison": "Tones in the ear opposite the response key against tones in the same ear.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -24147,18 +24456,25 @@
             "computer_screen",
             "keys_or_buttons",
             "headphones"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "High and low tones presented to the left or the right ear.",
         "hed_process_ids": [
           "hed_auditory_perception"
         ]
       },
       {
         "variant_id": "hedvar_simon__simon_task_with_accessory_stimuli",
-        "name": "Simon Task with Accessory Stimuli",
-        "note": "An irrelevant tone sounds together with the visual stimulus from the same side, the opposite side or the center, acting as an alerting event (simultaneous, not in advance).",
+        "name": "Simon with Accessory Stimuli",
+        "description": "A shape appears at one side and the participant responds by its color, while an irrelevant tone sounds with it from the same side, the opposite side or the center. The participant ignores the tone.",
+        "comparison": "Trials with the stimulus or its accompanying tone on the side opposite the response against trials with them on the same side.",
         "rules": {
-          "competitor": "irrelevant_dimension",
           "cue": "alerting_cue"
         },
         "task_facets": {
@@ -24174,8 +24490,15 @@
             "computer_screen",
             "keys_or_buttons",
             "headphones"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Colored shapes at the left or right, each with a tone from the same side, the opposite side or the center.",
         "hed_process_ids": [
           "hed_alerting",
           "hed_auditory_perception"
@@ -24183,60 +24506,48 @@
       },
       {
         "variant_id": "hedvar_simon__joint_simon",
-        "name": "Joint Simon Task",
-        "note": "Two people sit side by side, each owning one key and one color, so each performs a go/no-go task while the position conflict reappears.",
+        "name": "Joint Simon",
+        "description": "Two people sit side by side, each with one key and one of the two colors. Each responds only to their own color and makes no response to the other, while the stimulus appears on either side.",
+        "comparison": "Stimuli on the side of the other person against stimuli on the participant's own side.",
         "rules": {
-          "competitor": "irrelevant_dimension",
           "response_demand": "withhold_on_some"
         },
         "task_facets": {
-          "social_aspect": [
-            "social_interaction"
-          ],
           "stimulus_modality": [
             "visual"
           ],
           "stimulus_type": [
             "shapes"
           ],
+          "social_aspect": [
+            "social_interaction"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Colored shapes at the left or the right of the screen, one color for each of the two people.",
         "hed_process_ids": [
           "hed_self_other_distinction",
           "hed_response_inhibition"
         ]
       },
       {
-        "variant_id": "hedvar_simon__hybrid_simon_flanker",
-        "name": "Hybrid Simon-Flanker Task",
-        "note": "The lateral stimulus is also surrounded by flankers, so its irrelevant location and the neighbouring items both compete with the response on the same trial.",
-        "rules": {
-          "competitor": "neighbouring_items"
-        },
+        "variant_id": "hedvar_simon__emotional_simon",
+        "name": "Emotional Simon",
+        "description": "Emotional faces or words appear on the left or the right. The participant presses a key according to the emotion of the item, so that the side of the item or its emotion may conflict with the response.",
+        "comparison": "Emotional items whose location or emotion conflicts with the response against items whose location or emotion agrees with it.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
           ],
-          "stimulus_type": [
-            "shapes"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_simon__emotional_simon",
-        "name": "Emotional Simon Task",
-        "note": "Emotional faces or words appear left or right and the response is based on their emotion, or the keys carry positive and negative meanings so emotional content conflicts with the response.",
-        "rules": {
-          "competitor": "irrelevant_dimension"
-        },
-        "task_facets": {
           "stimulus_type": [
             "faces",
             "words"
@@ -24248,14 +24559,18 @@
           "social_aspect": [
             "social_stimuli"
           ],
-          "stimulus_modality": [
-            "visual"
-          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Emotional faces or words at the left or the right of the screen.",
         "hed_process_ids": [
           "hed_emotion_recognition"
         ]
@@ -24263,22 +24578,27 @@
       {
         "variant_id": "hedvar_simon__mouse_tracking_simon",
         "name": "Mouse-Tracking Simon",
-        "note": "The response is a mouse movement to an upper-left or upper-right target and the cursor path is the measure; the trial design is unchanged.",
-        "rules": {
-          "competitor": "irrelevant_dimension"
-        },
+        "description": "A shape appears at the left or the right and the participant moves the mouse cursor to a target in the upper left or the upper right according to its color. The path of the cursor is recorded.",
+        "comparison": "Cursor paths for shapes on the side opposite the correct target against shapes on the same side.",
         "task_facets": {
-          "task_io_device": [
-            "computer_screen",
-            "mouse"
-          ],
           "stimulus_modality": [
             "visual"
           ],
           "stimulus_type": [
             "shapes"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "mouse"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Colored shapes at the left or the right, with response targets in the upper corners of the screen."
       }
     ],
     "source_task_numbers": [
@@ -25191,12 +25511,12 @@
       "Stop-Signal",
       "Stop Signal"
     ],
-    "short_definition": "Choice RT task in which an occasional stop signal requires response cancellation; stop-signal reaction time (SSRT) estimates inhibitory latency.",
-    "description": "The Stop-Signal Task measures the ability to inhibit a prepotent motor response after it has been initiated. Participants perform a primary go task (button press to go signals) but on a subset of trials, a stop signal (auditory tone or visual cue) appears after a variable delay (stop-signal delay, SSD), instructing them to cancel their response. SSD is adjusted dynamically using a staircase procedure converging on 50% inhibition probability. The key measure is stop-signal reaction time (SSRT), estimated using the race model framework, which indexes the latency of the internal inhibitory process.",
+    "short_definition": "Making a speeded response that must be cancelled when a stop signal follows; the stop-signal reaction time measures how fast a response under way can be stopped.",
+    "description": "On most trials the participant makes a speeded response to a go stimulus. On some trials a stop signal follows after a delay and the participant must cancel the response. Because the response is already under way, stopping is a race between going and stopping, and the time a participant needs to stop - the stop-signal reaction time - is estimated from how stopping becomes less successful as the delay grows.",
     "inclusion_test": {
       "procedure": [
-        "On most trials, participants make a speeded response to a go stimulus.",
-        "On a minority of trials, a stop signal (tone or visual cue) appears after the go stimulus, instructing them to withhold their response."
+        "On most trials, the participant makes a speeded response to a go stimulus.",
+        "On a minority of trials, a stop signal appears after a delay and tells the participant to cancel the response."
       ],
       "manipulations": [
         "Stop-signal delay (SSD, adjusted by staircase)",
@@ -25210,7 +25530,8 @@
         "Stop-signal reaction time (SSRT, estimated via race model)",
         "Go RT",
         "Probability of stopping at each SSD"
-      ]
+      ],
+      "comparison": "Trials on which a stop signal requires the response to be cancelled against trials on which there is no stop signal."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -25221,29 +25542,25 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual",
-        "auditory"
-      ],
-      "stimulus_type": [
-        "symbols",
-        "tones"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "target_probability"
     ],
-    "material": "A go stimulus on every trial and, on a minority of trials, a stop signal (a tone or a visual cue) after a variable delay.",
     "variants": [
       {
         "variant_id": "hedvar_stop_signal__original_form",
-        "name": "Stop-Signal Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Staircase Stop-Signal",
+        "description": "The participant presses a key quickly for each go stimulus. On a minority of trials a tone or visual signal comes after a delay that is lengthened after a successful stop and shortened after a failed one, so that stopping succeeds about half the time.",
+        "comparison": "Stop trials against go trials, at delays set by the participant's performance.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "symbols",
+            "tones"
+          ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons",
@@ -25252,14 +25569,27 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A go stimulus on every trial and, on a minority of trials, a stop signal (a tone or a visual cue) after a delay set by a staircase."
       },
       {
         "variant_id": "hedvar_stop_signal__fixed_ssd_procedure",
         "name": "Fixed SSD Procedure",
-        "note": "The stop signal comes at a few preset delays instead of a delay adjusted to the participant's performance.",
+        "description": "The stop signal comes at a few preset delays that do not depend on the participant's performance.",
+        "comparison": "Stop trials at each preset delay against go trials.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "symbols",
+            "tones"
+          ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons",
@@ -25267,14 +25597,27 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A go stimulus on every trial and a stop signal on a minority of trials, at a few preset delays."
       },
       {
         "variant_id": "hedvar_stop_signal__stop_change",
-        "name": "Stop-Change Task",
-        "note": "On signal trials the planned response is cancelled and a different one made instead, a response demand the vocabulary lacks (cancel and replace rather than cancel).",
+        "name": "Stop-Change",
+        "description": "On signal trials the participant cancels the planned response and makes a different one instead.",
+        "comparison": "Trials on which the response is cancelled and replaced against go trials.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "symbols",
+            "tones"
+          ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons",
@@ -25283,8 +25626,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A go stimulus on every trial and a signal on a minority of trials that calls for a different response.",
         "hed_process_ids": [
           "hed_response_selection"
         ],
@@ -25295,11 +25642,20 @@
       {
         "variant_id": "hedvar_stop_signal__proactive_vs_reactive_inhibition_manipulation",
         "name": "Proactive vs. Reactive Inhibition Manipulation",
-        "note": "A cue or block instruction announces how likely a stop signal is on coming trials, the same demand-probability cue proposed for Cued Go/No-Go.",
+        "description": "A cue or a block instruction says how likely a stop signal is on the coming trials, and the participant otherwise does the stop-signal task.",
+        "comparison": "Responses when a stop signal is likely against responses when it is unlikely.",
         "rules": {
           "cue": "demand_probability_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "symbols",
+            "tones"
+          ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons",
@@ -25308,8 +25664,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A go stimulus on every trial, a stop signal on a minority, and a cue or instruction about how likely it is.",
         "hed_process_ids": [
           "hed_proactive_control"
         ]
@@ -25317,8 +25677,17 @@
       {
         "variant_id": "hedvar_stop_signal__stop_signal_in_reaching_saccade_tasks",
         "name": "Stop-Signal in Reaching/Saccade Tasks",
-        "note": "The response to be cancelled is an arm reach or a saccade rather than a key press; only effector and recording change.",
+        "description": "The response to be cancelled is an arm reach or an eye movement instead of a key press, and a stop signal tells the participant to cancel it.",
+        "comparison": "Stop trials against go trials, for reaches or saccades.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "symbols",
+            "tones"
+          ],
           "task_io_device": [
             "computer_screen",
             "headphones",
@@ -25327,17 +25696,30 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A target to reach or look at on every trial and a stop signal on a minority of trials."
       },
       {
         "variant_id": "hedvar_stop_signal__context_dependent_stop_signal",
         "name": "Context-Dependent Stop-Signal",
-        "note": "A display feature such as background color is paired with a stop probability, and the participant learns the pairing rather than being told it.",
+        "description": "A display feature, such as the background color, goes with a probability of a stop signal that the participant is not told and learns from experience.",
+        "comparison": "Responses in contexts that predict a stop signal against contexts that do not.",
         "rules": {
           "cue": "demand_probability_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "symbols",
+            "tones"
+          ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons",
@@ -25346,8 +25728,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A go stimulus on every trial, a stop signal on a minority, and a background color tied to the stop probability.",
         "hed_process_ids": [
           "hed_proactive_control",
           "hed_associative_learning"
@@ -26456,13 +26842,12 @@
       "SART",
       "Sustained Attention to Response"
     ],
-    "short_definition": "Speeded responses to frequent non-targets with withholding on rare targets; commission errors and RT variability index sustained attention lapses.",
-    "description": "The Sustained Attention to Response Task is a Go/No-Go variant specifically designed to measure sustained attention failures and mind-wandering. Participants respond (button press) to every digit presented (1-9) except for one designated target digit (typically \"3\"), to which they must withhold their response. Digits are presented at a fixed rate (e.g., every 1150 ms), and the high frequency of Go responses (89%) creates a monotonous, routinized response pattern that promotes attentional lapses. Errors of commission (responding to the No-Go target) serve as the primary index of attention failure. The SART has become the standard behavioral measure for studying mind-wandering, task-unrelated thought, and attentional lapses.",
+    "short_definition": "Responding to every item of a long, steady stream except a rare one; mistakes on the rare item and response variability measure lapses of sustained attention and mind-wandering.",
+    "description": "Items appear one after another at a steady, brisk pace over a long run, and the participant responds to every item except one rare item, for which the response is withheld. The long run of routine responses makes responding automatic, so that lapses of attention show up as mistakes on the rare item and as irregular response times. Probes can be added to ask what the participant was thinking.",
     "inclusion_test": {
       "procedure": [
-        "Single digits (1-9) are presented one at a time.",
-        "Participants respond to every digit except a designated target (typically 3).",
-        "The high go-probability induces a prepotent response tendency."
+        "Items are presented one after another at a steady rate over a long run.",
+        "The participant responds to every item except a rare one, for which the response is withheld."
       ],
       "manipulations": [
         "Target digit identity",
@@ -26479,39 +26864,39 @@
         "Omission errors",
         "RT variability",
         "Thought-probe responses (mind wandering frequency)"
-      ]
+      ],
+      "comparison": "Responses to the rare item against responses to the frequent items."
     },
     "game_type": "respond_to_rule",
+    "rules": {
+      "response_demand": "withhold_on_some"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_targets",
       "session_duration"
     ],
-    "material": "Single digits 1-9 shown one at a time at a fixed rate, one of them (typically 3) the no-go target.",
     "variants": [
       {
         "variant_id": "hedvar_sustained_attention_to_response__original_form",
-        "name": "Sustained Attention to Response Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
-        "rules": {
-          "response_demand": "withhold_on_some"
-        },
+        "name": "Digit SART",
+        "description": "Digits 1 to 9 appear one at a time at a fixed rate. The participant presses a key for every digit except 3, for which the response is withheld.",
+        "comparison": "The rare no-go digit against the frequent go digits.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "numbers"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "fixed_time_trials"
@@ -26519,64 +26904,84 @@
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Single digits 1-9 shown one at a time at a fixed rate, one of them (typically 3) the no-go target."
       },
       {
         "variant_id": "hedvar_sustained_attention_to_response__sart_with_thought_probes",
         "name": "SART with Thought Probes",
-        "note": "At unpredictable points the stream pauses and the participant reports what they were just thinking, inserting a self-report into the ongoing task.",
-        "rules": {
-          "response_demand": "withhold_on_some"
-        },
-        "task_facets": {
-          "stimulus_type": [
-            "numbers"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
+        "description": "The digit task is run as usual, but at unpredictable moments the stream stops and the participant reports what they were thinking just before.",
+        "comparison": "Thought reports of mind-wandering against reports of being on task, with the behavior just before each.",
         "combined_with": [
           {
             "game_type": "report_on_self",
             "how": "inserted",
             "note": "A thought probe interrupts the stream."
           }
-        ]
+        ],
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Single digits shown one at a time at a fixed rate, with thought probes between them."
       },
       {
         "variant_id": "hedvar_sustained_attention_to_response__perceptual_sart",
         "name": "Perceptual SART",
-        "note": "Shapes, colors or oriented lines replace the digits, with one of them as the withhold item.",
-        "rules": {
-          "response_demand": "withhold_on_some"
-        },
+        "description": "Shapes, colors or oriented lines replace the digits, and one of them is the item to hold back for.",
+        "comparison": "The rare no-go item against the frequent go items.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes"
           ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials"
           ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Shapes, colors or oriented lines shown one at a time, one of them the no-go target."
       },
       {
         "variant_id": "hedvar_sustained_attention_to_response__sustained_attention_task_with_response_switching",
-        "name": "Sustained Attention Task with Response Switching",
-        "note": "The key-press rule changes periodically during the run, so the participant tracks the current rule while still withholding on the rare item.",
+        "name": "Sustained Attention with Response Switching",
+        "description": "The rule for the key press changes from time to time during the run, so the participant follows the current rule while still holding back for the rare item.",
+        "comparison": "The rare no-go item against the frequent go items, across changes of rule.",
         "rules": {
-          "response_demand": "withhold_on_some",
           "rule_stability": "switches_on_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "numbers"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "fixed_time_trials"
@@ -26585,40 +26990,26 @@
             "young_adults"
           ]
         },
+        "material": "Single digits shown one at a time, with a response rule that changes during the run.",
         "hed_process_ids": [
           "hed_set_shifting"
         ]
       },
       {
-        "variant_id": "hedvar_sustained_attention_to_response__sustained_attention_with_clock",
-        "name": "Sustained Attention with Clock Task",
-        "note": "A clock hand advances in regular jumps and the participant presses only when it double-jumps, a continuous detection task with a rare target rather than a go/no-go stream (this is the Mackworth Clock, arguably a different task listed as a variation).",
-        "rules": {
-          "rule_asks": "detect",
-          "stream": "continuous"
-        },
-        "task_facets": {
-          "stimulus_type": [
-            "shapes"
-          ],
-          "trial_structure": [
-            "continuous_recording"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        }
-      },
-      {
         "variant_id": "hedvar_sustained_attention_to_response__child_adapted_sart",
         "name": "Child-Adapted SART",
-        "note": "Pictures of animals or objects replace the digits and the pace is slowed for children.",
-        "rules": {
-          "response_demand": "withhold_on_some"
-        },
+        "description": "Pictures of animals or objects replace the digits and the pace is slower. Children press for every picture except the one to hold back for.",
+        "comparison": "The rare no-go picture against the frequent go pictures.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "fixed_time_trials"
@@ -26626,7 +27017,8 @@
           "population": [
             "children"
           ]
-        }
+        },
+        "material": "Pictures of animals or objects shown one at a time, one of them the no-go picture."
       }
     ],
     "source_task_numbers": [
@@ -31573,7 +31965,7 @@
       },
       {
         "variant_id": "hedvar_wason_selection__wason_2_4_6_task_related",
-        "name": "Wason 2-4-6 Task (Related)",
+        "name": "Wason 2-4-6 (Related)",
         "note": "A different rule-discovery task: the participant proposes number triples, is told whether each fits a hidden rule, and finally states the rule.",
         "task_facets": {
           "stimulus_type": [
@@ -31788,13 +32180,12 @@
       "Weapons Task",
       "Payne Task"
     ],
-    "short_definition": "Speeded categorization of tools vs weapons primed by faces of varying race; congruence effects index implicit racial bias in perception.",
-    "description": "Participants view face primes (typically Black and White faces, presented briefly) followed by target objects that are either weapons (guns, knives) or non-threatening objects (tools, household items). Participants must rapidly classify the target object while ignoring the face prime. The paradigm measures implicit racial bias through two routes: behavioral errors (misclassifying tools as weapons more often after Black face primes) and EEG markers of error monitoring (enhanced ERN on racially biased error trials). The ERN enhancement on bias-consistent errors indicates that the anterior cingulate cortex detects the conflict between egalitarian goals and automatic stereotype-driven responses, with ERN amplitude predicting subsequent behavioral correction. This paradigm bridges social psychology, implicit cognition, and cognitive neuroscience by providing a neural signature of bias detection.",
+    "short_definition": "Quickly classifying an object as a weapon or a harmless item while the social group of a person shown with it is irrelevant; errors that depend on the group measure bias.",
+    "description": "The participant quickly classifies an object, for example as a weapon or a harmless tool, while the face of a person, shown just before the object or in the same picture, is irrelevant to the answer. The social group of the person shown affects errors and speed, which reveals a bias between the group and the category of the object.",
     "inclusion_test": {
       "procedure": [
-        "A face (Black or White) is flashed briefly, followed by an object (weapon or tool).",
-        "Participants classify the object.",
-        "Racial bias is indexed by differential accuracy or speed."
+        "A person's face, from one of two social groups, is shown just before an object or in the same picture as it.",
+        "The participant classifies the object, for example as a weapon or a tool, under time pressure."
       ],
       "manipulations": [
         "Face race",
@@ -31807,7 +32198,8 @@
         "Error rate for weapon/tool by face race",
         "RT differences",
         "Shooter bias (shoot/don't-shoot variants)"
-      ]
+      ],
+      "comparison": "Classifications of objects when the person shown belongs to one social group against classifications when the person belongs to the other group."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -31815,78 +32207,108 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "social_aspect": [
-        "social_stimuli"
-      ],
-      "trial_structure": [
-        "fixed_time_trials",
-        "deadline_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "A briefly shown Black or White face followed by a picture of a weapon (gun, knife) or a tool.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_weapons_identification__original_form",
-        "name": "Weapons Identification Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Face-Prime Weapons Identification",
+        "description": "A Black or a White face is flashed briefly and replaced by a picture of a weapon or a tool. The participant presses a key to say which it was, within a short deadline.",
+        "comparison": "Weapon and tool classifications after Black faces against after White faces.",
         "rules": {
           "competitor": "preceding_prime"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "faces"
           ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A briefly shown Black or White face followed by a picture of a weapon (gun, knife) or a tool."
       },
       {
         "variant_id": "hedvar_weapons_identification__first_person_shooter_task_correll_et_al_2002",
-        "name": "First-Person Shooter Task (Correll et al., 2002)",
-        "note": "Face and object are combined in one photograph of a man holding a gun or a harmless object, so the race competitor is an irrelevant dimension of the judged picture rather than a preceding prime, and the shoot/don't-shoot response is made within a deadline.",
+        "name": "First-Person Shooter (Correll et al., 2002)",
+        "description": "A photograph shows a man holding either a gun or a harmless object. The participant presses a key to shoot or not to shoot, within a deadline.",
+        "comparison": "Decisions to shoot at Black men against White men, armed and unarmed.",
         "rules": {
           "competitor": "irrelevant_dimension"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
+          ],
+          "social_aspect": [
+            "social_stimuli"
           ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Photographs of Black and White men, each holding a gun or a harmless object."
       },
       {
         "variant_id": "hedvar_weapons_identification__weapons_task_in_virtual_reality",
-        "name": "Weapons Task in Virtual Reality",
-        "note": "The shooter scenes are presented in an immersive virtual environment and the participant aims and pulls a trigger on a hand-held controller.",
+        "name": "Weapons Identification in Virtual Reality",
+        "description": "The scenes are shown in an immersive virtual environment. The participant aims a hand-held controller and pulls its trigger to shoot, or holds back, at a person who holds a weapon or a harmless object.",
+        "comparison": "Decisions to shoot after Black faces against White faces, for weapons and for harmless objects.",
         "rules": {
           "competitor": "preceding_prime"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
           ],
           "task_io_device": [
             "immersive_display",
             "handheld_controller"
           ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
           "experimental_environment": [
             "virtual_world"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Virtual scenes with a Black or White face and a weapon or a tool."
       }
     ],
     "source_task_numbers": [
@@ -33575,7 +33997,7 @@
       },
       {
         "variant_id": "hedvar_effort_based_decision_making__grip_force_effort",
-        "name": "Grip-Force Effort Task",
+        "name": "Grip-Force Effort",
         "note": "The effort is a hand-grip squeeze at a stated share of the participant's maximum, accepted or rejected offer by offer or chosen between offers.",
         "rules": {
           "option_set": "two_described",
@@ -33638,7 +34060,7 @@
       },
       {
         "variant_id": "hedvar_effort_based_decision_making__progressive_ratio",
-        "name": "Progressive Ratio Task",
+        "name": "Progressive Ratio",
         "note": "The two-offer choice is replaced by a single escalating response requirement that the participant may abandon at any time; the breakpoint is the measure.",
         "rules": {
           "option_set": "one_option_with_stop",
@@ -33669,7 +34091,7 @@
       },
       {
         "variant_id": "hedvar_effort_based_decision_making__demand_selection",
-        "name": "Demand Selection Task",
+        "name": "Demand Selection",
         "note": "Two unlabeled options lead to the same kind of task, differing only in how often the task switches; nothing is paid and the difference is learned by experience, so the choice weighs effort alone.",
         "motivators": {
           "incentive": [
@@ -33698,7 +34120,7 @@
       },
       {
         "variant_id": "hedvar_effort_based_decision_making__apple_gathering",
-        "name": "Apple-Gathering Task",
+        "name": "Apple-Gathering",
         "note": "A foraging structure in which each press on a tree yields fewer apples than the last and the participant decides when to leave for the next tree at a travel-time cost, so the choice is stay-or-leave with experienced diminishing returns.",
         "rules": {
           "option_set": "one_option_with_stop"
@@ -36411,12 +36833,12 @@
       "Stimulus-Response Compatibility Imitation Task",
       "Action Observation Compatibility Task"
     ],
-    "short_definition": "Execute an instructed finger movement while observing a congruent or incongruent action performed by another person; the congruency effect (faster responses on congruent trials) indexes automatic imitation and the cost of inhibiting observed-action representations.",
-    "description": "The Imitation-Inhibition Task (Brass, Bekkering, Wohlschlager, & Prinz, 2000) measures the involuntary tendency to copy observed actions and the executive cost of suppressing that tendency. Participants are cued to perform a simple action (e.g., lift the index finger when a number '1' appears) while simultaneously viewing a task-irrelevant video of another person's hand performing either the same action (congruent), a different action (incongruent, e.g., lifting the middle finger), or no action (neutral/static hand). The congruency effect -- faster and more accurate responses on congruent than incongruent trials -- indexes automatic imitation, while the interference effect (incongruent minus neutral) specifically indexes the inhibitory cost of suppressing the observed action. The paradigm is grounded in common-coding / ideomotor theory (Prinz, 1997): perceiving an action activates the same motor representations as executing it, creating response conflict when the observed and instructed actions differ. The task has become a standard probe of the human mirror system and self-other distinction. The automatic imitation effect is modulated by animacy (stronger for human than robotic agents), social context (in-group vs. out-group models), empathy, and developmental stage (weaker in young children, inverted-U trajectory). Clinical applications include autism spectrum conditions (mixed findings on reduced automatic imitation) and schizophrenia (impaired self-other distinction).",
+    "short_definition": "Making an instructed action while perceiving another's action that matches or conflicts with it; the cost of conflict measures automatic imitation and its suppression.",
+    "description": "The participant makes a simple instructed action while perceiving another person's action that is irrelevant to the task and that either matches the instructed action, differs from it, or is absent. Responses are faster and more accurate when the observed action matches, because perceiving an action activates the same movement; the cost of a mismatch shows how much that tendency has to be suppressed. The task is used to probe automatic imitation and the distinction between self and other.",
     "inclusion_test": {
       "procedure": [
-        "Participants perform an instructed action (e.g., finger lift) in response to a symbolic cue while simultaneously observing a task-irrelevant video or animation of another agent performing a congruent, incongruent, or neutral action.",
-        "Optional: A training phase before the test pairs an observed index-finger lift with a middle-finger response and the reverse."
+        "The participant makes an instructed action in response to a cue.",
+        "At the same time the participant perceives another agent's action, which is irrelevant to the task and matches the instructed action, differs from it, or is absent."
       ],
       "manipulations": [
         "Congruency (observed action matches vs. mismatches instructed action)",
@@ -36433,7 +36855,8 @@
         "Facilitation effect (neutral minus congruent)",
         "Congruency effect magnitude as individual-difference measure",
         "EEG mu-suppression as neural index of motor simulation"
-      ]
+      ],
+      "comparison": "Trials on which the observed action differs from the instructed action against trials on which it matches it or is absent."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -36441,20 +36864,16 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "A digit cue (such as 1) naming the finger to lift, shown over a video of another person's hand lifting the same or a different finger or staying still.",
+    "task_facets": {},
     "candidates": [
       "cand_respond_to_rule__competitor__observed_action"
     ],
     "variants": [
       {
         "variant_id": "hedvar_imitation_inhibition__original_form",
-        "name": "Imitation-Inhibition Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Finger-Lift Imitation-Inhibition",
+        "description": "A digit tells the participant which finger to lift while a video shows another person's hand lifting the same finger, lifting a different finger, or staying still. The participant ignores the video.",
+        "comparison": "A hand lifting a different finger than the instructed one against a hand lifting the same finger or staying still.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -36472,16 +36891,28 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A digit cue (such as 1) naming the finger to lift, shown over a video of a hand lifting the same or a different finger or staying still."
       },
       {
         "variant_id": "hedvar_imitation_inhibition__kinematic_paradigm_kilner_task",
-        "name": "Kinematic Paradigm (Kilner Task)",
-        "note": "The participant makes continuous, repeated arm movements while watching a person or a robot move in the same or a perpendicular direction, and the variability of the participant's movement is the measure.",
+        "name": "Kinematic Paradigm (Kilner)",
+        "description": "The participant repeatedly moves an arm back and forth while watching a person or a robot move an arm in the same direction or at right angles. The steadiness of the participant's own movement is measured.",
+        "comparison": "Variability of the participant's movement while watching movement in the same direction against watching movement at right angles.",
         "rules": {
           "stream": "continuous"
         },
+        "combined_with": [
+          {
+            "game_type": "produce_movement",
+            "how": "throughout",
+            "note": "Continuous self-paced arm movements replace the cued finger lifts."
+          }
+        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -36494,20 +36925,18 @@
           ],
           "trial_structure": [
             "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "produce_movement",
-            "how": "throughout",
-            "note": "Continuous self-paced arm movements replace the cued finger lifts."
-          }
-        ]
+        "material": "Videos or live movements of a person's or a robot's arm moving in the same direction as the participant's or at right angles to it."
       },
       {
         "variant_id": "hedvar_imitation_inhibition__vocal_stimulus_response_compatibility",
         "name": "Vocal Stimulus-Response Compatibility",
-        "note": "The participant hears a syllable while instructed to say the same or a different syllable; the heard syllable is the observed action.",
+        "description": "The participant hears a syllable while preparing to say a syllable aloud that is either the same or different. The heard syllable takes the place of the observed action.",
+        "comparison": "A heard syllable that differs from the instructed one against a heard syllable that matches it.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -36522,16 +36951,21 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Spoken syllables, heard while a syllable to say is shown on the screen.",
         "hed_process_ids": [
           "hed_speech_perception"
         ]
       },
       {
         "variant_id": "hedvar_imitation_inhibition__controlled_imitation_task_reverse",
-        "name": "Controlled Imitation Task (Reverse)",
-        "note": "Trial by trial the participant is told either to imitate the observed movement or to make the instructed movement regardless, so the rule is cued and switches across trials.",
+        "name": "Controlled Imitation (Reverse)",
+        "description": "On each trial the participant is told either to imitate the movement they see or to make the instructed movement regardless, while a video shows a hand lifting the same finger or a different finger.",
+        "comparison": "Trials on which the observed movement conflicts with the response against trials on which it agrees, under each of the two instructions.",
         "rules": {
           "cue": "rule_cue",
           "rule_stability": "switches_on_cue"
@@ -36553,8 +36987,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A digit cue naming the finger to lift, an instruction to imitate or not, and a video of a hand lifting the same or a different finger.",
         "hed_process_ids": [
           "hed_set_shifting"
         ]
@@ -37237,7 +37675,7 @@
       },
       {
         "variant_id": "hedvar_self_paced_reading__maze",
-        "name": "Maze Task",
+        "name": "Sentence Maze",
         "note": "At every position two words are shown and the participant chooses the one that continues the sentence correctly, so choice time replaces reading time.",
         "task_facets": {
           "stimulus_modality": [
@@ -38288,7 +38726,8 @@
         "Baseline neural activity for contrast with task blocks",
         "Fixation stability (gaze dispersion, saccade and blink counts) when eye-tracked",
         "Fixation breaks during the other task's trials"
-      ]
+      ],
+      "comparison": "Looking at the fixation target during the block against the blocks of other tasks it serves as a baseline for."
     },
     "game_type": "hold_state",
     "motivators": {
@@ -38296,32 +38735,34 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "symbols"
-      ],
-      "task_io_device": [
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "continuous_recording"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "block_duration"
     ],
-    "material": "A fixation cross or dot at the center of the screen, on a blank or static background.",
     "variants": [
       {
         "variant_id": "hedvar_fixate__original_form",
-        "name": "Fixate Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written."
+        "name": "Fixation Cross Block",
+        "description": "A fixation cross or dot is shown at the center of a blank or static background for the whole block. The participant keeps looking at it and makes no response.",
+        "comparison": "Looking at the fixation target during the block against the blocks of other tasks it serves as a baseline for.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "symbols"
+          ],
+          "task_io_device": [
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A fixation cross or dot at the center of the screen, on a blank or static background."
       }
     ],
     "source_task_numbers": [],

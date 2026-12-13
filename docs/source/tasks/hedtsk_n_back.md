@@ -111,16 +111,6 @@ The forms of the task that studies use, each described in full.
 - [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), N-back task, 1- to 3-back (dataset label NB): base form; 1 difference (draft model)
 - [Moerel et al. (2025)](../papers/moerel_2025_collaborative_rule_learning.md), Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): new variant; 4 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
-- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
-- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
-- [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
-
 ## Key references
 
 - Jonides, J., Schumacher, E. H., Smith, E. E., Koeppe, R. A., Awh, E., Minoshima, S., & Mintun, M. A. (1997). The role of parietal cortex in verbal working memory. *Journal of Neuroscience*, 17(13), 5282-5288. ([DOI](https://doi.org/10.1523/jneurosci.18-13-05026.1998))
@@ -145,8 +135,7 @@ This task is designed to engage the following processes:
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
 
 - Executive Functionning Study for Assessing the Effect of Neurofeedback: [10.82901/nemar.on004350](https://doi.org/10.82901/nemar.on004350)
-- Executive Functionning Study for Assessing the Effect of Neurofeedback: [10.82901/nemar.on004350](https://doi.org/10.82901/nemar.on004350)
-- Executive Functionning Study for Assessing the Effect of Neurofeedback: [10.82901/nemar.on004350](https://doi.org/10.82901/nemar.on004350)
+- Collaborative rule learning promotes interbrain information alignment: [10.82901/nemar.on006802](https://doi.org/10.82901/nemar.on006802)
 
 Datasets that may run the task, not yet checked:
 

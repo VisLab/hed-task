@@ -107,15 +107,6 @@ The forms of the task that studies use, each described in full.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
-- [Valuation](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-valuation)
-- [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
-- [Reciprocity](../processes/social_cognition_and_strategic_social_choice.md#hed-reciprocity)
-
 ## Key references
 
 - Harbaugh, W. T., Mayr, U., & Burghart, D. R. (2007). Neural responses to taxation and voluntary giving reveal motives for charitable donations. *Science*, 316(5831), 1622-1625. ([DOI](https://doi.org/10.1126/science.1140738), [PubMed](https://pubmed.ncbi.nlm.nih.gov/17569866/))

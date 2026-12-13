@@ -83,16 +83,6 @@ The forms of the task that studies use, each described in full.
 - [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Active condition: numerosity judgment followed by a confidence rating (dataset task label main): new task, compared with the base form; 10 differences (draft model)
 - [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Simultaneous choice and confidence condition (follow-up experiment 1): new task, compared with the base form; 3 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Perceptual decision making](../processes/perceptual_decision_making_evidence_accumulation.md#hed-perceptual-decision-making)
-- [Motion perception](../processes/face_and_object_perception.md#hed-motion-perception)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-
 ## Key references
 
 - Britten, K. H., Shadlen, M. N., Newsome, W. T., & Movshon, J. A. (1992). The analysis of visual motion: A comparison of neuronal and psychophysical performance. *Journal of Neuroscience*, 12(12), 4745-4765. ([DOI](https://doi.org/10.1523/jneurosci.12-12-04745.1992), [PubMed](https://pubmed.ncbi.nlm.nih.gov/1464765/))
@@ -111,6 +101,10 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [dot motion task](https://www.cognitiveatlas.org/task/id/trm_4f244ad7dcde7)
 
 ### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Disentangling the origins of confidence in speeded perceptual judgments through multimodal imaging: [10.82901/nemar.on002158](https://doi.org/10.82901/nemar.on002158)
 
 Datasets that may run the task, not yet checked:
 
