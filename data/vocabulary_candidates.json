@@ -2032,9 +2032,9 @@
       "candidate_id": "cand_respond_to_rule__target_rate__frequent_target",
       "kind": "rule_value",
       "definition": "Frequent target. For Continuous Performance Task / Gradual-Onset CPT (gradCPT).",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "single use",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-13: target_stimulus_rate has the value `frequent` (its default), and the gradCPT, whose target is frequent, was moved to the Sustained Attention to Response Task.",
       "seen_in": [
         "Continuous Performance Task :: Gradual-Onset CPT (gradCPT)"
       ],
@@ -3658,9 +3658,9 @@
       "candidate_id": "cand_uncaptured__oddball_task__passive_oddball",
       "kind": "uncaptured_difference",
       "definition": "The form changes from respond_to_rule to experience_passively (stream: sounds; instruction: none; report_after: none); no value of response_demand expresses \"never respond\", and this profile is the Mismatch Negativity Task's standard form.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "single use",
-      "discussion": "No response or count is required and the participant may do something else while the sounds play, so there is no job at all.",
+      "discussion": "No response or count is required and the participant may do something else while the sounds play, so there is no job at all. Rejected on 2026-12-13: the Passive Oddball was merged into Tone MMN of the Mismatch Negativity Task, whose game is experience_passively, so no difference is left to capture.",
       "seen_in": [
         "Oddball Task :: Passive Oddball"
       ],

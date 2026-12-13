@@ -5,14 +5,15 @@
 
 **Also known as:** AX-CPT, AX-CPT (Context Processing)
 
-Letters appear in pairs. The participant presses the target key only when an X follows an A; an X after any other letter, or any other letter after an A, gets the non-target key. The participant has to remember the previous letter to respond correctly, and A-then-X pairs are made frequent so that the A creates a strong expectation.
+Items appear in pairs, a cue and then a probe. The participant presses the target key only when a particular probe follows a particular cue, and the other key for every other pair. The participant has to hold the cue in mind to respond correctly, and the target pairs are made frequent so that the cue creates a strong expectation.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Letters are presented in cue-probe pairs. Participants press the target key when an X follows an A and the non-target key for every other cue-probe pair.
+- Does: Items are presented in cue-probe pairs. The participant presses the target key when the target probe follows the target cue, and the non-target key for every other pair.
+- Compares: Pairs that break the target rule through the cue or the probe against pairs that keep it or break it completely.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
@@ -22,13 +23,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-target-probability">target probability</a>
-- Material: Letters in cue-probe pairs, an A or another letter followed by an X or another letter, with A-then-X pairs frequent.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -57,14 +52,22 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+The variation also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 25 75
 :header-rows: 1
 
 * - Variation
   - Description
-* - <span id="variation-ax-continuous-performance-task-original-form"></span>AX Continuous Performance Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+* - <span id="variation-letter-ax-cpt"></span>Letter AX-CPT
+  - Letters appear in pairs. The participant presses the target key only when an X follows an A, and the other key for any other pair. A-then-X pairs are frequent, so that an A makes an X likely.
 ```
 
 ## Studies compared with this task

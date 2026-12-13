@@ -5,14 +5,15 @@
 
 **Also known as:** Attention Network Test, ANT, Clinical Screening ANT
 
-The Attention Network Test (ANT) combines elements of the Posner cueing paradigm and the Eriksen flanker task to provide separate measures of three attention networks in a single task. Participants respond to the direction of a central arrow flanked by congruent or incongruent flankers, with the target preceded by no cue, a center cue, a double cue, or a spatial cue. The ANT yields three independent efficiency scores: alerting (double cue benefit over no cue), orienting (spatial cue benefit over center cue), and executive control (incongruent flanker cost). The task operationalizes Posner's attention network model.
+The participant reports the direction of a central target while a cue may come before it and items beside it may agree or conflict with it. The cue can warn that the target is coming, say where it will appear, or both. Differences in response time between the cue conditions and between the flanker conditions give separate measures of three attention functions: alerting, orienting and executive control.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Flanker task with preceding spatial and temporal cues. Participants identify the direction of a central arrow flanked by congruent or incongruent arrows.
+- Does: A target is shown with items beside it that agree with it or conflict with it, and it may be preceded by a cue that warns of it or says where it will appear. The participant reports the direction of the target as quickly as possible.
+- Compares: Trials with conflicting items beside the target against trials with agreeing items, and trials with a warning or location cue against trials without one.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
 - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
@@ -23,10 +24,8 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
 - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
-- Material: A central arrow between flanking arrows that point the same or the opposite way, preceded by no cue, a center cue, a double cue or a spatial cue.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -60,6 +59,10 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -68,8 +71,9 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-ant-with-emotional-stimuli"></span>ANT with Emotional Stimuli
-  - Emotional pictures or faces serve as cues or replace the neutral flankers; the task is unchanged.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - The participant reports the direction of a central arrow among flanking arrows, but emotional pictures or faces serve as the cues or replace the neutral items beside the target.
+  - - Compares: Emotional against neutral cues or items beside the target, in their effect on the alerting, orienting and conflict measures.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -77,21 +81,24 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
 * - <span id="variation-ant-i-callejas-et-al"></span>ANT-I (Callejas et al.)
-  - The alerting cue becomes a tone and the location cue a separate visual cue, varied independently on every trial so the network effects can interact; the cue types are the same as the standard, only factorially crossed and partly auditory.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - The participant reports the direction of a central arrow among flanking arrows. On every trial a warning tone is present or absent and a visual cue that says where the arrows will appear is present or absent, each independently of the other.
+  - - Compares: Warning against no warning, location cue against no cue, and conflicting against agreeing flanking arrows, crossed in every combination.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-* - <span id="variation-attention-network-task-original-form"></span>Attention Network Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+* - <span id="variation-arrow-ant"></span>Arrow ANT
+  - A row of five arrows is shown above or below a fixation point. The participant presses a key for the direction of the central arrow while the arrows beside it point the same way or the opposite way. Before the arrows there may be no cue, a cue at the fixation point, cues at both possible places, or a cue at the place where the arrows will appear.
+  - - Compares: Opposite-pointing against same-pointing arrows beside the target, and each kind of cue against no cue.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-child-ant"></span>Child ANT
-  - Cartoon fish replace the arrows, trials are slower, feedback is given and the task is framed as feeding the fish.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - A row of cartoon fish is shown and the child presses a key for the direction the central fish faces, as if feeding it, while the fish beside it face the same way or the other way. Trials are slower and the child gets feedback after each one.
+  - - Compares: Fish facing the other way against fish facing the same way, and each kind of cue against no cue.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>

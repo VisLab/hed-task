@@ -5,14 +5,15 @@
 
 **Also known as:** CC Task
 
-Participants perform visual search for a T-shaped target among L-shaped distractors. Critically, half the search displays repeat across blocks (with the target always in the same location within a given repeated display), while the other half are newly generated on each block. Search becomes faster for repeated displays over blocks, even though participants cannot consciously recognize which displays have been repeated. Chun and Jiang (1998) demonstrated that this contextual cueing effect reflects implicit learning and memory for spatial configurations that guide spatial attention to the likely target location. The paradigm has become a standard tool for studying the interface between attention, implicit learning, and long-term memory.
+The participant searches each display for a target and responds to it. Some displays come back across blocks with the target always in the same place, while others are new each time. Search becomes faster on the displays that come back, even though the participant does not notice that they recur, which shows implicit learning of the layout and how it guides attention.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Visual search through letter arrays. Some spatial configurations repeat across blocks while others are novel. Participants find and respond to a target embedded in the display. Optional: After the learning blocks a test phase alters the repeated displays to see whether the speed-up survives.
+- Does: The participant searches each display for a target and responds to it. Some displays repeat across blocks and others are new. Optional: after the learning blocks a test phase alters the repeated displays to see whether the speed-up survives.
+- Compares: Search on displays that repeat across blocks against search on displays that are new.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
 - Cue: Depends on the variation
@@ -23,10 +24,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
-- Material: A T-shaped target among L-shaped distractors, in spatial configurations that either repeat across blocks or are new.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -56,6 +54,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -64,35 +67,41 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-configuration-based-vs-association-based-cc"></span>Configuration-Based vs. Association-Based CC
-  - Either the whole layout repeats or only the pairing of target position with a few distractor positions, to see which is learned.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-* - <span id="variation-contextual-cueing-task-original-form"></span>Contextual Cueing Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - The participant searches letter arrays for the target. In some displays the whole layout repeats; in others only the target's place together with a few of the items near it repeats and the rest of the display is new each time.
+  - - Compares: Search when the whole layout repeats against search when only the target and its neighbours repeat, and against new layouts.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-cross-modal-contextual-cueing"></span>Cross-Modal Contextual Cueing
-  - A sound or touch pattern, rather than the visual layout, is paired with the target location and search speeds up when it plays; the learned sound works as a location cue whose validity is discovered rather than instructed.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
+  - The participant searches letter arrays for the target while a sound or a touch pattern plays. The same sound or pattern always goes with the same target place, and the participant is not told this.
+  - - Compares: Search when the sound or touch pattern that goes with the target place plays against search with a new pattern.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-vibration">vibration</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Somatosensory perception](../processes/face_and_object_perception.md#hed-somatosensory-perception)
 * - <span id="variation-dynamic-contextual-cueing"></span>Dynamic Contextual Cueing
-  - The search items move and what repeats is the motion pattern and the target's final position rather than a static layout.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - The search items move about the display. What comes back across blocks is the pattern of motion and the place where the target ends up, not a fixed layout.
+  - - Compares: Search with a repeated motion pattern against search with a new one.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-letter-array-contextual-cueing"></span>Letter-Array Contextual Cueing
+  - Each display is a set of L shapes with one T, tilted left or right, among them. The participant finds the T and presses the key for its tilt. Half of the layouts repeat across blocks with the T in the same place, and the others are new in each block.
+  - - Compares: Repeated layouts against new layouts.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-semantic-contextual-cueing"></span>Semantic Contextual Cueing
-  - The displays are photographs of real scenes with a target object placed in each, and the scenes repeat across blocks.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - The participant searches photographs of real scenes, each with a small target object placed in it, and responds to the target. The scenes come back across blocks.
+  - - Compares: Search in scenes that repeat against search in new scenes.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-transfer-of-contextual-cueing"></span>Transfer of Contextual Cueing
-  - After the learning blocks a test phase alters the repeated displays (the distractor identities, their number, or the target position) to see whether the speed-up survives.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - After blocks in which some displays repeat, a test phase changes the repeated displays (the identities of the distractors, their number, or the target's place) and the participant searches them as before.
+  - - Compares: Repeated displays that are altered in the test phase against repeated displays left unchanged.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>

@@ -19,7 +19,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: Depends on the variation
-- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Stream: Depends on the variation
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
@@ -62,7 +62,6 @@ Every variation listed here also has, beyond the base form:
 
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 
 ```{list-table}
 :widths: 20 40 40
@@ -75,32 +74,58 @@ Every variation listed here also has, beyond the base form:
   - Pictures of animals or objects replace the digits and the pace is slower. Children press for every picture except the one to hold back for.
   - - Compares: The rare no-go picture against the frequent go pictures.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Population: <a href="vocabulary.html#facet-population-children">children</a>
+* - <span id="variation-conners-cpt-3"></span>Conners' CPT-3
+  - Letters appear one at a time at a pace that changes between blocks. The participant presses a key for every letter except X and holds back for X. This is a commercial test.
+  - - Compares: The letter X, for which the response is withheld, against all other letters.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-digit-sart"></span>Digit SART
   - Digits 1 to 9 appear one at a time at a fixed rate. The participant presses a key for every digit except 3, for which the response is withheld.
   - - Compares: The rare no-go digit against the frequent go digits.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-gradual-onset-cpt-gradcpt"></span>Gradual-Onset CPT (gradCPT)
+  - Scenes fade into one another with no gaps between them. The participant presses a key for each city scene, the frequent category, and holds back for each mountain scene, the rare one.
+  - - Compares: The rare category, for which the response is withheld, against the frequent category.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-perceptual-sart"></span>Perceptual SART
   - Shapes, colors or oriented lines replace the digits, and one of them is the item to hold back for.
   - - Compares: The rare no-go item against the frequent go items.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-sart-with-thought-probes"></span>SART with Thought Probes
   - The digit task is run as usual, but at unpredictable moments the stream stops and the participant reports what they were thinking just before.
   - - Compares: Thought reports of mind-wandering against reports of being on task, with the behavior just before each.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-report-on-self">report on self</a> (A thought probe interrupts the stream)
 * - <span id="variation-sustained-attention-with-response-switching"></span>Sustained Attention with Response Switching
   - The rule for the key press changes from time to time during the run, so the participant follows the current rule while still holding back for the rare item.
   - - Compares: The rare no-go item against the frequent go items, across changes of rule.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
 ```

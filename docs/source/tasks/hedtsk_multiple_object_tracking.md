@@ -5,14 +5,15 @@
 
 **Also known as:** MOT, Pylyshyn Tracking, Multiple Object Tracking
 
-In the Multiple Object Tracking task, participants view a set of identical objects (typically 8-16 circles), a subset of which are briefly designated as targets (by flashing or color). All objects then move independently and randomly for several seconds, and participants must track the targets among distractors. After movement stops, participants identify which objects were the original targets. Performance is measured as tracking accuracy as a function of target load (typically 1-5 targets). The task provides a direct index of how many individual objects can be simultaneously tracked - a measure of visual attention capacity, estimated at approximately 4 objects.
+A set of identical objects moves about the display. A few are marked at the start as targets, then all look alike and keep moving for several seconds. At the end the participant says which objects were the targets. Accuracy as the load grows, for example with more targets or faster movement, measures how many objects can be kept in attention at once.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A set of identical objects (dots) move randomly. a subset is designated as targets. After the targets are highlighted, all dots move for several seconds, then participants identify which dots were targets.
+- Does: A set of identical objects is shown and a few of them are marked as targets. All objects move independently for several seconds. The participant then says which objects were the targets.
+- Compares: Tracking accuracy under higher load, such as more targets or faster movement, against lower load.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
@@ -23,10 +24,8 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: Depends on the variation
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-distractors">number of distractors</a>, <a href="vocabulary.html#setting-number-of-targets">number of targets</a>
 - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
-- Material: 8-16 identical circles, a few briefly flashed or colored as targets, that then move independently and randomly.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -60,6 +59,10 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -68,41 +71,46 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-3d-mot-neurotracker"></span>3D MOT (NeuroTracker)
-  - The spheres move in a simulated three-dimensional volume seen through a stereoscopic display and a staircase adjusts speed to find the fastest trackable rate.
-  - - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+  - Spheres move within a simulated three-dimensional volume seen through a stereoscopic display, and the participant tracks the marked ones. A staircase raises the speed after a correct answer and lowers it after an error to find the fastest speed the participant can track.
+  - - Compares: Tracking accuracy at different speeds, to find the fastest trackable speed.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stereoscopic-display">stereoscopic display</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
 * - <span id="variation-auditory-mot-analogs"></span>Auditory MOT Analogs
-  - The moving items are sounds that move around the listener in virtual auditory space and the target sounds are tracked by ear.
-  - - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+  - Sounds move around the listener in a virtual auditory space. A few are marked as targets at the start, and after the movement the participant says which sounds were the targets.
+  - - Compares: Tracking accuracy with more target sounds against fewer.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-* - <span id="variation-identity-mot-mit"></span>Identity-MOT (MIT)
-  - Each object carries a hidden identity (letter, picture, or color) and at the end the participant reports which identity is at each target position, so identities bound to tracked positions are studied and recalled to a position cue.
-  - - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
-    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-multiple-object-tracking-task-original-form"></span>Multiple Object Tracking Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+* - <span id="variation-classic-mot"></span>Classic MOT
+  - Eight to sixteen identical circles are shown and a few flash as targets. All circles then move independently and randomly for several seconds, and the participant clicks on the circles they think were the targets.
+  - - Compares: Accuracy with more targets against accuracy with fewer.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-identity-mot-mit"></span>Identity-MOT (MIT)
+  - The participant tracks the targets as in the classic form. Each object also carries a hidden identity (a letter, picture or color) that is shown at the start, and at the end the participant is cued with a position and says which identity belonged to the object there.
+  - - Compares: Memory for the identity of tracked objects against memory for their positions.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-probe-based-mot"></span>Probe-Based MOT
-  - One object is highlighted during or after movement and the participant answers yes or no to whether it is a target, a single old/new judgment instead of selecting all targets.
-  - - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+  - The participant tracks the targets as in the classic form. During or after the movement one object is highlighted and the participant presses yes or no for whether it is a target.
+  - - Compares: Probes on target objects against probes on distractors.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>

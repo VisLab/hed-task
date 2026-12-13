@@ -161,7 +161,7 @@ The participant hears the same run of frequent and rare instrument notes through
 
 ### Relation to the catalog
 
-**New variant of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md).** The passive form of the auditory oddball. As a game it is the base form of the Mismatch Negativity Task (experience_passively, instruction none, report_after none), which the catalog's Passive Oddball variant of the Oddball Task (hedvar_oddball__passive_oddball) also describes. Instead of reading or watching a silent video, the participant sits facing a wall, walks around a sports field or navigates a campus route; no variant has the walking or outdoor forms, so it is a new variant. The deviant differs in both pitch and instrument, and the notes are instrument sounds.
+**New variant of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md).** The passive form of the auditory oddball. As a game it is the base form of the Mismatch Negativity Task (experience_passively, instruction none, report_after none), the form the catalog lists as Tone MMN (hedvar_mismatch_negativity__original_form), also called the passive oddball. Instead of reading or watching a silent video, the participant sits facing a wall, walks around a sports field or navigates a campus route; no variant has the walking or outdoor forms, so it is a new variant. The deviant differs in both pitch and instrument, and the notes are instrument sounds.
 
 The model differs from the base form on 3 answers; they are marked in the table below.
 

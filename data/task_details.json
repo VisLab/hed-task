@@ -1408,12 +1408,12 @@
       "ANT",
       "Clinical Screening ANT"
     ],
-    "short_definition": "Identify the direction of a central arrow flanked by congruent or incongruent arrows, preceded by various cue types; RT differences across cue and flanker conditions index three independent attention networks (alerting, orienting, executive).",
-    "description": "The Attention Network Test (ANT) combines elements of the Posner cueing paradigm and the Eriksen flanker task to provide separate measures of three attention networks in a single task. Participants respond to the direction of a central arrow flanked by congruent or incongruent flankers, with the target preceded by no cue, a center cue, a double cue, or a spatial cue. The ANT yields three independent efficiency scores: alerting (double cue benefit over no cue), orienting (spatial cue benefit over center cue), and executive control (incongruent flanker cost). The task operationalizes Posner's attention network model.",
+    "short_definition": "Reporting the direction of a central target that is preceded by different cues and flanked by agreeing or conflicting items; response-time differences measure alerting, orienting and executive control.",
+    "description": "The participant reports the direction of a central target while a cue may come before it and items beside it may agree or conflict with it. The cue can warn that the target is coming, say where it will appear, or both. Differences in response time between the cue conditions and between the flanker conditions give separate measures of three attention functions: alerting, orienting and executive control.",
     "inclusion_test": {
       "procedure": [
-        "Flanker task with preceding spatial and temporal cues.",
-        "Participants identify the direction of a central arrow flanked by congruent or incongruent arrows."
+        "A target is shown with items beside it that agree with it or conflict with it, and it may be preceded by a cue that warns of it or says where it will appear.",
+        "The participant reports the direction of the target as quickly as possible."
       ],
       "manipulations": [
         "Cue type (no cue, center cue, double cue, spatial cue)",
@@ -1427,7 +1427,8 @@
         "Alerting network score (double-cue minus no-cue RT)",
         "Orienting network score (center-cue minus spatial-cue RT)",
         "Executive network score (incongruent minus congruent RT)"
-      ]
+      ],
+      "comparison": "Trials with conflicting items beside the target against trials with agreeing items, and trials with a warning or location cue against trials without one."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -1439,15 +1440,10 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "fixed_time_trials"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "proportion_congruent"
     ],
-    "material": "A central arrow between flanking arrows that point the same or the opposite way, preceded by no cue, a center cue, a double cue or a spatial cue.",
     "combined_with": [
       {
         "task": "hedtsk_fixate",
@@ -1458,8 +1454,9 @@
     "variants": [
       {
         "variant_id": "hedvar_attention_network__original_form",
-        "name": "Attention Network Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Arrow ANT",
+        "description": "A row of five arrows is shown above or below a fixation point. The participant presses a key for the direction of the central arrow while the arrows beside it point the same way or the opposite way. Before the arrows there may be no cue, a cue at the fixation point, cues at both possible places, or a cue at the place where the arrows will appear.",
+        "comparison": "Opposite-pointing against same-pointing arrows beside the target, and each kind of cue against no cue.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -1471,15 +1468,20 @@
             "keys_or_buttons",
             "computer_screen"
           ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "A central arrow between flanking arrows that point the same or the opposite way, preceded by no cue, a center cue, a double cue or a spatial cue."
       },
       {
         "variant_id": "hedvar_attention_network__ant_i_callejas_et_al",
         "name": "ANT-I (Callejas et al.)",
-        "note": "The alerting cue becomes a tone and the location cue a separate visual cue, varied independently on every trial so the network effects can interact; the cue types are the same as the standard, only factorially crossed and partly auditory.",
+        "description": "The participant reports the direction of a central arrow among flanking arrows. On every trial a warning tone is present or absent and a visual cue that says where the arrows will appear is present or absent, each independently of the other.",
+        "comparison": "Warning against no warning, location cue against no cue, and conflicting against agreeing flanking arrows, crossed in every combination.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
@@ -1494,10 +1496,14 @@
             "keys_or_buttons",
             "headphones"
           ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "Rows of arrows, a warning tone and a visual location cue, each present or absent on every trial.",
         "hed_process_ids": [
           "hed_auditory_perception"
         ]
@@ -1505,7 +1511,8 @@
       {
         "variant_id": "hedvar_attention_network__child_ant",
         "name": "Child ANT",
-        "note": "Cartoon fish replace the arrows, trials are slower, feedback is given and the task is framed as feeding the fish.",
+        "description": "A row of cartoon fish is shown and the child presses a key for the direction the central fish faces, as if feeding it, while the fish beside it face the same way or the other way. Trials are slower and the child gets feedback after each one.",
+        "comparison": "Fish facing the other way against fish facing the same way, and each kind of cue against no cue.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -1517,18 +1524,23 @@
             "keys_or_buttons",
             "computer_screen"
           ],
-          "population": [
-            "children"
+          "trial_structure": [
+            "fixed_time_trials"
           ],
           "feedback": [
             "trial_feedback"
+          ],
+          "population": [
+            "children"
           ]
-        }
+        },
+        "material": "A row of cartoon fish, the central one the target, with cues and trial feedback."
       },
       {
         "variant_id": "hedvar_attention_network__ant_with_emotional_stimuli",
         "name": "ANT with Emotional Stimuli",
-        "note": "Emotional pictures or faces serve as cues or replace the neutral flankers; the task is unchanged.",
+        "description": "The participant reports the direction of a central arrow among flanking arrows, but emotional pictures or faces serve as the cues or replace the neutral items beside the target.",
+        "comparison": "Emotional against neutral cues or items beside the target, in their effect on the alerting, orienting and conflict measures.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -1538,20 +1550,24 @@
             "pictures",
             "faces"
           ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "population": [
-            "young_adults"
-          ],
           "emotional_aspect": [
             "emotional_stimuli"
           ],
           "social_aspect": [
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Rows of arrows with emotional pictures or faces as cues or as the items beside the target.",
         "hed_process_ids": [
           "hed_attentional_capture"
         ]
@@ -3391,14 +3407,13 @@
     "aliases": [
       "CC Task"
     ],
-    "short_definition": "Visual search in which some distractor configurations repeat across blocks; faster search on repeated configurations indexes implicit spatial context learning.",
-    "description": "Participants perform visual search for a T-shaped target among L-shaped distractors. Critically, half the search displays repeat across blocks (with the target always in the same location within a given repeated display), while the other half are newly generated on each block. Search becomes faster for repeated displays over blocks, even though participants cannot consciously recognize which displays have been repeated. Chun and Jiang (1998) demonstrated that this contextual cueing effect reflects implicit learning and memory for spatial configurations that guide spatial attention to the likely target location. The paradigm has become a standard tool for studying the interface between attention, implicit learning, and long-term memory.",
+    "short_definition": "Visual search in which some displays repeat across blocks; faster search on repeated displays shows implicit learning of the layout.",
+    "description": "The participant searches each display for a target and responds to it. Some displays come back across blocks with the target always in the same place, while others are new each time. Search becomes faster on the displays that come back, even though the participant does not notice that they recur, which shows implicit learning of the layout and how it guides attention.",
     "inclusion_test": {
       "procedure": [
-        "Visual search through letter arrays.",
-        "Some spatial configurations repeat across blocks while others are novel.",
-        "Participants find and respond to a target embedded in the display.",
-        "Optional: After the learning blocks a test phase alters the repeated displays to see whether the speed-up survives."
+        "The participant searches each display for a target and responds to it.",
+        "Some displays repeat across blocks and others are new.",
+        "Optional: after the learning blocks a test phase alters the repeated displays to see whether the speed-up survives."
       ],
       "manipulations": [
         "Repeated vs. novel display configurations",
@@ -3410,7 +3425,8 @@
         "RT advantage for repeated over novel configurations (contextual cueing effect)",
         "Learning curve across blocks",
         "Recognition test for repeated displays"
-      ]
+      ],
+      "comparison": "Search on displays that repeat across blocks against search on displays that are new."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -3422,24 +3438,16 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "fixed_time_trials",
-        "interleaved_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_repetitions"
     ],
-    "material": "A T-shaped target among L-shaped distractors, in spatial configurations that either repeat across blocks or are new.",
     "variants": [
       {
         "variant_id": "hedvar_contextual_cueing__original_form",
-        "name": "Contextual Cueing Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Letter-Array Contextual Cueing",
+        "description": "Each display is a set of L shapes with one T, tilted left or right, among them. The participant finds the T and presses the key for its tilt. Half of the layouts repeat across blocks with the T in the same place, and the others are new in each block.",
+        "comparison": "Repeated layouts against new layouts.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -3450,13 +3458,22 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A T-shaped target among L-shaped distractors, in spatial configurations that either repeat across blocks or are new."
       },
       {
         "variant_id": "hedvar_contextual_cueing__configuration_based_vs_association_based_cc",
         "name": "Configuration-Based vs. Association-Based CC",
-        "note": "Either the whole layout repeats or only the pairing of target position with a few distractor positions, to see which is learned.",
+        "description": "The participant searches letter arrays for the target. In some displays the whole layout repeats; in others only the target's place together with a few of the items near it repeats and the rest of the display is new each time.",
+        "comparison": "Search when the whole layout repeats against search when only the target and its neighbours repeat, and against new layouts.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -3467,8 +3484,16 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A T-shaped target among L-shaped distractors, with either the whole layout or only the target's neighbourhood repeated.",
         "candidates": [
           "cand_uncaptured__contextual_cueing_task__configuration_based_vs_association_based_cc"
         ]
@@ -3476,7 +3501,8 @@
       {
         "variant_id": "hedvar_contextual_cueing__semantic_contextual_cueing",
         "name": "Semantic Contextual Cueing",
-        "note": "The displays are photographs of real scenes with a target object placed in each, and the scenes repeat across blocks.",
+        "description": "The participant searches photographs of real scenes, each with a small target object placed in it, and responds to the target. The scenes come back across blocks.",
+        "comparison": "Search in scenes that repeat against search in new scenes.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -3487,13 +3513,22 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Photographs of real scenes with a target object placed in each."
       },
       {
         "variant_id": "hedvar_contextual_cueing__cross_modal_contextual_cueing",
         "name": "Cross-Modal Contextual Cueing",
-        "note": "A sound or touch pattern, rather than the visual layout, is paired with the target location and search speeds up when it plays; the learned sound works as a location cue whose validity is discovered rather than instructed.",
+        "description": "The participant searches letter arrays for the target while a sound or a touch pattern plays. The same sound or pattern always goes with the same target place, and the participant is not told this.",
+        "comparison": "Search when the sound or touch pattern that goes with the target place plays against search with a new pattern.",
         "rules": {
           "cue": "location_cue"
         },
@@ -3513,8 +3548,16 @@
             "keys_or_buttons",
             "headphones",
             "stimulator"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A T-shaped target among L-shaped distractors, with a sound or a touch pattern tied to the target place.",
         "hed_process_ids": [
           "hed_auditory_perception",
           "hed_somatosensory_perception"
@@ -3526,7 +3569,8 @@
       {
         "variant_id": "hedvar_contextual_cueing__dynamic_contextual_cueing",
         "name": "Dynamic Contextual Cueing",
-        "note": "The search items move and what repeats is the motion pattern and the target's final position rather than a static layout.",
+        "description": "The search items move about the display. What comes back across blocks is the pattern of motion and the place where the target ends up, not a fixed layout.",
+        "comparison": "Search with a repeated motion pattern against search with a new one.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -3537,8 +3581,16 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Moving letters with a target, in motion patterns that repeat across blocks or are new.",
         "candidates": [
           "cand_uncaptured__contextual_cueing_task__dynamic_contextual_cueing"
         ]
@@ -3546,7 +3598,12 @@
       {
         "variant_id": "hedvar_contextual_cueing__transfer_of_contextual_cueing",
         "name": "Transfer of Contextual Cueing",
-        "note": "After the learning blocks a test phase alters the repeated displays (the distractor identities, their number, or the target position) to see whether the speed-up survives.",
+        "description": "After blocks in which some displays repeat, a test phase changes the repeated displays (the identities of the distractors, their number, or the target's place) and the participant searches them as before.",
+        "comparison": "Repeated displays that are altered in the test phase against repeated displays left unchanged.",
+        "phases": [
+          "acquisition",
+          "transfer"
+        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -3557,12 +3614,16 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "phases": [
-          "acquisition",
-          "transfer"
-        ]
+        "material": "A T-shaped target among L-shaped distractors, with repeated displays altered in a test phase."
       }
     ],
     "source_task_numbers": [
@@ -3795,12 +3856,12 @@
       "CPT-II",
       "Continuous Performance"
     ],
-    "short_definition": "Extended stream of stimuli in which a rare target requires a response; omission and commission errors index sustained attention and response control.",
-    "description": "The Continuous Performance Task requires participants to continuously monitor a stream of stimuli and respond selectively to infrequent target stimuli while withholding responses to non-targets over an extended period (5-15 minutes). The standard version involves responding when the letter \"X\" appears; the AX Continuous Performance Task, a separate task, requires responding only when \"A\" is immediately followed by \"X.\" Target frequency is typically 5-25% of trials. Performance measures include hit rate, false alarm rate, d' (sensitivity), and vigilance decrement over time. The task is widely used in ADHD research and clinical neuropsychology.",
+    "short_definition": "A long stream of items in which a rare target is to be responded to; omission and commission errors show sustained attention and response control.",
+    "description": "The participant watches a long stream of items and responds only to a rare target, so that responses are withheld for all the other items. Missed targets and responses to non-targets, and how they change over the session, measure sustained attention and response control. Forms differ in what the items are and what makes one a target.",
     "inclusion_test": {
       "procedure": [
-        "A rapid sequence of stimuli is presented.",
-        "Participants respond to infrequent target stimuli and withhold responses to non-targets over a prolonged session (10-20 min)."
+        "A sequence of items is presented over a prolonged session.",
+        "The participant responds to rare target items and withholds the response to all the others."
       ],
       "manipulations": [
         "Target probability",
@@ -3815,7 +3876,8 @@
         "d-prime (sensitivity)",
         "RT and RT variability",
         "Omission and commission errors"
-      ]
+      ],
+      "comparison": "Responses to the rare target items against responses withheld for the frequent non-target items."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -3827,96 +3889,73 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "presentation_rate",
       "session_duration",
       "target_probability"
     ],
-    "material": "A stream of single letters (or digits or tones) in which one item, usually the letter X, is the rare target.",
     "variants": [
       {
         "variant_id": "hedvar_continuous_performance__original_form",
-        "name": "Continuous Performance Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Letter CPT",
+        "description": "Letters appear one at a time at a steady pace for many minutes. The participant presses a key each time the target letter, usually X, appears and does nothing for the other letters.",
+        "comparison": "The rare target letter against the frequent other letters.",
         "rules": {
           "rule_asks": "detect"
         },
         "task_facets": {
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A stream of single letters in which one letter, usually the X, is the rare target."
       },
       {
         "variant_id": "hedvar_continuous_performance__identical_pairs_cpt_ip_cpt",
         "name": "Identical Pairs CPT (IP-CPT)",
-        "note": "The target is any item identical to the one just before it, so each item is compared with the previous one instead of with a fixed letter.",
+        "description": "Digits or shapes appear one at a time. The participant presses a key whenever an item is identical to the one just before it, so each item is compared with the previous one.",
+        "comparison": "Items identical to the one before against items that differ from it.",
         "rules": {
           "reference": "held_in_mind",
           "rule_asks": "compare"
         },
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
+          "stimulus_modality": [
+            "visual"
           ],
           "stimulus_type": [
             "numbers",
             "shapes"
           ],
-          "stimulus_modality": [
-            "visual"
-          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A stream of digits or shapes in which an item sometimes repeats the one before.",
         "hed_process_ids": [
           "hed_working_memory_updating"
         ]
       },
       {
-        "variant_id": "hedvar_continuous_performance__gradual_onset_cpt_gradcpt",
-        "name": "Gradual-Onset CPT (gradCPT)",
-        "note": "Scenes fade into one another with no gaps; the participant classifies each as city or mountain, pressing for the frequent category and withholding for the rare one.",
-        "rules": {
-          "stream": "continuous"
-        },
-        "task_facets": {
-          "trial_structure": [
-            "continuous_recording"
-          ],
-          "stimulus_type": [
-            "scenes"
-          ],
-          "stimulus_modality": [
-            "visual"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ]
-        },
-        "candidates": [
-          "cand_respond_to_rule__target_rate__frequent_target"
-        ]
-      },
-      {
         "variant_id": "hedvar_continuous_performance__auditory_cpt",
         "name": "Auditory CPT",
-        "note": "The same rare-target detection with spoken letters or tones through headphones instead of letters on a screen.",
+        "description": "Spoken letters or tones are played through headphones one at a time. The participant presses a key for the rare target and does nothing for the other sounds.",
+        "comparison": "The rare target sound against the frequent other sounds.",
         "rules": {
           "rule_asks": "detect"
         },
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
           "stimulus_modality": [
             "auditory"
           ],
@@ -3927,71 +3966,60 @@
           "task_io_device": [
             "headphones",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A stream of spoken letters or tones in which one is the rare target.",
         "hed_process_ids": [
           "hed_auditory_perception"
         ]
       },
       {
-        "variant_id": "hedvar_continuous_performance__conners_cpt_3",
-        "name": "Conners' CPT-3",
-        "note": "A commercial instrument that reverses the usual go rate (press for every letter except X, withhold for X) and varies the pace between blocks.",
-        "rules": {
-          "rule_asks": "detect"
-        },
-        "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials",
-            "blocked_trials"
-          ],
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "letters"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ]
-        }
-      },
-      {
         "variant_id": "hedvar_continuous_performance__tova_test_of_variables_of_attention",
         "name": "TOVA (Test of Variables of Attention)",
-        "note": "A commercial instrument with a position-defined shape target and a rare-then-frequent target probability across halves; a named form.",
+        "description": "A square appears briefly at the top or the bottom of a frame. The participant presses a key for a square at one position and holds back for a square at the other. The target is rare in one half of the test and frequent in the other half. This is a commercial test.",
+        "comparison": "The target position against the other position, when targets are rare and when they are frequent.",
         "rules": {
           "rule_asks": "detect"
         },
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials",
-            "blocked_trials"
+          "stimulus_modality": [
+            "visual"
           ],
           "stimulus_type": [
             "shapes"
           ],
-          "stimulus_modality": [
-            "visual"
-          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A stream of squares at the top or the bottom of a frame, with the target position rare in one half of the test and frequent in the other."
       },
       {
         "variant_id": "hedvar_continuous_performance__cpt_with_emotional_distractors",
         "name": "CPT with Emotional Distractors",
-        "note": "Emotional pictures or faces appear in the background or between items as distractors while the usual rare-target detection continues.",
+        "description": "The participant detects a rare target letter in a stream of letters. Emotional pictures or faces appear in the background or between the letters and are to be ignored.",
+        "comparison": "Detection of the rare target while ignoring emotional distractors against while ignoring neutral ones.",
         "rules": {
           "competitor": "distractor",
           "rule_asks": "detect"
         },
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
+          "stimulus_modality": [
+            "visual"
           ],
           "stimulus_type": [
             "letters",
@@ -4004,14 +4032,18 @@
           "social_aspect": [
             "social_stimuli"
           ],
-          "stimulus_modality": [
-            "visual"
-          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A stream of letters with a rare target, and emotional pictures or faces appearing as distractors.",
         "hed_process_ids": [
           "hed_attentional_capture"
         ]
@@ -4038,6 +4070,9 @@
           ],
           "trial_structure": [
             "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "A clock hand that advances in regular steps, with occasional double steps."
@@ -4268,12 +4303,12 @@
       "AX-CPT",
       "AX-CPT (Context Processing)"
     ],
-    "short_definition": "Letters come in cue-probe pairs and the target is an X only when it follows an A; errors on the pairs that break the rule index use of the held cue.",
-    "description": "Letters appear in pairs. The participant presses the target key only when an X follows an A; an X after any other letter, or any other letter after an A, gets the non-target key. The participant has to remember the previous letter to respond correctly, and A-then-X pairs are made frequent so that the A creates a strong expectation.",
+    "short_definition": "Cue-probe pairs in which one probe is the target only after one cue; errors on the pairs that break the rule show use of the held cue.",
+    "description": "Items appear in pairs, a cue and then a probe. The participant presses the target key only when a particular probe follows a particular cue, and the other key for every other pair. The participant has to hold the cue in mind to respond correctly, and the target pairs are made frequent so that the cue creates a strong expectation.",
     "inclusion_test": {
       "procedure": [
-        "Letters are presented in cue-probe pairs.",
-        "Participants press the target key when an X follows an A and the non-target key for every other cue-probe pair."
+        "Items are presented in cue-probe pairs.",
+        "The participant presses the target key when the target probe follows the target cue, and the non-target key for every other pair."
       ],
       "manipulations": [
         "Trial type (AX, AY, BX, BY)",
@@ -4282,7 +4317,8 @@
       "measurements": [
         "Error rate by trial type",
         "RT by trial type"
-      ]
+      ],
+      "comparison": "Pairs that break the target rule through the cue or the probe against pairs that keep it or break it completely."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -4294,33 +4330,35 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "letters"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "target_probability"
     ],
-    "material": "Letters in cue-probe pairs, an A or another letter followed by an X or another letter, with A-then-X pairs frequent.",
     "variants": [
       {
         "variant_id": "hedvar_ax_continuous_performance__original_form",
-        "name": "AX Continuous Performance Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written."
+        "name": "Letter AX-CPT",
+        "description": "Letters appear in pairs. The participant presses the target key only when an X follows an A, and the other key for any other pair. A-then-X pairs are frequent, so that an A makes an X likely.",
+        "comparison": "A-then-X pairs against pairs in which only the cue is an A, only the probe is an X, or neither.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Letters in cue-probe pairs, an A or another letter followed by an X or another letter, with A-then-X pairs frequent."
       }
     ],
     "source_task_numbers": [],
@@ -6654,12 +6692,12 @@
       "Visual Probe Task",
       "Attentional Probe"
     ],
-    "short_definition": "A pair of cues (often threat/neutral) is followed by a probe at one cue location; RT difference by cue type indexes attentional bias.",
-    "description": "The Dot-Probe Task measures attentional bias toward or away from emotionally salient stimuli. On each trial, a pair of stimuli (e.g., one threatening face and one neutral face) appears briefly (typically 500 ms), followed by a probe (dot or arrow) at the location of one stimulus. Participants respond to the probe (detect or classify it). Attentional bias is inferred from faster responses to probes replacing the emotional stimulus (vigilance toward threat) versus slower responses (avoidance). The task is a cornerstone of research on anxiety-related attentional biases and has been central to Attentional Bias Modification (ABM) treatments.",
+    "short_definition": "A pair of items, one salient and one neutral, is followed by a probe at the place of one of them; the response-time difference by probe location shows attentional bias.",
+    "description": "Two items, one of them emotionally salient (such as a threatening face) and the other neutral, appear side by side briefly. They disappear and a probe appears where one of them was; the participant responds to the probe. Faster responses when the probe replaces the salient item show attention drawn to it, and slower responses show attention turned away from it.",
     "inclusion_test": {
       "procedure": [
-        "Two stimuli (e.g., a threatening face and a neutral face) appear briefly on screen.",
-        "One is replaced by a probe (dot or letter) that participants locate or classify."
+        "Two items, one emotionally salient and one neutral, appear briefly at different places on the screen.",
+        "A probe appears at the place of one of them and the participant responds to it."
       ],
       "manipulations": [
         "Stimulus valence (threat, positive, neutral)",
@@ -6670,7 +6708,8 @@
       "measurements": [
         "RT difference between congruent and incongruent probe trials (attentional bias score)",
         "Vigilance vs. avoidance patterns"
-      ]
+      ],
+      "comparison": "Probes that replace the salient item against probes that replace the neutral item."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -6681,25 +6720,7 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "emotional_aspect": [
-        "emotional_stimuli"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "Pairs of stimuli, typically a threatening and a neutral face (threat, positive or neutral), followed by a dot or arrow probe at the location of one of them.",
+    "task_facets": {},
     "combined_with": [
       {
         "task": "hedtsk_fixate",
@@ -6710,66 +6731,138 @@
     "variants": [
       {
         "variant_id": "hedvar_dot_probe__original_form",
-        "name": "Dot-Probe Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Face Dot-Probe",
+        "description": "A threatening (or other emotional) face and a neutral face appear side by side for about half a second. A dot then appears where one of the faces was and the participant presses the key for the side on which it appeared.",
+        "comparison": "Probes replacing the emotional face against probes replacing the neutral face.",
         "rules": {
           "rule_asks": "localize"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "symbols",
             "faces"
           ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
           "social_aspect": [
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of faces, one emotional and one neutral, followed by a dot at the place of one of them."
       },
       {
         "variant_id": "hedvar_dot_probe__word_dot_probe",
         "name": "Word Dot-Probe",
-        "note": "A threat word and a neutral word form the pair instead of faces.",
+        "description": "A threat word and a neutral word appear together briefly. A probe then appears where one of the words was and the participant presses the key for the side on which it appeared.",
+        "comparison": "Probes replacing the threat word against probes replacing the neutral word.",
         "rules": {
           "rule_asks": "localize"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words",
             "symbols"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of words, one threatening and one neutral, followed by a probe at the place of one of them."
       },
       {
         "variant_id": "hedvar_dot_probe__pictorial_dot_probe",
         "name": "Pictorial Dot-Probe",
-        "note": "Emotional and neutral photographs of scenes or objects form the pair instead of faces or words.",
+        "description": "An emotional and a neutral photograph of a scene or an object appear together briefly. A probe then appears where one of the photographs was and the participant presses the key for its side.",
+        "comparison": "Probes replacing the emotional photograph against probes replacing the neutral photograph.",
         "rules": {
           "rule_asks": "localize"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "scenes",
             "symbols"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of photographs, one emotional and one neutral, followed by a probe at the place of one of them."
       },
       {
         "variant_id": "hedvar_dot_probe__detection_vs_classification_probe",
         "name": "Detection vs. Classification Probe",
-        "note": "The probe job is either a single press when the probe appears (detect) or a report of which of two probe forms appeared (classify), replacing the standard localization.",
+        "description": "After a pair of faces, one emotional and one neutral, a probe appears at the place of one of them. The participant does not say where it was: they either press one key as soon as the probe appears, or say which of two probe forms it was.",
+        "comparison": "Probes replacing the emotional face against probes replacing the neutral face, when the response is detecting or classifying the probe.",
         "rules": {
           "rule_asks": "detect"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "symbols",
             "faces"
           ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
           "social_aspect": [
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of faces, one emotional and one neutral, followed by one of two probe forms at the place of one of them."
       }
     ],
     "source_task_numbers": [
@@ -12630,12 +12723,12 @@
       "Mismatch Negativity Paradigm",
       "Mismatch Negativity"
     ],
-    "short_definition": "Passive auditory oddball in which rare deviant sounds elicit a negative ERP around 150-250 ms, indexing pre-attentive auditory change detection.",
-    "description": "Participants are passively exposed to repetitive acoustic stimuli (standard tones, 80%) occasionally interrupted by deviant tones (20%) differing in pitch, duration, or location. The MMN can be elicited without active attention. Recorded via EEG, the MMN appears as a negative deflection peaking at 100-250 ms after deviance onset at frontocentral sites. It reflects automatic, pre-attentive comparison between incoming input and a neural representation of the standard stimulus stored in sensory (echoic) memory. MMN is used as a biomarker of auditory processing capacity and has clinical applications in schizophrenia, coma prognosis, and language development research.",
+    "short_definition": "Ignoring a stream of repeated events (sounds, sights or touches) that is now and then interrupted by a deviant; the brain response to the deviant shows automatic change detection.",
+    "description": "The participant is given nothing to do with a stream of repeated events (usually sounds), which is now and then interrupted by a deviant event, and instead attends to something else, such as a silent video. Brain recordings show an automatic response to the deviant even though it is ignored, which shows that the brain keeps track of the repeated pattern and notices a break in it.",
     "inclusion_test": {
       "procedure": [
-        "A repetitive standard tone is occasionally replaced by a deviant tone differing in frequency, duration, or intensity.",
-        "Participants typically ignore the sounds while reading or watching a silent video."
+        "A repeated standard event is occasionally replaced by a deviant that differs in some feature.",
+        "The participant ignores the stream, typically reading or watching a silent video."
       ],
       "manipulations": [
         "Deviant type (frequency, duration, intensity, phoneme, location; one or several per stream)",
@@ -12647,7 +12740,8 @@
       "measurements": [
         "MMN amplitude and latency (deviant-minus-standard difference wave, peaking 100-250 ms)",
         "Scalp topography"
-      ]
+      ],
+      "comparison": "Rare deviant events against the repeated standard event."
     },
     "game_type": "experience_passively",
     "rules": {
@@ -12659,21 +12753,24 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "stimulus_similarity",
       "target_probability"
     ],
-    "material": "A repeated standard tone occasionally replaced by a deviant tone differing in pitch, duration, intensity or location.",
     "variants": [
       {
         "variant_id": "hedvar_mismatch_negativity__original_form",
-        "name": "Mismatch Negativity Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Tone MMN",
+        "description": "A tone is repeated, about 80 percent of the time, and is occasionally replaced by a deviant tone that differs in pitch, duration or loudness. The participant hears the tones through headphones while reading or watching a silent video, and does not respond. This form is also called the passive oddball.",
+        "comparison": "Deviant tones against the repeated standard tone.",
+        "combined_with": [
+          {
+            "game_type": "experience_passively",
+            "how": "throughout",
+            "note": "The participant reads or watches a silent video while the sounds are ignored."
+          }
+        ],
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -12686,20 +12783,25 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A repeated standard tone occasionally replaced by a deviant tone differing in pitch, duration or intensity."
+      },
+      {
+        "variant_id": "hedvar_mismatch_negativity__location_spatial_mmn",
+        "name": "Location/Spatial MMN",
+        "description": "A tone is repeated and is occasionally replaced by the same tone coming from a different direction. The participant ignores the sounds while reading or watching a silent video.",
+        "comparison": "Tones from a deviant direction against tones from the standard direction.",
         "combined_with": [
           {
             "game_type": "experience_passively",
             "how": "throughout",
             "note": "The participant reads or watches a silent video while the sounds are ignored."
           }
-        ]
-      },
-      {
-        "variant_id": "hedvar_mismatch_negativity__location_spatial_mmn",
-        "name": "Location/Spatial MMN",
-        "note": "The deviant comes from a different direction, which may mean loudspeakers instead of headphones.",
+        ],
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -12713,20 +12815,25 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A repeated tone that occasionally comes from another direction."
+      },
+      {
+        "variant_id": "hedvar_mismatch_negativity__complex_pattern_mmn",
+        "name": "Complex Pattern MMN",
+        "description": "The repeated regularity is a pattern of several tones, such as an alternation or a rising pair, and the deviant breaks the pattern although every single tone is familiar. The participant ignores the sounds while reading or watching a silent video.",
+        "comparison": "Patterns that break the regularity against patterns that keep it.",
         "combined_with": [
           {
             "game_type": "experience_passively",
             "how": "throughout",
             "note": "The participant reads or watches a silent video while the sounds are ignored."
           }
-        ]
-      },
-      {
-        "variant_id": "hedvar_mismatch_negativity__complex_pattern_mmn",
-        "name": "Complex Pattern MMN",
-        "note": "The regularity is a multi-tone pattern (alternation, rising pair) and the deviant breaks the pattern although every individual tone is familiar.",
+        ],
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -12739,15 +12846,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "experience_passively",
-            "how": "throughout",
-            "note": "The participant reads or watches a silent video while the sounds are ignored."
-          }
-        ],
+        "material": "A repeated multi-tone pattern, occasionally broken by a tone that does not fit.",
         "candidates": [
           "cand_uncaptured__mismatch_negativity_task__complex_pattern_mmn"
         ]
@@ -12755,7 +12859,15 @@
       {
         "variant_id": "hedvar_mismatch_negativity__multi_feature_mmn_optimum",
         "name": "Multi-Feature MMN (Optimum)",
-        "note": "Several deviant types alternate with the standard in one sequence so that all are collected in one short run.",
+        "description": "Several kinds of deviant tone, such as a change of pitch, duration, loudness or direction, alternate with the standard tone in one sequence, so that all of them are collected in one short run. The participant ignores the sounds while reading or watching a silent video.",
+        "comparison": "Each kind of deviant tone against the standard tone.",
+        "combined_with": [
+          {
+            "game_type": "experience_passively",
+            "how": "throughout",
+            "note": "The participant reads or watches a silent video while the sounds are ignored."
+          }
+        ],
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -12769,20 +12881,25 @@
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A sequence in which a standard tone alternates with deviants of several kinds."
+      },
+      {
+        "variant_id": "hedvar_mismatch_negativity__phoneme_speech_mmn",
+        "name": "Phoneme/Speech MMN",
+        "description": "A speech syllable is repeated and is occasionally replaced by a different syllable. The participant ignores the sounds while reading or watching a silent video.",
+        "comparison": "Deviant syllables against the repeated standard syllable.",
         "combined_with": [
           {
             "game_type": "experience_passively",
             "how": "throughout",
             "note": "The participant reads or watches a silent video while the sounds are ignored."
           }
-        ]
-      },
-      {
-        "variant_id": "hedvar_mismatch_negativity__phoneme_speech_mmn",
-        "name": "Phoneme/Speech MMN",
-        "note": "The standard and deviant are speech syllables rather than tones.",
+        ],
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -12795,15 +12912,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "experience_passively",
-            "how": "throughout",
-            "note": "The participant reads or watches a silent video while the sounds are ignored."
-          }
-        ],
+        "material": "A repeated standard speech syllable occasionally replaced by a deviant syllable.",
         "hed_process_ids": [
           "hed_speech_perception"
         ]
@@ -12811,7 +12925,15 @@
       {
         "variant_id": "hedvar_mismatch_negativity__visual_mmn_vmmn",
         "name": "Visual MMN (vMMN)",
-        "note": "The ignored stream is visual, shown at the edge of the screen while an unrelated central task occupies the participant.",
+        "description": "A stream of shapes or faces is shown at the edge of the screen, with one standard that is occasionally replaced by a deviant. The participant does an unrelated task at the center of the screen and ignores the stream.",
+        "comparison": "Deviant visual items against the repeated standard, while attention is on the central task.",
+        "combined_with": [
+          {
+            "game_type": "respond_to_rule",
+            "how": "throughout",
+            "note": "An unrelated central task occupies the participant while the visual stream is ignored."
+          }
+        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -12820,6 +12942,9 @@
             "shapes",
             "faces"
           ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons"
@@ -12827,17 +12952,11 @@
           "trial_structure": [
             "fixed_time_trials"
           ],
-          "social_aspect": [
-            "social_stimuli"
+          "population": [
+            "young_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "An unrelated central task occupies the participant while the visual stream is ignored."
-          }
-        ],
+        "material": "A repeated standard shape or face at the edge of the screen, occasionally replaced by a deviant, with an unrelated central task.",
         "hed_process_ids": [
           "hed_visual_perception"
         ]
@@ -14418,13 +14537,13 @@
       "Pylyshyn Tracking",
       "Multiple Object Tracking"
     ],
-    "short_definition": "Participants track a subset of identical moving objects among distractors for several seconds; tracking accuracy indexes sustained multifocal attention.",
-    "description": "In the Multiple Object Tracking task, participants view a set of identical objects (typically 8-16 circles), a subset of which are briefly designated as targets (by flashing or color). All objects then move independently and randomly for several seconds, and participants must track the targets among distractors. After movement stops, participants identify which objects were the original targets. Performance is measured as tracking accuracy as a function of target load (typically 1-5 targets). The task provides a direct index of how many individual objects can be simultaneously tracked - a measure of visual attention capacity, estimated at approximately 4 objects.",
+    "short_definition": "Tracking a few marked objects among identical moving ones for several seconds; accuracy under load measures sustained attention to several objects at once.",
+    "description": "A set of identical objects moves about the display. A few are marked at the start as targets, then all look alike and keep moving for several seconds. At the end the participant says which objects were the targets. Accuracy as the load grows, for example with more targets or faster movement, measures how many objects can be kept in attention at once.",
     "inclusion_test": {
       "procedure": [
-        "A set of identical objects (dots) move randomly.",
-        "a subset is designated as targets.",
-        "After the targets are highlighted, all dots move for several seconds, then participants identify which dots were targets."
+        "A set of identical objects is shown and a few of them are marked as targets.",
+        "All objects move independently for several seconds.",
+        "The participant then says which objects were the targets."
       ],
       "manipulations": [
         "Number of targets",
@@ -14439,7 +14558,8 @@
         "Tracking accuracy (proportion correct)",
         "Capacity estimate (Pylyshyn's 4+/-1)",
         "Effects of load on accuracy"
-      ]
+      ],
+      "comparison": "Tracking accuracy under higher load, such as more targets or faster movement, against lower load."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -14450,16 +14570,11 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_distractors",
       "number_of_targets"
     ],
-    "material": "8-16 identical circles, a few briefly flashed or colored as targets, that then move independently and randomly.",
     "combined_with": [
       {
         "task": "hedtsk_fixate",
@@ -14475,8 +14590,9 @@
     "variants": [
       {
         "variant_id": "hedvar_multiple_object_tracking__original_form",
-        "name": "Multiple Object Tracking Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Classic MOT",
+        "description": "Eight to sixteen identical circles are shown and a few flash as targets. All circles then move independently and randomly for several seconds, and the participant clicks on the circles they think were the targets.",
+        "comparison": "Accuracy with more targets against accuracy with fewer.",
         "rules": {
           "test_form": "forced_choice"
         },
@@ -14493,13 +14609,18 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "8-16 identical circles, a few briefly flashed or colored as targets, that then move independently and randomly."
       },
       {
         "variant_id": "hedvar_multiple_object_tracking__identity_mot_mit",
         "name": "Identity-MOT (MIT)",
-        "note": "Each object carries a hidden identity (letter, picture, or color) and at the end the participant reports which identity is at each target position, so identities bound to tracked positions are studied and recalled to a position cue.",
+        "description": "The participant tracks the targets as in the classic form. Each object also carries a hidden identity (a letter, picture or color) that is shown at the start, and at the end the participant is cued with a position and says which identity belonged to the object there.",
+        "comparison": "Memory for the identity of tracked objects against memory for their positions.",
         "rules": {
           "studied_material": "items_with_context"
         },
@@ -14518,13 +14639,18 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Moving objects, each with an identity (a letter, picture or color) bound to it."
       },
       {
         "variant_id": "hedvar_multiple_object_tracking__3d_mot_neurotracker",
         "name": "3D MOT (NeuroTracker)",
-        "note": "The spheres move in a simulated three-dimensional volume seen through a stereoscopic display and a staircase adjusts speed to find the fastest trackable rate.",
+        "description": "Spheres move within a simulated three-dimensional volume seen through a stereoscopic display, and the participant tracks the marked ones. A staircase raises the speed after a correct answer and lowers it after an error to find the fastest speed the participant can track.",
+        "comparison": "Tracking accuracy at different speeds, to find the fastest trackable speed.",
         "rules": {
           "test_form": "forced_choice"
         },
@@ -14543,13 +14669,18 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Spheres moving in a simulated three-dimensional volume, a few marked as targets."
       },
       {
         "variant_id": "hedvar_multiple_object_tracking__probe_based_mot",
         "name": "Probe-Based MOT",
-        "note": "One object is highlighted during or after movement and the participant answers yes or no to whether it is a target, a single old/new judgment instead of selecting all targets.",
+        "description": "The participant tracks the targets as in the classic form. During or after the movement one object is highlighted and the participant presses yes or no for whether it is a target.",
+        "comparison": "Probes on target objects against probes on distractors.",
         "rules": {
           "test_form": "old_new"
         },
@@ -14566,13 +14697,18 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Moving identical objects, a few marked as targets, and one object highlighted as a probe."
       },
       {
         "variant_id": "hedvar_multiple_object_tracking__auditory_mot_analogs",
         "name": "Auditory MOT Analogs",
-        "note": "The moving items are sounds that move around the listener in virtual auditory space and the target sounds are tracked by ear.",
+        "description": "Sounds move around the listener in a virtual auditory space. A few are marked as targets at the start, and after the movement the participant says which sounds were the targets.",
+        "comparison": "Tracking accuracy with more target sounds against fewer.",
         "rules": {
           "test_form": "forced_choice"
         },
@@ -14590,8 +14726,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Sounds that move around the listener in virtual auditory space, a few marked as targets.",
         "hed_process_ids": [
           "hed_auditory_perception"
         ]
@@ -15849,19 +15989,19 @@
       "Auditory Oddball",
       "Visual Oddball"
     ],
-    "short_definition": "Sequence of standards with rare deviants or targets; deviants elicit a large positive ERP around 300 ms (P3a/P3b), indexing attention and context updating.",
-    "description": "Participants are presented with a stimulus stream containing frequent standard stimuli (80% of trials) and infrequent target (oddball) stimuli (20%) that differ in some dimension (pitch, color, shape). Participants respond (button press) to targets. Target detection elicits the P3b ERP component (300-600 ms, parietal maximum), reflecting stimulus evaluation and working memory updating. Novel or unexpected stimuli also elicit the P3a component (frontocentral), reflecting automatic attention capture. The paradigm is widely used as a biomarker of cognitive function and has clinical applications in ADHD, schizophrenia, and traumatic brain injury.",
+    "short_definition": "A stream of standard items with rare deviants or targets; the larger brain response to the rare items shows attention and updating of expectations.",
+    "description": "A stream of frequent standard items is now and then interrupted by rare items that differ from them. The participant responds to the rare targets or counts them. The rare items evoke a larger brain response than the standards, which shows how attention is drawn to them and how expectations are updated.",
     "inclusion_test": {
       "procedure": [
-        "A sequence of frequent standard stimuli is occasionally interrupted by rare target (and sometimes novel) stimuli.",
-        "Participants count or respond to targets."
+        "A sequence of frequent standard items is occasionally interrupted by rare items that differ from them.",
+        "The participant responds to or counts the rare targets."
       ],
       "manipulations": [
         "Target probability (typically 10-20%)",
         "Stimulus modality (auditory, visual)",
         "Inclusion of novel non-target deviants",
         "ISI",
-        "Response requirement (none vs. count or respond)",
+        "Response requirement (count vs. respond)",
         "Standard tone (roving vs. fixed)"
       ],
       "measurements": [
@@ -15869,7 +16009,8 @@
         "P3a to novels",
         "Target detection accuracy and RT",
         "N2 component"
-      ]
+      ],
+      "comparison": "Rare items against frequent standard items."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -15880,54 +16021,65 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "target_probability"
     ],
-    "material": "A stream of frequent standard items and rare target items that differ in pitch, shape or another feature - usually tones through headphones, or shapes or letters on a screen - sometimes with novel non-target events.",
     "variants": [
       {
         "variant_id": "hedvar_oddball__original_form",
-        "name": "Oddball Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
-        "rules": {
-          "response_demand": "withhold_on_some",
-          "rule_asks": "detect"
-        }
-      },
-      {
-        "variant_id": "hedvar_oddball__three_stimulus_novelty_oddball",
-        "name": "Three-Stimulus Novelty Oddball",
-        "note": "Rare, varied novel sounds are added as a third event type that the participant ignores while still responding to the rare target.",
+        "name": "Target-Detection Oddball",
+        "description": "Items of one kind appear on most trials and items of another kind, differing in one feature such as pitch or shape, on a minority. The participant presses a key for the rare items and does nothing for the common ones.",
+        "comparison": "The rare target items against the common standard items.",
         "rules": {
           "response_demand": "withhold_on_some",
           "rule_asks": "detect"
         },
         "task_facets": {
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A stream of frequent standard items and rare target items that differ in pitch, shape or another feature."
+      },
+      {
+        "variant_id": "hedvar_oddball__three_stimulus_novelty_oddball",
+        "name": "Three-Stimulus Novelty Oddball",
+        "description": "A third kind of event, rare and varied novel sounds, is added to the common tone and the rare target tone. The participant presses a key for the target tone and ignores the novel sounds.",
+        "comparison": "Novel sounds and target tones against the common standard tone.",
+        "rules": {
+          "response_demand": "withhold_on_some",
+          "rule_asks": "detect"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
           "stimulus_type": [
             "tones",
             "nonvocal_sounds"
           ],
-          "stimulus_modality": [
-            "auditory"
-          ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A stream of frequent standard tones, rare target tones and rare varied novel sounds."
       },
       {
         "variant_id": "hedvar_oddball__visual_oddball",
         "name": "Visual Oddball",
-        "note": "The common and rare events are shapes or letters on a screen instead of tones.",
+        "description": "Shapes or letters appear one at a time on a screen, one kind on most trials and another kind on a minority. The participant presses a key for the rare kind.",
+        "comparison": "The rare target shape or letter against the common one.",
         "rules": {
           "response_demand": "withhold_on_some",
           "rule_asks": "detect"
@@ -15943,59 +16095,52 @@
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A stream of frequent standard shapes or letters and rare target shapes or letters.",
         "hed_process_ids": [
           "hed_visual_perception"
         ]
       },
       {
-        "variant_id": "hedvar_oddball__passive_oddball",
-        "name": "Passive Oddball",
-        "note": "No response or count is required and the participant may do something else while the sounds play, so there is no job at all.",
-        "rules": {
-          "response_demand": "withhold_on_some",
-          "rule_asks": "detect"
-        },
-        "task_facets": {
-          "task_io_device": [
-            "headphones"
-          ],
-          "stimulus_modality": [
-            "auditory"
-          ],
-          "stimulus_type": [
-            "tones"
-          ]
-        },
-        "candidates": [
-          "cand_uncaptured__oddball_task__passive_oddball"
-        ]
-      },
-      {
         "variant_id": "hedvar_oddball__active_counting_vs_button_press_response",
         "name": "Active Counting vs. Button-Press Response",
-        "note": "The participant keeps a silent count of the rare events and reports the total at the end instead of pressing to each one; the standard procedure already allows either.",
+        "description": "The participant keeps a silent count of the rare tones and reports the total at the end, instead of pressing a key to each one.",
+        "comparison": "Rare tones, counted silently, against common tones.",
         "rules": {
           "response_demand": "covert_response",
           "rule_asks": "count"
         },
         "task_facets": {
-          "task_io_device": [
-            "headphones"
-          ],
           "stimulus_modality": [
             "auditory"
           ],
           "stimulus_type": [
             "tones"
+          ],
+          "task_io_device": [
+            "headphones"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A stream of frequent standard tones and rare target tones, to be counted."
       },
       {
         "variant_id": "hedvar_oddball__duration_deviance_oddball",
         "name": "Duration Deviance Oddball",
-        "note": "The rare tone differs from the common one in duration rather than pitch.",
+        "description": "The rare tone differs from the common tone in how long it lasts, not in pitch. The participant presses a key for the rare tone.",
+        "comparison": "Rare tones of a different duration against the common tone.",
         "rules": {
           "response_demand": "withhold_on_some",
           "rule_asks": "detect"
@@ -16010,8 +16155,15 @@
           "task_io_device": [
             "headphones",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A stream of frequent standard tones and rare tones of a different duration.",
         "candidates": [
           "cand_uncaptured__oddball_task__duration_deviance_oddball"
         ]
@@ -16019,7 +16171,8 @@
       {
         "variant_id": "hedvar_oddball__cross_modal_oddball",
         "name": "Cross-Modal Oddball",
-        "note": "Common and rare events come in different senses, or the stream mixes senses and the participant responds to rare events in either.",
+        "description": "The common and the rare events come in different senses, for example tones common and flashes rare, or the stream mixes tones and shapes. The participant presses a key for the rare events in either sense.",
+        "comparison": "Rare events against common events, across senses.",
         "rules": {
           "response_demand": "withhold_on_some",
           "rule_asks": "detect"
@@ -16029,15 +16182,23 @@
             "auditory",
             "visual"
           ],
+          "stimulus_type": [
+            "tones",
+            "shapes"
+          ],
           "task_io_device": [
             "computer_screen",
             "headphones",
             "keys_or_buttons"
           ],
-          "stimulus_type": [
-            "tones"
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A stream of frequent standard events in one sense and rare target events in another, or in both.",
         "hed_process_ids": [
           "hed_visual_perception"
         ]
@@ -16045,7 +16206,8 @@
       {
         "variant_id": "hedvar_oddball__emotional_oddball",
         "name": "Emotional Oddball",
-        "note": "The rare events are emotional pictures or faces in a stream of neutral ones, shown on a screen.",
+        "description": "Pictures or faces appear one at a time on a screen, mostly neutral ones with a few emotional ones. The participant presses a key for the rare emotional ones.",
+        "comparison": "Rare emotional pictures or faces against common neutral ones.",
         "rules": {
           "response_demand": "withhold_on_some",
           "rule_asks": "detect"
@@ -16067,8 +16229,15 @@
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A stream of frequent neutral pictures or faces and rare emotional ones.",
         "hed_process_ids": [
           "hed_visual_perception"
         ]
@@ -16076,7 +16245,8 @@
       {
         "variant_id": "hedvar_oddball__roving_paradigm",
         "name": "Roving Paradigm",
-        "note": "A tone repeats and is then replaced by a new tone that becomes the new standard, so any response is to a change from the preceding tone rather than to a fixed rare stimulus; the description does not say whether a response is required.",
+        "description": "A tone is repeated several times and is then replaced by a different tone, which is repeated in its turn and becomes the new standard. The participant detects the change from the tone before.",
+        "comparison": "The first tone after a change against later repetitions of the same tone.",
         "rules": {
           "reference": "held_in_mind",
           "response_demand": "withhold_on_some",
@@ -16092,8 +16262,15 @@
           "task_io_device": [
             "headphones",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Runs of a repeated tone, each run in a new pitch."
       }
     ],
     "source_task_numbers": [
@@ -18745,12 +18922,12 @@
       "Posner Task",
       "Spatial Cueing Task"
     ],
-    "short_definition": "A central or peripheral cue indicates the likely target location; RT differences between valid, neutral, and invalid cues index covert spatial orienting.",
-    "description": "The Posner Spatial Cueing Task measures covert orienting of visual attention. Participants fixate on a central point with two peripheral locations marked. A cue stimulus appears (exogenous: at the target location; or endogenous: a central arrow) followed by a target stimulus at one of the peripheral locations. Cues can be valid (same location as target) or invalid (opposite location). The cueing effect (faster RT to validly cued targets vs. invalidly cued) reflects the cost and benefit of attentional orienting. The task dissociates different components of attention: engaging, disengaging, and shifting.",
+    "short_definition": "A cue says where or what the target will be, and responses after a correct cue are compared with responses after a misleading or uninformative one; the difference measures how attention is oriented.",
+    "description": "A cue comes before a target. It may say where the target will appear, what it will look like, or only that it is about to come, and the participant responds to the target. When the cue is right on most trials, responses are faster after a correct cue than after a misleading one, which shows how attention is moved to a place, a feature or an object before the eyes move.",
     "inclusion_test": {
       "procedure": [
-        "A cue (peripheral flash or central arrow) indicates a likely target location.",
-        "The target then appears at the cued or uncued location and participants detect or discriminate it."
+        "A cue comes before a target and gives information about where the target will appear, what it will look like, or that it is about to come.",
+        "The target then appears and the participant detects or discriminates it."
       ],
       "manipulations": [
         "Cue type (exogenous/peripheral, endogenous/central, double/alerting)",
@@ -18765,7 +18942,8 @@
         "RT difference between valid and invalid trials (attention effect)",
         "Costs (invalid - neutral) and benefits (neutral - valid)",
         "IOR at long SOAs"
-      ]
+      ],
+      "comparison": "Targets that a cue predicted correctly against targets that a cue predicted wrongly or not at all."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -18773,18 +18951,10 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "proportion_congruent"
     ],
-    "material": "A central fixation point with two marked peripheral locations, a cue (a peripheral flash or a central arrow), and a target at the cued or the other location.",
     "combined_with": [
       {
         "task": "hedtsk_fixate",
@@ -18795,8 +18965,9 @@
     "variants": [
       {
         "variant_id": "hedvar_posner_spatial_cueing__original_form",
-        "name": "Posner Spatial Cueing Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Peripheral Spatial Cueing",
+        "description": "Two boxes stand left and right of a fixation point. One box flashes as a cue, and then a target appears in the flashed box (valid cue) or in the other box (invalid cue). The participant presses a key as soon as the target appears.",
+        "comparison": "Targets in the cued box against targets in the other box.",
         "rules": {
           "cue": "location_cue",
           "rule_asks": "detect"
@@ -18812,13 +18983,21 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A central fixation point with two marked peripheral locations, a cue (a peripheral flash) and a target at the cued or the other location."
       },
       {
         "variant_id": "hedvar_posner_spatial_cueing__double_cue_paradigm",
         "name": "Double-Cue Paradigm",
-        "note": "Both boxes flash at once, so the cue warns that a target is coming without saying where; the cue becomes an alerting cue.",
+        "description": "Both boxes flash at once before the target, so the cue warns that a target is coming without saying where. The participant presses a key as soon as the target appears in one of the boxes.",
+        "comparison": "Targets after a warning that gives no location against targets after no warning.",
         "rules": {
           "cue": "alerting_cue",
           "rule_asks": "detect"
@@ -18834,13 +19013,21 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Two marked locations that flash together as a cue, then a target in one of them."
       },
       {
         "variant_id": "hedvar_posner_spatial_cueing__feature_based_cueing",
         "name": "Feature-Based Cueing",
-        "note": "The cue indicates a feature of the target (color, orientation) rather than its location.",
+        "description": "Before the target, a cue tells the participant which color or orientation the target will have, instead of where it will be. The participant presses a key as soon as the target appears.",
+        "comparison": "Targets whose feature the cue named against targets with another feature.",
         "rules": {
           "cue": "feature_cue",
           "rule_asks": "detect"
@@ -18856,8 +19043,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A cue naming a color or orientation, then a target with that feature or another.",
         "hed_process_ids": [
           "hed_feature_based_attention"
         ]
@@ -18865,7 +19059,8 @@
       {
         "variant_id": "hedvar_posner_spatial_cueing__object_based_cueing",
         "name": "Object-Based Cueing",
-        "note": "Two elongated objects replace the boxes and the cue sits at one end of one object, so the comparison is within versus between objects; the cue and response are unchanged.",
+        "description": "Two elongated bars are shown, and a cue flashes at one end of one bar. The target then appears at the cued end, at the other end of the same bar, or at an end of the other bar at the same distance from the cue. The participant presses a key as soon as it appears.",
+        "comparison": "Targets in the cued object but at an uncued place against targets in the other object at the same distance from the cue.",
         "rules": {
           "cue": "location_cue",
           "rule_asks": "detect"
@@ -18881,8 +19076,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Two elongated objects with a cue at one end of one, then a target at the same or another end.",
         "hed_process_ids": [
           "hed_object_based_attention"
         ],
@@ -18893,7 +19095,8 @@
       {
         "variant_id": "hedvar_posner_spatial_cueing__cross_modal_cueing",
         "name": "Cross-Modal Cueing",
-        "note": "The cue is a sound from one side or a touch on one hand while the target stays visual; only the cue's modality and device change.",
+        "description": "A sound from one side or a touch on one hand cues that side. A visual target then appears on the cued side or on the other side, and the participant presses a key as soon as it appears.",
+        "comparison": "Visual targets on the side of the sound or touch against targets on the other side.",
         "rules": {
           "cue": "location_cue",
           "rule_asks": "detect"
@@ -18915,8 +19118,15 @@
             "keys_or_buttons",
             "loudspeaker",
             "stimulator"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A sound from one side or a touch on one hand as the cue, then a visual target on either side.",
         "hed_process_ids": [
           "hed_auditory_perception",
           "hed_somatosensory_perception"
@@ -18928,7 +19138,8 @@
       {
         "variant_id": "hedvar_posner_spatial_cueing__detection_vs_discrimination_targets",
         "name": "Detection vs. Discrimination Targets",
-        "note": "The target job is either a single press for any target, as in the base form, or a report of which of two target forms appeared.",
+        "description": "A cue flashes at one place and the target then appears there or at another place. The participant either presses for any target, or reports which of two target forms appeared.",
+        "comparison": "Targets at the cued place against targets at another place, when the response is detecting or discriminating the target.",
         "rules": {
           "cue": "location_cue"
         },
@@ -18943,8 +19154,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A cue at one place, then a target of one of two forms at the same or another place."
       }
     ],
     "source_task_numbers": [
@@ -20631,13 +20849,13 @@
       "Brief PVT",
       "PVT-B"
     ],
-    "short_definition": "Simple reaction to visual or auditory stimuli appearing at random intervals over 5-10 minutes; mean RT, lapses, and false starts index sustained attention.",
-    "description": "The Psychomotor Vigilance Task is a sustained-attention reaction time task widely used in sleep research and fatigue monitoring. Participants monitor a display and respond as quickly as possible to a visual stimulus (typically a millisecond counter) that appears at random inter-stimulus intervals (2-10 seconds) over a 5-10 minute period. The primary measure is the number of lapses (responses >500 ms), reflecting momentary failures of sustained attention. The PVT is considered the gold-standard behavioral measure of vigilance and sleepiness because it is simple, has minimal learning effects, and is highly sensitive to sleep deprivation, circadian misalignment, and time-on-task.",
+    "short_definition": "Responding as quickly as possible to a stimulus that appears at random intervals over several minutes; reaction times and lapses measure sustained attention.",
+    "description": "The participant waits for a stimulus that appears at random, unpredictable intervals of a few seconds and responds to it as quickly as possible, over several minutes. Slow responses (lapses) and responses made too early show momentary failures of sustained attention, which is why the task is used to monitor sleepiness and fatigue.",
     "inclusion_test": {
       "procedure": [
-        "A visual stimulus (counter or light) appears at random intervals (2-10 s).",
-        "Participants press a button as quickly as possible upon detection.",
-        "The task runs for 10 minutes."
+        "A stimulus appears at random intervals of a few seconds.",
+        "The participant responds as quickly as possible when it appears.",
+        "The task runs for several minutes."
       ],
       "manipulations": [
         "Test duration",
@@ -20650,7 +20868,8 @@
         "Number of lapses (RT > 500 ms)",
         "Fastest 10% RT",
         "Reciprocal RT transformation"
-      ]
+      ],
+      "comparison": "Fast responses against slow responses (lapses), over the session and across conditions such as rested against sleep deprived."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -20661,29 +20880,19 @@
         "instructed_emphasis"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "feedback": [
-        "trial_feedback"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "block_duration"
     ],
-    "material": "A millisecond counter (or a light) that appears at random intervals of 2-10 seconds.",
     "candidates": [
       "cand_respond_to_rule__stream__random_onsets"
     ],
     "variants": [
       {
         "variant_id": "hedvar_psychomotor_vigilance__original_form",
-        "name": "Psychomotor Vigilance Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Visual PVT",
+        "description": "A millisecond counter appears on the screen after a random wait of 2 to 10 seconds and starts counting up. The participant presses a key as soon as they see it, the counter stops and shows their reaction time, and the task runs for about ten minutes.",
+        "comparison": "Fast responses against slow responses (lapses) as the session goes on.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -20694,13 +20903,24 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A millisecond counter (or a light) that appears at random intervals of 2-10 seconds."
       },
       {
         "variant_id": "hedvar_psychomotor_vigilance__palm_pvt_mobile_pvt",
         "name": "Palm PVT / Mobile PVT",
-        "note": "The same task on a handheld device with a screen tap as the response, usable outside the laboratory.",
+        "description": "The same counter appears on a handheld device after random waits and the participant taps the screen as soon as they see it. It can be done outside the laboratory.",
+        "comparison": "Fast responses against slow responses (lapses), in everyday settings.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -20711,15 +20931,26 @@
           "task_io_device": [
             "touch_surface"
           ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "experimental_environment": [
             "real_world"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A millisecond counter on a handheld device that appears at random intervals."
       },
       {
         "variant_id": "hedvar_psychomotor_vigilance__auditory_pvt",
         "name": "Auditory PVT",
-        "note": "A tone through headphones replaces the visual signal; the participant presses as soon as it is heard.",
+        "description": "A tone is played through headphones after random waits and the participant presses a key as soon as they hear it.",
+        "comparison": "Fast responses against slow responses (lapses) to a sound.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -20730,8 +20961,18 @@
           "task_io_device": [
             "headphones",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A tone through headphones that sounds at random intervals.",
         "hed_process_ids": [
           "hed_auditory_perception"
         ]
@@ -27019,6 +27260,68 @@
           ]
         },
         "material": "Pictures of animals or objects shown one at a time, one of them the no-go picture."
+      },
+      {
+        "variant_id": "hedvar_sustained_attention_to_response__gradual_onset_cpt_gradcpt",
+        "name": "Gradual-Onset CPT (gradCPT)",
+        "description": "Scenes fade into one another with no gaps between them. The participant presses a key for each city scene, the frequent category, and holds back for each mountain scene, the rare one.",
+        "comparison": "The rare category, for which the response is withheld, against the frequent category.",
+        "rules": {
+          "stream": "continuous"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "scenes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "presentation_rate",
+          "target_probability"
+        ],
+        "material": "Scenes that fade into one another, most of one category (city) and a few of another (mountain)."
+      },
+      {
+        "variant_id": "hedvar_sustained_attention_to_response__conners_cpt_3",
+        "name": "Conners' CPT-3",
+        "description": "Letters appear one at a time at a pace that changes between blocks. The participant presses a key for every letter except X and holds back for X. This is a commercial test.",
+        "comparison": "The letter X, for which the response is withheld, against all other letters.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "presentation_rate",
+          "target_probability"
+        ],
+        "material": "A stream of single letters at a pace that changes between blocks, with X as the letter not to respond to."
       }
     ],
     "source_task_numbers": [
@@ -29856,11 +30159,13 @@
       "Useful Field of View",
       "UFOV"
     ],
-    "short_definition": "Brief central identification combined with peripheral localization under increasing distractor and divided-attention load; thresholds index processing speed and divided attention.",
-    "description": "The Useful Field of View test measures the visual field area over which information can be rapidly extracted without eye or head movements. It consists of three subtests of increasing complexity: (1) central target identification (processing speed), (2) central identification with simultaneous peripheral target localization (divided attention), and (3) the same dual-task with embedded distractors (selective attention). Each subtest uses a staircase procedure to determine the shortest display duration achieving 75% accuracy. The UFOV was originally developed for assessing driving fitness in older adults and has become the standard measure of functional visual attention, with strong predictive validity for crash risk, instrumental activities of daily living, and cognitive decline.",
+    "short_definition": "Brief central identification, combined with locating a peripheral target and ignoring distractors; the display time needed for accurate answers measures processing speed and divided and selective attention.",
+    "description": "Displays are shown very briefly with a target at the center of the screen and, in the harder versions, a second target away from the center and distracting items. The participant says what the central item was and, when there is a second target, where it appeared. A staircase finds the shortest display time at which accuracy holds (75 percent), which measures how wide an area of the visual field can be used for rapid attention.",
     "inclusion_test": {
       "procedure": [
-        "Three subtests of increasing demand: central target identification, divided attention (central + peripheral targets simultaneously), and selective attention (peripheral target among distractors)."
+        "Displays are shown very briefly, with a target at the center and, in the harder versions, a second target away from the center and distracting items.",
+        "The participant identifies the central target and, when there is a second one, locates it.",
+        "The display time is lowered and raised by a staircase to find the shortest time at which accuracy holds."
       ],
       "manipulations": [
         "Display duration (thresholded per subtest)",
@@ -29872,7 +30177,8 @@
         "Display duration threshold for 75% accuracy per subtest",
         "UFOV composite score",
         "Correlation with driving safety measures"
-      ]
+      ],
+      "comparison": "The display time needed for accurate answers as the job grows from identifying a central target to also locating a peripheral one and then to doing so among distractors."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -29880,38 +30186,17 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "pictures",
-        "shapes"
-      ],
-      "task_io_device": [
-        "mouse",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials",
-        "adaptive_trials",
-        "blocked_trials"
-      ],
-      "population": [
-        "older_adults",
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "eccentricity",
       "number_of_distractors"
     ],
-    "material": "Brief displays with a central target, a peripheral target at varying eccentricity, and in the third subtest surrounding distractors.",
     "variants": [
       {
         "variant_id": "hedvar_useful_field_of_view__original_form",
-        "name": "Useful Field of View Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Subtest 1: Processing Speed",
+        "description": "A vehicle, a car or a truck, is shown briefly in a box at the center of the screen and then covered by a mask. The participant says which vehicle it was, and a staircase shortens or lengthens the display to find the time at which they are 75 percent correct.",
+        "comparison": "Display times needed for accurate identification of the central vehicle.",
         "rules": {
           "competitor": "noise_or_mask"
         },
@@ -29921,12 +30206,36 @@
             "how": "throughout",
             "note": "Gaze is held on the fixation target while the main game is played."
           }
-        ]
+        ],
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures",
+            "shapes"
+          ],
+          "task_io_device": [
+            "mouse",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "adaptive_trials",
+            "blocked_trials"
+          ],
+          "population": [
+            "older_adults",
+            "young_adults"
+          ]
+        },
+        "material": "A brief central target, a car or a truck, followed by a mask."
       },
       {
         "variant_id": "hedvar_useful_field_of_view__subtest_2_divided_attention",
         "name": "Subtest 2: Divided Attention",
-        "note": "A peripheral car appears at the same time and must also be located while the central item is identified, so two jobs are done at once.",
+        "description": "While the central vehicle is shown, a second car appears at one of several places toward the edge of the display. The participant says which central vehicle it was and where the peripheral car was, and a staircase finds the shortest display time at which they are accurate.",
+        "comparison": "Display times needed when the central and the peripheral job are done together against the central job alone.",
         "rules": {
           "competitor": "noise_or_mask"
         },
@@ -29936,12 +30245,36 @@
             "how": "throughout",
             "note": "A peripheral target is localized while the central item is identified."
           }
-        ]
+        ],
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures",
+            "shapes"
+          ],
+          "task_io_device": [
+            "mouse",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "adaptive_trials",
+            "blocked_trials"
+          ],
+          "population": [
+            "older_adults",
+            "young_adults"
+          ]
+        },
+        "material": "A brief central vehicle and a peripheral car at varying distance from the center, followed by a mask."
       },
       {
         "variant_id": "hedvar_useful_field_of_view__subtest_3_selective_attention",
         "name": "Subtest 3: Selective Attention",
-        "note": "As subtest 2 but the display is filled with distracting triangles, so the peripheral target must be found among clutter as well as behind the mask.",
+        "description": "The central vehicle and the peripheral car are shown together with many triangles scattered over the display. The participant says which central vehicle it was and where the peripheral car was, and a staircase finds the shortest display time at which they are accurate.",
+        "comparison": "Display times needed when the peripheral car must be found among distractors against when there are none.",
         "rules": {
           "competitor": "neighbouring_items"
         },
@@ -29951,7 +30284,30 @@
             "how": "throughout",
             "note": "A peripheral target is localized among distractors while the central item is identified."
           }
-        ]
+        ],
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures",
+            "shapes"
+          ],
+          "task_io_device": [
+            "mouse",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "adaptive_trials",
+            "blocked_trials"
+          ],
+          "population": [
+            "older_adults",
+            "young_adults"
+          ]
+        },
+        "material": "A brief central vehicle and a peripheral car among many distracting triangles."
       }
     ],
     "source_task_numbers": [
@@ -31434,12 +31790,12 @@
       "Feature Search",
       "Conjunction Search"
     ],
-    "short_definition": "Detection of a target in a display of distractors; search slopes across set size dissociate feature (parallel) from conjunction (serial) search.",
-    "description": "Visual Search Tasks present participants with a display containing multiple items among which they must locate a target. In feature search, the target is defined by a single distinctive feature (e.g., a red item among blue) and \"pops out\" preattentively, with search time independent of set size. In conjunction search, the target is defined by a combination of features (e.g., a red square among red triangles and green squares) requiring serial, attention-dependent search with RT increasing linearly with set size. The task measures search efficiency, reaction time slopes, and accuracy, providing insights into parallel versus serial attentional processing.",
+    "short_definition": "Looking for a target among distractors; how search time grows with the number of items shows how efficient the search is.",
+    "description": "The participant looks for a target among other items and reports whether it is there or where it is. How response time grows as items are added shows how efficient the search is: a target that differs from the others in one feature is found about as fast among many items as among few, while a target defined by a combination of features takes longer with each added item.",
     "inclusion_test": {
       "procedure": [
         "An array of items is displayed.",
-        "Participants search for a target defined by a feature or feature conjunction among distractors and indicate its presence/absence or identity."
+        "The participant searches for a target among the other items and reports whether it is there or where it is."
       ],
       "manipulations": [
         "Set size",
@@ -31459,7 +31815,8 @@
         "Intercept",
         "Accuracy",
         "Miss rate at low target prevalence"
-      ]
+      ],
+      "comparison": "Search time as the number of items grows, for targets that are easy to tell from the other items against targets that are hard to tell from them."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -31467,31 +31824,27 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_targets",
       "set_size",
       "stimulus_similarity",
       "target_probability"
     ],
-    "material": "An array of items with a target defined by one feature or by a conjunction of features among distractors (such as a red square among red triangles and green squares).",
     "variants": [
       {
         "variant_id": "hedvar_visual_search__original_form",
-        "name": "Visual Search Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Feature and Conjunction Search",
+        "description": "An array of shapes or letters is shown. The participant presses one key if the target is present and another if it is absent. The target differs from the other items in one feature, or in a combination of features, and the number of items changes from display to display.",
+        "comparison": "Targets defined by one feature against targets defined by a combination of features, at each number of items.",
         "rules": {
           "competitor": "neighbouring_items",
           "rule_asks": "detect"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes",
             "letters"
@@ -31503,18 +31856,26 @@
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An array of items with a target defined by one feature or by a conjunction of features among distractors (such as a red square among red triangles and green squares)."
       },
       {
         "variant_id": "hedvar_visual_search__absent_trials_and_target_present_absent_ratio",
         "name": "Absent Trials and Target-Present/Absent Ratio",
-        "note": "Target prevalence is set per block, from 50 percent down to 2 percent.",
+        "description": "The participant searches arrays for a target and says whether it is there. How often the target is present is set for each block, from half the displays down to 2 percent.",
+        "comparison": "Misses in blocks where the target is rare against blocks where it is common.",
         "rules": {
           "competitor": "neighbouring_items",
           "rule_asks": "detect"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes",
             "letters"
@@ -31527,18 +31888,33 @@
             "fixed_time_trials",
             "interleaved_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An array of items with a target that is present on a set proportion of the displays."
       },
       {
         "variant_id": "hedvar_visual_search__multiple_target_search_foraging",
         "name": "Multiple-Target Search (Foraging)",
-        "note": "Each display holds several targets that the participant collects by clicking, deciding when to quit the display for a new one, so the job becomes localizing targets with a patch-leaving choice layered on top.",
+        "description": "Each display holds several targets that the participant collects by clicking them. They decide when to stop and move on to a new display.",
+        "comparison": "How long the participant stays on a display against how quickly the next target is found there.",
         "rules": {
           "competitor": "neighbouring_items",
           "rule_asks": "localize"
         },
+        "combined_with": [
+          {
+            "game_type": "choose_for_payoff",
+            "how": "throughout",
+            "note": "The player decides when to leave the display."
+          }
+        ],
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes",
             "letters"
@@ -31549,15 +31925,12 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "choose_for_payoff",
-            "how": "throughout",
-            "note": "The player decides when to leave the display."
-          }
-        ],
+        "material": "Displays with several targets among distractors, to be clicked one by one.",
         "hed_process_ids": [
           "hed_value_based_decision_making"
         ]
@@ -31565,12 +31938,16 @@
       {
         "variant_id": "hedvar_visual_search__real_world_naturalistic_search",
         "name": "Real-World/Naturalistic Search",
-        "note": "The participant searches a photograph of a real scene (or a 3D environment) for a named object instead of an array of simple items.",
+        "description": "The participant searches a photograph of a real scene, or a three-dimensional environment, for a named object and presses a key when it is found.",
+        "comparison": "Search in real scenes against search in arrays of simple items.",
         "rules": {
           "competitor": "neighbouring_items",
           "rule_asks": "detect"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "scenes"
           ],
@@ -31581,8 +31958,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Photographs of real scenes or three-dimensional environments with a named object to find.",
         "hed_process_ids": [
           "hed_visual_object_recognition"
         ]
@@ -31590,13 +31971,17 @@
       {
         "variant_id": "hedvar_visual_search__guided_search_variants",
         "name": "Guided Search Variants",
-        "note": "Before the display the participant is told or shown what the target looks like, or sees part of the display in advance, so a feature cue precedes the search.",
+        "description": "Before the display, the participant is told or shown what the target looks like, or sees part of the display in advance, and then searches for the target.",
+        "comparison": "Search after a cue to the target's feature against search without one.",
         "rules": {
           "competitor": "neighbouring_items",
           "cue": "feature_cue",
           "rule_asks": "detect"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes",
             "letters"
@@ -31608,18 +31993,26 @@
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An array of items with a target, preceded by a cue to the target's feature."
       },
       {
         "variant_id": "hedvar_visual_search__additional_singleton_paradigm",
         "name": "Additional-Singleton Paradigm",
-        "note": "On some trials one distractor is unique on an irrelevant dimension (color) while the target is defined by shape, so a salient item that calls for no response draws attention.",
+        "description": "The participant looks for a target that differs in shape. On some trials one of the other items differs in color, which is irrelevant, and stands out.",
+        "comparison": "Trials with a color-different distractor against trials without one.",
         "rules": {
           "competitor": "distractor",
           "rule_asks": "detect"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes",
             "letters"
@@ -31631,8 +32024,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "An array of shapes with a shape-defined target, and on some trials one distractor of a different color.",
         "hed_process_ids": [
           "hed_attentional_capture"
         ]
@@ -31640,12 +32037,16 @@
       {
         "variant_id": "hedvar_visual_search__adaptive_choice_visual_search",
         "name": "Adaptive Choice Visual Search",
-        "note": "Two targets are always present, one per color, and the participant chooses which to look for while the color proportions drift; whether they switch to the easier target is the measure.",
+        "description": "Every display holds two targets, one in each of two colors, and the participant chooses which to look for. The proportions of the two colors drift over the session.",
+        "comparison": "Choices of the easier target against choices of the harder one as the proportions change.",
         "rules": {
           "competitor": "neighbouring_items",
           "rule_asks": "detect"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes",
             "letters"
@@ -31657,8 +32058,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Arrays with two targets, one in each of two colors, among distractors.",
         "candidates": [
           "cand_uncaptured__visual_search_task__adaptive_choice_visual_search"
         ]
@@ -31666,13 +32071,17 @@
       {
         "variant_id": "hedvar_visual_search__hybrid_search_visual_memory",
         "name": "Hybrid Search (Visual + Memory)",
-        "note": "The participant first memorizes a set of possible targets (from a few to a hundred) and then searches each display for any of them.",
+        "description": "The participant first memorizes a set of possible targets, from a few to a hundred, and then searches each display for any of them.",
+        "comparison": "Search time as the number of memorized targets and the number of items grow.",
         "rules": {
           "competitor": "neighbouring_items",
           "reference": "held_in_mind",
           "rule_asks": "detect"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes",
             "letters"
@@ -31684,8 +32093,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A memorized set of possible targets, then arrays of items in which any of them may appear.",
         "hed_process_ids": [
           "hed_working_memory",
           "hed_recognition"
@@ -37911,8 +38324,8 @@
       "RSVP Stream Task",
       "Dual-Target RSVP"
     ],
-    "short_definition": "A rapid stream of visual items is presented at a single location (typically 6-20 items/second); participants detect one or more targets among distractors. Target detection accuracy, especially for a second target shortly after a first (attentional blink), indexes temporal attention allocation.",
-    "description": "Rapid Serial Visual Presentation (RSVP) is a paradigm for studying the temporal dynamics of visual attention. A stream of visual items (letters, digits, words, images, or complex scenes) is presented sequentially at a single spatial location at rates of 6-20 items per second. Participants must detect, identify, or categorize one or more targets embedded among distractors. The signature finding is the attentional blink (Raymond, Shapiro, & Arnell, 1992): when two targets appear in the stream, detection of the second target (T2) is severely impaired when it follows the first target (T1) by approximately 200-500 ms (lag 2-5), recovering at longer lags. Lag-1 sparing (intact T2 detection when T2 immediately follows T1) is a robust exception. The attentional blink reveals fundamental bottlenecks in temporal attention and has generated competing theoretical accounts: the two-stage model (Chun & Potter, 1995), the episodic simultaneous type/serial token model (Bowman & Wyble, 2007), and the boost-and-bounce model (Olivers & Meeter, 2008). Beyond the attentional blink, RSVP is used to study categorical perception (rapid scene gist extraction), emotion-attention interactions (emotion-induced blindness), and rapid image triage. Applications include brain-computer interfaces (RSVP-based P300 spellers and image triage systems, including satellite imagery analysis), clinical assessment of temporal attention in ADHD and dyslexia, and speed-reading technologies.",
+    "short_definition": "A rapid stream of items at one place with one or more targets; how well a second target is reported shortly after a first shows how attention is allocated in time.",
+    "description": "Items appear one after another at one place on the screen, several per second. The participant looks for, names or categorizes one or more targets among the other items. When a second target comes within about half a second of the first, it is often missed (the attentional blink), which shows how fast attention can be moved from one item to the next in time.",
     "inclusion_test": {
       "procedure": [
         "A rapid serial stream of visual items is presented at a single location.",
@@ -37937,39 +38350,33 @@
         "T1-T2 intrusion errors (order reversals)",
         "P300 ERP amplitude for detected targets",
         "d-prime for target discrimination"
-      ]
+      ],
+      "comparison": "Report of a target that comes shortly after another target against report of one that comes later or alone."
     },
     "game_type": "respond_to_rule",
     "rules": {
       "competitor": "neighbouring_items",
-      "stream": "rapid_stream",
-      "target_stimulus_rate": "rare"
+      "stream": "rapid_stream"
     },
     "motivators": {
       "incentive": [
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_targets",
       "presentation_rate",
       "stimulus_similarity"
     ],
-    "material": "A stream of letters, digits, words or images at one location at 6-20 items per second, with one or two targets among distractors.",
     "variants": [
       {
         "variant_id": "hedvar_rapid_serial_visual_presentation__original_form",
-        "name": "Rapid Serial Visual Presentation Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Dual-Target RSVP",
+        "description": "A stream of digits is shown at about ten per second, with one or two letters among them. At the end the participant types which letters they saw.",
+        "comparison": "Report of the second letter at short gaps after the first against report at long gaps.",
         "rules": {
+          "target_stimulus_rate": "rare",
           "rule_asks": "identify"
         },
         "task_facets": {
@@ -37983,14 +38390,23 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A stream of digits at one location, with one or two letters as targets."
       },
       {
         "variant_id": "hedvar_rapid_serial_visual_presentation__emotion_induced_blindness",
         "name": "Emotion-Induced Blindness",
-        "note": "The stream is pictures and an emotionally arousing picture appears shortly before the target as a distractor.",
+        "description": "A stream of pictures is shown rapidly, with one target picture. An emotionally arousing picture appears shortly before the target as a distractor, and the participant reports the target.",
+        "comparison": "Report of the target after an emotional picture against after a neutral one, at short and long gaps.",
         "rules": {
+          "target_stimulus_rate": "rare",
           "rule_asks": "identify"
         },
         "task_facets": {
@@ -38001,14 +38417,21 @@
             "pictures",
             "scenes"
           ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
           ],
-          "emotional_aspect": [
-            "emotional_stimuli"
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A rapid stream of pictures, one a target, with an emotional picture shortly before it.",
         "hed_process_ids": [
           "hed_attentional_capture"
         ]
@@ -38016,8 +38439,10 @@
       {
         "variant_id": "hedvar_rapid_serial_visual_presentation__rapid_scene_categorization",
         "name": "Rapid Scene Categorization",
-        "note": "Natural scenes are shown at very high rates and the participant reports only whether a picture from a target category appeared, a presence judgment rather than a report of which item.",
+        "description": "Photographs of natural scenes are shown at very high rates. The participant says only whether a scene from a named target category appeared.",
+        "comparison": "Detection of a scene from the target category against its absence, as the rate rises.",
         "rules": {
+          "target_stimulus_rate": "rare",
           "rule_asks": "detect"
         },
         "task_facets": {
@@ -38030,14 +38455,23 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A very fast stream of scene photographs, with or without one from the target category."
       },
       {
         "variant_id": "hedvar_rapid_serial_visual_presentation__rsvp_image_triage_bci",
         "name": "RSVP Image Triage (BCI)",
-        "note": "The participant looks for target images but never presses anything; their EEG response marks which images were targets.",
+        "description": "The participant looks for target images in a fast stream of pictures but never presses anything; the brain response recorded by EEG marks which images were targets.",
+        "comparison": "The brain response to target images against non-target images.",
         "rules": {
+          "target_stimulus_rate": "rare",
           "response_demand": "covert_response",
           "rule_asks": "detect"
         },
@@ -38051,8 +38485,15 @@
           ],
           "task_io_device": [
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A rapid stream of pictures, a few of them target images, with EEG recorded.",
         "candidates": [
           "cand_respond_to_rule__response_demand__no_overt_response"
         ]
@@ -38060,7 +38501,8 @@
       {
         "variant_id": "hedvar_rapid_serial_visual_presentation__whole_report_rsvp",
         "name": "Whole-Report RSVP",
-        "note": "A short stream of four to eight items is shown and the participant reports all of them, so there are no designated targets.",
+        "description": "A short stream of four to eight items is shown and the participant reports all of them, so that no item is a designated target.",
+        "comparison": "Report of each item by its place in the stream.",
         "rules": {
           "rule_asks": "identify"
         },
@@ -38075,8 +38517,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A short rapid stream of digits or letters, all to be reported.",
         "candidates": [
           "cand_uncaptured__rapid_serial_visual_presentation_task__whole_report_rsvp"
         ]
@@ -38084,8 +38533,10 @@
       {
         "variant_id": "hedvar_rapid_serial_visual_presentation__rsvp_with_task_switch",
         "name": "RSVP with Task Switch",
-        "note": "The two targets call for different judgments (name the first, say whether the second was present), so the rule changes between targets within the stream.",
+        "description": "The stream has two targets that need different judgments: the participant names the first and says whether the second was present, so the rule changes between the targets within the stream.",
+        "comparison": "Report of the second target when its judgment differs from the first's against when it is the same.",
         "rules": {
+          "target_stimulus_rate": "rare",
           "rule_asks": "identify",
           "rule_stability": "switches_on_cue"
         },
@@ -38100,8 +38551,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A rapid stream of digits and letters, with two targets that call for different judgments.",
         "hed_process_ids": [
           "hed_set_shifting"
         ]
@@ -38109,8 +38567,10 @@
       {
         "variant_id": "hedvar_rapid_serial_visual_presentation__detection_vs_identification",
         "name": "Detection vs. Identification",
-        "note": "For the second target the participant either reports only whether it was there or must say which item it was.",
+        "description": "A stream with two targets is shown. For the second target the participant either says only whether it was there, or says which item it was.",
+        "comparison": "Reports of the second target that need only detection against reports that need identification.",
         "rules": {
+          "target_stimulus_rate": "rare",
           "rule_asks": "detect"
         },
         "task_facets": {
@@ -38124,14 +38584,23 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A rapid stream of digits and letters with two targets, the second to be detected or identified."
       },
       {
         "variant_id": "hedvar_rapid_serial_visual_presentation__cross_modal_attentional_blink",
         "name": "Cross-Modal Attentional Blink",
-        "note": "The first target is in one sense and the second in another, for example spoken then visual.",
+        "description": "The first target is in one sense and the second in another, for example a spoken letter followed by a letter in a visual stream. The participant reports both.",
+        "comparison": "Report of a second target in another sense at short gaps against long gaps after the first.",
         "rules": {
+          "target_stimulus_rate": "rare",
           "rule_asks": "identify"
         },
         "task_facets": {
@@ -38147,8 +38616,15 @@
             "computer_screen",
             "headphones",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A visual stream with a spoken target and a visual target, in different senses.",
         "hed_process_ids": [
           "hed_speech_perception"
         ]
@@ -38156,8 +38632,10 @@
       {
         "variant_id": "hedvar_rapid_serial_visual_presentation__emotional_attentional_blink",
         "name": "Emotional Attentional Blink",
-        "note": "The targets themselves are emotional words or faces to be reported.",
+        "description": "The two targets in the stream are emotional words or faces, and the participant reports them.",
+        "comparison": "Report of emotional targets against neutral ones, at short and long gaps.",
         "rules": {
+          "target_stimulus_rate": "rare",
           "rule_asks": "identify"
         },
         "task_facets": {
@@ -38168,17 +38646,24 @@
             "words",
             "faces"
           ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
           "emotional_aspect": [
             "emotional_stimuli"
           ],
           "social_aspect": [
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A rapid stream with emotional words or faces as the targets."
       }
     ],
     "source_task_numbers": [

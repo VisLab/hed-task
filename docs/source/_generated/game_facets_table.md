@@ -1,13 +1,13 @@
 | Facet | Question | Values | Tasks that state it |
 |---|---|---|---|
-| <a href="tasks/vocabulary.html#facet-stimulus-modality">Stimulus modality</a> | Which sense does the stimulus reach? | 8 | 62 |
-| <a href="tasks/vocabulary.html#facet-stimulus-type">Stimulus type</a> | What is the stimulus made of? | 41 | 37 |
-| <a href="tasks/vocabulary.html#facet-emotional-aspect">Emotional aspect</a> | How is emotion built into the experiment? | 4 | 6 |
+| <a href="tasks/vocabulary.html#facet-stimulus-modality">Stimulus modality</a> | Which sense does the stimulus reach? | 8 | 58 |
+| <a href="tasks/vocabulary.html#facet-stimulus-type">Stimulus type</a> | What is the stimulus made of? | 41 | 35 |
+| <a href="tasks/vocabulary.html#facet-emotional-aspect">Emotional aspect</a> | How is emotion built into the experiment? | 4 | 5 |
 | <a href="tasks/vocabulary.html#facet-social-aspect">Social aspect</a> | How are other people built into the experiment? | 4 | 5 |
 | <a href="tasks/vocabulary.html#facet-deception">Deception</a> | Is the participant misled about the task? | 3 | 0 |
-| <a href="tasks/vocabulary.html#facet-task-io-device">Task I/O device</a> | What equipment delivers the task and collects the response? | 24 | 43 |
-| <a href="tasks/vocabulary.html#facet-trial-structure">Trial structure</a> | How is the run of trials delivered? | 7 | 66 |
-| <a href="tasks/vocabulary.html#facet-feedback">Feedback</a> | Does the participant learn how they did, and when? | 3 | 11 |
+| <a href="tasks/vocabulary.html#facet-task-io-device">Task I/O device</a> | What equipment delivers the task and collects the response? | 24 | 40 |
+| <a href="tasks/vocabulary.html#facet-trial-structure">Trial structure</a> | How is the run of trials delivered? | 7 | 57 |
+| <a href="tasks/vocabulary.html#facet-feedback">Feedback</a> | Does the participant learn how they did, and when? | 3 | 10 |
 | <a href="tasks/vocabulary.html#facet-experimental-environment">Experimental environment</a> | Where is the participant while doing the task? | 5 | 2 |
 | <a href="tasks/vocabulary.html#facet-participant-state">Participant state</a> | What state is the participant in while doing the task? | 5 | 0 |
-| <a href="tasks/vocabulary.html#facet-population">Population</a> | Who is there a version for? | 8 | 90 |
+| <a href="tasks/vocabulary.html#facet-population">Population</a> | Who is there a version for? | 8 | 78 |

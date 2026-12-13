@@ -5,14 +5,15 @@
 
 **Also known as:** Useful Field of View, UFOV
 
-The Useful Field of View test measures the visual field area over which information can be rapidly extracted without eye or head movements. It consists of three subtests of increasing complexity: (1) central target identification (processing speed), (2) central identification with simultaneous peripheral target localization (divided attention), and (3) the same dual-task with embedded distractors (selective attention). Each subtest uses a staircase procedure to determine the shortest display duration achieving 75% accuracy. The UFOV was originally developed for assessing driving fitness in older adults and has become the standard measure of functional visual attention, with strong predictive validity for crash risk, instrumental activities of daily living, and cognitive decline.
+Displays are shown very briefly with a target at the center of the screen and, in the harder versions, a second target away from the center and distracting items. The participant says what the central item was and, when there is a second target, where it appeared. A staircase finds the shortest display time at which accuracy holds (75 percent), which measures how wide an area of the visual field can be used for rapid attention.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Three subtests of increasing demand: central target identification, divided attention (central + peripheral targets simultaneously), and selective attention (peripheral target among distractors).
+- Does: Displays are shown very briefly, with a target at the center and, in the harder versions, a second target away from the center and distracting items. The participant identifies the central target and, when there is a second one, locates it. The display time is lowered and raised by a staircase to find the shortest time at which accuracy holds.
+- Compares: The display time needed for accurate answers as the job grows from identifying a central target to also locating a peripheral one and then to doing so among distractors.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Competitor: Depends on the variation
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
@@ -22,13 +23,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-- Population: <a href="vocabulary.html#facet-population-older-adults">older adults</a>, <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-eccentricity">eccentricity</a>, <a href="vocabulary.html#setting-number-of-distractors">number of distractors</a>
-- Material: Brief displays with a central target, a peripheral target at varying eccentricity, and in the third subtest surrounding distractors.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -57,6 +52,14 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+- Population: <a href="vocabulary.html#facet-population-older-adults">older adults</a>, <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -64,18 +67,21 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
+* - <span id="variation-subtest-1-processing-speed"></span>Subtest 1: Processing Speed
+  - A vehicle, a car or a truck, is shown briefly in a box at the center of the screen and then covered by a mask. The participant says which vehicle it was, and a staircase shortens or lengthens the display to find the time at which they are 75 percent correct.
+  - - Compares: Display times needed for accurate identification of the central vehicle.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
 * - <span id="variation-subtest-2-divided-attention"></span>Subtest 2: Divided Attention
-  - A peripheral car appears at the same time and must also be located while the central item is identified, so two jobs are done at once.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
+  - While the central vehicle is shown, a second car appears at one of several places toward the edge of the display. The participant says which central vehicle it was and where the peripheral car was, and a staircase finds the shortest display time at which they are accurate.
+  - - Compares: Display times needed when the central and the peripheral job are done together against the central job alone.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A peripheral target is localized while the central item is identified)
 * - <span id="variation-subtest-3-selective-attention"></span>Subtest 3: Selective Attention
-  - As subtest 2 but the display is filled with distracting triangles, so the peripheral target must be found among clutter as well as behind the mask.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
+  - The central vehicle and the peripheral car are shown together with many triangles scattered over the display. The participant says which central vehicle it was and where the peripheral car was, and a staircase finds the shortest display time at which they are accurate.
+  - - Compares: Display times needed when the peripheral car must be found among distractors against when there are none.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A peripheral target is localized among distractors while the central item is identified)
-* - <span id="variation-useful-field-of-view-task-original-form"></span>Useful Field of View Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
-    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
 ```
 
 ## Key references

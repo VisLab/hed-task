@@ -5,14 +5,15 @@
 
 **Also known as:** PVT, Psychomotor Vigilance, Brief PVT, PVT-B
 
-The Psychomotor Vigilance Task is a sustained-attention reaction time task widely used in sleep research and fatigue monitoring. Participants monitor a display and respond as quickly as possible to a visual stimulus (typically a millisecond counter) that appears at random inter-stimulus intervals (2-10 seconds) over a 5-10 minute period. The primary measure is the number of lapses (responses >500 ms), reflecting momentary failures of sustained attention. The PVT is considered the gold-standard behavioral measure of vigilance and sleepiness because it is simple, has minimal learning effects, and is highly sensitive to sleep deprivation, circadian misalignment, and time-on-task.
+The participant waits for a stimulus that appears at random, unpredictable intervals of a few seconds and responds to it as quickly as possible, over several minutes. Slow responses (lapses) and responses made too early show momentary failures of sustained attention, which is why the task is used to monitor sleepiness and fatigue.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A visual stimulus (counter or light) appears at random intervals (2-10 s). Participants press a button as quickly as possible upon detection. The task runs for 10 minutes.
+- Does: A stimulus appears at random intervals of a few seconds. The participant responds as quickly as possible when it appears. The task runs for several minutes.
+- Compares: Fast responses against slow responses (lapses), over the session and across conditions such as rested against sleep deprived.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
@@ -21,11 +22,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
-- Material: A millisecond counter (or a light) that appears at random intervals of 2-10 seconds.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -56,6 +53,12 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -64,20 +67,23 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-auditory-pvt"></span>Auditory PVT
-  - A tone through headphones replaces the visual signal; the participant presses as soon as it is heard.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - A tone is played through headphones after random waits and the participant presses a key as soon as they hear it.
+  - - Compares: Fast responses against slow responses (lapses) to a sound.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 * - <span id="variation-palm-pvt-mobile-pvt"></span>Palm PVT / Mobile PVT
-  - The same task on a handheld device with a screen tap as the response, usable outside the laboratory.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - The same counter appears on a handheld device after random waits and the participant taps the screen as soon as they see it. It can be done outside the laboratory.
+  - - Compares: Fast responses against slow responses (lapses), in everyday settings.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
     - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-real-world">real world</a>
-* - <span id="variation-psychomotor-vigilance-task-original-form"></span>Psychomotor Vigilance Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+* - <span id="variation-visual-pvt"></span>Visual PVT
+  - A millisecond counter appears on the screen after a random wait of 2 to 10 seconds and starts counting up. The participant presses a key as soon as they see it, the counter stops and shows their reaction time, and the task runs for about ten minutes.
+  - - Compares: Fast responses against slow responses (lapses) as the session goes on.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
