@@ -3,9 +3,9 @@
 
 **Family:** [Oddball, vigilance and continuous performance tasks](families/oddball_and_vigilance.md)
 
-**Also known as:** P300 Task, Auditory Oddball, Visual Oddball
+**Also known as:** P300 Task, Auditory Oddball, Visual Oddball, Continuous Performance Task, CPT, CPT-II, Continuous Performance, Continuous Performance Test
 
-A stream of frequent standard items is now and then interrupted by rare items that differ from them. The participant responds to the rare targets or counts them. The rare items evoke a larger brain response than the standards, which shows how attention is drawn to them and how expectations are updated.
+A stream of frequent standard items is now and then interrupted by rare items that differ from them. The participant responds to the rare targets or counts them. The rare items evoke a larger brain response than the standards, which shows how attention is drawn to them and how expectations are updated. In some forms, the continuous performance tests, the items come at a steady pace for many minutes, and how detection of the rare target fades over the session measures sustained attention.
 
 ## Base form
 
@@ -15,12 +15,13 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: A sequence of frequent standard items is occasionally interrupted by rare items that differ from them. The participant responds to or counts the rare targets.
 - Compares: Rare items against frequent standard items.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Competitor: Depends on the variation
 - Reference: Depends on the variation
 - Response demand: Depends on the variation
 - Rule asks: Depends on the variation
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Stream: Depends on the variation
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-target-probability">target probability</a>
@@ -35,21 +36,28 @@ one of the variables and records at least one of the measures below.
   - ISI
   - Response requirement (count vs. respond)
   - Standard tone (roving vs. fixed)
+  - Target probability
+  - Stimulus presentation rate (ISI)
+  - Session duration
+  - Signal type (letters, digits, tones)
+  - Emotional distractors during detection
 - Measures:
   - P3b amplitude and latency to targets
   - P3a to novels
   - Target detection accuracy and RT
   - N2 component
+  - Hit rate
+  - False alarm rate
+  - D-prime (sensitivity)
+  - RT and RT variability
+  - Omission and commission errors
 
 ## Cognitive processes
 
 Every variation of the task is designed to engage:
 
 - [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention)
-- [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
 - [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
-- [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
 
 Each variation lists the further processes it engages.
 
@@ -59,7 +67,6 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
@@ -74,68 +81,146 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Rare tones, counted silently, against common tones.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
+* - <span id="variation-auditory-cpt"></span>Auditory CPT
+  - Spoken letters or tones are played through headphones one at a time. The participant presses a key for the rare target and does nothing for the other sounds.
+  - - Compares: The rare target sound against the frequent other sounds.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+* - <span id="variation-cpt-with-emotional-distractors"></span>CPT with Emotional Distractors
+  - The participant detects a rare target letter in a stream of letters. Emotional pictures or faces appear in the background or between the letters and are to be ignored.
+  - - Compares: Detection of the rare target while ignoring emotional distractors against while ignoring neutral ones.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-distractor">distractor</a>
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
 * - <span id="variation-cross-modal-oddball"></span>Cross-Modal Oddball
   - The common and the rare events come in different senses, for example tones common and flashes rare, or the stream mixes tones and shapes. The participant presses a key for the rare events in either sense.
   - - Compares: Rare events against common events, across senses.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 * - <span id="variation-duration-deviance-oddball"></span>Duration Deviance Oddball
   - The rare tone differs from the common tone in how long it lasts, not in pitch. The participant presses a key for the rare tone.
   - - Compares: Rare tones of a different duration against the common tone.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
 * - <span id="variation-emotional-oddball"></span>Emotional Oddball
   - Pictures or faces appear one at a time on a screen, mostly neutral ones with a few emotional ones. The participant presses a key for the rare emotional ones.
   - - Compares: Rare emotional pictures or faces against common neutral ones.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+* - <span id="variation-letter-cpt"></span>Letter CPT
+  - Letters appear one at a time at a steady pace for many minutes. The participant presses a key each time the target letter, usually X, appears and does nothing for the other letters.
+  - - Compares: The rare target letter against the frequent other letters.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
+* - <span id="variation-mackworth-clock"></span>Mackworth Clock
+  - A clock hand advances in regular steps and sometimes takes a double step. The participant presses a key only for the double step.
+  - - Compares: The rare double step, to which the participant responds, against the frequent single steps.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+    - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
 * - <span id="variation-roving-paradigm"></span>Roving Paradigm
   - A tone is repeated several times and is then replaced by a different tone, which is repeated in its turn and becomes the new standard. The participant detects the change from the tone before.
   - - Compares: The first tone after a change against later repetitions of the same tone.
     - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
 * - <span id="variation-target-detection-oddball"></span>Target-Detection Oddball
   - Items of one kind appear on most trials and items of another kind, differing in one feature such as pitch or shape, on a minority. The participant presses a key for the rare items and does nothing for the common ones.
   - - Compares: The rare target items against the common standard items.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
 * - <span id="variation-three-stimulus-novelty-oddball"></span>Three-Stimulus Novelty Oddball
   - A third kind of event, rare and varied novel sounds, is added to the common tone and the rare target tone. The participant presses a key for the target tone and ignores the novel sounds.
   - - Compares: Novel sounds and target tones against the common standard tone.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
+* - <span id="variation-tova-test-of-variables-of-attention"></span>TOVA (Test of Variables of Attention)
+
+    Cognitive Atlas: [test of variables of attention](https://www.cognitiveatlas.org/task/id/trm_4da86cdbd9eeb)
+  - A square appears briefly at the top or the bottom of a frame. The participant presses a key for a square at one position and holds back for a square at the other. The target is rare in one half of the test and frequent in the other half. This is a commercial test.
+  - - Compares: The target position against the other position, when targets are rare and when they are frequent.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
 * - <span id="variation-visual-oddball"></span>Visual Oddball
   - Shapes or letters appear one at a time on a screen, one kind on most trials and another kind on a minority. The participant presses a key for the rare kind.
   - - Compares: The rare target shape or letter against the common one.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 ```
 
 ## Studies compared with this task
@@ -165,12 +250,19 @@ Every variation listed here also has, beyond the base form:
 - Sutton, S., Braren, M., Zubin, J., & John, E. R. (1965). Evoked-potential correlates of stimulus uncertainty. *Science*, 150(3700), 1187-1188. ([DOI](https://doi.org/10.1126/science.150.3700.1187), [PubMed](https://pubmed.ncbi.nlm.nih.gov/5852977/))
 - Donchin, E., & Coles, M. G. H. (1988). Is the P300 component a manifestation of context updating? *Behavioral and Brain Sciences*, 11(3), 357-374. ([DOI](https://doi.org/10.1017/s0140525x00058027))
 - Polich, J. (2007). Updating P300: An integrative theory of P3a and P3b. *Clinical Neurophysiology*, 118(10), 2128-2148. ([DOI](https://doi.org/10.1016/j.clinph.2007.04.019), [PubMed](https://pubmed.ncbi.nlm.nih.gov/17573239/))
+- Rosvold, H. E., Mirsky, A. F., Sarason, I., Bransome, E. D., & Beck, L. H. (1956). A continuous performance test of brain damage. *Journal of Consulting Psychology*, 20(5), 343-350. ([DOI](https://doi.org/10.1037/h0043220), [PubMed](https://pubmed.ncbi.nlm.nih.gov/13367264/))
+- Nuechterlein, K. H., Parasuraman, R., & Jiang, Q. (1983). Visual sustained attention: Image degradation produces rapid sensitivity decrement over time. *Science*, 220(4594), 327-329. ([DOI](https://doi.org/10.1126/science.6836276), [PubMed](https://pubmed.ncbi.nlm.nih.gov/6836276/))
+- Carter, C. S., Braver, T. S., Barch, D. M., Botvinick, M. M., Noll, D., & Cohen, J. D. (1998). Anterior cingulate cortex, error detection, and the online monitoring of performance. *Science*, 280(5364), 747-749. ([DOI](https://doi.org/10.1126/science.280.5364.747), [PubMed](https://pubmed.ncbi.nlm.nih.gov/9563953/))
 
 ## Further references
 
 - Linden, D. E. J. (2005). The P300: Where in the brain is it produced and what does it tell us? *Neuroscientist*, 11(6), 563-576. [Updated: Bledowski, C., et al. (2004). Localizing P300 generators in visual target and distractor processing: A combined event-related potential and functional magnetic resonance imaging study. *Journal of Neuroscience*, 24(42), 9353-9360.] ([DOI](https://doi.org/10.1177/1073858405280524), [PubMed](https://pubmed.ncbi.nlm.nih.gov/16282597/))
 - Twomey, D. M., Murphy, P. R., Kelly, S. P., & O'Connell, R. G. (2015). The classic P300 encodes a build-to-threshold decision variable. *European Journal of Neuroscience*, 42(1), 1636-1643. ([DOI](https://doi.org/10.1111/ejn.12936), [PubMed](https://pubmed.ncbi.nlm.nih.gov/25925534/))
 - Kelly, S. P., & O'Connell, R. G. (2013). Internal and external influences on the rate of sensory evidence accumulation in the human brain. *Journal of Neuroscience*, 33(50), 19434-19441. ([DOI](https://doi.org/10.1523/jneurosci.3355-13.2013), [PubMed](https://pubmed.ncbi.nlm.nih.gov/24336710/))
+- Huang-Pollock, C. L., Karalunas, S. L., Tam, H., & Moore, A. N. (2012). Evaluating vigilance deficits in ADHD: A meta-analysis of CPT performance. *Journal of Abnormal Psychology*, 121(2), 360-371. ([DOI](https://doi.org/10.1037/a0027205), [PubMed](https://pubmed.ncbi.nlm.nih.gov/22428793/))
+- Esterman, M., Noonan, S. K., Rosenberg, M., & DeGutis, J. (2013). In the zone or zoning out? Tracking behavioral and neural fluctuations during sustained attention. *Cerebral Cortex*, 23(11), 2712-2723. ([DOI](https://doi.org/10.1093/cercor/bhs261))
+- Fortenbaugh, F. C., DeGutis, J., & Esterman, M. (2017). Recent theoretical, neural, and clinical advances in sustained attention research. *Annals of the New York Academy of Sciences*, 1396(1), 70-91. ([DOI](https://doi.org/10.1111/nyas.13318), [PubMed](https://pubmed.ncbi.nlm.nih.gov/28260249/))
+- Weigard, A., & Huang-Pollock, C. (2017). The role of speed in ADHD-related working memory deficits: A time-based resource-sharing and diffusion model account. *Clinical Psychological Science*, 5(2), 195-211.
 
 ## External links
 

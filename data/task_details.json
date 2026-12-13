@@ -3422,421 +3422,6 @@
     ]
   },
   {
-    "hedtsk_id": "hedtsk_continuous_performance",
-    "canonical_name": "Continuous Performance Task",
-    "aliases": [
-      "CPT",
-      "CPT-II",
-      "Continuous Performance"
-    ],
-    "short_definition": "A long stream of items in which a rare target is to be responded to; omission and commission errors show sustained attention and response control.",
-    "description": "The participant watches a long stream of items and responds only to a rare target, so that responses are withheld for all the other items. Missed targets and responses to non-targets, and how they change over the session, measure sustained attention and response control. Forms differ in what the items are and what makes one a target.",
-    "inclusion_test": {
-      "procedure": [
-        "A sequence of items is presented over a prolonged session.",
-        "The participant responds to rare target items and withholds the response to all the others."
-      ],
-      "manipulations": [
-        "Target probability",
-        "Stimulus presentation rate (ISI)",
-        "Session duration",
-        "Signal type (letters, digits, tones)",
-        "Emotional distractors during detection"
-      ],
-      "measurements": [
-        "Hit rate",
-        "False alarm rate",
-        "d-prime (sensitivity)",
-        "RT and RT variability",
-        "Omission and commission errors"
-      ],
-      "comparison": "Responses to the rare target items against responses withheld for the frequent non-target items."
-    },
-    "game_type": "respond_to_rule",
-    "rules": {
-      "response_demand": "withhold_on_some",
-      "target_stimulus_rate": "rare"
-    },
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
-    "task_facets": {},
-    "settings": [
-      "presentation_rate",
-      "session_duration",
-      "target_probability"
-    ],
-    "variants": [
-      {
-        "variant_id": "hedvar_continuous_performance__original_form",
-        "name": "Letter CPT",
-        "description": "Letters appear one at a time at a steady pace for many minutes. The participant presses a key each time the target letter, usually X, appears and does nothing for the other letters.",
-        "comparison": "The rare target letter against the frequent other letters.",
-        "rules": {
-          "rule_asks": "detect"
-        },
-        "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "A stream of single letters in which one letter, usually the X, is the rare target."
-      },
-      {
-        "variant_id": "hedvar_continuous_performance__auditory_cpt",
-        "name": "Auditory CPT",
-        "description": "Spoken letters or tones are played through headphones one at a time. The participant presses a key for the rare target and does nothing for the other sounds.",
-        "comparison": "The rare target sound against the frequent other sounds.",
-        "rules": {
-          "rule_asks": "detect"
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "auditory"
-          ],
-          "stimulus_type": [
-            "letters",
-            "tones"
-          ],
-          "task_io_device": [
-            "headphones",
-            "keys_or_buttons"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "A stream of spoken letters or tones in which one is the rare target.",
-        "hed_process_ids": [
-          "hed_auditory_perception"
-        ]
-      },
-      {
-        "variant_id": "hedvar_continuous_performance__tova_test_of_variables_of_attention",
-        "name": "TOVA (Test of Variables of Attention)",
-        "description": "A square appears briefly at the top or the bottom of a frame. The participant presses a key for a square at one position and holds back for a square at the other. The target is rare in one half of the test and frequent in the other half. This is a commercial test.",
-        "comparison": "The target position against the other position, when targets are rare and when they are frequent.",
-        "rules": {
-          "rule_asks": "detect"
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "shapes"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials",
-            "blocked_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "A stream of squares at the top or the bottom of a frame, with the target position rare in one half of the test and frequent in the other."
-      },
-      {
-        "variant_id": "hedvar_continuous_performance__cpt_with_emotional_distractors",
-        "name": "CPT with Emotional Distractors",
-        "description": "The participant detects a rare target letter in a stream of letters. Emotional pictures or faces appear in the background or between the letters and are to be ignored.",
-        "comparison": "Detection of the rare target while ignoring emotional distractors against while ignoring neutral ones.",
-        "rules": {
-          "competitor": "distractor",
-          "rule_asks": "detect"
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "letters",
-            "pictures",
-            "faces"
-          ],
-          "emotional_aspect": [
-            "emotional_stimuli"
-          ],
-          "social_aspect": [
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "A stream of letters with a rare target, and emotional pictures or faces appearing as distractors.",
-        "hed_process_ids": [
-          "hed_attentional_capture"
-        ]
-      },
-      {
-        "variant_id": "hedvar_continuous_performance__mackworth_clock",
-        "name": "Mackworth Clock",
-        "description": "A clock hand advances in regular steps and sometimes takes a double step. The participant presses a key only for the double step.",
-        "comparison": "The rare double step, to which the participant responds, against the frequent single steps.",
-        "rules": {
-          "rule_asks": "detect",
-          "stream": "continuous"
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "shapes"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "continuous_recording"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "A clock hand that advances in regular steps, with occasional double steps."
-      }
-    ],
-    "source_task_numbers": [
-      6
-    ],
-    "status": "complete",
-    "families": [
-      {
-        "family_id": "oddball_and_vigilance",
-        "role": "primary",
-        "confidence": "high",
-        "rationale": "Rare targets in an extended stream"
-      }
-    ],
-    "hed_process_ids": [
-      "hed_sustained_attention",
-      "hed_alerting",
-      "hed_response_inhibition",
-      "hed_selective_attention",
-      "hed_mind_wandering"
-    ],
-    "references": [
-      {
-        "title": "A continuous performance test of brain damage.",
-        "authors": "Rosvold, H. E., Mirsky, A. F., Sarason, I., Bransome, E. D., & Beck, L. H.",
-        "year": 1956,
-        "journal": "Journal of Consulting Psychology",
-        "venue": "Journal of Consulting Psychology",
-        "venue_type": "journal",
-        "volume": "20",
-        "issue": "5",
-        "pages": "343-350",
-        "ids": {
-          "doi": "10.1037/h0043220",
-          "openalex_id": "W2014885375",
-          "pmid": "13367264",
-          "pmcid": null,
-          "s2_id": "dcc2436955632499894fd6d2eb4dc435fa8f4030",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1037/h0043220",
-        "oa_status": "closed",
-        "citation_string": "Rosvold, H. E., Mirsky, A. F., Sarason, I., Bransome, E. D., & Beck, L. H. (1956). A continuous performance test of brain damage. *Journal of Consulting Psychology*, 20(5), 343-350.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "Visual Sustained Attention: Image Degradation Produces Rapid Sensitivity Decrement Over Time",
-        "authors": "Nuechterlein, K. H., Parasuraman, R., & Jiang, Q.",
-        "year": 1983,
-        "journal": "Science",
-        "venue": "Science",
-        "venue_type": "journal",
-        "volume": "220",
-        "issue": "4594",
-        "pages": "327-329",
-        "ids": {
-          "doi": "10.1126/science.6836276",
-          "openalex_id": "W1983366569",
-          "pmid": "6836276",
-          "pmcid": null,
-          "s2_id": "99b03904b106b7155a6c4e4aa8170d35568295a0",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1126/science.6836276",
-        "oa_status": "closed",
-        "citation_string": "Nuechterlein, K. H., Parasuraman, R., & Jiang, Q. (1983). Visual sustained attention: Image degradation produces rapid sensitivity decrement over time. *Science*, 220(4594), 327-329.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "Anterior Cingulate Cortex, Error Detection, and the Online Monitoring of Performance",
-        "authors": "Carter, C. S., Braver, T. S., Barch, D. M., Botvinick, M. M., Noll, D., & Cohen, J. D.",
-        "year": 1998,
-        "journal": "Science",
-        "venue": "Science",
-        "venue_type": "journal",
-        "volume": "280",
-        "issue": "5364",
-        "pages": "747-749",
-        "ids": {
-          "doi": "10.1126/science.280.5364.747",
-          "openalex_id": "W2057046889",
-          "pmid": "9563953",
-          "pmcid": null,
-          "s2_id": "13a8c7c30ca67cb88b4c5b78d3109d1c5a0f6025",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1126/science.280.5364.747",
-        "oa_status": "closed",
-        "citation_string": "Carter, C. S., Braver, T. S., Barch, D. M., Botvinick, M. M., Noll, D., & Cohen, J. D. (1998). Anterior cingulate cortex, error detection, and the online monitoring of performance. *Science*, 280(5364), 747-749.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "Evaluating vigilance deficits in ADHD: A meta-analysis of CPT performance.",
-        "authors": "Huang-Pollock, C. L., Karalunas, S. L., Tam, H., & Moore, A. N.",
-        "year": 2012,
-        "journal": "Journal of Abnormal Psychology",
-        "venue": "Journal of Abnormal Psychology",
-        "venue_type": "journal",
-        "volume": "121",
-        "issue": "2",
-        "pages": "360-371",
-        "ids": {
-          "doi": "10.1037/a0027205",
-          "openalex_id": "W1996670380",
-          "pmid": "22428793",
-          "pmcid": "PMC3664643",
-          "s2_id": "6062e0b5ff0a681ec9b362ab129b4c636ca6f8f6",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1037/a0027205",
-        "oa_status": "closed",
-        "citation_string": "Huang-Pollock, C. L., Karalunas, S. L., Tam, H., & Moore, A. N. (2012). Evaluating vigilance deficits in ADHD: A meta-analysis of CPT performance. *Journal of Abnormal Psychology*, 121(2), 360-371.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "In the Zone or Zoning Out? Tracking Behavioral and Neural Fluctuations During Sustained Attention",
-        "authors": "Rosenberg, M., Noonan, S., DeGutis, J., & Esterman, M.",
-        "year": 2012,
-        "journal": "Cerebral Cortex",
-        "venue": "Cerebral Cortex",
-        "venue_type": "journal",
-        "volume": "23",
-        "issue": "11",
-        "pages": "2712-2723",
-        "ids": {
-          "doi": "10.1093/cercor/bhs261",
-          "openalex_id": null,
-          "pmid": null,
-          "pmcid": null,
-          "s2_id": null,
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1093/cercor/bhs261",
-        "oa_status": "unknown",
-        "citation_string": "Esterman, M., Noonan, S. K., Rosenberg, M., & DeGutis, J. (2013). In the zone or zoning out? Tracking behavioral and neural fluctuations during sustained attention. *Cerebral Cortex*, 23(11), 2712-2723.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-09-19",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Recent theoretical, neural, and clinical advances in sustained attention research",
-        "authors": "Fortenbaugh, F. C., DeGutis, J., & Esterman, M.",
-        "year": 2017,
-        "journal": "Annals of the New York Academy of Sciences",
-        "venue": "Annals of the New York Academy of Sciences",
-        "venue_type": "journal",
-        "volume": "1396",
-        "issue": "1",
-        "pages": "70-91",
-        "ids": {
-          "doi": "10.1111/nyas.13318",
-          "openalex_id": "W2591830551",
-          "pmid": "28260249",
-          "pmcid": "PMC5522184",
-          "s2_id": "ad37cef0b69c94387fe7f2c047da54d25fe05e2e",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1111/nyas.13318",
-        "oa_status": "green",
-        "citation_string": "Fortenbaugh, F. C., DeGutis, J., & Esterman, M. (2017). Recent theoretical, neural, and clinical advances in sustained attention research. *Annals of the New York Academy of Sciences*, 1396(1), 70-91.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "The role of speed in ADHD-related working memory deficits: A time-based resource-sharing and diffusion model account",
-        "authors": "Weigard, A., & Huang-Pollock, C.",
-        "year": 2017,
-        "journal": "Clinical Psychological Science",
-        "venue": "Clinical Psychological Science",
-        "venue_type": "journal",
-        "volume": "5",
-        "issue": "2",
-        "pages": "195-211",
-        "ids": {
-          "doi": null,
-          "openalex_id": null,
-          "pmid": null,
-          "pmcid": null,
-          "s2_id": null,
-          "arxiv_id": null
-        },
-        "url": null,
-        "oa_status": "unknown",
-        "citation_string": "Weigard, A., & Huang-Pollock, C. (2017). The role of speed in ADHD-related working memory deficits: A time-based resource-sharing and diffusion model account. *Clinical Psychological Science*, 5(2), 195-211.",
-        "source": "unresolved",
-        "confidence": "none",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      }
-    ]
-  },
-  {
     "hedtsk_id": "hedtsk_ax_continuous_performance",
     "canonical_name": "AX Continuous Performance Task",
     "aliases": [
@@ -3948,314 +3533,6 @@
         "verified_on": "2026-04-20",
         "roles": [
           "historical"
-        ]
-      }
-    ]
-  },
-  {
-    "hedtsk_id": "hedtsk_corsi_block_tapping",
-    "canonical_name": "Corsi Block-Tapping Task",
-    "aliases": [
-      "Corsi",
-      "Block Tapping",
-      "Corsi Span"
-    ],
-    "short_definition": "Reproducing a sequence of taps on blocks set out in space; the longest sequence reproduced is the visuospatial memory span.",
-    "description": "Blocks are set out in an irregular pattern, and a sequence of them is tapped one after another. The participant taps the same blocks in the same order, or in some versions in the reverse order. The sequences get longer until the participant can no longer reproduce them, and the longest sequence reproduced is the span, a measure of memory for places and their order.",
-    "inclusion_test": {
-      "procedure": [
-        "A sequence of blocks in an irregular layout is tapped, one block at a time.",
-        "The participant reproduces the sequence in the same order, or in some versions in reverse.",
-        "The sequences get longer until recall fails."
-      ],
-      "manipulations": [
-        "Sequence length",
-        "Forward vs. backward reproduction",
-        "Block spatial arrangement"
-      ],
-      "measurements": [
-        "Span (longest sequence correctly recalled)",
-        "Total score across trials"
-      ],
-      "comparison": "Longer sequences against shorter ones, to find the longest sequence the participant reproduces."
-    },
-    "game_type": "study_then_test",
-    "rules": {
-      "retention_interval": "seconds",
-      "studied_material": "sequence_order",
-      "test_form": "serial_recall"
-    },
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
-    "task_facets": {},
-    "settings": [
-      "list_length"
-    ],
-    "variants": [
-      {
-        "variant_id": "hedvar_corsi_block_tapping__original_form",
-        "name": "Corsi Board",
-        "description": "Nine blocks are fixed in an irregular pattern on a board. The examiner taps a sequence of them one at a time, and the participant taps the same blocks in the same order. The sequences get longer until the participant fails two in a row.",
-        "comparison": "Longer sequences against shorter ones, to find the longest the participant reproduces.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "game_objects"
-          ],
-          "task_io_device": [
-            "examiner"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Nine blocks fixed in an irregular pattern on a board, tapped in sequences of increasing length."
-      },
-      {
-        "variant_id": "hedvar_corsi_block_tapping__computerized_ecorsi",
-        "name": "Computerized (eCorsi)",
-        "description": "Squares on a screen light up one after another, and the participant touches or clicks them in the same order. Each touch is timed.",
-        "comparison": "Longer sequences against shorter ones, on a screen instead of a board, with timed responses.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "game_objects"
-          ],
-          "task_io_device": [
-            "computer_screen",
-            "touch_surface",
-            "mouse"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Squares on a screen that light up in sequences of increasing length."
-      },
-      {
-        "variant_id": "hedvar_corsi_block_tapping__supra_span_corsi",
-        "name": "Supra-Span Corsi",
-        "description": "A single sequence longer than the participant can reproduce is tapped again and again until it is reproduced correctly. The number of attempts needed is the score.",
-        "comparison": "Repeated presentations of one long sequence, to see how quickly it is learned, against single presentations of new sequences.",
-        "rules": {
-          "cycles": "learn_to_criterion"
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "game_objects"
-          ],
-          "task_io_device": [
-            "examiner"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "One sequence longer than the participant's span, tapped on the blocks again and again."
-      },
-      {
-        "variant_id": "hedvar_corsi_block_tapping__walking_corsi_large_scale",
-        "name": "Walking Corsi (large-scale)",
-        "description": "The blocks are tiles on the floor of a room. The examiner walks a route over some of them and the participant walks the same route.",
-        "comparison": "Large-scale routes walked on the floor against sequences tapped on a small board.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "game_objects"
-          ],
-          "task_io_device": [
-            "examiner"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Tiles on the floor of a room, walked in routes of increasing length.",
-        "candidates": [
-          "cand_uncaptured__corsi_block_tapping_task__walking_corsi_large_scale"
-        ]
-      },
-      {
-        "variant_id": "hedvar_corsi_block_tapping__sequential_vs_simultaneous_presentation",
-        "name": "Sequential vs. Simultaneous Presentation",
-        "description": "All the blocks of a set are highlighted at once, with numbers or arrows giving the order, instead of being tapped one after another. The participant still taps them in that order.",
-        "comparison": "Blocks shown all at once with their order marked against blocks shown one after another.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "game_objects"
-          ],
-          "task_io_device": [
-            "examiner"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Blocks highlighted at once on a board, with numbers or arrows marking the order.",
-        "candidates": [
-          "cand_uncaptured__corsi_block_tapping_task__sequential_vs_simultaneous_presentation"
-        ]
-      }
-    ],
-    "source_task_numbers": [
-      54
-    ],
-    "status": "complete",
-    "families": [
-      {
-        "family_id": "working_memory_span",
-        "role": "primary",
-        "confidence": "high",
-        "rationale": "Reproduce a spatial sequence"
-      }
-    ],
-    "hed_process_ids": [
-      "hed_spatial_working_memory",
-      "hed_active_maintenance",
-      "hed_spatial_memory",
-      "hed_manipulation"
-    ],
-    "references": [
-      {
-        "title": null,
-        "authors": "Corsi, P. M.",
-        "year": 1972,
-        "journal": null,
-        "venue": null,
-        "venue_type": "book",
-        "volume": null,
-        "issue": null,
-        "pages": null,
-        "ids": {
-          "doi": null,
-          "openalex_id": null,
-          "pmid": null,
-          "pmcid": null,
-          "s2_id": null,
-          "arxiv_id": null
-        },
-        "url": null,
-        "oa_status": "unknown",
-        "citation_string": "Corsi, P. M. (1972). *Human memory and the medial temporal region of the brain*. Unpublished doctoral dissertation, McGill University.",
-        "source": "crossref",
-        "confidence": "low",
-        "verified_on": "2026-09-19",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "INTERHEMISPHERIC DIFFERENCES IN THE LOCALIZATION OF PSYCHOLOGICAL PROCESSES IN MAN",
-        "authors": "MILNER, B.",
-        "year": 1971,
-        "journal": "British Medical Bulletin",
-        "venue": "British Medical Bulletin",
-        "venue_type": "journal",
-        "volume": "27",
-        "issue": "3",
-        "pages": "272-277",
-        "ids": {
-          "doi": "10.1093/oxfordjournals.bmb.a070866",
-          "openalex_id": "W1883094066",
-          "pmid": "4937273",
-          "pmcid": null,
-          "s2_id": "27d31213ae58e2fe3ef8b29b7e3c6a9867485d43",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1093/oxfordjournals.bmb.a070866",
-        "oa_status": "closed",
-        "citation_string": "Milner, B. (1971). Interhemispheric differences in the localization of psychological processes in man. *British Medical Bulletin*, 27(3), 272-277.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "Developmental Normative Data for the Corsi Block-Tapping Task",
-        "authors": "Farrell Pagulayan, K., Busch, R. M., Medina, K. L., Bartok, J. A., & Krikorian, R.",
-        "year": 2006,
-        "journal": "Journal of Clinical and Experimental Neuropsychology",
-        "venue": "Journal of Clinical and Experimental Neuropsychology",
-        "venue_type": "journal",
-        "volume": "28",
-        "issue": "6",
-        "pages": "1043-1052",
-        "ids": {
-          "doi": "10.1080/13803390500350977",
-          "openalex_id": "W2007672358",
-          "pmid": "16822742",
-          "pmcid": null,
-          "s2_id": "4362fc9be2d5b439fb15180786f01c7d1dad64f2",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1080/13803390500350977",
-        "oa_status": "closed",
-        "citation_string": "Pagulayan, K. F., Busch, R. M., Medina, K. L., Bartok, J. A., & Krikorian, R. (2006). Developmental normative data for the Corsi Block-Tapping Task. *Journal of Clinical and Experimental Neuropsychology*, 28(6), 1043-1052.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "eCorsi: implementation and testing of the Corsi block-tapping task for digital tablets",
-        "authors": "Brunetti, R., Del Gatto, C., & Delogu, F.",
-        "year": 2014,
-        "journal": "Frontiers in Psychology",
-        "venue": "Frontiers in Psychology",
-        "venue_type": "journal",
-        "volume": "5",
-        "issue": null,
-        "pages": null,
-        "ids": {
-          "doi": "10.3389/fpsyg.2014.00939",
-          "openalex_id": "W2133111582",
-          "pmid": "25228888",
-          "pmcid": "PMC4151195",
-          "s2_id": "b1a87219b3c3764159a11fcc168b2d11cc6dcb38",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.3389/fpsyg.2014.00939",
-        "oa_status": "gold",
-        "citation_string": "Brunetti, R., Del Gatto, C., & Delogu, F. (2014). eCorsi: Implementation and testing of the Corsi Block-Tapping Task for digital tablets. *Frontiers in Psychology*, 5, 939.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
         ]
       }
     ]
@@ -5339,18 +4616,25 @@
     ]
   },
   {
-    "hedtsk_id": "hedtsk_digit_span",
-    "canonical_name": "Digit Span Task",
+    "hedtsk_id": "hedtsk_memory_span",
+    "canonical_name": "Memory Span Task",
     "aliases": [
       "DS",
       "Forward/Backward Span",
-      "Digit Span"
+      "Digit Span",
+      "Corsi Block-Tapping Task",
+      "Corsi",
+      "Block Tapping",
+      "Corsi Span",
+      "Corsi Block-Tapping",
+      "Spatial Span",
+      "Memory Span"
     ],
-    "short_definition": "Repeating back a sequence of items, usually digits, right after hearing or seeing it; the longest sequence reproduced is the verbal short-term memory span.",
-    "description": "A sequence of items, usually digits, is presented one at a time, and the participant repeats it back right away, in the same order or in some versions in reverse or reordered. The sequences get longer until the participant fails, and the longest sequence reproduced is the span. Forward span mainly shows short-term storage, and backward span adds the work of manipulating the items.",
+    "short_definition": "Repeating back a sequence of items, such as digits or places, right after it is presented; the longest sequence reproduced is the memory span.",
+    "description": "A sequence of items is presented one at a time - digits or letters read out or shown, or blocks or places tapped or lit up - and the participant reproduces it right away, in the same order or in some versions in reverse or reordered. The sequences get longer until the participant fails, and the longest sequence reproduced is the span. Forward span mainly shows short-term storage of the items and their order, and backward or reordered span adds the work of manipulating them.",
     "inclusion_test": {
       "procedure": [
-        "A sequence of items, usually digits, is presented one at a time.",
+        "A sequence of items, such as digits or places, is presented one at a time.",
         "The participant reproduces the sequence immediately, in the same order or in a changed order.",
         "The sequences get longer until recall fails."
       ],
@@ -5360,12 +4644,16 @@
         "Presentation modality (auditory vs. visual)",
         "Task instruction (keep only the most recent items vs. report all)",
         "List presentation (grouped by pauses vs. even pace)",
-        "Stimulus type (spatial grid sequence vs. digits)"
+        "Stimulus type (spatial grid sequence vs. digits)",
+        "Forward vs. backward reproduction",
+        "Block spatial arrangement"
       ],
       "measurements": [
         "Span (longest correct sequence)",
         "Total score",
-        "Forward-backward difference as index of executive load"
+        "Forward-backward difference as index of executive load",
+        "Span (longest sequence correctly recalled)",
+        "Total score across trials"
       ],
       "comparison": "Longer sequences against shorter ones, and recall that needs reordering against recall in the order presented, to find the longest sequence reproduced."
     },
@@ -5385,7 +4673,7 @@
     ],
     "variants": [
       {
-        "variant_id": "hedvar_digit_span__original_form",
+        "variant_id": "hedvar_memory_span__original_form",
         "name": "Spoken Digit Span",
         "description": "The examiner reads out digits at about one a second and the participant says them back at once in the same order, or in the backward version in reverse. The lists get longer until the participant fails two lists of the same length.",
         "comparison": "Longer lists against shorter ones, and backward recall against forward recall.",
@@ -5409,10 +4697,15 @@
             "young_adults"
           ]
         },
-        "material": "Spoken sequences of digits, one per second, growing longer until recall fails."
+        "material": "Spoken sequences of digits, one per second, growing longer until recall fails.",
+        "hed_process_ids": [
+          "hed_verbal_working_memory",
+          "hed_rehearsal",
+          "hed_chunking"
+        ]
       },
       {
-        "variant_id": "hedvar_digit_span__letter_number_sequencing",
+        "variant_id": "hedvar_memory_span__letter_number_sequencing",
         "name": "Letter-Number Sequencing",
         "description": "The examiner reads a mixed list of letters and digits. The participant says the digits first in ascending order and then the letters in alphabetical order.",
         "comparison": "Reordering a mixed list against repeating a list as heard.",
@@ -5437,10 +4730,15 @@
             "young_adults"
           ]
         },
-        "material": "Spoken lists that mix letters and digits."
+        "material": "Spoken lists that mix letters and digits.",
+        "hed_process_ids": [
+          "hed_verbal_working_memory",
+          "hed_rehearsal",
+          "hed_chunking"
+        ]
       },
       {
-        "variant_id": "hedvar_digit_span__auditory_vs_visual_presentation",
+        "variant_id": "hedvar_memory_span__auditory_vs_visual_presentation",
         "name": "Auditory vs. Visual Presentation",
         "description": "The digits are shown one at a time on a screen instead of being read out, and the participant says or types them back in order.",
         "comparison": "Digits seen against digits heard.",
@@ -5468,11 +4766,14 @@
         },
         "material": "Digits shown one at a time on a screen, in sequences of increasing length.",
         "hed_process_ids": [
+          "hed_verbal_working_memory",
+          "hed_rehearsal",
+          "hed_chunking",
           "hed_visual_perception"
         ]
       },
       {
-        "variant_id": "hedvar_digit_span__adaptive_staircase_versions",
+        "variant_id": "hedvar_memory_span__adaptive_staircase_versions",
         "name": "Adaptive Staircase Versions",
         "description": "The length of each list is set from how the last lists went, longer after a correct recall and shorter after an error, instead of running up a fixed series. Span is read from where performance settles.",
         "comparison": "Span found by adjusting the length to the participant's performance against stepping up through a fixed series.",
@@ -5496,10 +4797,15 @@
             "young_adults"
           ]
         },
-        "material": "Spoken digit lists whose length rises and falls with the participant's performance."
+        "material": "Spoken digit lists whose length rises and falls with the participant's performance.",
+        "hed_process_ids": [
+          "hed_verbal_working_memory",
+          "hed_rehearsal",
+          "hed_chunking"
+        ]
       },
       {
-        "variant_id": "hedvar_digit_span__spatial_digit_span",
+        "variant_id": "hedvar_memory_span__spatial_digit_span",
         "name": "Spatial Digit Span",
         "description": "Each digit appears at a different position on the screen. The participant gives the digits in order, and sometimes also says where each one appeared.",
         "comparison": "Remembering each digit together with its place against remembering the digits alone.",
@@ -5526,12 +4832,15 @@
         },
         "material": "Digits shown one at a time at different screen positions.",
         "hed_process_ids": [
+          "hed_verbal_working_memory",
+          "hed_rehearsal",
+          "hed_chunking",
           "hed_spatial_working_memory",
           "hed_visual_perception"
         ]
       },
       {
-        "variant_id": "hedvar_digit_span__running_digit_span",
+        "variant_id": "hedvar_memory_span__running_digit_span",
         "name": "Running Digit Span",
         "description": "The list stops at a point the participant cannot predict, and the participant reports only the last few digits, so older digits must be dropped as new ones come in.",
         "comparison": "Reporting the last few digits of a list of unknown length against reporting a whole list of known length.",
@@ -5557,6 +4866,9 @@
         },
         "material": "Spoken digit lists that stop at an unpredictable point.",
         "hed_process_ids": [
+          "hed_verbal_working_memory",
+          "hed_rehearsal",
+          "hed_chunking",
           "hed_working_memory_updating"
         ],
         "candidates": [
@@ -5564,7 +4876,7 @@
         ]
       },
       {
-        "variant_id": "hedvar_digit_span__matrix_span",
+        "variant_id": "hedvar_memory_span__matrix_span",
         "name": "Matrix Span",
         "description": "A sequence of cells lights up one at a time in a grid on a screen, and the participant clicks the cells in the order shown.",
         "comparison": "Remembering a sequence of places against remembering a sequence of digits.",
@@ -5591,12 +4903,15 @@
         },
         "material": "A grid of cells on a screen, some of which light up in a sequence of increasing length.",
         "hed_process_ids": [
+          "hed_verbal_working_memory",
+          "hed_rehearsal",
+          "hed_chunking",
           "hed_spatial_working_memory",
           "hed_visual_perception"
         ]
       },
       {
-        "variant_id": "hedvar_digit_span__supra_span_lists",
+        "variant_id": "hedvar_memory_span__supra_span_lists",
         "name": "Supra-Span Lists",
         "description": "One list longer than the participant can repeat is read again and again until it is recalled perfectly. The number of readings needed is the score.",
         "comparison": "Repeated readings of one long list, to see how quickly it is learned, against single readings of new lists.",
@@ -5621,11 +4936,181 @@
             "young_adults"
           ]
         },
-        "material": "One spoken list longer than the participant's span, read repeatedly."
+        "material": "One spoken list longer than the participant's span, read repeatedly.",
+        "hed_process_ids": [
+          "hed_verbal_working_memory",
+          "hed_rehearsal",
+          "hed_chunking"
+        ]
+      },
+      {
+        "variant_id": "hedvar_memory_span__corsi_board",
+        "name": "Corsi Board",
+        "description": "Nine blocks are fixed in an irregular pattern on a board. The examiner taps a sequence of them one at a time, and the participant taps the same blocks in the same order. The sequences get longer until the participant fails two in a row.",
+        "comparison": "Longer sequences against shorter ones, to find the longest the participant reproduces.",
+        "rules": {
+          "studied_material": "sequence_order"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
+          "task_io_device": [
+            "examiner"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Nine blocks fixed in an irregular pattern on a board, tapped in sequences of increasing length.",
+        "hed_process_ids": [
+          "hed_spatial_working_memory",
+          "hed_spatial_memory"
+        ]
+      },
+      {
+        "variant_id": "hedvar_memory_span__computerized_ecorsi",
+        "name": "Computerized (eCorsi)",
+        "description": "Squares on a screen light up one after another, and the participant touches or clicks them in the same order. Each touch is timed.",
+        "comparison": "Longer sequences against shorter ones, on a screen instead of a board, with timed responses.",
+        "rules": {
+          "studied_material": "sequence_order"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "touch_surface",
+            "mouse"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Squares on a screen that light up in sequences of increasing length.",
+        "hed_process_ids": [
+          "hed_spatial_working_memory",
+          "hed_spatial_memory"
+        ]
+      },
+      {
+        "variant_id": "hedvar_memory_span__supra_span_corsi",
+        "name": "Supra-Span Corsi",
+        "description": "A single sequence longer than the participant can reproduce is tapped again and again until it is reproduced correctly. The number of attempts needed is the score.",
+        "comparison": "Repeated presentations of one long sequence, to see how quickly it is learned, against single presentations of new sequences.",
+        "rules": {
+          "studied_material": "sequence_order",
+          "cycles": "learn_to_criterion"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
+          "task_io_device": [
+            "examiner"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "One sequence longer than the participant's span, tapped on the blocks again and again.",
+        "hed_process_ids": [
+          "hed_spatial_working_memory",
+          "hed_spatial_memory"
+        ]
+      },
+      {
+        "variant_id": "hedvar_memory_span__walking_corsi_large_scale",
+        "name": "Walking Corsi (large-scale)",
+        "description": "The blocks are tiles on the floor of a room. The examiner walks a route over some of them and the participant walks the same route.",
+        "comparison": "Large-scale routes walked on the floor against sequences tapped on a small board.",
+        "rules": {
+          "studied_material": "sequence_order"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
+          "task_io_device": [
+            "examiner"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Tiles on the floor of a room, walked in routes of increasing length.",
+        "hed_process_ids": [
+          "hed_spatial_working_memory",
+          "hed_spatial_memory"
+        ],
+        "candidates": [
+          "cand_uncaptured__corsi_block_tapping_task__walking_corsi_large_scale"
+        ]
+      },
+      {
+        "variant_id": "hedvar_memory_span__sequential_vs_simultaneous_presentation",
+        "name": "Sequential vs. Simultaneous Presentation",
+        "description": "All the blocks of a set are highlighted at once, with numbers or arrows giving the order, instead of being tapped one after another. The participant still taps them in that order.",
+        "comparison": "Blocks shown all at once with their order marked against blocks shown one after another.",
+        "rules": {
+          "studied_material": "sequence_order"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
+          "task_io_device": [
+            "examiner"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Blocks highlighted at once on a board, with numbers or arrows marking the order.",
+        "hed_process_ids": [
+          "hed_spatial_working_memory",
+          "hed_spatial_memory"
+        ],
+        "candidates": [
+          "cand_uncaptured__corsi_block_tapping_task__sequential_vs_simultaneous_presentation"
+        ]
       }
     ],
     "source_task_numbers": [
-      51
+      51,
+      54
     ],
     "status": "complete",
     "families": [
@@ -5637,11 +5122,8 @@
       }
     ],
     "hed_process_ids": [
-      "hed_verbal_working_memory",
-      "hed_rehearsal",
       "hed_active_maintenance",
-      "hed_manipulation",
-      "hed_chunking"
+      "hed_manipulation"
     ],
     "references": [
       {
@@ -5724,6 +5206,118 @@
         "source": "crossref",
         "confidence": "high",
         "verified_on": "2026-09-19",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": null,
+        "authors": "Corsi, P. M.",
+        "year": 1972,
+        "journal": null,
+        "venue": null,
+        "venue_type": "book",
+        "volume": null,
+        "issue": null,
+        "pages": null,
+        "ids": {
+          "doi": null,
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": null,
+        "oa_status": "unknown",
+        "citation_string": "Corsi, P. M. (1972). *Human memory and the medial temporal region of the brain*. Unpublished doctoral dissertation, McGill University.",
+        "source": "crossref",
+        "confidence": "low",
+        "verified_on": "2026-09-19",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "INTERHEMISPHERIC DIFFERENCES IN THE LOCALIZATION OF PSYCHOLOGICAL PROCESSES IN MAN",
+        "authors": "MILNER, B.",
+        "year": 1971,
+        "journal": "British Medical Bulletin",
+        "venue": "British Medical Bulletin",
+        "venue_type": "journal",
+        "volume": "27",
+        "issue": "3",
+        "pages": "272-277",
+        "ids": {
+          "doi": "10.1093/oxfordjournals.bmb.a070866",
+          "openalex_id": "W1883094066",
+          "pmid": "4937273",
+          "pmcid": null,
+          "s2_id": "27d31213ae58e2fe3ef8b29b7e3c6a9867485d43",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1093/oxfordjournals.bmb.a070866",
+        "oa_status": "closed",
+        "citation_string": "Milner, B. (1971). Interhemispheric differences in the localization of psychological processes in man. *British Medical Bulletin*, 27(3), 272-277.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Developmental Normative Data for the Corsi Block-Tapping Task",
+        "authors": "Farrell Pagulayan, K., Busch, R. M., Medina, K. L., Bartok, J. A., & Krikorian, R.",
+        "year": 2006,
+        "journal": "Journal of Clinical and Experimental Neuropsychology",
+        "venue": "Journal of Clinical and Experimental Neuropsychology",
+        "venue_type": "journal",
+        "volume": "28",
+        "issue": "6",
+        "pages": "1043-1052",
+        "ids": {
+          "doi": "10.1080/13803390500350977",
+          "openalex_id": "W2007672358",
+          "pmid": "16822742",
+          "pmcid": null,
+          "s2_id": "4362fc9be2d5b439fb15180786f01c7d1dad64f2",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1080/13803390500350977",
+        "oa_status": "closed",
+        "citation_string": "Pagulayan, K. F., Busch, R. M., Medina, K. L., Bartok, J. A., & Krikorian, R. (2006). Developmental normative data for the Corsi Block-Tapping Task. *Journal of Clinical and Experimental Neuropsychology*, 28(6), 1043-1052.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "eCorsi: implementation and testing of the Corsi block-tapping task for digital tablets",
+        "authors": "Brunetti, R., Del Gatto, C., & Delogu, F.",
+        "year": 2014,
+        "journal": "Frontiers in Psychology",
+        "venue": "Frontiers in Psychology",
+        "venue_type": "journal",
+        "volume": "5",
+        "issue": null,
+        "pages": null,
+        "ids": {
+          "doi": "10.3389/fpsyg.2014.00939",
+          "openalex_id": "W2133111582",
+          "pmid": "25228888",
+          "pmcid": "PMC4151195",
+          "s2_id": "b1a87219b3c3764159a11fcc168b2d11cc6dcb38",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.3389/fpsyg.2014.00939",
+        "oa_status": "gold",
+        "citation_string": "Brunetti, R., Del Gatto, C., & Delogu, F. (2014). eCorsi: Implementation and testing of the Corsi Block-Tapping Task for digital tablets. *Frontiers in Psychology*, 5, 939.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
         "roles": [
           "unknown"
         ]
@@ -16787,10 +16381,15 @@
     "aliases": [
       "P300 Task",
       "Auditory Oddball",
-      "Visual Oddball"
+      "Visual Oddball",
+      "Continuous Performance Task",
+      "CPT",
+      "CPT-II",
+      "Continuous Performance",
+      "Continuous Performance Test"
     ],
     "short_definition": "A stream of standard items with rare deviants or targets; the larger brain response to the rare items shows attention and updating of expectations.",
-    "description": "A stream of frequent standard items is now and then interrupted by rare items that differ from them. The participant responds to the rare targets or counts them. The rare items evoke a larger brain response than the standards, which shows how attention is drawn to them and how expectations are updated.",
+    "description": "A stream of frequent standard items is now and then interrupted by rare items that differ from them. The participant responds to the rare targets or counts them. The rare items evoke a larger brain response than the standards, which shows how attention is drawn to them and how expectations are updated. In some forms, the continuous performance tests, the items come at a steady pace for many minutes, and how detection of the rare target fades over the session measures sustained attention.",
     "inclusion_test": {
       "procedure": [
         "A sequence of frequent standard items is occasionally interrupted by rare items that differ from them.",
@@ -16802,13 +16401,23 @@
         "Inclusion of novel non-target deviants",
         "ISI",
         "Response requirement (count vs. respond)",
-        "Standard tone (roving vs. fixed)"
+        "Standard tone (roving vs. fixed)",
+        "Target probability",
+        "Stimulus presentation rate (ISI)",
+        "Session duration",
+        "Signal type (letters, digits, tones)",
+        "Emotional distractors during detection"
       ],
       "measurements": [
         "P3b amplitude and latency to targets",
         "P3a to novels",
         "Target detection accuracy and RT",
-        "N2 component"
+        "N2 component",
+        "Hit rate",
+        "False alarm rate",
+        "d-prime (sensitivity)",
+        "RT and RT variability",
+        "Omission and commission errors"
       ],
       "comparison": "Rare items against frequent standard items."
     },
@@ -16843,7 +16452,12 @@
             "young_adults"
           ]
         },
-        "material": "A stream of frequent standard items and rare target items that differ in pitch, shape or another feature."
+        "material": "A stream of frequent standard items and rare target items that differ in pitch, shape or another feature.",
+        "hed_process_ids": [
+          "hed_temporal_attention",
+          "hed_attentional_capture",
+          "hed_working_memory_updating"
+        ]
       },
       {
         "variant_id": "hedvar_oddball__three_stimulus_novelty_oddball",
@@ -16873,7 +16487,12 @@
             "young_adults"
           ]
         },
-        "material": "A stream of frequent standard tones, rare target tones and rare varied novel sounds."
+        "material": "A stream of frequent standard tones, rare target tones and rare varied novel sounds.",
+        "hed_process_ids": [
+          "hed_temporal_attention",
+          "hed_attentional_capture",
+          "hed_working_memory_updating"
+        ]
       },
       {
         "variant_id": "hedvar_oddball__visual_oddball",
@@ -16905,6 +16524,9 @@
         },
         "material": "A stream of frequent standard shapes or letters and rare target shapes or letters.",
         "hed_process_ids": [
+          "hed_temporal_attention",
+          "hed_attentional_capture",
+          "hed_working_memory_updating",
           "hed_visual_perception"
         ]
       },
@@ -16934,7 +16556,12 @@
             "young_adults"
           ]
         },
-        "material": "A stream of frequent standard tones and rare target tones, to be counted."
+        "material": "A stream of frequent standard tones and rare target tones, to be counted.",
+        "hed_process_ids": [
+          "hed_temporal_attention",
+          "hed_attentional_capture",
+          "hed_working_memory_updating"
+        ]
       },
       {
         "variant_id": "hedvar_oddball__duration_deviance_oddball",
@@ -16964,6 +16591,11 @@
           ]
         },
         "material": "A stream of frequent standard tones and rare tones of a different duration.",
+        "hed_process_ids": [
+          "hed_temporal_attention",
+          "hed_attentional_capture",
+          "hed_working_memory_updating"
+        ],
         "candidates": [
           "cand_uncaptured__oddball_task__duration_deviance_oddball"
         ]
@@ -17000,6 +16632,9 @@
         },
         "material": "A stream of frequent standard events in one sense and rare target events in another, or in both.",
         "hed_process_ids": [
+          "hed_temporal_attention",
+          "hed_attentional_capture",
+          "hed_working_memory_updating",
           "hed_visual_perception"
         ]
       },
@@ -17039,6 +16674,9 @@
         },
         "material": "A stream of frequent neutral pictures or faces and rare emotional ones.",
         "hed_process_ids": [
+          "hed_temporal_attention",
+          "hed_attentional_capture",
+          "hed_working_memory_updating",
           "hed_visual_perception"
         ]
       },
@@ -17070,11 +16708,211 @@
             "young_adults"
           ]
         },
-        "material": "Runs of a repeated tone, each run in a new pitch."
+        "material": "Runs of a repeated tone, each run in a new pitch.",
+        "hed_process_ids": [
+          "hed_temporal_attention",
+          "hed_attentional_capture",
+          "hed_working_memory_updating"
+        ]
+      },
+      {
+        "variant_id": "hedvar_oddball__letter_cpt",
+        "name": "Letter CPT",
+        "description": "Letters appear one at a time at a steady pace for many minutes. The participant presses a key each time the target letter, usually X, appears and does nothing for the other letters.",
+        "comparison": "The rare target letter against the frequent other letters.",
+        "rules": {
+          "response_demand": "withhold_on_some",
+          "rule_asks": "detect"
+        },
+        "task_facets": {
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "presentation_rate",
+          "session_duration"
+        ],
+        "material": "A stream of single letters in which one letter, usually the X, is the rare target.",
+        "hed_process_ids": [
+          "hed_alerting",
+          "hed_response_inhibition",
+          "hed_mind_wandering"
+        ]
+      },
+      {
+        "variant_id": "hedvar_oddball__auditory_cpt",
+        "name": "Auditory CPT",
+        "description": "Spoken letters or tones are played through headphones one at a time. The participant presses a key for the rare target and does nothing for the other sounds.",
+        "comparison": "The rare target sound against the frequent other sounds.",
+        "rules": {
+          "response_demand": "withhold_on_some",
+          "rule_asks": "detect"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "letters",
+            "tones"
+          ],
+          "task_io_device": [
+            "headphones",
+            "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "presentation_rate",
+          "session_duration"
+        ],
+        "material": "A stream of spoken letters or tones in which one is the rare target.",
+        "hed_process_ids": [
+          "hed_alerting",
+          "hed_response_inhibition",
+          "hed_mind_wandering",
+          "hed_auditory_perception"
+        ]
+      },
+      {
+        "variant_id": "hedvar_oddball__tova_test_of_variables_of_attention",
+        "name": "TOVA (Test of Variables of Attention)",
+        "description": "A square appears briefly at the top or the bottom of a frame. The participant presses a key for a square at one position and holds back for a square at the other. The target is rare in one half of the test and frequent in the other half. This is a commercial test.",
+        "comparison": "The target position against the other position, when targets are rare and when they are frequent.",
+        "rules": {
+          "response_demand": "withhold_on_some",
+          "rule_asks": "detect"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "presentation_rate",
+          "session_duration"
+        ],
+        "material": "A stream of squares at the top or the bottom of a frame, with the target position rare in one half of the test and frequent in the other.",
+        "hed_process_ids": [
+          "hed_alerting",
+          "hed_response_inhibition",
+          "hed_mind_wandering"
+        ]
+      },
+      {
+        "variant_id": "hedvar_oddball__cpt_with_emotional_distractors",
+        "name": "CPT with Emotional Distractors",
+        "description": "The participant detects a rare target letter in a stream of letters. Emotional pictures or faces appear in the background or between the letters and are to be ignored.",
+        "comparison": "Detection of the rare target while ignoring emotional distractors against while ignoring neutral ones.",
+        "rules": {
+          "response_demand": "withhold_on_some",
+          "competitor": "distractor",
+          "rule_asks": "detect"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "letters",
+            "pictures",
+            "faces"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "presentation_rate",
+          "session_duration"
+        ],
+        "material": "A stream of letters with a rare target, and emotional pictures or faces appearing as distractors.",
+        "hed_process_ids": [
+          "hed_alerting",
+          "hed_response_inhibition",
+          "hed_mind_wandering",
+          "hed_attentional_capture"
+        ]
+      },
+      {
+        "variant_id": "hedvar_oddball__mackworth_clock",
+        "name": "Mackworth Clock",
+        "description": "A clock hand advances in regular steps and sometimes takes a double step. The participant presses a key only for the double step.",
+        "comparison": "The rare double step, to which the participant responds, against the frequent single steps.",
+        "rules": {
+          "response_demand": "withhold_on_some",
+          "rule_asks": "detect",
+          "stream": "continuous"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "presentation_rate",
+          "session_duration"
+        ],
+        "material": "A clock hand that advances in regular steps, with occasional double steps.",
+        "hed_process_ids": [
+          "hed_alerting",
+          "hed_response_inhibition",
+          "hed_mind_wandering"
+        ]
       }
     ],
     "source_task_numbers": [
-      46
+      46,
+      6
     ],
     "status": "complete",
     "families": [
@@ -17087,10 +16925,7 @@
     ],
     "hed_process_ids": [
       "hed_selective_attention",
-      "hed_temporal_attention",
-      "hed_attentional_capture",
-      "hed_sustained_attention",
-      "hed_working_memory_updating"
+      "hed_sustained_attention"
     ],
     "references": [
       {
@@ -17256,6 +17091,202 @@
         "citation_string": "Kelly, S. P., & O'Connell, R. G. (2013). Internal and external influences on the rate of sensory evidence accumulation in the human brain. *Journal of Neuroscience*, 33(50), 19434-19441.",
         "source": "crossref",
         "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "A continuous performance test of brain damage.",
+        "authors": "Rosvold, H. E., Mirsky, A. F., Sarason, I., Bransome, E. D., & Beck, L. H.",
+        "year": 1956,
+        "journal": "Journal of Consulting Psychology",
+        "venue": "Journal of Consulting Psychology",
+        "venue_type": "journal",
+        "volume": "20",
+        "issue": "5",
+        "pages": "343-350",
+        "ids": {
+          "doi": "10.1037/h0043220",
+          "openalex_id": "W2014885375",
+          "pmid": "13367264",
+          "pmcid": null,
+          "s2_id": "dcc2436955632499894fd6d2eb4dc435fa8f4030",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1037/h0043220",
+        "oa_status": "closed",
+        "citation_string": "Rosvold, H. E., Mirsky, A. F., Sarason, I., Bransome, E. D., & Beck, L. H. (1956). A continuous performance test of brain damage. *Journal of Consulting Psychology*, 20(5), 343-350.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Visual Sustained Attention: Image Degradation Produces Rapid Sensitivity Decrement Over Time",
+        "authors": "Nuechterlein, K. H., Parasuraman, R., & Jiang, Q.",
+        "year": 1983,
+        "journal": "Science",
+        "venue": "Science",
+        "venue_type": "journal",
+        "volume": "220",
+        "issue": "4594",
+        "pages": "327-329",
+        "ids": {
+          "doi": "10.1126/science.6836276",
+          "openalex_id": "W1983366569",
+          "pmid": "6836276",
+          "pmcid": null,
+          "s2_id": "99b03904b106b7155a6c4e4aa8170d35568295a0",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1126/science.6836276",
+        "oa_status": "closed",
+        "citation_string": "Nuechterlein, K. H., Parasuraman, R., & Jiang, Q. (1983). Visual sustained attention: Image degradation produces rapid sensitivity decrement over time. *Science*, 220(4594), 327-329.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Anterior Cingulate Cortex, Error Detection, and the Online Monitoring of Performance",
+        "authors": "Carter, C. S., Braver, T. S., Barch, D. M., Botvinick, M. M., Noll, D., & Cohen, J. D.",
+        "year": 1998,
+        "journal": "Science",
+        "venue": "Science",
+        "venue_type": "journal",
+        "volume": "280",
+        "issue": "5364",
+        "pages": "747-749",
+        "ids": {
+          "doi": "10.1126/science.280.5364.747",
+          "openalex_id": "W2057046889",
+          "pmid": "9563953",
+          "pmcid": null,
+          "s2_id": "13a8c7c30ca67cb88b4c5b78d3109d1c5a0f6025",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1126/science.280.5364.747",
+        "oa_status": "closed",
+        "citation_string": "Carter, C. S., Braver, T. S., Barch, D. M., Botvinick, M. M., Noll, D., & Cohen, J. D. (1998). Anterior cingulate cortex, error detection, and the online monitoring of performance. *Science*, 280(5364), 747-749.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Evaluating vigilance deficits in ADHD: A meta-analysis of CPT performance.",
+        "authors": "Huang-Pollock, C. L., Karalunas, S. L., Tam, H., & Moore, A. N.",
+        "year": 2012,
+        "journal": "Journal of Abnormal Psychology",
+        "venue": "Journal of Abnormal Psychology",
+        "venue_type": "journal",
+        "volume": "121",
+        "issue": "2",
+        "pages": "360-371",
+        "ids": {
+          "doi": "10.1037/a0027205",
+          "openalex_id": "W1996670380",
+          "pmid": "22428793",
+          "pmcid": "PMC3664643",
+          "s2_id": "6062e0b5ff0a681ec9b362ab129b4c636ca6f8f6",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1037/a0027205",
+        "oa_status": "closed",
+        "citation_string": "Huang-Pollock, C. L., Karalunas, S. L., Tam, H., & Moore, A. N. (2012). Evaluating vigilance deficits in ADHD: A meta-analysis of CPT performance. *Journal of Abnormal Psychology*, 121(2), 360-371.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "In the Zone or Zoning Out? Tracking Behavioral and Neural Fluctuations During Sustained Attention",
+        "authors": "Rosenberg, M., Noonan, S., DeGutis, J., & Esterman, M.",
+        "year": 2012,
+        "journal": "Cerebral Cortex",
+        "venue": "Cerebral Cortex",
+        "venue_type": "journal",
+        "volume": "23",
+        "issue": "11",
+        "pages": "2712-2723",
+        "ids": {
+          "doi": "10.1093/cercor/bhs261",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1093/cercor/bhs261",
+        "oa_status": "unknown",
+        "citation_string": "Esterman, M., Noonan, S. K., Rosenberg, M., & DeGutis, J. (2013). In the zone or zoning out? Tracking behavioral and neural fluctuations during sustained attention. *Cerebral Cortex*, 23(11), 2712-2723.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-09-19",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Recent theoretical, neural, and clinical advances in sustained attention research",
+        "authors": "Fortenbaugh, F. C., DeGutis, J., & Esterman, M.",
+        "year": 2017,
+        "journal": "Annals of the New York Academy of Sciences",
+        "venue": "Annals of the New York Academy of Sciences",
+        "venue_type": "journal",
+        "volume": "1396",
+        "issue": "1",
+        "pages": "70-91",
+        "ids": {
+          "doi": "10.1111/nyas.13318",
+          "openalex_id": "W2591830551",
+          "pmid": "28260249",
+          "pmcid": "PMC5522184",
+          "s2_id": "ad37cef0b69c94387fe7f2c047da54d25fe05e2e",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1111/nyas.13318",
+        "oa_status": "green",
+        "citation_string": "Fortenbaugh, F. C., DeGutis, J., & Esterman, M. (2017). Recent theoretical, neural, and clinical advances in sustained attention research. *Annals of the New York Academy of Sciences*, 1396(1), 70-91.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "The role of speed in ADHD-related working memory deficits: A time-based resource-sharing and diffusion model account",
+        "authors": "Weigard, A., & Huang-Pollock, C.",
+        "year": 2017,
+        "journal": "Clinical Psychological Science",
+        "venue": "Clinical Psychological Science",
+        "venue_type": "journal",
+        "volume": "5",
+        "issue": "2",
+        "pages": "195-211",
+        "ids": {
+          "doi": null,
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": null,
+        "oa_status": "unknown",
+        "citation_string": "Weigard, A., & Huang-Pollock, C. (2017). The role of speed in ADHD-related working memory deficits: A time-based resource-sharing and diffusion model account. *Clinical Psychological Science*, 5(2), 195-211.",
+        "source": "unresolved",
+        "confidence": "none",
         "verified_on": "2026-04-20",
         "roles": [
           "unknown"

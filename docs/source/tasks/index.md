@@ -1,6 +1,6 @@
 # Tasks
 
-The task catalog holds 105 traditional cognitive and behavioral neuroscience tasks, the
+The task catalog holds 103 traditional cognitive and behavioral neuroscience tasks, the
 starting point of the HED task models. They were drawn from the Cognitive Atlas, with gaps
 filled from the literature, and each is modeled as a game. Each task page gives the canonical
 name and aliases, a description, the game model of the base form of the task (its game
@@ -45,9 +45,9 @@ Ways in:
 | [Response inhibition and stopping tasks](families/response_inhibition.md) | 4 | - |
 | [Attentional cueing and orienting tasks](families/attentional_cueing.md) | 3 | 1 |
 | [Visual search and tracking tasks](families/visual_search_and_tracking.md) | 4 | 2 |
-| [Oddball, vigilance and continuous performance tasks](families/oddball_and_vigilance.md) | 6 | 1 |
+| [Oddball, vigilance and continuous performance tasks](families/oddball_and_vigilance.md) | 5 | 1 |
 | [Perceptual judgment and psychophysics tasks](families/perceptual_judgment.md) | 4 | 3 |
-| [Short-term and working memory tasks](families/working_memory_span.md) | 7 | 1 |
+| [Short-term and working memory tasks](families/working_memory_span.md) | 6 | 1 |
 | [Recall and recognition memory tests](families/recall_and_recognition.md) | 9 | - |
 | [Memory control and prospective memory tasks](families/memory_control.md) | 4 | - |
 | [Metacognition, agency and interoception tasks](families/metacognition_and_interoception.md) | 5 | 1 |

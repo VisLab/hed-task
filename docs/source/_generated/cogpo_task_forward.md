@@ -13,12 +13,9 @@
 | [Causal Learning Task](../tasks/hedtsk_causal_learning.md) | none | - | No contingency or causal-learning class in CogPO. |
 | [Change Detection Task](../tasks/hedtsk_change_detection.md) | related | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Visual Distractor/Visual Attention lists change detection among its examples. |
 | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | none | - | No implicit-learning or search class in CogPO. |
-| [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md) | related | [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm) | A sustained go/no-go; CogPO has no vigilance class. |
-| [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md) | none | - | No span or spatial working-memory class in CogPO. |
 | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | exact | [Delay Discounting Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Delay_Discounting_Task_Paradigm) | Same paradigm. |
 | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | exact | [Delayed Match To Sample Paradigm](http://www.wiki.cogpo.org/index.php?title=Delayed_Match_To_Sample_Paradigm) | On the CogPO wiki; the OWL has only Delayed Non Match To Sample, the Catalog's DNMS variation. |
 | [Dictator Game Task](../tasks/hedtsk_dictator_game.md) | none | - | No economic-game or social-decision class in CogPO. |
-| [Digit Span Task](../tasks/hedtsk_digit_span.md) | none | - | No span class in CogPO. |
 | [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md) | none | - | No processing-speed class in CogPO. |
 | [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md) | none | - | No intentional-forgetting class; Encoding Paradigm is the nearest phase. |
 | [Dot-Probe Task](../tasks/hedtsk_dot_probe.md) | none | - | No attentional-bias class in CogPO. |
@@ -44,6 +41,7 @@
 | [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md) | close | [Syntactic Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Syntactic_Discrimination_Paradigm) | Syntactic Discrimination is grammaticality judgement, one procedure among the forms of this task. |
 | [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md) | close | [Semantic Monitor/Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Semantic_Monitor_or_Discrimination_Paradigm) | Word/pseudoword judgement is the first case of Semantic Monitor/Discrimination. |
 | [Meditation Task](../tasks/hedtsk_meditation.md) | none | - | CogPO has no meditation class. |
+| [Memory Span Task](../tasks/hedtsk_memory_span.md) | none | - | No span or spatial working-memory class in CogPO. |
 | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | close | [Counting or Calculation Paradigm](http://www.wiki.cogpo.org/index.php?title=Counting_or_Calculation_Paradigm) | The CogPO class also covers counting, which this task does not. |
 | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | exact | [Mental Rotation Paradigm](http://www.wiki.cogpo.org/index.php?title=Mental_Rotation_Paradigm) | Same paradigm. |
 | [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | related | [Drawing Paradigm](http://www.wiki.cogpo.org/index.php?title=Drawing_Paradigm) | Drawing Paradigm is the motor act without the mirror-reversal manipulation. |

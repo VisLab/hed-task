@@ -22,12 +22,6 @@
 | [Change Detection Task](https://www.cognitiveatlas.org/task/id/trm_5154906cbead5) | `exact` | [Change Detection Task](../tasks/hedtsk_change_detection.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Regularity and Change Detection](https://www.cognitiveatlas.org/task/id/trm_5519c329eb334) | `related` | [Change Detection Task](../tasks/hedtsk_change_detection.md) | - | Regularity and change detection |
 | [contextual cueing task](https://www.cognitiveatlas.org/task/id/trm_4f24492504ca0) | `exact` | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [Continuous Performance Task](https://www.cognitiveatlas.org/task/id/trm_57c0c34e61fdf) | `exact` | [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [test of variables of attention](https://www.cognitiveatlas.org/task/id/trm_4da86cdbd9eeb) | `exact` | [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md) | TOVA (Test of Variables of Attention) | - |
-| [Penn continuous performance task](https://www.cognitiveatlas.org/task/id/trm_4b4a537644d76) | `close` | [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md) | - | Penn implementation |
-| [Corsi Blocks](https://www.cognitiveatlas.org/task/id/trm_4da881dace79c) | `exact` | [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [block tapping test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9498df) | `close` | [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md) | - | Same paradigm under a different name |
-| [spatial span test](https://www.cognitiveatlas.org/task/id/trm_4da86b539924c) | `close` | [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md) | - | Atlas spatial span test |
 | [Five-Trial Adjusting Delay Discounting Task](https://www.cognitiveatlas.org/task/id/tsk_qBdQueJHSouuF) | `exact` | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | - | A named edition of the task, listed among its aliases. |
 | [temporal discounting task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e98) | `exact` | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Delay Discounting Titration](https://www.cognitiveatlas.org/task/id/trm_566748c929afc) | `close` | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | - | Titration procedure |
@@ -35,12 +29,6 @@
 | [delayed match to sample task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499e3) | `exact` | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [delayed nonmatch to sample task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499f1) | `close` | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | - | Non-match rule |
 | [match to sample visual search](https://www.cognitiveatlas.org/task/id/trm_50f852c084fde) | `related` | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | - | Match-to-sample embedded in visual search |
-| [digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a0d) | `exact` | [Digit Span Task](../tasks/hedtsk_digit_span.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [forward digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a85) | `exact` | [Digit Span Task](../tasks/hedtsk_digit_span.md) | - | Atlas entry names Forward Digit Span, recorded here as the standard form. |
-| [letter number sequencing](https://www.cognitiveatlas.org/task/id/trm_4c3e0a9576c3b) | `exact` | [Digit Span Task](../tasks/hedtsk_digit_span.md) | Letter-Number Sequencing | - |
-| [backward digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb94989b) | `close` | [Digit Span Task](../tasks/hedtsk_digit_span.md) | - | Atlas entry names Backward Digit Span, recorded here as a manipulation of this task. |
-| [span/supra-span test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949de3) | `close` | [Digit Span Task](../tasks/hedtsk_digit_span.md) | Supra-Span Lists | - |
-| [WAIS Digit Span](https://www.cognitiveatlas.org/task/id/trm_5106eee90937a) | `close` | [Digit Span Task](../tasks/hedtsk_digit_span.md) | - | WAIS subtest form |
 | [symbol-digit substitution](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e44) | `exact` | [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [digit/symbol coding test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a25) | `close` | [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md) | - | Digit/symbol coding |
 | [directed forgetting task](https://www.cognitiveatlas.org/task/id/trm_4da87f383435b) | `exact` | [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md) | - | Primary match from hed_task_to_atlas.tsv |
@@ -81,6 +69,15 @@
 | [syntactic task](https://www.cognitiveatlas.org/task/id/trm_4f244a453522b) | `related` | [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md) | - | Generic syntactic task |
 | [lexical decision task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949b38) | `exact` | [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [meditation task](https://www.cognitiveatlas.org/task/id/trm_4fb4175126374) | `exact` | [Meditation Task](../tasks/hedtsk_meditation.md) | - | Same task; the Atlas entry covers any school of meditation, recorded here as variants. |
+| [Corsi Blocks](https://www.cognitiveatlas.org/task/id/trm_4da881dace79c) | `exact` | [Memory Span Task](../tasks/hedtsk_memory_span.md) | Corsi Board | The Corsi Board variation of the Memory Span Task |
+| [digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a0d) | `exact` | [Memory Span Task](../tasks/hedtsk_memory_span.md) | Spoken Digit Span | The Spoken Digit Span variation of the Memory Span Task |
+| [forward digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a85) | `exact` | [Memory Span Task](../tasks/hedtsk_memory_span.md) | Spoken Digit Span | The Spoken Digit Span variation of the Memory Span Task |
+| [letter number sequencing](https://www.cognitiveatlas.org/task/id/trm_4c3e0a9576c3b) | `exact` | [Memory Span Task](../tasks/hedtsk_memory_span.md) | Letter-Number Sequencing | - |
+| [backward digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb94989b) | `close` | [Memory Span Task](../tasks/hedtsk_memory_span.md) | - | Atlas entry names Backward Digit Span, recorded here as a manipulation of this task. |
+| [block tapping test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9498df) | `close` | [Memory Span Task](../tasks/hedtsk_memory_span.md) | Corsi Board | Same paradigm as Corsi Blocks: the Corsi Board variation of the Memory Span Task |
+| [span/supra-span test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949de3) | `close` | [Memory Span Task](../tasks/hedtsk_memory_span.md) | Supra-Span Lists | - |
+| [spatial span test](https://www.cognitiveatlas.org/task/id/trm_4da86b539924c) | `close` | [Memory Span Task](../tasks/hedtsk_memory_span.md) | - | Atlas spatial span test |
+| [WAIS Digit Span](https://www.cognitiveatlas.org/task/id/trm_5106eee90937a) | `close` | [Memory Span Task](../tasks/hedtsk_memory_span.md) | - | WAIS subtest form |
 | [mental arithmetic task](https://www.cognitiveatlas.org/task/id/trm_4f24179122380) | `exact` | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | - | Same task: arithmetic worked out with no external record. |
 | [Counting/Calculation](https://www.cognitiveatlas.org/task/id/trm_4c898b02722d2) | `close` | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | - | The Atlas entry also covers counting, which this task does not. |
 | [mental rotation task](https://www.cognitiveatlas.org/task/id/trm_4c8990810541d) | `exact` | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | - | Primary match from hed_task_to_atlas.tsv |
@@ -99,6 +96,9 @@
 | [letter n-back task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949b1c) | `close` | [N-Back Task](../tasks/hedtsk_n_back.md) | - | Letter n-back is the verbal form. Atlas entry names Verbal N-Back, recorded here as the standard form. |
 | [global-local task](https://www.cognitiveatlas.org/task/id/trm_4f241d7adf14e) | `exact` | [Navon Task](../tasks/hedtsk_navon.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [oddball task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949bf6) | `exact` | [Oddball Task](../tasks/hedtsk_oddball.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [test of variables of attention](https://www.cognitiveatlas.org/task/id/trm_4da86cdbd9eeb) | `exact` | [Oddball Task](../tasks/hedtsk_oddball.md) | TOVA (Test of Variables of Attention) | - |
+| [Continuous Performance Task](https://www.cognitiveatlas.org/task/id/trm_57c0c34e61fdf) | `close` | [Oddball Task](../tasks/hedtsk_oddball.md) | - | The Catalog's continuous performance tests are variations of the Oddball Task |
+| [Penn continuous performance task](https://www.cognitiveatlas.org/task/id/trm_4b4a537644d76) | `close` | [Oddball Task](../tasks/hedtsk_oddball.md) | - | Penn implementation of a continuous performance test, a variation of the Oddball Task |
 | [roving somatosensory oddball task](https://www.cognitiveatlas.org/task/id/trm_566db10532583) | `close` | [Oddball Task](../tasks/hedtsk_oddball.md) | - | Somatosensory roving oddball |
 | [P300 BCI](https://www.cognitiveatlas.org/task/id/tsk_GxjZBNiJorj1K) | `related` | [Oddball Task](../tasks/hedtsk_oddball.md) | - | P300 brain-computer interface |
 | [continuous recognition paradigm](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499c7) | `exact` | [Old/New Recognition Memory Task](../tasks/hedtsk_old_new_recognition_memory.md) | Continuous Recognition | - |

@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 105,
+  "total_tasks": 103,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -1222,10 +1222,6 @@
           "canonical_name": "Contextual Cueing Task"
         },
         {
-          "hedtsk_id": "hedtsk_continuous_performance",
-          "canonical_name": "Continuous Performance Task"
-        },
-        {
           "hedtsk_id": "hedtsk_finger_tapping",
           "canonical_name": "Finger Tapping Task"
         },
@@ -1252,6 +1248,10 @@
         {
           "hedtsk_id": "hedtsk_navon",
           "canonical_name": "Navon Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_oddball",
+          "canonical_name": "Oddball Task"
         },
         {
           "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
@@ -2239,10 +2239,6 @@
           "canonical_name": "AX Continuous Performance Task"
         },
         {
-          "hedtsk_id": "hedtsk_continuous_performance",
-          "canonical_name": "Continuous Performance Task"
-        },
-        {
           "hedtsk_id": "hedtsk_go_no_go",
           "canonical_name": "Go/No-Go Task"
         },
@@ -2253,6 +2249,10 @@
         {
           "hedtsk_id": "hedtsk_n_back",
           "canonical_name": "N-Back Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_oddball",
+          "canonical_name": "Oddball Task"
         },
         {
           "hedtsk_id": "hedtsk_psychomotor_vigilance",
@@ -4432,10 +4432,6 @@
           "canonical_name": "Cambridge Face Memory Task"
         },
         {
-          "hedtsk_id": "hedtsk_digit_span",
-          "canonical_name": "Digit Span Task"
-        },
-        {
           "hedtsk_id": "hedtsk_digit_symbol_substitution",
           "canonical_name": "Digit Symbol Substitution Task"
         },
@@ -4450,6 +4446,10 @@
         {
           "hedtsk_id": "hedtsk_heartbeat_detection",
           "canonical_name": "Heartbeat Detection Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_memory_span",
+          "canonical_name": "Memory Span Task"
         },
         {
           "hedtsk_id": "hedtsk_mental_rotation",
@@ -5535,10 +5535,6 @@
           "canonical_name": "Balloon Analog Risk Task"
         },
         {
-          "hedtsk_id": "hedtsk_continuous_performance",
-          "canonical_name": "Continuous Performance Task"
-        },
-        {
           "hedtsk_id": "hedtsk_delay_discounting",
           "canonical_name": "Delay Discounting Task"
         },
@@ -5573,6 +5569,10 @@
         {
           "hedtsk_id": "hedtsk_n_back",
           "canonical_name": "N-Back Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_oddball",
+          "canonical_name": "Oddball Task"
         },
         {
           "hedtsk_id": "hedtsk_simon",
@@ -11336,12 +11336,12 @@
           "canonical_name": "AX Continuous Performance Task"
         },
         {
-          "hedtsk_id": "hedtsk_continuous_performance",
-          "canonical_name": "Continuous Performance Task"
-        },
-        {
           "hedtsk_id": "hedtsk_n_back",
           "canonical_name": "N-Back Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_oddball",
+          "canonical_name": "Oddball Task"
         },
         {
           "hedtsk_id": "hedtsk_psychomotor_vigilance",
@@ -11538,10 +11538,6 @@
           "canonical_name": "Attention Network Task"
         },
         {
-          "hedtsk_id": "hedtsk_continuous_performance",
-          "canonical_name": "Continuous Performance Task"
-        },
-        {
           "hedtsk_id": "hedtsk_dot_probe",
           "canonical_name": "Dot-Probe Task"
         },
@@ -11566,7 +11562,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 9,
+      "task_count": 8,
       "references": [
         {
           "title": "Abrupt visual onsets and selective attention: Evidence from visual search.",
@@ -12043,10 +12039,6 @@
           "canonical_name": "Contextual Cueing Task"
         },
         {
-          "hedtsk_id": "hedtsk_continuous_performance",
-          "canonical_name": "Continuous Performance Task"
-        },
-        {
           "hedtsk_id": "hedtsk_digit_symbol_substitution",
           "canonical_name": "Digit Symbol Substitution Task"
         },
@@ -12115,7 +12107,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 23,
+      "task_count": 22,
       "references": [
         {
           "title": "Strategies and models of selective attention.",
@@ -12327,10 +12319,6 @@
           "canonical_name": "AX Continuous Performance Task"
         },
         {
-          "hedtsk_id": "hedtsk_continuous_performance",
-          "canonical_name": "Continuous Performance Task"
-        },
-        {
           "hedtsk_id": "hedtsk_fixate",
           "canonical_name": "Fixate Task"
         },
@@ -12367,7 +12355,7 @@
           "canonical_name": "Useful Field of View Task"
         }
       ],
-      "task_count": 11,
+      "task_count": 10,
       "references": [
         {
           "title": "The Breakdown of Vigilance during Prolonged Visual Search",
@@ -12586,16 +12574,12 @@
           "canonical_name": "Change Detection Task"
         },
         {
-          "hedtsk_id": "hedtsk_corsi_block_tapping",
-          "canonical_name": "Corsi Block-Tapping Task"
-        },
-        {
           "hedtsk_id": "hedtsk_delayed_match_to_sample",
           "canonical_name": "Delayed Match-to-Sample Task"
         },
         {
-          "hedtsk_id": "hedtsk_digit_span",
-          "canonical_name": "Digit Span Task"
+          "hedtsk_id": "hedtsk_memory_span",
+          "canonical_name": "Memory Span Task"
         },
         {
           "hedtsk_id": "hedtsk_n_back",
@@ -12610,7 +12594,7 @@
           "canonical_name": "Sternberg Item Recognition Task"
         }
       ],
-      "task_count": 8,
+      "task_count": 7,
       "references": [
         {
           "title": "Cellular basis of working memory",
@@ -12711,8 +12695,8 @@
       "definition": "Binding of multiple items into a single unit in memory to expand effective capacity.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_span",
-          "canonical_name": "Digit Span Task"
+          "hedtsk_id": "hedtsk_memory_span",
+          "canonical_name": "Memory Span Task"
         }
       ],
       "task_count": 1,
@@ -12788,15 +12772,11 @@
       "definition": "Transformation of information held in working memory (reordering, reversing, combining) beyond simple maintenance.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_corsi_block_tapping",
-          "canonical_name": "Corsi Block-Tapping Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_digit_span",
-          "canonical_name": "Digit Span Task"
+          "hedtsk_id": "hedtsk_memory_span",
+          "canonical_name": "Memory Span Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 1,
       "references": [
         {
           "title": "Maintenance versus Manipulation of Information Held in Working Memory: An Event-Related fMRI Study",
@@ -12869,12 +12849,12 @@
       "definition": "Covert repetition of material to refresh its representation in short-term memory, especially for verbal material (articulatory rehearsal).",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_span",
-          "canonical_name": "Digit Span Task"
-        },
-        {
           "hedtsk_id": "hedtsk_free_recall",
           "canonical_name": "Free Recall Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_memory_span",
+          "canonical_name": "Memory Span Task"
         }
       ],
       "task_count": 2,
@@ -12954,16 +12934,12 @@
           "canonical_name": "Anti-Saccade Task"
         },
         {
-          "hedtsk_id": "hedtsk_corsi_block_tapping",
-          "canonical_name": "Corsi Block-Tapping Task"
-        },
-        {
           "hedtsk_id": "hedtsk_delayed_match_to_sample",
           "canonical_name": "Delayed Match-to-Sample Task"
         },
         {
-          "hedtsk_id": "hedtsk_digit_span",
-          "canonical_name": "Digit Span Task"
+          "hedtsk_id": "hedtsk_memory_span",
+          "canonical_name": "Memory Span Task"
         },
         {
           "hedtsk_id": "hedtsk_n_back",
@@ -12982,7 +12958,7 @@
           "canonical_name": "Virtual Radial Arm Maze Task"
         }
       ],
-      "task_count": 8,
+      "task_count": 7,
       "references": [
         {
           "title": "Working Memory: A View from Neuroimaging",
@@ -13055,8 +13031,8 @@
       "definition": "Short-term storage of phonological/verbal information, historically \"phonological loop\"; supports digit span, Sternberg with letters.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_span",
-          "canonical_name": "Digit Span Task"
+          "hedtsk_id": "hedtsk_memory_span",
+          "canonical_name": "Memory Span Task"
         },
         {
           "hedtsk_id": "hedtsk_mental_arithmetic",
@@ -13419,8 +13395,8 @@
       "notes": "Renamed 2026-04-17 from `hed_updating` (+ merged duplicate `hed_updating_wm`) for specificity - plain \"Updating\" is memory-context-underspecified.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_span",
-          "canonical_name": "Digit Span Task"
+          "hedtsk_id": "hedtsk_memory_span",
+          "canonical_name": "Memory Span Task"
         },
         {
           "hedtsk_id": "hedtsk_mental_arithmetic",
@@ -14434,8 +14410,8 @@
       "definition": "Memory for the arrangement and location of objects and environments.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_corsi_block_tapping",
-          "canonical_name": "Corsi Block-Tapping Task"
+          "hedtsk_id": "hedtsk_memory_span",
+          "canonical_name": "Memory Span Task"
         },
         {
           "hedtsk_id": "hedtsk_mental_rotation",

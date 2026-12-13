@@ -13,12 +13,9 @@
 | [Causal Learning Task](../tasks/hedtsk_causal_learning.md) | `none` | - | No causal or contingency learning entry |
 | [Change Detection Task](../tasks/hedtsk_change_detection.md) | `exact` | [Change Detection Task](https://www.cognitiveatlas.org/task/id/trm_5154906cbead5) | - |
 | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | `exact` | [contextual cueing task](https://www.cognitiveatlas.org/task/id/trm_4f24492504ca0) | - |
-| [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md) | `exact` | [Continuous Performance Task](https://www.cognitiveatlas.org/task/id/trm_57c0c34e61fdf) | Name-exact but a stub: 4-char definition, zero concepts; Penn CPT trm_4b4a537644d76 is better annotated |
-| [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md) | `exact` | [Corsi Blocks](https://www.cognitiveatlas.org/task/id/trm_4da881dace79c) | Eponymous entry; block tapping test tsk_4a57abb9498df is the same paradigm |
 | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | `exact` | [temporal discounting task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e98) | Atlas name is temporal discounting task, alias delay discounting |
 | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | `exact` | [delayed match to sample task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499e3) | - |
 | [Dictator Game Task](../tasks/hedtsk_dictator_game.md) | `none` | - | Atlas has ultimatum, trust and prisoner's dilemma but no dictator game |
-| [Digit Span Task](../tasks/hedtsk_digit_span.md) | `exact` | [digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a0d) | Forward and backward variants exist as separate Atlas entries |
 | [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md) | `exact` | [symbol-digit substitution](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e44) | Atlas name is symbol-digit substitution |
 | [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md) | `exact` | [directed forgetting task](https://www.cognitiveatlas.org/task/id/trm_4da87f383435b) | - |
 | [Dot-Probe Task](../tasks/hedtsk_dot_probe.md) | `close` | [attention bias](https://www.cognitiveatlas.org/task/id/trm_50df0d8dc717b) | Atlas names the construct (attention bias) with dot-probe as an alias |
@@ -44,6 +41,7 @@
 | [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md) | `none` | - | Atlas syntactic task is generic; Birkbeck test is a clinical instrument |
 | [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md) | `exact` | [lexical decision task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949b38) | - |
 | [Meditation Task](../tasks/hedtsk_meditation.md) | `exact` | [meditation task](https://www.cognitiveatlas.org/task/id/trm_4fb4175126374) | The Atlas entry covers any school of meditation; the schools are variants here |
+| [Memory Span Task](../tasks/hedtsk_memory_span.md) | `close` | [digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a0d) | Atlas digit span task and Corsi Blocks are variations of this task; spatial span test matches its Corsi forms |
 | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | `exact` | [mental arithmetic task](https://www.cognitiveatlas.org/task/id/trm_4f24179122380) | Atlas also has Counting/Calculation trm_4c898b02722d2, which is wider (it includes counting) |
 | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | `exact` | [mental rotation task](https://www.cognitiveatlas.org/task/id/trm_4c8990810541d) | - |
 | [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | `exact` | [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17) | - |

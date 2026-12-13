@@ -9,7 +9,7 @@ explains the parts.
 
 ## Respond under a rule
 
-A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 42 tasks.
+A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 41 tasks.
 
 ### [AX Continuous Performance](hedtsk_ax_continuous_performance.md)
 
@@ -59,16 +59,6 @@ Base game `respond_to_rule[competitor=neighbouring_items,rule_source=hidden_regu
 - <a href="hedtsk_contextual_cueing.html#variation-cross-modal-contextual-cueing">Cross-Modal Contextual Cueing</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a> (base: none)
 - <a href="hedtsk_contextual_cueing.html#variation-dynamic-contextual-cueing">Dynamic Contextual Cueing</a>
 - <a href="hedtsk_contextual_cueing.html#variation-transfer-of-contextual-cueing">Transfer of Contextual Cueing</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
-
-### [Continuous Performance](hedtsk_continuous_performance.md)
-
-Base game `respond_to_rule[response_demand=withhold_on_some,rule_asks=detect,target_stimulus_rate=rare]`. Same base game as [Oddball Task](hedtsk_oddball.md). *Must the player ever hold back?* The player makes no response on some trials (no-go trials). *What does the rule ask about each stimulus?* Say whether a target is there. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
-
-- <a href="hedtsk_continuous_performance.html#variation-letter-cpt">Letter CPT</a>
-- <a href="hedtsk_continuous_performance.html#variation-auditory-cpt">Auditory CPT</a>
-- <a href="hedtsk_continuous_performance.html#variation-tova-test-of-variables-of-attention">TOVA (Test of Variables of Attention)</a>
-- <a href="hedtsk_continuous_performance.html#variation-cpt-with-emotional-distractors">CPT with Emotional Distractors</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-distractor">distractor</a> (base: none)
-- <a href="hedtsk_continuous_performance.html#variation-mackworth-clock">Mackworth Clock</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials)
 
 ### [Digit Symbol Substitution](hedtsk_digit_symbol_substitution.md)
 
@@ -213,7 +203,7 @@ Base game `respond_to_rule[competitor=irrelevant_dimension,rule_stability=change
 
 ### [Oddball](hedtsk_oddball.md)
 
-Base game `respond_to_rule[response_demand=withhold_on_some,rule_asks=detect,target_stimulus_rate=rare]`. Same base game as [Continuous Performance Task](hedtsk_continuous_performance.md). *Must the player ever hold back?* The player makes no response on some trials (no-go trials). *What does the rule ask about each stimulus?* Say whether a target is there. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
+Base game `respond_to_rule[response_demand=withhold_on_some,rule_asks=detect,target_stimulus_rate=rare]`. *Must the player ever hold back?* The player makes no response on some trials (no-go trials). *What does the rule ask about each stimulus?* Say whether a target is there. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
 
 - <a href="hedtsk_oddball.html#variation-target-detection-oddball">Target-Detection Oddball</a>
 - <a href="hedtsk_oddball.html#variation-three-stimulus-novelty-oddball">Three-Stimulus Novelty Oddball</a>
@@ -223,6 +213,11 @@ Base game `respond_to_rule[response_demand=withhold_on_some,rule_asks=detect,tar
 - <a href="hedtsk_oddball.html#variation-cross-modal-oddball">Cross-Modal Oddball</a>
 - <a href="hedtsk_oddball.html#variation-emotional-oddball">Emotional Oddball</a>
 - <a href="hedtsk_oddball.html#variation-roving-paradigm">Roving Paradigm</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a> (base: none); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a> (base: detect)
+- <a href="hedtsk_oddball.html#variation-letter-cpt">Letter CPT</a>
+- <a href="hedtsk_oddball.html#variation-auditory-cpt">Auditory CPT</a>
+- <a href="hedtsk_oddball.html#variation-tova-test-of-variables-of-attention">TOVA (Test of Variables of Attention)</a>
+- <a href="hedtsk_oddball.html#variation-cpt-with-emotional-distractors">CPT with Emotional Distractors</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-distractor">distractor</a> (base: none)
+- <a href="hedtsk_oddball.html#variation-mackworth-clock">Mackworth Clock</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials)
 
 ### [Phonological Awareness](hedtsk_phonological_awareness.md)
 
@@ -476,7 +471,7 @@ Base game `respond_to_rule[competitor=previous_rule,rule_source=learned_from_fee
 
 ## Study, then be tested
 
-The player takes material in, holds it over an interval, then shows what they kept. Game type <a href="vocabulary.html#game-study-then-test">study then test</a>; 23 tasks.
+The player takes material in, holds it over an interval, then shows what they kept. Game type <a href="vocabulary.html#game-study-then-test">study then test</a>; 22 tasks.
 
 ### [Artificial Grammar Learning](hedtsk_artificial_grammar_learning.md)
 
@@ -512,16 +507,6 @@ Base game `study_then_test[retention_interval=seconds,test_form=same_changed]`. 
 - <a href="hedtsk_change_detection.html#variation-change-detection-with-filtering">Change Detection with Filtering</a> - another game: study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a> (base: remember all)
 - <a href="hedtsk_change_detection.html#variation-continuous-report-precision">Continuous Report / Precision</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a> (base: same changed)
 
-### [Corsi Block-Tapping](hedtsk_corsi_block_tapping.md)
-
-Base game `study_then_test[retention_interval=seconds,studied_material=sequence_order,test_form=serial_recall]`. Same base game as [Digit Span Task](hedtsk_digit_span.md). *How long is it held?* The material is held for seconds. *What is studied?* A sequence whose order must be kept. *What form does the test take?* Recall in the order of presentation.
-
-- <a href="hedtsk_corsi_block_tapping.html#variation-corsi-board">Corsi Board</a>
-- <a href="hedtsk_corsi_block_tapping.html#variation-computerized-ecorsi">Computerized (eCorsi)</a>
-- <a href="hedtsk_corsi_block_tapping.html#variation-supra-span-corsi">Supra-Span Corsi</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a> (base: one)
-- <a href="hedtsk_corsi_block_tapping.html#variation-walking-corsi-large-scale">Walking Corsi (large-scale)</a>
-- <a href="hedtsk_corsi_block_tapping.html#variation-sequential-vs-simultaneous-presentation">Sequential vs. Simultaneous Presentation</a>
-
 ### [Delayed Match-to-Sample](hedtsk_delayed_match_to_sample.md)
 
 Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
@@ -530,19 +515,6 @@ Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`.
 - <a href="hedtsk_delayed_match_to_sample.html#variation-dmts-with-distraction-during-delay">DMTS with Distraction During Delay</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a> (base: nothing)
 - <a href="hedtsk_delayed_match_to_sample.html#variation-spatial-dmts">Spatial DMTS</a>
 - <a href="hedtsk_delayed_match_to_sample.html#variation-dmts-with-object-complexity-manipulation">DMTS with Object Complexity Manipulation</a>
-
-### [Digit Span](hedtsk_digit_span.md)
-
-Base game `study_then_test[retention_interval=seconds,studied_material=sequence_order,test_form=serial_recall]`. Same base game as [Corsi Block-Tapping Task](hedtsk_corsi_block_tapping.md). *How long is it held?* The material is held for seconds. *What is studied?* A sequence whose order must be kept. *What form does the test take?* Recall in the order of presentation.
-
-- <a href="hedtsk_digit_span.html#variation-spoken-digit-span">Spoken Digit Span</a>
-- <a href="hedtsk_digit_span.html#variation-letter-number-sequencing">Letter-Number Sequencing</a>
-- <a href="hedtsk_digit_span.html#variation-auditory-vs-visual-presentation">Auditory vs. Visual Presentation</a>
-- <a href="hedtsk_digit_span.html#variation-adaptive-staircase-versions">Adaptive Staircase Versions</a>
-- <a href="hedtsk_digit_span.html#variation-spatial-digit-span">Spatial Digit Span</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a> (base: sequence order)
-- <a href="hedtsk_digit_span.html#variation-running-digit-span">Running Digit Span</a>
-- <a href="hedtsk_digit_span.html#variation-matrix-span">Matrix Span</a>
-- <a href="hedtsk_digit_span.html#variation-supra-span-lists">Supra-Span Lists</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a> (base: one)
 
 ### [Directed Forgetting](hedtsk_directed_forgetting.md)
 
@@ -581,6 +553,24 @@ Base game `study_then_test[inserted_judgment=at_study,studied_material=pairs]`. 
 - <a href="hedtsk_judgment_of_learning.html#variation-judgment-of-learning-task-original-form">Judgment-of-Learning Task, original form</a>
 - <a href="hedtsk_judgment_of_learning.html#variation-aggregate-vs-item-by-item-judgments">Aggregate vs. Item-by-Item Judgments</a>
 - <a href="hedtsk_judgment_of_learning.html#variation-self-regulated-study-paradigm">Self-Regulated Study Paradigm</a>
+
+### [Memory Span](hedtsk_memory_span.md)
+
+Base game `study_then_test[retention_interval=seconds,studied_material=sequence_order,test_form=serial_recall]`. *How long is it held?* The material is held for seconds. *What is studied?* A sequence whose order must be kept. *What form does the test take?* Recall in the order of presentation.
+
+- <a href="hedtsk_memory_span.html#variation-spoken-digit-span">Spoken Digit Span</a>
+- <a href="hedtsk_memory_span.html#variation-letter-number-sequencing">Letter-Number Sequencing</a>
+- <a href="hedtsk_memory_span.html#variation-auditory-vs-visual-presentation">Auditory vs. Visual Presentation</a>
+- <a href="hedtsk_memory_span.html#variation-adaptive-staircase-versions">Adaptive Staircase Versions</a>
+- <a href="hedtsk_memory_span.html#variation-spatial-digit-span">Spatial Digit Span</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a> (base: sequence order)
+- <a href="hedtsk_memory_span.html#variation-running-digit-span">Running Digit Span</a>
+- <a href="hedtsk_memory_span.html#variation-matrix-span">Matrix Span</a>
+- <a href="hedtsk_memory_span.html#variation-supra-span-lists">Supra-Span Lists</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a> (base: one)
+- <a href="hedtsk_memory_span.html#variation-corsi-board">Corsi Board</a>
+- <a href="hedtsk_memory_span.html#variation-computerized-ecorsi">Computerized (eCorsi)</a>
+- <a href="hedtsk_memory_span.html#variation-supra-span-corsi">Supra-Span Corsi</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a> (base: one)
+- <a href="hedtsk_memory_span.html#variation-walking-corsi-large-scale">Walking Corsi (large-scale)</a>
+- <a href="hedtsk_memory_span.html#variation-sequential-vs-simultaneous-presentation">Sequential vs. Simultaneous Presentation</a>
 
 ### [Mnemonic Similarity](hedtsk_mnemonic_similarity.md)
 

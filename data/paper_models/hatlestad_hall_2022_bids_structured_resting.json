@@ -112,7 +112,7 @@
         {
           "what": "WAIS-IV Digit Span, forward, backward and sequencing (scores in participants.tsv)",
           "task_label": "",
-          "catalog_task": "hedtsk_digit_span",
+          "catalog_task": "hedtsk_memory_span",
           "note": "First timepoint; when relative to the EEG is not stated."
         },
         {

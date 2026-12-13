@@ -11,13 +11,11 @@ hedtsk_cambridge_face_memory	Cambridge Face Memory Task	exact	tsk_4a57abb949912	
 hedtsk_causal_learning	Causal Learning Task	none						No causal or contingency learning entry
 hedtsk_change_detection	Change Detection Task	exact	trm_5154906cbead5	Change Detection Task	460	4	2	
 hedtsk_contextual_cueing	Contextual Cueing Task	exact	trm_4f24492504ca0	contextual cueing task	287	2	1	
-hedtsk_continuous_performance	Continuous Performance Task	exact	trm_57c0c34e61fdf	Continuous Performance Task	4		3	Name-exact but a stub: 4-char definition, zero concepts; Penn CPT trm_4b4a537644d76 is better annotated
 hedtsk_ax_continuous_performance	AX Continuous Performance Task	exact	trm_4c40d2a93ea15	AX-CPT task	558	4	3	Two more AX entries: Continuous Performance Test - AX version (exact) and AX-DPX (close)
-hedtsk_corsi_block_tapping	Corsi Block-Tapping Task	exact	trm_4da881dace79c	Corsi Blocks	1093		3	Eponymous entry; block tapping test tsk_4a57abb9498df is the same paradigm
 hedtsk_delay_discounting	Delay Discounting Task	exact	tsk_4a57abb949e98	temporal discounting task	123	6	4	Atlas name is temporal discounting task, alias delay discounting
 hedtsk_delayed_match_to_sample	Delayed Match-to-Sample Task	exact	tsk_4a57abb9499e3	delayed match to sample task	226	7	3	
 hedtsk_dictator_game	Dictator Game Task	none						Atlas has ultimatum, trust and prisoner's dilemma but no dictator game
-hedtsk_digit_span	Digit Span Task	exact	tsk_4a57abb949a0d	digit span task	218	4	6	Forward and backward variants exist as separate Atlas entries
+hedtsk_memory_span	Memory Span Task	close	tsk_4a57abb949a0d	digit span task	218	4	9	Atlas digit span task and Corsi Blocks are variations of this task; spatial span test matches its Corsi forms
 hedtsk_digit_symbol_substitution	Digit Symbol Substitution Task	exact	tsk_4a57abb949e44	symbol-digit substitution	491		2	Atlas name is symbol-digit substitution
 hedtsk_directed_forgetting	Directed Forgetting Task	exact	trm_4da87f383435b	directed forgetting task	275	4	2	
 hedtsk_dot_probe	Dot-Probe Task	close	trm_50df0d8dc717b	attention bias	217		1	Atlas names the construct (attention bias) with dot-probe as an alias
@@ -53,7 +51,7 @@ hedtsk_multi_armed_bandit	Multi-Armed Bandit Task	close	trm_5696b180169bd	Volati
 hedtsk_multiple_object_tracking	Multiple Object Tracking Task	none						No MOT entry; visual pursuit/tracking is smooth pursuit, a different paradigm
 hedtsk_n_back	N-Back Task	exact	tsk_4a57abb949bcd	n-back task	190	8	6	Eight n-back variants exist as separate Atlas entries
 hedtsk_navon	Navon Task	exact	trm_4f241d7adf14e	global-local task	173	4	1	Atlas name is global-local task, alias Navon
-hedtsk_oddball	Oddball Task	exact	tsk_4a57abb949bf6	oddball task	290	6	3	
+hedtsk_oddball	Oddball Task	exact	tsk_4a57abb949bf6	oddball task	290	6	6	
 hedtsk_old_new_recognition_memory	Old/New Recognition Memory Task	exact	tsk_4a57abb949d40	recognition memory test	2015	2	3	
 hedtsk_operation_span	Operation Span Task	exact	trm_4c40d10cd776e	operation span task	273	2	3	
 hedtsk_paired_associates_learning	Paired Associates Learning Task	exact	trm_4da88a2a63d97	paired associate learning	306	1	3	

@@ -45,7 +45,7 @@ After an exclamation mark with the spoken word 'begin' and the instruction to me
 
 ### Relation to the catalog
 
-**Base form of [Digit Span Task](../tasks/hedtsk_digit_span.md).** Spoken digits recalled aloud in order, as in the forward Digit Span; but the list lengths are fixed at 5, 9 and 13 and mixed at random rather than increased until recall fails, most lists are longer than span, the trial is run by a computer with a fixed recall window, and the memory trials are paired with passive-listening trials of the same digits.
+**Base form of [Memory Span Task](../tasks/hedtsk_memory_span.md).** Spoken digits recalled aloud in order, as in the forward Digit Span; but the list lengths are fixed at 5, 9 and 13 and mixed at random rather than increased until recall fails, most lists are longer than span, the trial is run by a computer with a fixed recall window, and the memory trials are paired with passive-listening trials of the same digits.
 
 The model differs from the base form on 4 answers; they are marked in the table below.
 
@@ -151,7 +151,7 @@ After an exclamation mark with the spoken word 'begin' and the instruction to ju
 
 ### Relation to the catalog
 
-**New task.** No catalog task is listening to digit lists without a test. It is the control condition of the Digit Span task (hedtsk_digit_span) here, with the same material and timing, but with no study instruction and no recall it is a different game.
+**New task.** No catalog task is listening to digit lists without a test. It is the control condition of the Digit Span task (hedtsk_memory_span) here, with the same material and timing, but with no study instruction and no recall it is a different game.
 
 ### Game model
 
@@ -300,7 +300,7 @@ Not stated in the paper: whether anything was on the screen during the rest, whe
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Digit span task, memory condition: 3 answers are still `assumed`
-- Digit span task, memory condition: 4 differences from the base form of hedtsk_digit_span
+- Digit span task, memory condition: 4 differences from the base form of hedtsk_memory_span
 - Digit span task, memory condition:   facet stimulus_modality: ['auditory', 'visual'], catalog ['auditory']
 - Digit span task, memory condition:   facet stimulus_type: ['numbers', 'words'], catalog ['numbers']
 - Digit span task, memory condition:   facet task_io_device: ['computer_screen', 'loudspeaker', 'microphone'], catalog ['examiner']

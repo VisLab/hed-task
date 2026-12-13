@@ -50,7 +50,7 @@ trm_51d6fe3f3942f	autism spectrum quotient	1433	5	paradigm	none						Experimenta
 trm_4f244d2a54e27	autobiographical memory task	256	2	paradigm	exact	task	hedtsk_autobiographical_memory	Autobiographical Memory Task			Primary match from hed_task_to_atlas.tsv
 trm_4c40d2a93ea15	AX-CPT task	558	4	paradigm	exact	task	hedtsk_ax_continuous_performance	AX Continuous Performance Task			
 trm_515495b718cd6	AX-DPX	352	2	paradigm	close	task	hedtsk_ax_continuous_performance	AX Continuous Performance Task			AX-DPX is a CPT variant, not a dot-probe task
-tsk_4a57abb94989b	backward digit span task	228	4	paradigm	close	task	hedtsk_digit_span	Digit Span Task			Atlas entry names Backward Digit Span, recorded here as a manipulation of this task.
+tsk_4a57abb94989b	backward digit span task	228	4	paradigm	close	task	hedtsk_memory_span	Memory Span Task			Atlas entry names Backward Digit Span, recorded here as a manipulation of this task.
 trm_4a3fd79d09b6d	backward masking	226	3	paradigm	exact	task	hedtsk_sensory_masking	Sensory Masking Task			Primary match from hed_task_to_atlas.tsv
 trm_4d559bcd67c18	balloon analogue risk task	400	12	paradigm	exact	task	hedtsk_balloon_analog_risk	Balloon Analog Risk Task			Primary match from hed_task_to_atlas.tsv
 trm_55a6a8e81b7f4	Barratt Impulsiveness Scale	406	3	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
@@ -72,7 +72,7 @@ tsk_4a57abb9498ce	Birmingham object recognition battery	555	4	battery	none						
 trm_5519c4bb1d1ee	Bistability	139	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_553fce5d21da7	Bistable percept paradigm	285		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4b7497a289534	block design test	209	1	paradigm	none						Block design is a WAIS subtest, not a face localizer
-tsk_4a57abb9498df	block tapping test	267	1	paradigm	close	task	hedtsk_corsi_block_tapping	Corsi Block-Tapping Task			Same paradigm under a different name
+tsk_4a57abb9498df	block tapping test	267	1	paradigm	close	variant	hedtsk_memory_span	Memory Span Task	hedvar_memory_span__corsi_board	Corsi Board	Same paradigm as Corsi Blocks: the Corsi Board variation of the Memory Span Task
 trm_551f0757982bc	Blocked channel-selection task	4	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_5879199fde201	body image self-reflection task	454		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_4a57abb9498ef	boston naming test	214	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -144,7 +144,7 @@ tsk_LURJ93Bk1echa	Consideration of Future Consequences Scale	241	1	questionnaire
 tsk_3ICXMd8R3ekcb	contextual bandit	622		paradigm	exact	variant	hedtsk_multi_armed_bandit	Multi-Armed Bandit Task	hedvar_multi_armed_bandit__contextual_bandit	Contextual Bandit	
 trm_4f24492504ca0	contextual cueing task	287	2	paradigm	exact	task	hedtsk_contextual_cueing	Contextual Cueing Task			Primary match from hed_task_to_atlas.tsv
 trm_553e73e29cf7d	contextual semantic priming task	1040	1	paradigm	close	task	hedtsk_priming	Priming Task			Primary match from hed_task_to_atlas.tsv
-trm_57c0c34e61fdf	Continuous Performance Task	4		paradigm	exact	task	hedtsk_continuous_performance	Continuous Performance Task			Primary match from hed_task_to_atlas.tsv
+trm_57c0c34e61fdf	Continuous Performance Task	4		paradigm	close	task	hedtsk_oddball	Oddball Task			The Catalog's continuous performance tests are variations of the Oddball Task
 trm_551f0c294ce23	Continuous Performance Test - AX version	558	1	paradigm	exact	task	hedtsk_ax_continuous_performance	AX Continuous Performance Task			
 tsk_4a57abb9499c7	continuous recognition paradigm	525	3	paradigm	exact	variant	hedtsk_old_new_recognition_memory	Old/New Recognition Memory Task	hedvar_old_new_recognition_memory__continuous_recognition	Continuous Recognition	
 tsk_zaClbCwuCeWt2	Continuous Tapping Task	228		paradigm	close	task	hedtsk_finger_tapping	Finger Tapping Task			Continuous tapping
@@ -156,7 +156,7 @@ tsk_mUMzkG2xVn82g	Convex Time Budgets	505	2	paradigm	none						Experimental para
 trm_4fbd2ac1cd035	copying task	56		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_5521752956bb2	Corpus analysis	51	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_r8koF3we48jcA	correlated bandits	502		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4da881dace79c	Corsi Blocks	1093		paradigm	exact	task	hedtsk_corsi_block_tapping	Corsi Block-Tapping Task			Primary match from hed_task_to_atlas.tsv
+trm_4da881dace79c	Corsi Blocks	1093		paradigm	exact	variant	hedtsk_memory_span	Memory Span Task	hedvar_memory_span__corsi_board	Corsi Board	The Corsi Board variation of the Memory Span Task
 trm_50240427b4c1b	counterconditioning	116	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da631be60291	counting Stroop task	102		paradigm	exact	variant	hedtsk_stroop	Stroop Task	hedvar_stroop__counting_stroop	Counting Stroop	
 trm_4c898b02722d2	Counting/Calculation	94		paradigm	close	task	hedtsk_mental_arithmetic	Mental Arithmetic Task			The Atlas entry also covers counting, which this task does not.
@@ -191,7 +191,7 @@ trm_55a6a95f66508	Dickman Impulsivity Inventory	571	1	questionnaire	close	task	h
 trm_56674d6aa9faf	Dietary Decisions Task	497	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_5272806688e63	Differential Ability Scales	385	9	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da89077f19ae	digit cancellation task	190	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-tsk_4a57abb949a0d	digit span task	218	4	paradigm	exact	task	hedtsk_digit_span	Digit Span Task			Primary match from hed_task_to_atlas.tsv
+tsk_4a57abb949a0d	digit span task	218	4	paradigm	exact	variant	hedtsk_memory_span	Memory Span Task	hedvar_memory_span__original_form	Spoken Digit Span	The Spoken Digit Span variation of the Memory Span Task
 tsk_4a57abb949a25	digit/symbol coding test	370	4	paradigm	close	task	hedtsk_digit_symbol_substitution	Digit Symbol Substitution Task			Digit/symbol coding
 trm_566747c3d757f	Dimensions task	614		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da87f383435b	directed forgetting task	275	4	paradigm	exact	task	hedtsk_directed_forgetting	Directed Forgetting Task			Primary match from hed_task_to_atlas.tsv
@@ -269,7 +269,7 @@ tsk_ORAzdOO86kNfM	fMRI localizer for the frontotemporal language system	521	1	im
 trm_5798cb6027f28	following commands	231	3	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_rjSJbUa5Jk2Mb	Food viewing (passive)	129	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4fbd2dc0273d9	foreshortened view task	137		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-tsk_4a57abb949a85	forward digit span task	176	2	paradigm	exact	task	hedtsk_digit_span	Digit Span Task			Atlas entry names Forward Digit Span, recorded here as the standard form.
+tsk_4a57abb949a85	forward digit span task	176	2	paradigm	exact	variant	hedtsk_memory_span	Memory Span Task	hedvar_memory_span__original_form	Spoken Digit Span	The Spoken Digit Span variation of the Memory Span Task
 trm_4c898fc6722f4	free word list recall	99	3	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_m9ZOG13yjvsPV	Frustration in Timed Backwards Math	497	6	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_553e85265f51e	functional localizer fMRI tasks	536	9	imaging_protocol	none						Imaging protocol label, not an experimental paradigm
@@ -363,7 +363,7 @@ tsk_PNUOMlNOAajsT	letter matching task	300		paradigm	none						Experimental para
 trm_5696a9cfe45b1	letter memory	248		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_4a57abb949b1c	letter n-back task	184	1	paradigm	close	task	hedtsk_n_back	N-Back Task			Letter n-back is the verbal form. Atlas entry names Verbal N-Back, recorded here as the standard form.
 tsk_4a57abb949b2b	letter naming task	131	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4c3e0a9576c3b	letter number sequencing	88	5	paradigm	exact	variant	hedtsk_digit_span	Digit Span Task	hedvar_digit_span__letter_number_sequencing	Letter-Number Sequencing	
+trm_4c3e0a9576c3b	letter number sequencing	88	5	paradigm	exact	variant	hedtsk_memory_span	Memory Span Task	hedvar_memory_span__letter_number_sequencing	Letter-Number Sequencing	
 tsk_4a57abb949b38	lexical decision task	459	2	paradigm	exact	task	hedtsk_lexical_decision	Lexical Decision Task			Primary match from hed_task_to_atlas.tsv
 trm_55217a9f473f0	Listening and reading task	77	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4c40d1d16071e	listening span task	177	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -537,7 +537,7 @@ trm_5266bebe14d2e	Peabody Picture Vocabulary Test	128	1	paradigm	none						Exper
 tsk_osfnJ7DNe8DB0	Pearlin Mastery Scale	402	2	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_50b55d8a6da00	PEBL Perceptual Vigilance Task	340	1	paradigm	close	task	hedtsk_psychomotor_vigilance	Psychomotor Vigilance Task			Primary match from hed_task_to_atlas.tsv
 trm_50f9952c2311a	Penn Conditional Exclusion Test	606	1	battery	none						Standardized test battery, outside the catalog's scope
-trm_4b4a537644d76	Penn continuous performance task	550	3	battery	close	task	hedtsk_continuous_performance	Continuous Performance Task			Penn implementation
+trm_4b4a537644d76	Penn continuous performance task	550	3	battery	close	task	hedtsk_oddball	Oddball Task			Penn implementation of a continuous performance test, a variation of the Oddball Task
 trm_56a2a6ce24586	Penn Emotion Recognition Task	709	1	battery	close	task	hedtsk_facial_emotion_recognition	Facial Emotion Recognition Task			Penn implementation
 trm_50f99e56117fe	Penn Face Memory Test	335	1	battery	close	task	hedtsk_cambridge_face_memory	Cambridge Face Memory Task			Penn face memory instrument
 trm_56a2a622cdfbd	Penn Facial Memory Test Delayed Memory	703		battery	none						Standardized test battery, outside the catalog's scope
@@ -696,14 +696,14 @@ tsk_ASxfTzukfK3Te	social vs physical perception task	492		paradigm	none						Exp
 tsk_4a57abb949dd6	source memory test	386	4	paradigm	exact	task	hedtsk_source_memory	Source Memory Task			Primary match from hed_task_to_atlas.tsv
 trm_50df1c0d946b8	Space Fortress	1068		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_50df1dd534ff2	Space Fortress with Oddball	71		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-tsk_4a57abb949de3	span/supra-span test	200	4	paradigm	close	variant	hedtsk_digit_span	Digit Span Task	hedvar_digit_span__supra_span_lists	Supra-Span Lists	
+tsk_4a57abb949de3	span/supra-span test	200	4	paradigm	close	variant	hedtsk_memory_span	Memory Span Task	hedvar_memory_span__supra_span_lists	Supra-Span Lists	
 trm_551f0634b2607	Spatial cuing paradigm	211	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4dadbe225bdf1	spatial delayed response task	307	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_5873ce8e77d1d	spatial localizer fMRI task paradigm	1259		imaging_protocol	none						Imaging protocol label, not an experimental paradigm
 trm_4c8a83f27ac55	spatial location/discrimination	145	1	paradigm	none						Spatial localization, no HED counterpart
 tsk_4a57abb949df1	spatial n-back task	309	2	paradigm	exact	variant	hedtsk_n_back	N-Back Task	hedvar_n_back__spatial_n_back	Spatial N-Back	
 trm_50f733d7305a1	Spatial Recognition Memory	950	1	paradigm	close	task	hedtsk_old_new_recognition_memory	Old/New Recognition Memory Task			Spatial recognition memory
-trm_4da86b539924c	spatial span test	547	1	paradigm	close	task	hedtsk_corsi_block_tapping	Corsi Block-Tapping Task			Atlas spatial span test
+trm_4da86b539924c	spatial span test	547	1	paradigm	close	task	hedtsk_memory_span	Memory Span Task			Atlas spatial span test
 trm_558c36935a0e9	spatial working memory localizer task	204		imaging_protocol	none						Imaging protocol label, not an experimental paradigm
 trm_4f2453b806fe1	spatial working memory task	1159	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_5519c3eaa3fb7	Speech Detection	4		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -752,7 +752,7 @@ trm_56a919a478935	ten item personality questionnaire	408		questionnaire	close	ta
 trm_52713c85c0bd2	Test of Adolescent and Adult Language	425	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_527138126fb20	Test of Early Language Development	235	3	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_527143a263937	Test of Language Development	263	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4da86cdbd9eeb	test of variables of attention	105	2	paradigm	exact	variant	hedtsk_continuous_performance	Continuous Performance Task	hedvar_continuous_performance__tova_test_of_variables_of_attention	TOVA (Test of Variables of Attention)	
+trm_4da86cdbd9eeb	test of variables of attention	105	2	paradigm	exact	variant	hedtsk_oddball	Oddball Task	hedvar_oddball__tova_test_of_variables_of_attention	TOVA (Test of Variables of Attention)	
 tsk_4a57abb949ea5	Test of Word Reading Efficiency	360	2	paradigm	none						TOWRE is a standardized reading-fluency test
 trm_56a91a3082c31	theories of willpower scale	338		questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_4c8a8467304e2	theory of mind task	172	3	paradigm	close	task	hedtsk_false_belief	False Belief Task			Generic theory-of-mind entry
@@ -817,7 +817,7 @@ tsk_4a57abb949ee9	visuospatial cueing task	182	2	paradigm	none						Experimental
 trm_5696b180169bd	Volatile Bandit	179		paradigm	close	task	hedtsk_multi_armed_bandit	Multi-Armed Bandit Task			Primary match from hed_task_to_atlas.tsv
 trm_5106f4dfe08b1	WAIS Arithmetic	318	1	battery	none						Standardized test battery, outside the catalog's scope
 trm_5106f82530aff	WAIS Comprehension	322		battery	none						Standardized test battery, outside the catalog's scope
-trm_5106eee90937a	WAIS Digit Span	466	4	battery	close	task	hedtsk_digit_span	Digit Span Task			WAIS subtest form
+trm_5106eee90937a	WAIS Digit Span	466	4	battery	close	task	hedtsk_memory_span	Memory Span Task			WAIS subtest form
 trm_51071fc87a61f	WAIS Object Assembly	113		battery	none						Standardized test battery, outside the catalog's scope
 trm_51070ae889d95	WAIS Picture Arrangement	87	1	battery	none						Standardized test battery, outside the catalog's scope
 trm_5107067241007	WAIS Picture Completion	260	1	battery	none						Standardized test battery, outside the catalog's scope

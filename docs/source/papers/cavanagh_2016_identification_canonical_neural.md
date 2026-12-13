@@ -237,7 +237,7 @@ The participant flies a spaceship through a continuous 8-bit style space environ
 
 ### Relation to the catalog
 
-**New task.** The catalog has no video game or continuous goal-directed play task. hedtsk_virtual_morris_water_maze and hedtsk_virtual_radial_arm_maze are navigate tasks with a goal location; hedtsk_multiple_object_tracking tracks moving objects but is a memory test; hedtsk_continuous_performance and hedtsk_psychomotor_vigilance have discrete stimuli. The paper names the Space Fortress game as a predecessor; it is not in the catalog.
+**New task.** The catalog has no video game or continuous goal-directed play task. hedtsk_virtual_morris_water_maze and hedtsk_virtual_radial_arm_maze are navigate tasks with a goal location; hedtsk_multiple_object_tracking tracks moving objects but is a memory test; hedtsk_oddball and hedtsk_psychomotor_vigilance have discrete stimuli. The paper names the Space Fortress game as a predecessor; it is not in the catalog.
 
 ### Game model
 

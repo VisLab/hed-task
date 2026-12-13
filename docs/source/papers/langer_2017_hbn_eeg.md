@@ -48,7 +48,7 @@ Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S.,
 | Step | Part | Model | Note |
 |---|---|---|---|
 | 1 | Implicit Association Test (self-worth), 5 blocks in fixed order | not modeled here; catalog task [Implicit Association Task](../tasks/hedtsk_implicit_association.md) | Table 3: computerized 'categorization game', E or I keys; 'The five blocks were presented in the same order for all participants.' About 5 min; all participants. |
-| 2 | Digit Span forward and backward (WISC-R) | not modeled here; catalog task [Digit Span Task](../tasks/hedtsk_digit_span.md) | Table 3: the examiner reads the sequences aloud; 'All participants completed this measure, regardless of age.' |
+| 2 | Digit Span forward and backward (WISC-R) | not modeled here; catalog task [Memory Span Task](../tasks/hedtsk_memory_span.md) | Table 3: the examiner reads the sequences aloud; 'All participants completed this measure, regardless of age.' |
 | 3 | WASI-II (Vocabulary, Similarities, Block Design, Matrix Reasoning) and WIAT-IIA (reading, math calculation, spelling) | not modeled here | Table 3: only participants not recently assessed at the Child Mind Medical Practice; about 30 and 45 min. |
 | 4 | questionnaires | not modeled here; catalog task [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | Self- and parent-report questionnaires of Table 3. Methods: 'Behavioral self-report measures were acquired via the online Self-Assessment Portal of the Collaborative Informatics and Neuroimaging Suite (COINS)', so they may not belong to the in-lab session at all. |
 
@@ -409,9 +409,9 @@ Circles at eight places around a central dot (six places for children aged 8 or 
 
 ### Relation to the catalog
 
-**New variant of [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md).** A computerized Corsi-like spatial sequence, but one supra-span sequence is shown a fixed five times with recall after each, and the learning across repetitions is the measure. Close to hedvar_corsi_block_tapping__supra_span_corsi, which repeats to criterion and scores attempts; here the number of repetitions is fixed and there is no feedback. Length does not grow until failure as in the base form.
+**New variant of [Memory Span Task](../tasks/hedtsk_memory_span.md).** A computerized Corsi-like spatial sequence, but one supra-span sequence is shown a fixed five times with recall after each, and the learning across repetitions is the measure. Close to hedvar_memory_span__supra_span_corsi, which repeats to criterion and scores attempts; here the number of repetitions is fixed and there is no feedback. Length does not grow until failure as in the base form.
 
-The model differs from the base form on 4 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -434,8 +434,8 @@ and *no value fits* means the answer was left empty.
 | Rule: *What form does the test take?* | <a href="../tasks/vocabulary.html#rule-study-then-test-test-form-serial-recall">serial recall</a> | serial recall | stated | Paradigm #5, Stimuli &amp; Experimental Design: "the participant attempted to reproduce the sequence to the best of their ability by sequentially clicking the different locations using a computer mouse." |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Methods, Data acquisition overview: "Participants were also offered snacks and juice during the breaks"<br>The paper is silent on reward for performance. It mentions only refreshments during the breaks, which are not tied to performance. |
 | Phases | none | none | inferred | One kind of block throughout; no learning, extinction or transfer phase. |
-| Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Paradigm #5, Stimuli &amp; Experimental Design: "view a sequence of 10 flashed-circle stimuli" |
-| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-shapes">shapes</a>** | game objects (differs) | stated | Paradigm #5, Stimuli &amp; Experimental Design: "Visual stimuli consisted of filled white circles with a diameter of 1 cm" |
+| Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>** | auditory (differs) | stated | Paradigm #5, Stimuli &amp; Experimental Design: "view a sequence of 10 flashed-circle stimuli" |
+| Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-shapes">shapes</a>** | numbers (differs) | stated | Paradigm #5, Stimuli &amp; Experimental Design: "Visual stimuli consisted of filled white circles with a diameter of 1 cm" |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>** | examiner (differs) | stated | Paradigm #5, Stimuli &amp; Experimental Design: "by sequentially clicking the different locations using a computer mouse."<br>Methods, Eye tracking acquisition: "During all of the EEG paradigms, eye position and pupil dilation were recorded with an infrared video-based eye tracker"<br>The screen is the one of the EEG session. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>** | self paced trials (differs) | stated | Paradigm #5, Stimuli &amp; Experimental Design: "Stimuli were presented (and gradually faded out) for 200 ms, with an inter-stimulus interval of 1,300 ms."<br>Paradigm #5, Stimuli &amp; Experimental Design: "There was no restriction on the time provided to report the recalled sequence, and no feedback was provided throughout the task."<br>Paradigm #5, Stimuli &amp; Experimental Design: "with an inter-stimulus interval of 1,300 ms."<br>Presentation is timed; reproduction is at the participant's pace. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-children">children</a>, <a href="../tasks/vocabulary.html#facet-population-adolescents">adolescents</a>, <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Participants and experiment overview: "126 individuals between the ages of 6 and 44 were invited to participate"<br>Paradigm #5, Stimuli &amp; Experimental Design: "participants 8 years and below were shown a shorter sequence of 8 items displayed among 6 possible locations."<br>The paper's sample, with a shorter version for the youngest children. |
@@ -598,9 +598,10 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Contrast change detection (dataset label contrastChangeDetection): 1 answers are still `assumed`
 - Contrast change detection (dataset label contrastChangeDetection): 2 answers use the nearest value
 - Sequence learning (dataset labels seqLearning6target, seqLearning8target): 2 answers are still `assumed`
-- Sequence learning (dataset labels seqLearning6target, seqLearning8target): 4 differences from the base form of hedtsk_corsi_block_tapping
+- Sequence learning (dataset labels seqLearning6target, seqLearning8target): 5 differences from the base form of hedtsk_memory_span
 - Sequence learning (dataset labels seqLearning6target, seqLearning8target):   rule cycles: 'repeated_lists', catalog 'one'
-- Sequence learning (dataset labels seqLearning6target, seqLearning8target):   facet stimulus_type: ['shapes'], catalog ['game_objects']
+- Sequence learning (dataset labels seqLearning6target, seqLearning8target):   facet stimulus_modality: ['visual'], catalog ['auditory']
+- Sequence learning (dataset labels seqLearning6target, seqLearning8target):   facet stimulus_type: ['shapes'], catalog ['numbers']
 - Sequence learning (dataset labels seqLearning6target, seqLearning8target):   facet task_io_device: ['computer_screen', 'eye_tracker', 'mouse'], catalog ['examiner']
 - Sequence learning (dataset labels seqLearning6target, seqLearning8target):   facet trial_structure: ['fixed_time_trials', 'self_paced_trials'], catalog ['self_paced_trials']
 - Symbol search (dataset label symbolSearch): 5 differences from the base form of hedtsk_visual_search
