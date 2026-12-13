@@ -5,14 +5,15 @@
 
 **Also known as:** Dual N-Back
 
-Two streams run at once: a square moving among grid positions and a spoken letter on each trial. The participant responds separately when the position matches n back and when the letter matches n back. It is used mainly in working memory training studies.
+Two streams of items run at the same time, for example a square moving among places on a grid and a spoken letter on each trial. For each stream, the participant responds when the current item is the same as the item n trials back. Raising n raises the memory load.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: On each trial a square appears at one of several grid positions and a letter is spoken. Participants respond separately when the position matches the one N trials back and when the letter matches the one N trials back.
+- Does: On each trial an item appears in each of two streams, for example a square at a grid position and a spoken letter. The participant responds separately for each stream when its current item matches the item n trials back.
+- Compares: Items that match the item n back in either stream against items that do not, at different levels of n.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
@@ -22,12 +23,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: A square at one of several grid positions and a spoken letter on each trial.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -53,14 +48,23 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+The variation also has, beyond the base form:
+
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 25 75
 :header-rows: 1
 
 * - Variation
   - Description
-* - <span id="variation-dual-n-back-task-original-form"></span>Dual N-Back Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+* - <span id="variation-position-letter-dual-n-back"></span>Position-Letter Dual N-Back
+  - On every trial a square appears at one of several places on a grid and a letter is spoken. The participant responds separately when the position is the one shown n trials back and when the letter is the one spoken n trials back.
 ```
 
 ## Key references

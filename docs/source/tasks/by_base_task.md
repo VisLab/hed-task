@@ -52,7 +52,7 @@ Base game `respond_to_rule[competitor=neighbouring_items,cue=location_cue] + hed
 
 Base game `respond_to_rule[competitor=noise_or_mask,rule_asks=detect]`. Same base game as [Visual Masking Task](hedtsk_visual_masking.md). *What competes with the correct response?* Noise or a mask degrades the target. *What does the rule ask about each stimulus?* Say whether a target is there.
 
-- <a href="hedtsk_auditory_masking.html#variation-auditory-masking-task-original-form">Auditory Masking Task, original form</a>
+- <a href="hedtsk_auditory_masking.html#variation-masked-tone-detection">Masked Tone Detection</a>
 - <a href="hedtsk_auditory_masking.html#variation-speech-in-noise">Speech-in-noise</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> (base: detect)
 - <a href="hedtsk_auditory_masking.html#variation-spatial-release-from-masking">Spatial release from masking</a>
 
@@ -60,7 +60,7 @@ Base game `respond_to_rule[competitor=noise_or_mask,rule_asks=detect]`. Same bas
 
 Base game `respond_to_rule`. Same base game as [Facial Emotion Recognition Task](hedtsk_facial_emotion_recognition.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md), [Reading the Mind in the Eyes Task](hedtsk_reading_the_mind_in_the_eyes.md). Every rule takes the default of the game type.
 
-- <a href="hedtsk_biological_motion_perception.html#variation-biological-motion-perception-task-original-form">Biological Motion Perception Task, original form</a>
+- <a href="hedtsk_biological_motion_perception.html#variation-point-light-walker">Point-Light Walker</a>
 - <a href="hedtsk_biological_motion_perception.html#variation-action-recognition">Action Recognition</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> (base: classify)
 - <a href="hedtsk_biological_motion_perception.html#variation-detection-in-noise">Detection in Noise</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a> (base: none); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a> (base: classify)
 - <a href="hedtsk_biological_motion_perception.html#variation-gender-identity-discrimination">Gender/Identity Discrimination</a>
@@ -112,7 +112,7 @@ Base game `respond_to_rule[cue=location_cue,rule_asks=localize] + hedtsk_fixate(
 
 Base game `respond_to_rule[reference=held_in_mind,response_demand=withhold_on_some,rule_asks=compare,target_stimulus_rate=rare]`. Same base game as [N-Back Task](hedtsk_n_back.md). *Is something held in mind to compare against?* The stimulus is compared with something the player keeps in memory, such as the item n steps back. *Must the player ever hold back?* The player makes no response on some trials (no-go trials). *What does the rule ask about each stimulus?* Say whether the stimulus matches a reference or an earlier item. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
 
-- <a href="hedtsk_dual_n_back.html#variation-dual-n-back-task-original-form">Dual N-Back Task, original form</a>
+- <a href="hedtsk_dual_n_back.html#variation-position-letter-dual-n-back">Position-Letter Dual N-Back</a>
 
 ### [Eriksen Flanker](hedtsk_eriksen_flanker.md)
 
@@ -206,7 +206,7 @@ Base game `respond_to_rule[cue=incentive_cue,rule_asks=detect]`. Same base game 
 
 Base game `respond_to_rule[reference=held_in_mind,response_demand=withhold_on_some,rule_asks=compare,target_stimulus_rate=rare]`. Same base game as [Dual N-Back Task](hedtsk_dual_n_back.md). *Is something held in mind to compare against?* The stimulus is compared with something the player keeps in memory, such as the item n steps back. *Must the player ever hold back?* The player makes no response on some trials (no-go trials). *What does the rule ask about each stimulus?* Say whether the stimulus matches a reference or an earlier item. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
 
-- <a href="hedtsk_n_back.html#variation-n-back-task-original-form">N-Back Task, original form</a>
+- <a href="hedtsk_n_back.html#variation-letter-n-back">Letter N-Back</a>
 - <a href="hedtsk_n_back.html#variation-spatial-n-back">Spatial N-Back</a>
 - <a href="hedtsk_n_back.html#variation-emotional-n-back">Emotional N-Back</a>
 - <a href="hedtsk_n_back.html#variation-fractal-object-n-back">Fractal/Object N-Back</a>
@@ -310,9 +310,9 @@ Base game `respond_to_rule[rule_asks=detect]`. *What does the rule ask about eac
 
 ### [Random Dot Kinematogram](hedtsk_random_dot_kinematogram.md)
 
-Base game `respond_to_rule[competitor=noise_or_mask] + hedtsk_fixate(throughout)`. Same base game as [Useful Field of View Task](hedtsk_useful_field_of_view.md). *What competes with the correct response?* Noise or a mask degrades the target. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played).
+Base game `respond_to_rule[competitor=noise_or_mask] + hedtsk_fixate(throughout)`. Same base game as [Useful Field of View Task](hedtsk_useful_field_of_view.md). *What competes with the correct response?* Noise or a mask degrades the target.
 
-- <a href="hedtsk_random_dot_kinematogram.html#variation-random-dot-kinematogram-task-original-form">Random Dot Kinematogram Task, original form</a>
+- <a href="hedtsk_random_dot_kinematogram.html#variation-two-direction-dot-motion">Two-Direction Dot Motion</a>
 - <a href="hedtsk_random_dot_kinematogram.html#variation-pulse-paradigm">Pulse Paradigm</a>
 - <a href="hedtsk_random_dot_kinematogram.html#variation-multi-alternative-motion-discrimination">Multi-Alternative Motion Discrimination</a>
 
@@ -457,7 +457,7 @@ Base game `respond_to_rule[rule_asks=generate]`. *What does the rule ask about e
 
 Base game `respond_to_rule[competitor=noise_or_mask,rule_asks=detect]`. Same base game as [Auditory Masking Task](hedtsk_auditory_masking.md). *What competes with the correct response?* Noise or a mask degrades the target. *What does the rule ask about each stimulus?* Say whether a target is there.
 
-- <a href="hedtsk_visual_masking.html#variation-visual-masking-task-original-form">Visual Masking Task, original form</a>
+- <a href="hedtsk_visual_masking.html#variation-metacontrast-masking">Metacontrast Masking</a>
 - <a href="hedtsk_visual_masking.html#variation-phosphene-detection-at-threshold">Phosphene Detection at Threshold</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (base: noise or mask)
 - <a href="hedtsk_visual_masking.html#variation-tms-evoked-phosphene-detection">TMS-Evoked Phosphene Detection</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (base: noise or mask)
 - <a href="hedtsk_visual_masking.html#variation-pattern-masking-at-threshold">Pattern Masking at Threshold</a>
@@ -532,16 +532,16 @@ Base game `study_then_test[retention_interval=seconds,studied_material=pairs]`. 
 
 Base game `study_then_test[retention_interval=seconds,test_form=same_changed]`. *How long is it held?* The material is held for seconds. *What form does the test take?* Say whether a display is the same as the one studied or has changed.
 
-- <a href="hedtsk_change_detection.html#variation-change-detection-task-original-form">Change Detection Task, original form</a>
+- <a href="hedtsk_change_detection.html#variation-color-square-change-detection">Color Square Change Detection</a>
 - <a href="hedtsk_change_detection.html#variation-single-probe-change-detection">Single-Probe Change Detection</a>
 - <a href="hedtsk_change_detection.html#variation-change-detection-with-filtering">Change Detection with Filtering</a> - another game: study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a> (base: remember all)
-- <a href="hedtsk_change_detection.html#variation-continuous-report-precision">Continuous Report / Precision</a>
+- <a href="hedtsk_change_detection.html#variation-continuous-report-precision">Continuous Report / Precision</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a> (base: same changed)
 
 ### [Corsi Block-Tapping](hedtsk_corsi_block_tapping.md)
 
 Base game `study_then_test[retention_interval=seconds,studied_material=sequence_order,test_form=serial_recall]`. Same base game as [Digit Span Task](hedtsk_digit_span.md). *How long is it held?* The material is held for seconds. *What is studied?* A sequence whose order must be kept. *What form does the test take?* Recall in the order of presentation.
 
-- <a href="hedtsk_corsi_block_tapping.html#variation-corsi-block-tapping-task-original-form">Corsi Block-Tapping Task, original form</a>
+- <a href="hedtsk_corsi_block_tapping.html#variation-corsi-board">Corsi Board</a>
 - <a href="hedtsk_corsi_block_tapping.html#variation-computerized-ecorsi">Computerized (eCorsi)</a>
 - <a href="hedtsk_corsi_block_tapping.html#variation-supra-span-corsi">Supra-Span Corsi</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a> (base: one)
 - <a href="hedtsk_corsi_block_tapping.html#variation-walking-corsi-large-scale">Walking Corsi (large-scale)</a>
@@ -551,7 +551,7 @@ Base game `study_then_test[retention_interval=seconds,studied_material=sequence_
 
 Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
 
-- <a href="hedtsk_delayed_match_to_sample.html#variation-delayed-match-to-sample-task-original-form">Delayed Match-to-Sample Task, original form</a>
+- <a href="hedtsk_delayed_match_to_sample.html#variation-picture-dmts">Picture DMTS</a>
 - <a href="hedtsk_delayed_match_to_sample.html#variation-dmts-with-distraction-during-delay">DMTS with Distraction During Delay</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a> (base: nothing)
 - <a href="hedtsk_delayed_match_to_sample.html#variation-spatial-dmts">Spatial DMTS</a>
 - <a href="hedtsk_delayed_match_to_sample.html#variation-dmts-with-object-complexity-manipulation">DMTS with Object Complexity Manipulation</a>
@@ -560,7 +560,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`.
 
 Base game `study_then_test[retention_interval=seconds,studied_material=sequence_order,test_form=serial_recall]`. Same base game as [Corsi Block-Tapping Task](hedtsk_corsi_block_tapping.md). *How long is it held?* The material is held for seconds. *What is studied?* A sequence whose order must be kept. *What form does the test take?* Recall in the order of presentation.
 
-- <a href="hedtsk_digit_span.html#variation-digit-span-task-original-form">Digit Span Task, original form</a>
+- <a href="hedtsk_digit_span.html#variation-spoken-digit-span">Spoken Digit Span</a>
 - <a href="hedtsk_digit_span.html#variation-letter-number-sequencing">Letter-Number Sequencing</a>
 - <a href="hedtsk_digit_span.html#variation-auditory-vs-visual-presentation">Auditory vs. Visual Presentation</a>
 - <a href="hedtsk_digit_span.html#variation-adaptive-staircase-versions">Adaptive Staircase Versions</a>
@@ -642,7 +642,7 @@ Base game `study_then_test[test_form=old_new]`. *What form does the test take?* 
 
 Base game `study_then_test[interval_filler=distraction,retention_interval=seconds,studied_material=sequence_order,test_form=serial_recall] + respond_to_rule(interleaved)`. *What fills the interval?* An unrelated job fills the interval. *How long is it held?* The material is held for seconds. *What is studied?* A sequence whose order must be kept. *What form does the test take?* Recall in the order of presentation. Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An equation is verified between each item to be remembered).
 
-- <a href="hedtsk_operation_span.html#variation-operation-span-task-original-form">Operation Span Task, original form</a>
+- <a href="hedtsk_operation_span.html#variation-equation-letter-span">Equation-Letter Span</a>
 - <a href="hedtsk_operation_span.html#variation-reading-span-rspan">Reading Span (RSPAN)</a>
 - <a href="hedtsk_operation_span.html#variation-symmetry-span-symspan">Symmetry Span (SYMSPAN)</a>
 - <a href="hedtsk_operation_span.html#variation-counting-span">Counting Span</a>
@@ -709,7 +709,7 @@ Base game `study_then_test[studied_material=items_with_context,test_form=source_
 
 Base game `study_then_test[retention_interval=seconds,test_form=old_new]`. *How long is it held?* The material is held for seconds. *What form does the test take?* Say whether each item was studied.
 
-- <a href="hedtsk_sternberg_item_recognition.html#variation-sternberg-item-recognition-task-original-form">Sternberg Item Recognition Task, original form</a>
+- <a href="hedtsk_sternberg_item_recognition.html#variation-visual-digit-sternberg">Visual Digit Sternberg</a>
 - <a href="hedtsk_sternberg_item_recognition.html#variation-auditory-sternberg">Auditory Sternberg</a>
 - <a href="hedtsk_sternberg_item_recognition.html#variation-cross-modal-sternberg">Cross-Modal Sternberg</a>
 - <a href="hedtsk_sternberg_item_recognition.html#variation-sternberg-with-ignored-items">Sternberg with Ignored Items</a> - another game: study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a> (base: remember all)
@@ -1034,9 +1034,9 @@ Base game `experience_passively[instruction=regulate]`. *What is the player told
 
 ### [Face Processing](hedtsk_face_processing.md)
 
-Base game `experience_passively[report_after=none] + respond_to_rule(throughout)`. *Is anything asked afterwards?* Nothing is asked afterwards. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A repetition-detection job is done on the items while they are viewed).
+Base game `experience_passively[report_after=none] + respond_to_rule(throughout)`. *Is anything asked afterwards?* Nothing is asked afterwards.
 
-- <a href="hedtsk_face_processing.html#variation-face-processing-task-original-form">Face Processing Task, original form</a>
+- <a href="hedtsk_face_processing.html#variation-face-localizer">Face Localizer</a>
 - <a href="hedtsk_face_processing.html#variation-dynamic-face-localizer">Dynamic Face Localizer</a>
 - <a href="hedtsk_face_processing.html#variation-identity-adaptation">Identity Adaptation</a>
 - <a href="hedtsk_face_processing.html#variation-familiar-vs-unfamiliar-faces">Familiar vs. Unfamiliar Faces</a>

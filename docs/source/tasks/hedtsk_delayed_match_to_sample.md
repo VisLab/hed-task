@@ -5,14 +5,15 @@
 
 **Also known as:** DMTS, DMS, Delayed Match-to-Sample
 
-The Delayed Match-to-Sample (DMTS) task consists of three phases: sample, delay, and choice. During the sample phase, a stimulus is presented. Following a delay period (0-30 seconds), the participant must identify which of several test stimuli matches the original sample. Memory demands are manipulated by varying delay duration or the number of choice alternatives. The task has been fundamental in primate neuroscience for identifying the neural substrates of working memory, particularly delay-period persistent activity in prefrontal cortex.
+A sample stimulus is shown and then removed. After a delay the participant chooses, from several alternatives, the one that matches the sample. The delay, the number of alternatives, and what happens during the delay are varied to show how well a single item is held in memory and what disturbs it.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A sample stimulus is presented, followed by a retention interval (delay), then a test stimulus. Participants indicate whether the test matches the sample.
+- Does: A sample stimulus is shown and then removed. After a delay of seconds, test stimuli are shown. The participant chooses the one that matches the sample.
+- Compares: Choices after a longer delay, with more alternatives or with something to distract during the delay against choices after a short, empty delay.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
 - Interval filler: Depends on the variation
@@ -23,12 +24,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>
-- Material: A sample stimulus followed after a delay by test stimuli, one of which matches it.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -60,6 +56,13 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -67,21 +70,25 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-delayed-match-to-sample-task-original-form"></span>Delayed Match-to-Sample Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
 * - <span id="variation-dmts-with-distraction-during-delay"></span>DMTS with Distraction During Delay
-  - Other pictures, sounds, or a brief secondary task fill the retention interval to test how well the memory withstands interference.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a>
+  - Other pictures, sounds or a short second job fill the delay between the sample and the choice, and the participant then chooses the picture that matches the sample.
+  - - Compares: Delays filled with distraction against empty delays.
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
 * - <span id="variation-dmts-with-object-complexity-manipulation"></span>DMTS with Object Complexity Manipulation
-  - Samples range from simple colored shapes to detailed hard-to-name patterns and accuracy is compared across complexity levels.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+  - The samples range from simple colored shapes to detailed patterns that are hard to name. After the delay the participant chooses the one that matches.
+  - - Compares: Complex samples against simple samples.
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
+* - <span id="variation-picture-dmts"></span>Picture DMTS
+  - A picture or pattern is shown and then removed. After a delay of a few seconds several pictures appear and the participant presses a key for the one that matches the first.
+  - - Compares: Choices after a longer delay against choices after a shorter one.
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
 * - <span id="variation-spatial-dmts"></span>Spatial DMTS
-  - The sample's location rather than its identity is remembered, and after the delay the participant indicates where it was or chooses between locations.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+  - The place where the sample was shown has to be remembered, not what it looked like. After the delay the participant indicates where the sample was, or chooses between places.
+  - - Compares: Memory for the place of the sample against memory for its identity, at different delays.
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
     - Also engages: [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
 ```

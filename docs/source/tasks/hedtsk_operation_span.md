@@ -5,14 +5,15 @@
 
 **Also known as:** OSPAN, Complex Span, Operation Span, Shortened OSPAN
 
-The Operation Span Task is a complex span measure of working memory capacity. Participants alternate between a processing task (verifying simple math equations, e.g., "Is (2 x 3) + 1 = 8?") and a memory task (remembering letters or words presented after each equation). After a set of 3-7 equation-letter pairs, participants recall the letters in order. The OSPAN score reflects the ability to maintain memory representations while engaging in concurrent processing - a hallmark of working memory capacity (WMC). OSPAN scores are strong predictors of fluid intelligence, reading comprehension, and general executive function.
+The participant alternates between a simple processing job, such as checking an equation, judging a sentence or counting shapes, and remembering an item shown after it. After a set of several such pairs the participant recalls the items in order. The score shows how much can be kept in mind while the mind is also busy with something else.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants alternate between processing a distractor task (verifying math equations) and remembering items (letters or words). At the end of each set, they recall items in order.
+- Does: The participant alternates between a processing job and an item to remember. After a set of several such pairs, the participant recalls the items in order.
+- Compares: Recall of the items in the correct order as the number of items in a set grows, with a processing job between the items.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a>
@@ -23,11 +24,8 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-serial-recall">serial recall</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-set-size">set size</a>
 - Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An equation is verified between each item to be remembered)
-- Material: Simple math equations to verify (such as (2 x 3) + 1 = 8), each followed by a letter or word to remember.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -57,6 +55,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -65,31 +68,36 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-adaptive-ospan"></span>Adaptive OSPAN
-  - Set size rises after correct recall and falls after errors so that most trials fall near the participant's limit instead of running a fixed series.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+  - The participant checks equations and remembers letters as in the equation-letter form, but the number of pairs in a set rises after a correct recall and falls after an error, so that most trials are near the participant's limit.
+  - - Compares: Sets sized by the participant's performance against a fixed series of set sizes.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
 * - <span id="variation-counting-span"></span>Counting Span
-  - The participant counts target shapes in each display and says the total, then recalls the totals in order, so the memoranda are the answers produced by the processing task rather than items presented separately.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+  - The participant counts the target shapes in each display and says the total. After a set of displays they recall the totals in order, so what is remembered is the answer to each counting job.
+  - - Compares: Recall of the counts in order as the set grows, with each count produced by the processing job.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-operation-span-task-original-form"></span>Operation Span Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+* - <span id="variation-equation-letter-span"></span>Equation-Letter Span
+  - The participant sees a simple equation such as (2 x 3) + 1 = 8 and clicks whether it is true or false, and then sees a letter to remember. After a set of three to seven pairs they click the remembered letters in the order shown.
+  - - Compares: Recall of the letters in order as the set grows, with an equation to check between the letters.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-reading-span-rspan"></span>Reading Span (RSPAN)
 
     Cognitive Atlas: [reading span task](https://www.cognitiveatlas.org/task/id/trm_4c40d168898db)
-  - The interleaved processing task is judging whether a sentence makes sense instead of verifying an equation, with a word or letter to remember after each sentence.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
+  - The participant reads a sentence and judges whether it makes sense, and then sees a word or letter to remember. After a set of sentences they recall the words or letters in order.
+  - - Compares: Recall in order as the set grows, with a sentence to judge between the items.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension)
 * - <span id="variation-symmetry-span-symspan"></span>Symmetry Span (SYMSPAN)
-  - The processing task is a symmetry judgment and the memoranda are grid positions recalled in order, a spatial version of the same structure.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+  - The participant judges whether a pattern is symmetrical and then sees a position in a grid to remember. After a set of pairs they recall the positions in order.
+  - - Compares: Recall of positions in order as the set grows, with a symmetry judgment between the positions.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)

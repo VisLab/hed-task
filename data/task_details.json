@@ -1777,12 +1777,12 @@
       "Speech-in-Noise",
       "Energetic Masking"
     ],
-    "short_definition": "Detect, discriminate, or identify a target sound in the presence of a masking sound; threshold shifts between masked and unmasked conditions index frequency selectivity, temporal resolution, and auditory scene analysis.",
-    "description": "A target sound (tone, speech token, or noise burst) is presented alongside, before, or after a masking sound, and participants detect, discriminate, or identify the target. By varying the temporal and spectral relationship between target and masker, the paradigm dissociates peripheral (energetic) masking - where masker and target excite overlapping auditory filters - from central (informational) masking - where the masker is spectrally remote but introduces perceptual uncertainty. Threshold shifts, psychometric functions, and comodulation masking release are the core dependent measures. The paradigm is foundational to auditory psychophysics and clinical audiology, and maps onto distinct subcortical and cortical processing stages.",
+    "short_definition": "Hearing or identifying a target sound in the presence of a masking sound; the threshold shift between masked and unmasked listening is the measure.",
+    "description": "A target sound is played together with, just before or just after a masking sound, and the participant reports whether they heard it, or what it was. Changing how the masker relates to the target in time, pitch and direction shows how far the masker hides the target. The measure is the threshold: the faintest target that can still be heard or understood.",
     "inclusion_test": {
       "procedure": [
-        "A target sound is presented alongside, before, or after a masker.",
-        "Participants detect, discriminate, or identify the target."
+        "A target sound is played alongside, before or after a masking sound.",
+        "The participant reports whether they heard the target, or which target it was."
       ],
       "manipulations": [
         "Temporal relation (simultaneous, forward, backward)",
@@ -1795,7 +1795,8 @@
         "Threshold shift",
         "Psychometric function slope",
         "Speech reception threshold in noise"
-      ]
+      ],
+      "comparison": "Listening with the masker against listening without it, or with a masker that is closer to the target in time, pitch or place against one that is farther."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -1806,32 +1807,24 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "auditory"
-      ],
-      "trial_structure": [
-        "fixed_time_trials",
-        "adaptive_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "spatial_separation",
       "stimulus_similarity"
     ],
-    "material": "A target sound (a tone, a speech token or a noise burst) presented with, before or after a masker of noise, tones, speech or modulated sound.",
     "variants": [
       {
         "variant_id": "hedvar_auditory_masking__original_form",
-        "name": "Auditory Masking Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Masked Tone Detection",
+        "description": "A short tone or burst of noise is played through headphones, with or without a masking sound, and the participant presses a key to say whether the target was heard. The level of the target is varied to find the faintest level that can be heard.",
+        "comparison": "The faintest audible target level with the masker against without it.",
         "rules": {
           "rule_asks": "detect"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
           "stimulus_type": [
             "noise",
             "tones"
@@ -1840,17 +1833,29 @@
             "headphones",
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A tone or a noise burst played with, before or after a masker of noise, tones or modulated sound."
       },
       {
         "variant_id": "hedvar_auditory_masking__speech_in_noise",
         "name": "Speech-in-noise",
-        "note": "The target is spoken words or sentences and the participant repeats or identifies what was said rather than reporting presence.",
+        "description": "The participant listens to spoken words or sentences played in noise and says or chooses what was said. The noise level is varied to find the loudest noise in which the speech is still understood.",
+        "comparison": "Speech understood in noise against speech understood in quiet.",
         "rules": {
           "rule_asks": "identify"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
           "stimulus_type": [
             "words",
             "text",
@@ -1861,8 +1866,16 @@
             "keys_or_buttons",
             "headphones",
             "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Spoken words or sentences played in steady or babble noise.",
         "hed_process_ids": [
           "hed_speech_perception"
         ]
@@ -1870,11 +1883,15 @@
       {
         "variant_id": "hedvar_auditory_masking__spatial_release_from_masking",
         "name": "Spatial release from masking",
-        "note": "Target and masker are played from different directions and the threshold is compared with the co-located case.",
+        "description": "A target sound and a masking sound are played from different directions, and the participant reports whether the target was heard.",
+        "comparison": "A target and masker played from different directions against the same two sounds played from the same place.",
         "rules": {
           "rule_asks": "detect"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
           "stimulus_type": [
             "noise",
             "tones"
@@ -1884,8 +1901,16 @@
             "keys_or_buttons",
             "headphones",
             "loudspeaker"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A tone or noise-burst target and a masker played from the same direction or from separate ones."
       }
     ],
     "source_task_numbers": [],
@@ -2313,11 +2338,12 @@
       "Point-Light Walker Task",
       "PLW"
     ],
-    "short_definition": "Judgment of human action or identity from sparse point-light displays attached to major joints; indexes recognition of biological motion from kinematic cues alone.",
-    "description": "Participants view point-light display stimuli, animations created by placing markers on the joints of a person performing actions and capturing only the light points. The resulting stimuli (12-15 dots representing joints) convey complex human actions (walking, running, dancing) from minimal motion cues. Participants may recognize actions, judge coherence (upright vs. inverted), or discriminate biological from scrambled motion. The task measures perception of complex human movement and activates the posterior superior temporal sulcus, a region specialized for biological motion processing.",
+    "short_definition": "Judging what a moving figure is, or is doing, from points of light on its joints; shows recognition of biological motion from motion cues alone.",
+    "description": "A moving person is shown only as points of light placed on the joints, so that the form of the body cannot be seen and only its motion remains. The participant judges what the display shows: what the figure is doing, who or what it is, which way it faces, or whether it is a person at all. The task measures how well human movement is recognized from motion cues alone.",
     "inclusion_test": {
       "procedure": [
-        "Participants view point-light displays (dots at major joints) and identify actions, discriminate facing direction, or detect biological motion embedded in noise dots."
+        "A moving person is shown as points of light on the joints, with no body outline.",
+        "The participant judges the display: the action, the person, the emotion, the facing direction, or whether a walker is present."
       ],
       "manipulations": [
         "Display type (intact, scrambled, inverted, reversed playback)",
@@ -2329,7 +2355,8 @@
       "measurements": [
         "Accuracy and RT for action identification, direction discrimination, or detection",
         "Noise-dot threshold for biological motion detection"
-      ]
+      ],
+      "comparison": "Displays whose points move like a human body against displays in which that motion is scrambled, turned upside down, hidden in noise or changed in meaning."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -2337,105 +2364,165 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "stimulus_intensity",
       "viewpoint_angle"
     ],
-    "material": "Point-light animations of 12-15 dots at the joints of a person walking, running or dancing, shown intact, scrambled or inverted.",
     "variants": [
       {
         "variant_id": "hedvar_biological_motion_perception__original_form",
-        "name": "Biological Motion Perception Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Point-Light Walker",
+        "description": "A walking person is shown as about a dozen points of light on the joints, intact, scrambled or upside down. The participant presses a key to say what the figure is, such as which way it faces or whether it is a walker at all.",
+        "comparison": "Intact walkers against scrambled or upside-down displays of the same points.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "points_of_light"
           ],
           "social_aspect": [
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Point-light animations of 12-15 dots at the joints of a person walking, shown intact, scrambled or inverted."
       },
       {
         "variant_id": "hedvar_biological_motion_perception__action_recognition",
         "name": "Action Recognition",
-        "note": "The figure performs one of several actions and the participant names or chooses which.",
+        "description": "A point-light figure performs one of several actions, such as walking, running or dancing, and the participant names the action or chooses it from a list.",
+        "comparison": "Recognition of one action against another from the motion alone.",
         "rules": {
           "rule_asks": "identify"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "points_of_light"
           ],
           "social_aspect": [
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Point-light animations of a person performing different actions."
       },
       {
         "variant_id": "hedvar_biological_motion_perception__detection_in_noise",
         "name": "Detection in Noise",
-        "note": "The walker's dots are hidden among extra random dots and the participant reports whether or where a walker is present.",
+        "description": "The dots of a walker are hidden among extra moving dots, and the participant reports whether, or where, a walker is present.",
+        "comparison": "Displays with a walker among noise dots against displays with noise dots only, at different numbers of noise dots.",
         "rules": {
           "competitor": "noise_or_mask",
           "rule_asks": "detect"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "points_of_light",
             "random_dots"
           ],
           "social_aspect": [
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Point-light walker dots mixed with extra random dots."
       },
       {
         "variant_id": "hedvar_biological_motion_perception__gender_identity_discrimination",
         "name": "Gender/Identity Discrimination",
-        "note": "The participant judges from the motion alone either the walker's gender, as in the base form, or which known person it is.",
+        "description": "The participant judges from the motion of a point-light walker alone either the gender of the walker or which known person it is.",
+        "comparison": "Walkers of one gender or identity against walkers of another, judged from the movement alone.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "points_of_light"
           ],
           "social_aspect": [
             "social_stimuli",
             "explicit_social_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Point-light animations of walkers who differ in gender or identity."
       },
       {
         "variant_id": "hedvar_biological_motion_perception__emotion_from_body_motion",
         "name": "Emotion from Body Motion",
-        "note": "The figure moves in an emotional style and the participant names the emotion from the movement alone.",
+        "description": "A point-light figure moves in an emotional style, such as happy, sad or angry, and the participant names the emotion from the movement alone.",
+        "comparison": "Emotional body movement against neutral body movement, or one emotion against another.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "points_of_light"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli",
+            "explicit_emotion_task"
           ],
           "social_aspect": [
             "social_stimuli",
             "explicit_social_task"
           ],
-          "emotional_aspect": [
-            "emotional_stimuli",
-            "explicit_emotion_task"
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Point-light animations of a person moving in different emotional styles.",
         "hed_process_ids": [
           "hed_emotion_recognition"
         ]
@@ -2443,15 +2530,30 @@
       {
         "variant_id": "hedvar_biological_motion_perception__partial_occluded_displays",
         "name": "Partial/Occluded Displays",
-        "note": "Only some joint dots are shown, or parts of the figure pass behind an invisible occluder, and the participant judges the incomplete display.",
+        "description": "Only some of the joint dots are shown, or parts of the figure pass behind an invisible occluder, and the participant judges the incomplete display.",
+        "comparison": "Complete displays against displays with missing or hidden dots.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "points_of_light"
           ],
           "social_aspect": [
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Point-light animations with some joint dots removed or hidden.",
         "candidates": [
           "cand_uncaptured__biological_motion_perception_task__partial_occluded_displays"
         ]
@@ -3078,12 +3180,13 @@
       "Luck-Vogel Task",
       "VWM Capacity Task"
     ],
-    "short_definition": "Brief sample array followed after a blank delay by a probe array; participant reports whether any item changed. Yields visual working memory capacity (K).",
-    "description": "The Change Detection Task, developed by Luck and Vogel (1997), is the standard paradigm for measuring visual working memory capacity. Participants briefly view a memory array of colored squares (typically 100-500 ms), followed by a blank retention interval (~900 ms), then a test array. On half the trials, one item changes color; participants report whether a change occurred. Performance is converted to a capacity estimate (K) using Cowan's formula: K = set size x (hit rate - false alarm rate). The task established that visual WM capacity is approximately 3-4 items in healthy adults and has been instrumental in research linking WM capacity to attention, intelligence, and neural oscillations.",
+    "short_definition": "Seeing a brief array of items and, after a delay, reporting whether something changed or what an item looked like; shows how many items visual working memory holds.",
+    "description": "The participant sees an array of items, such as colored squares, for a moment. After a blank pause the array, or one item from it, comes back, and the participant reports whether something changed, or what the item looked like. How many items can be held at once, and how precisely, is estimated from how accurate the reports are as the number of items grows.",
     "inclusion_test": {
       "procedure": [
-        "A brief memory array of colored squares (or oriented bars) is followed by a retention interval and a test array.",
-        "Participants indicate whether a change occurred."
+        "A brief array of items, such as colored squares or oriented bars, is shown and then removed.",
+        "After a retention interval the array, or one item from it, is shown again.",
+        "The participant reports whether a change occurred, or what the probed item looked like."
       ],
       "manipulations": [
         "Set size (number of items)",
@@ -3095,36 +3198,22 @@
       "measurements": [
         "Accuracy converted to capacity estimate K (Cowan's K or Pashler's K)",
         "RT"
-      ]
+      ],
+      "comparison": "Arrays with more items against arrays with fewer, and trials with a change against trials without one, in the accuracy of the report."
     },
     "game_type": "study_then_test",
     "rules": {
-      "retention_interval": "seconds",
-      "test_form": "same_changed"
+      "retention_interval": "seconds"
     },
     "motivators": {
       "incentive": [
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "shapes"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "set_size"
     ],
-    "material": "Arrays of colored squares (or oriented bars) in which one item may change color between the memory array and the test array.",
     "candidates": [
       "cand_study_then_test__studied_material__sample_array",
       "cand_setting__number_of_changes"
@@ -3132,25 +3221,59 @@
     "variants": [
       {
         "variant_id": "hedvar_change_detection__original_form",
-        "name": "Change Detection Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Color Square Change Detection",
+        "description": "A few colored squares flash on the screen and disappear. After a blank pause of about a second they return, and on half the trials one of them has changed color. The participant presses a key to say whether anything changed.",
+        "comparison": "Arrays in which one square changed against arrays that stayed the same, at different numbers of squares.",
+        "rules": {
+          "test_form": "same_changed"
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Arrays of colored squares in which one item may change color between the memory array and the test array."
       },
       {
         "variant_id": "hedvar_change_detection__single_probe_change_detection",
         "name": "Single-Probe Change Detection",
-        "note": "Only one square reappears at one of the original locations and the same/different judgment is about that item alone rather than the whole array.",
+        "description": "After the pause only one square comes back, at one of the original places, and the participant presses a key to say whether that square is the same color as before.",
+        "comparison": "Probed squares that changed against probed squares that stayed the same.",
+        "rules": {
+          "test_form": "same_changed"
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Arrays of colored squares followed by a single probe square at one of the original places.",
         "candidates": [
           "cand_uncaptured__change_detection_task__single_probe_change_detection"
         ]
@@ -3158,27 +3281,56 @@
       {
         "variant_id": "hedvar_change_detection__change_detection_with_filtering",
         "name": "Change Detection with Filtering",
-        "note": "The array includes items the participant is told by a feature cue to ignore (remember the red bars, not the blue), so the study instruction selects a cued subset of the array.",
+        "description": "The array holds items of two kinds, marked by a feature such as color, and the participant is told to remember only one kind, such as the red bars and not the blue ones. The participant presses a key to say whether one of the items to be remembered changed.",
+        "comparison": "Arrays with items to ignore against arrays with only items to remember, in the accuracy of detecting a change.",
         "rules": {
+          "test_form": "same_changed",
           "study_instruction": "remember_or_forget_by_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Arrays of colored bars of two kinds, one to remember and one to ignore."
       },
       {
         "variant_id": "hedvar_change_detection__continuous_report_precision",
         "name": "Continuous Report / Precision",
-        "note": "One location is probed and the participant reproduces the remembered feature on a continuous scale such as a color wheel, instead of judging whether it changed; the spread of the errors measures memory precision.",
+        "description": "One place in the array is probed and the participant reproduces the remembered color on a continuous scale such as a color wheel, instead of judging whether it changed.",
+        "comparison": "Errors of the reproduced color at different numbers of items, as a measure of precision.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
           "task_io_device": [
             "computer_screen",
             "mouse"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Arrays of colored items followed by a probed place and a color wheel.",
         "candidates": [
           "cand_study_then_test__test_form__continuous_reproduction"
         ]
@@ -4420,13 +4572,13 @@
       "Block Tapping",
       "Corsi Span"
     ],
-    "short_definition": "Experimenter taps a sequence on spatially arranged blocks; participant reproduces the sequence forward or backward. Indexes visuospatial short-term and working memory span.",
-    "description": "The Corsi Block-Tapping Task measures visuospatial short-term and working memory. Nine blocks are arranged irregularly on a board (or screen). The examiner taps a sequence of blocks, and the participant reproduces the sequence. Sequence length increases from 2 blocks upward until the participant fails two consecutive sequences at a given length. The maximum reliably reproduced length defines the Corsi span, typically around 5-6 for healthy adults. The backward version requires reproducing sequences in reverse order, adding executive demands. The task is the spatial counterpart of Digit Span and is critical for understanding the visuospatial sketchpad component of working memory.",
+    "short_definition": "Reproducing a sequence of taps on blocks set out in space; the longest sequence reproduced is the visuospatial memory span.",
+    "description": "Blocks are set out in an irregular pattern, and a sequence of them is tapped one after another. The participant taps the same blocks in the same order, or in some versions in the reverse order. The sequences get longer until the participant can no longer reproduce them, and the longest sequence reproduced is the span, a measure of memory for places and their order.",
     "inclusion_test": {
       "procedure": [
-        "The experimenter (or computer) taps a sequence of blocks on a board.",
-        "The participant reproduces the sequence in the same (or reverse) order.",
-        "Sequence length increases until recall fails."
+        "A sequence of blocks in an irregular layout is tapped, one block at a time.",
+        "The participant reproduces the sequence in the same order, or in some versions in reverse.",
+        "The sequences get longer until recall fails."
       ],
       "manipulations": [
         "Sequence length",
@@ -4436,7 +4588,8 @@
       "measurements": [
         "Span (longest sequence correctly recalled)",
         "Total score across trials"
-      ]
+      ],
+      "comparison": "Longer sequences against shorter ones, to find the longest sequence the participant reproduces."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -4449,69 +4602,111 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "game_objects"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "list_length"
     ],
-    "material": "Nine blocks arranged irregularly on a board or screen, tapped in sequences of increasing length.",
     "variants": [
       {
         "variant_id": "hedvar_corsi_block_tapping__original_form",
-        "name": "Corsi Block-Tapping Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Corsi Board",
+        "description": "Nine blocks are fixed in an irregular pattern on a board. The examiner taps a sequence of them one at a time, and the participant taps the same blocks in the same order. The sequences get longer until the participant fails two in a row.",
+        "comparison": "Longer sequences against shorter ones, to find the longest the participant reproduces.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
           "task_io_device": [
             "examiner"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Nine blocks fixed in an irregular pattern on a board, tapped in sequences of increasing length."
       },
       {
         "variant_id": "hedvar_corsi_block_tapping__computerized_ecorsi",
         "name": "Computerized (eCorsi)",
-        "note": "Squares on a screen light up in sequence and are touched or clicked in order, with each touch timed.",
+        "description": "Squares on a screen light up one after another, and the participant touches or clicks them in the same order. Each touch is timed.",
+        "comparison": "Longer sequences against shorter ones, on a screen instead of a board, with timed responses.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
           "task_io_device": [
             "computer_screen",
             "touch_surface",
             "mouse"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Squares on a screen that light up in sequences of increasing length."
       },
       {
         "variant_id": "hedvar_corsi_block_tapping__supra_span_corsi",
         "name": "Supra-Span Corsi",
-        "note": "One sequence longer than span is presented repeatedly until it is reproduced correctly, and the number of attempts is the score.",
+        "description": "A single sequence longer than the participant can reproduce is tapped again and again until it is reproduced correctly. The number of attempts needed is the score.",
+        "comparison": "Repeated presentations of one long sequence, to see how quickly it is learned, against single presentations of new sequences.",
         "rules": {
           "cycles": "learn_to_criterion"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
           "task_io_device": [
             "examiner"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "One sequence longer than the participant's span, tapped on the blocks again and again."
       },
       {
         "variant_id": "hedvar_corsi_block_tapping__walking_corsi_large_scale",
         "name": "Walking Corsi (large-scale)",
-        "note": "The blocks become tiles on the floor of a room, the examiner walks a route over them and the participant walks the same route.",
+        "description": "The blocks are tiles on the floor of a room. The examiner walks a route over some of them and the participant walks the same route.",
+        "comparison": "Large-scale routes walked on the floor against sequences tapped on a small board.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
           "task_io_device": [
             "examiner"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Tiles on the floor of a room, walked in routes of increasing length.",
         "candidates": [
           "cand_uncaptured__corsi_block_tapping_task__walking_corsi_large_scale"
         ]
@@ -4519,12 +4714,26 @@
       {
         "variant_id": "hedvar_corsi_block_tapping__sequential_vs_simultaneous_presentation",
         "name": "Sequential vs. Simultaneous Presentation",
-        "note": "In the simultaneous condition all blocks of a set are highlighted at once with numbers or arrows giving the order, instead of being tapped one after another, and the participant still reproduces them in order.",
+        "description": "All the blocks of a set are highlighted at once, with numbers or arrows giving the order, instead of being tapped one after another. The participant still taps them in that order.",
+        "comparison": "Blocks shown all at once with their order marked against blocks shown one after another.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
           "task_io_device": [
             "examiner"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Blocks highlighted at once on a board, with numbers or arrows marking the order.",
         "candidates": [
           "cand_uncaptured__corsi_block_tapping_task__sequential_vs_simultaneous_presentation"
         ]
@@ -5052,12 +5261,13 @@
       "DMS",
       "Delayed Match-to-Sample"
     ],
-    "short_definition": "Sample stimulus followed by a delay and then a probe or choice array; response indicates whether the probe matches the sample. Indexes short-term memory maintenance.",
-    "description": "The Delayed Match-to-Sample (DMTS) task consists of three phases: sample, delay, and choice. During the sample phase, a stimulus is presented. Following a delay period (0-30 seconds), the participant must identify which of several test stimuli matches the original sample. Memory demands are manipulated by varying delay duration or the number of choice alternatives. The task has been fundamental in primate neuroscience for identifying the neural substrates of working memory, particularly delay-period persistent activity in prefrontal cortex.",
+    "short_definition": "Choosing, after a delay, the stimulus that matches a sample shown earlier; accuracy shows how well an item is held in short-term memory.",
+    "description": "A sample stimulus is shown and then removed. After a delay the participant chooses, from several alternatives, the one that matches the sample. The delay, the number of alternatives, and what happens during the delay are varied to show how well a single item is held in memory and what disturbs it.",
     "inclusion_test": {
       "procedure": [
-        "A sample stimulus is presented, followed by a retention interval (delay), then a test stimulus.",
-        "Participants indicate whether the test matches the sample."
+        "A sample stimulus is shown and then removed.",
+        "After a delay of seconds, test stimuli are shown.",
+        "The participant chooses the one that matches the sample."
       ],
       "manipulations": [
         "Delay duration",
@@ -5071,7 +5281,8 @@
         "Accuracy (proportion correct)",
         "RT",
         "Decay function across delay intervals"
-      ]
+      ],
+      "comparison": "Choices after a longer delay, with more alternatives or with something to distract during the delay against choices after a short, empty delay."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -5083,61 +5294,91 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_alternatives"
     ],
-    "material": "A sample stimulus followed after a delay by test stimuli, one of which matches it.",
     "variants": [
       {
         "variant_id": "hedvar_delayed_match_to_sample__original_form",
-        "name": "Delayed Match-to-Sample Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Picture DMTS",
+        "description": "A picture or pattern is shown and then removed. After a delay of a few seconds several pictures appear and the participant presses a key for the one that matches the first.",
+        "comparison": "Choices after a longer delay against choices after a shorter one.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "abstract_patterns"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A picture or pattern as the sample, followed after a delay by test pictures, one of which matches it."
       },
       {
         "variant_id": "hedvar_delayed_match_to_sample__dmts_with_distraction_during_delay",
         "name": "DMTS with Distraction During Delay",
-        "note": "Other pictures, sounds, or a brief secondary task fill the retention interval to test how well the memory withstands interference.",
+        "description": "Other pictures, sounds or a short second job fill the delay between the sample and the choice, and the participant then chooses the picture that matches the sample.",
+        "comparison": "Delays filled with distraction against empty delays.",
         "rules": {
           "interval_filler": "distraction"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "abstract_patterns"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A sample picture, a delay filled with other pictures, sounds or a second job, and test pictures."
       },
       {
         "variant_id": "hedvar_delayed_match_to_sample__spatial_dmts",
         "name": "Spatial DMTS",
-        "note": "The sample's location rather than its identity is remembered, and after the delay the participant indicates where it was or chooses between locations.",
+        "description": "The place where the sample was shown has to be remembered, not what it looked like. After the delay the participant indicates where the sample was, or chooses between places.",
+        "comparison": "Memory for the place of the sample against memory for its identity, at different delays.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "abstract_patterns"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A sample shown at one place, followed after a delay by a choice between places.",
         "hed_process_ids": [
           "hed_spatial_working_memory"
         ],
@@ -5148,13 +5389,28 @@
       {
         "variant_id": "hedvar_delayed_match_to_sample__dmts_with_object_complexity_manipulation",
         "name": "DMTS with Object Complexity Manipulation",
-        "note": "Samples range from simple colored shapes to detailed hard-to-name patterns and accuracy is compared across complexity levels.",
+        "description": "The samples range from simple colored shapes to detailed patterns that are hard to name. After the delay the participant chooses the one that matches.",
+        "comparison": "Complex samples against simple samples.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes",
             "abstract_patterns"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Samples from simple colored shapes to detailed, hard-to-name patterns."
       }
     ],
     "source_task_numbers": [
@@ -5702,13 +5958,13 @@
       "Forward/Backward Span",
       "Digit Span"
     ],
-    "short_definition": "Auditory or visual digit sequences reproduced in forward or backward order; longest correctly reproduced length indexes verbal short-term and working memory span.",
-    "description": "The Digit Span task measures verbal short-term and working memory capacity. In the Forward condition, participants listen to sequences of digits presented at a rate of one per second and immediately repeat them in the same order; sequence length increases until recall fails. In the Backward condition, participants repeat digits in reverse order, adding a manipulation component. The Sequencing condition (from WAIS-IV) requires reordering digits numerically. Digit Span is one of the oldest and most widely administered neuropsychological measures, embedded in the Wechsler intelligence and memory scales. Forward span primarily indexes the phonological loop, while backward span engages central executive processes.",
+    "short_definition": "Repeating back a sequence of items, usually digits, right after hearing or seeing it; the longest sequence reproduced is the verbal short-term memory span.",
+    "description": "A sequence of items, usually digits, is presented one at a time, and the participant repeats it back right away, in the same order or in some versions in reverse or reordered. The sequences get longer until the participant fails, and the longest sequence reproduced is the span. Forward span mainly shows short-term storage, and backward span adds the work of manipulating the items.",
     "inclusion_test": {
       "procedure": [
-        "Sequences of digits are presented at a rate of one per second.",
-        "Participants reproduce the sequence in forward, backward, or sequencing order.",
-        "Length increases until two consecutive failures."
+        "A sequence of items, usually digits, is presented one at a time.",
+        "The participant reproduces the sequence immediately, in the same order or in a changed order.",
+        "The sequences get longer until recall fails."
       ],
       "manipulations": [
         "Direction (forward, backward, sequencing)",
@@ -5722,7 +5978,8 @@
         "Span (longest correct sequence)",
         "Total score",
         "Forward-backward difference as index of executive load"
-      ]
+      ],
+      "comparison": "Longer sequences against shorter ones, and recall that needs reordering against recall in the order presented, to find the longest sequence reproduced."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -5734,20 +5991,16 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "list_length"
     ],
-    "material": "Spoken sequences of digits, one per second, growing longer until recall fails.",
     "variants": [
       {
         "variant_id": "hedvar_digit_span__original_form",
-        "name": "Digit Span Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Spoken Digit Span",
+        "description": "The examiner reads out digits at about one a second and the participant says them back at once in the same order, or in the backward version in reverse. The lists get longer until the participant fails two lists of the same length.",
+        "comparison": "Longer lists against shorter ones, and backward recall against forward recall.",
         "rules": {
           "studied_material": "sequence_order"
         },
@@ -5763,13 +6016,18 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Spoken sequences of digits, one per second, growing longer until recall fails."
       },
       {
         "variant_id": "hedvar_digit_span__letter_number_sequencing",
         "name": "Letter-Number Sequencing",
-        "note": "The list mixes letters and digits and the participant reports the digits in ascending order then the letters in alphabetical order, the sequencing direction applied twice to one list.",
+        "description": "The examiner reads a mixed list of letters and digits. The participant says the digits first in ascending order and then the letters in alphabetical order.",
+        "comparison": "Reordering a mixed list against repeating a list as heard.",
         "rules": {
           "studied_material": "sequence_order"
         },
@@ -5786,13 +6044,18 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Spoken lists that mix letters and digits."
       },
       {
         "variant_id": "hedvar_digit_span__auditory_vs_visual_presentation",
         "name": "Auditory vs. Visual Presentation",
-        "note": "The digits are shown one at a time on a screen instead of being spoken, and are said or typed back.",
+        "description": "The digits are shown one at a time on a screen instead of being read out, and the participant says or types them back in order.",
+        "comparison": "Digits seen against digits heard.",
         "rules": {
           "studied_material": "sequence_order"
         },
@@ -5810,8 +6073,12 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Digits shown one at a time on a screen, in sequences of increasing length.",
         "hed_process_ids": [
           "hed_visual_perception"
         ]
@@ -5819,7 +6086,8 @@
       {
         "variant_id": "hedvar_digit_span__adaptive_staircase_versions",
         "name": "Adaptive Staircase Versions",
-        "note": "A computer sets each list length from recent accuracy instead of running the fixed ascending series, and span is read from where performance settles.",
+        "description": "The length of each list is set from how the last lists went, longer after a correct recall and shorter after an error, instead of running up a fixed series. Span is read from where performance settles.",
+        "comparison": "Span found by adjusting the length to the participant's performance against stepping up through a fixed series.",
         "rules": {
           "studied_material": "sequence_order"
         },
@@ -5835,13 +6103,18 @@
           ],
           "trial_structure": [
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Spoken digit lists whose length rises and falls with the participant's performance."
       },
       {
         "variant_id": "hedvar_digit_span__spatial_digit_span",
         "name": "Spatial Digit Span",
-        "note": "Each digit appears at a different screen position and the participant reproduces the digits in order, sometimes also reporting where each one appeared, which binds a location to each item.",
+        "description": "Each digit appears at a different position on the screen. The participant gives the digits in order, and sometimes also says where each one appeared.",
+        "comparison": "Remembering each digit together with its place against remembering the digits alone.",
         "rules": {
           "studied_material": "items_with_context"
         },
@@ -5858,8 +6131,12 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Digits shown one at a time at different screen positions.",
         "hed_process_ids": [
           "hed_spatial_working_memory",
           "hed_visual_perception"
@@ -5868,7 +6145,8 @@
       {
         "variant_id": "hedvar_digit_span__running_digit_span",
         "name": "Running Digit Span",
-        "note": "Lists stop at an unpredictable point and only the last few digits are reported, so the participant keeps only the most recent items and drops older ones as new ones arrive.",
+        "description": "The list stops at a point the participant cannot predict, and the participant reports only the last few digits, so older digits must be dropped as new ones come in.",
+        "comparison": "Reporting the last few digits of a list of unknown length against reporting a whole list of known length.",
         "rules": {
           "studied_material": "sequence_order"
         },
@@ -5884,8 +6162,12 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Spoken digit lists that stop at an unpredictable point.",
         "hed_process_ids": [
           "hed_working_memory_updating"
         ],
@@ -5896,7 +6178,8 @@
       {
         "variant_id": "hedvar_digit_span__matrix_span",
         "name": "Matrix Span",
-        "note": "A sequence of cells lights up in a grid and the participant indicates the cells in the order shown, a spatial counterpart of digit span.",
+        "description": "A sequence of cells lights up one at a time in a grid on a screen, and the participant clicks the cells in the order shown.",
+        "comparison": "Remembering a sequence of places against remembering a sequence of digits.",
         "rules": {
           "studied_material": "sequence_order"
         },
@@ -5913,8 +6196,12 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A grid of cells on a screen, some of which light up in a sequence of increasing length.",
         "hed_process_ids": [
           "hed_spatial_working_memory",
           "hed_visual_perception"
@@ -5923,7 +6210,8 @@
       {
         "variant_id": "hedvar_digit_span__supra_span_lists",
         "name": "Supra-Span Lists",
-        "note": "One list longer than span is repeated until recalled perfectly, so the study-test cycle repeats to a criterion and the number of repetitions is the score.",
+        "description": "One list longer than the participant can repeat is read again and again until it is recalled perfectly. The number of readings needed is the score.",
+        "comparison": "Repeated readings of one long list, to see how quickly it is learned, against single readings of new lists.",
         "rules": {
           "cycles": "learn_to_criterion",
           "studied_material": "sequence_order"
@@ -5940,8 +6228,12 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "One spoken list longer than the participant's span, read repeatedly."
       }
     ],
     "source_task_numbers": [
@@ -7950,12 +8242,13 @@
       "FFA Localizer",
       "Face Localizer"
     ],
-    "short_definition": "Blocked or event-related presentation of faces vs. objects (or scrambled faces) to localize face-selective cortical regions (FFA, OFA, pSTS).",
-    "description": "The FFA Localizer presents alternating blocks of faces and non-face objects (houses, cars, scrambled images) while participants perform passive viewing or a simple task (one-back matching, gender judgment). The contrast of faces > objects identifies face-selective regions, particularly the fusiform face area (FFA) in ventral temporal cortex. The task provides an individually-defined localizer for face-selective cortex and has been fundamental to understanding the neural basis of face perception and the question of domain-specific processing modules.",
+    "short_definition": "Viewing faces and other images while brain activity is recorded, to find and describe the regions that respond most to faces.",
+    "description": "The participant looks at faces and at other kinds of images while their brain activity is recorded, usually in blocks of one kind at a time, and the brain's response to faces is compared with its response to the other images, or to one kind of face with another. The task finds the regions of the brain that respond most to faces and shows what they respond to.",
     "inclusion_test": {
       "procedure": [
-        "Blocks of faces alternate with blocks of non-face objects (houses, scrambled images) while participants perform a simple repetition-detection task.",
-        "The contrast localizes face-selective cortex."
+        "Faces and other kinds of images (houses, objects, scrambled images) are shown while brain activity is recorded.",
+        "While viewing, the participant does a simple repetition-detection job.",
+        "Brain responses to the different kinds of image are compared."
       ],
       "manipulations": [
         "Stimulus category (faces, objects, scrambled, scenes, inverted faces, face parts)",
@@ -7969,88 +8262,139 @@
         "fMRI contrast (faces > objects) identifying FFA, OFA, STS",
         "Extent and magnitude of face-selective activation",
         "Lateralization index"
-      ]
+      ],
+      "comparison": "Brain responses to faces against responses to other images, or to one kind of face against another."
     },
     "game_type": "experience_passively",
-    "rules": {
-      "report_after": "none"
-    },
     "motivators": {
       "incentive": [
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "social_aspect": [
-        "social_stimuli"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "block_duration"
-    ],
-    "material": "Blocks of face photographs alternating with blocks of non-face objects such as houses, cars or scrambled images.",
-    "combined_with": [
-      {
-        "game_type": "respond_to_rule",
-        "how": "throughout",
-        "note": "A repetition-detection job is done on the items while they are viewed."
-      }
     ],
     "variants": [
       {
         "variant_id": "hedvar_face_processing__original_form",
-        "name": "Face Processing Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Face Localizer",
+        "description": "Blocks of face photographs alternate with blocks of other things, such as houses, cars or scrambled images. The participant watches and presses a key when an image repeats.",
+        "comparison": "Blocks of faces against blocks of non-face objects or scrambled images.",
+        "rules": {
+          "report_after": "none"
+        },
+        "combined_with": [
+          {
+            "game_type": "respond_to_rule",
+            "how": "throughout",
+            "note": "A repetition-detection job is done on the items while they are viewed."
+          }
+        ],
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "faces"
           ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Blocks of face photographs alternating with blocks of non-face objects such as houses, cars or scrambled images."
       },
       {
         "variant_id": "hedvar_face_processing__dynamic_face_localizer",
         "name": "Dynamic Face Localizer",
-        "note": "Short video clips of moving faces and moving objects replace still photographs.",
+        "description": "Blocks of short video clips of moving faces alternate with blocks of clips of moving objects. The participant watches and presses a key when a clip repeats.",
+        "comparison": "Blocks of moving faces against blocks of moving objects.",
+        "rules": {
+          "report_after": "none"
+        },
+        "combined_with": [
+          {
+            "game_type": "respond_to_rule",
+            "how": "throughout",
+            "note": "A repetition-detection job is done on the items while they are viewed."
+          }
+        ],
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "faces",
             "video"
           ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Short video clips of moving faces and of moving objects."
       },
       {
         "variant_id": "hedvar_face_processing__identity_adaptation",
         "name": "Identity Adaptation",
-        "note": "Faces are shown in pairs or short runs in which identity repeats or changes trial by trial, and the response reduction to a repeat is the measure instead of a block contrast.",
+        "description": "Faces are shown in pairs or short runs in which the person stays the same or changes from one face to the next. The participant views them and does a simple repetition-detection job.",
+        "comparison": "A face of the same person as the one before against a face of a new person, in the size of the response.",
+        "rules": {
+          "report_after": "none"
+        },
+        "combined_with": [
+          {
+            "game_type": "respond_to_rule",
+            "how": "throughout",
+            "note": "A repetition-detection job is done on the items while they are viewed."
+          }
+        ],
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "faces"
           ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Pairs or runs of face photographs in which identity repeats or changes.",
         "hed_process_ids": [
           "hed_face_identity_recognition"
         ]
@@ -8058,17 +8402,42 @@
       {
         "variant_id": "hedvar_face_processing__familiar_vs_unfamiliar_faces",
         "name": "Familiar vs. Unfamiliar Faces",
-        "note": "Some faces belong to people the participant knows or to famous people, and responses to known and unknown faces are compared.",
+        "description": "Some of the faces are of people the participant knows or of famous people, and the others are strangers. The participant views them and does a simple repetition-detection job.",
+        "comparison": "Faces of known or famous people against faces of unknown people.",
+        "rules": {
+          "report_after": "none"
+        },
+        "combined_with": [
+          {
+            "game_type": "respond_to_rule",
+            "how": "throughout",
+            "note": "A repetition-detection job is done on the items while they are viewed."
+          }
+        ],
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "faces"
           ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Blocks of face photographs of known or famous people and of unknown people.",
         "hed_process_ids": [
           "hed_face_identity_recognition"
         ],
@@ -14933,12 +15302,12 @@
     "aliases": [
       "N-Back"
     ],
-    "short_definition": "Continuous stream in which each item must be compared to the one n items back; accuracy and RT index working memory updating and monitoring.",
-    "description": "The N-Back task is a continuous performance paradigm in which participants view a sequence of stimuli (letters, numbers, or spatial locations) and judge whether each current stimulus matches the one presented n trials earlier. Difficulty scales parametrically with n (1-back, 2-back, 3-back). The task engages working memory maintenance, updating, and comparison processes. Performance typically shows decreased accuracy and increased RT with higher n values. The N-back is the most widely used working memory paradigm in neuroimaging, consistently activating dorsolateral prefrontal cortex and parietal regions.",
+    "short_definition": "Responding when the current item in a stream matches the one n items back; accuracy and response time across values of n show working memory updating.",
+    "description": "A stream of items is presented one at a time, and the participant responds whenever the current item is the same as the one shown n items earlier. The value of n sets the memory load, so the participant must keep the last n items in mind and update them with every new item. Accuracy and response time fall as n rises.",
     "inclusion_test": {
       "procedure": [
-        "A continuous stream of stimuli is presented.",
-        "Participants indicate when the current item matches the one presented N items back."
+        "A stream of items is presented one at a time.",
+        "The participant responds when the current item matches the item presented n items earlier, and does not respond otherwise."
       ],
       "manipulations": [
         "Load level (N = 0, 1, 2, 3)",
@@ -14951,59 +15320,80 @@
         "d-prime",
         "RT",
         "Load-dependent accuracy decline"
-      ]
+      ],
+      "comparison": "Items that match the one n back against items that do not, at different levels of n."
     },
     "game_type": "respond_to_rule",
     "rules": {
       "reference": "held_in_mind",
       "response_demand": "withhold_on_some",
-      "rule_asks": "compare",
-      "target_stimulus_rate": "rare"
+      "rule_asks": "compare"
     },
     "motivators": {
       "incentive": [
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "A stream of letters (or numbers, spatial locations or sounds), some of which match the item n back.",
+    "task_facets": {},
     "candidates": [
       "cand_setting__n_level"
     ],
     "variants": [
       {
         "variant_id": "hedvar_n_back__original_form",
-        "name": "N-Back Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Letter N-Back",
+        "description": "Letters appear one at a time. The participant presses a key whenever the letter on the screen is the same as the one shown n letters earlier, for example two back, and does not respond otherwise.",
+        "comparison": "Letters that match the one n back against letters that do not, at different levels of n.",
+        "rules": {
+          "target_stimulus_rate": "rare"
+        },
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_n_back__spatial_n_back",
-        "name": "Spatial N-Back",
-        "note": "A square appears at grid positions and the match is on position n back rather than identity.",
-        "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "stimulus_type": [
-            "shapes"
-          ],
           "stimulus_modality": [
             "visual"
+          ],
+          "stimulus_type": [
+            "letters"
           ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A stream of letters, some of which match the letter n back."
+      },
+      {
+        "variant_id": "hedvar_n_back__spatial_n_back",
+        "name": "Spatial N-Back",
+        "description": "A square appears at one grid position after another. The participant presses a key whenever the square is at the same position as n steps earlier.",
+        "comparison": "Positions that match the one n back against positions that do not.",
+        "rules": {
+          "target_stimulus_rate": "rare"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A square that appears at positions on a grid, some matching the position n back.",
         "hed_process_ids": [
           "hed_spatial_working_memory"
         ]
@@ -15011,10 +15401,14 @@
       {
         "variant_id": "hedvar_n_back__emotional_n_back",
         "name": "Emotional N-Back",
-        "note": "The items are emotional faces or words and the match n back is on identity or on expression.",
+        "description": "Emotional faces or words appear one at a time. The participant presses a key whenever the current one matches the one n steps back, in who it is or in the expression it shows.",
+        "comparison": "Emotional faces or words that match the one n back against those that do not.",
+        "rules": {
+          "target_stimulus_rate": "rare"
+        },
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
+          "stimulus_modality": [
+            "visual"
           ],
           "stimulus_type": [
             "faces",
@@ -15026,14 +15420,18 @@
           "social_aspect": [
             "social_stimuli"
           ],
-          "stimulus_modality": [
-            "visual"
-          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A stream of emotional faces or words, some matching the item n back in identity or expression.",
         "hed_process_ids": [
           "hed_emotion_recognition"
         ]
@@ -15041,22 +15439,30 @@
       {
         "variant_id": "hedvar_n_back__fractal_object_n_back",
         "name": "Fractal/Object N-Back",
-        "note": "The items are unnameable patterns so they cannot be rehearsed verbally.",
+        "description": "Unnameable patterns appear one at a time, so they cannot be rehearsed in words. The participant presses a key whenever the pattern matches the one n steps back.",
+        "comparison": "Patterns that match the one n back against patterns that do not.",
+        "rules": {
+          "target_stimulus_rate": "rare"
+        },
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
+          "stimulus_modality": [
+            "visual"
           ],
           "stimulus_type": [
             "abstract_patterns"
           ],
-          "stimulus_modality": [
-            "visual"
-          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A stream of unnameable fractal patterns, some matching the pattern n back.",
         "hed_process_ids": [
           "hed_visual_working_memory"
         ]
@@ -15064,21 +15470,40 @@
       {
         "variant_id": "hedvar_n_back__adaptive_n_back",
         "name": "Adaptive N-Back",
-        "note": "The level n rises or falls between blocks to hold each participant near a target accuracy.",
+        "description": "Letters appear one at a time and the participant presses a key whenever a letter matches the one n back. Between blocks n goes up after a block done well and down after a block done poorly, to keep each participant near a set level of accuracy.",
+        "comparison": "Blocks at a level of n that follows the participant's performance against blocks at a fixed n.",
+        "rules": {
+          "target_stimulus_rate": "rare"
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A stream of letters, some matching the letter n back, with n changed between blocks."
       },
       {
         "variant_id": "hedvar_n_back__auditory_n_back",
         "name": "Auditory N-Back",
-        "note": "The items are heard (tones or spoken letters) rather than seen.",
+        "description": "Tones or spoken letters are heard one at a time. The participant presses a key whenever the current one is the same as the one n steps back.",
+        "comparison": "Sounds that match the one n back against sounds that do not.",
+        "rules": {
+          "target_stimulus_rate": "rare"
+        },
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
           "stimulus_modality": [
             "auditory"
           ],
@@ -15089,8 +15514,15 @@
           "task_io_device": [
             "headphones",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A stream of tones or spoken letters, some matching the item n back.",
         "hed_process_ids": [
           "hed_auditory_perception",
           "hed_speech_perception"
@@ -15321,12 +15753,12 @@
     "aliases": [
       "Dual N-Back"
     ],
-    "short_definition": "Two streams, a position and a spoken letter, run at once, and each item of each stream is compared to the one n items back.",
-    "description": "Two streams run at once: a square moving among grid positions and a spoken letter on each trial. The participant responds separately when the position matches n back and when the letter matches n back. It is used mainly in working memory training studies.",
+    "short_definition": "Two streams of items run at once, and in each the participant responds when the current item matches the one n items back.",
+    "description": "Two streams of items run at the same time, for example a square moving among places on a grid and a spoken letter on each trial. For each stream, the participant responds when the current item is the same as the item n trials back. Raising n raises the memory load.",
     "inclusion_test": {
       "procedure": [
-        "On each trial a square appears at one of several grid positions and a letter is spoken.",
-        "Participants respond separately when the position matches the one N trials back and when the letter matches the one N trials back."
+        "On each trial an item appears in each of two streams, for example a square at a grid position and a spoken letter.",
+        "The participant responds separately for each stream when its current item matches the item n trials back."
       ],
       "manipulations": [
         "Load level (N)"
@@ -15334,47 +15766,52 @@
       "measurements": [
         "Hit rate for each stream",
         "False alarm rate for each stream"
-      ]
+      ],
+      "comparison": "Items that match the item n back in either stream against items that do not, at different levels of n."
     },
     "game_type": "respond_to_rule",
     "rules": {
       "reference": "held_in_mind",
       "response_demand": "withhold_on_some",
-      "rule_asks": "compare",
-      "target_stimulus_rate": "rare"
+      "rule_asks": "compare"
     },
     "motivators": {
       "incentive": [
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual",
-        "auditory"
-      ],
-      "stimulus_type": [
-        "shapes",
-        "letters"
-      ],
-      "task_io_device": [
-        "computer_screen",
-        "headphones",
-        "keys_or_buttons"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "A square at one of several grid positions and a spoken letter on each trial.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_dual_n_back__original_form",
-        "name": "Dual N-Back Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written."
+        "name": "Position-Letter Dual N-Back",
+        "description": "On every trial a square appears at one of several places on a grid and a letter is spoken. The participant responds separately when the position is the one shown n trials back and when the letter is the one spoken n trials back.",
+        "comparison": "Positions and letters that match the item n back against those that do not, at different levels of n.",
+        "rules": {
+          "target_stimulus_rate": "rare"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "shapes",
+            "letters"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "headphones",
+            "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A square at one of several grid positions and a spoken letter on each trial."
       }
     ],
     "candidates": [
@@ -16773,12 +17210,12 @@
       "Operation Span",
       "Shortened OSPAN"
     ],
-    "short_definition": "Alternating arithmetic verification and word/letter memory items; complex-span score indexes working memory capacity under processing load.",
-    "description": "The Operation Span Task is a complex span measure of working memory capacity. Participants alternate between a processing task (verifying simple math equations, e.g., \"Is (2 x 3) + 1 = 8?\") and a memory task (remembering letters or words presented after each equation). After a set of 3-7 equation-letter pairs, participants recall the letters in order. The OSPAN score reflects the ability to maintain memory representations while engaging in concurrent processing - a hallmark of working memory capacity (WMC). OSPAN scores are strong predictors of fluid intelligence, reading comprehension, and general executive function.",
+    "short_definition": "Alternating a simple processing job with remembering items, then recalling the items in order; the score shows working memory capacity under load.",
+    "description": "The participant alternates between a simple processing job, such as checking an equation, judging a sentence or counting shapes, and remembering an item shown after it. After a set of several such pairs the participant recalls the items in order. The score shows how much can be kept in mind while the mind is also busy with something else.",
     "inclusion_test": {
       "procedure": [
-        "Participants alternate between processing a distractor task (verifying math equations) and remembering items (letters or words).",
-        "At the end of each set, they recall items in order."
+        "The participant alternates between a processing job and an item to remember.",
+        "After a set of several such pairs, the participant recalls the items in order."
       ],
       "manipulations": [
         "Set size (2-7)",
@@ -16789,7 +17226,8 @@
       "measurements": [
         "Operation span score (items recalled in correct position)",
         "Processing accuracy (to verify engagement with distractor task)"
-      ]
+      ],
+      "comparison": "Recall of the items in the correct order as the number of items in a set grows, with a processing job between the items."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -16803,18 +17241,10 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "set_size"
     ],
-    "material": "Simple math equations to verify (such as (2 x 3) + 1 = 8), each followed by a letter or word to remember.",
     "combined_with": [
       {
         "game_type": "respond_to_rule",
@@ -16825,9 +17255,13 @@
     "variants": [
       {
         "variant_id": "hedvar_operation_span__original_form",
-        "name": "Operation Span Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Equation-Letter Span",
+        "description": "The participant sees a simple equation such as (2 x 3) + 1 = 8 and clicks whether it is true or false, and then sees a letter to remember. After a set of three to seven pairs they click the remembered letters in the order shown.",
+        "comparison": "Recall of the letters in order as the set grows, with an equation to check between the letters.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "math_expressions",
             "letters"
@@ -16838,14 +17272,22 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Simple math equations to verify, such as (2 x 3) + 1 = 8, each followed by a letter to remember."
       },
       {
         "variant_id": "hedvar_operation_span__reading_span_rspan",
         "name": "Reading Span (RSPAN)",
-        "note": "The interleaved processing task is judging whether a sentence makes sense instead of verifying an equation, with a word or letter to remember after each sentence.",
+        "description": "The participant reads a sentence and judges whether it makes sense, and then sees a word or letter to remember. After a set of sentences they recall the words or letters in order.",
+        "comparison": "Recall in order as the set grows, with a sentence to judge between the items.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "letters",
             "words",
@@ -16857,8 +17299,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Sentences to judge, each followed by a word or letter to remember.",
         "hed_process_ids": [
           "hed_sentence_comprehension"
         ]
@@ -16866,8 +17312,12 @@
       {
         "variant_id": "hedvar_operation_span__symmetry_span_symspan",
         "name": "Symmetry Span (SYMSPAN)",
-        "note": "The processing task is a symmetry judgment and the memoranda are grid positions recalled in order, a spatial version of the same structure.",
+        "description": "The participant judges whether a pattern is symmetrical and then sees a position in a grid to remember. After a set of pairs they recall the positions in order.",
+        "comparison": "Recall of positions in order as the set grows, with a symmetry judgment between the positions.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "abstract_patterns",
             "shapes"
@@ -16878,8 +17328,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Patterns to judge for symmetry, each followed by a position in a grid to remember.",
         "hed_process_ids": [
           "hed_spatial_working_memory"
         ]
@@ -16887,8 +17341,12 @@
       {
         "variant_id": "hedvar_operation_span__counting_span",
         "name": "Counting Span",
-        "note": "The participant counts target shapes in each display and says the total, then recalls the totals in order, so the memoranda are the answers produced by the processing task rather than items presented separately.",
+        "description": "The participant counts the target shapes in each display and says the total. After a set of displays they recall the totals in order, so what is remembered is the answer to each counting job.",
+        "comparison": "Recall of the counts in order as the set grows, with each count produced by the processing job.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes",
             "numbers"
@@ -16899,8 +17357,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Displays of shapes to count, the totals being what must be remembered.",
         "candidates": [
           "cand_uncaptured__operation_span_task__counting_span"
         ]
@@ -16908,8 +17370,12 @@
       {
         "variant_id": "hedvar_operation_span__adaptive_ospan",
         "name": "Adaptive OSPAN",
-        "note": "Set size rises after correct recall and falls after errors so that most trials fall near the participant's limit instead of running a fixed series.",
+        "description": "The participant checks equations and remembers letters as in the equation-letter form, but the number of pairs in a set rises after a correct recall and falls after an error, so that most trials are near the participant's limit.",
+        "comparison": "Sets sized by the participant's performance against a fixed series of set sizes.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "math_expressions",
             "letters"
@@ -16920,8 +17386,12 @@
           ],
           "trial_structure": [
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Simple math equations to verify, each followed by a letter to remember, in sets that change size."
       }
     ],
     "source_task_numbers": [
@@ -21536,13 +22006,12 @@
       "RDK",
       "Dot Motion Task"
     ],
-    "short_definition": "A field of moving dots in which a variable fraction move coherently; direction judgments and RT under varying coherence support drift-diffusion modeling of perceptual decisions.",
-    "description": "The random dot kinematogram presents a field of moving dots in which a variable proportion move coherently in one direction while the remainder move randomly. Participants judge the direction of coherent motion, and the proportion of coherently moving dots parametrically controls task difficulty. This paradigm is the foundational tool for studying perceptual decision-making and has been central to establishing the neural basis of evidence accumulation, linking single-neuron recordings in area MT/V5 and LIP to drift-diffusion models of choice. It bridges sensory processing and decision-making in a way no other paradigm does as cleanly.",
+    "short_definition": "Reporting the direction in which part of a field of moving dots moves together; accuracy and response time across coherence levels show how perceptual decisions are made.",
+    "description": "A field of dots is shown, some of which move together in one direction while the others move at random, and the participant reports the direction of the shared motion. The share of dots that move together sets how hard the choice is, so the task shows how the decision grows from weak evidence. Accuracy and response time across levels of coherence are the measures.",
     "inclusion_test": {
       "procedure": [
-        "A field of moving dots is displayed.",
-        "a proportion move coherently in one direction while the rest move randomly.",
-        "Participants judge the direction of coherent motion."
+        "A field of dots is shown. A proportion of the dots move together in one direction and the rest move at random.",
+        "The participant reports the direction of the shared motion."
       ],
       "manipulations": [
         "Coherence level (% coherent dots)",
@@ -21555,7 +22024,8 @@
         "Accuracy and RT as functions of coherence",
         "Psychometric and chronometric functions",
         "Drift rate and threshold parameters from diffusion model fits"
-      ]
+      ],
+      "comparison": "Fields in which a larger share of the dots move together against fields in which a smaller share do."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -21566,55 +22036,76 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "random_dots"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_alternatives",
       "reward_magnitude",
       "stimulus_intensity"
     ],
-    "material": "A field of moving dots, a variable proportion moving coherently in one direction and the rest randomly.",
-    "combined_with": [
-      {
-        "task": "hedtsk_fixate",
-        "how": "throughout",
-        "note": "Gaze is held on the fixation target while the main game is played."
-      }
-    ],
     "variants": [
       {
         "variant_id": "hedvar_random_dot_kinematogram__original_form",
-        "name": "Random Dot Kinematogram Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Two-Direction Dot Motion",
+        "description": "A field of dots is shown on the screen, some of which move together to one side and the others at random. The participant presses a key for the direction of the shared motion, one of two directions, as fast as they can.",
+        "comparison": "Fields with a larger share of dots moving together against fields with a smaller share.",
+        "combined_with": [
+          {
+            "task": "hedtsk_fixate",
+            "how": "throughout",
+            "note": "Gaze is held on the fixation target while the main game is played."
+          }
+        ],
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "random_dots"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A field of moving dots, a variable proportion moving together in one direction and the rest at random."
       },
       {
         "variant_id": "hedvar_random_dot_kinematogram__pulse_paradigm",
         "name": "Pulse Paradigm",
-        "note": "The display stays at zero or low coherence and a brief 100 ms burst of coherent motion is inserted at a chosen moment.",
+        "description": "The dots stay at zero or low coherence, and a brief burst of coherent motion lasting 100 ms is inserted at a chosen moment of the trial. The participant reports the direction of the motion.",
+        "comparison": "Pulses of coherent motion at different moments of a trial, in how far each sways the choice.",
+        "combined_with": [
+          {
+            "task": "hedtsk_fixate",
+            "how": "throughout",
+            "note": "Gaze is held on the fixation target while the main game is played."
+          }
+        ],
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "random_dots"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A field of dots at zero or low coherence with a brief 100 ms burst of coherent motion.",
         "candidates": [
           "cand_uncaptured__random_dot_kinematogram_task__pulse_paradigm"
         ]
@@ -21622,14 +22113,35 @@
       {
         "variant_id": "hedvar_random_dot_kinematogram__multi_alternative_motion_discrimination",
         "name": "Multi-Alternative Motion Discrimination",
-        "note": "The coherent motion can be in one of four or more directions and the participant indicates which, often with an eye movement.",
+        "description": "The shared motion can be in any one of four or more directions, and the participant indicates which, often by looking toward it.",
+        "comparison": "Choices among four or more directions against choices between two.",
+        "combined_with": [
+          {
+            "task": "hedtsk_fixate",
+            "how": "throughout",
+            "note": "Gaze is held on the fixation target while the main game is played."
+          }
+        ],
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "random_dots"
+          ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons",
             "eye_tracker"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A field of dots in which the coherent motion goes in one of four or more directions."
       }
     ],
     "source_task_numbers": [
@@ -25433,11 +25945,12 @@
       "Sternberg Memory Scanning",
       "Memory Search Task"
     ],
-    "short_definition": "Short memory set followed by a probe; yes/no judgment of set membership. RT typically scales linearly with set size.",
-    "description": "The Sternberg task measures the speed of short-term memory scanning. On each trial, participants encode a brief study list of 1-6 items, then after a retention interval, judge whether a test probe was in the studied list. The critical finding is that RT increases linearly with memory set size for both positive and negative probes, suggesting serial exhaustive scanning. The slope of the RT-by-set-size function indexes memory scanning speed, while the intercept indexes stimulus encoding and response execution time.",
+    "short_definition": "Saying whether a probe item was in a small memory set studied a moment before; response time across set sizes shows the speed of memory scanning.",
+    "description": "The participant studies a small set of items, such as digits, and after a short delay a single probe item appears. The participant says whether the probe was in the set. Response time rises with the size of the set, and the slope shows how fast the memory set is scanned.",
     "inclusion_test": {
       "procedure": [
-        "Participants memorize a small set of items (1-6 digits or letters), then a probe appears and they indicate whether it was in the memory set."
+        "The participant studies a small set of items, one to six digits or letters.",
+        "After a short delay a probe item appears, and the participant says whether it was in the set."
       ],
       "manipulations": [
         "Set size (1-6)",
@@ -25449,7 +25962,8 @@
         "RT as a function of set size (slope = scanning rate, ~38 ms/item)",
         "Intercept",
         "Accuracy"
-      ]
+      ],
+      "comparison": "Larger memory sets against smaller ones, and probes that were in the set against probes that were not, in response time."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -25461,42 +25975,62 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "set_size",
       "stimulus_intensity"
     ],
-    "material": "A memory set of 1-6 digits or letters, shown or spoken, followed by a single probe item.",
     "variants": [
       {
         "variant_id": "hedvar_sternberg_item_recognition__original_form",
-        "name": "Sternberg Item Recognition Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written."
+        "name": "Visual Digit Sternberg",
+        "description": "On each trial a set of one to six digits is shown one at a time and then removed. After a short pause a single digit appears, and the participant presses one key if it was in the set and another if it was not.",
+        "comparison": "Larger memory sets against smaller ones, and probes that were in the set against probes that were not.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A memory set of 1-6 digits followed by a single probe digit."
       },
       {
         "variant_id": "hedvar_sternberg_item_recognition__auditory_sternberg",
         "name": "Auditory Sternberg",
-        "note": "The set and the probe are spoken through headphones instead of displayed.",
+        "description": "The memory set and the probe are spoken through headphones instead of shown, and the participant presses a key to say whether the probe was in the set.",
+        "comparison": "Spoken sets and probes against shown ones.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "letters"
           ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons"
           ],
-          "stimulus_type": [
-            "numbers",
-            "letters"
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A memory set of spoken digits or letters followed by a spoken probe.",
         "hed_process_ids": [
           "hed_speech_perception"
         ]
@@ -25504,22 +26038,30 @@
       {
         "variant_id": "hedvar_sternberg_item_recognition__cross_modal_sternberg",
         "name": "Cross-Modal Sternberg",
-        "note": "The set is presented in one modality and the probe in the other, so the match is made on identity rather than on the item's look or sound.",
+        "description": "The set is shown in one sense and the probe is given in the other, for example seen digits and a spoken probe, so the match has to be made on identity and not on how the item looks or sounds.",
+        "comparison": "Sets and probes in different senses against sets and probes in the same sense.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
             "auditory"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "letters"
           ],
           "task_io_device": [
             "computer_screen",
             "headphones",
             "keys_or_buttons"
           ],
-          "stimulus_type": [
-            "numbers",
-            "letters"
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A memory set shown or spoken, followed by a probe in the other sense.",
         "hed_process_ids": [
           "hed_speech_perception"
         ]
@@ -25527,7 +26069,8 @@
       {
         "variant_id": "hedvar_sternberg_item_recognition__sternberg_with_ignored_items",
         "name": "Sternberg with Ignored Items",
-        "note": "Items to be ignored are mixed into the study series and marked by a cue such as their color; some probes may match them.",
+        "description": "Some items in the study series are marked, for example by their color, as items to ignore. The participant remembers the others and says whether the probe was one of them, although some probes match an ignored item.",
+        "comparison": "Probes that match an ignored item against probes that match no item shown.",
         "rules": {
           "study_instruction": "remember_or_forget_by_cue"
         },
@@ -25542,8 +26085,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A series of digits or letters in which the items to ignore are marked, followed by a probe.",
         "hed_process_ids": [
           "hed_interference_control"
         ]
@@ -25551,7 +26101,8 @@
       {
         "variant_id": "hedvar_sternberg_item_recognition__sternberg_with_delay_distractors",
         "name": "Sternberg with Delay Distractors",
-        "note": "Extra items that are not to be remembered are shown during the delay, and some probes match them.",
+        "description": "Extra items that are not to be remembered are shown during the delay, and the participant says whether the probe was in the memory set. Some probes match the extra items.",
+        "comparison": "Probes that match an item shown during the delay against probes that match no item shown.",
         "rules": {
           "interval_filler": "interference_list"
         },
@@ -25566,8 +26117,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A memory set, extra items shown during the delay, and a probe.",
         "hed_process_ids": [
           "hed_interference_control"
         ]
@@ -25575,7 +26133,27 @@
       {
         "variant_id": "hedvar_sternberg_item_recognition__recent_probes_sternberg",
         "name": "Recent-Probes Sternberg",
-        "note": "Some negative probes were members of the previous trial's set, so rejecting them is slower; a negative-probe subtype rather than a change in structure.",
+        "description": "The participant studies a set and judges a probe as usual, but some probes that are not in the present set were in the set of the trial before, which makes them harder to reject.",
+        "comparison": "Probes that were in the previous trial's set against probes that were not, among probes that are not in the present set.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A memory set followed by a probe that may have been in the previous trial's set.",
         "hed_process_ids": [
           "hed_proactive_interference"
         ]
@@ -31094,12 +31672,12 @@
       "Metacontrast Masking",
       "Pattern Masking"
     ],
-    "short_definition": "A brief target is rendered invisible or reduced in visibility by a preceding or following mask; variants include metacontrast, paracontrast, pattern, forward, backward, common-onset, and object-substitution masking.",
-    "description": "Participants attempt to detect or discriminate brief, near-threshold visual stimuli that are rendered difficult to see through low contrast, brief duration, or metacontrast masking (a spatially adjacent, temporally trailing mask that suppresses visibility of the target without overlapping it spatially). The key dependent variable is not only accuracy but the relationship between trial-by-trial detection success and prestimulus brain states - particularly the phase and power of ongoing alpha (~10 Hz) and theta (~7 Hz) oscillations recorded via EEG. This paradigm demonstrates that conscious visual perception is not a passive, deterministic process but is gated by rhythmic fluctuations in cortical excitability, supporting pulsed-inhibition and perceptual-sampling theories.",
+    "short_definition": "Reporting a visual target made hard to see by a mask or by being brief or faint; how often it is seen shows what it takes for a stimulus to reach awareness.",
+    "description": "A visual target is made hard to see: it is brief or faint, a mask comes before, after or around it, or another image is shown to the other eye. The participant reports whether they saw it, or what it was. How often the target is seen, and how that depends on the mask and its timing, shows what it takes for a stimulus to reach awareness.",
     "inclusion_test": {
       "procedure": [
-        "A brief target stimulus is rendered invisible or reduced in visibility by a temporally adjacent mask.",
-        "Participants detect, identify, or discriminate the target."
+        "A brief or faint visual target is shown, with or without a mask or other suppressing image.",
+        "The participant reports whether they saw the target, or what it was."
       ],
       "manipulations": [
         "Mask type (metacontrast, pattern, backward, forward, common-onset, object-substitution, dichoptic suppression)",
@@ -31115,7 +31693,8 @@
         "Target detection/identification accuracy or d-prime as a function of SOA (U-shaped or monotonic masking functions)",
         "Subjective visibility ratings",
         "Priming effects from unseen targets"
-      ]
+      ],
+      "comparison": "Targets made hard to see, by a mask or by suppression, against targets that are easier to see, in how often they are reported."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -31123,21 +31702,17 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "spatial_separation",
       "stimulus_intensity"
     ],
-    "material": "A brief, near-threshold target with a mask before or after it (metacontrast, pattern and other mask types).",
     "variants": [
       {
         "variant_id": "hedvar_visual_masking__original_form",
-        "name": "Visual Masking Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Metacontrast Masking",
+        "description": "A brief shape is shown at the edge of visibility and is followed by a mask that sits beside it without overlapping it. The participant presses a key to say whether the shape was seen.",
+        "comparison": "A target followed by a mask against the same target alone, or with different delays before the mask.",
         "rules": {
           "competitor": "noise_or_mask",
           "rule_asks": "detect"
@@ -31155,13 +31730,18 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A brief, near-threshold shape with a mask next to it, shown just after it."
       },
       {
         "variant_id": "hedvar_visual_masking__phosphene_detection_at_threshold",
         "name": "Phosphene Detection at Threshold",
-        "note": "A faint flash at threshold on a plain background with no mask at all; the participant reports whether it was seen.",
+        "description": "A faint flash of light is shown on a plain background with no mask, and the participant presses a key to say whether they saw it. The flash is made brighter or fainter to find the threshold.",
+        "comparison": "Flashes at different brightness, to find the faintest one that is seen.",
         "rules": {
           "rule_asks": "detect"
         },
@@ -31179,13 +31759,18 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A faint flash on a plain background."
       },
       {
         "variant_id": "hedvar_visual_masking__tms_evoked_phosphene_detection",
         "name": "TMS-Evoked Phosphene Detection",
-        "note": "A magnetic pulse over the occipital cortex produces the spot of light, with no stimulus at the eye and no mask, and the participant reports whether it was seen.",
+        "description": "A magnetic pulse over the visual cortex makes a spot of light appear, although nothing is shown to the eye and there is no mask. The participant presses a key to say whether they saw it.",
+        "comparison": "Pulses of different strength, or at different moments, against pulses that are not seen.",
         "rules": {
           "rule_asks": "detect"
         },
@@ -31203,13 +31788,18 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A magnetic pulse over the occipital cortex; no stimulus at the eye."
       },
       {
         "variant_id": "hedvar_visual_masking__pattern_masking_at_threshold",
         "name": "Pattern Masking at Threshold",
-        "note": "The mask is a dense pattern covering the target's own location, presented just before or after it.",
+        "description": "A brief target is shown near the threshold of visibility, and a dense pattern that covers the same place is shown just before or after it. The participant reports whether the target was seen.",
+        "comparison": "Targets with a pattern mask against targets without one, at different delays between them.",
         "rules": {
           "competitor": "noise_or_mask",
           "rule_asks": "detect"
@@ -31231,13 +31821,18 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A brief near-threshold target of a shape, a letter or dots, with a dense pattern mask over the same place."
       },
       {
         "variant_id": "hedvar_visual_masking__continuous_flash_suppression_threshold",
         "name": "Continuous Flash Suppression Threshold",
-        "note": "A flashing pattern to one eye suppresses a faint image to the other for seconds, and the participant reports when it breaks through or whether it was present.",
+        "description": "A flashing pattern shown to one eye keeps a faint image shown to the other eye out of sight for seconds. The participant reports when the image breaks through, or whether it was there.",
+        "comparison": "Faint images shown under flashing suppression against images shown without it, in the time they take to be seen.",
         "rules": {
           "competitor": "noise_or_mask",
           "rule_asks": "detect"
@@ -31258,13 +31853,18 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A flashing pattern to one eye and a faint picture or pattern to the other."
       },
       {
         "variant_id": "hedvar_visual_masking__rhythmic_entrainment_detection",
         "name": "Rhythmic Entrainment + Detection",
-        "note": "A regular train of flashes precedes a faint unmasked target and detection is measured against where the target falls in the rhythm; the train is coded as an alerting cue because it carries no information about the target.",
+        "description": "A regular train of flashes is shown, followed by a faint target without a mask, and the participant reports whether the target was seen. The flashes tell nothing about the target.",
+        "comparison": "Targets that come at different points of the rhythm of the flashes, in how often they are seen.",
         "rules": {
           "cue": "alerting_cue",
           "rule_asks": "detect"
@@ -31282,13 +31882,18 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A regular train of flashes followed by a faint target."
       },
       {
         "variant_id": "hedvar_visual_masking__masked_priming_variant",
         "name": "Masked Priming Variant",
-        "note": "The masked item is never reported but primes the response to a later visible target that is classified.",
+        "description": "A masked item is shown that the participant never reports. It is followed by a visible target that the participant classifies, and the unseen item speeds or slows the response.",
+        "comparison": "Masked items that agree with the visible target against masked items that disagree, in the response to the target.",
         "rules": {
           "competitor": "preceding_prime"
         },
@@ -31305,17 +31910,29 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A masked item followed by a visible target to be classified."
       },
       {
         "variant_id": "hedvar_visual_masking__backward_masking_with_attentional_manipulation",
         "name": "Backward Masking with Attentional Manipulation",
-        "note": "The masked target is embedded in a concurrent second task or a rapid stream so that attention is limited when it appears.",
+        "description": "A masked target is shown while the participant is busy with a second job or a rapid stream of items, so that little attention is left for it. The participant reports whether the target was seen.",
+        "comparison": "Masked targets seen with attention used elsewhere against masked targets seen with full attention.",
         "rules": {
           "competitor": "noise_or_mask",
           "rule_asks": "detect"
         },
+        "combined_with": [
+          {
+            "game_type": "respond_to_rule",
+            "how": "in_quick_succession",
+            "note": "A second job draws attention away from the masked target."
+          }
+        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -31329,15 +31946,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "in_quick_succession",
-            "note": "A second job draws attention away from the masked target."
-          }
-        ],
+        "material": "A masked target inside a concurrent second task or a rapid stream.",
         "hed_process_ids": [
           "hed_divided_attention"
         ]
@@ -31345,7 +31959,8 @@
       {
         "variant_id": "hedvar_visual_masking__auditory_backward_masking",
         "name": "Auditory Backward Masking",
-        "note": "A brief tone followed by a noise burst after a variable delay, presence reported.",
+        "description": "A brief tone is played, followed after a variable delay by a burst of noise, and the participant reports whether the tone was there.",
+        "comparison": "A tone followed by noise at different delays against a tone with no noise.",
         "rules": {
           "competitor": "noise_or_mask",
           "rule_asks": "detect"
@@ -31365,8 +31980,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A brief tone followed by a noise burst after a variable delay.",
         "hed_process_ids": [
           "hed_auditory_perception"
         ]
