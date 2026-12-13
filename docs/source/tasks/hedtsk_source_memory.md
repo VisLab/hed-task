@@ -112,16 +112,6 @@ The forms of the task that studies use, each described in full.
 
 - [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Face location memory test: new variant; 7 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Source memory](../processes/long_term_memory.md#hed-source-memory)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Recollection](../processes/long_term_memory.md#hed-recollection)
-- [Familiarity](../processes/long_term_memory.md#hed-familiarity)
-- [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring)
-
 ## Key references
 
 - Johnson, M. K., Hashtroudi, S., & Lindsay, D. S. (1993). Source monitoring. *Psychological Bulletin*, 114(1), 3-28. ([DOI](https://doi.org/10.1037/0033-2909.114.1.3), [PubMed](https://pubmed.ncbi.nlm.nih.gov/8346328/))

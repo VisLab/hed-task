@@ -146,15 +146,6 @@ The forms of the task that studies use, each described in full.
 - [Del Cul et al. (2007)](../papers/del_cul_2007_brain_dynamics_underlying.md), Masked digit: comparison with 5, then subjective visibility rating: new variant; 4 differences (draft model)
 - [Mathewson et al. (2009)](../papers/mathewson_2009_prestimulus_alpha_phase.md), Metacontrast masking target detection: base form; 1 difference (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Masking](../processes/awareness_agency_and_metacognition.md#hed-masking)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-- [Perceptual awareness](../processes/awareness_agency_and_metacognition.md#hed-perceptual-awareness)
-- [Attentional awareness](../processes/awareness_agency_and_metacognition.md#hed-attentional-awareness)
-
 ## Key references
 
 - Mathewson, K. E., Gratton, G., Fabiani, M., Beck, D. M., & Ro, T. (2009). To see or not to see: Prestimulus alpha phase predicts visual awareness. *Journal of Neuroscience*, 29(9), 2725-2732. ([DOI](https://doi.org/10.1523/jneurosci.3963-08.2009), [PubMed](https://pubmed.ncbi.nlm.nih.gov/19261866/))

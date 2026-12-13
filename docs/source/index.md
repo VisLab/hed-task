@@ -62,6 +62,7 @@ introduction
 task_model
 process_model
 modeling_process
+tasks_papers_and_datasets
 how_to_use_the_catalog
 ```
 

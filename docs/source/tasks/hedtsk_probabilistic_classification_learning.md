@@ -89,16 +89,6 @@ The forms of the task that studies use, each described in full.
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
-- [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
-- [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
-- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
-- [Procedural memory](../processes/implicit_and_statistical_learning.md#hed-procedural-memory)
-
 ## Key references
 
 - Knowlton, B. J., Squire, L. R., & Gluck, M. A. (1994). Probabilistic classification learning in amnesia. *Learning & Memory*, 1(2), 106-120. ([DOI](https://doi.org/10.1101/lm.1.2.106), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10467589/))

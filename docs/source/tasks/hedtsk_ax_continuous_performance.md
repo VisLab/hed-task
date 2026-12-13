@@ -71,19 +71,6 @@ The forms of the task that studies use, each described in full.
 
 - [Cavanagh et al. (2020)](../papers/cavanagh_2019_joint_analysis_frontal.md), DPX: new variant; 3 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
-- [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting)
-- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
-- [Goal maintenance](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-goal-maintenance)
-- [Proactive control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-proactive-control)
-- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
-
 ## Key references
 
 - Carter, C. S., Braver, T. S., Barch, D. M., Botvinick, M. M., Noll, D., & Cohen, J. D. (1998). Anterior cingulate cortex, error detection, and the online monitoring of performance. *Science*, 280(5364), 747-749. ([DOI](https://doi.org/10.1126/science.280.5364.747), [PubMed](https://pubmed.ncbi.nlm.nih.gov/9563953/))

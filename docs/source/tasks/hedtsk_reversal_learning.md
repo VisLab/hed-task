@@ -81,15 +81,6 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
-- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
-- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
-- [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-
 ## Key references
 
 - Dias, R., Robbins, T. W., & Roberts, A. C. (1996). Dissociation in prefrontal cortex of affective and attentional shifts. *Nature*, 380(6569), 69-72. ([DOI](https://doi.org/10.1038/380069a0), [PubMed](https://pubmed.ncbi.nlm.nih.gov/8598908/))

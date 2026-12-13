@@ -724,7 +724,7 @@ trm_558c3350c6a9f	Stop signal task with dot motion discrimination	80		paradigm	n
 trm_5181f83b77fa4	stop signal task with letter naming	110	5	paradigm	close	task	hedtsk_stop_signal	Stop-Signal Task			Stop-signal with letter naming
 trm_5181f863d24f4	stop signal task with pseudo word naming	110	5	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_553fcbbe974ba	stop signal walking task with stroop	440	1	paradigm	close	task	hedtsk_stop_signal	Stop-Signal Task			Walking stop-signal with Stroop
-trm_4f2447dfa5947	stop-change task	138		paradigm	exact	variant	hedtsk_stop_signal	Stop-Signal Task	hedvar_stop_signal__stop_change	Stop-Change Task	
+trm_4f2447dfa5947	stop-change task	138		paradigm	exact	variant	hedtsk_stop_signal	Stop-Signal Task	hedvar_stop_signal__stop_change	Stop-Change	
 tsk_4a57abb949e27	Stroop task	176	4	paradigm	exact	task	hedtsk_stroop	Stroop Task			Primary match from hed_task_to_atlas.tsv
 tsk_ZnDT4SbTZ2Bye	Stroop-like Arrows Task	728	3	paradigm	close	task	hedtsk_stroop	Stroop Task			Arrow Stroop-like task
 tsk_4a57abb949e35	Structured Clinical Interview for Diagnostic and Statistical Manual of Mental Disorders (DSM-IV)	495	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog

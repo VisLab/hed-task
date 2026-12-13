@@ -89,16 +89,6 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Motor sequence learning](../processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning)
-- [Implicit memory](../processes/implicit_and_statistical_learning.md#hed-implicit-memory)
-- [Procedural memory](../processes/implicit_and_statistical_learning.md#hed-procedural-memory)
-- [Motor preparation](../processes/motor_preparation_timing_and_execution.md#hed-motor-preparation)
-- [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
-
 ## Key references
 
 - Nissen, M. J., & Bullemer, P. (1987). Attentional requirements of learning: Evidence from performance measures. *Cognitive Psychology*, 19(1), 1-32. ([DOI](https://doi.org/10.1016/0010-0285(87)90002-8))

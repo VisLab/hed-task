@@ -121,17 +121,6 @@ The forms of the task that studies use, each described in full.
 - [Volpert et al. (2023)](../papers/volpert_2023_characterization_spatiotemporal_dynamics.md), Picture naming task (dataset label picturenaming): base form; 0 differences (draft model)
 - [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Localizer: picture name identification (dataset label loc): base form; 7 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Naming](../processes/language_comprehension_and_production.md#hed-naming)
-- [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access)
-- [Language production](../processes/language_comprehension_and_production.md#hed-language-production)
-- [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
-- [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing)
-- [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
-
 ## Key references
 
 - Levelt, W. J. M., Roelofs, A., & Meyer, A. S. (1999). A theory of lexical access in speech production. *Behavioral and Brain Sciences*, 22(1), 1-38. ([DOI](https://doi.org/10.1017/s0140525x99001776), [PubMed](https://pubmed.ncbi.nlm.nih.gov/11301520/))

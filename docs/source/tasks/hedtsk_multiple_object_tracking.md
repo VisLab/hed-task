@@ -110,16 +110,6 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
-- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
-- [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
-- [Object-based attention](../processes/selective_and_sustained_attention.md#hed-object-based-attention)
-
 ## Key references
 
 - Pylyshyn, Z. W., & Storm, R. W. (1988). Tracking multiple independent targets: Evidence for a parallel tracking mechanism. *Spatial Vision*, 3(3), 179-197. ([DOI](https://doi.org/10.1163/156856888x00122), [PubMed](https://pubmed.ncbi.nlm.nih.gov/3153671/))

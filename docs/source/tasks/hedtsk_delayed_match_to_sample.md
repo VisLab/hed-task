@@ -90,15 +90,6 @@ The forms of the task that studies use, each described in full.
 
 - [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Modified Hariri Hammer task (dataset label haririhammer): base form; 1 difference (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
-- [Recognition](../processes/long_term_memory.md#hed-recognition)
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
-- [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
-
 ## Key references
 
 - Fuster, J. M., & Alexander, G. E. (1971). Neuron activity related to short-term memory. *Science*, 173(3997), 652-654. ([DOI](https://doi.org/10.1126/science.173.3997.652), [PubMed](https://pubmed.ncbi.nlm.nih.gov/4998337/))

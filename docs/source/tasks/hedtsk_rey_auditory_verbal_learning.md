@@ -85,18 +85,6 @@ The forms of the task that studies use, each described in full.
   - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
-- [Recall](../processes/long_term_memory.md#hed-recall)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory)
-- [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
-- [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference)
-- [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
-
 ## Key references
 
 - Lezak, M. D., Howieson, D. B., Bigler, E. D., & Tranel, D. (2012). *Neuropsychological Assessment* (5th ed.). Oxford University Press.

@@ -88,16 +88,6 @@ The forms of the task that studies use, each described in full.
 
 - [Srisrisawang and Müller-Putz (2024)](../papers/srisrisawang_2024_simultaneous_encoding_speed.md), Four-direction center-out reaching with quick or slow speed and near or far distance: new task, compared with the variant "Prism Adaptation Analog"; 3 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Visuomotor adaptation](../processes/motor_preparation_timing_and_execution.md#hed-visuomotor-adaptation)
-- [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
-- [Procedural memory](../processes/implicit_and_statistical_learning.md#hed-procedural-memory)
-- [Error detection](../processes/inhibitory_control_and_conflict_monitoring.md#hed-error-detection)
-- [Motor planning](../processes/motor_preparation_timing_and_execution.md#hed-motor-planning)
-
 ## Key references
 
 - Gabrieli, J. D. E., Corkin, S., Mickel, S. F., & Growdon, J. H. (1993). Intact acquisition and long-term retention of mirror-tracing skill in Alzheimer's disease and in global amnesia. *Behavioral Neuroscience*, 107(6), 899-910. ([DOI](https://doi.org/10.1037/0735-7044.107.6.899), [PubMed](https://pubmed.ncbi.nlm.nih.gov/8136066/))

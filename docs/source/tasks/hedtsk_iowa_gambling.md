@@ -81,7 +81,7 @@ The forms of the task that studies use, each described in full.
   - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-* - <span id="variation-soochow-gambling-task-sgt"></span>Soochow Gambling Task (SGT)
+* - <span id="variation-soochow-gambling-sgt"></span>Soochow Gambling (SGT)
   - A named redesign whose only change is a payoff schedule that pits win frequency against win amount.
   - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
@@ -91,17 +91,6 @@ The forms of the task that studies use, each described in full.
 ## Studies compared with this task
 
 - [Yeung and Sanfey (2004)](../papers/yeung_2004_independent_coding_reward.md), Gambling game with two colored cards (chosen and alternative outcomes): new variant; 3 differences (draft model)
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
-- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
-- [Risk processing](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing)
-- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
-- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
-- [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
 
 ## Key references
 

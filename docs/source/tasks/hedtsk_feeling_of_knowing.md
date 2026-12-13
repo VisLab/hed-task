@@ -82,15 +82,6 @@ The forms of the task that studies use, each described in full.
   - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Feeling of knowing](../processes/awareness_agency_and_metacognition.md#hed-feeling-of-knowing)
-- [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Familiarity](../processes/long_term_memory.md#hed-familiarity)
-
 ## Key references
 
 - Hart, J. T. (1965). Memory and the feeling-of-knowing experience. *Journal of Educational Psychology*, 56(4), 208-216. ([DOI](https://doi.org/10.1037/h0022263), [PubMed](https://pubmed.ncbi.nlm.nih.gov/5825050/))

@@ -66,15 +66,6 @@ The forms of the task that studies use, each described in full.
   - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Insight](../processes/reasoning_and_problem_solving.md#hed-insight)
-- [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing)
-- [Semantic knowledge](../processes/language_comprehension_and_production.md#hed-semantic-knowledge)
-- [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access)
-
 ## Key references
 
 - Mednick, S. A. (1962). The associative basis of the creative process. *Psychological Review*, 69(3), 220-232. ([DOI](https://doi.org/10.1037/h0048850), [PubMed](https://pubmed.ncbi.nlm.nih.gov/14472013/))

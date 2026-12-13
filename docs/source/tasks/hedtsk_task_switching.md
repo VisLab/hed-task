@@ -106,15 +106,6 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-- [Goal maintenance](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-goal-maintenance)
-- [Proactive control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-proactive-control)
-- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
-
 ## Key references
 
 - Rogers, R. D., & Monsell, S. (1995). Costs of a predictable switch between simple cognitive tasks. *Journal of Experimental Psychology: General*, 124(2), 207-231. ([DOI](https://doi.org/10.1037/0096-3445.124.2.207))

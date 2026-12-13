@@ -98,15 +98,6 @@ The forms of the task that studies use, each described in full.
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Implicit memory](../processes/implicit_and_statistical_learning.md#hed-implicit-memory)
-- [Spatial attention](../processes/selective_and_sustained_attention.md#hed-spatial-attention)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
-
 ## Key references
 
 - Chun, M. M., & Jiang, Y. (1998). Contextual cueing: Implicit learning and memory of visual context guides spatial attention. *Cognitive Psychology*, 36(1), 28-71. ([DOI](https://doi.org/10.1006/cogp.1998.0681), [PubMed](https://pubmed.ncbi.nlm.nih.gov/9679076/))

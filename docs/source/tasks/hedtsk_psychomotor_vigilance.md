@@ -82,15 +82,6 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
-- [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting)
-- [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
-- [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
-
 ## Key references
 
 - Dinges, D. F., & Powell, J. W. (1985). Microcomputer analyses of performance on a portable, simple visual RT task during sustained operations. *Behavior Research Methods, Instruments, & Computers*, 17(6), 652-655. ([DOI](https://doi.org/10.3758/bf03200977))

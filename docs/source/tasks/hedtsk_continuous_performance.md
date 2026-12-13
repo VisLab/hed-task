@@ -118,6 +118,15 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
+* - <span id="variation-mackworth-clock"></span>Mackworth Clock
+  - A clock hand advances in regular steps and sometimes takes a double step. The participant presses a key only for the double step.
+  - - Compares: The rare double step, to which the participant responds, against the frequent single steps.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
 * - <span id="variation-tova-test-of-variables-of-attention"></span>TOVA (Test of Variables of Attention)
 
     Cognitive Atlas: [test of variables of attention](https://www.cognitiveatlas.org/task/id/trm_4da86cdbd9eeb)
@@ -129,16 +138,6 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 ```
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
-- [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting)
-- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
 
 ## Key references
 

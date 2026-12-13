@@ -83,16 +83,6 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Spatial attention](../processes/selective_and_sustained_attention.md#hed-spatial-attention)
-- [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
-- [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
-- [Orienting](../processes/selective_and_sustained_attention.md#hed-orienting)
-
 ## Key references
 
 - MacLeod, C., Mathews, A., & Tata, P. (1986). Attentional bias in emotional disorders. *Journal of Abnormal Psychology*, 95(1), 15-20. ([DOI](https://doi.org/10.1037/0021-843x.95.1.15))

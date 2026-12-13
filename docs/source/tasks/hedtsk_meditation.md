@@ -80,15 +80,6 @@ The forms of the task that studies use, each described in full.
 - [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Meditation block (MED): the variant "Practitioner's Own Practice"; 0 differences (draft model)
 - [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Frontal midline theta neurofeedback with focused-attention meditation (real or sham feedback): new variant; 2 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
-- [Interoceptive awareness](../processes/awareness_agency_and_metacognition.md#hed-interoceptive-awareness)
-- [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
-- [Metacognitive control](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-control)
-
 ## Further references
 
 - Lutz, A., Slagter, H. A., Dunne, J. D., & Davidson, R. J. (2008). Attention regulation and monitoring in meditation. *Trends in Cognitive Sciences*, 12(4), 163-169. ([DOI](https://doi.org/10.1016/j.tics.2008.01.005))
@@ -96,4 +87,10 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [meditation task](https://www.cognitiveatlas.org/task/id/trm_4fb4175126374)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Meditation vs thinking task: [10.82901/nemar.on003969](https://doi.org/10.82901/nemar.on003969) (variation [Practitioner's Own Practice](#variation-practitioner-s-own-practice))
 

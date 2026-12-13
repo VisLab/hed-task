@@ -80,15 +80,6 @@ The forms of the task that studies use, each described in full.
   - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Judgment of learning](../processes/awareness_agency_and_metacognition.md#hed-judgment-of-learning)
-- [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
-- [Metacognitive control](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-control)
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
-
 ## Key references
 
 - Nelson, T. O., & Dunlosky, J. (1991). When people's judgments of learning (JOLs) are extremely accurate at predicting subsequent recall: The 'delayed-JOL effect'. *Psychological Science*, 2(4), 267-270. ([DOI](https://doi.org/10.1111/j.1467-9280.1991.tb00147.x))

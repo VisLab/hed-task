@@ -72,7 +72,7 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-apple-gathering-task"></span>Apple-Gathering Task
+* - <span id="variation-apple-gathering"></span>Apple-Gathering
   - A foraging structure in which each press on a tree yields fewer apples than the last and the participant decides when to leave for the next tree at a travel-time cost, so the choice is stay-or-leave with experienced diminishing returns.
   - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
@@ -93,7 +93,7 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
     - Also engages: [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
-* - <span id="variation-demand-selection-task"></span>Demand Selection Task
+* - <span id="variation-demand-selection"></span>Demand Selection
   - Two unlabeled options lead to the same kind of task, differing only in how often the task switches; nothing is paid and the difference is learned by experience, so the choice weighs effort alone.
   - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
@@ -123,7 +123,7 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-* - <span id="variation-grip-force-effort-task"></span>Grip-Force Effort Task
+* - <span id="variation-grip-force-effort"></span>Grip-Force Effort
   - The effort is a hand-grip squeeze at a stated share of the participant's maximum, accepted or rejected offer by offer or chosen between offers.
   - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
@@ -133,7 +133,7 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-grip-force-device">grip force device</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-* - <span id="variation-progressive-ratio-task"></span>Progressive Ratio Task
+* - <span id="variation-progressive-ratio"></span>Progressive Ratio
   - The two-offer choice is replaced by a single escalating response requirement that the participant may abandon at any time; the breakpoint is the measure.
   - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
@@ -148,16 +148,6 @@ The forms of the task that studies use, each described in full.
 ## Studies compared with this task
 
 - [Hoy et al. (2024)](../papers/hoy_2024_beta_theta_oscillations.md), Effort-based decision making task (apple trees, grip-force effort): base form; 5 differences (draft model)
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Effort allocation](../processes/reward_anticipation_and_motivation.md#hed-effort-allocation)
-- [Valuation](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-valuation)
-- [Reward anticipation](../processes/reward_anticipation_and_motivation.md#hed-reward-anticipation)
-- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
-- [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
 
 ## Key references
 

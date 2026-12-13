@@ -100,16 +100,6 @@ The forms of the task that studies use, each described in full.
 - [Mąka et al. (2026)](../papers/maka_2025_discrepancy_self_report.md), Emotion Processing and Regulation Task (dataset label EmotionProcessingandRegulationtask): base form; 2 differences (draft model)
 - [Mąka et al. (2026)](../papers/maka_2025_targeted_neuromodulation_left.md), Emotion Processing and Regulation Task (dataset label EmotionProcessingandRegulationtask): base form; 2 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
-- [Cognitive reappraisal](../processes/emotion_perception_and_regulation.md#hed-cognitive-reappraisal)
-- [Expressive suppression](../processes/emotion_perception_and_regulation.md#hed-expressive-suppression)
-- [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
-- [Executive attention](../processes/inhibitory_control_and_conflict_monitoring.md#hed-executive-attention)
-
 ## Key references
 
 - Gross, J. J. (1998). The emerging field of emotion regulation: An integrative review. *Review of General Psychology*, 2(3), 271-299. ([DOI](https://doi.org/10.1037/1089-2680.2.3.271))

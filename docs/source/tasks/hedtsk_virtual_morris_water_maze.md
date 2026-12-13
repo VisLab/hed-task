@@ -77,16 +77,6 @@ The forms of the task that studies use, each described in full.
 - [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Maze game: base form; 8 differences (draft model)
 - [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Maze start-point memory test: new variant; 3 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
-- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
-
 ## Key references
 
 - Morris, R. G. M. (1984). Developments of a water-maze procedure for studying spatial learning in the rat. *Journal of Neuroscience Methods*, 11(1), 47-60. ([DOI](https://doi.org/10.1016/0165-0270(84)90007-4), [PubMed](https://pubmed.ncbi.nlm.nih.gov/6471907/))
@@ -103,4 +93,10 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [Morris water maze](https://www.cognitiveatlas.org/task/id/trm_4da890a9bd7a3) (close match)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Reward biases spontaneous neural reactivation during sleep: [10.82901/nemar.on003574](https://doi.org/10.82901/nemar.on003574)
 

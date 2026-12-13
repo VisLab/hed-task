@@ -107,15 +107,6 @@ The forms of the task that studies use, each described in full.
     - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Mental rotation](../processes/spatial_cognition_and_navigation.md#hed-mental-rotation)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-- [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
-- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
-
 ## Key references
 
 - Shepard, R. N., & Metzler, J. (1971). Mental rotation of three-dimensional objects. *Science*, 171(3972), 701-703. ([DOI](https://doi.org/10.1126/science.171.3972.701), [PubMed](https://pubmed.ncbi.nlm.nih.gov/5540314/))

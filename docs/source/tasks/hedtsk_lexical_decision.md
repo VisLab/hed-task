@@ -113,16 +113,6 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access)
-- [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition)
-- [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing)
-- [Reading](../processes/language_comprehension_and_production.md#hed-reading)
-- [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
-
 ## Key references
 
 - Meyer, D. E., & Schvaneveldt, R. W. (1971). Facilitation in recognizing pairs of words: Evidence of a dependence between retrieval operations. *Journal of Experimental Psychology*, 90(2), 227-234. ([DOI](https://doi.org/10.1037/h0031564), [PubMed](https://pubmed.ncbi.nlm.nih.gov/5134329/))

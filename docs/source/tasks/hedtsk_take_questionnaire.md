@@ -71,16 +71,6 @@ The forms of the task that studies use, each described in full.
 
 - [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FaceRecognition: unclear, compared with the base form; 1 difference (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Autobiographical memory](../processes/long_term_memory.md#hed-autobiographical-memory)
-- [Self-referential processing](../processes/awareness_agency_and_metacognition.md#hed-self-referential-processing)
-- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
-
 ## Further references
 
 - Bowling, A. (2005). Mode of questionnaire administration can have serious effects on data quality. *Journal of Public Health*, 27(3), 281-291. ([DOI](https://doi.org/10.1093/pubmed/fdi031))

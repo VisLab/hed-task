@@ -103,14 +103,6 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Sense of agency](../processes/awareness_agency_and_metacognition.md#hed-sense-of-agency)
-- [Motor planning](../processes/motor_preparation_timing_and_execution.md#hed-motor-planning)
-- [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
-
 ## Key references
 
 - Haggard, P., Clark, S., & Kalogeras, J. (2002). Voluntary action and conscious awareness. Nature Neuroscience, 5(4), 382-385. ([DOI](https://doi.org/10.1038/nn827), [PubMed](https://pubmed.ncbi.nlm.nih.gov/11896397/))

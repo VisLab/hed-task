@@ -81,16 +81,6 @@ The forms of the task that studies use, each described in full.
 
 - [Vianney et al. (2025)](../papers/vianney_2025_eeg_data_quality.md), Raven's progressive matrix task (dataset label pc): base form; 2 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Inductive reasoning](../processes/reasoning_and_problem_solving.md#hed-inductive-reasoning)
-- [Analogical reasoning](../processes/reasoning_and_problem_solving.md#hed-analogical-reasoning)
-- [Pattern recognition](../processes/face_and_object_perception.md#hed-pattern-recognition)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
-
 ## Key references
 
 - Carpenter, P. A., Just, M. A., & Shell, P. (1990). What one intelligence test measures: A theoretical account of the processing in the Raven Progressive Matrices Test. *Psychological Review*, 97(3), 404-431. ([DOI](https://doi.org/10.1037/0033-295x.97.3.404), [PubMed](https://pubmed.ncbi.nlm.nih.gov/2381998/))

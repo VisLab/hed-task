@@ -1074,21 +1074,6 @@ def _write_task_page(
         parts.extend(f"- {line}\n" for line in studies)
         parts.append("\n")
 
-    if hed_process_ids:
-        parts.append("## Cognitive processes\n\n")
-        parts.append("This task is designed to engage the following processes:\n\n")
-        for pid in hed_process_ids:
-            proc = processes_by_id.get(pid)
-            if proc is None:
-                print(
-                    f"WARNING: process '{pid}' referenced by task '{hedtsk_id}' not found in process_details.json",
-                    file=sys.stderr,
-                )
-                parts.append(f"- `{pid}`\n")
-            else:
-                parts.append(f"- {process_link(pid, proc['process_name'], primary_category(proc), 'tasks')}\n")
-        parts.append("\n")
-
     key_refs, further_refs = split_references(task)
     _references(parts, "Key references", key_refs)
     _references(parts, "Further references", further_refs)

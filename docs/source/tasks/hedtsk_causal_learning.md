@@ -85,15 +85,6 @@ The forms of the task that studies use, each described in full.
     - Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (The outcome is predicted on each trial before it is shown)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Causal reasoning](../processes/reasoning_and_problem_solving.md#hed-causal-reasoning)
-- [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
-- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
-- [Probability judgment](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-probability-judgment)
-
 ## Key references
 
 - Shanks, D. R., & Dickinson, A. (1987). Associative accounts of causality judgment. *Psychology of Learning and Motivation*, 21, 229-261. ([DOI](https://doi.org/10.1016/s0079-7421(08)60030-4))

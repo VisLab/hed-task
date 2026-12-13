@@ -5,14 +5,15 @@
 
 **Also known as:** AST, Antisaccade, Anti-Saccade
 
-The Anti-Saccade Task measures voluntary control over reflexive eye movements. Participants fixate centrally while a peripheral stimulus suddenly appears in the left or right visual field. Instead of looking toward the stimulus (the reflexive prosaccade), participants must look in the opposite direction (antisaccade). This requires inhibiting the automatic orienting response and generating a volitional saccade. Performance is measured by antisaccade accuracy, latency, and the rate of prosaccadic intrusions (errors). The task indexes voluntary oculomotor control and prefrontal inhibitory function.
+The participant fixates a central point while a stimulus appears suddenly in the periphery, and must look away from it, to the mirror-opposite place, instead of at it. Looking at the stimulus is the reflexive response and has to be suppressed; the share of errors toward the stimulus and the time taken to look away measure voluntary control over eye movements. Forms add a control in which the participant looks toward the stimulus.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A peripheral cue appears. Participants must suppress the reflexive saccade toward it and instead generate a voluntary saccade to the mirror-opposite location.
+- Does: The participant holds gaze on a central fixation point. A stimulus appears in the periphery and the participant moves their eyes by a rule that is set in advance or cued: usually to the mirror-opposite place (antisaccade), or toward the stimulus (prosaccade).
+- Compares: Eye movements made away from the stimulus (antisaccades) against eye movements made toward it (prosaccades).
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Cue: Depends on the variation
 - Reference: Depends on the variation
@@ -23,12 +24,8 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-eccentricity">eccentricity</a>
 - Combined with: <a href="vocabulary.html#how-chained">chained</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target until the peripheral target appears)
-- Material: A central fixation point and a stimulus that appears suddenly in the left or right periphery.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -63,6 +60,12 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -70,35 +73,41 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-anti-saccade-task-original-form"></span>Anti-Saccade Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-blocked-pro-anti-saccade"></span>Blocked Pro/Anti-Saccade
-  - Prosaccade and antisaccade trials are run in separate blocks, so within each block the rule is fixed and the task alternates between the base form and the prosaccade control.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
+  - Look-toward trials and look-away trials are run in separate blocks, so the rule is fixed within each block.
+  - - Compares: Blocks in which the participant looks away against blocks in which the participant looks toward.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+* - <span id="variation-dot-anti-saccade"></span>Dot Anti-Saccade
+  - A central point is fixated and a dot appears suddenly at the left or the right. The participant looks to the mirror-opposite side.
+  - - Compares: Saccades away from the dot against reflexive saccades toward it, which are the errors.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-double-step-anti-saccade"></span>Double-Step Anti-Saccade
-  - A second cue arrives, or the target jumps, while the first saccade is being planned or executed, so the participant must re-program a response already under way.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
+  - A second stimulus appears, or the target jumps, while the first look is being planned or has begun, and the participant must redirect the look.
+  - - Compares: Looks after a jump or a second stimulus against looks without one.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Motor planning](../processes/motor_preparation_timing_and_execution.md#hed-motor-planning)
 * - <span id="variation-emotional-anti-saccade"></span>Emotional Anti-Saccade
-  - The peripheral cue is an emotional face or picture instead of a dot; the look-away rule is unchanged.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
+  - The stimulus that appears in the periphery is an emotional face or picture instead of a dot, and the participant looks to the mirror-opposite side.
+  - - Compares: Looks away from emotional stimuli against looks away from neutral ones.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
 * - <span id="variation-interleaved-pro-anti-saccade"></span>Interleaved Pro/Anti-Saccade
-  - Look-toward and look-away trials are mixed in one block and a per-trial cue (often fixation color) says which rule applies.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+  - Look-toward and look-away trials are mixed in one block, and on each trial a cue, often the color of the fixation point, says which to do.
+  - - Compares: Look-away trials against look-toward trials, mixed in one block.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
@@ -107,8 +116,9 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-memory-guided-anti-saccade"></span>Memory-Guided Anti-Saccade
 
     Cognitive Atlas: [memory guided saccade task](https://www.cognitiveatlas.org/task/id/trm_4f2457d94fd93)
-  - The cue disappears, its location is held in memory through a delay, and the look-away saccade is made to the remembered mirror location on a later signal.
-  - - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
+  - The stimulus disappears, and after a delay and a signal the participant looks to the remembered mirror-opposite location.
+  - - Compares: Looks away made from memory against looks away made while the stimulus is visible.
+    - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
@@ -117,23 +127,13 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-prosaccade-control-condition"></span>Prosaccade (Control Condition)
 
     Cognitive Atlas: [visually guided saccade task](https://www.cognitiveatlas.org/task/id/trm_4f24108555294) (close match)
-  - The same display but the participant looks toward the cue, so the opposite-response demand is dropped.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+  - The same display as the anti-saccade task, but the participant looks toward the dot.
+  - - Compares: Saccades toward the dot, as the baseline for saccades away from it in the other forms.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 ```
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Antisaccade](../processes/motor_preparation_timing_and_execution.md#hed-antisaccade)
-- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-- [Saccade](../processes/motor_preparation_timing_and_execution.md#hed-saccade)
-- [Executive attention](../processes/inhibitory_control_and_conflict_monitoring.md#hed-executive-attention)
-- [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
-- [Motor preparation](../processes/motor_preparation_timing_and_execution.md#hed-motor-preparation)
 
 ## Key references
 

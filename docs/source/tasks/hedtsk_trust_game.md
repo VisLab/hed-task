@@ -93,16 +93,6 @@ The forms of the task that studies use, each described in full.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
-- [Reciprocity](../processes/social_cognition_and_strategic_social_choice.md#hed-reciprocity)
-- [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
-- [Risk processing](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing)
-- [Cooperation](../processes/social_cognition_and_strategic_social_choice.md#hed-cooperation)
-
 ## Key references
 
 - Berg, J., Dickhaut, J., & McCabe, K. (1995). Trust, reciprocity, and social history. *Games and Economic Behavior*, 10(1), 122-142. ([DOI](https://doi.org/10.1006/game.1995.1027))

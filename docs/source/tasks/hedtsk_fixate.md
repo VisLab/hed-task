@@ -13,15 +13,10 @@ What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: Participant maintains gaze on a fixation target for the block, with no other stimulus to process and no response to make. Or, participant holds gaze on the target throughout the trials of another task while performing that task.
+- Compares: Looking at the fixation target during the block against the blocks of other tasks it serves as a baseline for.
 - Game type: <a href="vocabulary.html#game-hold-state">Hold a state</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
-- Material: A fixation cross or dot at the center of the screen, on a blank or static background.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -48,23 +43,23 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+The variation also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 25 75
 :header-rows: 1
 
 * - Variation
   - Description
-* - <span id="variation-fixate-task-original-form"></span>Fixate Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+* - <span id="variation-fixation-cross-block"></span>Fixation Cross Block
+  - A fixation cross or dot is shown at the center of a blank or static background for the whole block. The participant keeps looking at it and makes no response.
 ```
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
-- [Goal maintenance](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-goal-maintenance)
-- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
 
 ## Further references
 

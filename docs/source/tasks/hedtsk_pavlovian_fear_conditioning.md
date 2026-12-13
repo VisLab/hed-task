@@ -132,16 +132,6 @@ The forms of the task that studies use, each described in full.
 - [Miltner et al. (1999)](../papers/miltner_1999_coherence_gamma_band.md), Differential classical conditioning with colored room lights and painful shock: base form; 3 differences (draft model)
 - [Pavlov et al. (2026)](../papers/pavlov_2026_contingency_awareness_shapes.md), Semantic fear conditioning (dataset label conditioning): new variant; 7 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Pavlovian conditioning](../processes/associative_learning_and_reinforcement.md#hed-pavlovian-conditioning)
-- [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
-- [Extinction](../processes/associative_learning_and_reinforcement.md#hed-extinction)
-- [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
-- [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
-
 ## Key references
 
 - LeDoux, J. E. (2000). Emotion circuits in the brain. *Annual Review of Neuroscience*, 23, 155-184. ([DOI](https://doi.org/10.1146/annurev.neuro.23.1.155), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10845062/))

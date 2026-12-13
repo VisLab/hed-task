@@ -153,16 +153,6 @@ The forms of the task that studies use, each described in full.
 - [Duan et al. (2025)](../papers/duan_2025_electrophysiological_signatures_underlying.md), Object-location association task with sound cues replayed during sleep (dataset labels learning and sleeptmr): new variant; 8 differences (draft model)
 - [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Structure learning with path memory tests (dataset label struct): new variant; 9 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
-- [Declarative memory](../processes/long_term_memory.md#hed-declarative-memory)
-
 ## Key references
 
 - de Rover, M., Pironti, V. A., McCabe, J. A., et al. (2011). Hippocampal dysfunction in patients with mild cognitive impairment: A functional neuroimaging study of a visuospatial paired associates learning task. *Neuropsychologia*, 49(7), 2060-2070. ([DOI](https://doi.org/10.1016/j.neuropsychologia.2011.03.037), [PubMed](https://pubmed.ncbi.nlm.nih.gov/21477602/))
@@ -185,8 +175,8 @@ This task is designed to engage the following processes:
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
 
 - Electrophysiological signatures underlying variability in human memory consolidation: raw intracranial EEG (learning and sleep TMR): [10.82901/nemar.nm000374](https://doi.org/10.82901/nemar.nm000374)
-- Electrophysiological signatures underlying variability in human memory consolidation: raw intracranial EEG (learning and sleep TMR): [10.82901/nemar.nm000374](https://doi.org/10.82901/nemar.nm000374)
 - planmemreplay: [10.82901/nemar.on004398](https://doi.org/10.82901/nemar.on004398)
+- Spatial memory and non-invasive closed-loop stimulus timing: [10.82901/nemar.on004706](https://doi.org/10.82901/nemar.on004706)
 
 Datasets that may run the task, not yet checked:
 

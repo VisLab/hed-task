@@ -112,15 +112,6 @@ The forms of the task that studies use, each described in full.
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), MMN: base form; 3 differences (draft model)
 - [Liebherr et al. (2021)](../papers/liebherr_2021_eeg_behavioral_correlates.md), Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus): new variant; 3 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-- [Auditory tone discrimination](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-tone-discrimination)
-- [Pitch perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-pitch-perception)
-- [Acoustic processing](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-acoustic-processing)
-
 ## Key references
 
 - Naatanen, R., Gaillard, A. W. K., & Mantysalo, S. (1978). Early selective-attention effect on evoked potential reinterpreted. *Acta Psychologica*, 42(4), 313-329. ([DOI](https://doi.org/10.1016/0001-6918(78)90006-9), [PubMed](https://pubmed.ncbi.nlm.nih.gov/685709/))
@@ -142,6 +133,7 @@ This task is designed to engage the following processes:
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
 
 - ERP CORE: [10.82901/nemar.nm000132](https://doi.org/10.82901/nemar.nm000132)
+- Runabout: A mobile EEG study of auditory oddball processing in laboratory and real-world conditions: [10.82901/nemar.on003620](https://doi.org/10.82901/nemar.on003620)
 - Cognitive Electrophysiology in Socioeconomic Context in Adulthood: [10.82901/nemar.on005863](https://doi.org/10.82901/nemar.on005863)
 - Cognitive Electrophysiology in Socioeconomic Context in Adulthood: An EEG dataset: [10.82901/nemar.on006018](https://doi.org/10.82901/nemar.on006018)
 - PURSUE MMN Auditory Oddball: [10.82901/nemar.on007069](https://doi.org/10.82901/nemar.on007069)

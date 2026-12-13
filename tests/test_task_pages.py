@@ -114,6 +114,9 @@ class TestTaskPage(TaskPagesTestCase):
     def test_no_sentence_on_which_variations_play_the_same_game(self):
         self.assertNotIn("How the variations differ as games", self.pages[STROOP])
 
+    def test_processes_are_listed_once(self):
+        self.assertEqual(self.pages[STROOP].count("## Cognitive processes"), 1)
+
     def test_datasets_from_task_models_come_before_guesses(self):
         part = self.pages[STROOP].split("### Datasets")[1]
         self.assertIn("- Second [pilot]: [10.1/b](https://doi.org/10.1/b)\n", part)

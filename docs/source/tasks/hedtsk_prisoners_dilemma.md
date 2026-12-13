@@ -142,17 +142,6 @@ The forms of the task that studies use, each described in full.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
-- [Cooperation](../processes/social_cognition_and_strategic_social_choice.md#hed-cooperation)
-- [Competition](../processes/social_cognition_and_strategic_social_choice.md#hed-competition)
-- [Reciprocity](../processes/social_cognition_and_strategic_social_choice.md#hed-reciprocity)
-- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
-- [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
-
 ## Key references
 
 - Rilling, J. K., Gutman, D. A., Zeh, T. R., Pagnoni, G., Berns, G. S., & Kilts, C. D. (2002). A neural basis for social cooperation. *Neuron*, 35(2), 395-405. ([DOI](https://doi.org/10.1016/s0896-6273(02)00755-9), [PubMed](https://pubmed.ncbi.nlm.nih.gov/12160756/))

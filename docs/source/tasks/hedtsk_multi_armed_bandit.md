@@ -121,16 +121,6 @@ The forms of the task that studies use, each described in full.
 - [Hajcak et al. (2006)](../papers/hajcak_2006_feedback_related_negativity.md), Five-door gambling task with a break-even outcome (Experiment 2): new task, compared with the base form; 5 differences (draft model)
 - [Hassall et al. (2022)](../papers/hassall_2022_task_level_value.md), Casino slot-machine gambling task (low-, mid- and high-value casinos): new variant of the variant "Contextual Bandit"; 6 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
-- [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
-- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
-- [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
-- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
-
 ## Key references
 
 - Daw, N. D., O'Doherty, J. P., Dayan, P., Seymour, B., & Dolan, R. J. (2006). Cortical substrates for exploratory decisions in humans. *Nature*, 441, 876-879. ([DOI](https://doi.org/10.1038/nature04766), [PubMed](https://pubmed.ncbi.nlm.nih.gov/16778890/))

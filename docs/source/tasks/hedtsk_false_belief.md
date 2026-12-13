@@ -128,15 +128,6 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-infants">infants</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
-- [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction)
-- [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
-- [Language comprehension](../processes/language_comprehension_and_production.md#hed-language-comprehension)
-
 ## Key references
 
 - Baron-Cohen, S., Leslie, A. M., & Frith, U. (1985). Does the autistic child have a "theory of mind"? *Cognition*, 21(1), 37-46. ([DOI](https://doi.org/10.1016/0010-0277(85)90022-8), [PubMed](https://pubmed.ncbi.nlm.nih.gov/2934210/))

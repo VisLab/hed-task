@@ -77,16 +77,6 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Source memory](../processes/long_term_memory.md#hed-source-memory)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Recollection](../processes/long_term_memory.md#hed-recollection)
-- [Familiarity](../processes/long_term_memory.md#hed-familiarity)
-- [Recognition](../processes/long_term_memory.md#hed-recognition)
-- [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
-- [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
-
 ## Key references
 
 - Tulving, E. (1985). Memory and consciousness. *Canadian Psychology*, 26(1), 1-12. ([DOI](https://doi.org/10.1037/h0080017))

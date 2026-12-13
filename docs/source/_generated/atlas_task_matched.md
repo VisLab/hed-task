@@ -163,7 +163,7 @@
 | [item recognition task](https://www.cognitiveatlas.org/task/id/trm_4da869646e5d1) | `close` | [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md) | - | Item recognition |
 | [Sternberg delayed recognition task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e0c) | `close` | [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md) | - | Delayed recognition form |
 | [stop signal task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e1a) | `exact` | [Stop-Signal Task](../tasks/hedtsk_stop_signal.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [stop-change task](https://www.cognitiveatlas.org/task/id/trm_4f2447dfa5947) | `exact` | [Stop-Signal Task](../tasks/hedtsk_stop_signal.md) | Stop-Change Task | - |
+| [stop-change task](https://www.cognitiveatlas.org/task/id/trm_4f2447dfa5947) | `exact` | [Stop-Signal Task](../tasks/hedtsk_stop_signal.md) | Stop-Change | - |
 | [conditional stop signal task](https://www.cognitiveatlas.org/task/id/trm_4cacf3fbc503b) | `close` | [Stop-Signal Task](../tasks/hedtsk_stop_signal.md) | - | Conditional variant |
 | [Motor Selective Stop Signal Task](https://www.cognitiveatlas.org/task/id/trm_56bbe45003cf7) | `close` | [Stop-Signal Task](../tasks/hedtsk_stop_signal.md) | - | Motor-selective variant |
 | [stimulus selective stop signal task](https://www.cognitiveatlas.org/task/id/trm_56a9123fe580f) | `close` | [Stop-Signal Task](../tasks/hedtsk_stop_signal.md) | - | Stimulus-selective variant |

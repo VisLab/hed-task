@@ -97,15 +97,6 @@ The forms of the task that studies use, each described in full.
 
 - [Eimer et al. (2003)](../papers/eimer_2003_role_spatial_attention.md), Emotion task: new variant; 2 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
-- [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
-- [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
-- [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
-
 ## Key references
 
 - Ekman, P., & Friesen, W. V. (1976). *Pictures of Facial Affect*. Palo Alto, CA: Consulting Psychologists Press.

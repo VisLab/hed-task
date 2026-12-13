@@ -102,16 +102,6 @@ The forms of the task that studies use, each described in full.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Biological motion perception](../processes/face_and_object_perception.md#hed-biological-motion-perception)
-- [Motion perception](../processes/face_and_object_perception.md#hed-motion-perception)
-- [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-- [Pattern recognition](../processes/face_and_object_perception.md#hed-pattern-recognition)
-
 ## Key references
 
 - Johansson, G. (1973). Visual perception of biological motion and a model for its analysis. *Perception & Psychophysics*, 14(2), 201-211. ([DOI](https://doi.org/10.3758/bf03212378))

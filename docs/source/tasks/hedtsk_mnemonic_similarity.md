@@ -111,17 +111,6 @@ The forms of the task that studies use, each described in full.
     - Also engages: [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation)
-- [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion)
-- [Recognition](../processes/long_term_memory.md#hed-recognition)
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
-- [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
-- [Familiarity](../processes/long_term_memory.md#hed-familiarity)
-
 ## Key references
 
 - Kirwan, C. B., & Stark, C. E. L. (2007). Overcoming interference: An fMRI investigation of pattern separation in the medial temporal lobe. *Learning & Memory*, 14(9), 625-633. ([DOI](https://doi.org/10.1101/lm.663507), [PubMed](https://pubmed.ncbi.nlm.nih.gov/17848502/))

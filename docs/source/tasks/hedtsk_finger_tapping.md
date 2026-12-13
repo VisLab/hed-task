@@ -116,15 +116,6 @@ The forms of the task that studies use, each described in full.
 - [Schalk et al. (2004)](../papers/schalk_2004_bci2000_general_purpose.md), Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): new variant; 5 differences (draft model)
 - [Yücel et al. (2025)](../papers/yucel_2025_quantifying_impact_hair.md), Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH): new variant; 5 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
-- [Motor timing](../processes/motor_preparation_timing_and_execution.md#hed-motor-timing)
-- [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
-- [Motor preparation](../processes/motor_preparation_timing_and_execution.md#hed-motor-preparation)
-
 ## Key references
 
 - Witt, S. T., Laird, A. R., & Meyerand, M. E. (2008). Functional neuroimaging correlates of finger-tapping task variations: An ALE meta-analysis. *NeuroImage*, 42(1), 343-356. ([DOI](https://doi.org/10.1016/j.neuroimage.2008.04.025), [PubMed](https://pubmed.ncbi.nlm.nih.gov/18511305/))
@@ -147,7 +138,7 @@ Datasets on [NEMAR](https://nemar.org) that run the task, from the task models o
 
 - Eye-BCI Motor Execution dataset from Guttmann-Flury et al 2025: [10.82901/nemar.nm000227](https://doi.org/10.82901/nemar.nm000227)
 - A multi-modal human neuroimaging dataset for data integration: simultaneous EEG and fMRI acquisition during a motor imagery neurofeedback task: XP1: [10.82901/nemar.on002336](https://doi.org/10.82901/nemar.on002336)
-- InclusionStudy: [10.82901/nemar.on006377](https://doi.org/10.82901/nemar.on006377)
+- EEG Motor Movement/Imagery Dataset: [10.82901/nemar.on004362](https://doi.org/10.82901/nemar.on004362)
 - InclusionStudy: [10.82901/nemar.on006377](https://doi.org/10.82901/nemar.on006377)
 
 Datasets that may run the task, not yet checked:

@@ -5,14 +5,15 @@
 
 **Also known as:** Implicit Association Test, IAT, Implicit Association, Brief IAT, BIAT
 
-Participants rapidly classify stimuli from four categories using two response keys. Two categories are target concepts (e.g., "flowers" vs. "insects") and two are evaluative attributes (e.g., "pleasant" vs. "unpleasant"). In the critical comparison, one block pairs congruent categories on the same key (flowers + pleasant) and another pairs incongruent categories (flowers + unpleasant). The IAT effect - faster responding in the congruent block - is interpreted as reflecting the strength of automatic associations between the concepts and attributes. Greenwald et al. (1998) introduced the IAT as a measure of implicit attitudes, and it has become one of the most widely administered psychological tests, with applications spanning racial bias, self-esteem, clinical anxiety, consumer preferences, and political attitudes.
+The participant sorts items from four categories - two target concepts and two attributes - with two response keys. In some blocks each target concept shares a key with one attribute, and in others with the other attribute. Responding is faster when the pairing fits the participant's associations, and the difference in speed between the pairings is read as the strength of the association between concept and attribute.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants sort stimuli from two target categories (e.g., Black/White faces) and two attribute categories (e.g., pleasant/unpleasant words) using two response keys. Critical comparison is between compatible and incompatible pairings.
+- Does: Items from two target categories and two attribute categories are shown one at a time. The participant assigns each item to its category by a response, under a pairing of target and attribute categories that is set one way in some blocks or trials and the other way in others.
+- Compares: Responding under the pairing of each target category with the attribute expected to go with it (compatible) against responding under the opposite pairing (incompatible).
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Cue: Depends on the variation
 - Response demand: Depends on the variation
@@ -22,10 +23,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
-- Material: Exemplars of two target categories (such as flowers and insects, or Black and White faces) and two attribute categories (pleasant and unpleasant words).
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -59,6 +57,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -67,8 +70,9 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-developmental-child-iat"></span>Developmental / Child IAT
-  - All categories are pictures, instructions are spoken, there are fewer trials, and children sort on large buttons or a touch screen.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+  - Children sort pictures with spoken instructions, on large buttons or a touch screen, in fewer trials. The pairing of target and attribute categories is reversed between blocks.
+  - - Compares: Pairing a target category with pleasant pictures against pairing it with unpleasant pictures.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -76,16 +80,18 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
     - Population: <a href="vocabulary.html#facet-population-children">children</a>
 * - <span id="variation-gender-science-iat"></span>Gender-Science IAT
-  - Male and female names or faces are paired with science and liberal-arts words, so the contrast measures a gender-field stereotype rather than valence.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+  - Male and female names or faces and science and liberal-arts words appear one at a time. The participant presses one key for male items together with science words and the other for female items together with them, in separate blocks.
+  - - Compares: Pairing male with science and female with liberal arts against the reverse pairing.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-* - <span id="variation-go-no-go-association-task-gnat"></span>Go/No-Go Association Task (GNAT)
-  - The participant presses one key for items in the target pairing and withholds for everything else, so detection sensitivity replaces the two-key sort.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+* - <span id="variation-go-no-go-association-gnat"></span>Go/No-Go Association (GNAT)
+  - Items appear one at a time. The participant presses a key for items that belong to a target pairing, for example a category together with pleasant words, and makes no response to all other items.
+  - - Compares: Hits and false alarms when a target category is paired with pleasant words against when it is paired with unpleasant words.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -93,9 +99,10 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-* - <span id="variation-implicit-association-task-original-form"></span>Implicit Association Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+* - <span id="variation-race-iat"></span>Race IAT
+  - Black and White faces and pleasant and unpleasant words appear one at a time. The participant presses one key for Black faces and pleasant words together and the other key for White faces and unpleasant words, and in other blocks the pairing is reversed.
+  - - Compares: Pairing each racial group with pleasant words against pairing it with unpleasant words.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -103,8 +110,9 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-recoding-free-iat-iat-rf"></span>Recoding-Free IAT (IAT-RF)
-  - Four keys, one per category, and a per-trial instruction says which keys are relevant, so the mapping is cued trial by trial instead of fixed for a block.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+  - Four keys are used, one for each category. A prompt on every trial says which keys apply, so the pairing of target and attribute changes from trial to trial instead of from block to block.
+  - - Compares: Responses under one pairing of a target category with an attribute against the other pairing, changing trial by trial.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
@@ -114,8 +122,9 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
 * - <span id="variation-self-esteem-iat"></span>Self-Esteem IAT
-  - Self and other pronouns replace the social target categories, paired with pleasant and unpleasant words.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+  - Words for the self (such as I, me) and for others (such as they, them) appear with pleasant and unpleasant words. The participant sorts them with self sharing a key with pleasant words in some blocks and with unpleasant words in others.
+  - - Compares: Pairing self with pleasant words against pairing self with unpleasant words.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -123,17 +132,6 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Self-referential processing](../processes/awareness_agency_and_metacognition.md#hed-self-referential-processing)
 ```
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Stereotyping](../processes/social_cognition_and_strategic_social_choice.md#hed-stereotyping)
-- [In-group/out-group processing](../processes/social_cognition_and_strategic_social_choice.md#hed-in-group-out-group-processing)
-- [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
-- [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict)
-- [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-- [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
 
 ## Key references
 

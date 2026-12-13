@@ -162,18 +162,6 @@ The forms of the task that studies use, each described in full.
 - [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, single task (rate T2 only): new variant; 1 difference (draft model)
 - [Touryan et al. (2014)](../papers/touryan_2014_estimating_endogenous_changes.md), RSVP image triage task: new variant; 4 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
-- [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
-- [Attentional awareness](../processes/awareness_agency_and_metacognition.md#hed-attentional-awareness)
-- [Perceptual awareness](../processes/awareness_agency_and_metacognition.md#hed-perceptual-awareness)
-- [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
-
 ## Key references
 
 - Raymond, J. E., Shapiro, K. L., & Arnell, K. M. (1992). Temporary suppression of visual processing in an RSVP task: An attentional blink? Journal of Experimental Psychology: Human Perception and Performance, 18(3), 849-860. ([DOI](https://doi.org/10.1037/0096-1523.18.3.849), [PubMed](https://pubmed.ncbi.nlm.nih.gov/1500880/))

@@ -86,15 +86,6 @@ The forms of the task that studies use, each described in full.
 
 - [Accou et al. (2024)](../papers/accou_2024_sparrkulee_speech_evoked.md), Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files): the variant "Speech-in-noise"; 3 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-- [Masking](../processes/awareness_agency_and_metacognition.md#hed-masking)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Perceptual decision making](../processes/perceptual_decision_making_evidence_accumulation.md#hed-perceptual-decision-making)
-
 ## Key references
 
 - Moore, B. C. J. (2012). An Introduction to the Psychology of Hearing (6th ed.). Brill. ([DOI](https://doi.org/10.1007/978-0-230-36409-7_1))
@@ -106,4 +97,10 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [auditory masking task](https://www.cognitiveatlas.org/task/id/trm_551b1b6f6a262)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- SparrKULee: A Speech-Evoked Auditory Response Repository from KU Leuven, Containing the EEG of 85 Participants: [10.82901/nemar.nm000238](https://doi.org/10.82901/nemar.nm000238) (variation [Speech-in-noise](#variation-speech-in-noise))
 

@@ -5,14 +5,15 @@
 
 **Also known as:** Automatic Imitation Task, Automatic Imitation, Brass Imitation Task, Stimulus-Response Compatibility Imitation Task, Action Observation Compatibility Task
 
-The Imitation-Inhibition Task (Brass, Bekkering, Wohlschlager, & Prinz, 2000) measures the involuntary tendency to copy observed actions and the executive cost of suppressing that tendency. Participants are cued to perform a simple action (e.g., lift the index finger when a number '1' appears) while simultaneously viewing a task-irrelevant video of another person's hand performing either the same action (congruent), a different action (incongruent, e.g., lifting the middle finger), or no action (neutral/static hand). The congruency effect -- faster and more accurate responses on congruent than incongruent trials -- indexes automatic imitation, while the interference effect (incongruent minus neutral) specifically indexes the inhibitory cost of suppressing the observed action. The paradigm is grounded in common-coding / ideomotor theory (Prinz, 1997): perceiving an action activates the same motor representations as executing it, creating response conflict when the observed and instructed actions differ. The task has become a standard probe of the human mirror system and self-other distinction. The automatic imitation effect is modulated by animacy (stronger for human than robotic agents), social context (in-group vs. out-group models), empathy, and developmental stage (weaker in young children, inverted-U trajectory). Clinical applications include autism spectrum conditions (mixed findings on reduced automatic imitation) and schizophrenia (impaired self-other distinction).
+The participant makes a simple instructed action while perceiving another person's action that is irrelevant to the task and that either matches the instructed action, differs from it, or is absent. Responses are faster and more accurate when the observed action matches, because perceiving an action activates the same movement; the cost of a mismatch shows how much that tendency has to be suppressed. The task is used to probe automatic imitation and the distinction between self and other.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants perform an instructed action (e.g., finger lift) in response to a symbolic cue while simultaneously observing a task-irrelevant video or animation of another agent performing a congruent, incongruent, or neutral action. Optional: A training phase before the test pairs an observed index-finger lift with a middle-finger response and the reverse.
+- Does: The participant makes an instructed action in response to a cue. At the same time the participant perceives another agent's action, which is irrelevant to the task and matches the instructed action, differs from it, or is absent.
+- Compares: Trials on which the observed action differs from the instructed action against trials on which it matches it or is absent.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Cue: Depends on the variation
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
@@ -22,8 +23,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: Depends on the variation
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: A digit cue (such as 1) naming the finger to lift, shown over a video of another person's hand lifting the same or a different finger or staying still.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -57,6 +56,10 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -64,9 +67,10 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-controlled-imitation-task-reverse"></span>Controlled Imitation Task (Reverse)
-  - Trial by trial the participant is told either to imitate the observed movement or to make the instructed movement regardless, so the rule is cued and switches across trials.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+* - <span id="variation-controlled-imitation-reverse"></span>Controlled Imitation (Reverse)
+  - On each trial the participant is told either to imitate the movement they see or to make the instructed movement regardless, while a video shows a hand lifting the same finger or a different finger.
+  - - Compares: Trials on which the observed movement conflicts with the response against trials on which it agrees, under each of the two instructions.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
     - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
@@ -75,18 +79,20 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-* - <span id="variation-imitation-inhibition-task-original-form"></span>Imitation-Inhibition Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+* - <span id="variation-finger-lift-imitation-inhibition"></span>Finger-Lift Imitation-Inhibition
+  - A digit tells the participant which finger to lift while a video shows another person's hand lifting the same finger, lifting a different finger, or staying still. The participant ignores the video.
+  - - Compares: A hand lifting a different finger than the instructed one against a hand lifting the same finger or staying still.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-kinematic-paradigm-kilner-task"></span>Kinematic Paradigm (Kilner Task)
-  - The participant makes continuous, repeated arm movements while watching a person or a robot move in the same or a perpendicular direction, and the variability of the participant's movement is the measure.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+* - <span id="variation-kinematic-paradigm-kilner"></span>Kinematic Paradigm (Kilner)
+  - The participant repeatedly moves an arm back and forth while watching a person or a robot move an arm in the same direction or at right angles. The steadiness of the participant's own movement is measured.
+  - - Compares: Variability of the participant's movement while watching movement in the same direction against watching movement at right angles.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -94,8 +100,9 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-produce-movement">produce movement</a> (Continuous self-paced arm movements replace the cued finger lifts)
 * - <span id="variation-vocal-stimulus-response-compatibility"></span>Vocal Stimulus-Response Compatibility
-  - The participant hears a syllable while instructed to say the same or a different syllable; the heard syllable is the observed action.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+  - The participant hears a syllable while preparing to say a syllable aloud that is either the same or different. The heard syllable takes the place of the observed action.
+  - - Compares: A heard syllable that differs from the instructed one against a heard syllable that matches it.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-syllables">syllables</a>
@@ -103,14 +110,6 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
 ```
-
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Imitation](../processes/social_cognition_and_strategic_social_choice.md#hed-imitation)
-- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-- [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring)
 
 ## Key references
 

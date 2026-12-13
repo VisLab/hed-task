@@ -112,17 +112,6 @@ The forms of the task that studies use, each described in full.
 - [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Item recognition with confidence judgments (PEERS Experiments 1-3): new variant; 8 differences (draft model)
 - [Keles et al. (2024)](../papers/keles_2024_multimodal_single_neuron.md), Movie watching followed by a recognition memory test (EMU runs): base form; 4 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Recognition](../processes/long_term_memory.md#hed-recognition)
-- [Recollection](../processes/long_term_memory.md#hed-recollection)
-- [Familiarity](../processes/long_term_memory.md#hed-familiarity)
-- [Encoding](../processes/long_term_memory.md#hed-encoding)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
-
 ## Key references
 
 - Mandler, G. (1980). Recognizing: The judgment of previous occurrence. *Psychological Review*, 87(3), 252-271. ([DOI](https://doi.org/10.1037/0033-295x.87.3.252))
@@ -146,4 +135,5 @@ This task is designed to engage the following processes:
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
 
 - Movie watching and recognition memory: depth-electrode macro iEEG from Keles et al. 2024 (DANDI 000623): [10.82901/nemar.nm000357](https://doi.org/10.82901/nemar.nm000357)
+- Penn Electrophysiology of Encoding and Retrieval Study (PEERS): [10.82901/nemar.on004395](https://doi.org/10.82901/nemar.on004395)
 

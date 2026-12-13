@@ -92,16 +92,6 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
-- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
-- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-
 ## Further references
 
 - Hinton-Bayre, A. D., & Geffen, G. M. (2005). Comparability, reliability, and practice effects on alternate forms of the Digit Symbol Substitution and Symbol Digit Modalities Tests. *Psychological Assessment*, 17(2), 237-241. ([DOI](https://doi.org/10.1037/1040-3590.17.2.237), [PubMed](https://pubmed.ncbi.nlm.nih.gov/16029111/))

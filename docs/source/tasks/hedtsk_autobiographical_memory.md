@@ -92,15 +92,6 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Autobiographical memory](../processes/long_term_memory.md#hed-autobiographical-memory)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Recollection](../processes/long_term_memory.md#hed-recollection)
-- [Self-referential processing](../processes/awareness_agency_and_metacognition.md#hed-self-referential-processing)
-
 ## Key references
 
 - Williams, J. M. G., & Broadbent, K. (1986). Autobiographical memory in suicide attempters. *Journal of Abnormal Psychology*, 95(2), 144-149. ([DOI](https://doi.org/10.1037/0021-843x.95.2.144), [PubMed](https://pubmed.ncbi.nlm.nih.gov/3711438/))

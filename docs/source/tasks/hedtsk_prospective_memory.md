@@ -77,15 +77,6 @@ The forms of the task that studies use, each described in full.
   - - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
 ```
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Prospective memory](../processes/long_term_memory.md#hed-prospective-memory)
-- [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring)
-- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
-- [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-
 ## Key references
 
 - Einstein, G. O., & McDaniel, M. A. (1990). Normal aging and prospective memory. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 16(4), 717-726. ([DOI](https://doi.org/10.1037/0278-7393.16.4.717))

@@ -156,16 +156,6 @@ The forms of the task that studies use, each described in full.
 - [Reinke et al. (2026)](../papers/reinke_2025_hemispheric_asymmetries_eeg.md), Houses task (dataset label houses): base form; 1 difference (draft model)
 - [Singh et al. (2023)](../papers/singh_2023_evoked_midfrontal_activity.md), Cross-modal oddball distractor task (dataset label Oddball): new variant; 5 differences (draft model)
 
-## Cognitive processes
-
-This task is designed to engage the following processes:
-
-- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
-- [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention)
-- [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
-- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
-- [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
-
 ## Key references
 
 - Sutton, S., Braren, M., Zubin, J., & John, E. R. (1965). Evoked-potential correlates of stimulus uncertainty. *Science*, 150(3700), 1187-1188. ([DOI](https://doi.org/10.1126/science.150.3700.1187), [PubMed](https://pubmed.ncbi.nlm.nih.gov/5852977/))
@@ -191,17 +181,15 @@ Datasets on [NEMAR](https://nemar.org) that run the task, from the task models o
 - ERP CORE: [10.82901/nemar.nm000132](https://doi.org/10.82901/nemar.nm000132)
 - Guttmann-Flury et al. 2025 (P300) - Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms: [10.82901/nemar.nm000136](https://doi.org/10.82901/nemar.nm000136)
 - M3CV: Multi-subject, Multi-session, Multi-task EEG Database: [10.82901/nemar.nm000166](https://doi.org/10.82901/nemar.nm000166)
+- EEG: Continuous gameplay of an 8-bit style video game: [10.82901/nemar.on003517](https://doi.org/10.82901/nemar.on003517) (variation [Active Counting vs. Button-Press Response](#variation-active-counting-vs-button-press-response))
+- EEG: Three-Stim Auditory Oddball and Rest in Acute and Chronic TBI: [10.82901/nemar.on003522](https://doi.org/10.82901/nemar.on003522) (variation [Active Counting vs. Button-Press Response](#variation-active-counting-vs-button-press-response))
+- Runabout: A mobile EEG study of auditory oddball processing in laboratory and real-world conditions: [10.82901/nemar.on003620](https://doi.org/10.82901/nemar.on003620) (variation [Active Counting vs. Button-Press Response](#variation-active-counting-vs-button-press-response))
 - Cross-modal Oddball Task.: [10.82901/nemar.on004574](https://doi.org/10.82901/nemar.on004574)
-- Pilot data for Loneliness in the Brain: Distinguishing Between Hypersensitivity and Hyperalertness: [10.82901/nemar.on004802](https://doi.org/10.82901/nemar.on004802)
 - Pilot data for Loneliness in the Brain: Distinguishing Between Hypersensitivity and Hyperalertness: [10.82901/nemar.on004802](https://doi.org/10.82901/nemar.on004802)
 - The NIMH Healthy Research Volunteer Dataset: [10.82901/nemar.on005752](https://doi.org/10.82901/nemar.on005752)
 - Cognitive Electrophysiology in Socioeconomic Context in Adulthood: [10.82901/nemar.on005863](https://doi.org/10.82901/nemar.on005863)
 - Cognitive Electrophysiology in Socioeconomic Context in Adulthood: An EEG dataset: [10.82901/nemar.on006018](https://doi.org/10.82901/nemar.on006018)
 - PURSUE P300 Visual Oddball: [10.82901/nemar.on007056](https://doi.org/10.82901/nemar.on007056)
-- EEG-Asymmetries Dataset: [10.82901/nemar.on007172](https://doi.org/10.82901/nemar.on007172)
-- EEG-Asymmetries Dataset: [10.82901/nemar.on007172](https://doi.org/10.82901/nemar.on007172)
-- EEG-Asymmetries Dataset: [10.82901/nemar.on007172](https://doi.org/10.82901/nemar.on007172)
-- EEG-Asymmetries Dataset: [10.82901/nemar.on007172](https://doi.org/10.82901/nemar.on007172)
 - EEG-Asymmetries Dataset: [10.82901/nemar.on007172](https://doi.org/10.82901/nemar.on007172)
 - Loneliness EEG - Roving Oddball Task: [10.18112/openneuro.ds007827.v1.0.0](https://doi.org/10.18112/openneuro.ds007827.v1.0.0)
 
