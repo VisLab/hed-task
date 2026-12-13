@@ -191,7 +191,7 @@
         {
           "what": "dual 2-back (square positions and spoken letters)",
           "task_label": "",
-          "catalog_task": "hedtsk_dual_n_back",
+          "catalog_task": "hedtsk_n_back",
           "note": "Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it."
         },
         {

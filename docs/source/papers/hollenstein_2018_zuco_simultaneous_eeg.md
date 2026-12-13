@@ -62,7 +62,7 @@ Sentences from movie reviews - positive, negative or neutral - appear one at a t
 
 ### Relation to the catalog
 
-**New task.** Natural reading of whole sentences with eye tracking and occasional control questions. The nearest catalog record is hedvar_sentence_comprehension__eye_tracking_reading, but hedtsk_sentence_comprehension requires sentences with a temporary syntactic ambiguity, and none is manipulated here; hedtsk_self_paced_reading reveals one word or phrase per key press.
+**New task.** Natural reading of whole sentences with eye tracking and occasional control questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but hedtsk_language_comprehension requires sentences with a temporary syntactic ambiguity, and none is manipulated here; hedtsk_language_comprehension reveals one word or phrase per key press.
 
 ### Game model
 
@@ -150,7 +150,7 @@ Sentences about notable people from Wikipedia appear one at a time. The particip
 
 ### Relation to the catalog
 
-**New task.** Same form as Task 1 with neutral factual sentences and multiple-choice comprehension questions. The nearest catalog record is hedvar_sentence_comprehension__eye_tracking_reading, but no syntactic ambiguity is manipulated.
+**New task.** Same form as Task 1 with neutral factual sentences and multiple-choice comprehension questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but no syntactic ambiguity is manipulated.
 
 ### Game model
 
@@ -237,7 +237,7 @@ Sentences about notable people from Wikipedia appear one at a time, in blocks th
 
 ### Relation to the catalog
 
-**New task.** Reading natural sentences to detect a given semantic relation, with a yes or no answer for every sentence. No catalog task matches its procedure; the reading side is closest to hedvar_sentence_comprehension__eye_tracking_reading.
+**New task.** Reading natural sentences to detect a given semantic relation, with a yes or no answer for every sentence. No catalog task matches its procedure; the reading side is closest to hedvar_language_comprehension__eye_tracking_reading.
 
 ### Game model
 

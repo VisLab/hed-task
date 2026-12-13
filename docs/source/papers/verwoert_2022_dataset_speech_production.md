@@ -39,7 +39,7 @@ A Dutch word appears on a laptop screen for 2 seconds and the participant reads 
 
 ### Relation to the catalog
 
-**New task.** The catalog has no task of reading words aloud for their articulation. The nearest catalog tasks with a spoken response are Picture Naming (hedtsk_picture_naming) and the Pronunciation/Naming variant of Affective Priming (hedvar_affective_priming__pronunciation_naming), in which the target word is read aloud; both are Respond under a rule tasks (rule_asks identify) whose measures are naming latency, errors or a priming effect on them. Here no latency or accuracy is measured: the speech itself is recorded and reconstructed from brain activity, with a window set long enough for slow speakers. The same kind of task is the vocalized speech task of he_2025_vocalmind_stereotactic_eeg.json, also coded Make a movement and new_task.
+**New task.** The catalog has no task of reading words aloud for their articulation. The nearest catalog tasks with a spoken response are Picture Naming (hedtsk_picture_naming) and the Pronunciation/Naming variant of Affective Priming (hedvar_priming__pronunciation_naming), in which the target word is read aloud; both are Respond under a rule tasks (rule_asks identify) whose measures are naming latency, errors or a priming effect on them. Here no latency or accuracy is measured: the speech itself is recorded and reconstructed from brain activity, with a window set long enough for slow speakers. The same kind of task is the vocalized speech task of he_2025_vocalmind_stereotactic_eeg.json, also coded Make a movement and new_task.
 
 ### Game model
 

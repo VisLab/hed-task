@@ -34,7 +34,7 @@ A fixation cross appears, then a blank screen, then a brief dark gray disk follo
 
 ### Relation to the catalog
 
-**Base form of [Visual Masking Task](../tasks/hedtsk_visual_masking.md).** The procedure is the catalog's base form (metacontrast detection with prestimulus alpha analysis; this paper is among its references). The one computed difference is that mask-only and target-only trials are mixed at random with the masked trials, which the model lists as interleaved_trials and the catalog's base form does not. Mask presence is one of the catalog task's manipulations, so no variant is proposed.
+**Base form of [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md).** The procedure is the catalog's base form (metacontrast detection with prestimulus alpha analysis; this paper is among its references). The one computed difference is that mask-only and target-only trials are mixed at random with the masked trials, which the model lists as interleaved_trials and the catalog's base form does not. Mask presence is one of the catalog task's manipulations, so no variant is proposed.
 
 The model differs from the base form on 1 answer; they are marked in the table below.
 
@@ -131,5 +131,5 @@ The paper does not state payment, the wording of the instructions, any emphasis 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Metacontrast masking target detection: 1 answers are still `assumed`
-- Metacontrast masking target detection: 1 differences from the base form of hedtsk_visual_masking
+- Metacontrast masking target detection: 1 differences from the base form of hedtsk_sensory_masking
 - Metacontrast masking target detection:   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']

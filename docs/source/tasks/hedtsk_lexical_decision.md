@@ -14,7 +14,6 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: Letter strings, or spoken items, are presented one at a time. Participants classify each as a real word or a nonword as quickly and accurately as possible.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
-- Competitor: Depends on the variation
 - Response demand: Depends on the variation
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
@@ -78,15 +77,6 @@ The forms of the task that studies use, each described in full.
   - Words from two of the participant's languages are mixed in one list and the decision is "a word in either language" or "a word in the named language"; the classification structure is unchanged.
   - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
     - Population: <a href="vocabulary.html#facet-population-bilinguals">bilinguals</a>
-* - <span id="variation-cross-modal-ldt"></span>Cross-Modal LDT
-  - A spoken prime (word or sentence) is played before or during a printed target, or the reverse, adding a prime in a second modality.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
-    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-    - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
 * - <span id="variation-go-no-go-ldt"></span>Go/No-Go LDT
   - The participant presses for one class (words) and withholds for the other, instead of having a key for each.
   - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
@@ -102,14 +92,6 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-lexical-decision-task-original-form"></span>Lexical Decision Task, original form
   - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
   - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-* - <span id="variation-masked-priming-ldt"></span>Masked Priming LDT
-  - A prime word is flashed for about 50 ms between masks before each target, adding a preceding prime whose relatedness to the target is varied.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
-    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 

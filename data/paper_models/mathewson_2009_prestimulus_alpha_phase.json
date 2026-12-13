@@ -809,7 +809,7 @@
       ],
       "catalog_match": {
         "relation": "base_form",
-        "hedtsk_id": "hedtsk_visual_masking",
+        "hedtsk_id": "hedtsk_sensory_masking",
         "hedvar_id": "",
         "note": "The procedure is the catalog's base form (metacontrast detection with prestimulus alpha analysis; this paper is among its references). The one computed difference is that mask-only and target-only trials are mixed at random with the masked trials, which the model lists as interleaved_trials and the catalog's base form does not. Mask presence is one of the catalog task's manipulations, so no variant is proposed."
       },

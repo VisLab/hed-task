@@ -44,7 +44,7 @@ The participant reads 80 sentences shown one word at a time in the middle of a c
 
 ### Relation to the catalog
 
-**New task.** Fixed-rate word-by-word reading (RSVP) for ERPs with occasional comprehension questions, manipulating word predictability (cloze). hedtsk_sentence_comprehension has the same game type and report_after, but its inclusion test requires sentences with a temporary syntactic ambiguity; hedtsk_self_paced_reading lists word predictability as a manipulation, but the reader advances each word by key press and reading time is the measure. Neither is fixed-rate RSVP reading measured by ERPs. Proposed new task: RSVP sentence reading with an ERP measure (the N400 cloze paradigm).
+**New task.** Fixed-rate word-by-word reading (RSVP) for ERPs with occasional comprehension questions, manipulating word predictability (cloze). hedtsk_language_comprehension has the same game type and report_after, but its inclusion test requires sentences with a temporary syntactic ambiguity; hedtsk_language_comprehension lists word predictability as a manipulation, but the reader advances each word by key press and reading time is the measure. Neither is fixed-rate RSVP reading measured by ERPs. Proposed new task: RSVP sentence reading with an ERP measure (the N400 cloze paradigm).
 
 ### Game model
 
@@ -135,7 +135,7 @@ The participant reads 80 short sentences shown one word at a time at the same fi
 
 ### Relation to the catalog
 
-**New task.** Fixed-rate word-by-word reading of sentences with a grammatical (a/an) violation, measured by ERPs, with no task. hedtsk_sentence_comprehension lists the P600 as a measure but requires temporary syntactic ambiguity and has comprehension questions; no catalog task is a passive violation (ERP) reading paradigm. Same proposed new task as the replication experiment: RSVP sentence reading with an ERP measure, here with a grammatical violation and no questions.
+**New task.** Fixed-rate word-by-word reading of sentences with a grammatical (a/an) violation, measured by ERPs, with no task. hedtsk_language_comprehension lists the P600 as a measure but requires temporary syntactic ambiguity and has comprehension questions; no catalog task is a passive violation (ERP) reading paradigm. Same proposed new task as the replication experiment: RSVP sentence reading with an ERP measure, here with a grammatical violation and no questions.
 
 ### Game model
 

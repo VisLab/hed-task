@@ -18,7 +18,7 @@ This category contains 13 processes.
 
 Awareness of the current focus and content of attention.
 
-**Tasks that engage this process:** [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Visual Masking Task](../tasks/hedtsk_visual_masking.md)
+**Tasks that engage this process:** [Priming Task](../tasks/hedtsk_priming.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md)
 
 **Fundamental references**
 
@@ -93,7 +93,7 @@ Prediction of future memory performance made during or after encoding.
 
 Reduction in visibility or detectability of a target stimulus by a temporally or spatially adjacent masker.
 
-**Tasks that engage this process:** [Auditory Masking Task](../tasks/hedtsk_auditory_masking.md), [Visual Masking Task](../tasks/hedtsk_visual_masking.md)
+**Tasks that engage this process:** [Priming Task](../tasks/hedtsk_priming.md), [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md)
 
 **Fundamental references**
 
@@ -126,7 +126,7 @@ Regulation of cognition based on metacognitive monitoring - study-time allocatio
 
 Second-order evaluation of ongoing first-order cognition - how confident one is in a perception, memory, or judgment - yielding reportable assessments that dissociate from first-order accuracy.
 
-**Tasks that engage this process:** [Feeling-of-Knowing Task](../tasks/hedtsk_feeling_of_knowing.md), [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md), [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md), [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
+**Tasks that engage this process:** [Feeling-of-Knowing Task](../tasks/hedtsk_feeling_of_knowing.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md), [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md), [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 **Fundamental references**
 
@@ -147,7 +147,7 @@ Second-order evaluation of ongoing first-order cognition - how confident one is 
 
 Conscious access to perceptual content.
 
-**Tasks that engage this process:** [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Visual Masking Task](../tasks/hedtsk_visual_masking.md)
+**Tasks that engage this process:** [Priming Task](../tasks/hedtsk_priming.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md)
 
 **Fundamental references**
 
@@ -165,7 +165,7 @@ Conscious access to perceptual content.
 
 Ongoing evaluation of one's own performance against task goals and expected outcomes.
 
-**Tasks that engage this process:** [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md), [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md), [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md), [Source Memory Task](../tasks/hedtsk_source_memory.md), [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md), [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md)
+**Tasks that engage this process:** [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md), [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md), [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md), [Source Memory Task](../tasks/hedtsk_source_memory.md), [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md)
 
 **Fundamental references**
 
@@ -220,7 +220,7 @@ The experience of being the cause of one's own actions and their sensory consequ
 
 Thought that arises spontaneously rather than being directed by a task, whether during an ongoing task or when no task is set, as at rest.
 
-**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md), [Meditation Task](../tasks/hedtsk_meditation.md), [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md), [Rest Task](../tasks/hedtsk_rest.md), [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md)
+**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Meditation Task](../tasks/hedtsk_meditation.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md), [Rest Task](../tasks/hedtsk_rest.md)
 
 **Fundamental references**
 

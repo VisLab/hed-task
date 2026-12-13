@@ -39,8 +39,8 @@ These tasks are filed under another family and cross-listed here; the note says 
 
 | Task | Filed under | Note |
 |---|---|---|
-| [Affective Priming](../hedtsk_affective_priming.md) | [Emotion elicitation and regulation tasks](emotion.md) | Evaluative priming; the congruence structure could argue for conflict and interference |
 | [Attention Network](../hedtsk_attention_network.md) | [Attentional cueing and orienting tasks](attentional_cueing.md) | Cueing combined with a flanker; filed by its cue manipulation |
+| [Priming](../hedtsk_priming.md) | [Language comprehension and production tasks](language.md) | From the Affective Priming Task, merged into this task on 2026-12-13 |
 
 ## Marked for review
 
@@ -52,8 +52,8 @@ the alternative or the doubt. Comments go to the
 
 | Task | Membership | Note |
 |---|---|---|
-| [Affective Priming](../hedtsk_affective_priming.md) | cross-listed | Evaluative priming; the congruence structure could argue for conflict and interference |
 | [Attention Network](../hedtsk_attention_network.md) | cross-listed | Cueing combined with a flanker; filed by its cue manipulation |
+| [Priming](../hedtsk_priming.md) | cross-listed | From the Affective Priming Task, merged into this task on 2026-12-13 |
 
 ```{toctree}
 :hidden:

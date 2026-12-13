@@ -1449,7 +1449,7 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_semantic_priming",
+        "hedtsk_id": "hedtsk_priming",
         "hedvar_id": "",
         "note": "Related and unrelated prime-target pairs, as in the catalog task, but the participant judges the relation itself instead of making a lexical decision or naming the target. Coded as in hed-task data/paper_models/kappenman_2021_erp_core.json, whose design the dataset README names."
       },

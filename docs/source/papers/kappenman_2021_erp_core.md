@@ -539,7 +539,7 @@ A red word is followed about a second later by a green word. The participant pre
 
 ### Relation to the catalog
 
-**New variant of [Semantic Priming Task](../tasks/hedtsk_semantic_priming.md).** Prime-target pairs related or unrelated, as in the catalog task, but the participant judges the relation itself (explicit relatedness judgment) instead of making a lexical decision or naming the target; there are no nonwords. Because relatedness is the task-relevant answer, the prime is the reference held in mind rather than a competitor. This could equally be argued a separate task (word pair relatedness judgment).
+**New variant of [Priming Task](../tasks/hedtsk_priming.md).** Prime-target pairs related or unrelated, as in the catalog task, but the participant judges the relation itself (explicit relatedness judgment) instead of making a lexical decision or naming the target; there are no nonwords. Because relatedness is the task-relevant answer, the prime is the reference held in mind rather than a competitor. This could equally be argued a separate task (word pair relatedness judgment).
 
 The model differs from the base form on 6 answers; they are marked in the table below.
 
@@ -649,7 +649,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - N2pc:   facet task_io_device: ['computer_screen', 'handheld_controller'], catalog ['computer_screen', 'keys_or_buttons']
 - N2pc:   facet trial_structure: ['blocked_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials', 'interleaved_trials']
 - N400: 1 answers are still `assumed`
-- N400: 6 differences from the base form of hedtsk_semantic_priming
+- N400: 6 differences from the base form of hedtsk_priming
 - N400:   rule competitor: 'none', catalog 'preceding_prime'
 - N400:   rule reference: 'held_in_mind', catalog 'none'
 - N400:   rule rule_asks: 'compare', catalog 'classify'

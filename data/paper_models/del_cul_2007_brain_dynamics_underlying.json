@@ -708,9 +708,9 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_visual_masking",
+        "hedtsk_id": "hedtsk_sensory_masking",
         "hedvar_id": "",
-        "note": "A backward masking task (an alias of the catalog Visual Masking Task, whose references include this paper) with the target-mask SOA varied in six small steps, but the objective response is a classification of the masked digit against 5 rather than detection, every trial adds a visibility rating, and mask-only trials are mixed in. No variant has the comparison or the rating; Pattern Masking at Threshold has a mask over the target's own place, which this mask does not cover."
+        "note": "A backward masking task (an alias of the catalog Sensory Masking Task, whose references include this paper) with the target-mask SOA varied in six small steps, but the objective response is a classification of the masked digit against 5 rather than detection, every trial adds a visibility rating, and mask-only trials are mixed in. No variant has the comparison or the rating; Pattern Masking at Threshold has a mask over the target's own place, which this mask does not cover."
       },
       "processes": [
         {

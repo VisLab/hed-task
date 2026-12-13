@@ -18,7 +18,7 @@ This category contains 9 processes.
 
 Detection of co-activation of incompatible response tendencies, proposed to recruit anterior cingulate cortex and trigger cognitive control.
 
-**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Attention Network Task](../tasks/hedtsk_attention_network.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Sentence Comprehension Task](../tasks/hedtsk_sentence_comprehension.md), [Simon Task](../tasks/hedtsk_simon.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Stroop Task](../tasks/hedtsk_stroop.md)
+**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Attention Network Task](../tasks/hedtsk_attention_network.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md), [Simon Task](../tasks/hedtsk_simon.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Stroop Task](../tasks/hedtsk_stroop.md)
 
 **Fundamental references**
 
@@ -53,7 +53,7 @@ Adjustment of behavior following an error, including post-error slowing and impr
 
 Recognition that a response was incorrect, indexed by the error-related negativity (ERN) and by error awareness.
 
-**Tasks that engage this process:** [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md), [Sentence Comprehension Task](../tasks/hedtsk_sentence_comprehension.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
+**Tasks that engage this process:** [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md), [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
 
 **Fundamental references**
 
@@ -86,7 +86,7 @@ Resolution of conflict among thoughts, feelings, and responses; one of Posner's 
 
 Resistance to interference from task-irrelevant stimuli or competing response representations, measured by Stroop, Flanker, and Simon effects.
 
-**Tasks that engage this process:** [Attention Network Task](../tasks/hedtsk_attention_network.md), [Dual N-Back Task](../tasks/hedtsk_dual_n_back.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Navon Task](../tasks/hedtsk_navon.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Picture-Word Interference Task](../tasks/hedtsk_picture_word_interference.md), [Simon Task](../tasks/hedtsk_simon.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Task Switching Task](../tasks/hedtsk_task_switching.md)
+**Tasks that engage this process:** [Attention Network Task](../tasks/hedtsk_attention_network.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Navon Task](../tasks/hedtsk_navon.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Picture-Word Interference Task](../tasks/hedtsk_picture_word_interference.md), [Simon Task](../tasks/hedtsk_simon.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Task Switching Task](../tasks/hedtsk_task_switching.md)
 
 **Fundamental references**
 
@@ -131,7 +131,7 @@ Transient, stimulus-triggered engagement of control after interference or confli
 
 Competing activation of two or more response representations on a single trial, typically engaging cognitive control.
 
-**Tasks that engage this process:** [Affective Priming Task](../tasks/hedtsk_affective_priming.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Navon Task](../tasks/hedtsk_navon.md), [Simon Task](../tasks/hedtsk_simon.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
+**Tasks that engage this process:** [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Navon Task](../tasks/hedtsk_navon.md), [Priming Task](../tasks/hedtsk_priming.md), [Simon Task](../tasks/hedtsk_simon.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
 
 **Fundamental references**
 
@@ -150,7 +150,7 @@ Competing activation of two or more response representations on a single trial, 
 
 Suppression of a prepotent or already-initiated response when it becomes inappropriate, indexed behaviorally by stop-signal reaction time or commission errors.
 
-**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md), [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Fixate Task](../tasks/hedtsk_fixate.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Simon Task](../tasks/hedtsk_simon.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
+**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md), [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Fixate Task](../tasks/hedtsk_fixate.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Simon Task](../tasks/hedtsk_simon.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 **Fundamental references**
 

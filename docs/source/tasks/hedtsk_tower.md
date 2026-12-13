@@ -1,25 +1,25 @@
-(hedtsk_tower_of_london)=
-# Tower of London Task
+(hedtsk_tower)=
+# Tower Task
 
 **Family:** [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md)
 
-**Also known as:** TOL, Shallice Tower Task, Tower of London, Tower of London - Drexel, TOL-DX
+**Also known as:** TOL, Shallice Tower Task, Tower of London, Tower of London - Drexel, TOL-DX, Tower of Hanoi Task, Tower of Hanoi
 
-The Tower of London Task is a planning and problem-solving task. Participants are presented with two configurations of colored beads on pegs: a start state and a goal state. They must plan and execute a sequence of moves to transform the start state into the goal state in the minimum number of moves, following movement constraints (one bead at a time, peg capacity limits). Problem difficulty is manipulated by the minimum number of moves required (2-7). Performance is measured by moves to solution, planning time, and accuracy. The task is a key measure of prefrontal executive function, particularly planning and look-ahead.
+Discs or balls stand on pegs in a start arrangement, and the participant moves them one at a time, under the task's rules, to reach a goal arrangement in as few moves as possible. Problems that need more moves are compared with problems that need fewer. The time spent before the first move and the moves made beyond the minimum show how the solution is planned.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Three pegs hold colored discs in a start configuration. Participants move discs one at a time to reach a goal configuration in the minimum number of moves.
+- Does: Discs or balls stand on pegs in a start arrangement, and a goal arrangement is shown or stated. The participant moves them one at a time, under the task's rules, to reach the goal in as few moves as possible.
+- Compares: Problems that need more moves against problems that need fewer.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
 - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-set-size">set size</a>
-- Material: Colored beads on three pegs, in a start configuration and a goal configuration.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -29,11 +29,13 @@ one of the variables and records at least one of the measures below.
   - Number of discs
   - Time constraints
   - One-touch (planning only) vs. execution versions
+  - Number of disks
 - Measures:
   - Number of problems solved in minimum moves
   - Excess moves
   - Planning time (first-move latency)
   - Total solution time
+  - Number of moves
 
 ## Cognitive processes
 
@@ -60,13 +62,20 @@ The forms of the task that studies use, each described in full.
   - The balls and pegs are shown on a screen and moved by mouse rather than being handled; the problem itself is unchanged.
   - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-tower-of-hanoi"></span>Tower of Hanoi
+
+    Cognitive Atlas: [Tower of Hanoi](https://www.cognitiveatlas.org/task/id/trm_4da87e7282f92)
+  - Provisional: name and description still to be written. Before the 2026-12-13 merge the Tower of Hanoi Task record described this form: A puzzle with disks of different sizes on three pegs. All disks must be moved to another peg, one at a time, without ever placing a larger disk on a smaller one. More moves are needed than in the Tower of London, and the rule about sizes must be kept in mind.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-tower-of-london"></span>Tower of London
+
+    Cognitive Atlas: [Tower of London](https://www.cognitiveatlas.org/task/id/trm_4da87e439c411)
+  - Provisional: name and description still to be written. Before the 2026-12-13 merge the Tower of London Task record described this form: The Tower of London Task is a planning and problem-solving task. Participants are presented with two configurations of colored beads on pegs: a start state and a goal state. They must plan and execute a sequence of moves to transform the start state into the goal state in the minimum number of moves, following movement constraints (one bead at a time, peg capacity limits). Problem difficulty is manipulated by the minimum number of moves required (2-7). Performance is measured by moves to solution, planning time, and accuracy. The task is a key measure of prefrontal executive function, particularly planning and look-ahead.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-tower-of-london-freiburg-tol-f"></span>Tower of London - Freiburg (TOL-F)
   - A named computerized research version with problems selected to control difficulty features.
   - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-* - <span id="variation-tower-of-london-task-original-form"></span>Tower of London Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-tower-with-time-pressure"></span>Tower with Time Pressure
   - A time limit per problem or an instruction to be fast is added on top of the requirement to use the fewest moves.
   - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
@@ -77,6 +86,7 @@ The forms of the task that studies use, each described in full.
 - Shallice, T. (1982). Specific impairments of planning. *Philosophical Transactions of the Royal Society of London, Series B*, 298(1089), 199-209. ([DOI](https://doi.org/10.1098/rstb.1982.0082), [PubMed](https://pubmed.ncbi.nlm.nih.gov/6125971/))
 - Owen, A. M., Doyon, J., Petrides, M., & Evans, A. C. (1996). Planning and spatial working memory: A positron emission tomography study in humans. *European Journal of Neuroscience*, 8(2), 353-364. ([DOI](https://doi.org/10.1111/j.1460-9568.1996.tb01219.x), [PubMed](https://pubmed.ncbi.nlm.nih.gov/8714706/))
 - Unterrainer, J. M., & Owen, A. M. (2006). Planning and problem solving: From neuropsychology to functional neuroimaging. *Journal of Physiology-Paris*, 99(4-6), 308-317. ([DOI](https://doi.org/10.1016/j.jphysparis.2006.03.014), [PubMed](https://pubmed.ncbi.nlm.nih.gov/16750617/))
+- Simon, H. A. (1975). The functional equivalence of problem solving skills. *Cognitive Psychology*, 7(2), 268-288. ([DOI](https://doi.org/10.1016/0010-0285(75)90012-2))
 
 ## Further references
 
@@ -87,7 +97,7 @@ The forms of the task that studies use, each described in full.
 
 ## External links
 
-- Cognitive Atlas: [Tower of London](https://www.cognitiveatlas.org/task/id/trm_4da87e439c411)
+- Cognitive Atlas: [Tower of London](https://www.cognitiveatlas.org/task/id/trm_4da87e439c411) (close match)
 
-- CogPO: [Tower of London Paradigm](http://www.wiki.cogpo.org/index.php?title=Tower_of_London_Paradigm)
+- CogPO: [Tower of London Paradigm](http://www.wiki.cogpo.org/index.php?title=Tower_of_London_Paradigm) (close match)
 

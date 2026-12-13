@@ -146,7 +146,7 @@ A red word is followed about a second later by a green word. The participant pre
 
 ### Relation to the catalog
 
-**New variant of [Semantic Priming Task](../tasks/hedtsk_semantic_priming.md).** Related and unrelated prime-target pairs, as in the catalog task, but the participant judges the relation itself instead of making a lexical decision or naming the target. Coded as in hed-task data/paper_models/kappenman_2021_erp_core.json, whose design the dataset README names.
+**New variant of [Priming Task](../tasks/hedtsk_priming.md).** Related and unrelated prime-target pairs, as in the catalog task, but the participant judges the relation itself instead of making a lexical decision or naming the target. Coded as in hed-task data/paper_models/kappenman_2021_erp_core.json, whose design the dataset README names.
 
 The model differs from the base form on 6 answers; they are marked in the table below.
 
@@ -240,7 +240,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - N170 face perception (dataset label FacePerception):   game_type: 'respond_to_rule', catalog 'experience_passively'
 - N400 word pair judgment (dataset label WordPR): 2 answers are still `assumed`
 - N400 word pair judgment (dataset label WordPR): 2 answers are `stated` only by a dataset file, not by the paper
-- N400 word pair judgment (dataset label WordPR): 6 differences from the base form of hedtsk_semantic_priming
+- N400 word pair judgment (dataset label WordPR): 6 differences from the base form of hedtsk_priming
 - N400 word pair judgment (dataset label WordPR):   rule competitor: 'none', catalog 'preceding_prime'
 - N400 word pair judgment (dataset label WordPR):   rule reference: 'held_in_mind', catalog 'none'
 - N400 word pair judgment (dataset label WordPR):   rule rule_asks: 'compare', catalog 'classify'

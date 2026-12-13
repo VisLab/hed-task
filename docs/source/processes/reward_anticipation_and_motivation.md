@@ -18,7 +18,7 @@ This category contains 6 processes.
 
 Tendency to engage with stimuli associated with positive outcomes.
 
-**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Monetary Incentive Delay Task](../tasks/hedtsk_monetary_incentive_delay.md), [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md), [Social Incentive Delay Task](../tasks/hedtsk_social_incentive_delay.md)
+**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md)
 
 **Fundamental references**
 
@@ -52,7 +52,7 @@ Tendency to disengage from stimuli associated with negative outcomes.
 
 Decision to expend physical or cognitive effort as a function of expected reward and cost.
 
-**Tasks that engage this process:** [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Monetary Incentive Delay Task](../tasks/hedtsk_monetary_incentive_delay.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
+**Tasks that engage this process:** [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
 
 **Fundamental references**
 
@@ -69,7 +69,7 @@ Decision to expend physical or cognitive effort as a function of expected reward
 
 "Wanting" attributed to reward-predictive cues, distinct from "liking."
 
-**Tasks that engage this process:** [Monetary Incentive Delay Task](../tasks/hedtsk_monetary_incentive_delay.md), [Social Incentive Delay Task](../tasks/hedtsk_social_incentive_delay.md)
+**Tasks that engage this process:** [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md)
 
 **Fundamental references**
 
@@ -82,7 +82,7 @@ Decision to expend physical or cognitive effort as a function of expected reward
 
 Affective and neural response to cues predicting upcoming reward.
 
-**Tasks that engage this process:** [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Monetary Incentive Delay Task](../tasks/hedtsk_monetary_incentive_delay.md), [Social Incentive Delay Task](../tasks/hedtsk_social_incentive_delay.md)
+**Tasks that engage this process:** [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md)
 
 **Fundamental references**
 
