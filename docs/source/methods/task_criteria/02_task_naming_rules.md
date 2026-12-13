@@ -5,16 +5,24 @@
 (task-criteria-2)=
 # 2. Task naming rules
 
-Each task has a **canonical_name** (the standard reference name) and zero or more **aliases** (alternative names used in the literature).
+Each task has a **canonical_name** (the name of the base task) and zero or more **aliases** (alternative names used in the literature). Each form of a task, a variation, has a **name** of its own. These rules are provisional (Kay, 2026-12-13).
 
 (task-criteria-2-1)=
 ## 2.1 Canonical task name rules
 
-- Use the most widely recognized name in the literature
-- Include "Task" as a suffix (e.g., "Stroop Color-Word Task", not just "Stroop")
+- Name the base task in general terms, so that the name covers every form of the task. Use a name from the literature when one already covers every form ("Stroop Task", "Go/No-Go Task", "Oddball Task"); otherwise name the shared game in plain words ("Sensory Masking Task", "Incentive Delay Task", "Tower Task", "Recognition Memory Task", "Risky Choice Task")
+- Include "Task" as a suffix (e.g., "Stroop Task", not just "Stroop")
 - [Rest, fixation and questionnaire tasks](01_task_selection_criteria.md#task-criteria-1-3) keep the suffix too ("Rest Task", "Fixate Task", "Take Questionnaire Task"), so that every Catalog entry is named the same way
-- For named paradigms, the standard abbreviation goes in the `aliases` array, not in the canonical name (e.g., canonical name "Cambridge Face Memory Task", alias "CFMT")
-- Prefer the specific paradigm name over the generic process name when both exist (e.g., "Eriksen Flanker Task" not "Response Conflict Task")
+- A specific paradigm, instrument or edition name (Tower of London, Cambridge Face Memory Test, Rey Auditory Verbal Learning Test, Sustained Attention to Response Task) names a variation of the task, not the task; it is also an alias of the task, so that a search for it finds the task
+- The standard abbreviation of a task goes in the `aliases` array, not in the canonical name (e.g., canonical name "Balloon Analog Risk Task", alias "BART")
+- Name the game, not a process the task is thought to measure (e.g., "Eriksen Flanker Task" not "Response Conflict Task"): the processes are linked separately
+
+(task-criteria-2-1-1)=
+### 2.1.1 Variation names
+
+- A variation's name may be specific: a paradigm, instrument or literature name ("Tower of Hanoi", "Digit SART", "Gradual-Onset CPT (gradCPT)", "CFMT-Faces"), or a short description of the form in plain words ("Letter Go/No-Go", "Color-Word Stroop", "Arrow Flanker")
+- A variation name may use an abbreviation (Digit SART, Tone MMN, RAVLT); the task itself is named in full words
+- A variation name never contains the word "Task", which marks catalog tasks only, except where it names the activity itself ("Task Switching with Conflict")
 
 (task-criteria-2-2)=
 ## 2.2 Task alias rules
@@ -27,7 +35,7 @@ An **alias** is an alternative name for the same task. Aliases are:
 - Instrument-specific names (e.g., "IAPS Viewing" for Affective Picture Viewing Task)
 - Named editions: a published package of the task under its own name that changes only its items, length or norms (e.g., "Short Form WCST" for Wisconsin Card Sorting Task)
 
-Aliases are **not** variants. An alias refers to the same procedure with a different name. A variant or a version is another form of the same task, which states how it differs from the base form.
+An alias is not a variation: it is another name for the task, so that a search for it finds the task. A variation is another form of the task, recorded with its own game values, description and comparison. When the literature names one form as if it were a task (Tower of London, Mnemonic Similarity Task), that name is both an alias of the task and, close to it, the name of the variation.
 
 (task-criteria-2-3)=
 ## 2.3 Identifier formats

@@ -30,7 +30,7 @@ The Catalog does not include activities that produce no time-stamped record of t
 
 - **Self-report instruments**: Personality inventories, mood questionnaires, symptom checklists (e.g., BDI, STAI) are not tasks. Answering one is: the Take Questionnaire Task covers reading and answering the items, which a computerized administration time-stamps item by item. The instrument is a parameter of that task.
 - **Clinical screening tools**: Instruments designed for diagnostic classification rather than experimental measurement (e.g., MMSE as a screening tool, though components like digit span are included as standalone tasks).
-- **Broad task categories**: "Working memory task" as a generic label. The Catalog includes more specific instantiations (N-Back, Operation Span, Change Detection, etc.).
+- **Process labels**: "Working memory task" names a process the task is thought to engage, not a game. The Catalog's tasks are defined by the game the participant plays and what it compares (N-Back, Operation Span, Change Detection, etc.), and are linked to processes separately.
 - **One-off experimental designs**: Paradigms used in a single study with to date no reported broader adoption.
 - **Neurological examinations**: Reflex testing, cranial nerve exams, etc.
 
