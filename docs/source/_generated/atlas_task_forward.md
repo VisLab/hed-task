@@ -77,6 +77,8 @@
 | [Rest Task](../tasks/hedtsk_rest.md) | `close` | [rest eyes open](https://www.cognitiveatlas.org/task/id/trm_4c8a834779883) | Atlas splits rest by eye state; rest eyes closed trm_54e69c642d89b is the second entry, and each is narrower than the Rest Task |
 | [Reversal Learning Task](../tasks/hedtsk_reversal_learning.md) | `exact` | [reversal learning task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d4e) | - |
 | [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | `exact` | [Rey Auditory Verbal Learning Task](https://www.cognitiveatlas.org/task/id/trm_4da88ae0f2952) | - |
+| [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | `exact` | [choice task between risky and non-risky options](https://www.cognitiveatlas.org/task/id/trm_4d55a2bbcfdff) | Mixed gambles, Holt and Laury, risky lotteries and other gamble tasks are close matches |
+| [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md) | `none` | - | No Atlas entry names the 2-4-6 or a rule-discovery task |
 | [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md) | `none` | - | No self-referential encoding entry |
 | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | `exact` | [backward masking](https://www.cognitiveatlas.org/task/id/trm_4a3fd79d09b6d) | Atlas name is backward masking; its auditory masking task matches the auditory forms |
 | [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md) | `exact` | [serial reaction time task](https://www.cognitiveatlas.org/task/id/trm_4f241c735e7f6) | Definition is absent, stored as the string None |

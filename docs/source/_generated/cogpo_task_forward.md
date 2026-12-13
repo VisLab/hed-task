@@ -77,6 +77,8 @@
 | [Rest Task](../tasks/hedtsk_rest.md) | exact | [Rest Paradigm](http://www.wiki.cogpo.org/index.php?title=Rest_Paradigm) | Same paradigm. |
 | [Reversal Learning Task](../tasks/hedtsk_reversal_learning.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no reversal paradigm in CogPO. |
 | [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | close | [Free Word List Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Free_Word_List_Recall_Paradigm) | Multi-trial free recall of a word list; Free Word List Recall is the class. |
+| [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | none | - | CogPO has no risky-choice or gambling class. |
+| [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md) | none | - | No CogPO class names this task. |
 | [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md) | related | [Encoding Paradigm](http://www.wiki.cogpo.org/index.php?title=Encoding_Paradigm) | An intentional encoding task with a self-reference manipulation; Encoding Paradigm is the phase, not a task. |
 | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | related | [Tone Monitor/Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Tone_Monitor_or_Discrimination_Paradigm) | Tone Monitor/Discrimination is the nearest class, for the auditory forms; masking thresholds are not a CogPO paradigm. |
 | [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md) | close | [Sequence Recall/Learning Paradigm](http://www.wiki.cogpo.org/index.php?title=Sequence_Recall_or_Learning_Paradigm) | Implicit sequence learning by button press; Sequence Recall/Learning is the class. |

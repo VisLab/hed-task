@@ -3,7 +3,7 @@
 
 A rule must be discovered, applied, switched or used to plan a sequence of moves; switch costs, perseverative errors, solution accuracy and planning time are the measures.
 
-This family contains 8 tasks.
+This family contains 9 tasks.
 
 ## [Mental Arithmetic](../hedtsk_mental_arithmetic.md)
 
@@ -16,6 +16,10 @@ Matrix completion items requiring induction of a rule from a 3x3 array of figure
 ## [Remote Associates](../hedtsk_remote_associates.md)
 
 Three cue words linked to a single fourth word; solution rate and solution time index semantic search and insight. Engages <span class="pop" tabindex="0">4 processes<span class="pop-card"><span><a href="../../processes/reasoning_and_problem_solving.html#hed-insight">Insight</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-semantic-processing">Semantic processing</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-semantic-knowledge">Semantic knowledge</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-lexical-access">Lexical access</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>Remote Associates Test</span><span>RAT</span><span>Remote Associates</span></span></span>, <span class="pop" tabindex="0">3 variants<span class="pop-card"><span><a href="../hedtsk_remote_associates.html#variation-remote-associates-task-original-form">Remote Associates Task, original form</a></span><span><a href="../hedtsk_remote_associates.html#variation-compound-rat-crat">Compound RAT (CRAT)</a></span><span><a href="../hedtsk_remote_associates.html#variation-timed-vs-untimed-rat">Timed vs. Untimed RAT</a></span></span></span>, also filed under <span class="pop" tabindex="0">1 other family<span class="pop-card"><span><a href="../families/language.html">Language comprehension and production tasks</a></span></span></span>.
+
+## [Rule Discovery](../hedtsk_rule_discovery.md)
+
+Finding a hidden rule by proposing items and being told whether each fits; which items are proposed shows whether hypotheses are tested by seeking confirmation or disconfirmation. Engages <span class="pop" tabindex="0">2 processes<span class="pop-card"><span><a href="../../processes/reasoning_and_problem_solving.html#hed-hypothesis-testing">Hypothesis testing</a></span><span><a href="../../processes/reasoning_and_problem_solving.html#hed-inductive-reasoning">Inductive reasoning</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>2-4-6 Task</span><span>Wason 2-4-6 Task</span><span>Rule Induction Task</span></span></span>, <span class="pop" tabindex="0">1 variant<span class="pop-card"><span><a href="../hedtsk_rule_discovery.html#variation-wason-2-4-6">Wason 2-4-6</a></span></span></span>.
 
 ## [Task Switching](../hedtsk_task_switching.md)
 
@@ -31,7 +35,7 @@ Paper-and-pencil sequencing: connect numbered circles (Part A) or alternate numb
 
 ## [Wason Selection](../hedtsk_wason_selection.md)
 
-Four cards with letters and numbers under a conditional rule; participants choose cards to turn over to test the rule. Indexes conditional reasoning and content effects. Engages <span class="pop" tabindex="0">3 processes<span class="pop-card"><span><a href="../../processes/reasoning_and_problem_solving.html#hed-deductive-reasoning">Deductive reasoning</a></span><span><a href="../../processes/reasoning_and_problem_solving.html#hed-hypothesis-testing">Hypothesis testing</a></span><span><a href="../../processes/social_cognition_and_strategic_social_choice.html#hed-social-perception">Social perception</a></span></span></span>. <span class="pop" tabindex="0">2 aliases<span class="pop-card"><span>Wason</span><span>Card Selection Task</span></span></span>, <span class="pop" tabindex="0">3 variants<span class="pop-card"><span><a href="../hedtsk_wason_selection.html#variation-wason-selection-task-original-form">Wason Selection Task, original form</a></span><span><a href="../hedtsk_wason_selection.html#variation-social-contract-versions">Social Contract Versions</a></span><span><a href="../hedtsk_wason_selection.html#variation-wason-2-4-6-related">Wason 2-4-6 (Related)</a></span></span></span>.
+Four cards with letters and numbers under a conditional rule; participants choose cards to turn over to test the rule. Indexes conditional reasoning and content effects. Engages <span class="pop" tabindex="0">3 processes<span class="pop-card"><span><a href="../../processes/reasoning_and_problem_solving.html#hed-deductive-reasoning">Deductive reasoning</a></span><span><a href="../../processes/reasoning_and_problem_solving.html#hed-hypothesis-testing">Hypothesis testing</a></span><span><a href="../../processes/social_cognition_and_strategic_social_choice.html#hed-social-perception">Social perception</a></span></span></span>. <span class="pop" tabindex="0">2 aliases<span class="pop-card"><span>Wason</span><span>Card Selection Task</span></span></span>, <span class="pop" tabindex="0">2 variants<span class="pop-card"><span><a href="../hedtsk_wason_selection.html#variation-wason-selection-task-original-form">Wason Selection Task, original form</a></span><span><a href="../hedtsk_wason_selection.html#variation-social-contract-versions">Social Contract Versions</a></span></span></span>.
 
 ## [Wisconsin Card Sorting](../hedtsk_wisconsin_card_sorting.md)
 
@@ -44,6 +48,7 @@ Sort cards by a hidden rule (color, form, or number) using only correct/incorrec
 Mental Arithmetic <../hedtsk_mental_arithmetic>
 Raven's Progressive Matrices <../hedtsk_ravens_progressive_matrices>
 Remote Associates <../hedtsk_remote_associates>
+Rule Discovery <../hedtsk_rule_discovery>
 Task Switching <../hedtsk_task_switching>
 Tower <../hedtsk_tower>
 Trail Making <../hedtsk_trail_making>

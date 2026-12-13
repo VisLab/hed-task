@@ -884,10 +884,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_task",
-        "hedtsk_id": "hedtsk_delay_discounting",
-        "hedvar_id": "hedvar_delay_discounting__probabilistic_discounting",
-        "note": "The catalog has no task of choosing between two described lotteries. The nearest described risky choice is the Probabilistic Discounting variant of Delay Discounting, named here only so that the checker shows the differences: it offers a smaller sure reward against a larger uncertain one and titrates to an indifference point, while this task offers two gambles with complementary probabilities, resolves the gamble and shows its outcome on every trial, and adds ambiguity by hiding part of the probability. Iowa Gambling (including the explicit-probability variant), the Balloon Analog Risk Task and the bandits are about outcomes learned by experience or a sequence of pumps, not a one-shot described choice. A lottery-choice task under risk and ambiguity (Ellsberg-type) would be a new catalog task."
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_risky_choice",
+        "hedvar_id": "",
+        "note": "A new variation of the Risky Choice Task, which chooses between described options that differ in amount and probability. Its one form so far, Probabilistic Discounting, offers a smaller sure reward against a larger uncertain one and titrates to an indifference point, while this task offers two gambles with complementary probabilities, resolves the gamble and shows its outcome on every trial, and adds ambiguity by hiding part of the probability (Ellsberg-type). Iowa Gambling (including the explicit-probability variant), the Balloon Analog Risk Task and the bandits are about outcomes learned by experience or a sequence of pumps, not a one-shot described choice."
       },
       "processes": [
         {

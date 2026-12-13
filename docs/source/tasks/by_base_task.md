@@ -686,7 +686,7 @@ Base game `study_then_test[cycles=learn_to_criterion,studied_material=pairs]`. *
 
 ## Choose for a payoff
 
-The player picks an option, sees what it pays, and picks again. Game type <a href="vocabulary.html#game-choose-for-payoff">choose for payoff</a>; 9 tasks.
+The player picks an option, sees what it pays, and picks again. Game type <a href="vocabulary.html#game-choose-for-payoff">choose for payoff</a>; 10 tasks.
 
 ### [Balloon Analog Risk](hedtsk_balloon_analog_risk.md)
 
@@ -707,7 +707,6 @@ Base game `choose_for_payoff[option_set=two_described,outcome_knowledge=describe
 - <a href="hedtsk_delay_discounting.html#variation-magnitude-manipulation">Magnitude Manipulation</a>
 - <a href="hedtsk_delay_discounting.html#variation-experiential-discounting">Experiential Discounting</a> - another game: outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a> (base: described)
 - <a href="hedtsk_delay_discounting.html#variation-gain-vs-loss-framing">Gain vs. Loss Framing</a>
-- <a href="hedtsk_delay_discounting.html#variation-probabilistic-discounting">Probabilistic Discounting</a> - another game: tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount vs risk</a> (base: amount vs delay)
 - <a href="hedtsk_delay_discounting.html#variation-cross-commodity-discounting">Cross-Commodity Discounting</a>
 
 ### [Effort-Based Decision-Making](hedtsk_effort_based_decision_making.md)
@@ -768,6 +767,12 @@ Base game `choose_for_payoff[contingency_stability=reversal,option_set=stimulus_
 - <a href="hedtsk_reversal_learning.html#variation-reversal-learning-task-original-form">Reversal Learning Task, original form</a>
 - <a href="hedtsk_reversal_learning.html#variation-multi-dimensional-reversal">Multi-Dimensional Reversal</a>
 - <a href="hedtsk_reversal_learning.html#variation-reward-vs-punishment-reversal">Reward vs. Punishment Reversal</a>
+
+### [Risky Choice](hedtsk_risky_choice.md)
+
+Base game `choose_for_payoff[option_set=two_described,outcome_knowledge=described]`. *What are the options?* Two options whose payoffs are stated. *How does the player learn what pays?* The player is told what each option pays before choosing.
+
+- <a href="hedtsk_risky_choice.html#variation-probabilistic-discounting">Probabilistic Discounting</a>
 
 ### [Two-Stage Decision](hedtsk_two_stage_decision.md)
 
@@ -832,11 +837,11 @@ Base game `interact_with_agent`. Same base game as [Dictator Game Task](hedtsk_d
 
 ## Solve a puzzle
 
-The player works out an answer or a sequence of moves. Game type <a href="vocabulary.html#game-solve-problem">solve problem</a>; 7 tasks.
+The player works out an answer or a sequence of moves. Game type <a href="vocabulary.html#game-solve-problem">solve problem</a>; 8 tasks.
 
 ### [False Belief](hedtsk_false_belief.md)
 
-Base game `solve_problem`. Same base game as [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_false_belief.html#variation-false-belief-task-original-form">False Belief Task, original form</a>
 - <a href="hedtsk_false_belief.html#variation-implicit-false-belief-looking-time">Implicit False Belief (Looking Time)</a>
@@ -848,7 +853,7 @@ Base game `solve_problem`. Same base game as [Mental Arithmetic Task](hedtsk_men
 
 ### [Mental Arithmetic](hedtsk_mental_arithmetic.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_mental_arithmetic.html#variation-mental-arithmetic-task-original-form">Mental Arithmetic Task, original form</a>
 - <a href="hedtsk_mental_arithmetic.html#variation-serial-subtraction">Serial Subtraction</a>
@@ -858,7 +863,7 @@ Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_be
 
 ### [Raven's Progressive Matrices](hedtsk_ravens_progressive_matrices.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_ravens_progressive_matrices.html#variation-raven-s-progressive-matrices-task-original-form">Raven&#x27;s Progressive Matrices Task, original form</a>
 - <a href="hedtsk_ravens_progressive_matrices.html#variation-colored-progressive-matrices-cpm">Colored Progressive Matrices (CPM)</a>
@@ -867,15 +872,21 @@ Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_be
 
 ### [Remote Associates](hedtsk_remote_associates.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_remote_associates.html#variation-remote-associates-task-original-form">Remote Associates Task, original form</a>
 - <a href="hedtsk_remote_associates.html#variation-compound-rat-crat">Compound RAT (CRAT)</a>
 - <a href="hedtsk_remote_associates.html#variation-timed-vs-untimed-rat">Timed vs. Untimed RAT</a>
 
+### [Rule Discovery](hedtsk_rule_discovery.md)
+
+Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+
+- <a href="hedtsk_rule_discovery.html#variation-wason-2-4-6">Wason 2-4-6</a>
+
 ### [Tower](hedtsk_tower.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_tower.html#variation-tower-of-london">Tower of London</a>
 - <a href="hedtsk_tower.html#variation-tower-of-london-freiburg-tol-f">Tower of London - Freiburg (TOL-F)</a>
@@ -885,7 +896,7 @@ Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_be
 
 ### [Verbal Fluency](hedtsk_verbal_fluency.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Tower Task](hedtsk_tower.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_verbal_fluency.html#variation-verbal-fluency-task-original-form">Verbal Fluency Task, original form</a>
 - <a href="hedtsk_verbal_fluency.html#variation-semantic-category-fluency">Semantic / Category Fluency</a>
@@ -895,11 +906,10 @@ Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_be
 
 ### [Wason Selection](hedtsk_wason_selection.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md).
+Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Raven's Progressive Matrices Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md).
 
 - <a href="hedtsk_wason_selection.html#variation-wason-selection-task-original-form">Wason Selection Task, original form</a>
 - <a href="hedtsk_wason_selection.html#variation-social-contract-versions">Social Contract Versions</a>
-- <a href="hedtsk_wason_selection.html#variation-wason-2-4-6-related">Wason 2-4-6 (Related)</a>
 
 ## Make a movement
 

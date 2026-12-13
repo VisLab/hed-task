@@ -151,6 +151,12 @@
 | [Rey Auditory Verbal Learning Task](https://www.cognitiveatlas.org/task/id/trm_4da88ae0f2952) | `exact` | [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [California Verbal Learning Test](https://www.cognitiveatlas.org/task/id/trm_4da6331cdeeb5) | `close` | [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | - | CVLT, same word-list paradigm |
 | [California Verbal Learning Test-II](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949900) | `close` | [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | - | CVLT-II |
+| [choice task between risky and non-risky options](https://www.cognitiveatlas.org/task/id/trm_4d55a2bbcfdff) | `exact` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Choice between a risky and a sure option |
+| [Holt and Laury Risk Titrator](https://www.cognitiveatlas.org/task/id/trm_56674f71483b0) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Paired lotteries with rising probability, a form of risky choice |
+| [mixed gambles task](https://www.cognitiveatlas.org/task/id/trm_4cacee4a1d875) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Mixed gambles (gains and losses), a form of risky choice |
+| [Probabilistic gambling task](https://www.cognitiveatlas.org/task/id/trm_4d54b61a14a14) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Choice among gambles of stated probability |
+| [Risk Preferences Task](https://www.cognitiveatlas.org/task/id/tsk_22KTtBdDDjZrU) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Risk-preference elicitation by choice among gambles |
+| [risky lotteries task](https://www.cognitiveatlas.org/task/id/tsk_wPIAFIkSlX3Tm) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Choice among lotteries, a form of risky choice |
 | [backward masking](https://www.cognitiveatlas.org/task/id/trm_4a3fd79d09b6d) | `exact` | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [auditory masking task](https://www.cognitiveatlas.org/task/id/trm_551b1b6f6a262) | `close` | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | - | The auditory forms of the Sensory Masking Task |
 | [Tone Detection (JND)](https://www.cognitiveatlas.org/task/id/trm_5519c5f2ad56f) | `related` | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | - | Tone detection threshold |

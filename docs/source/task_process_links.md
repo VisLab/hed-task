@@ -1,7 +1,7 @@
 # Task-process links
 
-Every link between the 102 tasks and 172 processes in the Catalog, in both
-directions: 454 links in all. A task is linked to a process when its inclusion test
+Every link between the 104 tasks and 172 processes in the Catalog, in both
+directions: 459 links in all. A task is linked to a process when its inclusion test
 engages that process; the [process criteria](methods/process_criteria/index.md) say when a
 link is justified. The same links appear on the individual task and process pages;
 this page is the single place to see the whole matrix.
@@ -186,7 +186,7 @@ Catalog and are marked as such.
 |---|---|
 | [Perceptual decision making](processes/perceptual_decision_making_evidence_accumulation.md#hed-perceptual-decision-making) | [Random Dot Kinematogram Task](tasks/hedtsk_random_dot_kinematogram.md), [Sensory Masking Task](tasks/hedtsk_sensory_masking.md), [Weapons Identification Task](tasks/hedtsk_weapons_identification.md) |
 
-### Reasoning and Problem-Solving (15 tasks)
+### Reasoning and Problem-Solving (16 tasks)
 
 | Process | Tasks |
 |---|---|
@@ -194,8 +194,8 @@ Catalog and are marked as such.
 | [Categorization](processes/reasoning_and_problem_solving.md#hed-categorization) | [Artificial Grammar Learning Task](tasks/hedtsk_artificial_grammar_learning.md), [Eriksen Flanker Task](tasks/hedtsk_eriksen_flanker.md), [Facial Emotion Recognition Task](tasks/hedtsk_facial_emotion_recognition.md), [Implicit Association Task](tasks/hedtsk_implicit_association.md), [Lexical Decision Task](tasks/hedtsk_lexical_decision.md), [Phonological Awareness Task](tasks/hedtsk_phonological_awareness.md), [Priming Task](tasks/hedtsk_priming.md), [Probabilistic Classification Learning Task](tasks/hedtsk_probabilistic_classification_learning.md), [Rapid Serial Visual Presentation Task](tasks/hedtsk_rapid_serial_visual_presentation.md), [Wisconsin Card Sorting Task](tasks/hedtsk_wisconsin_card_sorting.md) |
 | [Causal reasoning](processes/reasoning_and_problem_solving.md#hed-causal-reasoning) | [Causal Learning Task](tasks/hedtsk_causal_learning.md) |
 | [Deductive reasoning](processes/reasoning_and_problem_solving.md#hed-deductive-reasoning) | [Wason Selection Task](tasks/hedtsk_wason_selection.md) |
-| [Hypothesis testing](processes/reasoning_and_problem_solving.md#hed-hypothesis-testing) | [Probabilistic Classification Learning Task](tasks/hedtsk_probabilistic_classification_learning.md), [Wason Selection Task](tasks/hedtsk_wason_selection.md), [Wisconsin Card Sorting Task](tasks/hedtsk_wisconsin_card_sorting.md) |
-| [Inductive reasoning](processes/reasoning_and_problem_solving.md#hed-inductive-reasoning) | [Raven's Progressive Matrices Task](tasks/hedtsk_ravens_progressive_matrices.md), [Wason Selection Task](tasks/hedtsk_wason_selection.md) |
+| [Hypothesis testing](processes/reasoning_and_problem_solving.md#hed-hypothesis-testing) | [Probabilistic Classification Learning Task](tasks/hedtsk_probabilistic_classification_learning.md), [Rule Discovery Task](tasks/hedtsk_rule_discovery.md), [Wason Selection Task](tasks/hedtsk_wason_selection.md), [Wisconsin Card Sorting Task](tasks/hedtsk_wisconsin_card_sorting.md) |
+| [Inductive reasoning](processes/reasoning_and_problem_solving.md#hed-inductive-reasoning) | [Raven's Progressive Matrices Task](tasks/hedtsk_ravens_progressive_matrices.md), [Rule Discovery Task](tasks/hedtsk_rule_discovery.md) |
 | [Insight](processes/reasoning_and_problem_solving.md#hed-insight) | [Remote Associates Task](tasks/hedtsk_remote_associates.md) |
 | [Mathematical reasoning](processes/reasoning_and_problem_solving.md#hed-mathematical-reasoning) | *none* |
 | [Means-ends analysis](processes/reasoning_and_problem_solving.md#hed-means-ends-analysis) | [Tower Task](tasks/hedtsk_tower.md) |
@@ -266,7 +266,7 @@ Catalog and are marked as such.
 | [Mental rotation](processes/spatial_cognition_and_navigation.md#hed-mental-rotation) | [Mental Rotation Task](tasks/hedtsk_mental_rotation.md) |
 | [Spatial memory](processes/spatial_cognition_and_navigation.md#hed-spatial-memory) | [Memory Span Task](tasks/hedtsk_memory_span.md), [Mental Rotation Task](tasks/hedtsk_mental_rotation.md), [Mnemonic Similarity Task](tasks/hedtsk_mnemonic_similarity.md), [Paired Associates Learning Task](tasks/hedtsk_paired_associates_learning.md), [Source Memory Task](tasks/hedtsk_source_memory.md), [Virtual Morris Water Maze Task](tasks/hedtsk_virtual_morris_water_maze.md), [Virtual Radial Arm Maze Task](tasks/hedtsk_virtual_radial_arm_maze.md) |
 
-### Value-Based Decision-Making Under Risk and Uncertainty (12 tasks)
+### Value-Based Decision-Making Under Risk and Uncertainty (13 tasks)
 
 | Process | Tasks |
 |---|---|
@@ -274,9 +274,9 @@ Catalog and are marked as such.
 | [Delay discounting](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-delay-discounting) | [Delay Discounting Task](tasks/hedtsk_delay_discounting.md) |
 | [Intertemporal choice](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-intertemporal-choice) | [Delay Discounting Task](tasks/hedtsk_delay_discounting.md) |
 | [Probability judgment](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-probability-judgment) | [Causal Learning Task](tasks/hedtsk_causal_learning.md) |
-| [Risk processing](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing) | [Balloon Analog Risk Task](tasks/hedtsk_balloon_analog_risk.md), [Delay Discounting Task](tasks/hedtsk_delay_discounting.md), [Iowa Gambling Task](tasks/hedtsk_iowa_gambling.md), [Trust Game Task](tasks/hedtsk_trust_game.md) |
-| [Valuation](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-valuation) | [Delay Discounting Task](tasks/hedtsk_delay_discounting.md), [Dictator Game Task](tasks/hedtsk_dictator_game.md), [Effort-Based Decision-Making Task](tasks/hedtsk_effort_based_decision_making.md), [Ultimatum Game Task](tasks/hedtsk_ultimatum_game.md) |
-| [Value-based decision making](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making) | [Balloon Analog Risk Task](tasks/hedtsk_balloon_analog_risk.md), [Delay Discounting Task](tasks/hedtsk_delay_discounting.md), [Effort-Based Decision-Making Task](tasks/hedtsk_effort_based_decision_making.md), [Instrumental Conditioning Task](tasks/hedtsk_instrumental_conditioning.md), [Iowa Gambling Task](tasks/hedtsk_iowa_gambling.md), [Multi-Armed Bandit Task](tasks/hedtsk_multi_armed_bandit.md), [Two-Stage Decision Task](tasks/hedtsk_two_stage_decision.md), [Visual Search Task](tasks/hedtsk_visual_search.md) |
+| [Risk processing](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing) | [Balloon Analog Risk Task](tasks/hedtsk_balloon_analog_risk.md), [Iowa Gambling Task](tasks/hedtsk_iowa_gambling.md), [Risky Choice Task](tasks/hedtsk_risky_choice.md), [Trust Game Task](tasks/hedtsk_trust_game.md) |
+| [Valuation](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-valuation) | [Delay Discounting Task](tasks/hedtsk_delay_discounting.md), [Dictator Game Task](tasks/hedtsk_dictator_game.md), [Effort-Based Decision-Making Task](tasks/hedtsk_effort_based_decision_making.md), [Risky Choice Task](tasks/hedtsk_risky_choice.md), [Ultimatum Game Task](tasks/hedtsk_ultimatum_game.md) |
+| [Value-based decision making](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making) | [Balloon Analog Risk Task](tasks/hedtsk_balloon_analog_risk.md), [Delay Discounting Task](tasks/hedtsk_delay_discounting.md), [Effort-Based Decision-Making Task](tasks/hedtsk_effort_based_decision_making.md), [Instrumental Conditioning Task](tasks/hedtsk_instrumental_conditioning.md), [Iowa Gambling Task](tasks/hedtsk_iowa_gambling.md), [Multi-Armed Bandit Task](tasks/hedtsk_multi_armed_bandit.md), [Risky Choice Task](tasks/hedtsk_risky_choice.md), [Two-Stage Decision Task](tasks/hedtsk_two_stage_decision.md), [Visual Search Task](tasks/hedtsk_visual_search.md) |
 
 ## Tasks to processes
 
@@ -359,6 +359,8 @@ Catalog and are marked as such.
 | [Rest Task](tasks/hedtsk_rest.md) | [Spontaneous thought](processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-referential processing](processes/awareness_agency_and_metacognition.md#hed-self-referential-processing), [Autobiographical memory](processes/long_term_memory.md#hed-autobiographical-memory), [Consolidation](processes/long_term_memory.md#hed-consolidation) |
 | [Reversal Learning Task](tasks/hedtsk_reversal_learning.md) | [Reversal learning](processes/associative_learning_and_reinforcement.md#hed-reversal-learning), [Reinforcement learning](processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning), [Reward prediction error](processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error), [Set shifting](processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting) |
 | [Rey Auditory Verbal Learning Task](tasks/hedtsk_rey_auditory_verbal_learning.md) | [Encoding](processes/long_term_memory.md#hed-encoding), [Recall](processes/long_term_memory.md#hed-recall), [Retrieval](processes/long_term_memory.md#hed-retrieval), [Verbal memory](processes/long_term_memory.md#hed-verbal-memory), [Episodic memory](processes/long_term_memory.md#hed-episodic-memory), [Proactive interference](processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](processes/long_term_memory.md#hed-retroactive-interference) |
+| [Risky Choice Task](tasks/hedtsk_risky_choice.md) | [Risk processing](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing), [Valuation](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-valuation), [Value-based decision making](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making) |
+| [Rule Discovery Task](tasks/hedtsk_rule_discovery.md) | [Hypothesis testing](processes/reasoning_and_problem_solving.md#hed-hypothesis-testing), [Inductive reasoning](processes/reasoning_and_problem_solving.md#hed-inductive-reasoning) |
 | [Self-Referential Encoding Task](tasks/hedtsk_self_referential_encoding.md) | [Self-referential processing](processes/awareness_agency_and_metacognition.md#hed-self-referential-processing), [Encoding](processes/long_term_memory.md#hed-encoding), [Retrieval](processes/long_term_memory.md#hed-retrieval), [Recollection](processes/long_term_memory.md#hed-recollection) |
 | [Sensory Masking Task](tasks/hedtsk_sensory_masking.md) | [Masking](processes/awareness_agency_and_metacognition.md#hed-masking) |
 | [Serial Reaction Time Task](tasks/hedtsk_serial_reaction_time.md) | [Motor sequence learning](processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning), [Implicit memory](processes/implicit_and_statistical_learning.md#hed-implicit-memory), [Procedural memory](processes/implicit_and_statistical_learning.md#hed-procedural-memory), [Motor preparation](processes/motor_preparation_timing_and_execution.md#hed-motor-preparation), [Response execution](processes/motor_preparation_timing_and_execution.md#hed-response-execution) |

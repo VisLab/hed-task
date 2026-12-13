@@ -1,6 +1,6 @@
 # Tasks
 
-The task catalog holds 102 traditional cognitive and behavioral neuroscience tasks, the
+The task catalog holds 104 traditional cognitive and behavioral neuroscience tasks, the
 starting point of the HED task models. They were drawn from the Cognitive Atlas, with gaps
 filled from the literature, and each is modeled as a game. Each task page gives the canonical
 name and aliases, a description, the game model of the base form of the task (its game
@@ -53,8 +53,8 @@ Ways in:
 | [Metacognition, agency and interoception tasks](families/metacognition_and_interoception.md) | 5 | 1 |
 | [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md) | 10 | 1 |
 | [Motor performance and speeded response tasks](families/motor_performance.md) | 6 | 2 |
-| [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md) | 8 | - |
-| [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md) | 5 | - |
+| [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md) | 9 | - |
+| [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md) | 6 | - |
 | [Social cognition and social choice tasks](families/social_cognition_and_games.md) | 6 | 1 |
 | [Emotion elicitation and regulation tasks](families/emotion.md) | 3 | 1 |
 | [Language comprehension and production tasks](families/language.md) | 7 | 2 |

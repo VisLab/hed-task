@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 102,
+  "total_tasks": 104,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -10234,6 +10234,10 @@
           "canonical_name": "Probabilistic Classification Learning Task"
         },
         {
+          "hedtsk_id": "hedtsk_rule_discovery",
+          "canonical_name": "Rule Discovery Task"
+        },
+        {
           "hedtsk_id": "hedtsk_wason_selection",
           "canonical_name": "Wason Selection Task"
         },
@@ -10242,7 +10246,7 @@
           "canonical_name": "Wisconsin Card Sorting Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 4,
       "references": [
         {
           "title": "Varieties of Confirmation Bias",
@@ -10291,8 +10295,8 @@
           "canonical_name": "Raven's Progressive Matrices Task"
         },
         {
-          "hedtsk_id": "hedtsk_wason_selection",
-          "canonical_name": "Wason Selection Task"
+          "hedtsk_id": "hedtsk_rule_discovery",
+          "canonical_name": "Rule Discovery Task"
         }
       ],
       "task_count": 2,
@@ -14783,12 +14787,12 @@
           "canonical_name": "Balloon Analog Risk Task"
         },
         {
-          "hedtsk_id": "hedtsk_delay_discounting",
-          "canonical_name": "Delay Discounting Task"
-        },
-        {
           "hedtsk_id": "hedtsk_iowa_gambling",
           "canonical_name": "Iowa Gambling Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_risky_choice",
+          "canonical_name": "Risky Choice Task"
         },
         {
           "hedtsk_id": "hedtsk_trust_game",
@@ -14881,11 +14885,15 @@
           "canonical_name": "Effort-Based Decision-Making Task"
         },
         {
+          "hedtsk_id": "hedtsk_risky_choice",
+          "canonical_name": "Risky Choice Task"
+        },
+        {
           "hedtsk_id": "hedtsk_ultimatum_game",
           "canonical_name": "Ultimatum Game Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": "The valuation system: A coordinate-based meta-analysis of BOLD fMRI experiments examining neural correlates of subjective value",
@@ -14982,6 +14990,10 @@
           "canonical_name": "Multi-Armed Bandit Task"
         },
         {
+          "hedtsk_id": "hedtsk_risky_choice",
+          "canonical_name": "Risky Choice Task"
+        },
+        {
           "hedtsk_id": "hedtsk_two_stage_decision",
           "canonical_name": "Two-Stage Decision Task"
         },
@@ -14990,7 +15002,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 8,
+      "task_count": 9,
       "references": [
         {
           "title": "A framework for studying the neurobiology of value-based decision making",

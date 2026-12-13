@@ -3571,7 +3571,8 @@
     },
     "game_type": "choose_for_payoff",
     "rules": {
-      "option_set": "two_described"
+      "option_set": "two_described",
+      "tradeoff": "amount_vs_delay"
     },
     "motivators": {
       "incentive": [
@@ -3608,8 +3609,7 @@
         "name": "Delay Discounting Task, original form",
         "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
         "rules": {
-          "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_delay"
+          "outcome_knowledge": "described"
         },
         "motivators": {
           "sign": "gain"
@@ -3629,8 +3629,7 @@
         "name": "Fixed-Choice Discrete Trials",
         "note": "A fixed list of now-versus-later questions (for example the 27-item Monetary Choice Questionnaire) with no adjustment based on earlier answers.",
         "rules": {
-          "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_delay"
+          "outcome_knowledge": "described"
         },
         "motivators": {
           "sign": "gain"
@@ -3649,8 +3648,7 @@
         "name": "Magnitude Manipulation",
         "note": "The whole procedure is run in separate blocks for small, medium and large reward magnitudes.",
         "rules": {
-          "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_delay"
+          "outcome_knowledge": "described"
         },
         "motivators": {
           "sign": "gain"
@@ -3670,9 +3668,6 @@
         "variant_id": "hedvar_delay_discounting__experiential_discounting",
         "name": "Experiential Discounting",
         "note": "Delays are seconds to a minute and are actually waited out, with the reward delivered after each wait, so outcomes are experienced rather than only described.",
-        "rules": {
-          "tradeoff": "amount_vs_delay"
-        },
         "motivators": {
           "sign": "gain"
         },
@@ -3694,8 +3689,7 @@
         "name": "Gain vs. Loss Framing",
         "note": "Choices between paying a smaller amount now or a larger amount later are added alongside the usual gain choices.",
         "rules": {
-          "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_delay"
+          "outcome_knowledge": "described"
         },
         "motivators": {
           "sign": "both"
@@ -3711,35 +3705,11 @@
         }
       },
       {
-        "variant_id": "hedvar_delay_discounting__probabilistic_discounting",
-        "name": "Probabilistic Discounting",
-        "note": "The larger reward is uncertain rather than delayed, so the choice trades amount against probability instead of against delay.",
-        "rules": {
-          "outcome_knowledge": "described"
-        },
-        "motivators": {
-          "sign": "gain"
-        },
-        "task_facets": {
-          "stimulus_type": [
-            "value_amounts"
-          ],
-          "trial_structure": [
-            "adaptive_trials",
-            "self_paced_trials"
-          ]
-        },
-        "hed_process_ids": [
-          "hed_risk_processing"
-        ]
-      },
-      {
         "variant_id": "hedvar_delay_discounting__cross_commodity_discounting",
         "name": "Cross-Commodity Discounting",
         "note": "The rewards are something other than money, or the two options are in different commodities, described in words.",
         "rules": {
-          "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_delay"
+          "outcome_knowledge": "described"
         },
         "motivators": {
           "sign": "gain"
@@ -3914,6 +3884,128 @@
         "verified_on": "2026-04-20",
         "roles": [
           "unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "hedtsk_id": "hedtsk_risky_choice",
+    "canonical_name": "Risky Choice Task",
+    "aliases": [
+      "Risky Decision-Making",
+      "Gamble Choice Task",
+      "Probability Discounting"
+    ],
+    "short_definition": "Choosing between described options that differ in amount and in the probability of getting it, such as a sure amount against a gamble; the choices show how risk lowers the value of a reward.",
+    "description": "On each trial the participant chooses between options whose amounts and probabilities are stated: a sure amount against a gamble, or two gambles, possibly with losses as well as gains. Choices across amounts and probabilities show how much risk the participant will take for a larger amount, and how losses weigh against gains.",
+    "inclusion_test": {
+      "procedure": [
+        "Two options are described by their amounts and their probabilities.",
+        "The participant chooses one; the choice may be played out for real."
+      ],
+      "manipulations": [
+        "Probability of the larger amount",
+        "Amounts",
+        "Gains vs. losses (mixed gambles)",
+        "Sure option vs. gamble, or gamble vs. gamble"
+      ],
+      "measurements": [
+        "Choice proportions",
+        "Indifference points",
+        "Risk and loss-aversion parameters"
+      ],
+      "comparison": "Options with a lower probability, or a possible loss, against safer ones, in how often they are chosen for the amount they offer."
+    },
+    "game_type": "choose_for_payoff",
+    "rules": {
+      "option_set": "two_described",
+      "outcome_knowledge": "described"
+    },
+    "motivators": {
+      "incentive": [
+        "outcome"
+      ],
+      "earned_by": "choice",
+      "what": [
+        "money"
+      ],
+      "real": [
+        "paid",
+        "hypothetical"
+      ],
+      "sign": "gain"
+    },
+    "task_facets": {
+      "stimulus_modality": [
+        "visual"
+      ],
+      "task_io_device": [
+        "keys_or_buttons",
+        "computer_screen"
+      ],
+      "population": [
+        "young_adults"
+      ],
+      "stimulus_type": [
+        "value_amounts"
+      ],
+      "trial_structure": [
+        "adaptive_trials",
+        "self_paced_trials"
+      ]
+    },
+    "settings": [
+      "reward_magnitude",
+      "reward_probability"
+    ],
+    "material": "Amounts of money with stated probabilities, shown as numbers, wheels or bars.",
+    "variants": [
+      {
+        "variant_id": "hedvar_risky_choice__probabilistic_discounting",
+        "name": "Probabilistic Discounting",
+        "note": "A smaller sure amount is set against a larger amount paid with a stated probability, and the sure amount is adjusted until the participant is indifferent; how value falls with the odds against is the measure."
+      }
+    ],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "reward_and_value_choice",
+        "role": "primary",
+        "confidence": "high",
+        "rationale": "Choose between described options differing in amount and probability"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_risk_processing",
+      "hed_valuation",
+      "hed_value_based_decision_making"
+    ],
+    "references": [
+      {
+        "title": "Subjective probability and delay",
+        "authors": "Rachlin, H., Raineri, A., & Cross, D.",
+        "year": 1991,
+        "journal": "Journal of the Experimental Analysis of Behavior",
+        "venue": "Journal of the Experimental Analysis of Behavior",
+        "venue_type": "journal",
+        "volume": "55",
+        "issue": "2",
+        "pages": "233-244",
+        "ids": {
+          "doi": "10.1901/jeab.1991.55-233",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1901/jeab.1991.55-233",
+        "oa_status": "unknown",
+        "citation_string": "Rachlin, H., Raineri, A., & Cross, D. (1991). Subjective probability and delay. *Journal of the Experimental Analysis of Behavior*, 55(2), 233-244.",
+        "source": "assistant",
+        "confidence": "review",
+        "roles": [
+          "historical"
         ]
       }
     ]
@@ -33325,8 +33417,7 @@
         "Rule content (abstract vs. deontic/social contract)",
         "Rule polarity",
         "Number of rules",
-        "Thematic context",
-        "Task type (rule discovery by proposing triples)"
+        "Thematic context"
       ],
       "measurements": [
         "Proportion selecting logically correct cards (P and not-Q)",
@@ -33387,26 +33478,6 @@
             "social_stimuli"
           ]
         }
-      },
-      {
-        "variant_id": "hedvar_wason_selection__wason_2_4_6_task_related",
-        "name": "Wason 2-4-6 (Related)",
-        "note": "A different rule-discovery task: the participant proposes number triples, is told whether each fits a hidden rule, and finally states the rule.",
-        "task_facets": {
-          "stimulus_type": [
-            "numbers"
-          ],
-          "feedback": [
-            "trial_feedback"
-          ]
-        },
-        "hed_process_ids": [
-          "hed_inductive_reasoning"
-        ],
-        "candidates": [
-          "cand_solve_problem__answer_form__propose_and_test",
-          "cand_solve_problem__representation__numbers_and_letters"
-        ]
       }
     ],
     "source_task_numbers": [
@@ -33593,6 +33664,115 @@
         "verified_on": "2026-04-20",
         "roles": [
           "unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "hedtsk_id": "hedtsk_rule_discovery",
+    "canonical_name": "Rule Discovery Task",
+    "aliases": [
+      "2-4-6 Task",
+      "Wason 2-4-6 Task",
+      "Rule Induction Task"
+    ],
+    "short_definition": "Finding a hidden rule by proposing items and being told whether each fits; which items are proposed shows whether hypotheses are tested by seeking confirmation or disconfirmation.",
+    "description": "A rule is hidden, and one example that fits it is given. The participant proposes items of their own, is told after each whether it fits the rule, and finally states the rule. Many participants propose only items that their current guess predicts will fit, and so never learn that the guess is too narrow; the items proposed show how hypotheses are tested.",
+    "inclusion_test": {
+      "procedure": [
+        "A rule is hidden and one example that fits it is given.",
+        "The participant proposes items and is told after each whether it fits the rule.",
+        "The participant states the rule."
+      ],
+      "manipulations": [
+        "Instruction to seek items that do not fit",
+        "Number of hidden rules (one vs. two complementary rules)",
+        "Rule breadth"
+      ],
+      "measurements": [
+        "Rule found or not",
+        "Number of items proposed",
+        "Proportion of items expected to fit (positive tests)"
+      ],
+      "comparison": "Items the participant expects to fit against items expected not to fit, and their relation to finding the rule."
+    },
+    "game_type": "solve_problem",
+    "motivators": {
+      "incentive": [
+        "instructions_only"
+      ]
+    },
+    "task_facets": {
+      "stimulus_modality": [
+        "visual"
+      ],
+      "task_io_device": [
+        "writing_device"
+      ],
+      "trial_structure": [
+        "self_paced_trials"
+      ],
+      "population": [
+        "young_adults"
+      ],
+      "stimulus_type": [
+        "numbers"
+      ],
+      "feedback": [
+        "trial_feedback"
+      ]
+    },
+    "material": "Number triples proposed by the participant; one example triple (2-4-6) to start.",
+    "variants": [
+      {
+        "variant_id": "hedvar_rule_discovery__wason_2_4_6",
+        "name": "Wason 2-4-6",
+        "note": "The experimenter says that 2-4-6 fits a hidden rule. The participant proposes number triples, is told whether each fits, and states the rule when sure of it.",
+        "candidates": [
+          "cand_solve_problem__answer_form__propose_and_test",
+          "cand_solve_problem__representation__numbers_and_letters"
+        ]
+      }
+    ],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "executive_and_reasoning",
+        "role": "primary",
+        "confidence": "high",
+        "rationale": "Find a hidden rule by testing items"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_hypothesis_testing",
+      "hed_inductive_reasoning"
+    ],
+    "references": [
+      {
+        "title": "On the failure to eliminate hypotheses in a conceptual task",
+        "authors": "Wason, P. C.",
+        "year": 1960,
+        "journal": "Quarterly Journal of Experimental Psychology",
+        "venue": "Quarterly Journal of Experimental Psychology",
+        "venue_type": "journal",
+        "volume": "12",
+        "issue": "3",
+        "pages": "129-140",
+        "ids": {
+          "doi": "10.1080/17470216008416717",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1080/17470216008416717",
+        "oa_status": "unknown",
+        "citation_string": "Wason, P. C. (1960). On the failure to eliminate hypotheses in a conceptual task. *Quarterly Journal of Experimental Psychology*, 12(3), 129-140.",
+        "source": "assistant",
+        "confidence": "review",
+        "roles": [
+          "historical"
         ]
       }
     ]

@@ -1,6 +1,6 @@
 # Tasks and variants alphabetically
 
-All 102 tasks and 562 variants in name order, one sentence each. A
+All 104 tasks and 562 variants in name order, one sentence each. A
 variant links to its row on its task's page. [Tasks by base task](by_base_task.md) lists
 the same variants under their task, and [Tasks by family](tasks_by_family.md) groups the
 tasks by family.
@@ -496,7 +496,7 @@ tasks by family.
 - <a href="hedtsk_stop_signal.html#variation-proactive-vs-reactive-inhibition-manipulation">Proactive vs. Reactive Inhibition Manipulation</a>, variant of [Stop-Signal Task](hedtsk_stop_signal.md): A cue or a block instruction says how likely a stop signal is on the coming trials, and the participant otherwise does the stop-signal task.
 - [Probabilistic Classification Learning Task](hedtsk_probabilistic_classification_learning.md): Multi-cue probabilistic prediction of a binary outcome with trial-by-trial feedback; learning curves index gradual procedural category learning.
 - <a href="hedtsk_probabilistic_classification_learning.html#variation-probabilistic-classification-learning-task-original-form">Probabilistic Classification Learning Task, original form</a>, variant of [Probabilistic Classification Learning Task](hedtsk_probabilistic_classification_learning.md): Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-- <a href="hedtsk_delay_discounting.html#variation-probabilistic-discounting">Probabilistic Discounting</a>, variant of [Delay Discounting Task](hedtsk_delay_discounting.md): The larger reward is uncertain rather than delayed, so the choice trades amount against probability instead of against delay.
+- <a href="hedtsk_risky_choice.html#variation-probabilistic-discounting">Probabilistic Discounting</a>, variant of [Risky Choice Task](hedtsk_risky_choice.md): A smaller sure amount is set against a larger amount paid with a stated probability, and the sure amount is adjusted until the participant is indifferent; how value falls with the odds against is the measure.
 - <a href="hedtsk_go_no_go.html#variation-probabilistic-go-no-go">Probabilistic Go/No-Go</a>, variant of [Go/No-Go Task](hedtsk_go_no_go.md): Letters appear one at a time; the participant presses for go items and holds back for no-go items, and the proportion of go items is set per block, from 50 to 90 percent.
 - <a href="hedtsk_virtual_radial_arm_maze.html#variation-probabilistic-reward-maze">Probabilistic Reward Maze</a>, variant of [Virtual Radial Arm Maze Task](hedtsk_virtual_radial_arm_maze.md): Each arm pays off only some of the time, so the participant learns across trials which arms are most often rewarded rather than avoiding arms already emptied.
 - [Probabilistic Selection Task](hedtsk_probabilistic_selection.md): Learn to choose between stimulus pairs through probabilistic feedback, then select among novel recombinations; choose-A vs. avoid-B accuracy dissociates positive and negative reinforcement learning.
@@ -557,10 +557,12 @@ tasks by family.
 - <a href="hedtsk_phonological_awareness.html#variation-rhyme-oddity">Rhyme Oddity</a>, variant of [Phonological Awareness Task](hedtsk_phonological_awareness.md): Three or four words are heard and the participant picks the one that does not rhyme, instead of judging whether a pair rhymes.
 - <a href="hedtsk_phonological_awareness.html#variation-rhyme-production">Rhyme Production</a>, variant of [Phonological Awareness Task](hedtsk_phonological_awareness.md): One word is heard and the participant produces words that rhyme with it instead of judging a given pair.
 - <a href="hedtsk_sensory_masking.html#variation-rhythmic-entrainment-detection">Rhythmic Entrainment + Detection</a>, variant of [Sensory Masking Task](hedtsk_sensory_masking.md): A regular train of flashes is shown, followed by a faint target without a mask, and the participant reports whether the target was seen.
+- [Risky Choice Task](hedtsk_risky_choice.md): Choosing between described options that differ in amount and in the probability of getting it, such as a sure amount against a gamble; the choices show how risk lowers the value of a reward.
 - <a href="hedtsk_mirror_tracing.html#variation-rotation-non-mirror-variants">Rotation (Non-Mirror) Variants</a>, variant of [Mirror Tracing Task](hedtsk_mirror_tracing.md): The cursor moves in a direction rotated by a fixed angle from the hand's movement instead of mirrored.
 - <a href="hedtsk_oddball.html#variation-roving-paradigm">Roving Paradigm</a>, variant of [Oddball Task](hedtsk_oddball.md): A tone is repeated several times and is then replaced by a different tone, which is repeated in its turn and becomes the new standard.
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-rsvp-image-triage-bci">RSVP Image Triage (BCI)</a>, variant of [Rapid Serial Visual Presentation Task](hedtsk_rapid_serial_visual_presentation.md): The participant looks for target images in a fast stream of pictures but never presses anything; the brain response recorded by EEG marks which images were targets.
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-rsvp-with-task-switch">RSVP with Task Switch</a>, variant of [Rapid Serial Visual Presentation Task](hedtsk_rapid_serial_visual_presentation.md): The stream has two targets that need different judgments: the participant names the first and says whether the second was present, so the rule changes between the targets within the stream.
+- [Rule Discovery Task](hedtsk_rule_discovery.md): Finding a hidden rule by proposing items and being told whether each fits; which items are proposed shows whether hypotheses are tested by seeking confirmation or disconfirmation.
 - <a href="hedtsk_probabilistic_classification_learning.html#variation-rule-based-category-learning-comparison">Rule-Based Category Learning (comparison)</a>, variant of [Probabilistic Classification Learning Task](hedtsk_probabilistic_classification_learning.md): The stimuli become shapes varying on several continuous dimensions, with the category fixed by one dimension alone so the rule can be found by hypothesis testing.
 - <a href="hedtsk_memory_span.html#variation-running-digit-span">Running Digit Span</a>, variant of [Memory Span Task](hedtsk_memory_span.md): The list stops at a point the participant cannot predict, and the participant reports only the last few digits, so older digits must be dropped as new ones come in.
 
@@ -726,7 +728,7 @@ tasks by family.
 ## W
 
 - <a href="hedtsk_memory_span.html#variation-walking-corsi-large-scale">Walking Corsi (large-scale)</a>, variant of [Memory Span Task](hedtsk_memory_span.md): The blocks are tiles on the floor of a room.
-- <a href="hedtsk_wason_selection.html#variation-wason-2-4-6-related">Wason 2-4-6 (Related)</a>, variant of [Wason Selection Task](hedtsk_wason_selection.md): A different rule-discovery task: the participant proposes number triples, is told whether each fits a hidden rule, and finally states the rule.
+- <a href="hedtsk_rule_discovery.html#variation-wason-2-4-6">Wason 2-4-6</a>, variant of [Rule Discovery Task](hedtsk_rule_discovery.md): The experimenter says that 2-4-6 fits a hidden rule.
 - [Wason Selection Task](hedtsk_wason_selection.md): Four cards with letters and numbers under a conditional rule; participants choose cards to turn over to test the rule.
 - <a href="hedtsk_wason_selection.html#variation-wason-selection-task-original-form">Wason Selection Task, original form</a>, variant of [Wason Selection Task](hedtsk_wason_selection.md): Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
 - <a href="hedtsk_weapons_identification.html#variation-weapons-identification-in-virtual-reality">Weapons Identification in Virtual Reality</a>, variant of [Weapons Identification Task](hedtsk_weapons_identification.md): The scenes are shown in an immersive virtual environment.
@@ -819,6 +821,8 @@ Remote Associates <hedtsk_remote_associates>
 Rest <hedtsk_rest>
 Reversal Learning <hedtsk_reversal_learning>
 Rey Auditory Verbal Learning <hedtsk_rey_auditory_verbal_learning>
+Risky Choice <hedtsk_risky_choice>
+Rule Discovery <hedtsk_rule_discovery>
 Self-Referential Encoding <hedtsk_self_referential_encoding>
 Sensory Masking <hedtsk_sensory_masking>
 Serial Reaction Time <hedtsk_serial_reaction_time>

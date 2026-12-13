@@ -82,7 +82,7 @@ Inference in which the conclusion follows necessarily from the premises.
 
 Generation and evaluation of alternative explanations against evidence.
 
-**Tasks that engage this process:** [Probabilistic Classification Learning Task](../tasks/hedtsk_probabilistic_classification_learning.md), [Wason Selection Task](../tasks/hedtsk_wason_selection.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
+**Tasks that engage this process:** [Probabilistic Classification Learning Task](../tasks/hedtsk_probabilistic_classification_learning.md), [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md), [Wason Selection Task](../tasks/hedtsk_wason_selection.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
 
 **Further references**
 
@@ -95,7 +95,7 @@ Generation and evaluation of alternative explanations against evidence.
 
 Inference from specific instances to general principles; probabilistic rather than necessary.
 
-**Tasks that engage this process:** [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md), [Wason Selection Task](../tasks/hedtsk_wason_selection.md)
+**Tasks that engage this process:** [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md), [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md)
 
 **Fundamental references**
 

@@ -48,9 +48,9 @@ Two options, left and right, each shown as a colored bar whose length gives its 
 
 ### Relation to the catalog
 
-**New task; compared with the variant "Probabilistic Discounting" of [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md).** The catalog has no task of choosing between two described lotteries. The nearest described risky choice is the Probabilistic Discounting variant of Delay Discounting, named here only so that the checker shows the differences: it offers a smaller sure reward against a larger uncertain one and titrates to an indifference point, while this task offers two gambles with complementary probabilities, resolves the gamble and shows its outcome on every trial, and adds ambiguity by hiding part of the probability. Iowa Gambling (including the explicit-probability variant), the Balloon Analog Risk Task and the bandits are about outcomes learned by experience or a sequence of pumps, not a one-shot described choice. A lottery-choice task under risk and ambiguity (Ellsberg-type) would be a new catalog task.
+**New variant of [Risky Choice Task](../tasks/hedtsk_risky_choice.md).** A new variation of the Risky Choice Task, which chooses between described options that differ in amount and probability. Its one form so far, Probabilistic Discounting, offers a smaller sure reward against a larger uncertain one and titrates to an indifference point, while this task offers two gambles with complementary probabilities, resolves the gamble and shows its outcome on every trial, and adds ambiguity by hiding part of the probability (Ellsberg-type). Iowa Gambling (including the explicit-probability variant), the Balloon Analog Risk Task and the bandits are about outcomes learned by experience or a sequence of pumps, not a one-shot described choice.
 
-The model differs from that variant on 4 answers; they are marked in the table below.
+The model differs from the base form on 4 answers; they are marked in the table below.
 
 ### Game model
 
@@ -158,8 +158,9 @@ Not stated anywhere in the paper (full text read): the response device (response
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Probabilistic decision-making task under risk and ambiguity (dataset label pdm): 1 answers use the nearest value
-- Probabilistic decision-making task under risk and ambiguity (dataset label pdm): 4 differences from hedvar_delay_discounting__probabilistic_discounting
+- Probabilistic decision-making task under risk and ambiguity (dataset label pdm): 4 differences from the base form of hedtsk_risky_choice
 - Probabilistic decision-making task under risk and ambiguity (dataset label pdm):   motivator real: ['paid'], catalog ['hypothetical', 'paid']
 - Probabilistic decision-making task under risk and ambiguity (dataset label pdm):   facet stimulus_type: ['neuromodulation', 'shapes', 'value_amounts'], catalog ['value_amounts']
 - Probabilistic decision-making task under risk and ambiguity (dataset label pdm):   facet task_io_device: ['computer_screen', 'keys_or_buttons', 'stimulator'], catalog ['computer_screen', 'keys_or_buttons']
 - Probabilistic decision-making task under risk and ambiguity (dataset label pdm):   facet trial_structure: ['blocked_trials'], catalog ['adaptive_trials', 'self_paced_trials']
+- Probabilistic decision-making task under risk and ambiguity (dataset label pdm): relation is `new_variant` but no coded part of the job differs; keep it only for a change of job the vocabulary cannot code, said in the note

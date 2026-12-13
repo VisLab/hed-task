@@ -115,7 +115,7 @@ trm_525c56680c13c	Children's Psychiatric Rating Scale	648	8	questionnaire	close	
 trm_52602c143d3a9	Children's Yale-Brown Obsessive Compulsive Scale	87	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_4b843655d5d75	chimeric animal Stroop task	230	1	paradigm	close	task	hedtsk_stroop	Stroop Task			Chimeric animal Stroop
 tsk_4a57abb949934	choice reaction time task	223	4	paradigm	related	task	hedtsk_serial_reaction_time	Serial Reaction Time Task			Choice RT is a component, not the SRT paradigm
-trm_4d55a2bbcfdff	choice task between risky and non-risky options	152	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
+trm_4d55a2bbcfdff	choice task between risky and non-risky options	152	1	paradigm	exact	task	hedtsk_risky_choice	Risky Choice Task			Choice between a risky and a sure option
 trm_4ebc9d2e397f2	classification probe without feedback	181	5	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_4a57abb9499a8	Clinical Evaluation of Language Fundamentals-3	128	7	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_5798d2693915d	clock drawing task	133	4	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -306,7 +306,7 @@ tsk_o32s7ULZu8ATo	Hidden Path Learning Task	434		paradigm	none						Experimental
 trm_58335e885873f	Hidden State Decision Making Task	638	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_5696bb7166121	hierarchical rule task	156		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_EaAMakeLSEYxm	Hierarchical Task	717	1	paradigm	none						Hierarchical task, too generic to place
-trm_56674f71483b0	Holt and Laury Risk Titrator	457	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
+trm_56674f71483b0	Holt and Laury Risk Titrator	457	1	paradigm	close	task	hedtsk_risky_choice	Risky Choice Task			Paired lotteries with rising probability, a form of risky choice
 tsk_4a57abb949aae	Hooper visual organization test	225	4	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_55a6a860a7088	Hopkins Symptom Checklist	364		questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_586fd4fd8754a	horizontal checkerboard	293		imaging_protocol	none						Imaging protocol label, not an experimental paradigm
@@ -408,7 +408,7 @@ trm_55a6c80b2c1d6	Minnesota Multiphasic Personality Inventory	555		questionnaire
 trm_5176cf2c19e89	mirror reading task	114		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4f244a67d5b17	mirror tracing task	99		paradigm	exact	task	hedtsk_mirror_tracing	Mirror Tracing Task			Primary match from hed_task_to_atlas.tsv
 trm_4e8dd3dfd9fff	mixed event-related probe	280		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4cacee4a1d875	mixed gambles task	457	10	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
+trm_4cacee4a1d875	mixed gambles task	457	10	paradigm	close	task	hedtsk_risky_choice	Risky Choice Task			Mixed gambles (gains and losses), a form of risky choice
 tsk_RXmB56vrYW66T	Mnemonic similarity task	464		paradigm	exact	task	hedtsk_mnemonic_similarity	Mnemonic Similarity Task			Primary match from hed_task_to_atlas.tsv
 trm_4da891d43240c	modified Erickson Scale of Communication Attitudes	114		questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_4f23fc8c42d28	monetary incentive delay task	137		paradigm	exact	variant	hedtsk_incentive_delay	Incentive Delay Task	hedvar_incentive_delay__original_form	Monetary Incentive Delay	The Monetary Incentive Delay variation of the Incentive Delay Task
@@ -578,7 +578,7 @@ trm_553e6b8e33da4	predictive-inference helicopter task	722		paradigm	none						E
 trm_5266bc6473fd8	Preschool Language Scale	190	2	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 tsk_KRl3zbyaJcKWM	prisoner's dilemma (PD)	1366		paradigm	exact	task	hedtsk_prisoners_dilemma	Prisoner's Dilemma Task			Primary match from hed_task_to_atlas.tsv
 trm_4cacf22a22d80	Probabilistic classification task	386	9	paradigm	exact	task	hedtsk_probabilistic_classification_learning	Probabilistic Classification Learning Task			Primary match from hed_task_to_atlas.tsv
-trm_4d54b61a14a14	Probabilistic gambling task	454	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
+trm_4d54b61a14a14	Probabilistic gambling task	454	1	paradigm	close	task	hedtsk_risky_choice	Risky Choice Task			Choice among gambles of stated probability
 trm_4da6318f7381b	probabilistic reversal learning task	142	1	paradigm	close	task	hedtsk_reversal_learning	Reversal Learning Task			Probabilistic variant
 trm_5667483dcc371	Probabilistic Selection Task	1316	1	paradigm	exact	task	hedtsk_probabilistic_selection	Probabilistic Selection Task			Primary match from hed_task_to_atlas.tsv
 trm_4f241325579c6	problem solving task	57		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -630,10 +630,10 @@ trm_4da88ae0f2952	Rey Auditory Verbal Learning Task	591	1	paradigm	exact	task	he
 trm_4da880396c76b	Rey-Ostereith Complex Figure Test	28		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da8914987ee2	Reynell Developmental Language Scales	270	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4d949c5b0e380	rhyme verification task	146	6	paradigm	related	task	hedtsk_phonological_awareness	Phonological Awareness Task			Primary match from hed_task_to_atlas.tsv
-tsk_22KTtBdDDjZrU	Risk Preferences Task	473	3	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
+tsk_22KTtBdDDjZrU	Risk Preferences Task	473	3	paradigm	close	task	hedtsk_risky_choice	Risky Choice Task			Risk-preference elicitation by choice among gambles
 tsk_d9vPgovlo7aJU	risky decision-making under social influence	252		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_4a57abb949d5b	risky gains task	585	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-tsk_wPIAFIkSlX3Tm	risky lotteries task	684		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
+tsk_wPIAFIkSlX3Tm	risky lotteries task	684		paradigm	close	task	hedtsk_risky_choice	Risky Choice Task			Choice among lotteries, a form of risky choice
 trm_4da8885b33375	Rivermead Behavioural Memory Test	162		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_58ab8a6131c5a	route learning	1448		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_566db10532583	roving somatosensory oddball task	491		paradigm	close	task	hedtsk_oddball	Oddball Task			Somatosensory roving oddball
