@@ -1,23 +1,21 @@
-(hedtsk_heartbeat_detection)=
-# Heartbeat Detection Task
+(hedtsk_interoceptive_detection)=
+# Interoceptive Detection Task
 
 **Family:** [Metacognition, agency and interoception tasks](families/metacognition_and_interoception.md)
 
-**Also known as:** Heartbeat Counting Task, Heartbeat Perception Task, Heartbeat Tracking Task, Schandry Task, Cardiac Interoceptive Accuracy Task, Whitehead Heartbeat Discrimination Task
+**Also known as:** Heartbeat Counting Task, Heartbeat Perception Task, Heartbeat Tracking Task, Schandry Task, Cardiac Interoceptive Accuracy Task, Whitehead Heartbeat Discrimination Task, Heartbeat Detection Task, Heartbeat Detection, Interoceptive Accuracy Task
 
-The Heartbeat Detection Task is the standard paradigm for measuring interoceptive accuracy - the ability to perceive internal physiological signals. In the Schandry (1981) heartbeat counting variant, participants silently count their heartbeats during timed intervals (e.g., 25, 35, 45 seconds) without taking their pulse; an interoceptive accuracy score is computed from the discrepancy between counted and actual heartbeats (recorded via ECG or pulse oximetry). In the Whitehead heartbeat discrimination variant, participants judge whether an external stimulus (tone or light) is presented synchronously or asynchronously with their heartbeat; d-prime indexes perceptual sensitivity. Interoceptive accuracy is central to theories of emotion (the somatic marker hypothesis; Damasio, 1994), anxiety (interoceptive hypersensitivity models), and embodied cognition (predictive interoception). Individual differences in heartbeat detection correlate with emotional intensity, anxiety sensitivity, and decision-making quality. The paradigm has generated substantial methodological debate: the counting variant may partially reflect beliefs about heart rate rather than true perception, motivating the discrimination variant and newer alternatives.
+Participants report on a signal from their own body, usually the heartbeat, without feeling for a pulse, while the signal is recorded or controlled. They count their heartbeats during timed intervals, judge whether tones or lights are in time with their heart, or, in one form, say whether a load was added to their breathing. How closely the reports match the real signal measures how well they sense their own body.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants perceive their own heartbeats - either counting them during timed intervals (counting variant) or judging synchrony between external stimuli and cardiac events (discrimination variant) - while actual heartbeats are recorded physiologically.
+- Does: Participants report on a signal from their own body (counting heartbeats over timed intervals, judging whether outside stimuli coincide with beats, or detecting a load added to breathing). The signal itself is recorded or controlled by the experimenter.
+- Compares: Reports of the internal signal (counts, synchrony judgments, detected loads) against the signal actually recorded or delivered.
 - Game type: <a href="vocabulary.html#game-report-on-self">Report on yourself</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
-- Material: The participant's own heartbeat and, in the discrimination form, a tone or light presented in or out of time with it.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -50,6 +48,10 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -58,31 +60,37 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-confidence-accuracy-paradigm"></span>Confidence-Accuracy Paradigm
-  - After each trial the participant also rates confidence in the answer.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+  - On each trial the participant counts their heartbeats over a timed interval, says how many they counted and rates how confident they are in the count.
+  - - Compares: Confidence in each report against the accuracy of that report.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-heartbeat-detection-task-original-form"></span>Heartbeat Detection Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+* - <span id="variation-heartbeat-counting-schandry"></span>Heartbeat Counting (Schandry)
+  - Without feeling for a pulse, the participant silently counts their own heartbeats during timed intervals, such as 25, 35 and 45 seconds, and reports each count. The real heartbeats are recorded.
+  - - Compares: Counted heartbeats against recorded heartbeats.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
 * - <span id="variation-heartbeat-discrimination-whitehead"></span>Heartbeat Discrimination (Whitehead)
-  - A train of tones locked to each heartbeat, either immediate or delayed, is played and the participant judges whether it was in time with their heart, instead of counting heartbeats.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - Tones locked to each heartbeat, either at once or after a delay, are played, and the participant says whether the tones were in time with their heart.
+  - - Compares: Tones in time with the heartbeat against delayed tones, in how often they are judged to be in time.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 * - <span id="variation-interoceptive-attention-manipulation"></span>Interoceptive Attention Manipulation
-  - In alternating blocks the participant attends to the heartbeat or to an external tone or display while heart and brain responses are recorded, the listed attention-condition manipulation delivered with added stimuli and blocked trials.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - In alternating blocks the participant attends to their heartbeat or to an outside tone or display, while heart and brain responses are recorded.
+  - - Compares: Heart and brain responses while attending to the heartbeat against while attending to an outside stimulus.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 * - <span id="variation-respiratory-interoception-variant"></span>Respiratory Interoception Variant
-  - The participant breathes through a mouthpiece and reports on each breath whether an added resistance made it harder, the smallest detectable load being the measure.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+  - The participant breathes through a mouthpiece and says on each breath whether an added resistance made it harder; the load is adjusted until the smallest one they can detect is found.
+  - - Compares: Breaths with added resistance against breaths without, in the smallest detectable load.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
 ```

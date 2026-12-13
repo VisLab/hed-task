@@ -5,21 +5,19 @@
 
 **Also known as:** Rubber Hand Illusion, RHI, Full Body Illusion, Body Transfer Illusion, Virtual Hand Illusion, Enfacement Illusion, Multisensory Body Illusion
 
-Body ownership illusion tasks exploit multisensory integration to induce the experience that an artificial body part (or whole body) belongs to the participant. In the classic Rubber Hand Illusion (Botvinick & Cohen, 1998), a participant's real hand is hidden behind a screen while a realistic rubber hand is placed in an anatomically plausible position. Synchronous stroking of both hands with paintbrushes for 1-2 minutes typically produces a vivid sense of ownership over the rubber hand, accompanied by a proprioceptive shift (pointing error toward the rubber hand) and autonomic responses to threats directed at the rubber hand (elevated skin conductance). Asynchronous stroking serves as the critical control condition. The paradigm demonstrates that body ownership is a dynamic, multisensory construction rather than a fixed perceptual given. The illusion depends on spatial, temporal, and anatomical congruence of visual, tactile, and proprioceptive signals, and is modulated by top-down factors (body schema, visual realism, postural plausibility). Computational accounts frame the illusion as Bayesian causal inference over multisensory signals (Samad, Chung, & Shams, 2015). The paradigm has been extended to the whole body (Petkova & Ehrsson, 2008), to faces (enfacement illusion; Tsakiris, 2008), and to virtual reality environments (Slater et al., 2008). Clinical applications include phantom limb pain treatment, eating disorder body image interventions, and assessment of body representation disturbances in schizophrenia and depersonalization.
+The participant's own body part is hidden or cannot be seen, while an artificial, virtual or reflected counterpart, or the participant's other hand, is stimulated or moved in a way that matches it, and the participant may come to feel the counterpart as their own. The illusion is compared when seen and felt signals agree in time and place and when they do not. Its strength is read from ratings, from a shift in where the participant places their own limb, or from a bodily reaction to a threat, and it shows that the sense of owning a body is built from the senses.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A participant's real body part is hidden while a visible artificial (rubber, virtual, or video-displayed) counterpart is placed in a plausible position. Synchronous multisensory stimulation (typically visuotactile stroking) is applied to both the real and artificial body parts, with asynchronous stimulation as a control. Optional: After the illusion is induced the experimenter threatens the rubber hand and the response to the threat is recorded.
+- Does: The participant's own body part is hidden, or cannot be seen, while a counterpart (an artificial or virtual body part, a mirror image or the other hand) is in a plausible position. Matching stimulation or movement is applied to both, in time (synchronous), with out-of-time (asynchronous) stimulation as the control. Optional: after the illusion is induced the counterpart is threatened and the response to the threat is recorded.
+- Compares: Seen and felt stimulation that agree in time and place (synchronous) against stimulation that does not (asynchronous or displaced).
 - Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
 - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
 - Report after: Depends on the variation
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: An artificial hand (rubber, wooden or virtual) in view while the participant's hidden hand is stroked with a paintbrush in or out of time with it.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -53,6 +51,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -60,50 +63,57 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-body-ownership-illusion-task-original-form"></span>Body Ownership Illusion Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 * - <span id="variation-enfacement-illusion"></span>Enfacement Illusion
-  - The participant's face is stroked in time with a video of another person's face being stroked, and afterwards they judge morphed faces as self or other, a judgment replacing the questionnaire rating.
-  - - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-judgment">judgment</a>
+  - The participant's face is stroked while they watch a video of another person's face being stroked in time or out of time. Afterwards they judge pictures morphed between the two faces as self or other.
+  - - Compares: Synchronous against asynchronous stroking, in how much of the other person's face is accepted as the participant's own.
+    - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-judgment">judgment</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>, <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Also engages: [Face perception](../processes/face_and_object_perception.md#hed-face-perception), [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction)
 * - <span id="variation-full-body-illusion-body-swap"></span>Full Body Illusion (Body Swap)
-  - The whole body replaces the hand, seen through a head-mounted display fed by cameras on a mannequin.
-  - - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
+  - Cameras on a mannequin feed a head-mounted display, so the participant sees a mannequin's body where their own should be. Their body and the mannequin's body are touched in time or out of time, and the participant rates whether they feel the mannequin's body is theirs.
+  - - Compares: Synchronous against asynchronous touch, in the felt ownership of the whole body.
+    - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 * - <span id="variation-kinesthetic-mirror-illusion"></span>Kinesthetic Mirror Illusion
-  - A mirror between the hands puts the reflection of the moving hand where the still hand is, and the participant feels the hidden hand move; there is no stroking and no artificial hand.
-  - - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
+  - A mirror stands between the participant's hands so that the reflection of the moving hand appears where the still hand is, and the participant feels the hidden hand move. Nothing is stroked and no artificial hand is used.
+  - - Compares: The felt movement of the hidden hand when its mirror image moves with the other hand against when it does not.
+    - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
     - Also engages: [Proprioception](../processes/motor_preparation_timing_and_execution.md#hed-proprioception), [Somatosensory perception](../processes/face_and_object_perception.md#hed-somatosensory-perception)
+* - <span id="variation-rubber-hand-illusion"></span>Rubber Hand Illusion
+  - The participant's hand is hidden while a rubber hand lies in view in a plausible position. The two hands are stroked with paintbrushes, in time or out of time, for a minute or two, and the participant rates how much the rubber hand feels like their own.
+  - - Compares: Synchronous against asynchronous stroking, in the felt ownership of the rubber hand and the shift in where the hidden hand is placed.
+    - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 * - <span id="variation-somatosensory-rubber-hand-illusion"></span>Somatosensory Rubber Hand Illusion
-  - The participant is blindfolded and one of their hands is guided to stroke the rubber hand while the hidden hand is stroked the same way, so the illusion is induced without vision.
-  - - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
+  - The participant is blindfolded. They guide one hand to stroke a rubber hand while their other, hidden hand is stroked the same way, so the illusion arises without sight.
+  - - Compares: Matching against mismatching stroking of the rubber hand and the hidden hand, without vision.
+    - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
     - Also engages: [Somatosensory perception](../processes/face_and_object_perception.md#hed-somatosensory-perception)
 * - <span id="variation-threat-response-paradigm"></span>Threat Response Paradigm
-  - After the illusion is induced the experimenter threatens the rubber hand, and the skin conductance or brain response to the threat is the measure.
-  - - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
+  - After the rubber hand illusion has been induced, the experimenter threatens the rubber hand, for example with a needle or a knife, and the participant's skin conductance or brain response is recorded.
+  - - Compares: Responses to a threat to the rubber hand after synchronous stroking against after asynchronous stroking.
+    - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 * - <span id="variation-virtual-hand-virtual-body-illusion"></span>Virtual Hand / Virtual Body Illusion
-  - A virtual hand or body in virtual reality moves with the participant or is touched in time with the real body.
-  - - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
+  - A virtual hand or body in virtual reality moves as the participant moves, or is touched in time with their real body, and the participant rates how much it feels like their own.
+  - - Compares: A virtual body that moves or is touched in time with the real body against one that does not.
+    - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>

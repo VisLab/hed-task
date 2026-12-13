@@ -23,19 +23,18 @@ hedtsk_eriksen_flanker	Eriksen Flanker Task	exact	COGPO_00059	Flanker Task Parad
 hedtsk_face_processing	Face Processing Task	close	COGPO_00057	Face Monitor or Discrimination Paradigm	owl	345	1	Passive face viewing is the first case of Face Monitor or Discrimination.
 hedtsk_facial_emotion_recognition	Facial Emotion Recognition Task	close	COGPO_00057	Face Monitor or Discrimination Paradigm	owl	345		Emotion discrimination is one case of Face Monitor or Discrimination.
 hedtsk_false_belief	False Belief Task	close	COGPO_00104	Theory of Mind Task Paradigm	owl	248	1	Theory of Mind Task Paradigm is the class; False Belief is its standard instance.
-hedtsk_feeling_of_knowing	Feeling-of-Knowing Task	none						No metacognition class in CogPO.
+hedtsk_metamemory_judgment	Metamemory Judgment Task	none						No metacognition class in CogPO.
 hedtsk_finger_tapping	Finger Tapping Task	exact	COGPO_00056	Finger Tapping Paradigm	owl	150	1	Same paradigm.
 hedtsk_fixate	Fixate Task	exact	COGPO_00053	Fixation Paradigm	owl	115	1	Same paradigm.
 hedtsk_free_recall	Free Recall Task	exact	COGPO_00061	Free Word List Recall Paradigm	owl	175	2	Same paradigm.
 hedtsk_go_no_go	Go/No-Go Task	exact	COGPO_00054	Go/No-Go Paradigm	owl	295	1	Same paradigm.
-hedtsk_heartbeat_detection	Heartbeat Detection Task	none						CogPO has an Interoceptive Modality but no interoception paradigm.
+hedtsk_interoceptive_detection	Interoceptive Detection Task	none						CogPO has an Interoceptive Modality but no interoception paradigm.
 hedtsk_imitation_inhibition	Imitation-Inhibition Task	related	COGPO_00044	Action Observation Paradigm	owl	110		Observed finger movements as stimuli; Action Observation is passive viewing of actions.
 hedtsk_implicit_association	Implicit Association Task	none						No implicit-attitude class in CogPO.
 hedtsk_incentive_delay	Incentive Delay Task	close	COGPO_00081	Reward Task Paradigm	owl	182	1	The Reward Task class describes MID directly, but it is a class.
 hedtsk_instrumental_conditioning	Instrumental Conditioning Task	none						CogPO's Classical Conditioning is Pavlovian; there is no instrumental class.
 hedtsk_intentional_binding	Intentional Binding Task	none						No agency or time-perception class in CogPO.
 hedtsk_iowa_gambling	Iowa Gambling Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no gambling or risky-choice paradigm in CogPO.
-hedtsk_judgment_of_learning	Judgment-of-Learning Task	none						No metacognition class in CogPO.
 hedtsk_language_comprehension	Language Comprehension Task	close	COGPO_00105	Syntactic Discrimination Paradigm	owl	273	2	Syntactic Discrimination is grammaticality judgement, one procedure among the forms of this task.
 hedtsk_lexical_decision	Lexical Decision Task	close	COGPO_00088	Semantic Monitor/Discrimination Paradigm	owl	282	2	Word/pseudoword judgement is the first case of Semantic Monitor/Discrimination.
 hedtsk_meditation	Meditation Task	none						CogPO has no meditation class.

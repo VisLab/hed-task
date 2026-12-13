@@ -185,8 +185,8 @@ Field of View Task).
 A confidence rating or subjective report added to an otherwise unchanged task is not a
 variant and is not recorded. It adds a response, but by that logic any added scale
 would make a new form. The exception is a named paradigm whose construct of interest
-is the correspondence between confidence and accuracy itself. The one example is the Confidence-Accuracy Paradigm of the Heartbeat
-Detection Task, where Garfinkel et al. (2015) made that correspondence one of the
+is the correspondence between confidence and accuracy itself. The one example is the Confidence-Accuracy Paradigm of the Interoceptive
+Detection Task (formerly the Heartbeat Detection Task), where Garfinkel et al. (2015) made that correspondence one of the
 measured dimensions of interoception: "After each trial the participant also rates
 confidence in the answer."
 

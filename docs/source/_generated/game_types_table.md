@@ -1,7 +1,7 @@
 | Game type | What the player does | How to tell | Rules | Tasks |
 |---|---|---|---|---|
 | <a href="tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | A stimulus appears; the player applies a rule they were given and responds. | The answer depends only on the stimulus in front of the player and the rule, not on material studied earlier. | 9 | 40 |
-| <a href="tasks/vocabulary.html#game-study-then-test">Study, then be tested</a> | The player takes material in, holds it over an interval, then shows what they kept. | There is material to keep and a later test of it, even when the interval is a second. | 9 | 19 |
+| <a href="tasks/vocabulary.html#game-study-then-test">Study, then be tested</a> | The player takes material in, holds it over an interval, then shows what they kept. | There is material to keep and a later test of it, even when the interval is a second. | 9 | 18 |
 | <a href="tasks/vocabulary.html#game-choose-for-payoff">Choose for a payoff</a> | The player picks an option, sees what it pays, and picks again. | No option is correct by instruction; the options differ in what they pay. | 5 | 10 |
 | <a href="tasks/vocabulary.html#game-interact-with-agent">Play against another player</a> | The player makes a move whose payoff depends on what another player does. | Another player, real or said to be real, has a stake in the outcome. | 6 | 4 |
 | <a href="tasks/vocabulary.html#game-solve-problem">Solve a puzzle</a> | The player works out an answer or a sequence of moves. | The answer has to be worked out; it cannot be read off the stimulus by a rule. | - | 8 |

@@ -24,25 +24,24 @@
 | [Face Processing Task](../tasks/hedtsk_face_processing.md) | `none` | - | Atlas has generic fMRI localizer entries but no face or FFA localizer |
 | [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md) | `close` | [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | Atlas Emotion Recognition Task is not Ekman-faces specific |
 | [False Belief Task](../tasks/hedtsk_false_belief.md) | `exact` | [false belief task](https://www.cognitiveatlas.org/task/id/trm_4f2456027809f) | Duplicated in the Atlas as trm_5845a809e30d5 |
-| [Feeling-of-Knowing Task](../tasks/hedtsk_feeling_of_knowing.md) | `none` | - | No feeling-of-knowing entry |
 | [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md) | `exact` | [finger tapping task](https://www.cognitiveatlas.org/task/id/trm_4c898f079d05e) | - |
 | [Fixate Task](../tasks/hedtsk_fixate.md) | `exact` | [fixation task](https://www.cognitiveatlas.org/task/id/trm_4c898f72228f3) | - |
 | [Free Recall Task](../tasks/hedtsk_free_recall.md) | `close` | [recall test](https://www.cognitiveatlas.org/task/id/trm_4f2411c91ae5e) | Atlas recall test is generic; the Rey Auditory Verbal Learning Task is a variation |
 | [Go/No-Go Task](../tasks/hedtsk_go_no_go.md) | `exact` | [go/no-go task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a93) | - |
-| [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md) | `none` | - | No heartbeat detection entry; Atlas interoception entries are an fMRI task and a questionnaire |
 | [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md) | `related` | [action observation task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949846) | Atlas action observation task is not the imitation-compatibility paradigm |
 | [Implicit Association Task](../tasks/hedtsk_implicit_association.md) | `exact` | [Implicit Association Task](https://www.cognitiveatlas.org/task/id/trm_50b6660b1b847) | - |
 | [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md) | `close` | [monetary incentive delay task](https://www.cognitiveatlas.org/task/id/trm_4f23fc8c42d28) | The Atlas has the monetary form only, a variation of this task |
 | [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md) | `exact` | [instrumental learning task](https://www.cognitiveatlas.org/task/id/trm_4f2414059baa8) | operant task trm_50240f06af135 is an alias entry with more concepts |
 | [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md) | `related` | [Interval Estimation Task](https://www.cognitiveatlas.org/task/id/tsk_YShVp2KOuWrSS) | Interval Estimation Task measures cue-to-outcome timing, not action-effect agency |
+| [Interoceptive Detection Task](../tasks/hedtsk_interoceptive_detection.md) | `none` | - | No heartbeat detection entry; Atlas interoception entries are an fMRI task and a questionnaire |
 | [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md) | `exact` | [Iowa Gambling Task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949ae5) | - |
-| [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md) | `none` | - | No judgment-of-learning entry; Judgment of Line Orientation shares the JOL abbreviation only |
 | [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md) | `none` | - | Atlas syntactic task is generic; Birkbeck test is a clinical instrument |
 | [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md) | `exact` | [lexical decision task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949b38) | - |
 | [Meditation Task](../tasks/hedtsk_meditation.md) | `exact` | [meditation task](https://www.cognitiveatlas.org/task/id/trm_4fb4175126374) | The Atlas entry covers any school of meditation; the schools are variants here |
 | [Memory Span Task](../tasks/hedtsk_memory_span.md) | `close` | [digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a0d) | Atlas digit span task and Corsi Blocks are variations of this task; spatial span test matches its Corsi forms |
 | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | `exact` | [mental arithmetic task](https://www.cognitiveatlas.org/task/id/trm_4f24179122380) | Atlas also has Counting/Calculation trm_4c898b02722d2, which is wider (it includes counting) |
 | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | `exact` | [mental rotation task](https://www.cognitiveatlas.org/task/id/trm_4c8990810541d) | - |
+| [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md) | `none` | - | No feeling-of-knowing or judgment-of-learning entry; Judgment of Line Orientation shares the JOL abbreviation only |
 | [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | `exact` | [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17) | - |
 | [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md) | `none` | - | No MMN entry despite its size in the ERP literature |
 | [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md) | `exact` | [imagined movement](https://www.cognitiveatlas.org/task/id/trm_4c899005b11d5) | Same task; the Atlas entry names finger tapping and reaching as examples of the movement imagined |

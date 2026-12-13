@@ -5394,28 +5394,27 @@
       "Item-Method DF",
       "List-Method DF"
     ],
-    "short_definition": "Study-phase cues instruct participants to remember or forget specific items or lists; later memory tests index intentional forgetting.",
-    "description": "Participants study items (typically words) under instructions that each item should either be remembered or forgotten. In the item method, a remember or forget cue follows each individual item. In the list method, a single cue midway through the study phase instructs participants to forget everything studied so far. On a subsequent memory test, recall and recognition of forget-cued items is impaired relative to remember-cued items. The paradigm provides the primary laboratory tool for studying intentional forgetting and memory control, with theoretical implications for understanding inhibitory control over memory, context change, and selective rehearsal.",
+    "short_definition": "Study items come with a cue to remember or to forget them; a later memory test shows what the forget cue costs.",
+    "description": "Participants study items, usually words, and are told for each item or each list whether to remember it or to forget it. A later memory test covers all the items, including those they were told to forget. Memory is usually worse for items cued to be forgotten than for items cued to be remembered, so the task shows how far people can intentionally control what they remember.",
     "inclusion_test": {
       "procedure": [
-        "Items are presented one at a time or in lists.",
-        "After each item (item method) or after a full list (list method), a cue instructs the participant to remember or forget it.",
-        "A final test probes all items.",
-        "Optional: The final test is old/new recognition among new words rather than free recall.",
-        "Optional: At test the participant also says which cue each recognized word received or which list it came from."
+        "Items are studied, one at a time or in lists.",
+        "A cue, after each item or after a whole list, tells the participant to remember or to forget what was just shown.",
+        "A later memory test covers all the items, including those to be forgotten."
       ],
       "manipulations": [
         "Remember vs. forget cues",
         "Item vs. list method",
         "Retention interval",
         "Item type (words, pictures, emotional content)",
-        "Study task (performing the action vs. reading the phrase)"
+        "Study task (for example performing an action vs. reading it)"
       ],
       "measurements": [
         "Recall/recognition accuracy for remember-cued vs. forget-cued items",
         "Directed forgetting effect (remember advantage)",
         "Intrusion of forget items"
-      ]
+      ],
+      "comparison": "Memory for items cued to be forgotten against memory for items cued to be remembered."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -5426,70 +5425,94 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "Lists of words, each word (or the list) followed by a cue to remember or to forget it.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_directed_forgetting__original_form",
-        "name": "Directed Forgetting Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Item-Method Directed Forgetting",
+        "description": "Words are shown one at a time, and after each one a cue tells the participant to remember it or to forget it. At the end they recall as many of the words as they can, whatever the cue was.",
+        "comparison": "Recall of words cued to be forgotten against words cued to be remembered.",
         "rules": {
           "test_form": "free_recall"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A list of words, each followed by a cue to remember or to forget it."
       },
       {
         "variant_id": "hedvar_directed_forgetting__list_method_directed_forgetting",
         "name": "List-Method Directed Forgetting",
-        "note": "The cue comes once after a whole first list instead of after each item, a second list is studied, and the final test covers both lists.",
+        "description": "The participant studies a first list of words, and then a cue tells them to forget it or to keep remembering it. They then study a second list, and at the end they recall words from both lists.",
+        "comparison": "Recall of the first list after a forget cue against after a remember cue, and recall of the second list in each case.",
         "rules": {
           "test_form": "free_recall"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Two lists of words, with a cue between them to forget or to keep the first."
       },
       {
         "variant_id": "hedvar_directed_forgetting__recognition_vs_recall",
         "name": "Recognition vs. Recall Test",
-        "note": "The final test is old/new recognition among new words rather than free recall.",
+        "description": "Words are shown one at a time, each followed by a cue to remember or to forget it. At the end the participant sees studied and new words and says which were studied, instead of recalling them.",
+        "comparison": "Recognition of words cued to be forgotten against words cued to be remembered, set beside the same contrast in recall.",
         "rules": {
           "test_form": "old_new"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A list of words, each followed by a cue to remember or to forget it, and a test list that adds new words.",
         "hed_process_ids": [
           "hed_recognition"
         ]
@@ -5497,19 +5520,31 @@
       {
         "variant_id": "hedvar_directed_forgetting__directed_forgetting_with_source_memory",
         "name": "Directed Forgetting with Source Memory",
-        "note": "At test the participant also says which cue each recognized word received or which list it came from, so the test is a source judgment rather than plain recall.",
+        "description": "Words are shown one at a time or in lists, each with a cue to remember or to forget it. At test the participant says which words were studied and also which cue each word received or which list it came from.",
+        "comparison": "Memory for the cue or list a word came from against memory for the word itself, for words cued to be forgotten and words cued to be remembered.",
         "rules": {
           "test_form": "source_attribution"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Words, each with a cue to remember or to forget it, or two lists of words, and a test list that adds new words.",
         "hed_process_ids": [
           "hed_source_memory"
         ]
@@ -5517,41 +5552,65 @@
       {
         "variant_id": "hedvar_directed_forgetting__emotional_directed_forgetting",
         "name": "Emotional Directed Forgetting",
-        "note": "Emotional words or pictures are studied alongside neutral ones and the forgetting effect is compared across valence.",
+        "description": "Emotional words or pictures and neutral ones are shown, each with a cue to remember or to forget it, and the participant later recalls them.",
+        "comparison": "The advantage of remember-cued over forget-cued items for emotional items against neutral items.",
         "rules": {
           "test_form": "free_recall"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words",
             "pictures"
           ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
           ],
-          "emotional_aspect": [
-            "emotional_stimuli"
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Emotional and neutral words or pictures, each followed by a cue to remember or to forget it."
       },
       {
         "variant_id": "hedvar_directed_forgetting__directed_forgetting_of_actions_spt",
         "name": "Directed Forgetting of Actions (SPT)",
-        "note": "The items are action phrases that the participant performs with real objects at study, before each is cued to be remembered or forgotten, instead of only reading them.",
+        "description": "Each item is a short action phrase, such as 'knock on the door'. The participant carries out the action with real objects, is cued to remember or to forget it, and later recalls the phrases.",
+        "comparison": "Recall of performed actions cued to be forgotten against those cued to be remembered.",
         "rules": {
           "test_form": "free_recall"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "text",
             "real_objects"
           ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Action phrases and the real objects needed to perform them, each followed by a cue to remember or to forget it.",
         "candidates": [
           "cand_study_then_test__study_job__enact"
         ]
@@ -5559,19 +5618,31 @@
       {
         "variant_id": "hedvar_directed_forgetting__cumulative_directed_forgetting",
         "name": "Cumulative Directed Forgetting",
-        "note": "Several lists are studied in a row, each followed by its own remember or forget cue, before one final test.",
+        "description": "Several lists are studied in turn, each followed by its own cue to remember or to forget it, and the participant recalls the words of every list in one final test.",
+        "comparison": "Recall of lists cued to be forgotten against lists cued to be remembered, across the lists studied.",
         "rules": {
           "test_form": "free_recall"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Several lists of words, each followed by a cue to remember or to forget it.",
         "candidates": [
           "cand_uncaptured__directed_forgetting_task__cumulative_directed_forgetting"
         ]
@@ -29345,13 +29416,13 @@
       "TNT Task",
       "Think No-Think"
     ],
-    "short_definition": "Cue words are presented with instructions to either retrieve or suppress their learned associate; later memory for suppressed items indexes retrieval-induced forgetting through inhibition.",
-    "description": "Participants first learn cue-target word pairs (e.g., \"ordeal-roach\"). In the critical phase, cues are presented and participants are instructed either to recall the target (Think) or to prevent the target from coming to mind (No-Think). On a final test, suppressed (No-Think) items show reduced recall relative to baseline items that were learned but not presented during the critical phase. Anderson and Green (2001) introduced this paradigm as a memory analog of the Go/No-Go motor inhibition task, arguing that just as people can stop a motor action, they can suppress retrieval of unwanted memories. The paradigm has become central to research on memory suppression, PTSD, and the role of prefrontal control over hippocampal memory retrieval.",
+    "short_definition": "Cues are shown with an instruction to retrieve or to suppress their learned partner; later memory shows what suppression does to the suppressed memories.",
+    "description": "The participant first learns pairs of items, usually words, until each cue brings its partner to mind. Cues are then shown again, some with an instruction to recall the partner and some with an instruction to keep it from coming to mind, while other pairs are not shown at all. A final memory test shows whether trying not to think of a memory makes it harder to retrieve later, compared with memories that were left alone.",
     "inclusion_test": {
       "procedure": [
-        "Participants learn cue-target word pairs to criterion.",
-        "In the critical phase, cues are presented and participants either actively recall the target (think) or suppress retrieval (no-think).",
-        "A final test probes all pairs."
+        "Participants learn cue-target pairs to criterion.",
+        "In the critical phase, cues are shown, and for each one the participant either recalls its partner (think) or keeps it from coming to mind (no-think).",
+        "A final test probes all pairs, including pairs not shown in the critical phase."
       ],
       "manipulations": [
         "Think vs. no-think vs. baseline (not presented in critical phase)",
@@ -29365,7 +29436,8 @@
         "Suppression-induced forgetting (baseline - no-think recall)",
         "Think benefit (think - baseline)",
         "IP test (demonstrates inhibitory vs. associative interference account)"
-      ]
+      ],
+      "comparison": "Memory for pairs suppressed in the critical phase against pairs not shown in it (baseline) and against pairs that were recalled."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -29377,49 +29449,65 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials",
-        "interleaved_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_repetitions"
     ],
-    "material": "Cue-target word pairs (such as ordeal-roach) whose cues are later shown alone with an instruction to recall the target or keep it from mind.",
     "candidates": [
       "cand_study_then_test__interval_filler__suppression_practice"
     ],
     "variants": [
       {
         "variant_id": "hedvar_think_no_think__original_form",
-        "name": "Think/No-Think Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Word-Pair Think/No-Think",
+        "description": "Participants learn pairs of words, then see the cue words one at a time, each marked to recall its partner or to keep it from coming to mind, over several repetitions. They are then tested on every pair, including pairs that were never shown in the second phase.",
+        "comparison": "Recall of suppressed partners against partners of pairs that were not shown.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Cue-target word pairs (such as ordeal-roach) whose cues are later shown alone with an instruction to recall the target or keep it from mind."
       },
       {
         "variant_id": "hedvar_think_no_think__tnt_with_intrusion_reporting",
         "name": "TNT with Intrusion Reporting",
-        "note": "After each no-think trial the participant reports whether the partner word came to mind anyway.",
+        "description": "Participants learn word pairs and then see cues marked to recall the partner or to suppress it. After each suppression trial they report whether the partner came to mind anyway.",
+        "comparison": "Suppression trials on which the partner intruded against those on which it did not, and recall of suppressed against baseline pairs.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Cue-target word pairs, with a report after each suppression trial.",
         "hed_process_ids": [
           "hed_metacognitive_monitoring"
         ],
@@ -29430,8 +29518,12 @@
       {
         "variant_id": "hedvar_think_no_think__emotional_tnt",
         "name": "Emotional TNT",
-        "note": "The suppressed material is negative or trauma-related (unpleasant words, or faces paired with disturbing scenes) and is compared with neutral material.",
+        "description": "Participants learn pairs of unpleasant or neutral words, or of faces and disturbing scenes, and then try to recall or to suppress the partners when shown the cues.",
+        "comparison": "Suppression-induced forgetting of negative pairs against neutral pairs.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words",
             "faces",
@@ -29442,8 +29534,20 @@
           ],
           "social_aspect": [
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Pairs of unpleasant or neutral words, or faces paired with disturbing or neutral scenes.",
         "hed_process_ids": [
           "hed_emotion_regulation"
         ]
@@ -35185,12 +35289,12 @@
       "Einstein-McDaniel Paradigm",
       "PMTASK"
     ],
-    "short_definition": "Participants perform an ongoing task while remembering to execute a deferred intention when a target event occurs (event-based) or after a time interval (time-based); PM hit rate indexes the ability to remember to remember.",
-    "description": "Prospective memory (PM) is the ability to remember to carry out an intended action in the future. In the standard Einstein-McDaniel paradigm, participants perform a continuous ongoing task (e.g., pleasantness rating, lexical decision) while simultaneously holding the intention to execute a secondary action when a specific cue appears (event-based PM: e.g., press a key when an animal word appears) or after a fixed time interval (time-based PM: e.g., press a key every 2 minutes). The critical measure is whether the participant detects the PM cue and executes the intended action. PM is theoretically distinct from retrospective memory: the challenge is not remembering the content of the intention but spontaneously retrieving it at the right moment without an external prompt. The multiprocess framework (McDaniel & Einstein, 2000) proposes that PM retrieval can be supported by automatic, reflexive-associative processes or by resource-demanding strategic monitoring, depending on cue focality, ongoing-task absorption, and individual differences. PM failures are a leading cause of real-world memory complaints and are sensitive to aging, traumatic brain injury, ADHD, and schizophrenia.",
+    "short_definition": "An intended action must be carried out at the right cue or time while another activity goes on; remembering to do it unprompted shows prospective memory.",
+    "description": "The participant works on an ongoing activity while also holding an intention to carry out a particular action later, when a certain cue appears or a certain time comes. What is measured is whether the action is carried out at the right moment without being prompted, and what holding the intention costs the ongoing activity. It shows how well people remember to do things in the future, as opposed to remembering what they have learned.",
     "inclusion_test": {
       "procedure": [
-        "Participant performs a continuous ongoing task while holding a delayed intention.",
-        "On designated trials (event cue) or at designated times (time cue), the participant must interrupt the ongoing task to execute the prospective action."
+        "The participant carries on an ongoing activity while holding an intention to act later.",
+        "When the cue occurs, or the intended time comes, the participant must remember on their own to carry out the intended action."
       ],
       "manipulations": [
         "PM cue type (event-based vs. time-based)",
@@ -35205,7 +35309,8 @@
         "Ongoing-task cost (RT and accuracy difference between PM blocks and baseline blocks)",
         "Time-monitoring behavior (clock-checking frequency in time-based PM)",
         "False alarms to lure items"
-      ]
+      ],
+      "comparison": "Cues on which the intended action is carried out against cues on which it is missed, and the ongoing activity with the intention held against without it."
     },
     "game_type": "study_then_test",
     "motivators": {
@@ -35213,36 +35318,10 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "words"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials",
-        "interleaved_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_targets",
       "target_probability"
-    ],
-    "material": "The items of an ongoing task (such as words to rate or to classify), among which a designated cue (such as an animal word) occasionally appears.",
-    "combined_with": [
-      {
-        "game_type": "respond_to_rule",
-        "how": "throughout",
-        "note": "The ongoing task (lexical decision, pleasantness rating) in which the cues for the intended action are embedded."
-      }
     ],
     "candidates": [
       "cand_study_then_test__studied_material__intention",
@@ -35252,22 +35331,61 @@
     "variants": [
       {
         "variant_id": "hedvar_prospective_memory__original_form",
-        "name": "Prospective Memory Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written."
+        "name": "Laboratory Prospective Memory",
+        "description": "While rating or classifying a series of words, the participant must also make a different response whenever a particular cue word appears, or after a set time, without being reminded.",
+        "comparison": "Cue trials on which the intended response is made against those on which it is missed, and ongoing-task performance with the intention held against without it.",
+        "combined_with": [
+          {
+            "game_type": "respond_to_rule",
+            "how": "throughout",
+            "note": "The ongoing task (lexical decision, pleasantness rating) in which the cues for the intended action are embedded."
+          }
+        ],
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "The items of an ongoing task (such as words to rate or to classify), among which a designated cue (such as an animal word) occasionally appears."
       },
       {
         "variant_id": "hedvar_prospective_memory__naturalistic_pm",
         "name": "Naturalistic PM",
-        "note": "The intention is an everyday action done outside the laboratory or in a virtual town over hours or days, with daily life as the ongoing activity in place of the composed laboratory task.",
+        "description": "The participant is asked to do something at a certain time or place in daily life, or in a virtual town, over hours or days, with their ordinary activity as the ongoing task.",
+        "comparison": "Intended actions carried out against forgotten ones, in daily life or a virtual town.",
         "rules": {
           "retention_interval": "hours_or_days"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
           "experimental_environment": [
             "real_world",
             "virtual_world"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An everyday action, or an errand in a virtual town, to be carried out at the right moment."
       }
     ],
     "source_task_numbers": [],
@@ -36410,20 +36528,29 @@
     ]
   },
   {
-    "hedtsk_id": "hedtsk_feeling_of_knowing",
-    "canonical_name": "Feeling-of-Knowing Task",
+    "hedtsk_id": "hedtsk_metamemory_judgment",
+    "canonical_name": "Metamemory Judgment Task",
     "aliases": [
       "FOK Task",
       "Feeling-of-Knowing Judgment",
-      "Hart FOK Paradigm"
+      "Hart FOK Paradigm",
+      "Judgment-of-Learning Task",
+      "JOL Task",
+      "Judgment-of-Learning Paradigm",
+      "Metacognitive Prediction Task",
+      "Feeling-of-Knowing",
+      "Judgment-of-Learning",
+      "FOK",
+      "JOL",
+      "Metamemory Task"
     ],
-    "short_definition": "After failing to recall a studied item, participants rate the likelihood they could recognize the answer; the accuracy of these predictions (gamma correlation with recognition) indexes metacognitive monitoring of unretrieved memory.",
-    "description": "The Feeling-of-Knowing task measures the accuracy of metacognitive judgments about information that cannot currently be recalled. In the standard Hart (1965) paradigm, participants study cue-target pairs, attempt cued recall, and then - for items they failed to recall - rate their confidence that they would recognize the correct answer among alternatives. A subsequent recognition test determines the accuracy of these predictions. The key dependent measure is resolution - the correspondence between feeling-of-knowing magnitude and recognition performance, typically quantified by the Goodman-Kruskal gamma correlation. Feeling-of-knowing judgments are thought to rely on partial retrieval of target attributes, cue familiarity, and accessibility of related information, rather than direct access to trace strength. The paradigm dissociates from Judgment-of-Learning tasks in timing (post-retrieval-failure vs. post-encoding), prediction target (recognition vs. recall), and cognitive basis (partial retrieval and cue familiarity vs. encoding fluency). Feeling-of-knowing accuracy is sensitive to frontal lobe damage, aging, Alzheimer's disease, and schizophrenia, and is more closely tied to executive functioning than Judgment-of-Learning accuracy.",
+    "short_definition": "Judging how well one will remember an item, while studying it or after failing to recall it, before memory for it is tested; how well the judgments predict later memory measures the monitoring of one's own memory.",
+    "description": "The participant studies or is asked for items, such as word pairs or general-knowledge answers, and judges for each one how likely they are to remember it later: while studying it (judgment of learning) or after failing to recall it (feeling of knowing). Memory for the items is then tested. Items judged likely to be remembered are compared with items judged unlikely, so that how well the judgments predict later memory measures the monitoring of one's own memory.",
     "inclusion_test": {
       "procedure": [
-        "Participants study cue-target pairs, attempt cued recall, and for each unrecalled item rate their feeling of knowing (likelihood of future recognition).",
-        "a subsequent recognition test assesses prediction accuracy.",
-        "Optional: After each recognition test the participant is told whether they were right and the task continues with more items."
+        "Items are studied, or questions are asked whose answers the participant may know.",
+        "For each item the participant judges how likely they are to remember it later, while studying it or after failing to recall it.",
+        "Memory for the items is tested by recall or recognition."
       ],
       "manipulations": [
         "Cue familiarity (high vs. low)",
@@ -36431,93 +36558,299 @@
         "Number of recognition alternatives",
         "Delay between judgment and recognition test",
         "Domain (episodic vs. semantic general knowledge)",
-        "Information at the time of rating (cue only vs. cue with partial target information)"
+        "Information at the time of rating (cue only vs. cue with partial target information)",
+        "Judgment timing (before study, immediate, delayed)",
+        "Item difficulty (related vs. unrelated pairs)",
+        "Encoding conditions (number of presentations, elaborative vs. rote)",
+        "Cue type (cue-only vs. cue-target at judgment)",
+        "Self-paced vs. fixed study time",
+        "Reactivity (whether making judgments alters learning)"
       ],
       "measurements": [
         "Feeling-of-knowing magnitude (mean rating)",
         "Resolution (gamma correlation between ratings and recognition accuracy)",
         "Calibration (correspondence between predicted and actual recognition probabilities)",
-        "Response latency for feeling-of-knowing judgments"
-      ]
+        "Response latency for feeling-of-knowing judgments",
+        "Resolution (gamma correlation between judgments and recall)",
+        "Calibration (mean judgment - mean recall)",
+        "over/underconfidence (signed calibration)",
+        "Absolute accuracy",
+        "Judgment latency",
+        "Study-time allocation as a behavioral consequence of judgments"
+      ],
+      "comparison": "Later memory for items judged likely to be remembered against items judged unlikely."
     },
     "game_type": "study_then_test",
-    "rules": {
-      "inserted_judgment": "after_failed_recall",
-      "studied_material": "pairs"
-    },
     "motivators": {
       "incentive": [
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_alternatives"
     ],
-    "material": "Cue-target word pairs or general-knowledge questions, and a recognition test with several alternatives.",
     "variants": [
       {
-        "variant_id": "hedvar_feeling_of_knowing__original_form",
-        "name": "Feeling-of-Knowing Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "variant_id": "hedvar_metamemory_judgment__original_form",
+        "name": "Paired-Associate Feeling-of-Knowing",
+        "description": "Participants study word pairs and are asked to recall the second word of each pair from the first. For every pair they cannot recall, they rate how sure they are that they would recognize the answer, and a multiple-choice test of those pairs follows.",
+        "comparison": "Recognition of unrecalled answers rated as likely to be recognized against those rated as unlikely.",
+        "rules": {
+          "inserted_judgment": "after_failed_recall",
+          "studied_material": "pairs"
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_feeling_of_knowing__semantic_general_knowledge_feeling_of_knowing",
-        "name": "Semantic / General-Knowledge Feeling-of-Knowing",
-        "note": "General-knowledge questions replace studied pairs, so there is no study phase and the items not recalled are long-held facts.",
-        "task_facets": {
-          "stimulus_type": [
-            "text"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Cue-target word pairs, and a recognition test with several alternatives.",
+        "hed_process_ids": [
+          "hed_feeling_of_knowing",
+          "hed_retrieval",
+          "hed_familiarity"
+        ]
+      },
+      {
+        "variant_id": "hedvar_metamemory_judgment__semantic_general_knowledge_feeling_of_knowing",
+        "name": "Semantic / General-Knowledge Feeling-of-Knowing",
+        "description": "The participant answers general-knowledge questions from memory, with no study phase. For each question they cannot answer, they rate how likely they are to recognize the answer, and a multiple-choice test follows.",
+        "comparison": "Recognition of the answers to unanswered questions rated as likely to be recognized against those rated as unlikely.",
+        "rules": {
+          "inserted_judgment": "after_failed_recall"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "text"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "General-knowledge questions, and a recognition test with several alternatives.",
+        "hed_process_ids": [
+          "hed_feeling_of_knowing",
+          "hed_retrieval",
+          "hed_familiarity"
+        ],
         "candidates": [
           "cand_study_then_test__studied_material__prior_knowledge"
         ]
       },
       {
-        "variant_id": "hedvar_feeling_of_knowing__tip_of_the_tongue_variant",
+        "variant_id": "hedvar_metamemory_judgment__tip_of_the_tongue_variant",
         "name": "Tip-of-the-Tongue Variant",
-        "note": "The participant also flags items on which they are in a tip-of-the-tongue state and reports partial information such as the first letter.",
+        "description": "Participants study word pairs and try to recall them. For each pair they cannot recall, they rate how likely they are to recognize the answer, say whether it is on the tip of their tongue, and report whatever they can of it, such as its first letter. A recognition test follows.",
+        "comparison": "Recognition of unrecalled answers in a tip-of-the-tongue state, with partial information, against those not in that state.",
+        "rules": {
+          "inserted_judgment": "after_failed_recall",
+          "studied_material": "pairs"
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Cue-target word pairs, and a recognition test with several alternatives.",
+        "hed_process_ids": [
+          "hed_feeling_of_knowing",
+          "hed_retrieval",
+          "hed_familiarity"
+        ],
         "candidates": [
           "cand_uncaptured__feeling_of_knowing_task__tip_of_the_tongue_variant"
         ]
       },
       {
-        "variant_id": "hedvar_feeling_of_knowing__feeling_of_knowing_with_feedback",
+        "variant_id": "hedvar_metamemory_judgment__feeling_of_knowing_with_feedback",
         "name": "Feeling-of-Knowing with Feedback",
-        "note": "After each recognition test the participant is told whether they were right and the task continues with more items.",
+        "description": "Participants study word pairs, try to recall them, and rate how likely they are to recognize each answer they cannot recall. After each recognition test they are told whether they were right, and the task goes on with more items.",
+        "comparison": "The accuracy of the ratings after feedback on recognition against before it.",
+        "rules": {
+          "inserted_judgment": "after_failed_recall",
+          "studied_material": "pairs"
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "words"
           ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "feedback": [
             "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Cue-target word pairs, a recognition test with several alternatives, and feedback after each test.",
+        "hed_process_ids": [
+          "hed_feeling_of_knowing",
+          "hed_retrieval",
+          "hed_familiarity"
+        ]
+      },
+      {
+        "variant_id": "hedvar_metamemory_judgment__paired_associate_judgment_of_learning",
+        "name": "Paired-Associate Judgment of Learning",
+        "description": "Word pairs are studied one at a time. After each pair, straight away or after a delay, the participant rates from 0 to 100 percent how likely they are to recall the second word when given the first. A cued recall test follows.",
+        "comparison": "Recall of pairs rated as likely to be recalled against pairs rated as unlikely, for judgments made straight away against after a delay.",
+        "rules": {
+          "inserted_judgment": "at_study",
+          "studied_material": "pairs"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_repetitions"
+        ],
+        "material": "Cue-target word pairs, related or unrelated, each followed by a prompt to rate the chance of later recall.",
+        "hed_process_ids": [
+          "hed_judgment_of_learning",
+          "hed_metacognitive_control",
+          "hed_encoding"
+        ]
+      },
+      {
+        "variant_id": "hedvar_metamemory_judgment__aggregate_vs_item_by_item_judgments",
+        "name": "Aggregate vs. Item-by-Item Judgments",
+        "description": "Participants study a list of word pairs and then estimate how many of them they will recall, instead of, or as well as, rating each pair. Recall is tested afterwards.",
+        "comparison": "The predicted number of items recalled against the number actually recalled.",
+        "rules": {
+          "inserted_judgment": "at_study",
+          "studied_material": "pairs"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_repetitions"
+        ],
+        "material": "A list of cue-target word pairs, and a prompt to estimate how many will be recalled.",
+        "hed_process_ids": [
+          "hed_judgment_of_learning",
+          "hed_metacognitive_control",
+          "hed_encoding"
+        ],
+        "candidates": [
+          "cand_uncaptured__judgment_of_learning_task__aggregate_vs_item_by_item_judgments"
+        ]
+      },
+      {
+        "variant_id": "hedvar_metamemory_judgment__self_regulated_study_paradigm",
+        "name": "Self-Regulated Study Paradigm",
+        "description": "Participants study word pairs and rate how well they will remember each one. They then choose which pairs to study again, or how long to spend on each, before a recall test.",
+        "comparison": "Study time and recall for pairs rated as hard against pairs rated as easy.",
+        "rules": {
+          "inserted_judgment": "at_study",
+          "studied_material": "pairs"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_repetitions"
+        ],
+        "material": "Cue-target word pairs, each followed by a rating, and a participant-controlled restudy phase.",
+        "hed_process_ids": [
+          "hed_judgment_of_learning",
+          "hed_metacognitive_control",
+          "hed_encoding"
+        ],
+        "candidates": [
+          "cand_uncaptured__judgment_of_learning_task__self_regulated_study_paradigm"
+        ]
       }
     ],
     "source_task_numbers": [],
@@ -36531,10 +36864,7 @@
       }
     ],
     "hed_process_ids": [
-      "hed_feeling_of_knowing",
-      "hed_metacognitive_monitoring",
-      "hed_retrieval",
-      "hed_familiarity"
+      "hed_metacognitive_monitoring"
     ],
     "references": [
       {
@@ -36732,125 +37062,7 @@
         "roles": [
           "unknown"
         ]
-      }
-    ]
-  },
-  {
-    "hedtsk_id": "hedtsk_judgment_of_learning",
-    "canonical_name": "Judgment-of-Learning Task",
-    "aliases": [
-      "JOL Task",
-      "Judgment-of-Learning Paradigm",
-      "Metacognitive Prediction Task"
-    ],
-    "short_definition": "After studying each item, participants predict the likelihood they will recall it on a later test; calibration and resolution of these predictions index metacognitive monitoring of encoding.",
-    "description": "The Judgment-of-Learning task measures the accuracy of metacognitive predictions made during or shortly after encoding. In the standard Nelson and Dunlosky (1991) paradigm, participants study word pairs and, after each pair (immediate) or after a delay (delayed), rate the likelihood (0-100%) that they will recall the target when given the cue on a later test. A cued recall test follows, and prediction accuracy is assessed through resolution (gamma correlation between judgments and recall) and calibration (mean judgment vs. mean recall). A landmark finding is the delayed-judgment-of-learning effect: predictions made after a brief delay are far more accurate than immediate ones, because delayed judgments rely on retrieval fluency (a valid cue) rather than short-term memory availability (a poor cue). Judgment-of-Learning research connects to self-regulated learning: learners use these judgments to allocate study time, select items for restudy, and decide when to terminate study. The paradigm is foundational in metamemory research and dissociates from Feeling-of-Knowing tasks in timing (post-encoding vs. post-retrieval-failure), prediction target (recall vs. recognition), and underlying basis (encoding fluency vs. partial retrieval).",
-    "inclusion_test": {
-      "procedure": [
-        "Participants study items (typically word pairs), then predict the likelihood of recalling each item on a future test.",
-        "a subsequent recall test assesses prediction accuracy."
-      ],
-      "manipulations": [
-        "Judgment timing (before study, immediate, delayed)",
-        "Item difficulty (related vs. unrelated pairs)",
-        "Encoding conditions (number of presentations, elaborative vs. rote)",
-        "Cue type (cue-only vs. cue-target at judgment)",
-        "Self-paced vs. fixed study time",
-        "Reactivity (whether making judgments alters learning)"
-      ],
-      "measurements": [
-        "Resolution (gamma correlation between judgments and recall)",
-        "Calibration (mean judgment - mean recall)",
-        "over/underconfidence (signed calibration)",
-        "Absolute accuracy",
-        "Judgment latency",
-        "Study-time allocation as a behavioral consequence of judgments"
-      ]
-    },
-    "game_type": "study_then_test",
-    "rules": {
-      "inserted_judgment": "at_study",
-      "studied_material": "pairs"
-    },
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "words"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "settings": [
-      "number_of_repetitions"
-    ],
-    "material": "Cue-target word pairs, related or unrelated, each followed by a prompt to rate the chance of later recall.",
-    "variants": [
-      {
-        "variant_id": "hedvar_judgment_of_learning__original_form",
-        "name": "Judgment-of-Learning Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
-        "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ]
-        }
       },
-      {
-        "variant_id": "hedvar_judgment_of_learning__aggregate_vs_item_by_item_judgments",
-        "name": "Aggregate vs. Item-by-Item Judgments",
-        "note": "Instead of, or as well as, rating each pair, the participant estimates how many items of the whole list they will recall.",
-        "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ]
-        },
-        "candidates": [
-          "cand_uncaptured__judgment_of_learning_task__aggregate_vs_item_by_item_judgments"
-        ]
-      },
-      {
-        "variant_id": "hedvar_judgment_of_learning__self_regulated_study_paradigm",
-        "name": "Self-Regulated Study Paradigm",
-        "note": "After rating the items the participant chooses which to study again or how long to spend on each, adding a participant-controlled restudy phase.",
-        "task_facets": {
-          "trial_structure": [
-            "self_paced_trials"
-          ]
-        },
-        "candidates": [
-          "cand_uncaptured__judgment_of_learning_task__self_regulated_study_paradigm"
-        ]
-      }
-    ],
-    "source_task_numbers": [],
-    "status": "complete",
-    "families": [
-      {
-        "family_id": "metacognition_and_interoception",
-        "role": "primary",
-        "confidence": "high",
-        "rationale": "Predict later recall of each studied item"
-      }
-    ],
-    "hed_process_ids": [
-      "hed_judgment_of_learning",
-      "hed_metacognitive_monitoring",
-      "hed_metacognitive_control",
-      "hed_encoding"
-    ],
-    "references": [
       {
         "title": "When People's Judgments of Learning (JOLs) are Extremely Accurate at Predicting Subsequent Recall: The \"Delayed-JOL Effect\"",
         "authors": "Nelson, T. O., & Dunlosky, J.",
@@ -37050,21 +37262,25 @@
     ]
   },
   {
-    "hedtsk_id": "hedtsk_heartbeat_detection",
-    "canonical_name": "Heartbeat Detection Task",
+    "hedtsk_id": "hedtsk_interoceptive_detection",
+    "canonical_name": "Interoceptive Detection Task",
     "aliases": [
       "Heartbeat Counting Task",
       "Heartbeat Perception Task",
       "Heartbeat Tracking Task",
       "Schandry Task",
       "Cardiac Interoceptive Accuracy Task",
-      "Whitehead Heartbeat Discrimination Task"
+      "Whitehead Heartbeat Discrimination Task",
+      "Heartbeat Detection Task",
+      "Heartbeat Detection",
+      "Interoceptive Accuracy Task"
     ],
-    "short_definition": "Participants count or discriminate their own heartbeats without external feedback; the correspondence between perceived and actual heartbeat counts (or discrimination accuracy) indexes interoceptive sensitivity.",
-    "description": "The Heartbeat Detection Task is the standard paradigm for measuring interoceptive accuracy - the ability to perceive internal physiological signals. In the Schandry (1981) heartbeat counting variant, participants silently count their heartbeats during timed intervals (e.g., 25, 35, 45 seconds) without taking their pulse; an interoceptive accuracy score is computed from the discrepancy between counted and actual heartbeats (recorded via ECG or pulse oximetry). In the Whitehead heartbeat discrimination variant, participants judge whether an external stimulus (tone or light) is presented synchronously or asynchronously with their heartbeat; d-prime indexes perceptual sensitivity. Interoceptive accuracy is central to theories of emotion (the somatic marker hypothesis; Damasio, 1994), anxiety (interoceptive hypersensitivity models), and embodied cognition (predictive interoception). Individual differences in heartbeat detection correlate with emotional intensity, anxiety sensitivity, and decision-making quality. The paradigm has generated substantial methodological debate: the counting variant may partially reflect beliefs about heart rate rather than true perception, motivating the discrimination variant and newer alternatives.",
+    "short_definition": "Participants report on their own heartbeat, or another internal signal, by counting or by judging whether stimuli coincide with it; agreement with the recorded signal measures interoceptive accuracy.",
+    "description": "Participants report on a signal from their own body, usually the heartbeat, without feeling for a pulse, while the signal is recorded or controlled. They count their heartbeats during timed intervals, judge whether tones or lights are in time with their heart, or, in one form, say whether a load was added to their breathing. How closely the reports match the real signal measures how well they sense their own body.",
     "inclusion_test": {
       "procedure": [
-        "Participants perceive their own heartbeats - either counting them during timed intervals (counting variant) or judging synchrony between external stimuli and cardiac events (discrimination variant) - while actual heartbeats are recorded physiologically."
+        "Participants report on a signal from their own body (counting heartbeats over timed intervals, judging whether outside stimuli coincide with beats, or detecting a load added to breathing).",
+        "The signal itself is recorded or controlled by the experimenter."
       ],
       "manipulations": [
         "Task variant (counting vs. discrimination)",
@@ -37080,7 +37296,8 @@
         "Confidence ratings (interoceptive sensibility)",
         "Heart rate variability as a covariate",
         "Heartbeat-evoked potential (HEP) amplitude as a neural index"
-      ]
+      ],
+      "comparison": "Reports of the internal signal (counts, synchrony judgments, detected loads) against the signal actually recorded or delivered."
     },
     "game_type": "report_on_self",
     "motivators": {
@@ -37088,15 +37305,7 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
-    "settings": [
-      "block_duration"
-    ],
-    "material": "The participant's own heartbeat and, in the discrimination form, a tone or light presented in or out of time with it.",
+    "task_facets": {},
     "candidates": [
       "cand_report_on_self__report_of__internal_bodily_event",
       "cand_facet__stimulus_type__bodily_signal",
@@ -37104,9 +37313,10 @@
     ],
     "variants": [
       {
-        "variant_id": "hedvar_heartbeat_detection__original_form",
-        "name": "Heartbeat Detection Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "variant_id": "hedvar_interoceptive_detection__original_form",
+        "name": "Heartbeat Counting (Schandry)",
+        "description": "Without feeling for a pulse, the participant silently counts their own heartbeats during timed intervals, such as 25, 35 and 45 seconds, and reports each count. The real heartbeats are recorded.",
+        "comparison": "Counted heartbeats against recorded heartbeats.",
         "task_facets": {
           "stimulus_modality": [
             "somatic"
@@ -37117,17 +37327,28 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "settings": [
+          "block_duration"
+        ],
+        "material": "The participant's own heartbeat, recorded by ECG or pulse oximetry."
       },
       {
-        "variant_id": "hedvar_heartbeat_detection__heartbeat_discrimination_whitehead",
+        "variant_id": "hedvar_interoceptive_detection__heartbeat_discrimination_whitehead",
         "name": "Heartbeat Discrimination (Whitehead)",
-        "note": "A train of tones locked to each heartbeat, either immediate or delayed, is played and the participant judges whether it was in time with their heart, instead of counting heartbeats.",
+        "description": "Tones locked to each heartbeat, either at once or after a delay, are played, and the participant says whether the tones were in time with their heart.",
+        "comparison": "Tones in time with the heartbeat against delayed tones, in how often they are judged to be in time.",
         "task_facets": {
           "stimulus_modality": [
             "somatic",
             "auditory"
+          ],
+          "stimulus_type": [
+            "tones"
           ],
           "task_io_device": [
             "computer_screen",
@@ -37137,10 +37358,11 @@
           "trial_structure": [
             "fixed_time_trials"
           ],
-          "stimulus_type": [
-            "tones"
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A train of tones locked to each heartbeat, immediate or delayed.",
         "hed_process_ids": [
           "hed_auditory_perception"
         ],
@@ -37151,9 +37373,10 @@
         ]
       },
       {
-        "variant_id": "hedvar_heartbeat_detection__confidence_accuracy_paradigm",
+        "variant_id": "hedvar_interoceptive_detection__confidence_accuracy_paradigm",
         "name": "Confidence-Accuracy Paradigm",
-        "note": "After each trial the participant also rates confidence in the answer.",
+        "description": "On each trial the participant counts their heartbeats over a timed interval, says how many they counted and rates how confident they are in the count.",
+        "comparison": "Confidence in each report against the accuracy of that report.",
         "task_facets": {
           "stimulus_modality": [
             "somatic"
@@ -37164,16 +37387,21 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "The participant's own heartbeat, recorded by ECG or pulse oximetry, and a confidence scale.",
         "candidates": [
           "cand_report_on_self__inserted_judgment__confidence_at_test"
         ]
       },
       {
-        "variant_id": "hedvar_heartbeat_detection__interoceptive_attention_manipulation",
+        "variant_id": "hedvar_interoceptive_detection__interoceptive_attention_manipulation",
         "name": "Interoceptive Attention Manipulation",
-        "note": "In alternating blocks the participant attends to the heartbeat or to an external tone or display while heart and brain responses are recorded, the listed attention-condition manipulation delivered with added stimuli and blocked trials.",
+        "description": "In alternating blocks the participant attends to their heartbeat or to an outside tone or display, while heart and brain responses are recorded.",
+        "comparison": "Heart and brain responses while attending to the heartbeat against while attending to an outside stimulus.",
         "task_facets": {
           "stimulus_modality": [
             "somatic",
@@ -37188,8 +37416,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "The participant's own heartbeat and an outside tone or display, in alternating blocks.",
         "hed_process_ids": [
           "hed_auditory_perception",
           "hed_visual_perception"
@@ -37199,9 +37431,10 @@
         ]
       },
       {
-        "variant_id": "hedvar_heartbeat_detection__respiratory_interoception_variant",
+        "variant_id": "hedvar_interoceptive_detection__respiratory_interoception_variant",
         "name": "Respiratory Interoception Variant",
-        "note": "The participant breathes through a mouthpiece and reports on each breath whether an added resistance made it harder, the smallest detectable load being the measure.",
+        "description": "The participant breathes through a mouthpiece and says on each breath whether an added resistance made it harder; the load is adjusted until the smallest one they can detect is found.",
+        "comparison": "Breaths with added resistance against breaths without, in the smallest detectable load.",
         "task_facets": {
           "stimulus_modality": [
             "somatic"
@@ -37211,8 +37444,12 @@
           ],
           "trial_structure": [
             "adaptive_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A mouthpiece with an adjustable breathing resistance.",
         "candidates": [
           "cand_uncaptured__heartbeat_detection_task__respiratory_interoception_variant"
         ]
@@ -37413,14 +37650,13 @@
       "Self-Referential Processing Task",
       "Trait Adjective Endorsement Task"
     ],
-    "short_definition": "Participants judge whether trait adjectives describe themselves vs. another person or a semantic property; the self-reference effect (superior recall for self-encoded items) and endorsement patterns index self-concept and self-referential processing.",
-    "description": "The Self-Referential Encoding Task exploits the robust finding that information encoded in relation to the self is remembered better than information encoded in other ways (the self-reference effect; Rogers, Kuiper, & Kirker, 1977). In the standard paradigm, participants view trait adjectives and make judgments under different encoding conditions: 'Does this word describe you?' (self-reference), 'Does this word describe [other person]?' (other-reference), 'Is this a positive word?' (semantic), or 'Is this word in uppercase?' (structural). A surprise recall or recognition test follows. The self-reference effect is the recall advantage for self-encoded items over semantic or other-reference conditions. Beyond the memory effect, the pattern of adjective endorsement (which traits are endorsed as self-descriptive) provides a direct window into self-concept content. This has made the task central to depression research: depressed individuals endorse more negative and fewer positive adjectives as self-descriptive, and show reduced or reversed self-reference memory effects for positive material. The paradigm engages cortical midline structures (medial prefrontal cortex, posterior cingulate) associated with self-referential processing, making it a standard fMRI probe of the default mode network.",
+    "short_definition": "Participants judge whether words describe themselves, or answer another question about each; later memory for the words and the traits endorsed show how the self shapes encoding.",
+    "description": "Participants judge a series of trait words, usually adjectives, by asking of each whether it describes themselves or by asking another question about it, such as whether it describes another person or is positive. Memory for the words is tested afterwards, often without warning, and words judged in relation to the self are usually remembered best. The answers also show which traits people take to describe themselves.",
     "inclusion_test": {
       "procedure": [
-        "Participants judge trait adjectives under self-reference and comparison encoding conditions (other-reference, semantic, structural).",
-        "a subsequent memory test assesses the self-reference effect on recall or recognition.",
-        "Optional: Only the judgment phase is run and the yes/no endorsement pattern is the measure; there is no memory test.",
-        "Optional: At test the participant says not only whether a word was studied but which question it was studied under."
+        "Participants judge each of a series of words under a question about themselves or under a comparison question (about another person, a meaning or the letters).",
+        "A later memory test covers the words.",
+        "Optional: only the judgments are collected, and the yes/no answers are the measure."
       ],
       "manipulations": [
         "Encoding condition (self, other, semantic, structural)",
@@ -37436,7 +37672,8 @@
         "Endorsement latency",
         "Recall bias (proportion positive vs. negative recalled)",
         "Cortical midline activation (medial prefrontal cortex, posterior cingulate)"
-      ]
+      ],
+      "comparison": "Words judged in relation to the self against words judged in relation to another person or a non-self property, in later memory and in the traits endorsed."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -37447,69 +37684,141 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "words"
-      ],
-      "social_aspect": [
-        "explicit_social_task"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials",
-        "interleaved_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "Trait adjectives (positive, negative or neutral) with a question asking whether each describes oneself or another person, is positive, or is in uppercase.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_self_referential_encoding__original_form",
-        "name": "Self-Referential Encoding Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
-        "rules": {
-          "retention_interval": "surprise",
-          "test_form": "free_recall"
-        }
-      },
-      {
-        "variant_id": "hedvar_self_referential_encoding__positive_negative_valence_split",
-        "name": "Positive/Negative Valence Split",
-        "note": "The adjective set is balanced between positive and negative traits and endorsement and recall are analysed by valence.",
+        "name": "Trait-Adjective Self-Reference",
+        "description": "Trait adjectives appear one at a time, each with a question: does it describe you, does it describe another person, is it positive, or is it in capital letters? An unannounced test follows in which the participant recalls as many of the words as they can.",
+        "comparison": "Recall of words judged for the self against words judged for another person, for meaning or for letter case.",
         "rules": {
           "retention_interval": "surprise",
           "test_form": "free_recall"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "social_aspect": [
+            "explicit_social_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Trait adjectives, each with a question asking whether it describes oneself or another person, is positive, or is in uppercase."
+      },
+      {
+        "variant_id": "hedvar_self_referential_encoding__positive_negative_valence_split",
+        "name": "Positive/Negative Valence Split",
+        "description": "The words are an even mix of positive and negative traits, each judged for whether it describes the participant, and the answers and later recall are analysed by whether the trait is positive or negative.",
+        "comparison": "Endorsement and recall of positive traits against negative traits.",
+        "rules": {
+          "retention_interval": "surprise",
+          "test_form": "free_recall"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
           "emotional_aspect": [
             "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "explicit_social_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A balanced set of positive and negative trait adjectives."
       },
       {
         "variant_id": "hedvar_self_referential_encoding__incidental_vs_intentional_encoding",
         "name": "Incidental vs. Intentional Encoding",
-        "note": "The participant is told a memory test will follow and to try to remember the words, so the test is announced rather than a surprise.",
+        "description": "The participant judges trait words for whether they describe themselves, and is told that a memory test will follow and to try to remember the words.",
+        "comparison": "Recall of self-judged words after intentional encoding against after incidental encoding.",
         "rules": {
           "test_form": "free_recall"
-        }
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "social_aspect": [
+            "explicit_social_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Trait adjectives, each with a question asking whether it describes oneself."
       },
       {
         "variant_id": "hedvar_self_referential_encoding__source_memory_for_self_encoded_items",
         "name": "Source Memory for Self-Encoded Items",
-        "note": "At test the participant says not only whether a word was studied but which question it was studied under.",
+        "description": "The participant judges trait words under several different questions. At test they say, for each word, whether it was studied and which question it was judged under.",
+        "comparison": "Memory for the question a word was judged under, for self-judged words against words judged otherwise.",
         "rules": {
           "retention_interval": "surprise",
           "test_form": "source_attribution"
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "social_aspect": [
+            "explicit_social_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Trait adjectives, each judged under a question about oneself, another person or a word property.",
         "hed_process_ids": [
           "hed_source_memory"
         ]
@@ -38526,13 +38835,13 @@
       "Enfacement Illusion",
       "Multisensory Body Illusion"
     ],
-    "short_definition": "Synchronous multisensory stimulation of a participant's hidden body part and a visible fake or virtual counterpart induces illusory ownership of the artificial body part; proprioceptive drift, subjective ratings, and threat responses index the strength of the illusion.",
-    "description": "Body ownership illusion tasks exploit multisensory integration to induce the experience that an artificial body part (or whole body) belongs to the participant. In the classic Rubber Hand Illusion (Botvinick & Cohen, 1998), a participant's real hand is hidden behind a screen while a realistic rubber hand is placed in an anatomically plausible position. Synchronous stroking of both hands with paintbrushes for 1-2 minutes typically produces a vivid sense of ownership over the rubber hand, accompanied by a proprioceptive shift (pointing error toward the rubber hand) and autonomic responses to threats directed at the rubber hand (elevated skin conductance). Asynchronous stroking serves as the critical control condition. The paradigm demonstrates that body ownership is a dynamic, multisensory construction rather than a fixed perceptual given. The illusion depends on spatial, temporal, and anatomical congruence of visual, tactile, and proprioceptive signals, and is modulated by top-down factors (body schema, visual realism, postural plausibility). Computational accounts frame the illusion as Bayesian causal inference over multisensory signals (Samad, Chung, & Shams, 2015). The paradigm has been extended to the whole body (Petkova & Ehrsson, 2008), to faces (enfacement illusion; Tsakiris, 2008), and to virtual reality environments (Slater et al., 2008). Clinical applications include phantom limb pain treatment, eating disorder body image interventions, and assessment of body representation disturbances in schizophrenia and depersonalization.",
+    "short_definition": "Matching stimulation or movement of a hidden body part and a counterpart can make the counterpart feel like one's own; the strength of the illusion is the measure.",
+    "description": "The participant's own body part is hidden or cannot be seen, while an artificial, virtual or reflected counterpart, or the participant's other hand, is stimulated or moved in a way that matches it, and the participant may come to feel the counterpart as their own. The illusion is compared when seen and felt signals agree in time and place and when they do not. Its strength is read from ratings, from a shift in where the participant places their own limb, or from a bodily reaction to a threat, and it shows that the sense of owning a body is built from the senses.",
     "inclusion_test": {
       "procedure": [
-        "A participant's real body part is hidden while a visible artificial (rubber, virtual, or video-displayed) counterpart is placed in a plausible position.",
-        "Synchronous multisensory stimulation (typically visuotactile stroking) is applied to both the real and artificial body parts, with asynchronous stimulation as a control.",
-        "Optional: After the illusion is induced the experimenter threatens the rubber hand and the response to the threat is recorded."
+        "The participant's own body part is hidden, or cannot be seen, while a counterpart (an artificial or virtual body part, a mirror image or the other hand) is in a plausible position.",
+        "Matching stimulation or movement is applied to both, in time (synchronous), with out-of-time (asynchronous) stimulation as the control.",
+        "Optional: after the illusion is induced the counterpart is threatened and the response to the threat is recorded."
       ],
       "manipulations": [
         "Synchrony (synchronous vs. asynchronous stroking)",
@@ -38549,7 +38858,8 @@
         "Skin temperature change of the real hand",
         "Onset latency of the illusion",
         "Grip force or other motor measures"
-      ]
+      ],
+      "comparison": "Seen and felt stimulation that agree in time and place (synchronous) against stimulation that does not (asynchronous or displaced)."
     },
     "game_type": "experience_passively",
     "rules": {
@@ -38560,20 +38870,13 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "blocked_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "An artificial hand (rubber, wooden or virtual) in view while the participant's hidden hand is stroked with a paintbrush in or out of time with it.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_body_ownership_illusion__original_form",
-        "name": "Body Ownership Illusion Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Rubber Hand Illusion",
+        "description": "The participant's hand is hidden while a rubber hand lies in view in a plausible position. The two hands are stroked with paintbrushes, in time or out of time, for a minute or two, and the participant rates how much the rubber hand feels like their own.",
+        "comparison": "Synchronous against asynchronous stroking, in the felt ownership of the rubber hand and the shift in where the hidden hand is placed.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
@@ -38585,13 +38888,21 @@
           ],
           "task_io_device": [
             "writing_device"
+          ],
+          "trial_structure": [
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A rubber hand in view while the hidden hand is stroked with a paintbrush in or out of time with it."
       },
       {
         "variant_id": "hedvar_body_ownership_illusion__full_body_illusion_body_swap",
         "name": "Full Body Illusion (Body Swap)",
-        "note": "The whole body replaces the hand, seen through a head-mounted display fed by cameras on a mannequin.",
+        "description": "Cameras on a mannequin feed a head-mounted display, so the participant sees a mannequin's body where their own should be. Their body and the mannequin's body are touched in time or out of time, and the participant rates whether they feel the mannequin's body is theirs.",
+        "comparison": "Synchronous against asynchronous touch, in the felt ownership of the whole body.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
@@ -38604,13 +38915,21 @@
           "task_io_device": [
             "immersive_display",
             "writing_device"
+          ],
+          "trial_structure": [
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A mannequin filmed by cameras that feed a head-mounted display."
       },
       {
         "variant_id": "hedvar_body_ownership_illusion__virtual_hand_virtual_body_illusion",
         "name": "Virtual Hand / Virtual Body Illusion",
-        "note": "A virtual hand or body in virtual reality moves with the participant or is touched in time with the real body.",
+        "description": "A virtual hand or body in virtual reality moves as the participant moves, or is touched in time with their real body, and the participant rates how much it feels like their own.",
+        "comparison": "A virtual body that moves or is touched in time with the real body against one that does not.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
@@ -38624,15 +38943,23 @@
             "immersive_display",
             "writing_device"
           ],
+          "trial_structure": [
+            "blocked_trials"
+          ],
           "experimental_environment": [
             "virtual_world"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A virtual hand or body in a head-mounted display."
       },
       {
         "variant_id": "hedvar_body_ownership_illusion__enfacement_illusion",
         "name": "Enfacement Illusion",
-        "note": "The participant's face is stroked in time with a video of another person's face being stroked, and afterwards they judge morphed faces as self or other, a judgment replacing the questionnaire rating.",
+        "description": "The participant's face is stroked while they watch a video of another person's face being stroked in time or out of time. Afterwards they judge pictures morphed between the two faces as self or other.",
+        "comparison": "Synchronous against asynchronous stroking, in how much of the other person's face is accepted as the participant's own.",
         "rules": {
           "report_after": "judgment"
         },
@@ -38646,14 +38973,21 @@
             "video",
             "pressure"
           ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons"
           ],
-          "social_aspect": [
-            "social_stimuli"
+          "trial_structure": [
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A video of another person's face being stroked, and faces morphed between the participant's and the other person's.",
         "hed_process_ids": [
           "hed_face_perception",
           "hed_self_other_distinction"
@@ -38662,7 +38996,8 @@
       {
         "variant_id": "hedvar_body_ownership_illusion__somatosensory_rubber_hand_illusion",
         "name": "Somatosensory Rubber Hand Illusion",
-        "note": "The participant is blindfolded and one of their hands is guided to stroke the rubber hand while the hidden hand is stroked the same way, so the illusion is induced without vision.",
+        "description": "The participant is blindfolded. They guide one hand to stroke a rubber hand while their other, hidden hand is stroked the same way, so the illusion arises without sight.",
+        "comparison": "Matching against mismatching stroking of the rubber hand and the hidden hand, without vision.",
         "task_facets": {
           "stimulus_modality": [
             "tactile"
@@ -38673,8 +39008,15 @@
           ],
           "task_io_device": [
             "writing_device"
+          ],
+          "trial_structure": [
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A rubber hand, stroked by the participant's own guided hand, and the participant's hidden hand.",
         "hed_process_ids": [
           "hed_somatosensory_perception"
         ]
@@ -38682,7 +39024,8 @@
       {
         "variant_id": "hedvar_body_ownership_illusion__kinesthetic_mirror_illusion",
         "name": "Kinesthetic Mirror Illusion",
-        "note": "A mirror between the hands puts the reflection of the moving hand where the still hand is, and the participant feels the hidden hand move; there is no stroking and no artificial hand.",
+        "description": "A mirror stands between the participant's hands so that the reflection of the moving hand appears where the still hand is, and the participant feels the hidden hand move. Nothing is stroked and no artificial hand is used.",
+        "comparison": "The felt movement of the hidden hand when its mirror image moves with the other hand against when it does not.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
@@ -38694,8 +39037,15 @@
           ],
           "task_io_device": [
             "writing_device"
+          ],
+          "trial_structure": [
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A mirror between the participant's hands.",
         "hed_process_ids": [
           "hed_proprioception",
           "hed_somatosensory_perception"
@@ -38704,7 +39054,8 @@
       {
         "variant_id": "hedvar_body_ownership_illusion__threat_response_paradigm",
         "name": "Threat Response Paradigm",
-        "note": "After the illusion is induced the experimenter threatens the rubber hand, and the skin conductance or brain response to the threat is the measure.",
+        "description": "After the rubber hand illusion has been induced, the experimenter threatens the rubber hand, for example with a needle or a knife, and the participant's skin conductance or brain response is recorded.",
+        "comparison": "Responses to a threat to the rubber hand after synchronous stroking against after asynchronous stroking.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
@@ -38714,13 +39065,20 @@
             "pressure",
             "real_objects"
           ],
+          "emotional_aspect": [
+            "emotion_induction"
+          ],
           "task_io_device": [
             "writing_device"
           ],
-          "emotional_aspect": [
-            "emotion_induction"
+          "trial_structure": [
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A rubber hand that is stroked in or out of time with the hidden hand and then threatened.",
         "candidates": [
           "cand_facet__task_io_device__physiological_recording",
           "cand_experience_passively__phases__induction_then_threat_probe"
@@ -39283,12 +39641,12 @@
       "Libet Clock Binding Task",
       "Interval Estimation Agency Task"
     ],
-    "short_definition": "Participants judge the perceived time of a voluntary action and/or its sensory effect using a Libet clock; the temporal compression between action and effect (intentional binding) indexes the implicit sense of agency.",
-    "description": "The Intentional Binding Task (Haggard, Clark, & Kalogeras, 2002) measures the implicit sense of agency through perceived temporal shifts between voluntary actions and their sensory consequences. Participants watch a rotating clock hand (Libet clock) and make voluntary key presses that produce a tone after a fixed delay (typically 250 ms). In separate blocks, they report either the perceived time of their action (action binding: judged time shifts toward the tone) or the perceived time of the tone (effect binding: judged time shifts toward the action). The net temporal compression between action and effect - intentional binding - is taken as an implicit, pre-reflective marker of the sense of agency. Involuntary actions (e.g., TMS-induced movements) or externally triggered tones produce temporal repulsion rather than binding, establishing the specificity of the effect to voluntary agency. The paradigm has become the standard implicit measure of sense of agency, complementing explicit agency judgments. It is sensitive to disorders of agency including schizophrenia (reduced binding, especially in patients with passivity experiences), functional neurological disorder, and anarchic hand syndrome. Computational accounts link binding to motor prediction: the forward model predicts sensory consequences of voluntary actions, and the match between prediction and outcome generates the binding effect.",
+    "short_definition": "Time judgments of an action and its effect are pulled together when the action is voluntary; this intentional binding measures the implicit sense of agency.",
+    "description": "The participant makes voluntary actions, usually key presses, that produce a sound after a short delay, and reports when the action or the sound happened, usually by reading a rotating clock hand, or estimates the time between them. A voluntary action and its effect are typically judged to be closer together in time than they were, and an involuntary action and its effect are not. This 'intentional binding' is used as an implicit measure of the sense of agency.",
     "inclusion_test": {
       "procedure": [
-        "Participants make voluntary actions (key presses) that produce delayed sensory effects (tones) while monitoring a Libet clock.",
-        "They report the perceived time of either the action or the effect in separate blocks."
+        "An action, usually a key press, produces a sensory effect, usually a tone, after a short delay.",
+        "The participant reports the perceived time of the action or of the effect, or the interval between them."
       ],
       "manipulations": [
         "Action type (voluntary vs. involuntary/TMS-induced vs. passive observation)",
@@ -39304,19 +39662,12 @@
         "Overall intentional binding (action binding + effect binding)",
         "Interval estimation (judged action-effect interval vs. actual)",
         "Binding magnitude as individual-difference variable"
-      ]
+      ],
+      "comparison": "The judged timing of an action and its effect when the action is the participant's own voluntary one against when it is involuntary, someone else's or does not cause the effect."
     },
     "game_type": "report_on_self",
     "motivators": {},
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
-    "settings": [
-      "reward_probability"
-    ],
-    "material": "A rotating clock hand (Libet clock) and a tone that follows the key press after a fixed delay.",
+    "task_facets": {},
     "candidates": [
       "cand_report_on_self__report_of__time_of_own_action",
       "cand_report_on_self__prompt__clock"
@@ -39324,8 +39675,9 @@
     "variants": [
       {
         "variant_id": "hedvar_intentional_binding__original_form",
-        "name": "Intentional Binding Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Libet Clock Intentional Binding",
+        "description": "A clock hand rotates on a screen. The participant presses a key whenever they choose, and a tone follows after a fixed delay of about a quarter of a second. In separate blocks they report where the clock hand was when they pressed or when they heard the tone.",
+        "comparison": "The judged time of the press and of the tone when the press caused the tone against when each occurs alone.",
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -39348,13 +39700,18 @@
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A rotating clock hand (Libet clock) and a tone that follows the key press after a fixed delay."
       },
       {
         "variant_id": "hedvar_intentional_binding__interval_estimation_method",
         "name": "Interval Estimation Method",
-        "note": "No clock is shown; after each key press and tone the participant estimates or reproduces the interval between them, instead of reporting a time point.",
+        "description": "No clock is shown. After each key press and tone, the participant estimates or reproduces the time between them.",
+        "comparison": "The judged interval between a voluntary press and its tone against the interval actually used.",
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -39374,8 +39731,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A key press followed by a tone after a set delay.",
         "candidates": [
           "cand_report_on_self__report_of__action_effect_interval"
         ]
@@ -39383,7 +39744,8 @@
       {
         "variant_id": "hedvar_intentional_binding__involuntary_action_control_tms",
         "name": "Involuntary Action Control (TMS)",
-        "note": "The finger movement is produced by a magnetic pulse to motor cortex rather than by the participant's decision, the action-type manipulation at its involuntary level, delivered with a brain stimulator.",
+        "description": "A magnetic pulse to motor cortex makes the participant's finger move, so the movement is not their decision, and a tone follows after a delay. They report the time of the movement or the tone.",
+        "comparison": "The judged timing of an involuntary movement and its tone against a voluntary one.",
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -39408,13 +39770,18 @@
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A magnetic pulse over motor cortex that moves a finger, followed by a tone."
       },
       {
         "variant_id": "hedvar_intentional_binding__social_intentional_binding",
         "name": "Social Intentional Binding",
-        "note": "Another person presses the key and the participant judges the timing of that person's action and its tone, or two people act together, so the reported event is someone else's action rather than one's own.",
+        "description": "Another person presses the key, or two people act together, and the participant judges the time of that person's action and of the tone that follows, so the action is someone else's and not their own.",
+        "comparison": "The judged timing of an action and its tone when the participant's own action caused the tone against when another person's did.",
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -39429,6 +39796,9 @@
             "shapes",
             "tones"
           ],
+          "social_aspect": [
+            "social_interaction"
+          ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons",
@@ -39438,10 +39808,11 @@
             "fixed_time_trials",
             "blocked_trials"
           ],
-          "social_aspect": [
-            "social_interaction"
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A key press by another person or by two people together, followed by a tone, and a clock.",
         "hed_process_ids": [
           "hed_self_other_distinction"
         ],
@@ -39452,7 +39823,8 @@
       {
         "variant_id": "hedvar_intentional_binding__outcome_valence_manipulation",
         "name": "Outcome Valence Manipulation",
-        "note": "The press produces a pleasant, unpleasant or neutral sound, or wins or loses money, and binding is compared across outcomes.",
+        "description": "The key press produces a pleasant, an unpleasant or a neutral sound, or wins or loses money, and the participant judges the time of the press and of its outcome.",
+        "comparison": "The judged timing of the press and its outcome for pleasant, unpleasant and neutral outcomes.",
         "motivators": {
           "incentive": [
             "outcome"
@@ -39473,6 +39845,9 @@
             "nonvocal_sounds",
             "value_amounts"
           ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons",
@@ -39482,10 +39857,14 @@
             "fixed_time_trials",
             "blocked_trials"
           ],
-          "emotional_aspect": [
-            "emotional_stimuli"
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Key presses followed by pleasant, unpleasant or neutral sounds, or by gains and losses of money.",
+        "settings": [
+          "reward_probability"
+        ]
       }
     ],
     "source_task_numbers": [],

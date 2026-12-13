@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 101,
+  "total_tasks": 100,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -1226,12 +1226,12 @@
           "canonical_name": "Finger Tapping Task"
         },
         {
-          "hedtsk_id": "hedtsk_heartbeat_detection",
-          "canonical_name": "Heartbeat Detection Task"
-        },
-        {
           "hedtsk_id": "hedtsk_instrumental_conditioning",
           "canonical_name": "Instrumental Conditioning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_interoceptive_detection",
+          "canonical_name": "Interoceptive Detection Task"
         },
         {
           "hedtsk_id": "hedtsk_mismatch_negativity",
@@ -1626,8 +1626,8 @@
       "definition": "Judgment that information currently not retrievable would be recognized if presented.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_feeling_of_knowing",
-          "canonical_name": "Feeling-of-Knowing Task"
+          "hedtsk_id": "hedtsk_metamemory_judgment",
+          "canonical_name": "Metamemory Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_picture_naming",
@@ -1655,8 +1655,8 @@
           "canonical_name": "Body Ownership Illusion Task"
         },
         {
-          "hedtsk_id": "hedtsk_heartbeat_detection",
-          "canonical_name": "Heartbeat Detection Task"
+          "hedtsk_id": "hedtsk_interoceptive_detection",
+          "canonical_name": "Interoceptive Detection Task"
         },
         {
           "hedtsk_id": "hedtsk_meditation",
@@ -1797,8 +1797,8 @@
       "definition": "Prediction of future memory performance made during or after encoding.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_judgment_of_learning",
-          "canonical_name": "Judgment-of-Learning Task"
+          "hedtsk_id": "hedtsk_metamemory_judgment",
+          "canonical_name": "Metamemory Judgment Task"
         }
       ],
       "task_count": 1,
@@ -1932,12 +1932,12 @@
           "canonical_name": "Directed Forgetting Task"
         },
         {
-          "hedtsk_id": "hedtsk_judgment_of_learning",
-          "canonical_name": "Judgment-of-Learning Task"
-        },
-        {
           "hedtsk_id": "hedtsk_meditation",
           "canonical_name": "Meditation Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_metamemory_judgment",
+          "canonical_name": "Metamemory Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_think_no_think",
@@ -2074,24 +2074,20 @@
       "notes": "(new 2026-04-15)",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_feeling_of_knowing",
-          "canonical_name": "Feeling-of-Knowing Task"
-        },
-        {
           "hedtsk_id": "hedtsk_go_no_go",
           "canonical_name": "Go/No-Go Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_heartbeat_detection",
-          "canonical_name": "Heartbeat Detection Task"
         },
         {
           "hedtsk_id": "hedtsk_intentional_binding",
           "canonical_name": "Intentional Binding Task"
         },
         {
-          "hedtsk_id": "hedtsk_judgment_of_learning",
-          "canonical_name": "Judgment-of-Learning Task"
+          "hedtsk_id": "hedtsk_interoceptive_detection",
+          "canonical_name": "Interoceptive Detection Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_metamemory_judgment",
+          "canonical_name": "Metamemory Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_picture_naming",
@@ -2106,7 +2102,7 @@
           "canonical_name": "Think/No-Think Task"
         }
       ],
-      "task_count": 8,
+      "task_count": 7,
       "references": [
         {
           "title": "Metamemory: A Theoretical Framework and New Findings",
@@ -2467,12 +2463,12 @@
           "canonical_name": "Go/No-Go Task"
         },
         {
-          "hedtsk_id": "hedtsk_heartbeat_detection",
-          "canonical_name": "Heartbeat Detection Task"
-        },
-        {
           "hedtsk_id": "hedtsk_imitation_inhibition",
           "canonical_name": "Imitation-Inhibition Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_interoceptive_detection",
+          "canonical_name": "Interoceptive Detection Task"
         },
         {
           "hedtsk_id": "hedtsk_prospective_memory",
@@ -4440,8 +4436,8 @@
           "canonical_name": "Finger Tapping Task"
         },
         {
-          "hedtsk_id": "hedtsk_heartbeat_detection",
-          "canonical_name": "Heartbeat Detection Task"
+          "hedtsk_id": "hedtsk_interoceptive_detection",
+          "canonical_name": "Interoceptive Detection Task"
         },
         {
           "hedtsk_id": "hedtsk_memory_span",
@@ -7344,8 +7340,8 @@
           "canonical_name": "Free Recall Task"
         },
         {
-          "hedtsk_id": "hedtsk_judgment_of_learning",
-          "canonical_name": "Judgment-of-Learning Task"
+          "hedtsk_id": "hedtsk_metamemory_judgment",
+          "canonical_name": "Metamemory Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_paired_associates_learning",
@@ -7563,8 +7559,8 @@
       "definition": "Sense that a stimulus has been encountered before, in the absence of retrieval of contextual detail.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_feeling_of_knowing",
-          "canonical_name": "Feeling-of-Knowing Task"
+          "hedtsk_id": "hedtsk_metamemory_judgment",
+          "canonical_name": "Metamemory Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_recognition_memory",
@@ -8241,16 +8237,16 @@
           "canonical_name": "Directed Forgetting Task"
         },
         {
-          "hedtsk_id": "hedtsk_feeling_of_knowing",
-          "canonical_name": "Feeling-of-Knowing Task"
-        },
-        {
           "hedtsk_id": "hedtsk_free_recall",
           "canonical_name": "Free Recall Task"
         },
         {
           "hedtsk_id": "hedtsk_mental_arithmetic",
           "canonical_name": "Mental Arithmetic Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_metamemory_judgment",
+          "canonical_name": "Metamemory Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_paired_associates_learning",

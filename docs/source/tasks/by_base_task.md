@@ -466,7 +466,7 @@ Base game `respond_to_rule[competitor=previous_rule,rule_source=learned_from_fee
 
 ## Study, then be tested
 
-The player takes material in, holds it over an interval, then shows what they kept. Game type <a href="vocabulary.html#game-study-then-test">study then test</a>; 19 tasks.
+The player takes material in, holds it over an interval, then shows what they kept. Game type <a href="vocabulary.html#game-study-then-test">study then test</a>; 18 tasks.
 
 ### [Artificial Grammar Learning](hedtsk_artificial_grammar_learning.md)
 
@@ -508,22 +508,13 @@ Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`.
 
 Base game `study_then_test[study_instruction=remember_or_forget_by_cue,test_form=free_recall]`. *What is the player told to remember?* A cue after each item or list says whether to remember it or forget it. *What form does the test take?* Recall as much as possible, in any order.
 
-- <a href="hedtsk_directed_forgetting.html#variation-directed-forgetting-task-original-form">Directed Forgetting Task, original form</a>
+- <a href="hedtsk_directed_forgetting.html#variation-item-method-directed-forgetting">Item-Method Directed Forgetting</a>
 - <a href="hedtsk_directed_forgetting.html#variation-list-method-directed-forgetting">List-Method Directed Forgetting</a>
 - <a href="hedtsk_directed_forgetting.html#variation-recognition-vs-recall-test">Recognition vs. Recall Test</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a> (base: free recall)
 - <a href="hedtsk_directed_forgetting.html#variation-directed-forgetting-with-source-memory">Directed Forgetting with Source Memory</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-source-attribution">source attribution</a> (base: free recall)
 - <a href="hedtsk_directed_forgetting.html#variation-emotional-directed-forgetting">Emotional Directed Forgetting</a>
 - <a href="hedtsk_directed_forgetting.html#variation-directed-forgetting-of-actions-spt">Directed Forgetting of Actions (SPT)</a>
 - <a href="hedtsk_directed_forgetting.html#variation-cumulative-directed-forgetting">Cumulative Directed Forgetting</a>
-
-### [Feeling-of-Knowing](hedtsk_feeling_of_knowing.md)
-
-Base game `study_then_test[inserted_judgment=after_failed_recall,studied_material=pairs]`. *Is a judgment about one's own memory added?* After failing to recall an item, the player rates the chance of recognizing it later (feeling of knowing). *What is studied?* Pairs of items to be linked.
-
-- <a href="hedtsk_feeling_of_knowing.html#variation-feeling-of-knowing-task-original-form">Feeling-of-Knowing Task, original form</a>
-- <a href="hedtsk_feeling_of_knowing.html#variation-semantic-general-knowledge-feeling-of-knowing">Semantic / General-Knowledge Feeling-of-Knowing</a>
-- <a href="hedtsk_feeling_of_knowing.html#variation-tip-of-the-tongue-variant">Tip-of-the-Tongue Variant</a>
-- <a href="hedtsk_feeling_of_knowing.html#variation-feeling-of-knowing-with-feedback">Feeling-of-Knowing with Feedback</a>
 
 ### [Free Recall](hedtsk_free_recall.md)
 
@@ -537,14 +528,6 @@ Base game `study_then_test[retention_interval=seconds,test_form=free_recall]`. *
 - <a href="hedtsk_free_recall.html#variation-recognition-trial">Recognition Trial</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
 - <a href="hedtsk_free_recall.html#variation-shortened-ravlt">Shortened RAVLT</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
 - <a href="hedtsk_free_recall.html#variation-proactive-interference-paradigm">Proactive Interference Paradigm</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
-
-### [Judgment-of-Learning](hedtsk_judgment_of_learning.md)
-
-Base game `study_then_test[inserted_judgment=at_study,studied_material=pairs]`. *Is a judgment about one's own memory added?* While studying, the player predicts how well each item will be remembered (judgment of learning). *What is studied?* Pairs of items to be linked.
-
-- <a href="hedtsk_judgment_of_learning.html#variation-judgment-of-learning-task-original-form">Judgment-of-Learning Task, original form</a>
-- <a href="hedtsk_judgment_of_learning.html#variation-aggregate-vs-item-by-item-judgments">Aggregate vs. Item-by-Item Judgments</a>
-- <a href="hedtsk_judgment_of_learning.html#variation-self-regulated-study-paradigm">Self-Regulated Study Paradigm</a>
 
 ### [Memory Span](hedtsk_memory_span.md)
 
@@ -563,6 +546,18 @@ Base game `study_then_test[retention_interval=seconds,studied_material=sequence_
 - <a href="hedtsk_memory_span.html#variation-supra-span-corsi">Supra-Span Corsi</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a> (base: one)
 - <a href="hedtsk_memory_span.html#variation-walking-corsi-large-scale">Walking Corsi (large-scale)</a>
 - <a href="hedtsk_memory_span.html#variation-sequential-vs-simultaneous-presentation">Sequential vs. Simultaneous Presentation</a>
+
+### [Metamemory Judgment](hedtsk_metamemory_judgment.md)
+
+Base game `study_then_test[inserted_judgment=after_failed_recall,studied_material=pairs]`. *Is a judgment about one's own memory added?* After failing to recall an item, the player rates the chance of recognizing it later (feeling of knowing). *What is studied?* Pairs of items to be linked.
+
+- <a href="hedtsk_metamemory_judgment.html#variation-paired-associate-feeling-of-knowing">Paired-Associate Feeling-of-Knowing</a>
+- <a href="hedtsk_metamemory_judgment.html#variation-semantic-general-knowledge-feeling-of-knowing">Semantic / General-Knowledge Feeling-of-Knowing</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a> (base: pairs)
+- <a href="hedtsk_metamemory_judgment.html#variation-tip-of-the-tongue-variant">Tip-of-the-Tongue Variant</a>
+- <a href="hedtsk_metamemory_judgment.html#variation-feeling-of-knowing-with-feedback">Feeling-of-Knowing with Feedback</a>
+- <a href="hedtsk_metamemory_judgment.html#variation-paired-associate-judgment-of-learning">Paired-Associate Judgment of Learning</a> - another game: inserted judgment: <a href="vocabulary.html#rule-study-then-test-inserted-judgment-at-study">at study</a> (base: after failed recall)
+- <a href="hedtsk_metamemory_judgment.html#variation-aggregate-vs-item-by-item-judgments">Aggregate vs. Item-by-Item Judgments</a> - another game: inserted judgment: <a href="vocabulary.html#rule-study-then-test-inserted-judgment-at-study">at study</a> (base: after failed recall)
+- <a href="hedtsk_metamemory_judgment.html#variation-self-regulated-study-paradigm">Self-Regulated Study Paradigm</a> - another game: inserted judgment: <a href="vocabulary.html#rule-study-then-test-inserted-judgment-at-study">at study</a> (base: after failed recall)
 
 ### [Multiple Object Tracking](hedtsk_multiple_object_tracking.md)
 
@@ -599,10 +594,10 @@ Base game `study_then_test[studied_material=pairs]`. *What is studied?* Pairs of
 
 ### [Prospective Memory](hedtsk_prospective_memory.md)
 
-Base game `study_then_test + respond_to_rule(throughout)`. Every rule takes the default of the game type. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (The ongoing task (lexical decision, pleasantness rating) in which the cues for the intended action are embedded).
+Base game `study_then_test + respond_to_rule(throughout)`. Every rule takes the default of the game type.
 
-- <a href="hedtsk_prospective_memory.html#variation-prospective-memory-task-original-form">Prospective Memory Task, original form</a>
-- <a href="hedtsk_prospective_memory.html#variation-naturalistic-pm">Naturalistic PM</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-hours-or-days">hours or days</a> (base: minutes)
+- <a href="hedtsk_prospective_memory.html#variation-laboratory-prospective-memory">Laboratory Prospective Memory</a>
+- <a href="hedtsk_prospective_memory.html#variation-naturalistic-pm">Naturalistic PM</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-hours-or-days">hours or days</a> (base: minutes); without <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout)
 
 ### [Recognition Memory](hedtsk_recognition_memory.md)
 
@@ -634,7 +629,7 @@ Base game `study_then_test[test_form=old_new_remember_know]`. *What form does th
 
 Base game `study_then_test[retention_interval=surprise,study_job=self_reference_judgment,test_form=free_recall]`. *How long is it held?* The test comes unannounced; the player did not know the material would be tested. *What does the player do while studying?* The player judges whether each item describes themselves. *What form does the test take?* Recall as much as possible, in any order.
 
-- <a href="hedtsk_self_referential_encoding.html#variation-self-referential-encoding-task-original-form">Self-Referential Encoding Task, original form</a>
+- <a href="hedtsk_self_referential_encoding.html#variation-trait-adjective-self-reference">Trait-Adjective Self-Reference</a>
 - <a href="hedtsk_self_referential_encoding.html#variation-positive-negative-valence-split">Positive/Negative Valence Split</a>
 - <a href="hedtsk_self_referential_encoding.html#variation-incidental-vs-intentional-encoding">Incidental vs. Intentional Encoding</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: surprise)
 - <a href="hedtsk_self_referential_encoding.html#variation-source-memory-for-self-encoded-items">Source Memory for Self-Encoded Items</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-source-attribution">source attribution</a> (base: free recall)
@@ -665,7 +660,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=old_new]`. *How 
 
 Base game `study_then_test[cycles=learn_to_criterion,studied_material=pairs]`. *How many study-test rounds?* Study and test repeat until the player reaches a set level of performance. *What is studied?* Pairs of items to be linked.
 
-- <a href="hedtsk_think_no_think.html#variation-think-no-think-task-original-form">Think/No-Think Task, original form</a>
+- <a href="hedtsk_think_no_think.html#variation-word-pair-think-no-think">Word-Pair Think/No-Think</a>
 - <a href="hedtsk_think_no_think.html#variation-tnt-with-intrusion-reporting">TNT with Intrusion Reporting</a>
 - <a href="hedtsk_think_no_think.html#variation-emotional-tnt">Emotional TNT</a>
 
@@ -962,7 +957,7 @@ Base game `experience_passively`. Every rule takes the default of the game type.
 
 Base game `experience_passively[instruction=none]`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it.
 
-- <a href="hedtsk_body_ownership_illusion.html#variation-body-ownership-illusion-task-original-form">Body Ownership Illusion Task, original form</a>
+- <a href="hedtsk_body_ownership_illusion.html#variation-rubber-hand-illusion">Rubber Hand Illusion</a>
 - <a href="hedtsk_body_ownership_illusion.html#variation-full-body-illusion-body-swap">Full Body Illusion (Body Swap)</a>
 - <a href="hedtsk_body_ownership_illusion.html#variation-virtual-hand-virtual-body-illusion">Virtual Hand / Virtual Body Illusion</a>
 - <a href="hedtsk_body_ownership_illusion.html#variation-enfacement-illusion">Enfacement Illusion</a> - another game: report after: <a href="vocabulary.html#rule-experience-passively-report-after-judgment">judgment</a> (base: rating)
@@ -1059,7 +1054,7 @@ The player reports an internal state, a timing, or a memory of their own. Game t
 
 ### [Autobiographical Memory](hedtsk_autobiographical_memory.md)
 
-Base game `report_on_self`. Same base game as [Heartbeat Detection Task](hedtsk_heartbeat_detection.md), [Intentional Binding Task](hedtsk_intentional_binding.md), [Take Questionnaire Task](hedtsk_take_questionnaire.md).
+Base game `report_on_self`. Same base game as [Intentional Binding Task](hedtsk_intentional_binding.md), [Interoceptive Detection Task](hedtsk_interoceptive_detection.md), [Take Questionnaire Task](hedtsk_take_questionnaire.md).
 
 - <a href="hedtsk_autobiographical_memory.html#variation-cue-word-autobiographical-memory">Cue-Word Autobiographical Memory</a>
 - <a href="hedtsk_autobiographical_memory.html#variation-autobiographical-memory-test-williams-broadbent">Autobiographical Memory Test (Williams &amp; Broadbent)</a>
@@ -1068,29 +1063,29 @@ Base game `report_on_self`. Same base game as [Heartbeat Detection Task](hedtsk_
 - <a href="hedtsk_autobiographical_memory.html#variation-odor-cued-autobiographical-memory">Odor-Cued Autobiographical Memory</a>
 - <a href="hedtsk_autobiographical_memory.html#variation-future-episodic-simulation">Future Episodic Simulation</a>
 
-### [Heartbeat Detection](hedtsk_heartbeat_detection.md)
-
-Base game `report_on_self`. Same base game as [Autobiographical Memory Task](hedtsk_autobiographical_memory.md), [Intentional Binding Task](hedtsk_intentional_binding.md), [Take Questionnaire Task](hedtsk_take_questionnaire.md).
-
-- <a href="hedtsk_heartbeat_detection.html#variation-heartbeat-detection-task-original-form">Heartbeat Detection Task, original form</a>
-- <a href="hedtsk_heartbeat_detection.html#variation-heartbeat-discrimination-whitehead">Heartbeat Discrimination (Whitehead)</a>
-- <a href="hedtsk_heartbeat_detection.html#variation-confidence-accuracy-paradigm">Confidence-Accuracy Paradigm</a>
-- <a href="hedtsk_heartbeat_detection.html#variation-interoceptive-attention-manipulation">Interoceptive Attention Manipulation</a>
-- <a href="hedtsk_heartbeat_detection.html#variation-respiratory-interoception-variant">Respiratory Interoception Variant</a>
-
 ### [Intentional Binding](hedtsk_intentional_binding.md)
 
-Base game `report_on_self`. Same base game as [Autobiographical Memory Task](hedtsk_autobiographical_memory.md), [Heartbeat Detection Task](hedtsk_heartbeat_detection.md), [Take Questionnaire Task](hedtsk_take_questionnaire.md).
+Base game `report_on_self`. Same base game as [Autobiographical Memory Task](hedtsk_autobiographical_memory.md), [Interoceptive Detection Task](hedtsk_interoceptive_detection.md), [Take Questionnaire Task](hedtsk_take_questionnaire.md).
 
-- <a href="hedtsk_intentional_binding.html#variation-intentional-binding-task-original-form">Intentional Binding Task, original form</a>
+- <a href="hedtsk_intentional_binding.html#variation-libet-clock-intentional-binding">Libet Clock Intentional Binding</a>
 - <a href="hedtsk_intentional_binding.html#variation-interval-estimation-method">Interval Estimation Method</a>
 - <a href="hedtsk_intentional_binding.html#variation-involuntary-action-control-tms">Involuntary Action Control (TMS)</a>
 - <a href="hedtsk_intentional_binding.html#variation-social-intentional-binding">Social Intentional Binding</a>
 - <a href="hedtsk_intentional_binding.html#variation-outcome-valence-manipulation">Outcome Valence Manipulation</a>
 
+### [Interoceptive Detection](hedtsk_interoceptive_detection.md)
+
+Base game `report_on_self`. Same base game as [Autobiographical Memory Task](hedtsk_autobiographical_memory.md), [Intentional Binding Task](hedtsk_intentional_binding.md), [Take Questionnaire Task](hedtsk_take_questionnaire.md).
+
+- <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-counting-schandry">Heartbeat Counting (Schandry)</a>
+- <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-discrimination-whitehead">Heartbeat Discrimination (Whitehead)</a>
+- <a href="hedtsk_interoceptive_detection.html#variation-confidence-accuracy-paradigm">Confidence-Accuracy Paradigm</a>
+- <a href="hedtsk_interoceptive_detection.html#variation-interoceptive-attention-manipulation">Interoceptive Attention Manipulation</a>
+- <a href="hedtsk_interoceptive_detection.html#variation-respiratory-interoception-variant">Respiratory Interoception Variant</a>
+
 ### [Take Questionnaire](hedtsk_take_questionnaire.md)
 
-Base game `report_on_self`. Same base game as [Autobiographical Memory Task](hedtsk_autobiographical_memory.md), [Heartbeat Detection Task](hedtsk_heartbeat_detection.md), [Intentional Binding Task](hedtsk_intentional_binding.md).
+Base game `report_on_self`. Same base game as [Autobiographical Memory Task](hedtsk_autobiographical_memory.md), [Intentional Binding Task](hedtsk_intentional_binding.md), [Interoceptive Detection Task](hedtsk_interoceptive_detection.md).
 
 - <a href="hedtsk_take_questionnaire.html#variation-take-questionnaire-task-original-form">Take Questionnaire Task, original form</a>
 - <a href="hedtsk_take_questionnaire.html#variation-interviewer-administered-questionnaire">Interviewer-Administered Questionnaire</a>

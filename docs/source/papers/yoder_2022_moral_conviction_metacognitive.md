@@ -48,7 +48,7 @@ On each trial the participant sees the name of a sociopolitical issue they rated
 
 ### Relation to the catalog
 
-**New task.** No catalog task presents an issue, the share of peers who support it and a photograph of people taking a side, and asks for a rating of support for those people. The catalog's report_on_self tasks (hedtsk_take_questionnaire, hedtsk_heartbeat_detection, hedtsk_autobiographical_memory, hedtsk_intentional_binding) do not have this trial structure or a manipulation of social consensus. Proposed new task: a social-influence attitude rating task, in which a rating of one's own attitude is given after information about what others think.
+**New task.** No catalog task presents an issue, the share of peers who support it and a photograph of people taking a side, and asks for a rating of support for those people. The catalog's report_on_self tasks (hedtsk_take_questionnaire, hedtsk_interoceptive_detection, hedtsk_autobiographical_memory, hedtsk_intentional_binding) do not have this trial structure or a manipulation of social consensus. Proposed new task: a social-influence attitude rating task, in which a rating of one's own attitude is given after information about what others think.
 
 ### Game model
 

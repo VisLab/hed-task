@@ -5,14 +5,15 @@
 
 **Also known as:** TNT Task, Think No-Think
 
-Participants first learn cue-target word pairs (e.g., "ordeal-roach"). In the critical phase, cues are presented and participants are instructed either to recall the target (Think) or to prevent the target from coming to mind (No-Think). On a final test, suppressed (No-Think) items show reduced recall relative to baseline items that were learned but not presented during the critical phase. Anderson and Green (2001) introduced this paradigm as a memory analog of the Go/No-Go motor inhibition task, arguing that just as people can stop a motor action, they can suppress retrieval of unwanted memories. The paradigm has become central to research on memory suppression, PTSD, and the role of prefrontal control over hippocampal memory retrieval.
+The participant first learns pairs of items, usually words, until each cue brings its partner to mind. Cues are then shown again, some with an instruction to recall the partner and some with an instruction to keep it from coming to mind, while other pairs are not shown at all. A final memory test shows whether trying not to think of a memory makes it harder to retrieve later, compared with memories that were left alone.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants learn cue-target word pairs to criterion. In the critical phase, cues are presented and participants either actively recall the target (think) or suppress retrieval (no-think). A final test probes all pairs.
+- Does: Participants learn cue-target pairs to criterion. In the critical phase, cues are shown, and for each one the participant either recalls its partner (think) or keeps it from coming to mind (no-think). A final test probes all pairs, including pairs not shown in the critical phase.
+- Compares: Memory for pairs suppressed in the critical phase against pairs not shown in it (baseline) and against pairs that were recalled.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
@@ -23,12 +24,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
-- Material: Cue-target word pairs (such as ordeal-roach) whose cues are later shown alone with an instruction to recall the target or keep it from mind.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -61,6 +57,13 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -69,18 +72,21 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-emotional-tnt"></span>Emotional TNT
-  - The suppressed material is negative or trauma-related (unpleasant words, or faces paired with disturbing scenes) and is compared with neutral material.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
+  - Participants learn pairs of unpleasant or neutral words, or of faces and disturbing scenes, and then try to recall or to suppress the partners when shown the cues.
+  - - Compares: Suppression-induced forgetting of negative pairs against neutral pairs.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Also engages: [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
-* - <span id="variation-think-no-think-task-original-form"></span>Think/No-Think Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
 * - <span id="variation-tnt-with-intrusion-reporting"></span>TNT with Intrusion Reporting
-  - After each no-think trial the participant reports whether the partner word came to mind anyway.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+  - Participants learn word pairs and then see cues marked to recall the partner or to suppress it. After each suppression trial they report whether the partner came to mind anyway.
+  - - Compares: Suppression trials on which the partner intruded against those on which it did not, and recall of suppressed against baseline pairs.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Also engages: [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
+* - <span id="variation-word-pair-think-no-think"></span>Word-Pair Think/No-Think
+  - Participants learn pairs of words, then see the cue words one at a time, each marked to recall its partner or to keep it from coming to mind, over several repetitions. They are then tested on every pair, including pairs that were never shown in the second phase.
+  - - Compares: Recall of suppressed partners against partners of pairs that were not shown.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
 ```
 
 ## Key references

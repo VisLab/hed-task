@@ -24,25 +24,24 @@
 | [Face Processing Task](../tasks/hedtsk_face_processing.md) | close | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Passive face viewing is the first case of Face Monitor or Discrimination. |
 | [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md) | close | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Emotion discrimination is one case of Face Monitor or Discrimination. |
 | [False Belief Task](../tasks/hedtsk_false_belief.md) | close | [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) | Theory of Mind Task Paradigm is the class; False Belief is its standard instance. |
-| [Feeling-of-Knowing Task](../tasks/hedtsk_feeling_of_knowing.md) | none | - | No metacognition class in CogPO. |
 | [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md) | exact | [Finger Tapping Paradigm](http://www.wiki.cogpo.org/index.php?title=Finger_Tapping_Paradigm) | Same paradigm. |
 | [Fixate Task](../tasks/hedtsk_fixate.md) | exact | [Fixation Paradigm](http://www.wiki.cogpo.org/index.php?title=Fixation_Paradigm) | Same paradigm. |
 | [Free Recall Task](../tasks/hedtsk_free_recall.md) | exact | [Free Word List Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Free_Word_List_Recall_Paradigm) | Same paradigm. |
 | [Go/No-Go Task](../tasks/hedtsk_go_no_go.md) | exact | [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm) | Same paradigm. |
-| [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md) | none | - | CogPO has an Interoceptive Modality but no interoception paradigm. |
 | [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md) | related | [Action Observation Paradigm](http://www.wiki.cogpo.org/index.php?title=Action_Observation_Paradigm) | Observed finger movements as stimuli; Action Observation is passive viewing of actions. |
 | [Implicit Association Task](../tasks/hedtsk_implicit_association.md) | none | - | No implicit-attitude class in CogPO. |
 | [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md) | close | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | The Reward Task class describes MID directly, but it is a class. |
 | [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md) | none | - | CogPO's Classical Conditioning is Pavlovian; there is no instrumental class. |
 | [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md) | none | - | No agency or time-perception class in CogPO. |
+| [Interoceptive Detection Task](../tasks/hedtsk_interoceptive_detection.md) | none | - | CogPO has an Interoceptive Modality but no interoception paradigm. |
 | [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no gambling or risky-choice paradigm in CogPO. |
-| [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md) | none | - | No metacognition class in CogPO. |
 | [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md) | close | [Syntactic Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Syntactic_Discrimination_Paradigm) | Syntactic Discrimination is grammaticality judgement, one procedure among the forms of this task. |
 | [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md) | close | [Semantic Monitor/Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Semantic_Monitor_or_Discrimination_Paradigm) | Word/pseudoword judgement is the first case of Semantic Monitor/Discrimination. |
 | [Meditation Task](../tasks/hedtsk_meditation.md) | none | - | CogPO has no meditation class. |
 | [Memory Span Task](../tasks/hedtsk_memory_span.md) | none | - | No span or spatial working-memory class in CogPO. |
 | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | close | [Counting or Calculation Paradigm](http://www.wiki.cogpo.org/index.php?title=Counting_or_Calculation_Paradigm) | The CogPO class also covers counting, which this task does not. |
 | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | exact | [Mental Rotation Paradigm](http://www.wiki.cogpo.org/index.php?title=Mental_Rotation_Paradigm) | Same paradigm. |
+| [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md) | none | - | No metacognition class in CogPO. |
 | [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | related | [Drawing Paradigm](http://www.wiki.cogpo.org/index.php?title=Drawing_Paradigm) | Drawing Paradigm is the motor act without the mirror-reversal manipulation. |
 | [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md) | close | Auditory Oddball Paradigm | A passive auditory oddball; CogPO has no MMN class and no passive-oddball distinction. |
 | [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md) | exact | [Imagined Movement Paradigm](http://www.wiki.cogpo.org/index.php?title=Imagined_Movement_Paradigm) | Same paradigm. |
