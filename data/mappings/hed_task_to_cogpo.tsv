@@ -8,7 +8,6 @@ hedtsk_ax_continuous_performance	AX Continuous Performance Task	none						No Cog
 hedtsk_balloon_analog_risk	Balloon Analog Risk Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no risk-taking paradigm in CogPO.
 hedtsk_biological_motion_perception	Biological Motion Perception Task	related	COGPO_00044	Action Observation Paradigm	owl	110	1	Point-light displays are viewed moving body parts; Action Observation is broader.
 hedtsk_body_ownership_illusion	Body Ownership Illusion Task	none						No body-representation class; Tactile Monitor/Discrimination is a stimulus class, not this paradigm.
-hedtsk_cambridge_face_memory	Cambridge Face Memory Task	related	COGPO_00057	Face Monitor or Discrimination Paradigm	owl	345		Face identity memory falls in Face Monitor or Discrimination; no face-memory class.
 hedtsk_causal_learning	Causal Learning Task	none						No contingency or causal-learning class in CogPO.
 hedtsk_change_detection	Change Detection Task	related	COGPO_00099	Visual Distractor/Visual Attention Paradigm	owl	396		Visual Distractor/Visual Attention lists change detection among its examples.
 hedtsk_contextual_cueing	Contextual Cueing Task	none						No implicit-learning or search class in CogPO.
@@ -45,7 +44,6 @@ hedtsk_mental_arithmetic	Mental Arithmetic Task	close	COGPO_00036	Counting or Ca
 hedtsk_mental_rotation	Mental Rotation Task	exact	COGPO_00077	Mental Rotation Paradigm	owl	276	1	Same paradigm.
 hedtsk_mirror_tracing	Mirror Tracing Task	related	COGPO_00040	Drawing Paradigm	owl	144	1	Drawing Paradigm is the motor act without the mirror-reversal manipulation.
 hedtsk_mismatch_negativity	Mismatch Negativity Task	close	COGPO_00072	Auditory Oddball Paradigm	owl	98	1	A passive auditory oddball; CogPO has no MMN class and no passive-oddball distinction.
-hedtsk_mnemonic_similarity	Mnemonic Similarity Task	related	COGPO_00035	Cued Explicit Recognition Paradigm	owl	280		A recognition test with lures; Cued Explicit Recognition is the nearest class.
 hedtsk_motor_imagery	Motor Imagery Task	exact	COGPO_00069	Imagined Movement Paradigm	owl	155	1	Same paradigm.
 hedtsk_motor_sequence_learning	Motor Sequence Learning Task	exact	COGPO_00106	Sequence Recall/Learning Paradigm	owl	224	1	Same paradigm.
 hedtsk_multi_armed_bandit	Multi-Armed Bandit Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no exploration or bandit paradigm in CogPO.
@@ -53,7 +51,7 @@ hedtsk_multiple_object_tracking	Multiple Object Tracking Task	close	COGPO_00095	
 hedtsk_n_back	N-Back Task	exact	COGPO_00093	n-back Paradigm	owl	247	1	Same paradigm.
 hedtsk_navon	Navon Task	none						No global/local or hierarchical-stimulus class in CogPO.
 hedtsk_oddball	Oddball Task	exact	COGPO_00071	Oddball Discrimination Paradigm	owl	354	3	Same paradigm; CogPO's auditory and visual subclasses are Catalog variations.
-hedtsk_old_new_recognition_memory	Old/New Recognition Memory Task	exact	COGPO_00035	Cued Explicit Recognition Paradigm	owl	280	1	Cued Explicit Recognition is old/new recognition of a studied list.
+hedtsk_recognition_memory	Recognition Memory Task	exact	COGPO_00035	Cued Explicit Recognition Paradigm	owl	280	1	Cued Explicit Recognition is old/new recognition of a studied list.
 hedtsk_operation_span	Operation Span Task	none						No complex-span class in CogPO.
 hedtsk_paired_associates_learning	Paired Associates Learning Task	exact	COGPO_00078	Paired Associate Recall Paradigm	owl	237	1	Same paradigm.
 hedtsk_pavlovian_fear_conditioning	Pavlovian Fear Conditioning Task	close	COGPO_00042	Classical Conditioning Paradigm	owl	238	1	Classical Conditioning Paradigm is the class; fear conditioning is one member.
@@ -75,7 +73,6 @@ hedtsk_remember_know	Remember/Know Task	related	COGPO_00035	Cued Explicit Recogn
 hedtsk_remote_associates	Remote Associates Task	none						No insight or creativity class in CogPO.
 hedtsk_rest	Rest Task	exact	COGPO_00086	Rest Paradigm	owl	135	1	Same paradigm.
 hedtsk_reversal_learning	Reversal Learning Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no reversal paradigm in CogPO.
-hedtsk_rey_auditory_verbal_learning	Rey Auditory Verbal Learning Task	close	COGPO_00061	Free Word List Recall Paradigm	owl	175		Multi-trial free recall of a word list; Free Word List Recall is the class.
 hedtsk_risky_choice	Risky Choice Task	none						CogPO has no risky-choice or gambling class.
 hedtsk_rule_discovery	Rule Discovery Task	none						No CogPO class names this task.
 hedtsk_self_referential_encoding	Self-Referential Encoding Task	related	COGPO_00052	Encoding Paradigm	owl	165		An intentional encoding task with a self-reference manipulation; Encoding Paradigm is the phase, not a task.

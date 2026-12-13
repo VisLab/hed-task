@@ -127,7 +127,7 @@
         {
           "what": "Hopkins Verbal Learning Test-Revised",
           "task_label": "",
-          "catalog_task": "hedtsk_rey_auditory_verbal_learning",
+          "catalog_task": "hedtsk_free_recall",
           "note": "Nearest catalog task; the HVLT-R is a shorter list-learning test of the same kind."
         },
         {

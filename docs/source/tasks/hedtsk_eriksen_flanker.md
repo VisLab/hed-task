@@ -91,8 +91,9 @@ Every variation listed here also has, beyond the base form:
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
     - Also engages: [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
 * - <span id="variation-emotion-in-context"></span>Emotion-in-Context
-  - A body posture or scene that agrees or conflicts with the expression accompanies the face, so there is now a neighbouring item to disregard while labelling the face.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+  - A face showing an emotion is shown together with a body posture or a scene that shows the same emotion or a different one. The participant names the emotion of the face by key press and ignores the posture or scene.
+  - - Compares: Faces with a context showing a different emotion against faces with a context showing the same emotion.
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>

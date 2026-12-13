@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 104,
+  "total_tasks": 101,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -3716,12 +3716,12 @@
       "definition": "Identification of an individual from face-specific features.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_cambridge_face_memory",
-          "canonical_name": "Cambridge Face Memory Task"
-        },
-        {
           "hedtsk_id": "hedtsk_face_processing",
           "canonical_name": "Face Processing Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         }
       ],
       "task_count": 2,
@@ -3806,10 +3806,6 @@
           "canonical_name": "Body Ownership Illusion Task"
         },
         {
-          "hedtsk_id": "hedtsk_cambridge_face_memory",
-          "canonical_name": "Cambridge Face Memory Task"
-        },
-        {
           "hedtsk_id": "hedtsk_eriksen_flanker",
           "canonical_name": "Eriksen Flanker Task"
         },
@@ -3820,10 +3816,6 @@
         {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
           "canonical_name": "Facial Emotion Recognition Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_mnemonic_similarity",
-          "canonical_name": "Mnemonic Similarity Task"
         },
         {
           "hedtsk_id": "hedtsk_paired_associates_learning",
@@ -3838,6 +3830,10 @@
           "canonical_name": "Reading the Mind in the Eyes Task"
         },
         {
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
+        },
+        {
           "hedtsk_id": "hedtsk_stroop",
           "canonical_name": "Stroop Task"
         },
@@ -3846,7 +3842,7 @@
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 11,
+      "task_count": 10,
       "references": [
         {
           "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception",
@@ -4346,10 +4342,6 @@
       "definition": "Identification of objects from visual input, invariant over viewpoint, size, and lighting.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_cambridge_face_memory",
-          "canonical_name": "Cambridge Face Memory Task"
-        },
-        {
           "hedtsk_id": "hedtsk_face_processing",
           "canonical_name": "Face Processing Task"
         },
@@ -4360,6 +4352,10 @@
         {
           "hedtsk_id": "hedtsk_priming",
           "canonical_name": "Priming Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         },
         {
           "hedtsk_id": "hedtsk_stroop",
@@ -4432,10 +4428,6 @@
           "canonical_name": "Biological Motion Perception Task"
         },
         {
-          "hedtsk_id": "hedtsk_cambridge_face_memory",
-          "canonical_name": "Cambridge Face Memory Task"
-        },
-        {
           "hedtsk_id": "hedtsk_digit_symbol_substitution",
           "canonical_name": "Digit Symbol Substitution Task"
         },
@@ -4482,6 +4474,10 @@
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
           "canonical_name": "Raven's Progressive Matrices Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         },
         {
           "hedtsk_id": "hedtsk_sensory_masking",
@@ -7332,10 +7328,6 @@
       "definition": "Processes by which perceptual input is transformed into a memory representation at acquisition.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_cambridge_face_memory",
-          "canonical_name": "Cambridge Face Memory Task"
-        },
-        {
           "hedtsk_id": "hedtsk_change_detection",
           "canonical_name": "Change Detection Task"
         },
@@ -7356,20 +7348,12 @@
           "canonical_name": "Judgment-of-Learning Task"
         },
         {
-          "hedtsk_id": "hedtsk_mnemonic_similarity",
-          "canonical_name": "Mnemonic Similarity Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_old_new_recognition_memory",
-          "canonical_name": "Old/New Recognition Memory Task"
-        },
-        {
           "hedtsk_id": "hedtsk_paired_associates_learning",
           "canonical_name": "Paired Associates Learning Task"
         },
         {
-          "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
-          "canonical_name": "Rey Auditory Verbal Learning Task"
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         },
         {
           "hedtsk_id": "hedtsk_self_referential_encoding",
@@ -7384,7 +7368,7 @@
           "canonical_name": "Virtual Radial Arm Maze Task"
         }
       ],
-      "task_count": 13,
+      "task_count": 10,
       "references": [
         {
           "title": "Levels of processing: A framework for memory research",
@@ -7466,27 +7450,19 @@
           "canonical_name": "Free Recall Task"
         },
         {
-          "hedtsk_id": "hedtsk_mnemonic_similarity",
-          "canonical_name": "Mnemonic Similarity Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_old_new_recognition_memory",
-          "canonical_name": "Old/New Recognition Memory Task"
-        },
-        {
           "hedtsk_id": "hedtsk_paired_associates_learning",
           "canonical_name": "Paired Associates Learning Task"
         },
         {
-          "hedtsk_id": "hedtsk_remember_know",
-          "canonical_name": "Remember/Know Task"
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         },
         {
-          "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
-          "canonical_name": "Rey Auditory Verbal Learning Task"
+          "hedtsk_id": "hedtsk_remember_know",
+          "canonical_name": "Remember/Know Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 4,
       "references": [
         {
           "title": null,
@@ -7591,12 +7567,8 @@
           "canonical_name": "Feeling-of-Knowing Task"
         },
         {
-          "hedtsk_id": "hedtsk_mnemonic_similarity",
-          "canonical_name": "Mnemonic Similarity Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_old_new_recognition_memory",
-          "canonical_name": "Old/New Recognition Memory Task"
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         },
         {
           "hedtsk_id": "hedtsk_remember_know",
@@ -7607,7 +7579,7 @@
           "canonical_name": "Source Memory Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 4,
       "references": [
         {
           "title": "Recognizing: The judgment of previous occurrence.",
@@ -7724,8 +7696,8 @@
       "definition": "Retrieval of a complete memory from a partial or degraded cue; CA3 function.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_mnemonic_similarity",
-          "canonical_name": "Mnemonic Similarity Task"
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         }
       ],
       "task_count": 1,
@@ -7801,8 +7773,8 @@
       "definition": "Transformation of similar input patterns into distinct, non-overlapping memory representations; dentate gyrus function.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_mnemonic_similarity",
-          "canonical_name": "Mnemonic Similarity Task"
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         }
       ],
       "task_count": 1,
@@ -7850,12 +7822,12 @@
       "definition": "Disruption of new learning by previously learned material.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_paired_associates_learning",
-          "canonical_name": "Paired Associates Learning Task"
+          "hedtsk_id": "hedtsk_free_recall",
+          "canonical_name": "Free Recall Task"
         },
         {
-          "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
-          "canonical_name": "Rey Auditory Verbal Learning Task"
+          "hedtsk_id": "hedtsk_paired_associates_learning",
+          "canonical_name": "Paired Associates Learning Task"
         },
         {
           "hedtsk_id": "hedtsk_sternberg_item_recognition",
@@ -7992,15 +7964,11 @@
           "canonical_name": "Free Recall Task"
         },
         {
-          "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
-          "canonical_name": "Rey Auditory Verbal Learning Task"
-        },
-        {
           "hedtsk_id": "hedtsk_think_no_think",
           "canonical_name": "Think/No-Think Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 3,
       "references": []
     },
     {
@@ -8016,10 +7984,6 @@
       "definition": "Judgment that a test item has been previously encountered; supported by familiarity and recollection.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_cambridge_face_memory",
-          "canonical_name": "Cambridge Face Memory Task"
-        },
-        {
           "hedtsk_id": "hedtsk_delayed_match_to_sample",
           "canonical_name": "Delayed Match-to-Sample Task"
         },
@@ -8028,27 +7992,23 @@
           "canonical_name": "Directed Forgetting Task"
         },
         {
-          "hedtsk_id": "hedtsk_mnemonic_similarity",
-          "canonical_name": "Mnemonic Similarity Task"
+          "hedtsk_id": "hedtsk_free_recall",
+          "canonical_name": "Free Recall Task"
         },
         {
-          "hedtsk_id": "hedtsk_old_new_recognition_memory",
-          "canonical_name": "Old/New Recognition Memory Task"
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         },
         {
           "hedtsk_id": "hedtsk_remember_know",
           "canonical_name": "Remember/Know Task"
         },
         {
-          "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
-          "canonical_name": "Rey Auditory Verbal Learning Task"
-        },
-        {
           "hedtsk_id": "hedtsk_visual_search",
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 8,
+      "task_count": 6,
       "references": [
         {
           "title": "Recognizing: The judgment of previous occurrence.",
@@ -8102,8 +8062,8 @@
           "canonical_name": "Autobiographical Memory Task"
         },
         {
-          "hedtsk_id": "hedtsk_old_new_recognition_memory",
-          "canonical_name": "Old/New Recognition Memory Task"
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         },
         {
           "hedtsk_id": "hedtsk_remember_know",
@@ -8293,10 +8253,6 @@
           "canonical_name": "Mental Arithmetic Task"
         },
         {
-          "hedtsk_id": "hedtsk_old_new_recognition_memory",
-          "canonical_name": "Old/New Recognition Memory Task"
-        },
-        {
           "hedtsk_id": "hedtsk_paired_associates_learning",
           "canonical_name": "Paired Associates Learning Task"
         },
@@ -8305,8 +8261,8 @@
           "canonical_name": "Prospective Memory Task"
         },
         {
-          "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
-          "canonical_name": "Rey Auditory Verbal Learning Task"
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         },
         {
           "hedtsk_id": "hedtsk_self_referential_encoding",
@@ -8337,7 +8293,7 @@
           "canonical_name": "Virtual Radial Arm Maze Task"
         }
       ],
-      "task_count": 16,
+      "task_count": 15,
       "references": [
         {
           "title": "Availability versus accessibility of information in memory for words",
@@ -8415,12 +8371,12 @@
       "definition": "Disruption of older memories by newly learned material.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_paired_associates_learning",
-          "canonical_name": "Paired Associates Learning Task"
+          "hedtsk_id": "hedtsk_free_recall",
+          "canonical_name": "Free Recall Task"
         },
         {
-          "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
-          "canonical_name": "Rey Auditory Verbal Learning Task"
+          "hedtsk_id": "hedtsk_paired_associates_learning",
+          "canonical_name": "Paired Associates Learning Task"
         }
       ],
       "task_count": 2,
@@ -8663,8 +8619,8 @@
       "definition": "Memory for linguistic material (words, sentences), tested via word lists, story recall, and RAVLT.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
-          "canonical_name": "Rey Auditory Verbal Learning Task"
+          "hedtsk_id": "hedtsk_free_recall",
+          "canonical_name": "Free Recall Task"
         }
       ],
       "task_count": 1,
@@ -14422,12 +14378,12 @@
           "canonical_name": "Mental Rotation Task"
         },
         {
-          "hedtsk_id": "hedtsk_mnemonic_similarity",
-          "canonical_name": "Mnemonic Similarity Task"
-        },
-        {
           "hedtsk_id": "hedtsk_paired_associates_learning",
           "canonical_name": "Paired Associates Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_recognition_memory",
+          "canonical_name": "Recognition Memory Task"
         },
         {
           "hedtsk_id": "hedtsk_source_memory",

@@ -5,14 +5,15 @@
 
 **Also known as:** R/K Paradigm, Remember-Know
 
-During a recognition memory test, participants classify each item they judge as "old" according to the subjective quality of their memory: "remember" if they can recollect specific contextual details from the encoding episode (e.g., what they were thinking, where the item appeared), or "know" if the item feels familiar but retrieval of contextual details fails. Tulving (1985) introduced this distinction to operationalize the difference between episodic recollection and noetic familiarity. The paradigm has become the primary behavioral tool for dual-process theories of recognition memory and has been extensively validated with neuroimaging, revealing dissociable hippocampal (recollection) and perirhinal (familiarity) contributions.
+During a recognition test, participants judge each item as old or new and then say, for each item they call old, whether they 'remember' it (they can recollect details of the moment they studied it) or only 'know' it (it feels familiar but no details come back). The proportions of remember and know responses separate recollection from familiarity, and show how each is affected by how the items were studied.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: During a recognition memory test, participants first judge each item as old or new, then classify old responses as 'remember' (vivid recollection of encoding context) or 'know' (familiarity without recollection). Optional: After the remember or know judgment the participant also answers a source question about the item. Optional: Items are studied as pairs, and the intact or rearranged judgment and the remember or know judgment are made on the pairing.
+- Does: During a recognition test, participants judge each item as old or new. For each item called old they say whether they 'remember' it (they recollect details of studying it) or 'know' it (it feels familiar without details). Optional: after the remember or know judgment the participant also answers a source question about the item. Optional: items are studied as pairs, and the intact or rearranged judgment and the remember or know judgment are made on the pairing.
+- Compares: Items recognized with recollection ('remember') against items recognized by familiarity alone ('know'), across conditions such as deep against shallow encoding.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
@@ -23,12 +24,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new-remember-know">old new remember know</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: Studied items, typically words (or faces or scenes), mixed at test with new ones.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -58,6 +53,14 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -66,15 +69,18 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-associative-remember-know"></span>Associative Remember/Know
-  - Items are studied as pairs, and the intact/rearranged judgment and the remember/know judgment are made on the pairing.
-  - - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
-* - <span id="variation-remember-know-task-original-form"></span>Remember/Know Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+  - Words are studied in pairs. At test each pair is judged intact or rearranged, and each pair called intact is judged 'remember' or 'know'.
+  - - Compares: Intact pairs called 'remember' against intact pairs called 'know', and against rearranged pairs.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
 * - <span id="variation-remember-know-with-source-memory"></span>Remember/Know with Source Memory
-  - After the remember or know judgment the participant also answers a source question about the item, such as which list or which voice.
-  - - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+  - Items are studied and tested for old or new, and each item called old is judged 'remember' or 'know'. The participant then answers a question about where the item came from, such as which list it was in or which voice said it.
+  - - Compares: Source accuracy for items called 'remember' against items called 'know'.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Also engages: [Source memory](../processes/long_term_memory.md#hed-source-memory)
+* - <span id="variation-word-remember-know"></span>Word Remember/Know
+  - A list of words is studied. At test the participant judges each word old or new, and calls each old word 'remember' if they recall the moment of studying it or 'know' if it only feels familiar.
+  - - Compares: Old words called 'remember' against old words called 'know'.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
 ```
 
 ## Key references

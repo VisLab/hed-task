@@ -9,7 +9,6 @@
 | [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md) | `exact` | [balloon analogue risk task](https://www.cognitiveatlas.org/task/id/trm_4d559bcd67c18) | Best-annotated Atlas task entry: 12 concepts |
 | [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md) | `exact` | [biological motion task](https://www.cognitiveatlas.org/task/id/trm_4f245326e2eaf) | Canonical entry; trm_58a5d31f5c72d is a passive-viewing variant |
 | [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md) | `close` | [rubber hand illusion](https://www.cognitiveatlas.org/task/id/trm_4e5bb14d814a8) | Atlas covers the rubber hand illusion only, not the wider family |
-| [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md) | `exact` | [Cambridge Face Memory Test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949912) | - |
 | [Causal Learning Task](../tasks/hedtsk_causal_learning.md) | `none` | - | No causal or contingency learning entry |
 | [Change Detection Task](../tasks/hedtsk_change_detection.md) | `exact` | [Change Detection Task](https://www.cognitiveatlas.org/task/id/trm_5154906cbead5) | - |
 | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | `exact` | [contextual cueing task](https://www.cognitiveatlas.org/task/id/trm_4f24492504ca0) | - |
@@ -28,7 +27,7 @@
 | [Feeling-of-Knowing Task](../tasks/hedtsk_feeling_of_knowing.md) | `none` | - | No feeling-of-knowing entry |
 | [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md) | `exact` | [finger tapping task](https://www.cognitiveatlas.org/task/id/trm_4c898f079d05e) | - |
 | [Fixate Task](../tasks/hedtsk_fixate.md) | `exact` | [fixation task](https://www.cognitiveatlas.org/task/id/trm_4c898f72228f3) | - |
-| [Free Recall Task](../tasks/hedtsk_free_recall.md) | `close` | [recall test](https://www.cognitiveatlas.org/task/id/trm_4f2411c91ae5e) | Atlas recall test is generic, not free recall specifically |
+| [Free Recall Task](../tasks/hedtsk_free_recall.md) | `close` | [recall test](https://www.cognitiveatlas.org/task/id/trm_4f2411c91ae5e) | Atlas recall test is generic; the Rey Auditory Verbal Learning Task is a variation |
 | [Go/No-Go Task](../tasks/hedtsk_go_no_go.md) | `exact` | [go/no-go task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a93) | - |
 | [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md) | `none` | - | No heartbeat detection entry; Atlas interoception entries are an fMRI task and a questionnaire |
 | [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md) | `related` | [action observation task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949846) | Atlas action observation task is not the imitation-compatibility paradigm |
@@ -46,7 +45,6 @@
 | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | `exact` | [mental rotation task](https://www.cognitiveatlas.org/task/id/trm_4c8990810541d) | - |
 | [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | `exact` | [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17) | - |
 | [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md) | `none` | - | No MMN entry despite its size in the ERP literature |
-| [Mnemonic Similarity Task](../tasks/hedtsk_mnemonic_similarity.md) | `exact` | [Mnemonic similarity task](https://www.cognitiveatlas.org/task/id/tsk_RXmB56vrYW66T) | Added to the Atlas after the 2025 harvest |
 | [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md) | `exact` | [imagined movement](https://www.cognitiveatlas.org/task/id/trm_4c899005b11d5) | Same task; the Atlas entry names finger tapping and reaching as examples of the movement imagined |
 | [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md) | `close` | [sequence recall/learning](https://www.cognitiveatlas.org/task/id/trm_4c8a83cac75f5) | Atlas sequence recall/learning is broader than motor sequence learning |
 | [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md) | `close` | [Volatile Bandit](https://www.cognitiveatlas.org/task/id/trm_5696b180169bd) | Atlas has Volatile and contextual bandit variants but no canonical bandit entry |
@@ -54,7 +52,6 @@
 | [N-Back Task](../tasks/hedtsk_n_back.md) | `exact` | [n-back task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949bcd) | Eight n-back variants exist as separate Atlas entries |
 | [Navon Task](../tasks/hedtsk_navon.md) | `exact` | [global-local task](https://www.cognitiveatlas.org/task/id/trm_4f241d7adf14e) | Atlas name is global-local task, alias Navon |
 | [Oddball Task](../tasks/hedtsk_oddball.md) | `exact` | [oddball task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949bf6) | - |
-| [Old/New Recognition Memory Task](../tasks/hedtsk_old_new_recognition_memory.md) | `exact` | [recognition memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d40) | - |
 | [Operation Span Task](../tasks/hedtsk_operation_span.md) | `exact` | [operation span task](https://www.cognitiveatlas.org/task/id/trm_4c40d10cd776e) | - |
 | [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md) | `exact` | [paired associate learning](https://www.cognitiveatlas.org/task/id/trm_4da88a2a63d97) | - |
 | [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md) | `close` | [pavlovian conditioning task](https://www.cognitiveatlas.org/task/id/trm_4c898acd1f28e) | Atlas entry is Pavlovian conditioning generally, not fear conditioning |
@@ -72,11 +69,11 @@
 | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | `exact` | [rapid serial visual presentation task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949879) | Attentional blink is a separate Atlas entry trm_551f06a08dcc4 |
 | [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md) | `exact` | [Raven's Progressive Matrices Test](https://www.cognitiveatlas.org/task/id/tsk_SJ4Q7gOYfy25Y) | Missed by the 2025 harvest, which dropped entries with non-ASCII names |
 | [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md) | `none` | - | No RMET entry |
+| [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | `exact` | [recognition memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d40) | The Cambridge Face Memory Test and the Mnemonic similarity task are variations of this task |
 | [Remember/Know Task](../tasks/hedtsk_remember_know.md) | `exact` | [remember/know task](https://www.cognitiveatlas.org/task/id/trm_4da63146f12d7) | 28-char definition, zero concepts |
 | [Remote Associates Task](../tasks/hedtsk_remote_associates.md) | `exact` | [Remote Associates Test](https://www.cognitiveatlas.org/task/id/tsk_ZMTNk4Oce5b2j) | 843-char definition but zero concepts |
 | [Rest Task](../tasks/hedtsk_rest.md) | `close` | [rest eyes open](https://www.cognitiveatlas.org/task/id/trm_4c8a834779883) | Atlas splits rest by eye state; rest eyes closed trm_54e69c642d89b is the second entry, and each is narrower than the Rest Task |
 | [Reversal Learning Task](../tasks/hedtsk_reversal_learning.md) | `exact` | [reversal learning task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d4e) | - |
-| [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | `exact` | [Rey Auditory Verbal Learning Task](https://www.cognitiveatlas.org/task/id/trm_4da88ae0f2952) | - |
 | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | `exact` | [choice task between risky and non-risky options](https://www.cognitiveatlas.org/task/id/trm_4d55a2bbcfdff) | Mixed gambles, Holt and Laury, risky lotteries and other gamble tasks are close matches |
 | [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md) | `none` | - | No Atlas entry names the 2-4-6 or a rule-discovery task |
 | [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md) | `none` | - | No self-referential encoding entry |

@@ -17,8 +17,6 @@
 | [Biological Motion Perception (Passive Viewing) Paradigm](https://www.cognitiveatlas.org/task/id/trm_58a5d31f5c72d) | `close` | [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md) | - | Passive-viewing variant |
 | [gender discrimination task](https://www.cognitiveatlas.org/task/id/trm_4f241c8d4a75c) | `close` | [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md) | Gender/Identity Discrimination | - |
 | [rubber hand illusion](https://www.cognitiveatlas.org/task/id/trm_4e5bb14d814a8) | `close` | [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [Cambridge Face Memory Test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949912) | `exact` | [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [Penn Face Memory Test](https://www.cognitiveatlas.org/task/id/trm_50f99e56117fe) | `close` | [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md) | - | Penn face memory instrument |
 | [Change Detection Task](https://www.cognitiveatlas.org/task/id/trm_5154906cbead5) | `exact` | [Change Detection Task](../tasks/hedtsk_change_detection.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Regularity and Change Detection](https://www.cognitiveatlas.org/task/id/trm_5519c329eb334) | `related` | [Change Detection Task](../tasks/hedtsk_change_detection.md) | - | Regularity and change detection |
 | [contextual cueing task](https://www.cognitiveatlas.org/task/id/trm_4f24492504ca0) | `exact` | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | - | Primary match from hed_task_to_atlas.tsv |
@@ -48,6 +46,9 @@
 | [Continuous Tapping Task](https://www.cognitiveatlas.org/task/id/tsk_zaClbCwuCeWt2) | `close` | [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md) | - | Continuous tapping |
 | [Tapping task](https://www.cognitiveatlas.org/task/id/trm_534692ef3b5df) | `close` | [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md) | - | Generic tapping |
 | [fixation task](https://www.cognitiveatlas.org/task/id/trm_4c898f72228f3) | `exact` | [Fixate Task](../tasks/hedtsk_fixate.md) | - | - |
+| [Rey Auditory Verbal Learning Task](https://www.cognitiveatlas.org/task/id/trm_4da88ae0f2952) | `exact` | [Free Recall Task](../tasks/hedtsk_free_recall.md) | RAVLT | The RAVLT variation of the Free Recall Task |
+| [California Verbal Learning Test](https://www.cognitiveatlas.org/task/id/trm_4da6331cdeeb5) | `close` | [Free Recall Task](../tasks/hedtsk_free_recall.md) | - | CVLT, same word-list paradigm |
+| [California Verbal Learning Test-II](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949900) | `close` | [Free Recall Task](../tasks/hedtsk_free_recall.md) | - | CVLT-II |
 | [delayed recall test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499ff) | `close` | [Free Recall Task](../tasks/hedtsk_free_recall.md) | - | Delayed recall |
 | [episodic recall](https://www.cognitiveatlas.org/task/id/trm_4c898c8bf1b4f) | `close` | [Free Recall Task](../tasks/hedtsk_free_recall.md) | - | Episodic recall |
 | [immediate recall test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949abc) | `close` | [Free Recall Task](../tasks/hedtsk_free_recall.md) | - | Immediate recall |
@@ -82,7 +83,6 @@
 | [Counting/Calculation](https://www.cognitiveatlas.org/task/id/trm_4c898b02722d2) | `close` | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | - | The Atlas entry also covers counting, which this task does not. |
 | [mental rotation task](https://www.cognitiveatlas.org/task/id/trm_4c8990810541d) | `exact` | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17) | `exact` | [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [Mnemonic similarity task](https://www.cognitiveatlas.org/task/id/tsk_RXmB56vrYW66T) | `exact` | [Mnemonic Similarity Task](../tasks/hedtsk_mnemonic_similarity.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [imagined movement](https://www.cognitiveatlas.org/task/id/trm_4c899005b11d5) | `exact` | [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md) | - | Same task: a movement is imagined and not made. |
 | [bimanual coordination task](https://www.cognitiveatlas.org/task/id/trm_4f244f997615c) | `close` | [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md) | - | Atlas entry is bimanual coordination in general, not sequence learning. Atlas entry names Bimanual Coordination, recorded here as a manipulation of this task. |
 | [sequence recall/learning](https://www.cognitiveatlas.org/task/id/trm_4c8a83cac75f5) | `close` | [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md) | - | Primary match from hed_task_to_atlas.tsv |
@@ -101,9 +101,6 @@
 | [Penn continuous performance task](https://www.cognitiveatlas.org/task/id/trm_4b4a537644d76) | `close` | [Oddball Task](../tasks/hedtsk_oddball.md) | - | Penn implementation of a continuous performance test, a variation of the Oddball Task |
 | [roving somatosensory oddball task](https://www.cognitiveatlas.org/task/id/trm_566db10532583) | `close` | [Oddball Task](../tasks/hedtsk_oddball.md) | - | Somatosensory roving oddball |
 | [P300 BCI](https://www.cognitiveatlas.org/task/id/tsk_GxjZBNiJorj1K) | `related` | [Oddball Task](../tasks/hedtsk_oddball.md) | - | P300 brain-computer interface |
-| [continuous recognition paradigm](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499c7) | `exact` | [Old/New Recognition Memory Task](../tasks/hedtsk_old_new_recognition_memory.md) | Continuous Recognition | - |
-| [recognition memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d40) | `exact` | [Old/New Recognition Memory Task](../tasks/hedtsk_old_new_recognition_memory.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [Spatial Recognition Memory](https://www.cognitiveatlas.org/task/id/trm_50f733d7305a1) | `close` | [Old/New Recognition Memory Task](../tasks/hedtsk_old_new_recognition_memory.md) | - | Spatial recognition memory |
 | [operation span task](https://www.cognitiveatlas.org/task/id/trm_4c40d10cd776e) | `exact` | [Operation Span Task](../tasks/hedtsk_operation_span.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [reading span task](https://www.cognitiveatlas.org/task/id/trm_4c40d168898db) | `exact` | [Operation Span Task](../tasks/hedtsk_operation_span.md) | Reading Span (RSPAN) | - |
 | [complex span test](https://www.cognitiveatlas.org/task/id/trm_4da86ad02b3ea) | `close` | [Operation Span Task](../tasks/hedtsk_operation_span.md) | - | Complex span, the family OSPAN belongs to |
@@ -142,15 +139,18 @@
 | [target detection task](https://www.cognitiveatlas.org/task/id/trm_4f242499b8952) | `related` | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | - | Generic target detection |
 | [Raven's Progressive Matrices Test](https://www.cognitiveatlas.org/task/id/tsk_SJ4Q7gOYfy25Y) | `exact` | [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Raven's Advanced Progressive Matrices](https://www.cognitiveatlas.org/task/id/trm_4f24211a03b07) | `close` | [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md) | - | Advanced form; definition absent |
+| [Cambridge Face Memory Test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949912) | `exact` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | CFMT-Faces | The CFMT-Faces variation of the Recognition Memory Task |
+| [continuous recognition paradigm](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499c7) | `exact` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | Continuous Recognition | - |
+| [recognition memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d40) | `exact` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [Mnemonic similarity task](https://www.cognitiveatlas.org/task/id/tsk_RXmB56vrYW66T) | `close` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | - | The Mnemonic Similarity forms of the Recognition Memory Task |
+| [Penn Face Memory Test](https://www.cognitiveatlas.org/task/id/trm_50f99e56117fe) | `close` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | - | Penn face memory instrument |
+| [Spatial Recognition Memory](https://www.cognitiveatlas.org/task/id/trm_50f733d7305a1) | `close` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | - | Spatial recognition memory |
 | [remember/know task](https://www.cognitiveatlas.org/task/id/trm_4da63146f12d7) | `exact` | [Remember/Know Task](../tasks/hedtsk_remember_know.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Remote Associates Test](https://www.cognitiveatlas.org/task/id/tsk_ZMTNk4Oce5b2j) | `exact` | [Remote Associates Task](../tasks/hedtsk_remote_associates.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [rest eyes open](https://www.cognitiveatlas.org/task/id/trm_4c8a834779883) | `exact` | [Rest Task](../tasks/hedtsk_rest.md) | - | Atlas entry names Eyes-Open Rest, recorded here as the standard form. |
 | [rest eyes closed](https://www.cognitiveatlas.org/task/id/trm_54e69c642d89b) | `close` | [Rest Task](../tasks/hedtsk_rest.md) | - | Atlas entry names Eyes-Closed Rest, recorded here as a manipulation of this task. |
 | [reversal learning task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d4e) | `exact` | [Reversal Learning Task](../tasks/hedtsk_reversal_learning.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [probabilistic reversal learning task](https://www.cognitiveatlas.org/task/id/trm_4da6318f7381b) | `close` | [Reversal Learning Task](../tasks/hedtsk_reversal_learning.md) | - | Probabilistic variant |
-| [Rey Auditory Verbal Learning Task](https://www.cognitiveatlas.org/task/id/trm_4da88ae0f2952) | `exact` | [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [California Verbal Learning Test](https://www.cognitiveatlas.org/task/id/trm_4da6331cdeeb5) | `close` | [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | - | CVLT, same word-list paradigm |
-| [California Verbal Learning Test-II](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949900) | `close` | [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | - | CVLT-II |
 | [choice task between risky and non-risky options](https://www.cognitiveatlas.org/task/id/trm_4d55a2bbcfdff) | `exact` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Choice between a risky and a sure option |
 | [Holt and Laury Risk Titrator](https://www.cognitiveatlas.org/task/id/trm_56674f71483b0) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Paired lotteries with rising probability, a form of risky choice |
 | [mixed gambles task](https://www.cognitiveatlas.org/task/id/trm_4cacee4a1d875) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Mixed gambles (gains and losses), a form of risky choice |

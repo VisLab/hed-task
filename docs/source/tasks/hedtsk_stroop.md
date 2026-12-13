@@ -169,8 +169,9 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-picture-word-interference"></span>Picture-Word Interference
 
     Cognitive Atlas: [picture-word Stroop test](https://www.cognitiveatlas.org/task/id/trm_4dadbfd771a54) (close match)
-  - Provisional: name and description still to be written. Before the 2026-12-13 merge the Picture-Word Interference Task record described this form: A written or spoken word is presented with each picture, and the participant names the picture while ignoring the word. A word related in meaning (cat for a picture of a dog) slows naming; a word that sounds similar (doll) speeds it.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
+  - A picture of an object is shown with a written or spoken word, and the participant names the picture aloud and ignores the word.
+  - - Compares: Pictures with a distractor word related in meaning or similar in sound against pictures with an unrelated word.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>

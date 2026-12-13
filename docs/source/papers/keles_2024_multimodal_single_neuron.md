@@ -52,7 +52,7 @@ The participant, told beforehand that a memory test will follow, watches an 8-mi
 
 ### Relation to the catalog
 
-**Base form of [Old/New Recognition Memory Task](../tasks/hedtsk_old_new_recognition_memory.md).** The old/new test with a six-point confidence scale is the base form, but the studied material is one continuous 8-min movie and the test items are frames from it and from scenes cut from it, which no variant describes. The rules can say this only through the nearest value of studied_material.
+**Base form of [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md).** The old/new test with a six-point confidence scale is the base form, but the studied material is one continuous 8-min movie and the test items are frames from it and from scenes cut from it, which no variant describes. The rules can say this only through the nearest value of studied_material.
 
 The model differs from the base form on 4 answers; they are marked in the table below.
 
@@ -246,7 +246,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Movie watching followed by a recognition memory test (EMU runs): 1 answers are still `assumed`
 - Movie watching followed by a recognition memory test (EMU runs): 1 answers use the nearest value
-- Movie watching followed by a recognition memory test (EMU runs): 4 differences from the base form of hedtsk_old_new_recognition_memory
+- Movie watching followed by a recognition memory test (EMU runs): 4 differences from the base form of hedtsk_recognition_memory
 - Movie watching followed by a recognition memory test (EMU runs):   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Movie watching followed by a recognition memory test (EMU runs):   facet stimulus_type: ['pictures', 'video'], catalog ['words']
 - Movie watching followed by a recognition memory test (EMU runs):   facet task_io_device: ['computer_screen', 'eye_tracker', 'keys_or_buttons'], catalog ['computer_screen', 'keys_or_buttons']

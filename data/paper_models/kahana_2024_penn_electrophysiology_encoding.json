@@ -2242,7 +2242,7 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_old_new_recognition_memory",
+        "hedtsk_id": "hedtsk_recognition_memory",
         "hedvar_id": "",
         "note": "Old/new recognition of words studied in the session's free recall lists, with a confidence rating after each response (a manipulation the catalog lists) and spoken yes or no responses."
       },

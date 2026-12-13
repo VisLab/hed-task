@@ -2283,318 +2283,6 @@
     ]
   },
   {
-    "hedtsk_id": "hedtsk_cambridge_face_memory",
-    "canonical_name": "Cambridge Face Memory Task",
-    "aliases": [
-      "Cambridge Face Memory Test",
-      "CFMT",
-      "Cambridge Face Test",
-      "Cambridge Face Memory",
-      "CFMT+",
-      "CFMT-Australian",
-      "Short-Form CFMT"
-    ],
-    "short_definition": "Learn target faces across viewpoints, then identify them among distractors under increasingly difficult conditions (novel viewpoints, visual noise); accuracy indexes face recognition ability and configural face processing.",
-    "description": "The Cambridge Face Memory Test is the standard measure of face recognition ability for both clinical and individual-difference research. Participants study six target faces shown in three different viewpoints. Testing occurs in three phases of increasing difficulty: in Phase 1, targets are tested in studied viewpoints; in Phase 2, targets appear in novel viewpoints and lighting conditions; in Phase 3, Gaussian visual noise is added to the images. Each phase has 12 trials (one target face among five distractor faces), yielding a total score of 72. The CFMT specifically indexes holistic and configural face processing, is relatively culture-fair, and has become the benchmark for diagnosing prosopagnosia and studying \"super-recognizers.\"",
-    "inclusion_test": {
-      "procedure": [
-        "Participants learn a set of target faces during study, then identify them among distractor faces in increasingly difficult test phases (same image, novel viewpoint, plus noise)."
-      ],
-      "manipulations": [
-        "Test phase difficulty (same view, novel view, contrast-degraded)",
-        "Number of target/distractor faces",
-        "Stimulus type (cars vs. faces)",
-        "Face orientation (inverted vs. upright)"
-      ],
-      "measurements": [
-        "Total correct identifications across phases",
-        "Accuracy per phase",
-        "Comparison to prosopagnosia norms"
-      ]
-    },
-    "game_type": "study_then_test",
-    "rules": {
-      "test_form": "forced_choice"
-    },
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "settings": [
-      "set_size"
-    ],
-    "material": "Six target faces in three viewpoints, tested among distractor faces in the studied views, in novel views and lighting, and with added visual noise.",
-    "candidates": [
-      "cand_study_then_test__studied_material__faces_across_views"
-    ],
-    "variants": [
-      {
-        "variant_id": "hedvar_cambridge_face_memory__original_form",
-        "name": "Cambridge Face Memory Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
-        "task_facets": {
-          "stimulus_type": [
-            "faces"
-          ],
-          "social_aspect": [
-            "social_stimuli"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_cambridge_face_memory__cfmt_cars",
-        "name": "CFMT-Cars",
-        "note": "Images of cars replace faces in the same learn-then-choose procedure, as a non-face control; the procedure is otherwise unchanged.",
-        "task_facets": {
-          "stimulus_type": [
-            "pictures"
-          ]
-        },
-        "hed_process_ids": [
-          "hed_visual_object_recognition"
-        ]
-      }
-    ],
-    "source_task_numbers": [
-      66
-    ],
-    "status": "complete",
-    "families": [
-      {
-        "family_id": "recall_and_recognition",
-        "role": "primary",
-        "confidence": "high"
-      },
-      {
-        "family_id": "perceptual_judgment",
-        "role": "secondary",
-        "confidence": "review",
-        "rationale": "Learn then recognize faces; could be filed under perceptual judgment as a face-processing measure"
-      }
-    ],
-    "hed_process_ids": [
-      "hed_face_identity_recognition",
-      "hed_face_perception",
-      "hed_recognition",
-      "hed_encoding",
-      "hed_visual_perception"
-    ],
-    "references": [
-      {
-        "title": "The Cambridge Face Memory Test: Results for neurologically intact individuals and an investigation of its validity using inverted face stimuli and prosopagnosic participants",
-        "authors": "Duchaine, B., & Nakayama, K.",
-        "year": 2006,
-        "journal": "Neuropsychologia",
-        "venue": "Neuropsychologia",
-        "venue_type": "journal",
-        "volume": "44",
-        "issue": "4",
-        "pages": "576-585",
-        "ids": {
-          "doi": "10.1016/j.neuropsychologia.2005.07.001",
-          "openalex_id": "W2168282726",
-          "pmid": "16169565",
-          "pmcid": null,
-          "s2_id": "3ac2426a51337db5a16ab9a23f8cf8119197fbb9",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1016/j.neuropsychologia.2005.07.001",
-        "oa_status": "closed",
-        "citation_string": "Duchaine, B., & Nakayama, K. (2006). The Cambridge Face Memory Test: Results for neurologically intact individuals and an investigation of its validity using inverted face stimuli and prosopagnosic participants. *Neuropsychologia*, 44(4), 576-585.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception",
-        "authors": "Kanwisher, N., McDermott, J., & Chun, M. M.",
-        "year": 1997,
-        "journal": "The Journal of Neuroscience",
-        "venue": "The Journal of Neuroscience",
-        "venue_type": "journal",
-        "volume": "17",
-        "issue": "11",
-        "pages": "4302-4311",
-        "ids": {
-          "doi": "10.1523/jneurosci.17-11-04302.1997",
-          "openalex_id": "W2123341385",
-          "pmid": "9151747",
-          "pmcid": null,
-          "s2_id": "d65ff869293ba3fe5f9e460656c657417e2f660b",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1523/jneurosci.17-11-04302.1997",
-        "oa_status": "bronze",
-        "citation_string": "Kanwisher, N., McDermott, J., & Chun, M. M. (1997). The fusiform face area: A module in human extrastriate cortex specialized for face perception. *Journal of Neuroscience*, 17(11), 4302-4311.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "Can generic expertise explain special processing for faces?",
-        "authors": "McKone, E., Kanwisher, N., & Duchaine, B. C.",
-        "year": 2007,
-        "journal": "Trends in Cognitive Sciences",
-        "venue": "Trends in Cognitive Sciences",
-        "venue_type": "journal",
-        "volume": "11",
-        "issue": "1",
-        "pages": "8-15",
-        "ids": {
-          "doi": "10.1016/j.tics.2006.11.002",
-          "openalex_id": "W1965003857",
-          "pmid": "17129746",
-          "pmcid": null,
-          "s2_id": null,
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1016/j.tics.2006.11.002",
-        "oa_status": "closed",
-        "citation_string": "McKone, E., Kanwisher, N., & Duchaine, B. C. (2007). Can generic expertise explain special processing for faces? *Trends in Cognitive Sciences*, 11(1), 8-15.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "Detecting Superior Face Recognition Skills in a Large Sample of Young British Adults",
-        "authors": "Bobak, A. K., Pampoulov, P., & Bate, S.",
-        "year": 2016,
-        "journal": "Frontiers in Psychology",
-        "venue": "Frontiers in Psychology",
-        "venue_type": "journal",
-        "volume": "7",
-        "issue": "2",
-        "pages": "253-263",
-        "ids": {
-          "doi": "10.3389/fpsyg.2016.01378",
-          "openalex_id": "W2521423115",
-          "pmid": "27713706",
-          "pmcid": "PMC5031595",
-          "s2_id": "f2cd2cbc3dfe81019d5cc16597be8b02c63c4250",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.3389/fpsyg.2016.01378",
-        "oa_status": "gold",
-        "citation_string": "Bobak, A. K., Pampoulov, P., & Bate, S. (2016). Detecting superior face recognition skills in a large sample of young British adults. *Quarterly Journal of Experimental Psychology*, 69(2), 253-263.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Diagnosing prosopagnosia: Effects of ageing, sex, and participant-stimulus ethnic match on the Cambridge Face Memory Test and Cambridge Face Perception Test",
-        "authors": "Bowles, D. C., McKone, E., Dawel, A., Duchaine, B., Palermo, R., Schmalzl, L., Rivolta, D., Wilson, C. E., & Yovel, G.",
-        "year": 2009,
-        "journal": "Cognitive Neuropsychology",
-        "venue": "Cognitive Neuropsychology",
-        "venue_type": "journal",
-        "volume": "26",
-        "issue": "5",
-        "pages": "423-455",
-        "ids": {
-          "doi": "10.1080/02643290903343149",
-          "openalex_id": "W1981589311",
-          "pmid": "19921582",
-          "pmcid": null,
-          "s2_id": "455ce306b3412952bfd5a23eb4d7a836c58021e6",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1080/02643290903343149",
-        "oa_status": "closed",
-        "citation_string": "Bowles, D. C., McKone, E., Dawel, A., Duchaine, B., Palermo, R., Schmalzl, L., ... & Yovel, G. (2009). Diagnosing prosopagnosia: Effects of ageing, sex, and participant-stimulus ethnic match on the Cambridge Face Memory Test and Cambridge Face Perception Test. *Cognitive Neuropsychology*, 26(5), 423-455.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Super-recognizers: People with extraordinary face recognition ability",
-        "authors": "Russell, R., Duchaine, B., & Nakayama, K.",
-        "year": 2009,
-        "journal": "Psychonomic Bulletin & Review",
-        "venue": "Psychonomic Bulletin & Review",
-        "venue_type": "journal",
-        "volume": "16",
-        "issue": "2",
-        "pages": "252-257",
-        "ids": {
-          "doi": "10.3758/pbr.16.2.252",
-          "openalex_id": "W2163470562",
-          "pmid": "19293090",
-          "pmcid": null,
-          "s2_id": "f417cede8d8873662e76ad23fcdc36e483f1446a",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.3758/pbr.16.2.252",
-        "oa_status": "bronze",
-        "citation_string": "Russell, R., Duchaine, B., & Nakayama, K. (2009). Super-recognizers: People with extraordinary face recognition ability. *Psychonomic Bulletin & Review*, 16(2), 252-257.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Human face recognition ability is specific and highly heritable",
-        "authors": "Wilmer, J. B., Germine, L., Chabris, C. F., Chatterjee, G., Williams, M., Loken, E., Nakayama, K., & Duchaine, B.",
-        "year": 2010,
-        "journal": "Proceedings of the National Academy of Sciences",
-        "venue": "Proceedings of the National Academy of Sciences",
-        "venue_type": "journal",
-        "volume": "107",
-        "issue": "11",
-        "pages": "5238-5241",
-        "ids": {
-          "doi": "10.1073/pnas.0913053107",
-          "openalex_id": "W1978311498",
-          "pmid": "20176944",
-          "pmcid": null,
-          "s2_id": "5139d3438520947ceebd9e761b9a828140446cdb",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1073/pnas.0913053107",
-        "oa_status": "green",
-        "citation_string": "Wilmer, J. B., Germine, L., Chabris, C. F., Chatterjee, G., Williams, M., Loken, E., ... & Duchaine, B. (2010). Human face recognition ability is specific and highly heritable. *Proceedings of the National Academy of Sciences*, 107(11), 5238-5241.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      }
-    ]
-  },
-  {
     "hedtsk_id": "hedtsk_change_detection",
     "canonical_name": "Change Detection Task",
     "aliases": [
@@ -7093,7 +6781,8 @@
       {
         "variant_id": "hedvar_eriksen_flanker__emotion_in_context",
         "name": "Emotion-in-Context",
-        "note": "A body posture or scene that agrees or conflicts with the expression accompanies the face, so there is now a neighbouring item to disregard while labelling the face.",
+        "description": "A face showing an emotion is shown together with a body posture or a scene that shows the same emotion or a different one. The participant names the emotion of the face by key press and ignores the posture or scene.",
+        "comparison": "Faces with a context showing a different emotion against faces with a context showing the same emotion.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -7124,7 +6813,7 @@
         "settings": [
           "stimulus_intensity"
         ],
-        "material": "Photographs of faces of varying race and gender showing one of six basic emotions or a neutral expression, from validated sets such as Ekman and Friesen's.",
+        "material": "Photographs of faces showing basic emotions, each shown with a body posture or a scene that agrees or conflicts with the expression.",
         "hed_process_ids": [
           "hed_emotion_recognition",
           "hed_face_perception",
@@ -8960,15 +8649,21 @@
     "hedtsk_id": "hedtsk_free_recall",
     "canonical_name": "Free Recall Task",
     "aliases": [
-      "Recall Task"
+      "Recall Task",
+      "Rey Auditory Verbal Learning Task",
+      "Rey Auditory Verbal Learning Test",
+      "RAVLT",
+      "Rey Verbal Learning",
+      "Word List Learning"
     ],
-    "short_definition": "Study of a list of items followed by unaided recall in any order; serial-position curves dissociate primacy and recency.",
-    "description": "Participants study a list of items (typically words) presented sequentially, then attempt to recall all items in any order during an extended recall period. Performance is analyzed via serial position curves showing primacy effects (enhanced recall of early items, attributed to long-term memory consolidation) and recency effects (enhanced recall of recent items, attributed to short-term memory). Clustering analyses examine whether semantically or contextually related items are recalled together, revealing the organization of memory search. The task engages prefrontal, parietal, and temporal memory networks.",
+    "short_definition": "Studying a list of items and then recalling them in any order, without cues; the pattern of what is recalled shows how memory is organized and searched.",
+    "description": "The participant studies a list of items, usually words, shown one at a time, and then recalls as many as they can, in any order. The order and grouping of the recalled items show how the list was stored and searched: items from the start and the end of the list are often recalled best, and items that belong together tend to be recalled together. Forms differ in what happens between the list and the recall. In list-learning forms, such as the Rey Auditory Verbal Learning Test, the same list is read and recalled over several rounds, and recall after an interfering list or a delay is set against the last round.",
     "inclusion_test": {
       "procedure": [
-        "Participants study a list of items (words, pictures) presented one at a time, then recall as many as possible in any order after the last item.",
-        "Optional: After many lists have each been studied and recalled, the participant is asked without warning to recall every word from every list.",
-        "Optional: The same list is recalled several times in succession without being studied again."
+        "The participant studies a list of items shown one at a time.",
+        "They then recall as many items as they can, in any order, with no cue.",
+        "Optional: a task fills the time before recall, or the participant is asked unannounced to recall the items of every list at the end.",
+        "Optional: the same list is recalled several times in succession without being studied again."
       ],
       "manipulations": [
         "List length",
@@ -8976,14 +8671,23 @@
         "Semantic organization",
         "Encoding task (deep vs. shallow)",
         "Retention interval (immediate vs. delayed)",
-        "Distractor interval (after every study item vs. before recall only)"
+        "Distractor interval (after every study item vs. before recall only)",
+        "Number of learning trials",
+        "Interference list",
+        "Delay before delayed recall",
+        "Recognition list composition"
       ],
       "measurements": [
         "Total items recalled",
         "Serial position curve (primacy, recency)",
         "Temporal clustering",
-        "Semantic clustering"
-      ]
+        "Semantic clustering",
+        "Total learning (sum of trials 1-5)",
+        "Retroactive interference (trial 5 - post-interference recall)",
+        "Delayed recall",
+        "Recognition hits and false alarms"
+      ],
+      "comparison": "Recall of items from the start, middle and end of the list against one another, and recall straight after the list against recall after a filled or longer interval."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -8994,70 +8698,299 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "words"
-      ],
-      "task_io_device": [
-        "computer_screen",
-        "microphone"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "list_length",
       "presentation_rate"
     ],
-    "material": "A list of words (or pictures) presented one at a time, its semantic organization varied.",
     "variants": [
       {
         "variant_id": "hedvar_free_recall__original_form",
-        "name": "Free Recall Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Immediate Free Recall",
+        "description": "A list of words is shown one at a time. Straight after the last word the participant says aloud as many of the words as they can, in any order.",
+        "comparison": "Recall of words from the start, middle and end of the list against one another.",
         "rules": {
           "retention_interval": "seconds"
-        }
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A list of words presented one at a time.",
+        "hed_process_ids": [
+          "hed_semantic_processing",
+          "hed_rehearsal"
+        ]
       },
       {
         "variant_id": "hedvar_free_recall__delayed_free_recall_dfr",
         "name": "Delayed Free Recall (DFR)",
-        "note": "A filled delay of 15 to 30 seconds of mental arithmetic is inserted between the end of the list and recall.",
+        "description": "A list of words is shown one at a time. Before recall the participant does mental arithmetic for 15 to 30 seconds, and then says aloud as many words as they can, in any order.",
+        "comparison": "Recall of the last words of the list after a filled delay against recall of them straight after the list.",
         "rules": {
           "interval_filler": "distraction",
           "retention_interval": "seconds"
-        }
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A list of words followed by 15 to 30 seconds of arithmetic problems.",
+        "hed_process_ids": [
+          "hed_semantic_processing",
+          "hed_rehearsal"
+        ]
       },
       {
         "variant_id": "hedvar_free_recall__final_free_recall",
         "name": "Final Free Recall",
-        "note": "After many lists have each been studied and recalled, the participant is unexpectedly asked to recall every word from every list.",
+        "description": "Several lists are each studied and recalled in turn. At the end the participant is unexpectedly asked to say every word from every list.",
+        "comparison": "Words recalled at the end of the session against the same words recalled straight after their own list.",
         "rules": {
           "interval_filler": "interference_list",
           "retention_interval": "surprise"
-        }
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Several word lists, each recalled after it is shown.",
+        "hed_process_ids": [
+          "hed_semantic_processing",
+          "hed_rehearsal"
+        ]
       },
       {
         "variant_id": "hedvar_free_recall__externalized_free_recall",
         "name": "Externalized Free Recall",
-        "note": "The participant says every word that comes to mind, including ones they believe are wrong, and flags each one they reject.",
+        "description": "The participant tries to recall a list of words and says every word that comes to mind, including ones they believe are wrong, flagging each one they reject.",
+        "comparison": "Words that came to mind and were rejected against words that were reported as recalled.",
         "rules": {
           "retention_interval": "seconds"
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A list of words; the report includes every word that comes to mind.",
+        "hed_process_ids": [
+          "hed_semantic_processing",
+          "hed_rehearsal"
+        ],
         "candidates": [
           "cand_study_then_test__test_form__externalized_free_recall"
+        ]
+      },
+      {
+        "variant_id": "hedvar_free_recall__ravlt",
+        "name": "RAVLT",
+        "description": "An examiner reads a list of 15 unrelated words aloud five times, and after each reading the participant says as many words as they can. A second list is read once and recalled, then the first list is recalled again, and once more after 20 to 30 minutes.",
+        "comparison": "Recall of the first list after the second list and after the delay against recall on the fifth reading.",
+        "rules": {
+          "cycles": "repeated_lists",
+          "interval_filler": "interference_list"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "examiner"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_repetitions"
+        ],
+        "material": "A list of 15 unrelated words read aloud, a second interfering list, and a recognition list mixing the first list's words with others.",
+        "hed_process_ids": [
+          "hed_verbal_memory",
+          "hed_proactive_interference",
+          "hed_retroactive_interference"
+        ]
+      },
+      {
+        "variant_id": "hedvar_free_recall__recognition_trial",
+        "name": "Recognition Trial",
+        "description": "After the learning rounds and the delayed recall of a 15-word list, the examiner reads a list that mixes words from the first list, words from the interfering list and new words, and the participant says yes or no to each.",
+        "comparison": "Words from the first list called old against words from the interfering list and new words.",
+        "rules": {
+          "cycles": "repeated_lists",
+          "interval_filler": "interference_list"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "examiner"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_repetitions"
+        ],
+        "material": "A recognition list mixing words from the first list, words from the interfering list and new words.",
+        "hed_process_ids": [
+          "hed_verbal_memory",
+          "hed_proactive_interference",
+          "hed_retroactive_interference",
+          "hed_recognition"
+        ],
+        "candidates": [
+          "cand_uncaptured__rey_auditory_verbal_learning_task__recognition_trial"
+        ]
+      },
+      {
+        "variant_id": "hedvar_free_recall__shortened_ravlt",
+        "name": "Shortened RAVLT",
+        "description": "An examiner reads a shorter word list, or reads it fewer times, with free recall after each reading, then an interfering list and a delayed recall.",
+        "comparison": "Recall of the first list after the interfering list and after the delay against recall in the last learning round.",
+        "rules": {
+          "cycles": "repeated_lists",
+          "interval_filler": "interference_list"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "examiner"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_repetitions"
+        ],
+        "material": "A shorter word list or fewer learning rounds, with an interfering list.",
+        "hed_process_ids": [
+          "hed_verbal_memory",
+          "hed_proactive_interference",
+          "hed_retroactive_interference"
+        ]
+      },
+      {
+        "variant_id": "hedvar_free_recall__proactive_interference_paradigm",
+        "name": "Proactive Interference Paradigm",
+        "description": "An examiner reads an interfering list first and then the main word list, with free recall after each reading, so that the effect of the earlier list on learning the later one is measured.",
+        "comparison": "Recall of the main list after an interfering list learned before it against recall without that earlier list.",
+        "rules": {
+          "cycles": "repeated_lists"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "examiner"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_repetitions"
+        ],
+        "material": "An interfering list learned first and a main word list learned second.",
+        "hed_process_ids": [
+          "hed_verbal_memory",
+          "hed_proactive_interference",
+          "hed_retroactive_interference"
+        ],
+        "candidates": [
+          "cand_uncaptured__rey_auditory_verbal_learning_task__proactive_interference_paradigm"
         ]
       }
     ],
     "source_task_numbers": [
-      18
+      18,
+      53
     ],
     "status": "complete",
     "families": [
@@ -9072,9 +9005,7 @@
       "hed_recall",
       "hed_encoding",
       "hed_retrieval",
-      "hed_episodic_memory",
-      "hed_semantic_processing",
-      "hed_rehearsal"
+      "hed_episodic_memory"
     ],
     "references": [
       {
@@ -9244,7 +9175,94 @@
         "roles": [
           "unknown"
         ]
+      },
+      {
+        "title": "Test performance and classification statistics for the Rey Auditory Verbal Learning Test in selected clinical samples",
+        "authors": "SCHOENBERG, M., DAWSON, K., DUFF, K., PATTON, D., SCOTT, J., & ADAMS, R.",
+        "year": 2006,
+        "journal": "Archives of Clinical Neuropsychology",
+        "venue": "Archives of Clinical Neuropsychology",
+        "venue_type": "journal",
+        "volume": "21",
+        "issue": "7",
+        "pages": "693-703",
+        "ids": {
+          "doi": "10.1016/j.acn.2006.06.010",
+          "openalex_id": "W2094384124",
+          "pmid": "16987634",
+          "pmcid": null,
+          "s2_id": "11eb6ae7f2eedf94db5001e2eaaf1517170b8a8c",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.acn.2006.06.010",
+        "oa_status": "bronze",
+        "citation_string": "Schoenberg, M. R., Dawson, K. A., Duff, K., Patton, D., Scott, J. G., & Adams, R. L. (2006). Test performance and classification statistics for the Rey Auditory Verbal Learning Test in selected clinical samples. *Archives of Clinical Neuropsychology*, 21(7), 693-703.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Everyday Memory Deficits in Children and Adolescents with PTSD: Performance on the Rivermead Behavioural Memory Test",
+        "authors": "Moradi, A. R., Doost, H. T. N., Taghavi, M. R., Yule, W., & Dalgleish, T.",
+        "year": 1999,
+        "journal": "Journal of Child Psychology and Psychiatry",
+        "venue": "Journal of Child Psychology and Psychiatry",
+        "venue_type": "journal",
+        "volume": "40",
+        "issue": "3",
+        "pages": "357-361",
+        "ids": {
+          "doi": "10.1111/1469-7610.00453",
+          "openalex_id": "W2152477998",
+          "pmid": "10190337",
+          "pmcid": null,
+          "s2_id": "563db4eae8761579fc1dcbc878f5563a2c617cf4",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1111/1469-7610.00453",
+        "oa_status": "closed",
+        "citation_string": "Moradi, A. R., Doost, H. T. N., Taghavi, M. R., Yule, W., & Dalgleish, T. (1999). Everyday memory deficits in children and adolescents with PTSD: Performance on the Rivermead Behavioural Memory Test. *Journal of Child Psychology and Psychiatry*, 40(3), 357-361.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Use of the Rey Auditory Verbal Learning Test in differentiating normal aging from Alzheimer's and Parkinson's dementia.",
+        "authors": "Tierney, M. C., Nores, A., Snow, W. G., Fisher, R. H., Zorzitto, M. L., & Reid, D. W.",
+        "year": 1994,
+        "journal": "Psychological Assessment",
+        "venue": "Psychological Assessment",
+        "venue_type": "journal",
+        "volume": "6",
+        "issue": "2",
+        "pages": "129-134",
+        "ids": {
+          "doi": "10.1037/1040-3590.6.2.129",
+          "openalex_id": "W2013308725",
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": "861f0d3af7008ee7e03315622d74397c777aae3c",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1037/1040-3590.6.2.129",
+        "oa_status": "closed",
+        "citation_string": "Tierney, M. C., Nores, A., Snow, W. G., Fisher, R. H., Zorzitto, M. L., & Reid, D. W. (1994). Use of the Rey Auditory Verbal Learning Test in differentiating normal aging from Alzheimer's and Parkinson's dementia. *Psychological Assessment*, 6(2), 129-134.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
       }
+    ],
+    "candidates": [
+      "cand_study_then_test__test_form__free_recall_then_old_new"
     ]
   },
   {
@@ -13155,369 +13173,6 @@
     ]
   },
   {
-    "hedtsk_id": "hedtsk_mnemonic_similarity",
-    "canonical_name": "Mnemonic Similarity Task",
-    "aliases": [
-      "MST",
-      "Mnemonic Discrimination Task",
-      "Pattern Separation Task",
-      "Mnemonic Similarity"
-    ],
-    "short_definition": "Incidental encoding of images followed by a test with old, new, and lure items; discrimination of lures from repetitions indexes pattern separation.",
-    "description": "The Mnemonic Similarity Task measures hippocampal pattern separation - the ability to distinguish similar but not identical memory representations. During encoding, participants view a series of everyday object images. At test, they classify each image as \"old\" (previously seen), \"similar\" (a different exemplar of a studied object with slight visual changes), or \"new\" (novel). The critical measure is the ability to correctly identify \"similar\" lures as similar rather than incorrectly endorsing them as old. This discrimination (lure discrimination index) is thought to rely on dentate gyrus/CA3 pattern separation processes and is impaired in early-stage Alzheimer's disease and normal aging.",
-    "inclusion_test": {
-      "procedure": [
-        "Participants study a set of images, then view old items, new items, and similar lures (items resembling studied items).",
-        "They classify each as old, new, or similar."
-      ],
-      "manipulations": [
-        "Lure similarity (mnemonic similarity parameter)",
-        "Encoding depth",
-        "Retention interval",
-        "Number of items",
-        "Stimulus type (objects, scenes, faces)",
-        "Study and test structure (continuous vs. separate phases)",
-        "Judged attribute (item location vs. item identity)"
-      ],
-      "measurements": [
-        "Lure discrimination index (LDI: p('similar'|lure) - p('similar'|foil))",
-        "Recognition d-prime",
-        "Pattern separation score"
-      ]
-    },
-    "game_type": "study_then_test",
-    "rules": {
-      "study_job": "incidental_judgment"
-    },
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "settings": [
-      "list_length",
-      "stimulus_similarity"
-    ],
-    "material": "Pictures of everyday objects, and at test the same objects, new objects and similar lures that differ slightly.",
-    "candidates": [
-      "cand_study_then_test__test_form__lure_discrimination"
-    ],
-    "variants": [
-      {
-        "variant_id": "hedvar_mnemonic_similarity__original_form",
-        "name": "Mnemonic Similarity Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
-        "task_facets": {
-          "stimulus_type": [
-            "pictures"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_mnemonic_similarity__scene_mst",
-        "name": "Scene MST",
-        "note": "Indoor and outdoor scenes replace single objects, with lures being slightly altered versions of studied scenes.",
-        "task_facets": {
-          "stimulus_type": [
-            "scenes"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_mnemonic_similarity__continuous_mst",
-        "name": "Continuous MST",
-        "note": "Study and test are merged into one stream in which each picture is judged old, similar or new as it appears.",
-        "rules": {
-          "study_and_test": "merged",
-          "retention_interval": "seconds"
-        },
-        "task_facets": {
-          "stimulus_type": [
-            "pictures"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_mnemonic_similarity__mst_for_faces",
-        "name": "MST for Faces",
-        "note": "Faces replace objects, with lures being similar faces or the same face with one feature changed.",
-        "task_facets": {
-          "stimulus_type": [
-            "faces"
-          ],
-          "social_aspect": [
-            "social_stimuli"
-          ]
-        },
-        "hed_process_ids": [
-          "hed_face_perception"
-        ]
-      },
-      {
-        "variant_id": "hedvar_mnemonic_similarity__spatial_mst",
-        "name": "Spatial MST",
-        "note": "Objects are studied at screen locations and the test asks whether the location is the same, slightly shifted or new, so what is studied and judged is the item-location pairing rather than the item.",
-        "rules": {
-          "studied_material": "items_with_context"
-        },
-        "task_facets": {
-          "stimulus_type": [
-            "pictures"
-          ]
-        },
-        "hed_process_ids": [
-          "hed_spatial_memory"
-        ]
-      },
-      {
-        "variant_id": "hedvar_mnemonic_similarity__short_delay_vs_long_delay_mst",
-        "name": "Short-Delay vs. Long-Delay MST",
-        "note": "The test is given immediately in one condition and after hours or a day in another.",
-        "rules": {
-          "retention_interval": "hours_or_days"
-        },
-        "task_facets": {
-          "stimulus_type": [
-            "pictures"
-          ]
-        }
-      }
-    ],
-    "source_task_numbers": [
-      71
-    ],
-    "status": "complete",
-    "families": [
-      {
-        "family_id": "recall_and_recognition",
-        "role": "primary",
-        "confidence": "high",
-        "rationale": "Recognition with similar lures"
-      }
-    ],
-    "hed_process_ids": [
-      "hed_pattern_separation",
-      "hed_pattern_completion",
-      "hed_recognition",
-      "hed_encoding",
-      "hed_episodic_memory",
-      "hed_familiarity"
-    ],
-    "references": [
-      {
-        "title": "Overcoming interference: An fMRI investigation of pattern separation in the medial temporal lobe",
-        "authors": "Kirwan, C. B., & Stark, C. E.",
-        "year": 2007,
-        "journal": "Learning & Memory",
-        "venue": "Learning & Memory",
-        "venue_type": "journal",
-        "volume": "14",
-        "issue": "9",
-        "pages": "625-633",
-        "ids": {
-          "doi": "10.1101/lm.663507",
-          "openalex_id": "W2143437002",
-          "pmid": "17848502",
-          "pmcid": null,
-          "s2_id": "1c63dd75c758f129c73a94bcce78eb8043da9e0b",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1101/lm.663507",
-        "oa_status": "diamond",
-        "citation_string": "Kirwan, C. B., & Stark, C. E. L. (2007). Overcoming interference: An fMRI investigation of pattern separation in the medial temporal lobe. *Learning & Memory*, 14(9), 625-633.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "A task to assess behavioral pattern separation (BPS) in humans: Data from healthy aging and mild cognitive impairment",
-        "authors": "Stark, S. M., Yassa, M. A., Lacy, J. W., & Stark, C. E.",
-        "year": 2013,
-        "journal": "Neuropsychologia",
-        "venue": "Neuropsychologia",
-        "venue_type": "journal",
-        "volume": "51",
-        "issue": "12",
-        "pages": "2442-2449",
-        "ids": {
-          "doi": "10.1016/j.neuropsychologia.2012.12.014",
-          "openalex_id": "W2022686017",
-          "pmid": "23313292",
-          "pmcid": null,
-          "s2_id": "04db0759eb318acdf238df2baeae2b5ab0642211",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1016/j.neuropsychologia.2012.12.014",
-        "oa_status": "closed",
-        "citation_string": "Stark, S. M., Yassa, M. A., Lacy, J. W., & Stark, C. E. L. (2013). A task to assess behavioral pattern separation (BPS) in humans: Data from healthy aging and mild cognitive impairment. *Neuropsychologia*, 51(12), 2442-2449.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "Pattern separation in the hippocampus",
-        "authors": "Yassa, M. A., & Stark, C. E.",
-        "year": 2011,
-        "journal": "Trends in Neurosciences",
-        "venue": "Trends in Neurosciences",
-        "venue_type": "journal",
-        "volume": "34",
-        "issue": "10",
-        "pages": "515-525",
-        "ids": {
-          "doi": "10.1016/j.tins.2011.06.006",
-          "openalex_id": "W2105089471",
-          "pmid": "21788086",
-          "pmcid": "PMC3183227",
-          "s2_id": "6f57a8c0cfbf969e296c2ab7d108616adf6434f9",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1016/j.tins.2011.06.006",
-        "oa_status": "green",
-        "citation_string": "Yassa, M. A., & Stark, C. E. L. (2011). Pattern separation in the hippocampus. *Trends in Neurosciences*, 34(10), 515-525.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "Distinct pattern separation related transfer functions in human CA3/dentate and CA1 revealed using high-resolution fMRI and variable mnemonic similarity",
-        "authors": "Yassa, M. A., Lacy, J. W., Stark, S. M., Albert, M. S., Gallagher, M., & Stark, C. E.",
-        "year": 2010,
-        "journal": "Learning &amp; Memory",
-        "venue": "Learning &amp; Memory",
-        "venue_type": "journal",
-        "volume": "18",
-        "issue": "1",
-        "pages": "15-18",
-        "ids": {
-          "doi": "10.1101/lm.1971111",
-          "openalex_id": null,
-          "pmid": null,
-          "pmcid": null,
-          "s2_id": null,
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1101/lm.1971111",
-        "oa_status": "unknown",
-        "citation_string": "Lacy, J. W., Yassa, M. A., Stark, S. M., Muftuler, L. T., & Stark, C. E. L. (2011). Distinct pattern separation related transfer functions in human CA3/dentate and CA1 revealed using high-resolution fMRI and variable mnemonic similarity. *Learning & Memory*, 18(1), 15-18.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-09-19",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Pattern Separation in the Human Hippocampal CA3 and Dentate Gyrus",
-        "authors": "Bakker, A., Kirwan, C. B., Miller, M., & Stark, C. E. L.",
-        "year": 2008,
-        "journal": "Science",
-        "venue": "Science",
-        "venue_type": "journal",
-        "volume": "319",
-        "issue": "5870",
-        "pages": "1640-1642",
-        "ids": {
-          "doi": "10.1126/science.1152882",
-          "openalex_id": "W1977694851",
-          "pmid": "18356518",
-          "pmcid": null,
-          "s2_id": "9114179dcfc72eececfa90671e734a19a0694ea4",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1126/science.1152882",
-        "oa_status": "green",
-        "citation_string": "Bakker, A., Kirwan, C. B., Miller, M., & Stark, C. E. L. (2008). Pattern separation in the human hippocampal CA3 and dentate gyrus. *Science*, 319(5870), 1640-1642.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Age-related deficits in the mnemonic similarity task for objects and scenes",
-        "authors": "Stark, S. M., & Stark, C. E.",
-        "year": 2017,
-        "journal": "Behavioural Brain Research",
-        "venue": "Behavioural Brain Research",
-        "venue_type": "journal",
-        "volume": "333",
-        "issue": null,
-        "pages": "109-117",
-        "ids": {
-          "doi": "10.1016/j.bbr.2017.06.049",
-          "openalex_id": "W2729485130",
-          "pmid": "28673769",
-          "pmcid": "PMC5760178",
-          "s2_id": "80ebdeff38b9b8aef9017b5b930deb690c6a8f86",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1016/j.bbr.2017.06.049",
-        "oa_status": "green",
-        "citation_string": "Stark, S. M., & Stark, C. E. L. (2017). Age-related deficits in the mnemonic similarity task for objects and scenes. *Behavioural Brain Research*, 333, 109-117.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Object and spatial mnemonic interference differentially engage lateral and medial entorhinal cortex in humans",
-        "authors": "Reagh, Z. M., & Yassa, M. A.",
-        "year": 2014,
-        "journal": "Proceedings of the National Academy of Sciences",
-        "venue": "Proceedings of the National Academy of Sciences",
-        "venue_type": "journal",
-        "volume": "111",
-        "issue": "40",
-        "pages": "E4264-E4273",
-        "ids": {
-          "doi": "10.1073/pnas.1411250111",
-          "openalex_id": "W2082807747",
-          "pmid": "25246569",
-          "pmcid": null,
-          "s2_id": "e026cc605d5ca6e943d0c2a03aec056865fe6288",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1073/pnas.1411250111",
-        "oa_status": "bronze",
-        "citation_string": "Reagh, Z. M., & Yassa, M. A. (2014). Object and spatial mnemonic interference differentially engage lateral and medial entorhinal cortex in humans. *Proceedings of the National Academy of Sciences*, 111(40), E4264-E4273.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      }
-    ]
-  },
-  {
     "hedtsk_id": "hedtsk_incentive_delay",
     "canonical_name": "Incentive Delay Task",
     "aliases": [
@@ -17380,18 +17035,34 @@
     ]
   },
   {
-    "hedtsk_id": "hedtsk_old_new_recognition_memory",
-    "canonical_name": "Old/New Recognition Memory Task",
+    "hedtsk_id": "hedtsk_recognition_memory",
+    "canonical_name": "Recognition Memory Task",
     "aliases": [
       "Recognition Memory Test",
-      "Yes/No Recognition"
+      "Yes/No Recognition",
+      "Cambridge Face Memory Task",
+      "Cambridge Face Memory Test",
+      "CFMT",
+      "Cambridge Face Test",
+      "Cambridge Face Memory",
+      "CFMT+",
+      "CFMT-Australian",
+      "Short-Form CFMT",
+      "Mnemonic Similarity Task",
+      "MST",
+      "Mnemonic Discrimination Task",
+      "Pattern Separation Task",
+      "Mnemonic Similarity",
+      "Old/New Recognition Memory",
+      "Old/New Recognition"
     ],
-    "short_definition": "Studied items mixed with new lures at test; hit and false-alarm rates yield d' and can be decomposed into recollection and familiarity via ROC or remember/know.",
-    "description": "Participants study a list of stimuli (words, pictures, or faces) during an encoding phase. In the test phase, they view a mixture of studied (old) and unstudied (new) items and make binary old/new recognition judgments. Performance is analyzed using signal detection measures (hits, false alarms, d') and can be further decomposed into familiarity-based (rapid, automatic) and recollection-based (slower, effortful) processes using confidence ratings or remember/know judgments. Neuroimaging consistently implicates the hippocampus, angular gyrus, and default mode network in successful recognition.",
+    "short_definition": "Studying items, then telling studied items from new or similar ones at test; how often studied items, new items and lures are accepted as studied measures recognition memory.",
+    "description": "The participant studies items, such as words, pictures, faces or places, and is then tested with studied items mixed with others: new items, or lures that resemble a studied item. The participant judges each test item old or new (or old, similar or new), or picks the studied item from a set. How often studied items are accepted, and how often new items and lures are wrongly accepted, measures how well studied items are told from others; harder test items, such as a studied face in a new view, show how far the memory generalizes.",
     "inclusion_test": {
       "procedure": [
-        "Participants study a list of items, then view a test list containing studied (old) items and unstudied (new) items and classify each as old or new.",
-        "Optional: Items are studied in pairs and the old/new judgment is made on pairs, with rearranged pairs of studied items as lures."
+        "Items are studied, in a separate phase or within one continuous stream.",
+        "At test studied items are mixed with new items or with lures that resemble studied items.",
+        "The participant judges each test item as studied or not, or picks the studied item from a set."
       ],
       "manipulations": [
         "Study list length",
@@ -17399,7 +17070,17 @@
         "Retention interval",
         "Confidence judgment",
         "Response deadline",
-        "Study and test structure (continuous vs. separate lists)"
+        "Study and test structure (continuous vs. separate lists)",
+        "Test phase difficulty (same view, novel view, contrast-degraded)",
+        "Number of target/distractor faces",
+        "Stimulus type (cars vs. faces)",
+        "Face orientation (inverted vs. upright)",
+        "Lure similarity (mnemonic similarity parameter)",
+        "Encoding depth",
+        "Number of items",
+        "Stimulus type (objects, scenes, faces)",
+        "Study and test structure (continuous vs. separate phases)",
+        "Judged attribute (item location vs. item identity)"
       ],
       "measurements": [
         "Hit rate",
@@ -17409,8 +17090,15 @@
         "Confidence ratings",
         "ROC curves",
         "ERP old/new effects (FN400, LPC)",
-        "RT"
-      ]
+        "RT",
+        "Total correct identifications across phases",
+        "Accuracy per phase",
+        "Comparison to prosopagnosia norms",
+        "Lure discrimination index (LDI: p('similar'|lure) - p('similar'|foil))",
+        "Recognition d-prime",
+        "Pattern separation score"
+      ],
+      "comparison": "Studied items against new items or lures, in how often each is accepted as studied."
     },
     "game_type": "study_then_test",
     "motivators": {
@@ -17418,79 +17106,510 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "words"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials",
-        "deadline_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "list_length"
     ],
-    "material": "A studied list of words (or pictures or faces), and at test the studied items mixed with new ones.",
     "variants": [
       {
-        "variant_id": "hedvar_old_new_recognition_memory__original_form",
-        "name": "Old/New Recognition Memory Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "variant_id": "hedvar_recognition_memory__original_form",
+        "name": "Word Old/New Recognition",
+        "description": "A list of words is shown one at a time. At test the studied words are mixed with new words, and the participant presses a key to say whether each word is old or new.",
+        "comparison": "Studied words against new words, in how often each is called old.",
         "rules": {
           "test_form": "old_new"
-        }
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A list of words, and at test the studied words mixed with new words.",
+        "hed_process_ids": [
+          "hed_recollection",
+          "hed_familiarity",
+          "hed_retrieval",
+          "hed_episodic_memory"
+        ]
       },
       {
-        "variant_id": "hedvar_old_new_recognition_memory__associative_recognition",
+        "variant_id": "hedvar_recognition_memory__associative_recognition",
         "name": "Associative Recognition",
-        "note": "Items are studied in pairs and the old/new judgment is made on pairs, with rearranged pairs of studied items as lures.",
+        "description": "Items are studied in pairs. At test each pair is either as studied or a rearrangement of studied items, and the participant says whether it is old or new.",
+        "comparison": "Pairs as studied against rearranged pairs of studied items, in how often each is called old.",
         "rules": {
           "studied_material": "pairs",
           "test_form": "old_new"
-        }
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Studied pairs, and at test the same pairs mixed with rearranged ones.",
+        "hed_process_ids": [
+          "hed_recollection",
+          "hed_familiarity",
+          "hed_retrieval",
+          "hed_episodic_memory"
+        ]
       },
       {
-        "variant_id": "hedvar_old_new_recognition_memory__forced_choice_recognition",
+        "variant_id": "hedvar_recognition_memory__forced_choice_recognition",
         "name": "Forced-Choice Recognition",
-        "note": "Each test trial shows a studied item beside one or more new items and the participant picks the studied one.",
+        "description": "Each test trial shows a studied item beside one or more new items, and the participant picks the one they studied.",
+        "comparison": "Studied items against the new items shown beside them, in how often the studied one is picked.",
         "rules": {
           "test_form": "forced_choice"
-        }
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Studied items, each shown at test beside one or more new items.",
+        "hed_process_ids": [
+          "hed_recollection",
+          "hed_familiarity",
+          "hed_retrieval",
+          "hed_episodic_memory"
+        ]
       },
       {
-        "variant_id": "hedvar_old_new_recognition_memory__continuous_recognition",
+        "variant_id": "hedvar_recognition_memory__continuous_recognition",
         "name": "Continuous Recognition",
-        "note": "Study and test are merged into one stream in which every item is judged new or repeated, and an item may repeat again later.",
+        "description": "Items appear in one continuous stream, and for each item the participant says whether it is new or has appeared before. An item may repeat again later.",
+        "comparison": "Repeated items against new items, in how often each is called old.",
         "rules": {
           "study_and_test": "merged",
           "retention_interval": "seconds",
           "test_form": "old_new"
-        }
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A stream of items, many of which repeat.",
+        "hed_process_ids": [
+          "hed_recollection",
+          "hed_familiarity",
+          "hed_retrieval",
+          "hed_episodic_memory"
+        ]
       },
       {
-        "variant_id": "hedvar_old_new_recognition_memory__drm_deese_roediger_mcdermott_false_memory_variant",
+        "variant_id": "hedvar_recognition_memory__drm_deese_roediger_mcdermott_false_memory_variant",
         "name": "DRM (Deese-Roediger-McDermott) False Memory Variant",
-        "note": "Each study list is built from associates of one unpresented word, and that word is placed among the test items so its false-alarm rate can be measured.",
+        "description": "Each study list is made of words that are all associates of one word that is not shown. At test that word is mixed in with studied and new words, and the participant says which words were studied.",
+        "comparison": "The unshown associate against studied words and unrelated new words, in how often each is called old.",
         "rules": {
           "test_form": "old_new"
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Lists of associates of an unpresented word, tested with the unpresented word among studied and new words.",
+        "hed_process_ids": [
+          "hed_recollection",
+          "hed_familiarity",
+          "hed_retrieval",
+          "hed_episodic_memory"
+        ],
         "candidates": [
           "cand_uncaptured__old_new_recognition_memory_task__drm_deese_roediger_mcdermott_false_memory_variant"
+        ]
+      },
+      {
+        "variant_id": "hedvar_recognition_memory__cfmt_faces",
+        "name": "CFMT-Faces",
+        "description": "The participant studies six target faces, each shown in three views. In three test phases they then pick the target face out of a set of three, first in the studied views, then in new views and lighting, and last with noise added to the images.",
+        "comparison": "Identification of target faces in new views, new lighting and noise against identification in the studied views.",
+        "rules": {
+          "test_form": "forced_choice"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "set_size"
+        ],
+        "material": "Six target faces in three views, tested among distractor faces in the studied views, in new views and lighting, and with added visual noise.",
+        "hed_process_ids": [
+          "hed_face_identity_recognition",
+          "hed_face_perception",
+          "hed_visual_perception"
+        ]
+      },
+      {
+        "variant_id": "hedvar_recognition_memory__cfmt_cars",
+        "name": "CFMT-Cars",
+        "description": "The participant studies target cars and then picks each one out among distractor cars in the same three test phases, as a control that does not involve faces.",
+        "comparison": "Identification of target cars in harder test phases against identification in the studied views.",
+        "rules": {
+          "test_form": "forced_choice"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "set_size"
+        ],
+        "material": "Target cars and distractor cars, in the same study and test phases as the face version.",
+        "hed_process_ids": [
+          "hed_face_identity_recognition",
+          "hed_face_perception",
+          "hed_visual_perception",
+          "hed_visual_object_recognition"
+        ]
+      },
+      {
+        "variant_id": "hedvar_recognition_memory__object_mst",
+        "name": "Object MST",
+        "description": "Pictures of everyday objects are shown one at a time and the participant makes a quick judgment about each, not knowing that a memory test will follow. At test objects appear that are repeated, new, or similar to an earlier object, and the participant presses a key for old, similar or new.",
+        "comparison": "Similar lures against repeated and new objects, in how often a lure is called similar rather than old.",
+        "rules": {
+          "test_form": "old_new",
+          "study_job": "incidental_judgment"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_similarity"
+        ],
+        "material": "Pictures of everyday objects, and at test the same objects, new objects and similar lures that differ slightly.",
+        "hed_process_ids": [
+          "hed_pattern_separation",
+          "hed_pattern_completion",
+          "hed_episodic_memory",
+          "hed_familiarity"
+        ]
+      },
+      {
+        "variant_id": "hedvar_recognition_memory__scene_mst",
+        "name": "Scene MST",
+        "description": "Pictures of indoor and outdoor scenes are studied, and at test each scene is judged as old, new or a slightly altered version of a studied scene.",
+        "comparison": "Altered scenes against repeated and new scenes.",
+        "rules": {
+          "test_form": "old_new",
+          "study_job": "incidental_judgment"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "scenes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_similarity"
+        ],
+        "material": "Indoor and outdoor scenes, with lures that are slightly altered versions of studied scenes.",
+        "hed_process_ids": [
+          "hed_pattern_separation",
+          "hed_pattern_completion",
+          "hed_episodic_memory",
+          "hed_familiarity"
+        ]
+      },
+      {
+        "variant_id": "hedvar_recognition_memory__continuous_mst",
+        "name": "Continuous MST",
+        "description": "Pictures appear in one continuous stream, and as each appears the participant says whether it is new, a repeat of an earlier picture, or similar to an earlier picture.",
+        "comparison": "Pictures that resemble an earlier picture against repeated and new pictures.",
+        "rules": {
+          "test_form": "old_new",
+          "study_job": "incidental_judgment",
+          "study_and_test": "merged",
+          "retention_interval": "seconds"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_similarity"
+        ],
+        "material": "A stream of pictures in which some repeat and some are similar to earlier pictures.",
+        "hed_process_ids": [
+          "hed_pattern_separation",
+          "hed_pattern_completion",
+          "hed_episodic_memory",
+          "hed_familiarity"
+        ]
+      },
+      {
+        "variant_id": "hedvar_recognition_memory__mst_for_faces",
+        "name": "MST for Faces",
+        "description": "Faces are studied, and at test each face is judged as old, new or similar to a studied face, a similar face being a different person or the same face with one feature changed.",
+        "comparison": "Similar faces against repeated and new faces.",
+        "rules": {
+          "test_form": "old_new",
+          "study_job": "incidental_judgment"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_similarity"
+        ],
+        "material": "Faces, with lures that are similar faces or the same face with one feature changed.",
+        "hed_process_ids": [
+          "hed_pattern_separation",
+          "hed_pattern_completion",
+          "hed_episodic_memory",
+          "hed_familiarity",
+          "hed_face_perception"
+        ]
+      },
+      {
+        "variant_id": "hedvar_recognition_memory__spatial_mst",
+        "name": "Spatial MST",
+        "description": "Objects are shown at positions on the screen. At test each object appears at the same position, at a slightly shifted one, or at a new one, and the participant says which.",
+        "comparison": "Objects at slightly shifted positions against objects at the same position and at new positions.",
+        "rules": {
+          "test_form": "old_new",
+          "study_job": "incidental_judgment",
+          "studied_material": "items_with_context"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_similarity"
+        ],
+        "material": "Objects shown at screen positions, tested at the same, slightly shifted or new positions.",
+        "hed_process_ids": [
+          "hed_pattern_separation",
+          "hed_pattern_completion",
+          "hed_episodic_memory",
+          "hed_familiarity",
+          "hed_spatial_memory"
+        ]
+      },
+      {
+        "variant_id": "hedvar_recognition_memory__short_delay_vs_long_delay_mst",
+        "name": "Short-Delay vs. Long-Delay MST",
+        "description": "Pictures of objects are studied, and the old, similar or new judgment is made either straight away or hours to a day later.",
+        "comparison": "Lure discrimination straight after study against lure discrimination hours or a day later.",
+        "rules": {
+          "test_form": "old_new",
+          "study_job": "incidental_judgment",
+          "retention_interval": "hours_or_days"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_similarity"
+        ],
+        "material": "Pictures of objects, tested straight away in one condition and hours or a day later in the other.",
+        "hed_process_ids": [
+          "hed_pattern_separation",
+          "hed_pattern_completion",
+          "hed_episodic_memory",
+          "hed_familiarity"
         ]
       }
     ],
     "source_task_numbers": [
-      17
+      17,
+      66,
+      71
     ],
     "status": "complete",
     "families": [
@@ -17499,15 +17618,17 @@
         "role": "primary",
         "confidence": "high",
         "rationale": "Studied items among new lures"
+      },
+      {
+        "family_id": "perceptual_judgment",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "From the Cambridge Face Memory Task, merged into this task on 2026-12-13"
       }
     ],
     "hed_process_ids": [
       "hed_recognition",
-      "hed_recollection",
-      "hed_familiarity",
-      "hed_encoding",
-      "hed_retrieval",
-      "hed_episodic_memory"
+      "hed_encoding"
     ],
     "references": [
       {
@@ -17677,7 +17798,403 @@
         "roles": [
           "unknown"
         ]
+      },
+      {
+        "title": "The Cambridge Face Memory Test: Results for neurologically intact individuals and an investigation of its validity using inverted face stimuli and prosopagnosic participants",
+        "authors": "Duchaine, B., & Nakayama, K.",
+        "year": 2006,
+        "journal": "Neuropsychologia",
+        "venue": "Neuropsychologia",
+        "venue_type": "journal",
+        "volume": "44",
+        "issue": "4",
+        "pages": "576-585",
+        "ids": {
+          "doi": "10.1016/j.neuropsychologia.2005.07.001",
+          "openalex_id": "W2168282726",
+          "pmid": "16169565",
+          "pmcid": null,
+          "s2_id": "3ac2426a51337db5a16ab9a23f8cf8119197fbb9",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.neuropsychologia.2005.07.001",
+        "oa_status": "closed",
+        "citation_string": "Duchaine, B., & Nakayama, K. (2006). The Cambridge Face Memory Test: Results for neurologically intact individuals and an investigation of its validity using inverted face stimuli and prosopagnosic participants. *Neuropsychologia*, 44(4), 576-585.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception",
+        "authors": "Kanwisher, N., McDermott, J., & Chun, M. M.",
+        "year": 1997,
+        "journal": "The Journal of Neuroscience",
+        "venue": "The Journal of Neuroscience",
+        "venue_type": "journal",
+        "volume": "17",
+        "issue": "11",
+        "pages": "4302-4311",
+        "ids": {
+          "doi": "10.1523/jneurosci.17-11-04302.1997",
+          "openalex_id": "W2123341385",
+          "pmid": "9151747",
+          "pmcid": null,
+          "s2_id": "d65ff869293ba3fe5f9e460656c657417e2f660b",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1523/jneurosci.17-11-04302.1997",
+        "oa_status": "bronze",
+        "citation_string": "Kanwisher, N., McDermott, J., & Chun, M. M. (1997). The fusiform face area: A module in human extrastriate cortex specialized for face perception. *Journal of Neuroscience*, 17(11), 4302-4311.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Can generic expertise explain special processing for faces?",
+        "authors": "McKone, E., Kanwisher, N., & Duchaine, B. C.",
+        "year": 2007,
+        "journal": "Trends in Cognitive Sciences",
+        "venue": "Trends in Cognitive Sciences",
+        "venue_type": "journal",
+        "volume": "11",
+        "issue": "1",
+        "pages": "8-15",
+        "ids": {
+          "doi": "10.1016/j.tics.2006.11.002",
+          "openalex_id": "W1965003857",
+          "pmid": "17129746",
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.tics.2006.11.002",
+        "oa_status": "closed",
+        "citation_string": "McKone, E., Kanwisher, N., & Duchaine, B. C. (2007). Can generic expertise explain special processing for faces? *Trends in Cognitive Sciences*, 11(1), 8-15.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Detecting Superior Face Recognition Skills in a Large Sample of Young British Adults",
+        "authors": "Bobak, A. K., Pampoulov, P., & Bate, S.",
+        "year": 2016,
+        "journal": "Frontiers in Psychology",
+        "venue": "Frontiers in Psychology",
+        "venue_type": "journal",
+        "volume": "7",
+        "issue": "2",
+        "pages": "253-263",
+        "ids": {
+          "doi": "10.3389/fpsyg.2016.01378",
+          "openalex_id": "W2521423115",
+          "pmid": "27713706",
+          "pmcid": "PMC5031595",
+          "s2_id": "f2cd2cbc3dfe81019d5cc16597be8b02c63c4250",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.3389/fpsyg.2016.01378",
+        "oa_status": "gold",
+        "citation_string": "Bobak, A. K., Pampoulov, P., & Bate, S. (2016). Detecting superior face recognition skills in a large sample of young British adults. *Quarterly Journal of Experimental Psychology*, 69(2), 253-263.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Diagnosing prosopagnosia: Effects of ageing, sex, and participant-stimulus ethnic match on the Cambridge Face Memory Test and Cambridge Face Perception Test",
+        "authors": "Bowles, D. C., McKone, E., Dawel, A., Duchaine, B., Palermo, R., Schmalzl, L., Rivolta, D., Wilson, C. E., & Yovel, G.",
+        "year": 2009,
+        "journal": "Cognitive Neuropsychology",
+        "venue": "Cognitive Neuropsychology",
+        "venue_type": "journal",
+        "volume": "26",
+        "issue": "5",
+        "pages": "423-455",
+        "ids": {
+          "doi": "10.1080/02643290903343149",
+          "openalex_id": "W1981589311",
+          "pmid": "19921582",
+          "pmcid": null,
+          "s2_id": "455ce306b3412952bfd5a23eb4d7a836c58021e6",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1080/02643290903343149",
+        "oa_status": "closed",
+        "citation_string": "Bowles, D. C., McKone, E., Dawel, A., Duchaine, B., Palermo, R., Schmalzl, L., ... & Yovel, G. (2009). Diagnosing prosopagnosia: Effects of ageing, sex, and participant-stimulus ethnic match on the Cambridge Face Memory Test and Cambridge Face Perception Test. *Cognitive Neuropsychology*, 26(5), 423-455.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Super-recognizers: People with extraordinary face recognition ability",
+        "authors": "Russell, R., Duchaine, B., & Nakayama, K.",
+        "year": 2009,
+        "journal": "Psychonomic Bulletin & Review",
+        "venue": "Psychonomic Bulletin & Review",
+        "venue_type": "journal",
+        "volume": "16",
+        "issue": "2",
+        "pages": "252-257",
+        "ids": {
+          "doi": "10.3758/pbr.16.2.252",
+          "openalex_id": "W2163470562",
+          "pmid": "19293090",
+          "pmcid": null,
+          "s2_id": "f417cede8d8873662e76ad23fcdc36e483f1446a",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.3758/pbr.16.2.252",
+        "oa_status": "bronze",
+        "citation_string": "Russell, R., Duchaine, B., & Nakayama, K. (2009). Super-recognizers: People with extraordinary face recognition ability. *Psychonomic Bulletin & Review*, 16(2), 252-257.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Human face recognition ability is specific and highly heritable",
+        "authors": "Wilmer, J. B., Germine, L., Chabris, C. F., Chatterjee, G., Williams, M., Loken, E., Nakayama, K., & Duchaine, B.",
+        "year": 2010,
+        "journal": "Proceedings of the National Academy of Sciences",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "venue_type": "journal",
+        "volume": "107",
+        "issue": "11",
+        "pages": "5238-5241",
+        "ids": {
+          "doi": "10.1073/pnas.0913053107",
+          "openalex_id": "W1978311498",
+          "pmid": "20176944",
+          "pmcid": null,
+          "s2_id": "5139d3438520947ceebd9e761b9a828140446cdb",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1073/pnas.0913053107",
+        "oa_status": "green",
+        "citation_string": "Wilmer, J. B., Germine, L., Chabris, C. F., Chatterjee, G., Williams, M., Loken, E., ... & Duchaine, B. (2010). Human face recognition ability is specific and highly heritable. *Proceedings of the National Academy of Sciences*, 107(11), 5238-5241.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Overcoming interference: An fMRI investigation of pattern separation in the medial temporal lobe",
+        "authors": "Kirwan, C. B., & Stark, C. E.",
+        "year": 2007,
+        "journal": "Learning & Memory",
+        "venue": "Learning & Memory",
+        "venue_type": "journal",
+        "volume": "14",
+        "issue": "9",
+        "pages": "625-633",
+        "ids": {
+          "doi": "10.1101/lm.663507",
+          "openalex_id": "W2143437002",
+          "pmid": "17848502",
+          "pmcid": null,
+          "s2_id": "1c63dd75c758f129c73a94bcce78eb8043da9e0b",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1101/lm.663507",
+        "oa_status": "diamond",
+        "citation_string": "Kirwan, C. B., & Stark, C. E. L. (2007). Overcoming interference: An fMRI investigation of pattern separation in the medial temporal lobe. *Learning & Memory*, 14(9), 625-633.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "A task to assess behavioral pattern separation (BPS) in humans: Data from healthy aging and mild cognitive impairment",
+        "authors": "Stark, S. M., Yassa, M. A., Lacy, J. W., & Stark, C. E.",
+        "year": 2013,
+        "journal": "Neuropsychologia",
+        "venue": "Neuropsychologia",
+        "venue_type": "journal",
+        "volume": "51",
+        "issue": "12",
+        "pages": "2442-2449",
+        "ids": {
+          "doi": "10.1016/j.neuropsychologia.2012.12.014",
+          "openalex_id": "W2022686017",
+          "pmid": "23313292",
+          "pmcid": null,
+          "s2_id": "04db0759eb318acdf238df2baeae2b5ab0642211",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.neuropsychologia.2012.12.014",
+        "oa_status": "closed",
+        "citation_string": "Stark, S. M., Yassa, M. A., Lacy, J. W., & Stark, C. E. L. (2013). A task to assess behavioral pattern separation (BPS) in humans: Data from healthy aging and mild cognitive impairment. *Neuropsychologia*, 51(12), 2442-2449.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Pattern separation in the hippocampus",
+        "authors": "Yassa, M. A., & Stark, C. E.",
+        "year": 2011,
+        "journal": "Trends in Neurosciences",
+        "venue": "Trends in Neurosciences",
+        "venue_type": "journal",
+        "volume": "34",
+        "issue": "10",
+        "pages": "515-525",
+        "ids": {
+          "doi": "10.1016/j.tins.2011.06.006",
+          "openalex_id": "W2105089471",
+          "pmid": "21788086",
+          "pmcid": "PMC3183227",
+          "s2_id": "6f57a8c0cfbf969e296c2ab7d108616adf6434f9",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.tins.2011.06.006",
+        "oa_status": "green",
+        "citation_string": "Yassa, M. A., & Stark, C. E. L. (2011). Pattern separation in the hippocampus. *Trends in Neurosciences*, 34(10), 515-525.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Distinct pattern separation related transfer functions in human CA3/dentate and CA1 revealed using high-resolution fMRI and variable mnemonic similarity",
+        "authors": "Yassa, M. A., Lacy, J. W., Stark, S. M., Albert, M. S., Gallagher, M., & Stark, C. E.",
+        "year": 2010,
+        "journal": "Learning &amp; Memory",
+        "venue": "Learning &amp; Memory",
+        "venue_type": "journal",
+        "volume": "18",
+        "issue": "1",
+        "pages": "15-18",
+        "ids": {
+          "doi": "10.1101/lm.1971111",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1101/lm.1971111",
+        "oa_status": "unknown",
+        "citation_string": "Lacy, J. W., Yassa, M. A., Stark, S. M., Muftuler, L. T., & Stark, C. E. L. (2011). Distinct pattern separation related transfer functions in human CA3/dentate and CA1 revealed using high-resolution fMRI and variable mnemonic similarity. *Learning & Memory*, 18(1), 15-18.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-09-19",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Pattern Separation in the Human Hippocampal CA3 and Dentate Gyrus",
+        "authors": "Bakker, A., Kirwan, C. B., Miller, M., & Stark, C. E. L.",
+        "year": 2008,
+        "journal": "Science",
+        "venue": "Science",
+        "venue_type": "journal",
+        "volume": "319",
+        "issue": "5870",
+        "pages": "1640-1642",
+        "ids": {
+          "doi": "10.1126/science.1152882",
+          "openalex_id": "W1977694851",
+          "pmid": "18356518",
+          "pmcid": null,
+          "s2_id": "9114179dcfc72eececfa90671e734a19a0694ea4",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1126/science.1152882",
+        "oa_status": "green",
+        "citation_string": "Bakker, A., Kirwan, C. B., Miller, M., & Stark, C. E. L. (2008). Pattern separation in the human hippocampal CA3 and dentate gyrus. *Science*, 319(5870), 1640-1642.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Age-related deficits in the mnemonic similarity task for objects and scenes",
+        "authors": "Stark, S. M., & Stark, C. E.",
+        "year": 2017,
+        "journal": "Behavioural Brain Research",
+        "venue": "Behavioural Brain Research",
+        "venue_type": "journal",
+        "volume": "333",
+        "issue": null,
+        "pages": "109-117",
+        "ids": {
+          "doi": "10.1016/j.bbr.2017.06.049",
+          "openalex_id": "W2729485130",
+          "pmid": "28673769",
+          "pmcid": "PMC5760178",
+          "s2_id": "80ebdeff38b9b8aef9017b5b930deb690c6a8f86",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.bbr.2017.06.049",
+        "oa_status": "green",
+        "citation_string": "Stark, S. M., & Stark, C. E. L. (2017). Age-related deficits in the mnemonic similarity task for objects and scenes. *Behavioural Brain Research*, 333, 109-117.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Object and spatial mnemonic interference differentially engage lateral and medial entorhinal cortex in humans",
+        "authors": "Reagh, Z. M., & Yassa, M. A.",
+        "year": 2014,
+        "journal": "Proceedings of the National Academy of Sciences",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "venue_type": "journal",
+        "volume": "111",
+        "issue": "40",
+        "pages": "E4264-E4273",
+        "ids": {
+          "doi": "10.1073/pnas.1411250111",
+          "openalex_id": "W2082807747",
+          "pmid": "25246569",
+          "pmcid": null,
+          "s2_id": "e026cc605d5ca6e943d0c2a03aec056865fe6288",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1073/pnas.1411250111",
+        "oa_status": "bronze",
+        "citation_string": "Reagh, Z. M., & Yassa, M. A. (2014). Object and spatial mnemonic interference differentially engage lateral and medial entorhinal cortex in humans. *Proceedings of the National Academy of Sciences*, 111(40), E4264-E4273.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
       }
+    ],
+    "candidates": [
+      "cand_study_then_test__studied_material__faces_across_views",
+      "cand_study_then_test__test_form__lure_discrimination"
     ]
   },
   {
@@ -18071,13 +18588,14 @@
       "Paired Associate Learning",
       "Paired Associates Learning"
     ],
-    "short_definition": "Study of cue-target pairs followed by cued recall; proportion recalled indexes associative encoding and retrieval.",
-    "description": "Participants learn arbitrary associations between stimuli and their locations (or between word pairs). In a typical computerized version (CANTAB PAL), abstract patterns appear in boxes around the screen during the study phase, and during test, patterns are presented centrally and participants must identify the correct box location. Difficulty increases across stages from 1-2 to 6-8 pairs. Performance is measured by patterns correctly learned and errors made. The PAL task is particularly sensitive to hippocampal function and shows early sensitivity to amyloid-beta pathology in preclinical Alzheimer's disease.",
+    "short_definition": "Studying pairs of items and later giving one member when cued with the other; accuracy indexes how well arbitrary associations are formed and retrieved.",
+    "description": "Participants study pairs of items, such as two words, a face and a name, or an object and a place. Later they are given one member of each pair and asked to give the other. The number of pairs recalled, or the number of rounds needed to learn them, shows how well arbitrary links between items are formed; the task is sensitive to hippocampal function.",
     "inclusion_test": {
       "procedure": [
-        "Participants study pairs of items (word-word, face-name, object-location) and are later cued with one member to recall the other.",
-        "Optional: The same pairs are studied and tested in alternation several times and accuracy per cycle gives a learning curve.",
-        "Optional: A second list re-pairs the same cues with new responses, and memory for the first list after the second, or the second given the first, is tested."
+        "Participants study pairs of items (word-word, face-name, object-location).",
+        "They are later cued with one member of each pair and give the other.",
+        "Optional: the same pairs are studied and tested in alternation several times and accuracy per round gives a learning curve.",
+        "Optional: a second list pairs the same cues with new responses, and memory for the first list after the second, or for the second given the first, is tested."
       ],
       "manipulations": [
         "Pair relatedness (semantic, unrelated)",
@@ -18091,7 +18609,8 @@
         "Cued recall accuracy",
         "Number of cycles to criterion",
         "Intrusion errors"
-      ]
+      ],
+      "comparison": "Recall of studied pairs under one condition (related, fewer pairs, later rounds) against another (unrelated, more pairs, earlier rounds)."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -18102,24 +18621,17 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "list_length",
       "number_of_repetitions"
     ],
-    "material": "Pairs of items - related or unrelated word pairs, face-name pairs, or (in CANTAB PAL) abstract patterns in boxes around the screen.",
     "variants": [
       {
         "variant_id": "hedvar_paired_associates_learning__original_form",
-        "name": "Paired Associates Learning Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Word Paired Associates",
+        "description": "Pairs of words, related or unrelated, are shown for study. Later one word of each pair is shown and the participant gives the word that went with it.",
+        "comparison": "Related word pairs against unrelated word pairs, in how many are recalled.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -18130,13 +18642,21 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of words, related or unrelated."
       },
       {
         "variant_id": "hedvar_paired_associates_learning__face_name_paired_associates",
         "name": "Face-Name Paired Associates",
-        "note": "Each pair is a face photograph and a name, with the face as cue and the name recalled (or chosen from a list).",
+        "description": "Each pair is a face photograph and a name. Later the face is shown and the participant gives the name or picks it from a list.",
+        "comparison": "Names recalled for faces under one condition against another, such as fewer against more pairs.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -18145,14 +18665,21 @@
             "faces",
             "words"
           ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
           ],
-          "social_aspect": [
-            "social_stimuli"
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Pairs of a face photograph and a name.",
         "hed_process_ids": [
           "hed_face_perception"
         ]
@@ -18160,7 +18687,8 @@
       {
         "variant_id": "hedvar_paired_associates_learning__object_location_pairs",
         "name": "Object-Location Pairs",
-        "note": "Each pair is an object and a screen or scene location, with either member able to cue the other.",
+        "description": "Objects are shown at positions on the screen or in a scene. Later either member can be the cue: the participant is given an object and says where it was, or is given a position and says which object was there.",
+        "comparison": "Recall of the position given the object against recall of the object given the position.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -18171,8 +18699,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Objects paired with positions on the screen or in a scene.",
         "hed_process_ids": [
           "hed_spatial_memory"
         ]
@@ -18180,7 +18715,8 @@
       {
         "variant_id": "hedvar_paired_associates_learning__cantab_pal",
         "name": "CANTAB PAL",
-        "note": "A named touchscreen instrument of the object-location form with the number of patterns rising across stages.",
+        "description": "Abstract patterns are shown in boxes on a touchscreen. Later each pattern is shown in the middle and the participant touches the box it was in. The number of patterns rises across stages, from one or two to six or eight.",
+        "comparison": "Patterns placed correctly in stages with more patterns against stages with fewer.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -18190,13 +18726,21 @@
           ],
           "task_io_device": [
             "touch_surface"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Abstract patterns in boxes around the touchscreen, with the number of patterns rising across stages."
       },
       {
         "variant_id": "hedvar_paired_associates_learning__cross_modal_paired_associates",
         "name": "Cross-Modal Paired Associates",
-        "note": "The two members of a pair arrive through different senses or formats, such as a sound with a picture.",
+        "description": "The two members of a pair reach the participant through different senses or formats, such as a sound and a picture. Later one member is given and the participant gives the other.",
+        "comparison": "Recall of pairs whose members come through different senses against pairs whose members come through the same sense.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
@@ -18211,8 +18755,15 @@
             "computer_screen",
             "keys_or_buttons",
             "headphones"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Pairs whose members differ in sense or format, such as a sound with a picture.",
         "hed_process_ids": [
           "hed_speech_perception"
         ]
@@ -18220,7 +18771,8 @@
       {
         "variant_id": "hedvar_paired_associates_learning__multi_trial_learning_curves",
         "name": "Multi-Trial Learning Curves",
-        "note": "The same pairs are studied and tested in alternation several times and accuracy per cycle gives a learning curve.",
+        "description": "The same word pairs are studied and tested several times in alternation, and the number recalled in each round gives a learning curve.",
+        "comparison": "Pairs recalled in later rounds against earlier rounds.",
         "rules": {
           "cycles": "repeated_lists"
         },
@@ -18234,13 +18786,21 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A list of word pairs, studied and tested over several rounds."
       },
       {
         "variant_id": "hedvar_paired_associates_learning__retroactive_proactive_interference_variants",
         "name": "Retroactive/Proactive Interference Variants",
-        "note": "A second list re-pairs the same cues with new responses, and memory for the first list after the second (or the second given the first) is tested.",
+        "description": "After one list of word pairs is learned, a second list pairs the same cue words with new responses. Memory for the first list after the second, or for the second list given the first, is tested.",
+        "comparison": "Recall of a list after another list has used the same cues against recall of a list without one.",
         "rules": {
           "cycles": "repeated_lists",
           "interval_filler": "interference_list"
@@ -18255,8 +18815,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Two lists of word pairs in which the same cue words have different responses.",
         "hed_process_ids": [
           "hed_proactive_interference",
           "hed_retroactive_interference"
@@ -18265,7 +18832,8 @@
       {
         "variant_id": "hedvar_paired_associates_learning__incidental_vs_intentional_encoding",
         "name": "Incidental vs. Intentional Encoding",
-        "note": "In the incidental condition the participant performs a cover judgment on the pairs (rating fit) and the memory test is a surprise.",
+        "description": "In one condition the participant rates how well the two words of each pair fit together, not knowing that a memory test will follow. In the other they are told to learn the pairs. Later one word of each pair is given and the participant gives the other.",
+        "comparison": "Recall after incidental encoding with a surprise test against recall after intentional learning.",
         "rules": {
           "retention_interval": "surprise",
           "study_job": "incidental_judgment"
@@ -18280,8 +18848,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Word pairs, rated for fit in one condition and studied for learning in the other."
       }
     ],
     "source_task_numbers": [
@@ -23349,13 +23924,14 @@
       "R/K Paradigm",
       "Remember-Know"
     ],
-    "short_definition": "Classify recognition hits as 'remember' (vivid recollection) or 'know' (familiarity without context); proportions index the relative contributions of recollection and familiarity to recognition memory.",
-    "description": "During a recognition memory test, participants classify each item they judge as \"old\" according to the subjective quality of their memory: \"remember\" if they can recollect specific contextual details from the encoding episode (e.g., what they were thinking, where the item appeared), or \"know\" if the item feels familiar but retrieval of contextual details fails. Tulving (1985) introduced this distinction to operationalize the difference between episodic recollection and noetic familiarity. The paradigm has become the primary behavioral tool for dual-process theories of recognition memory and has been extensively validated with neuroimaging, revealing dissociable hippocampal (recollection) and perirhinal (familiarity) contributions.",
+    "short_definition": "Judging recognized items as 'remember' (vivid recollection) or 'know' (familiarity without detail); the proportions index recollection and familiarity.",
+    "description": "During a recognition test, participants judge each item as old or new and then say, for each item they call old, whether they 'remember' it (they can recollect details of the moment they studied it) or only 'know' it (it feels familiar but no details come back). The proportions of remember and know responses separate recollection from familiarity, and show how each is affected by how the items were studied.",
     "inclusion_test": {
       "procedure": [
-        "During a recognition memory test, participants first judge each item as old or new, then classify old responses as 'remember' (vivid recollection of encoding context) or 'know' (familiarity without recollection).",
-        "Optional: After the remember or know judgment the participant also answers a source question about the item.",
-        "Optional: Items are studied as pairs, and the intact or rearranged judgment and the remember or know judgment are made on the pairing."
+        "During a recognition test, participants judge each item as old or new.",
+        "For each item called old they say whether they 'remember' it (they recollect details of studying it) or 'know' it (it feels familiar without details).",
+        "Optional: after the remember or know judgment the participant also answers a source question about the item.",
+        "Optional: items are studied as pairs, and the intact or rearranged judgment and the remember or know judgment are made on the pairing."
       ],
       "manipulations": [
         "Encoding depth (deep vs. shallow processing)",
@@ -23366,7 +23942,8 @@
       "measurements": [
         "Proportion remember and know responses for hits and false alarms",
         "Estimates of recollection and familiarity (dual-process model parameters)"
-      ]
+      ],
+      "comparison": "Items recognized with recollection ('remember') against items recognized by familiarity alone ('know'), across conditions such as deep against shallow encoding."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -23377,35 +23954,57 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "words"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "Studied items, typically words (or faces or scenes), mixed at test with new ones.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_remember_know__original_form",
-        "name": "Remember/Know Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written."
+        "name": "Word Remember/Know",
+        "description": "A list of words is studied. At test the participant judges each word old or new, and calls each old word 'remember' if they recall the moment of studying it or 'know' if it only feels familiar.",
+        "comparison": "Old words called 'remember' against old words called 'know'.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A list of words, and at test the studied words mixed with new words."
       },
       {
         "variant_id": "hedvar_remember_know__remember_know_with_source_memory",
         "name": "Remember/Know with Source Memory",
-        "note": "After the remember or know judgment the participant also answers a source question about the item, such as which list or which voice.",
+        "description": "Items are studied and tested for old or new, and each item called old is judged 'remember' or 'know'. The participant then answers a question about where the item came from, such as which list it was in or which voice said it.",
+        "comparison": "Source accuracy for items called 'remember' against items called 'know'.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Items studied in two sources, such as two lists or two voices, and tested mixed with new items.",
         "hed_process_ids": [
           "hed_source_memory"
         ],
@@ -23416,10 +24015,30 @@
       {
         "variant_id": "hedvar_remember_know__associative_remember_know",
         "name": "Associative Remember/Know",
-        "note": "Items are studied as pairs, and the intact/rearranged judgment and the remember/know judgment are made on the pairing.",
+        "description": "Words are studied in pairs. At test each pair is judged intact or rearranged, and each pair called intact is judged 'remember' or 'know'.",
+        "comparison": "Intact pairs called 'remember' against intact pairs called 'know', and against rearranged pairs.",
         "rules": {
           "studied_material": "pairs"
-        }
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Studied word pairs, and at test the same pairs mixed with rearranged ones."
       }
     ],
     "source_task_numbers": [
@@ -24233,246 +24852,6 @@
         "url": "https://doi.org/10.1523/jneurosci.1989-14.2015",
         "oa_status": "bronze",
         "citation_string": "Costa, V. D., Tran, V. L., Turchi, J., & Averbeck, B. B. (2015). Reversal learning and dopamine: A Bayesian perspective. *Journal of Neuroscience*, 35(6), 2407-2416.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      }
-    ]
-  },
-  {
-    "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
-    "canonical_name": "Rey Auditory Verbal Learning Task",
-    "aliases": [
-      "Rey Auditory Verbal Learning Test",
-      "RAVLT",
-      "Rey Verbal Learning"
-    ],
-    "short_definition": "Repeated presentation of a 15-word list with immediate free recall over five trials, an interference list, and delayed recall; indexes verbal learning and forgetting.",
-    "description": "The RAVLT is a comprehensive measure of verbal episodic memory. A list of 15 unrelated words (List A) is read aloud five times, with free recall tested after each presentation, yielding a learning curve. After the fifth trial, an interference list (List B) is presented once and recalled, followed by immediate recall of List A without re-presentation (retroactive interference). After a 20-30 minute delay, delayed recall and recognition of List A are tested. The RAVLT provides a rich profile of memory processes including acquisition rate, learning plateau, susceptibility to interference, retention over delay, and recognition discrimination.",
-    "inclusion_test": {
-      "procedure": [
-        "A 15-word list (List A) is read aloud five times with free recall after each.",
-        "A single interference list (List B) is then read once and recalled.",
-        "Immediate and delayed recall of List A follow, plus a recognition test.",
-        "Optional: The interference list is learned before the main list instead of after it.",
-        "Optional: After each free recall the examiner gives category hints for unrecalled words."
-      ],
-      "manipulations": [
-        "Number of learning trials",
-        "Interference list",
-        "Delay before delayed recall",
-        "Recognition list composition"
-      ],
-      "measurements": [
-        "Total learning (sum of trials 1-5)",
-        "Retroactive interference (trial 5 - post-interference recall)",
-        "Delayed recall",
-        "Recognition hits and false alarms"
-      ]
-    },
-    "game_type": "study_then_test",
-    "rules": {
-      "cycles": "repeated_lists"
-    },
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
-    "task_facets": {
-      "stimulus_modality": [
-        "auditory"
-      ],
-      "stimulus_type": [
-        "words"
-      ],
-      "task_io_device": [
-        "examiner"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "settings": [
-      "number_of_repetitions"
-    ],
-    "material": "A list of 15 unrelated words read aloud (List A), a second interference list (List B), and a recognition list mixing List A words with others.",
-    "candidates": [
-      "cand_study_then_test__test_form__free_recall_then_old_new"
-    ],
-    "variants": [
-      {
-        "variant_id": "hedvar_rey_auditory_verbal_learning__original_form",
-        "name": "Rey Auditory Verbal Learning Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
-        "rules": {
-          "interval_filler": "interference_list"
-        }
-      },
-      {
-        "variant_id": "hedvar_rey_auditory_verbal_learning__recognition_trial",
-        "name": "Recognition Trial",
-        "note": "A yes/no recognition list mixing List A, List B and new words is given after delayed recall.",
-        "rules": {
-          "interval_filler": "interference_list"
-        },
-        "hed_process_ids": [
-          "hed_recognition"
-        ],
-        "candidates": [
-          "cand_uncaptured__rey_auditory_verbal_learning_task__recognition_trial"
-        ]
-      },
-      {
-        "variant_id": "hedvar_rey_auditory_verbal_learning__shortened_ravlt",
-        "name": "Shortened RAVLT",
-        "note": "A named short form with fewer learning trials or a shorter list.",
-        "rules": {
-          "interval_filler": "interference_list"
-        }
-      },
-      {
-        "variant_id": "hedvar_rey_auditory_verbal_learning__proactive_interference_paradigm",
-        "name": "Proactive Interference Paradigm",
-        "note": "The interference list is learned before the main list instead of after it, so earlier learning's effect on later recall is measured.",
-        "candidates": [
-          "cand_uncaptured__rey_auditory_verbal_learning_task__proactive_interference_paradigm"
-        ]
-      }
-    ],
-    "source_task_numbers": [
-      53
-    ],
-    "status": "complete",
-    "families": [
-      {
-        "family_id": "recall_and_recognition",
-        "role": "primary",
-        "confidence": "high",
-        "rationale": "Repeated list learning with delayed recall"
-      }
-    ],
-    "hed_process_ids": [
-      "hed_encoding",
-      "hed_recall",
-      "hed_retrieval",
-      "hed_verbal_memory",
-      "hed_episodic_memory",
-      "hed_proactive_interference",
-      "hed_retroactive_interference"
-    ],
-    "references": [
-      {
-        "title": null,
-        "authors": "Lezak, M. D., Howieson, D. B., Bigler, E. D., & Tranel, D.",
-        "year": 2012,
-        "journal": null,
-        "venue": null,
-        "venue_type": "book",
-        "volume": null,
-        "issue": null,
-        "pages": null,
-        "ids": {
-          "doi": null,
-          "openalex_id": null,
-          "pmid": null,
-          "pmcid": null,
-          "s2_id": null,
-          "arxiv_id": null
-        },
-        "url": null,
-        "oa_status": "unknown",
-        "citation_string": "Lezak, M. D., Howieson, D. B., Bigler, E. D., & Tranel, D. (2012). *Neuropsychological Assessment* (5th ed.). Oxford University Press.",
-        "source": "crossref",
-        "confidence": "low",
-        "verified_on": "2026-09-19",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "Test performance and classification statistics for the Rey Auditory Verbal Learning Test in selected clinical samples",
-        "authors": "SCHOENBERG, M., DAWSON, K., DUFF, K., PATTON, D., SCOTT, J., & ADAMS, R.",
-        "year": 2006,
-        "journal": "Archives of Clinical Neuropsychology",
-        "venue": "Archives of Clinical Neuropsychology",
-        "venue_type": "journal",
-        "volume": "21",
-        "issue": "7",
-        "pages": "693-703",
-        "ids": {
-          "doi": "10.1016/j.acn.2006.06.010",
-          "openalex_id": "W2094384124",
-          "pmid": "16987634",
-          "pmcid": null,
-          "s2_id": "11eb6ae7f2eedf94db5001e2eaaf1517170b8a8c",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1016/j.acn.2006.06.010",
-        "oa_status": "bronze",
-        "citation_string": "Schoenberg, M. R., Dawson, K. A., Duff, K., Patton, D., Scott, J. G., & Adams, R. L. (2006). Test performance and classification statistics for the Rey Auditory Verbal Learning Test in selected clinical samples. *Archives of Clinical Neuropsychology*, 21(7), 693-703.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Everyday Memory Deficits in Children and Adolescents with PTSD: Performance on the Rivermead Behavioural Memory Test",
-        "authors": "Moradi, A. R., Doost, H. T. N., Taghavi, M. R., Yule, W., & Dalgleish, T.",
-        "year": 1999,
-        "journal": "Journal of Child Psychology and Psychiatry",
-        "venue": "Journal of Child Psychology and Psychiatry",
-        "venue_type": "journal",
-        "volume": "40",
-        "issue": "3",
-        "pages": "357-361",
-        "ids": {
-          "doi": "10.1111/1469-7610.00453",
-          "openalex_id": "W2152477998",
-          "pmid": "10190337",
-          "pmcid": null,
-          "s2_id": "563db4eae8761579fc1dcbc878f5563a2c617cf4",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1111/1469-7610.00453",
-        "oa_status": "closed",
-        "citation_string": "Moradi, A. R., Doost, H. T. N., Taghavi, M. R., Yule, W., & Dalgleish, T. (1999). Everyday memory deficits in children and adolescents with PTSD: Performance on the Rivermead Behavioural Memory Test. *Journal of Child Psychology and Psychiatry*, 40(3), 357-361.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Use of the Rey Auditory Verbal Learning Test in differentiating normal aging from Alzheimer's and Parkinson's dementia.",
-        "authors": "Tierney, M. C., Nores, A., Snow, W. G., Fisher, R. H., Zorzitto, M. L., & Reid, D. W.",
-        "year": 1994,
-        "journal": "Psychological Assessment",
-        "venue": "Psychological Assessment",
-        "venue_type": "journal",
-        "volume": "6",
-        "issue": "2",
-        "pages": "129-134",
-        "ids": {
-          "doi": "10.1037/1040-3590.6.2.129",
-          "openalex_id": "W2013308725",
-          "pmid": null,
-          "pmcid": null,
-          "s2_id": "861f0d3af7008ee7e03315622d74397c777aae3c",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1037/1040-3590.6.2.129",
-        "oa_status": "closed",
-        "citation_string": "Tierney, M. C., Nores, A., Snow, W. G., Fisher, R. H., Zorzitto, M. L., & Reid, D. W. (1994). Use of the Rey Auditory Verbal Learning Test in differentiating normal aging from Alzheimer's and Parkinson's dementia. *Psychological Assessment*, 6(2), 129-134.",
         "source": "crossref",
         "confidence": "high",
         "verified_on": "2026-04-20",
@@ -28106,7 +28485,8 @@
       {
         "variant_id": "hedvar_stroop__picture_word_interference",
         "name": "Picture-Word Interference",
-        "note": "Provisional: name and description still to be written. Before the 2026-12-13 merge the Picture-Word Interference Task record described this form: A written or spoken word is presented with each picture, and the participant names the picture while ignoring the word. A word related in meaning (cat for a picture of a dog) slows naming; a word that sounds similar (doll) speeds it.",
+        "description": "A picture of an object is shown with a written or spoken word, and the participant names the picture aloud and ignores the word.",
+        "comparison": "Pictures with a distractor word related in meaning or similar in sound against pictures with an unrelated word.",
         "rules": {
           "competitor": "irrelevant_dimension",
           "rule_asks": "identify"
@@ -35086,12 +35466,12 @@
       "Context Memory Task",
       "Source Judgment Task"
     ],
-    "short_definition": "After studying items presented in distinct contexts (speaker, location, modality, time), participants judge each item's encoding source; source accuracy dissociates contextual recollection from item familiarity.",
-    "description": "Source memory tests assess the ability to remember the contextual details of an encoding episode - not just whether an item was encountered (item memory) but where, when, how, or from whom it was learned. In the standard paradigm, items are presented under two or more source conditions (e.g., spoken by a male vs. female voice; shown on the left vs. right of the screen; read vs. imagined). At test, participants first make an old/new recognition judgment, then indicate the source of each recognized item. Source accuracy (correct source attributions conditional on item recognition) is the primary measure, dissociating recollection-based contextual retrieval from familiarity-based item recognition. Johnson's source monitoring framework (Johnson, Hashtroudi, & Lindsay, 1993) distinguishes external source monitoring (which person said it), internal source monitoring (did I do it or imagine it), and reality monitoring (internal vs. external origin). Source memory failures underlie false memories, eyewitness misattributions, and confabulation. The paradigm recruits prefrontal cortex (especially right and medial PFC for monitoring) and hippocampus (binding items to contexts), with a characteristic dissociation from item memory in aging and frontal lesion patients.",
+    "short_definition": "Studying items under distinct sources, then judging each item's source; source accuracy dissociates contextual recollection from item familiarity.",
+    "description": "Items are studied under two or more sources - a voice, a place, a list, a way of encoding - and at test the participant says which source each item came from, usually after saying whether it was studied. Source accuracy shows how well the context of an experience is kept with the item itself, and separates recollection of context from familiarity with the item. Failures of source memory underlie false memories and eyewitness errors.",
     "inclusion_test": {
       "procedure": [
-        "Items are studied under two or more contextually distinct source conditions.",
-        "At test, participants recognize studied items and judge the source (context) in which each item was encoded."
+        "Items are studied under two or more sources (a voice, a place, a list, a way of encoding).",
+        "At test, participants recognize studied items and judge the source in which each was studied."
       ],
       "manipulations": [
         "Source type (voice, spatial location, temporal position, modality, cognitive operation)",
@@ -35107,7 +35487,8 @@
         "remember/know x source interaction",
         "Source attribution errors (systematic misattributions)",
         "PFC and hippocampal activation differences"
-      ]
+      ],
+      "comparison": "Memory for the source of a studied item against memory for the item itself, and one kind of source against another."
     },
     "game_type": "study_then_test",
     "rules": {
@@ -35119,52 +35500,63 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_type": [
-        "words"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_alternatives",
       "stimulus_similarity"
     ],
-    "material": "Studied items presented under two or more sources, such as a male or a female voice or the left or the right of the screen.",
     "variants": [
       {
         "variant_id": "hedvar_source_memory__original_form",
-        "name": "Source Memory Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Voice Source Memory",
+        "description": "Words are presented in a male or a female voice. At test each word is shown, and the participant says whether it was studied and, if so, which voice said it.",
+        "comparison": "Words whose speaker is correctly named against words whose speaker is misattributed.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
             "auditory"
           ],
+          "stimulus_type": [
+            "words"
+          ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Words spoken by a male or a female voice."
       },
       {
         "variant_id": "hedvar_source_memory__spatial_source_monitoring",
         "name": "Spatial Source Monitoring",
-        "note": "Each item is studied at one of several screen positions or places and the participant reports where it was.",
+        "description": "Each item is studied at one of several positions on the screen, or in one of several places, and the participant later says where it was.",
+        "comparison": "Items placed at the correct position against items placed at the wrong one.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
           ],
+          "stimulus_type": [
+            "words"
+          ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Items shown at several screen positions or places.",
         "hed_process_ids": [
           "hed_spatial_memory"
         ]
@@ -35172,7 +35564,8 @@
       {
         "variant_id": "hedvar_source_memory__temporal_source_monitoring",
         "name": "Temporal Source Monitoring",
-        "note": "Items are studied in two or more separate lists or sessions and the participant reports which list or session each came from, so the study phase must itself be repeated lists.",
+        "description": "Items are studied in two or more separate lists or sessions, and the participant later says which list or session each item came from.",
+        "comparison": "Items assigned to the correct list against items assigned to the wrong one.",
         "rules": {
           "cycles": "repeated_lists"
         },
@@ -35181,28 +35574,49 @@
             "visual",
             "auditory"
           ],
-          "task_io_device": [
-            "headphones",
-            "keys_or_buttons",
-            "computer_screen"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_source_memory__reality_monitoring",
-        "name": "Reality Monitoring",
-        "note": "Some items are perceived and others are generated by the participant (for example completed from a word stem), and the test asks which was which.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual",
-            "auditory"
+          "stimulus_type": [
+            "words"
           ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Two or more separate lists of items."
+      },
+      {
+        "variant_id": "hedvar_source_memory__reality_monitoring",
+        "name": "Reality Monitoring",
+        "description": "Some items are seen or heard and others are made up by the participant, for example by completing a word from a stem. Later the participant says for each item which it was.",
+        "comparison": "Perceived items against self-generated items, in how often their origin is judged correctly.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "headphones",
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Words presented to the participant and words the participant generates from stems.",
         "candidates": [
           "cand_study_then_test__study_job__perceive_or_generate"
         ]
@@ -35210,18 +35624,29 @@
       {
         "variant_id": "hedvar_source_memory__internal_source_monitoring",
         "name": "Internal Source Monitoring",
-        "note": "All items are generated by the participant in one of two ways (said aloud or only thought, written or only imagined), and the test asks which way each was produced.",
+        "description": "Every item is produced by the participant in one of two ways - said aloud or only thought, written or only imagined - and the participant later says which way each was produced.",
+        "comparison": "Items produced one way against items produced the other way, in how often the production is judged correctly.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
             "auditory"
           ],
+          "stimulus_type": [
+            "words"
+          ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Items the participant says aloud or only thinks, or writes or only imagines.",
         "candidates": [
           "cand_study_then_test__study_job__generate"
         ]
@@ -35229,7 +35654,8 @@
       {
         "variant_id": "hedvar_source_memory__encoding_task_source_monitoring",
         "name": "Encoding Task Source Monitoring",
-        "note": "Each item is studied under one of two judgments (pleasantness, letter count) and the test asks which judgment was made.",
+        "description": "Each item is studied under one of two judgments, such as pleasantness or letter count, and the participant later says which judgment was made on it.",
+        "comparison": "Items judged one way against items judged the other way, in how often the judgment is recalled correctly.",
         "rules": {
           "study_job": "incidental_judgment"
         },
@@ -35238,12 +35664,22 @@
             "visual",
             "auditory"
           ],
+          "stimulus_type": [
+            "words"
+          ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Words, each judged for pleasantness or for letter count."
       }
     ],
     "source_task_numbers": [],
@@ -37310,12 +37746,13 @@
       "Galton-Crovitz Task",
       "Autobiographical Memory Test"
     ],
-    "short_definition": "Participants retrieve specific personal memories in response to cue words or structured prompts; specificity, detail, and temporal distribution of retrieved episodes index autobiographical memory function.",
-    "description": "Autobiographical memory tasks assess the ability to retrieve specific personal episodes from one's past. The Galton-Crovitz cue-word task presents generic words (e.g., 'garden,' 'river,' 'knife') and asks participants to retrieve a specific personal memory associated with each and date it. The Autobiographical Memory Interview (Kopelman, Wilson, & Baddeley, 1989) uses a structured interview format probing both personal semantic knowledge (names, addresses) and autobiographical incidents across life periods (childhood, early adulthood, recent). The Autobiographical Memory Test (Williams & Broadbent, 1986) presents positive and negative cue words and measures whether participants retrieve specific episodes (bounded in time and place) vs. overgeneral memories (categories or extended periods). Overgeneral autobiographical memory - the tendency to retrieve categorical summaries rather than specific episodes - is a robust marker of depression, PTSD, and suicidality. The temporal distribution of memories typically shows a reminiscence bump (disproportionate recall of events from ages 10-30), recency effect, and childhood amnesia gradient. The paradigm engages a distributed network including hippocampus, medial prefrontal cortex, posterior cingulate, and lateral temporal cortex.",
+    "short_definition": "Describing personal events or facts brought to mind by a cue; the specificity, detail and period of what is retrieved index autobiographical memory.",
+    "description": "The participant is given a cue - a word, a sentence, a smell or an interview question - and describes a personal event, or a fact about their own life, that it brings to mind; in one form they imagine a future event instead. The descriptions are scored for how specific and detailed they are and for the period of life they come from. A tendency to give general summaries instead of particular episodes, called overgeneral memory, is a marker of depression and post-traumatic stress.",
     "inclusion_test": {
       "procedure": [
-        "Participants retrieve specific personal memories in response to cue words, category prompts, or structured interview questions.",
-        "Retrieved memories are scored for specificity, detail, emotional content, and temporal distribution."
+        "The participant is given a cue (a word, a sentence, a smell or an interview question).",
+        "They describe a personal event, or a fact about their own life, that the cue brings to mind.",
+        "Each description is scored for specificity, detail, emotional content and period of life."
       ],
       "manipulations": [
         "Cue type (word, sentence, photograph, odor)",
@@ -37330,7 +37767,8 @@
         "Phenomenological detail ratings (vividness, emotional intensity, sensory detail)",
         "Temporal distribution (reminiscence bump, recency)",
         "Autobiographical Memory Interview scores (personal semantic + autobiographical incident)"
-      ]
+      ],
+      "comparison": "Memories cued by one kind of cue or from one period of life (positive against negative words, recent against remote years) against those of another, in how specific and detailed they are."
     },
     "game_type": "report_on_self",
     "motivators": {
@@ -37338,16 +37776,7 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "self_paced_trials",
-        "deadline_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "Cue words (such as garden, river, knife) of positive, negative or neutral valence, or structured interview questions.",
+    "task_facets": {},
     "candidates": [
       "cand_report_on_self__report_of__personal_memory",
       "cand_report_on_self__prompt__cue_word"
@@ -37355,8 +37784,9 @@
     "variants": [
       {
         "variant_id": "hedvar_autobiographical_memory__original_form",
-        "name": "Autobiographical Memory Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Cue-Word Autobiographical Memory",
+        "description": "Generic words such as garden, river or knife are shown one at a time. For each word the participant says aloud a personal memory it brings to mind and dates it.",
+        "comparison": "Specific memories against general ones, and recent memories against remote ones.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -37367,13 +37797,22 @@
           "task_io_device": [
             "computer_screen",
             "microphone"
+          ],
+          "trial_structure": [
+            "self_paced_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Generic cue words such as garden, river and knife, shown one at a time."
       },
       {
         "variant_id": "hedvar_autobiographical_memory__autobiographical_memory_test_williams_broadbent",
         "name": "Autobiographical Memory Test (Williams & Broadbent)",
-        "note": "A named clinical instrument: positive and negative cue words, an instruction to describe an event from one particular day, and specific/general/non-memory scoring.",
+        "description": "Positive and negative emotion words are shown one at a time. For each word the participant describes an event from one particular day, within a time limit, and each answer is scored as a specific memory, a general one or no memory.",
+        "comparison": "Specific events against general or missing ones, for positive against negative cue words.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -37381,19 +37820,28 @@
           "stimulus_type": [
             "words"
           ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
           "task_io_device": [
             "computer_screen",
             "microphone"
           ],
-          "emotional_aspect": [
-            "emotional_stimuli"
+          "trial_structure": [
+            "self_paced_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Positive and negative emotion words, shown one at a time."
       },
       {
         "variant_id": "hedvar_autobiographical_memory__autobiographical_memory_interview_kopelman",
         "name": "Autobiographical Memory Interview (Kopelman)",
-        "note": "A named clinical instrument: a structured spoken interview over three life periods, scored separately for personal facts and incidents.",
+        "description": "An examiner asks spoken questions about the participant's own life in three periods - childhood, early adulthood and recent years - about personal facts such as names and addresses and about particular incidents. Facts and incidents are scored separately.",
+        "comparison": "Memory for personal facts against memory for incidents, in each of the three life periods.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -37403,8 +37851,16 @@
           ],
           "task_io_device": [
             "examiner"
+          ],
+          "trial_structure": [
+            "self_paced_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A structured spoken interview with questions about personal facts and incidents from three life periods.",
         "hed_process_ids": [
           "hed_speech_perception"
         ]
@@ -37412,7 +37868,8 @@
       {
         "variant_id": "hedvar_autobiographical_memory__sentence_cue_variant",
         "name": "Sentence-Cue Variant",
-        "note": "A sentence stem such as \"A time when I felt proud was...\" replaces the single cue word, steering retrieval toward a kind of event.",
+        "description": "A sentence stem such as 'A time when I felt proud was...' is shown in place of a single word, and the participant completes it with a personal memory.",
+        "comparison": "Memories cued by stems that name one kind of event against stems that name another, in specificity and detail.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -37423,13 +37880,22 @@
           "task_io_device": [
             "computer_screen",
             "microphone"
+          ],
+          "trial_structure": [
+            "self_paced_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Sentence stems that steer retrieval towards one kind of event."
       },
       {
         "variant_id": "hedvar_autobiographical_memory__odor_cued_autobiographical_memory",
         "name": "Odor-Cued Autobiographical Memory",
-        "note": "The cue is a smell in a jar or on a strip rather than a word; the cue-then-retrieve structure is unchanged.",
+        "description": "A smell, in a jar or on a strip, is presented, and the participant describes the personal memory it brings to mind.",
+        "comparison": "Memories cued by smells against memories cued by words.",
         "task_facets": {
           "stimulus_modality": [
             "olfactory"
@@ -37439,8 +37905,16 @@
           ],
           "task_io_device": [
             "microphone"
+          ],
+          "trial_structure": [
+            "self_paced_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Odors in jars or on strips.",
         "hed_process_ids": [
           "hed_olfactory_perception"
         ]
@@ -37448,7 +37922,8 @@
       {
         "variant_id": "hedvar_autobiographical_memory__future_episodic_simulation",
         "name": "Future Episodic Simulation",
-        "note": "Given the cue word, the participant imagines and describes a specific, plausible future event instead of recalling a past one.",
+        "description": "Given a cue word, the participant imagines and describes a specific, plausible event in their own future instead of recalling one from the past.",
+        "comparison": "Imagined future events against remembered past events, in specificity and detail.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -37459,8 +37934,16 @@
           "task_io_device": [
             "computer_screen",
             "microphone"
+          ],
+          "trial_structure": [
+            "self_paced_trials",
+            "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Cue words, each used to recall a past event or to imagine a future one.",
         "candidates": [
           "cand_report_on_self__report_of__imagined_future_event"
         ]

@@ -27,9 +27,9 @@ These tasks are filed under another family and cross-listed here; the note says 
 
 | Task | Filed under | Note |
 |---|---|---|
-| [Cambridge Face Memory](../hedtsk_cambridge_face_memory.md) | [Recall and recognition memory tests](recall_and_recognition.md) | Learn then recognize faces; could be filed under perceptual judgment as a face-processing measure |
 | [Mental Rotation](../hedtsk_mental_rotation.md) | [Spatial cognition and navigation tasks](spatial_navigation.md) | Rotate objects mentally; could be filed under perceptual judgment |
 | [Navon](../hedtsk_navon.md) | [Conflict and interference tasks](conflict_and_interference.md) | Global-local interference; could be filed under perceptual judgment |
+| [Recognition Memory](../hedtsk_recognition_memory.md) | [Recall and recognition memory tests](recall_and_recognition.md) | From the Cambridge Face Memory Task, merged into this task on 2026-12-13 |
 
 ## Marked for review
 
@@ -41,9 +41,9 @@ the alternative or the doubt. Comments go to the
 
 | Task | Membership | Note |
 |---|---|---|
-| [Cambridge Face Memory](../hedtsk_cambridge_face_memory.md) | cross-listed | Learn then recognize faces; could be filed under perceptual judgment as a face-processing measure |
 | [Mental Rotation](../hedtsk_mental_rotation.md) | cross-listed | Rotate objects mentally; could be filed under perceptual judgment |
 | [Navon](../hedtsk_navon.md) | cross-listed | Global-local interference; could be filed under perceptual judgment |
+| [Recognition Memory](../hedtsk_recognition_memory.md) | cross-listed | From the Cambridge Face Memory Task, merged into this task on 2026-12-13 |
 
 ```{toctree}
 :hidden:

@@ -9,7 +9,6 @@
 | [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no risk-taking paradigm in CogPO. |
 | [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md) | related | [Action Observation Paradigm](http://www.wiki.cogpo.org/index.php?title=Action_Observation_Paradigm) | Point-light displays are viewed moving body parts; Action Observation is broader. |
 | [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md) | none | - | No body-representation class; Tactile Monitor/Discrimination is a stimulus class, not this paradigm. |
-| [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md) | related | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Face identity memory falls in Face Monitor or Discrimination; no face-memory class. |
 | [Causal Learning Task](../tasks/hedtsk_causal_learning.md) | none | - | No contingency or causal-learning class in CogPO. |
 | [Change Detection Task](../tasks/hedtsk_change_detection.md) | related | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Visual Distractor/Visual Attention lists change detection among its examples. |
 | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | none | - | No implicit-learning or search class in CogPO. |
@@ -46,7 +45,6 @@
 | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | exact | [Mental Rotation Paradigm](http://www.wiki.cogpo.org/index.php?title=Mental_Rotation_Paradigm) | Same paradigm. |
 | [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | related | [Drawing Paradigm](http://www.wiki.cogpo.org/index.php?title=Drawing_Paradigm) | Drawing Paradigm is the motor act without the mirror-reversal manipulation. |
 | [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md) | close | Auditory Oddball Paradigm | A passive auditory oddball; CogPO has no MMN class and no passive-oddball distinction. |
-| [Mnemonic Similarity Task](../tasks/hedtsk_mnemonic_similarity.md) | related | [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm) | A recognition test with lures; Cued Explicit Recognition is the nearest class. |
 | [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md) | exact | [Imagined Movement Paradigm](http://www.wiki.cogpo.org/index.php?title=Imagined_Movement_Paradigm) | Same paradigm. |
 | [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md) | exact | [Sequence Recall/Learning Paradigm](http://www.wiki.cogpo.org/index.php?title=Sequence_Recall_or_Learning_Paradigm) | Same paradigm. |
 | [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no exploration or bandit paradigm in CogPO. |
@@ -54,7 +52,6 @@
 | [N-Back Task](../tasks/hedtsk_n_back.md) | exact | [n-back Paradigm](http://www.wiki.cogpo.org/index.php?title=N-back_Paradigm) | Same paradigm. |
 | [Navon Task](../tasks/hedtsk_navon.md) | none | - | No global/local or hierarchical-stimulus class in CogPO. |
 | [Oddball Task](../tasks/hedtsk_oddball.md) | exact | [Oddball Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Oddball_Discrimination_Paradigm) | Same paradigm; CogPO's auditory and visual subclasses are Catalog variations. |
-| [Old/New Recognition Memory Task](../tasks/hedtsk_old_new_recognition_memory.md) | exact | [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm) | Cued Explicit Recognition is old/new recognition of a studied list. |
 | [Operation Span Task](../tasks/hedtsk_operation_span.md) | none | - | No complex-span class in CogPO. |
 | [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md) | exact | [Paired Associate Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Paired_Associate_Recall_Paradigm) | Same paradigm. |
 | [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md) | close | [Classical Conditioning Paradigm](http://www.wiki.cogpo.org/index.php?title=Classical_Conditioning_Paradigm) | Classical Conditioning Paradigm is the class; fear conditioning is one member. |
@@ -72,11 +69,11 @@
 | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | related | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Target detection in a rapid stream falls in Visual Distractor/Visual Attention. |
 | [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md) | related | [Deductive Reasoning Paradigm](http://www.wiki.cogpo.org/index.php?title=Deductive_Reasoning_Paradigm) | Deductive Reasoning is defined loosely enough to admit matrix reasoning, which is inductive. |
 | [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md) | close | [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) | A theory-of-mind task; False Belief is the class's primary Catalog match. |
+| [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | exact | [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm) | Cued Explicit Recognition is old/new recognition of a studied list. |
 | [Remember/Know Task](../tasks/hedtsk_remember_know.md) | related | [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm) | A recognition test with a phenomenological judgement; Cued Explicit Recognition is the nearest class. |
 | [Remote Associates Task](../tasks/hedtsk_remote_associates.md) | none | - | No insight or creativity class in CogPO. |
 | [Rest Task](../tasks/hedtsk_rest.md) | exact | [Rest Paradigm](http://www.wiki.cogpo.org/index.php?title=Rest_Paradigm) | Same paradigm. |
 | [Reversal Learning Task](../tasks/hedtsk_reversal_learning.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no reversal paradigm in CogPO. |
-| [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | close | [Free Word List Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Free_Word_List_Recall_Paradigm) | Multi-trial free recall of a word list; Free Word List Recall is the class. |
 | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | none | - | CogPO has no risky-choice or gambling class. |
 | [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md) | none | - | No CogPO class names this task. |
 | [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md) | related | [Encoding Paradigm](http://www.wiki.cogpo.org/index.php?title=Encoding_Paradigm) | An intentional encoding task with a self-reference manipulation; Encoding Paradigm is the phase, not a task. |

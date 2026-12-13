@@ -466,7 +466,7 @@ Base game `respond_to_rule[competitor=previous_rule,rule_source=learned_from_fee
 
 ## Study, then be tested
 
-The player takes material in, holds it over an interval, then shows what they kept. Game type <a href="vocabulary.html#game-study-then-test">study then test</a>; 22 tasks.
+The player takes material in, holds it over an interval, then shows what they kept. Game type <a href="vocabulary.html#game-study-then-test">study then test</a>; 19 tasks.
 
 ### [Artificial Grammar Learning](hedtsk_artificial_grammar_learning.md)
 
@@ -476,13 +476,6 @@ Base game `study_then_test`. Every rule takes the default of the game type.
 - <a href="hedtsk_artificial_grammar_learning.html#variation-string-production">String Production</a>
 - <a href="hedtsk_artificial_grammar_learning.html#variation-sequential-agl">Sequential AGL</a>
 - <a href="hedtsk_artificial_grammar_learning.html#variation-cross-modal-agl">Cross-Modal AGL</a>
-
-### [Cambridge Face Memory](hedtsk_cambridge_face_memory.md)
-
-Base game `study_then_test[test_form=forced_choice]`. *What form does the test take?* Pick the studied item from a set of alternatives.
-
-- <a href="hedtsk_cambridge_face_memory.html#variation-cambridge-face-memory-task-original-form">Cambridge Face Memory Task, original form</a>
-- <a href="hedtsk_cambridge_face_memory.html#variation-cfmt-cars">CFMT-Cars</a>
 
 ### [Causal Learning](hedtsk_causal_learning.md)
 
@@ -536,10 +529,14 @@ Base game `study_then_test[inserted_judgment=after_failed_recall,studied_materia
 
 Base game `study_then_test[retention_interval=seconds,test_form=free_recall]`. *How long is it held?* The material is held for seconds. *What form does the test take?* Recall as much as possible, in any order.
 
-- <a href="hedtsk_free_recall.html#variation-free-recall-task-original-form">Free Recall Task, original form</a>
+- <a href="hedtsk_free_recall.html#variation-immediate-free-recall">Immediate Free Recall</a>
 - <a href="hedtsk_free_recall.html#variation-delayed-free-recall-dfr">Delayed Free Recall (DFR)</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a> (base: nothing)
 - <a href="hedtsk_free_recall.html#variation-final-free-recall">Final Free Recall</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a> (base: seconds)
 - <a href="hedtsk_free_recall.html#variation-externalized-free-recall">Externalized Free Recall</a>
+- <a href="hedtsk_free_recall.html#variation-ravlt">RAVLT</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
+- <a href="hedtsk_free_recall.html#variation-recognition-trial">Recognition Trial</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
+- <a href="hedtsk_free_recall.html#variation-shortened-ravlt">Shortened RAVLT</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
+- <a href="hedtsk_free_recall.html#variation-proactive-interference-paradigm">Proactive Interference Paradigm</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
 
 ### [Judgment-of-Learning](hedtsk_judgment_of_learning.md)
 
@@ -567,17 +564,6 @@ Base game `study_then_test[retention_interval=seconds,studied_material=sequence_
 - <a href="hedtsk_memory_span.html#variation-walking-corsi-large-scale">Walking Corsi (large-scale)</a>
 - <a href="hedtsk_memory_span.html#variation-sequential-vs-simultaneous-presentation">Sequential vs. Simultaneous Presentation</a>
 
-### [Mnemonic Similarity](hedtsk_mnemonic_similarity.md)
-
-Base game `study_then_test[study_job=incidental_judgment]`. *What does the player do while studying?* The player makes a judgment about each item, not knowing a test is coming.
-
-- <a href="hedtsk_mnemonic_similarity.html#variation-mnemonic-similarity-task-original-form">Mnemonic Similarity Task, original form</a>
-- <a href="hedtsk_mnemonic_similarity.html#variation-scene-mst">Scene MST</a>
-- <a href="hedtsk_mnemonic_similarity.html#variation-continuous-mst">Continuous MST</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a> (base: minutes); study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-merged">merged</a> (base: separate)
-- <a href="hedtsk_mnemonic_similarity.html#variation-mst-for-faces">MST for Faces</a>
-- <a href="hedtsk_mnemonic_similarity.html#variation-spatial-mst">Spatial MST</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a> (base: items)
-- <a href="hedtsk_mnemonic_similarity.html#variation-short-delay-vs-long-delay-mst">Short-Delay vs. Long-Delay MST</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-hours-or-days">hours or days</a> (base: minutes)
-
 ### [Multiple Object Tracking](hedtsk_multiple_object_tracking.md)
 
 Base game `study_then_test[retention_interval=seconds,test_form=forced_choice] + hedtsk_fixate(throughout)`. *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played).
@@ -587,16 +573,6 @@ Base game `study_then_test[retention_interval=seconds,test_form=forced_choice] +
 - <a href="hedtsk_multiple_object_tracking.html#variation-3d-mot-neurotracker">3D MOT (NeuroTracker)</a>
 - <a href="hedtsk_multiple_object_tracking.html#variation-probe-based-mot">Probe-Based MOT</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a> (base: forced choice)
 - <a href="hedtsk_multiple_object_tracking.html#variation-auditory-mot-analogs">Auditory MOT Analogs</a>
-
-### [Old/New Recognition Memory](hedtsk_old_new_recognition_memory.md)
-
-Base game `study_then_test[test_form=old_new]`. *What form does the test take?* Say whether each item was studied.
-
-- <a href="hedtsk_old_new_recognition_memory.html#variation-old-new-recognition-memory-task-original-form">Old/New Recognition Memory Task, original form</a>
-- <a href="hedtsk_old_new_recognition_memory.html#variation-associative-recognition">Associative Recognition</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a> (base: items)
-- <a href="hedtsk_old_new_recognition_memory.html#variation-forced-choice-recognition">Forced-Choice Recognition</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a> (base: old new)
-- <a href="hedtsk_old_new_recognition_memory.html#variation-continuous-recognition">Continuous Recognition</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a> (base: minutes); study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-merged">merged</a> (base: separate)
-- <a href="hedtsk_old_new_recognition_memory.html#variation-drm-deese-roediger-mcdermott-false-memory-variant">DRM (Deese-Roediger-McDermott) False Memory Variant</a>
 
 ### [Operation Span](hedtsk_operation_span.md)
 
@@ -612,7 +588,7 @@ Base game `study_then_test[interval_filler=distraction,retention_interval=second
 
 Base game `study_then_test[studied_material=pairs]`. *What is studied?* Pairs of items to be linked.
 
-- <a href="hedtsk_paired_associates_learning.html#variation-paired-associates-learning-task-original-form">Paired Associates Learning Task, original form</a>
+- <a href="hedtsk_paired_associates_learning.html#variation-word-paired-associates">Word Paired Associates</a>
 - <a href="hedtsk_paired_associates_learning.html#variation-face-name-paired-associates">Face-Name Paired Associates</a>
 - <a href="hedtsk_paired_associates_learning.html#variation-object-location-pairs">Object-Location Pairs</a>
 - <a href="hedtsk_paired_associates_learning.html#variation-cantab-pal">CANTAB PAL</a>
@@ -628,22 +604,31 @@ Base game `study_then_test + respond_to_rule(throughout)`. Every rule takes the 
 - <a href="hedtsk_prospective_memory.html#variation-prospective-memory-task-original-form">Prospective Memory Task, original form</a>
 - <a href="hedtsk_prospective_memory.html#variation-naturalistic-pm">Naturalistic PM</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-hours-or-days">hours or days</a> (base: minutes)
 
+### [Recognition Memory](hedtsk_recognition_memory.md)
+
+Base game `study_then_test[test_form=old_new]`. *What form does the test take?* Say whether each item was studied.
+
+- <a href="hedtsk_recognition_memory.html#variation-word-old-new-recognition">Word Old/New Recognition</a>
+- <a href="hedtsk_recognition_memory.html#variation-associative-recognition">Associative Recognition</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a> (base: items)
+- <a href="hedtsk_recognition_memory.html#variation-forced-choice-recognition">Forced-Choice Recognition</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a> (base: old new)
+- <a href="hedtsk_recognition_memory.html#variation-continuous-recognition">Continuous Recognition</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a> (base: minutes); study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-merged">merged</a> (base: separate)
+- <a href="hedtsk_recognition_memory.html#variation-drm-deese-roediger-mcdermott-false-memory-variant">DRM (Deese-Roediger-McDermott) False Memory Variant</a>
+- <a href="hedtsk_recognition_memory.html#variation-cfmt-faces">CFMT-Faces</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a> (base: old new)
+- <a href="hedtsk_recognition_memory.html#variation-cfmt-cars">CFMT-Cars</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a> (base: old new)
+- <a href="hedtsk_recognition_memory.html#variation-object-mst">Object MST</a> - another game: study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a> (base: view)
+- <a href="hedtsk_recognition_memory.html#variation-scene-mst">Scene MST</a> - another game: study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a> (base: view)
+- <a href="hedtsk_recognition_memory.html#variation-continuous-mst">Continuous MST</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a> (base: minutes); study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-merged">merged</a> (base: separate); study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a> (base: view)
+- <a href="hedtsk_recognition_memory.html#variation-mst-for-faces">MST for Faces</a> - another game: study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a> (base: view)
+- <a href="hedtsk_recognition_memory.html#variation-spatial-mst">Spatial MST</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a> (base: items); study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a> (base: view)
+- <a href="hedtsk_recognition_memory.html#variation-short-delay-vs-long-delay-mst">Short-Delay vs. Long-Delay MST</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-hours-or-days">hours or days</a> (base: minutes); study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a> (base: view)
+
 ### [Remember/Know](hedtsk_remember_know.md)
 
 Base game `study_then_test[test_form=old_new_remember_know]`. *What form does the test take?* Say whether each item was studied and, if so, whether it is remembered or only known.
 
-- <a href="hedtsk_remember_know.html#variation-remember-know-task-original-form">Remember/Know Task, original form</a>
+- <a href="hedtsk_remember_know.html#variation-word-remember-know">Word Remember/Know</a>
 - <a href="hedtsk_remember_know.html#variation-remember-know-with-source-memory">Remember/Know with Source Memory</a>
 - <a href="hedtsk_remember_know.html#variation-associative-remember-know">Associative Remember/Know</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a> (base: items)
-
-### [Rey Auditory Verbal Learning](hedtsk_rey_auditory_verbal_learning.md)
-
-Base game `study_then_test[cycles=repeated_lists,interval_filler=interference_list]`. *How many study-test rounds?* The same material is studied and tested again over several rounds. *What fills the interval?* Another list to learn fills the interval.
-
-- <a href="hedtsk_rey_auditory_verbal_learning.html#variation-rey-auditory-verbal-learning-task-original-form">Rey Auditory Verbal Learning Task, original form</a>
-- <a href="hedtsk_rey_auditory_verbal_learning.html#variation-recognition-trial">Recognition Trial</a>
-- <a href="hedtsk_rey_auditory_verbal_learning.html#variation-shortened-ravlt">Shortened RAVLT</a>
-- <a href="hedtsk_rey_auditory_verbal_learning.html#variation-proactive-interference-paradigm">Proactive Interference Paradigm</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a> (base: interference list)
 
 ### [Self-Referential Encoding](hedtsk_self_referential_encoding.md)
 
@@ -658,7 +643,7 @@ Base game `study_then_test[retention_interval=surprise,study_job=self_reference_
 
 Base game `study_then_test[studied_material=items_with_context,test_form=source_attribution]`. *What is studied?* Items together with where or how each was presented. *What form does the test take?* Say where or how each item was studied.
 
-- <a href="hedtsk_source_memory.html#variation-source-memory-task-original-form">Source Memory Task, original form</a>
+- <a href="hedtsk_source_memory.html#variation-voice-source-memory">Voice Source Memory</a>
 - <a href="hedtsk_source_memory.html#variation-spatial-source-monitoring">Spatial Source Monitoring</a>
 - <a href="hedtsk_source_memory.html#variation-temporal-source-monitoring">Temporal Source Monitoring</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one)
 - <a href="hedtsk_source_memory.html#variation-reality-monitoring">Reality Monitoring</a>
@@ -1076,7 +1061,7 @@ The player reports an internal state, a timing, or a memory of their own. Game t
 
 Base game `report_on_self`. Same base game as [Heartbeat Detection Task](hedtsk_heartbeat_detection.md), [Intentional Binding Task](hedtsk_intentional_binding.md), [Take Questionnaire Task](hedtsk_take_questionnaire.md).
 
-- <a href="hedtsk_autobiographical_memory.html#variation-autobiographical-memory-task-original-form">Autobiographical Memory Task, original form</a>
+- <a href="hedtsk_autobiographical_memory.html#variation-cue-word-autobiographical-memory">Cue-Word Autobiographical Memory</a>
 - <a href="hedtsk_autobiographical_memory.html#variation-autobiographical-memory-test-williams-broadbent">Autobiographical Memory Test (Williams &amp; Broadbent)</a>
 - <a href="hedtsk_autobiographical_memory.html#variation-autobiographical-memory-interview-kopelman">Autobiographical Memory Interview (Kopelman)</a>
 - <a href="hedtsk_autobiographical_memory.html#variation-sentence-cue-variant">Sentence-Cue Variant</a>
