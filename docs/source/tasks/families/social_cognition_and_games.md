@@ -35,7 +35,7 @@ These tasks are filed under another family and cross-listed here; the note says 
 
 | Task | Filed under | Note |
 |---|---|---|
-| [Facial Expression Judgment](../hedtsk_facial_emotion_recognition.md) | [Emotion elicitation and regulation tasks](emotion.md) | From the Reading the Mind in the Eyes Task, merged into this task on 2026-12-13 |
+| [Face Processing](../hedtsk_face_processing.md) | [Perceptual judgment and psychophysics tasks](perceptual_judgment.md) | From the Facial Expression Judgment Task, merged into this task on 2026-12-14 |
 | [Weapons Identification](../hedtsk_weapons_identification.md) | [Conflict and interference tasks](conflict_and_interference.md) | Race prime creates a congruence effect on categorization; could be filed under social cognition |
 
 ## Marked for review
@@ -48,7 +48,7 @@ the alternative or the doubt. Comments go to the
 
 | Task | Membership | Note |
 |---|---|---|
-| [Facial Expression Judgment](../hedtsk_facial_emotion_recognition.md) | cross-listed | From the Reading the Mind in the Eyes Task, merged into this task on 2026-12-13 |
+| [Face Processing](../hedtsk_face_processing.md) | cross-listed | From the Facial Expression Judgment Task, merged into this task on 2026-12-14 |
 | [Weapons Identification](../hedtsk_weapons_identification.md) | cross-listed | Race prime creates a congruence effect on categorization; could be filed under social cognition |
 
 ```{toctree}

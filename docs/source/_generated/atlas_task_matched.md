@@ -41,9 +41,9 @@
 | [reappraisal task](https://www.cognitiveatlas.org/task/id/trm_4f2420b042165) | `exact` | [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md) | - | Atlas entry names Reinterpretation/Reappraisal, recorded here as the standard form. |
 | [Eriksen flanker task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a4f) | `exact` | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [multi-source interference task](https://www.cognitiveatlas.org/task/id/trm_5696b61ff253e) | `related` | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | - | MSIT combines flanker, Simon and Stroop conflict; not a listed flanker variation |
-| [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | `close` | [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [facial expression of emotion](https://www.cognitiveatlas.org/task/id/tsk_4HuWbAQzF0tgZ) | `close` | [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Facial expression of emotion |
-| [Penn Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_56a2a6ce24586) | `close` | [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Penn implementation |
+| [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | `close` | [Face Processing Task](../tasks/hedtsk_face_processing.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [facial expression of emotion](https://www.cognitiveatlas.org/task/id/tsk_4HuWbAQzF0tgZ) | `close` | [Face Processing Task](../tasks/hedtsk_face_processing.md) | - | Facial expression of emotion |
+| [Penn Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_56a2a6ce24586) | `close` | [Face Processing Task](../tasks/hedtsk_face_processing.md) | - | Penn implementation |
 | [false belief task](https://www.cognitiveatlas.org/task/id/trm_4f2456027809f) | `exact` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [False Belief task](https://www.cognitiveatlas.org/task/id/trm_5845a809e30d5) | `exact` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Duplicate of trm_4f2456027809f |
 | [theory of mind task](https://www.cognitiveatlas.org/task/id/trm_4c8a8467304e2) | `close` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Generic theory-of-mind entry |

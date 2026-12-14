@@ -22,8 +22,7 @@
 | [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md) | `none` | - | No effort-based entry; value-based decision making is a different construct |
 | [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md) | `exact` | [Emotion Regulation Task](https://www.cognitiveatlas.org/task/id/trm_56bbea82c12bb) | 510-char definition but zero concepts |
 | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | `exact` | [Eriksen flanker task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a4f) | - |
-| [Face Processing Task](../tasks/hedtsk_face_processing.md) | `none` | - | Atlas has generic fMRI localizer entries but no face or FFA localizer |
-| [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | `close` | [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | Atlas Emotion Recognition Task is not Ekman-faces specific |
+| [Face Processing Task](../tasks/hedtsk_face_processing.md) | `close` | [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | Atlas Emotion Recognition Task matches the expression forms; Atlas has no face or FFA localizer |
 | [False Belief Task](../tasks/hedtsk_false_belief.md) | `exact` | [false belief task](https://www.cognitiveatlas.org/task/id/trm_4f2456027809f) | Duplicated in the Atlas as trm_5845a809e30d5 |
 | [Free Recall Task](../tasks/hedtsk_free_recall.md) | `close` | [recall test](https://www.cognitiveatlas.org/task/id/trm_4f2411c91ae5e) | Atlas recall test is generic; the Rey Auditory Verbal Learning Task is a variation |
 | [Go/No-Go Task](../tasks/hedtsk_go_no_go.md) | `exact` | [go/no-go task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a93) | - |

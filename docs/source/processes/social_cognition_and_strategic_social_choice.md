@@ -95,7 +95,7 @@ Coordinated focus by two or more agents on the same object or event, involving s
 
 Representation of another's viewpoint, visual or cognitive.
 
-**Tasks that engage this process:** [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md), [Dictator Game Task](../tasks/hedtsk_dictator_game.md), [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md), [False Belief Task](../tasks/hedtsk_false_belief.md), [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md), [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md), [Trust Game Task](../tasks/hedtsk_trust_game.md)
+**Tasks that engage this process:** [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md), [Dictator Game Task](../tasks/hedtsk_dictator_game.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [False Belief Task](../tasks/hedtsk_false_belief.md), [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md), [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md), [Trust Game Task](../tasks/hedtsk_trust_game.md)
 
 **Further references**
 
@@ -155,7 +155,7 @@ Choice involving other agents and their preferences, often in strategic settings
 
 Visual perception of socially relevant stimuli, including faces, bodies, and actions.
 
-**Tasks that engage this process:** [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md), [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md), [False Belief Task](../tasks/hedtsk_false_belief.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Wason Selection Task](../tasks/hedtsk_wason_selection.md)
+**Tasks that engage this process:** [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md), [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [False Belief Task](../tasks/hedtsk_false_belief.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Wason Selection Task](../tasks/hedtsk_wason_selection.md)
 
 **Fundamental references**
 

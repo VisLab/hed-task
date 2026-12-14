@@ -222,7 +222,7 @@ trm_4b749b8829eee	embedded figures test	258	3	paradigm	none						Experimental pa
 trm_551efd8a98162	emotion expression identification	100	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_A1AEVp7clZsCB	Emotion Identification Task	511	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_550b5b066d37b	emotion processing fMRI task paradigm	1117	5	imaging_protocol	none						Imaging protocol label, not an experimental paradigm
-trm_50f734f86b11a	Emotion Recognition Task	867	2	paradigm	close	task	hedtsk_facial_emotion_recognition	Facial Expression Judgment Task			Primary match from hed_task_to_atlas.tsv
+trm_50f734f86b11a	Emotion Recognition Task	867	2	paradigm	close	task	hedtsk_face_processing	Face Processing Task			Primary match from hed_task_to_atlas.tsv
 trm_56bbead1a7ed4	Emotion Regulation Questionnaire	250	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 tsk_EeJGKBAbpHkIm	Emotion Regulation Strategies Scale	471		questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_56bbea82c12bb	Emotion Regulation Task	510		paradigm	exact	task	hedtsk_emotion_regulation	Emotion Regulation Task			Primary match from hed_task_to_atlas.tsv
@@ -248,7 +248,7 @@ trm_4f2421a62cdf8	face working memory task	212		paradigm	none						Face working 
 tsk_xQrUFIhZsBUFE	Facial Expression Display Task	115		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_02fiuOOFboHmh	facial expression observation	57		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_JaF5u33GgYRT3	Facial Expression Observing Task	143		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-tsk_4HuWbAQzF0tgZ	facial expression of emotion	64		paradigm	close	task	hedtsk_facial_emotion_recognition	Facial Expression Judgment Task			Facial expression of emotion
+tsk_4HuWbAQzF0tgZ	facial expression of emotion	64		paradigm	close	task	hedtsk_face_processing	Face Processing Task			Facial expression of emotion
 trm_5090b32d6b376	facial recognition task	213		paradigm	none						Face identity recognition, not emotion recognition
 tsk_4a57abb949a78	Fagerstrom Test for Nicotine Dependence	84		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4f2456027809f	false belief task	625	1	paradigm	exact	task	hedtsk_false_belief	False Belief Task			Primary match from hed_task_to_atlas.tsv
@@ -538,7 +538,7 @@ tsk_osfnJ7DNe8DB0	Pearlin Mastery Scale	402	2	questionnaire	close	task	hedtsk_ta
 trm_50b55d8a6da00	PEBL Perceptual Vigilance Task	340	1	paradigm	close	task	hedtsk_psychomotor_vigilance	Psychomotor Vigilance Task			Primary match from hed_task_to_atlas.tsv
 trm_50f9952c2311a	Penn Conditional Exclusion Test	606	1	battery	none						Standardized test battery, outside the catalog's scope
 trm_4b4a537644d76	Penn continuous performance task	550	3	battery	close	task	hedtsk_oddball	Oddball Task			Penn implementation of a continuous performance test, a variation of the Oddball Task
-trm_56a2a6ce24586	Penn Emotion Recognition Task	709	1	battery	close	task	hedtsk_facial_emotion_recognition	Facial Expression Judgment Task			Penn implementation
+trm_56a2a6ce24586	Penn Emotion Recognition Task	709	1	battery	close	task	hedtsk_face_processing	Face Processing Task			Penn implementation
 trm_50f99e56117fe	Penn Face Memory Test	335	1	battery	close	task	hedtsk_recognition_memory	Recognition Memory Task			Penn face memory instrument
 trm_56a2a622cdfbd	Penn Facial Memory Test Delayed Memory	703		battery	none						Standardized test battery, outside the catalog's scope
 trm_569fc84bd541d	Penn Fractal N-Back	746	2	battery	none						Standardized test battery, outside the catalog's scope

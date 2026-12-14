@@ -21,8 +21,7 @@ hedtsk_dot_probe	Dot-Probe Task	close	trm_50df0d8dc717b	attention bias	217		1	At
 hedtsk_effort_based_decision_making	Effort-Based Decision-Making Task	none						No effort-based entry; value-based decision making is a different construct
 hedtsk_emotion_regulation	Emotion Regulation Task	exact	trm_56bbea82c12bb	Emotion Regulation Task	510		2	510-char definition but zero concepts
 hedtsk_eriksen_flanker	Eriksen Flanker Task	exact	tsk_4a57abb949a4f	Eriksen flanker task	536	7	2	
-hedtsk_face_processing	Face Processing Task	none						Atlas has generic fMRI localizer entries but no face or FFA localizer
-hedtsk_facial_emotion_recognition	Facial Expression Judgment Task	close	trm_50f734f86b11a	Emotion Recognition Task	867	2	3	Atlas Emotion Recognition Task is not Ekman-faces specific
+hedtsk_face_processing	Face Processing Task	close	trm_50f734f86b11a	Emotion Recognition Task	867	2	3	Atlas Emotion Recognition Task matches the expression forms; Atlas has no face or FFA localizer
 hedtsk_false_belief	False Belief Task	exact	trm_4f2456027809f	false belief task	625	1	3	Duplicated in the Atlas as trm_5845a809e30d5
 hedtsk_free_recall	Free Recall Task	close	trm_4f2411c91ae5e	recall test	83	1	7	Atlas recall test is generic; the Rey Auditory Verbal Learning Task is a variation
 hedtsk_go_no_go	Go/No-Go Task	exact	tsk_4a57abb949a93	go/no-go task	389	3	4	

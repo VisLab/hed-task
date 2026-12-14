@@ -1131,7 +1131,7 @@
         "relation": "base_form",
         "hedtsk_id": "hedtsk_delayed_match_to_sample",
         "hedvar_id": "",
-        "note": "Delayed match-to-sample with emotional faces matched on their emotion, and shape trials as a control. The undelayed original Hariri task would be the Expression Matching variant of Facial Emotion Recognition (hedvar_facial_emotion_recognition__expression_matching); the delay added here makes it a memory game."
+        "note": "Delayed match-to-sample with emotional faces matched on their emotion, and shape trials as a control. The undelayed original Hariri task would be the Expression Matching variant of Facial Emotion Recognition (hedvar_face_processing__expression_matching); the delay added here makes it a memory game."
       },
       "processes": [
         {

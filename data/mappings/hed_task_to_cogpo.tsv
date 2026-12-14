@@ -22,7 +22,6 @@ hedtsk_effort_based_decision_making	Effort-Based Decision-Making Task	related	CO
 hedtsk_emotion_regulation	Emotion Regulation Task	none						No emotion-regulation class in CogPO.
 hedtsk_eriksen_flanker	Eriksen Flanker Task	exact	COGPO_00059	Flanker Task Paradigm	owl	287	1	Same paradigm.
 hedtsk_face_processing	Face Processing Task	close	COGPO_00057	Face Monitor or Discrimination Paradigm	owl	345	1	Passive face viewing is the first case of Face Monitor or Discrimination.
-hedtsk_facial_emotion_recognition	Facial Expression Judgment Task	close	COGPO_00057	Face Monitor or Discrimination Paradigm	owl	345		Emotion discrimination is one case of Face Monitor or Discrimination.
 hedtsk_false_belief	False Belief Task	close	COGPO_00104	Theory of Mind Task Paradigm	owl	248	1	Theory of Mind Task Paradigm is the class; False Belief is its standard instance.
 hedtsk_free_recall	Free Recall Task	exact	COGPO_00061	Free Word List Recall Paradigm	owl	175	2	Same paradigm.
 hedtsk_go_no_go	Go/No-Go Task	exact	COGPO_00054	Go/No-Go Paradigm	owl	295	1	Same paradigm.

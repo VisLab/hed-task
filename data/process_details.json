@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 98,
+  "total_tasks": 97,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -3346,8 +3346,8 @@
           "canonical_name": "Eriksen Flanker Task"
         },
         {
-          "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Expression Judgment Task"
+          "hedtsk_id": "hedtsk_face_processing",
+          "canonical_name": "Face Processing Task"
         },
         {
           "hedtsk_id": "hedtsk_go_no_go",
@@ -3790,10 +3790,6 @@
           "canonical_name": "Face Processing Task"
         },
         {
-          "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Expression Judgment Task"
-        },
-        {
           "hedtsk_id": "hedtsk_paired_associates_learning",
           "canonical_name": "Paired Associates Learning Task"
         },
@@ -3814,7 +3810,7 @@
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 9,
+      "task_count": 8,
       "references": [
         {
           "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception",
@@ -9960,8 +9956,8 @@
           "canonical_name": "Eriksen Flanker Task"
         },
         {
-          "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Expression Judgment Task"
+          "hedtsk_id": "hedtsk_face_processing",
+          "canonical_name": "Face Processing Task"
         },
         {
           "hedtsk_id": "hedtsk_go_no_go",
@@ -13855,8 +13851,8 @@
           "canonical_name": "Dictator Game Task"
         },
         {
-          "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Expression Judgment Task"
+          "hedtsk_id": "hedtsk_face_processing",
+          "canonical_name": "Face Processing Task"
         },
         {
           "hedtsk_id": "hedtsk_false_belief",
@@ -14175,8 +14171,8 @@
           "canonical_name": "Eriksen Flanker Task"
         },
         {
-          "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Expression Judgment Task"
+          "hedtsk_id": "hedtsk_face_processing",
+          "canonical_name": "Face Processing Task"
         },
         {
           "hedtsk_id": "hedtsk_false_belief",

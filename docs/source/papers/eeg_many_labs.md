@@ -608,7 +608,7 @@ Eimer, M., Holmes, A., & McGlone, F. P. (2003). The role of spatial attention in
 **Emotion task**
 
 - Game type: Respond under a rule
-- Catalog: new variant of [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md)
+- Catalog: new variant of [Face Processing Task](../tasks/hedtsk_face_processing.md)
 - Rules: competitor: none; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: faces, shapes; emotional aspect: emotional stimuli, explicit emotion task; social aspect: social stimuli; task io device: keys or buttons, computer screen; trial structure: fixed time trials, blocked trials, interleaved trials

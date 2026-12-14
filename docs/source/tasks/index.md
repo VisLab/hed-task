@@ -1,6 +1,6 @@
 # Tasks
 
-The task catalog holds 98 traditional cognitive and behavioral neuroscience tasks, the
+The task catalog holds 97 traditional cognitive and behavioral neuroscience tasks, the
 starting point of the HED task models. They were drawn from the Cognitive Atlas, with gaps
 filled from the literature, and each is modeled as a game. Each task page gives the canonical
 name and aliases, a description, the game model of the base form of the task (its game
@@ -15,7 +15,7 @@ other axis, and the two cross-link. Families are organizational, not a hierarchy
 task has one **primary** family, where its page is filed, and may be cross-listed under
 others as a **secondary** member; 19 tasks are cross-listed at present. The
 assignments are curation decisions and are expected to change as the task catalog grows;
-22 memberships are marked `review`. The
+23 memberships are marked `review`. The
 [task family assignment rules](../methods/task_criteria/06_task_family_assignment.md)
 say how families are assigned.
 
@@ -56,7 +56,7 @@ Ways in:
 | [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md) | 9 | - |
 | [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md) | 6 | - |
 | [Social cognition and social choice tasks](families/social_cognition_and_games.md) | 6 | 2 |
-| [Emotion elicitation and regulation tasks](families/emotion.md) | 3 | 1 |
+| [Emotion elicitation and regulation tasks](families/emotion.md) | 2 | 2 |
 | [Language comprehension and production tasks](families/language.md) | 7 | 2 |
 | [Spatial cognition and navigation tasks](families/spatial_navigation.md) | 3 | - |
 | [Spontaneous thought tasks](families/spontaneous_thought.md) | 2 | 1 |

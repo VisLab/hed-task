@@ -23,7 +23,6 @@
 | [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md) | none | - | No emotion-regulation class in CogPO. |
 | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | exact | [Flanker Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Flanker_Task_Paradigm) | Same paradigm. |
 | [Face Processing Task](../tasks/hedtsk_face_processing.md) | close | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Passive face viewing is the first case of Face Monitor or Discrimination. |
-| [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | close | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Emotion discrimination is one case of Face Monitor or Discrimination. |
 | [False Belief Task](../tasks/hedtsk_false_belief.md) | close | [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) | Theory of Mind Task Paradigm is the class; False Belief is its standard instance. |
 | [Free Recall Task](../tasks/hedtsk_free_recall.md) | exact | [Free Word List Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Free_Word_List_Recall_Paradigm) | Same paradigm. |
 | [Go/No-Go Task](../tasks/hedtsk_go_no_go.md) | exact | [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm) | Same paradigm. |

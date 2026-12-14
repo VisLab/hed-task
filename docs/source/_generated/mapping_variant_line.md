@@ -1,1 +1,1 @@
-Of the 561 variants in the Catalog, 33 have an Atlas entry of their own, belonging to 22 tasks; 36 Atlas entries resolve to a variant rather than to a task, and are counted among the matched entries above.
+Of the 562 variants in the Catalog, 33 have an Atlas entry of their own, belonging to 22 tasks; 36 Atlas entries resolve to a variant rather than to a task, and are counted among the matched entries above.

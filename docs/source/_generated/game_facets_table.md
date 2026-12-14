@@ -2,7 +2,7 @@
 |---|---|---|---|
 | <a href="tasks/vocabulary.html#facet-stimulus-modality">Stimulus modality</a> | Which sense does the stimulus reach? | 8 | 0 |
 | <a href="tasks/vocabulary.html#facet-stimulus-type">Stimulus type</a> | What is the stimulus made of? | 41 | 0 |
-| <a href="tasks/vocabulary.html#facet-emotional-aspect">Emotional aspect</a> | How is emotion built into the experiment? | 4 | 2 |
+| <a href="tasks/vocabulary.html#facet-emotional-aspect">Emotional aspect</a> | How is emotion built into the experiment? | 4 | 1 |
 | <a href="tasks/vocabulary.html#facet-social-aspect">Social aspect</a> | How are other people built into the experiment? | 4 | 0 |
 | <a href="tasks/vocabulary.html#facet-deception">Deception</a> | Is the participant misled about the task? | 3 | 0 |
 | <a href="tasks/vocabulary.html#facet-task-io-device">Task I/O device</a> | What equipment delivers the task and collects the response? | 24 | 0 |

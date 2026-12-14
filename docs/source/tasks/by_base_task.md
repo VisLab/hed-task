@@ -40,7 +40,7 @@ Base game `respond_to_rule[competitor=neighbouring_items,cue=location_cue] + hol
 
 ### [Biological Motion Perception](hedtsk_biological_motion_perception.md)
 
-Base game `respond_to_rule`. Same base game as [Facial Expression Judgment Task](hedtsk_facial_emotion_recognition.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
+Base game `respond_to_rule`. Same base game as [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_biological_motion_perception.html#variation-point-light-walker">Point-Light Walker</a>
 - <a href="hedtsk_biological_motion_perception.html#variation-action-recognition">Action Recognition</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> (base: classify)
@@ -82,17 +82,22 @@ Base game `respond_to_rule[competitor=neighbouring_items]`. *What competes with 
 - <a href="hedtsk_eriksen_flanker.html#variation-hybrid-simon-flanker">Hybrid Simon-Flanker</a>
 - <a href="hedtsk_eriksen_flanker.html#variation-emotion-in-context">Emotion-in-Context</a>
 
-### [Facial Expression Judgment](hedtsk_facial_emotion_recognition.md)
+### [Face Processing](hedtsk_face_processing.md)
 
-Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
+Base game `respond_to_rule[reference=held_in_mind,rule_asks=detect,target_stimulus_rate=rare]`. *Is something held in mind to compare against?* The stimulus is compared with something the player keeps in memory, such as the item n steps back. *What does the rule ask about each stimulus?* Say whether a target is there. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
 
-- <a href="hedtsk_facial_emotion_recognition.html#variation-emotion-labeling">Emotion Labeling</a>
-- <a href="hedtsk_facial_emotion_recognition.html#variation-dynamic-expressions">Dynamic Expressions</a>
-- <a href="hedtsk_facial_emotion_recognition.html#variation-expression-matching">Expression Matching</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a> (base: classify)
-- <a href="hedtsk_facial_emotion_recognition.html#variation-dimensional-ratings">Dimensional Ratings</a>
-- <a href="hedtsk_facial_emotion_recognition.html#variation-eye-region-photographs">Eye-Region Photographs</a>
-- <a href="hedtsk_facial_emotion_recognition.html#variation-dynamic-eyes">Dynamic Eyes</a>
-- <a href="hedtsk_facial_emotion_recognition.html#variation-full-face-vs-eyes-only">Full-Face vs. Eyes-Only</a>
+- <a href="hedtsk_face_processing.html#variation-face-localizer">Face Localizer</a>
+- <a href="hedtsk_face_processing.html#variation-dynamic-face-localizer">Dynamic Face Localizer</a>
+- <a href="hedtsk_face_processing.html#variation-identity-adaptation">Identity Adaptation</a>
+- <a href="hedtsk_face_processing.html#variation-familiar-vs-unfamiliar-faces">Familiar vs. Unfamiliar Faces</a>
+- <a href="hedtsk_face_processing.html#variation-emotion-labeling">Emotion Labeling</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-dynamic-expressions">Dynamic Expressions</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-expression-matching">Expression Matching</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-dimensional-ratings">Dimensional Ratings</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-eye-region-photographs">Eye-Region Photographs</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-dynamic-eyes">Dynamic Eyes</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-full-face-vs-eyes-only">Full-Face vs. Eyes-Only</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-emotional-expressions">Emotional Expressions</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
 
 ### [Go/No-Go](hedtsk_go_no_go.md)
 
@@ -117,7 +122,7 @@ Base game `respond_to_rule[response_demand=withhold_on_some]`. *Must the player 
 
 ### [Imitation-Inhibition](hedtsk_imitation_inhibition.md)
 
-Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Facial Expression Judgment Task](hedtsk_facial_emotion_recognition.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
+Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_imitation_inhibition.html#variation-finger-lift-imitation-inhibition">Finger-Lift Imitation-Inhibition</a>
 - <a href="hedtsk_imitation_inhibition.html#variation-kinematic-paradigm-kilner">Kinematic Paradigm (Kilner)</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials); combined with <a href="vocabulary.html#game-produce-movement">produce movement</a> (throughout)
@@ -150,7 +155,7 @@ Base game `respond_to_rule[cue=incentive_cue,rule_asks=detect]`. *Does a cue com
 
 ### [Lexical Decision](hedtsk_lexical_decision.md)
 
-Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Facial Expression Judgment Task](hedtsk_facial_emotion_recognition.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md). Every rule takes the default of the game type.
+Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_lexical_decision.html#variation-visual-ldt">Visual LDT</a>
 - <a href="hedtsk_lexical_decision.html#variation-auditory-ldt">Auditory LDT</a>
@@ -938,7 +943,7 @@ Base game `imagine_action`. Every rule takes the default of the game type.
 
 ## Experience passively
 
-The player takes in what is presented without making a judgment or a choice about it; the measure is the reaction to it. Game type <a href="vocabulary.html#game-experience-passively">experience passively</a>; 7 tasks.
+The player takes in what is presented without making a judgment or a choice about it; the measure is the reaction to it. Game type <a href="vocabulary.html#game-experience-passively">experience passively</a>; 6 tasks.
 
 ### [Affective Picture Viewing](hedtsk_affective_picture_viewing.md)
 
@@ -969,15 +974,6 @@ Base game `experience_passively[instruction=regulate]`. *What is the player told
 - <a href="hedtsk_emotion_regulation.html#variation-situation-selection-modification">Situation Selection/Modification</a>
 - <a href="hedtsk_emotion_regulation.html#variation-up-regulation">Up-Regulation</a>
 - <a href="hedtsk_emotion_regulation.html#variation-implicit-emotion-regulation">Implicit Emotion Regulation</a> - another game: instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a> (base: regulate)
-
-### [Face Processing](hedtsk_face_processing.md)
-
-Base game `experience_passively[report_after=none] + respond_to_rule(throughout)`. *Is anything asked afterwards?* Nothing is asked afterwards.
-
-- <a href="hedtsk_face_processing.html#variation-face-localizer">Face Localizer</a>
-- <a href="hedtsk_face_processing.html#variation-dynamic-face-localizer">Dynamic Face Localizer</a>
-- <a href="hedtsk_face_processing.html#variation-identity-adaptation">Identity Adaptation</a>
-- <a href="hedtsk_face_processing.html#variation-familiar-vs-unfamiliar-faces">Familiar vs. Unfamiliar Faces</a>
 
 ### [Language Comprehension](hedtsk_language_comprehension.md)
 

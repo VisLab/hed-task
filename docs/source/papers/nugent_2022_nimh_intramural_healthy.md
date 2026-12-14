@@ -145,7 +145,7 @@ A face is shown alone in the centre, then a fixation cross, then two faces side 
 
 ### Relation to the catalog
 
-**Base form of [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md).** Delayed match-to-sample with emotional faces matched on their emotion, and shape trials as a control. The undelayed original Hariri task would be the Expression Matching variant of Facial Emotion Recognition (hedvar_facial_emotion_recognition__expression_matching); the delay added here makes it a memory game.
+**Base form of [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md).** Delayed match-to-sample with emotional faces matched on their emotion, and shape trials as a control. The undelayed original Hariri task would be the Expression Matching variant of Facial Emotion Recognition (hedvar_face_processing__expression_matching); the delay added here makes it a memory game.
 
 The model differs from the base form on 1 answer; they are marked in the table below.
 

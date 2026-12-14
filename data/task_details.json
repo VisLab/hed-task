@@ -7657,41 +7657,59 @@
     "canonical_name": "Face Processing Task",
     "aliases": [
       "FFA Localizer",
-      "Face Localizer"
+      "Face Localizer",
+      "Facial Expression Judgment Task",
+      "Facial Emotion Recognition Task",
+      "Ekman Faces Task",
+      "Facial Emotion Recognition",
+      "Reading the Mind in the Eyes Task",
+      "RMET",
+      "Eyes Test",
+      "Baron-Cohen Eyes Task",
+      "Reading the Mind in the Eyes Test",
+      "RMET Short Form",
+      "RMET Child Version"
     ],
-    "short_definition": "Viewing faces and other images while brain activity is recorded, to find and describe the regions that respond most to faces.",
-    "description": "The participant looks at faces and at other kinds of images while their brain activity is recorded, usually in blocks of one kind at a time, and the brain's response to faces is compared with its response to the other images, or to one kind of face with another. The task finds the regions of the brain that respond most to faces and shows what they respond to.",
+    "short_definition": "Seeing faces and judging something about them (who the person is, what they feel or think, or another characteristic such as sex, age or where they are looking), or simply viewing them, so that judgments and brain responses show how faces are perceived and recognized.",
+    "description": "The participant sees faces as photographs, as short videos, or as the eye region alone. Depending on the form, the participant judges the person's identity (the same person or another, known or a stranger), their expression (which emotion or mental state), or another characteristic (sex, age, gaze direction, trustworthiness). The judgment can be made by naming, matching or rating. In some forms the participant only watches, with a simple job such as pressing a key when an image repeats, while brain activity is recorded. Faces are compared with other kinds of images, or faces that differ in one characteristic are compared with each other.",
     "inclusion_test": {
       "procedure": [
-        "Faces and other kinds of images (houses, objects, scrambled images) are shown while brain activity is recorded.",
-        "While viewing, the participant does a simple repetition-detection job.",
-        "Brain responses to the different kinds of image are compared."
+        "Faces, and in some forms other kinds of images, are shown one at a time or in pairs.",
+        "The participant judges a characteristic of each face (identity, expression or another feature) by naming, matching or rating it, or watches with a simple cover job.",
+        "Judgments or brain responses are compared across kinds of image or across kinds of face."
       ],
       "manipulations": [
-        "Stimulus category (faces, objects, scrambled, scenes, inverted faces, face parts)",
-        "Block duration",
-        "Task (1-back, passive viewing)",
-        "Stimulus format (dynamic video vs. still photograph)",
-        "Identity repetition between faces (adaptation)",
-        "Face familiarity (known or famous vs. unknown)"
+        "Stimulus category (faces, objects, scrambled images, scenes, inverted faces, face parts)",
+        "Characteristic judged (identity, expression or mental state, sex, age, gaze, trustworthiness)",
+        "Emotion category and expression intensity",
+        "Face familiarity (known or famous against unknown)",
+        "Identity repetition (adaptation)",
+        "Whole face against eye region alone",
+        "Stimulus format (video against still photograph)",
+        "Response format (naming, matching, rating, or a cover job)",
+        "Presentation duration"
       ],
       "measurements": [
         "fMRI contrast (faces > objects) identifying FFA, OFA, STS",
         "Extent and magnitude of face-selective activation",
-        "Lateralization index"
+        "Lateralization index",
+        "Accuracy per emotion",
+        "Confusion matrices",
+        "Unbiased hit rate",
+        "RT",
+        "Total correct",
+        "Comparison to normative data",
+        "Errors by emotion category"
       ],
-      "comparison": "Brain responses to faces against responses to other images, or to one kind of face against another."
+      "comparison": "Faces against other kinds of images, or faces that differ in one characteristic (identity, familiarity, expression or mental state, or another feature) against each other, in the accuracy and speed of judgments or in brain responses."
     },
-    "game_type": "experience_passively",
+    "game_type": "respond_to_rule",
     "motivators": {
       "incentive": [
         "instructions_only"
       ]
     },
     "task_facets": {},
-    "settings": [
-      "block_duration"
-    ],
     "variants": [
       {
         "variant_id": "hedvar_face_processing__original_form",
@@ -7699,15 +7717,10 @@
         "description": "Blocks of face photographs alternate with blocks of other things, such as houses, cars or scrambled images. The participant watches and presses a key when an image repeats.",
         "comparison": "Blocks of faces against blocks of non-face objects or scrambled images.",
         "rules": {
-          "report_after": "none"
+          "rule_asks": "detect",
+          "reference": "held_in_mind",
+          "target_stimulus_rate": "rare"
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "A repetition-detection job is done on the items while they are viewed."
-          }
-        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -7731,7 +7744,14 @@
             "young_adults"
           ]
         },
-        "material": "Blocks of face photographs alternating with blocks of non-face objects such as houses, cars or scrambled images."
+        "settings": [
+          "block_duration"
+        ],
+        "material": "Blocks of face photographs alternating with blocks of non-face objects such as houses, cars or scrambled images.",
+        "hed_process_ids": [
+          "hed_visual_object_recognition",
+          "hed_visual_perception"
+        ]
       },
       {
         "variant_id": "hedvar_face_processing__dynamic_face_localizer",
@@ -7739,15 +7759,10 @@
         "description": "Blocks of short video clips of moving faces alternate with blocks of clips of moving objects. The participant watches and presses a key when a clip repeats.",
         "comparison": "Blocks of moving faces against blocks of moving objects.",
         "rules": {
-          "report_after": "none"
+          "rule_asks": "detect",
+          "reference": "held_in_mind",
+          "target_stimulus_rate": "rare"
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "A repetition-detection job is done on the items while they are viewed."
-          }
-        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -7771,7 +7786,14 @@
             "young_adults"
           ]
         },
-        "material": "Short video clips of moving faces and of moving objects."
+        "settings": [
+          "block_duration"
+        ],
+        "material": "Short video clips of moving faces and of moving objects.",
+        "hed_process_ids": [
+          "hed_visual_object_recognition",
+          "hed_visual_perception"
+        ]
       },
       {
         "variant_id": "hedvar_face_processing__identity_adaptation",
@@ -7779,15 +7801,10 @@
         "description": "Faces are shown in pairs or short runs in which the person stays the same or changes from one face to the next. The participant views them and does a simple repetition-detection job.",
         "comparison": "A face of the same person as the one before against a face of a new person, in the size of the response.",
         "rules": {
-          "report_after": "none"
+          "rule_asks": "detect",
+          "reference": "held_in_mind",
+          "target_stimulus_rate": "rare"
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "A repetition-detection job is done on the items while they are viewed."
-          }
-        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -7811,8 +7828,13 @@
             "young_adults"
           ]
         },
+        "settings": [
+          "block_duration"
+        ],
         "material": "Pairs or runs of face photographs in which identity repeats or changes.",
         "hed_process_ids": [
+          "hed_visual_object_recognition",
+          "hed_visual_perception",
           "hed_face_identity_recognition"
         ]
       },
@@ -7822,15 +7844,10 @@
         "description": "Some of the faces are of people the participant knows or of famous people, and the others are strangers. The participant views them and does a simple repetition-detection job.",
         "comparison": "Faces of known or famous people against faces of unknown people.",
         "rules": {
-          "report_after": "none"
+          "rule_asks": "detect",
+          "reference": "held_in_mind",
+          "target_stimulus_rate": "rare"
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "A repetition-detection job is done on the items while they are viewed."
-          }
-        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -7854,17 +7871,356 @@
             "young_adults"
           ]
         },
+        "settings": [
+          "block_duration"
+        ],
         "material": "Blocks of face photographs of known or famous people and of unknown people.",
         "hed_process_ids": [
+          "hed_visual_object_recognition",
+          "hed_visual_perception",
           "hed_face_identity_recognition"
         ],
         "candidates": [
           "cand_uncaptured__face_processing_task__familiar_vs_unfamiliar_faces"
         ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__emotion_labeling",
+        "name": "Emotion Labeling",
+        "description": "Photographs of faces, each showing one of six basic emotions or a neutral expression, appear one at a time and the participant picks the emotion shown from a fixed list.",
+        "comparison": "Faces of one emotion against faces of other emotions, in accuracy and response time for naming the emotion.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_intensity"
+        ],
+        "material": "Photographs of faces of varying race and gender showing one of six basic emotions or a neutral expression, from validated sets such as Ekman and Friesen's.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_categorization"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__dynamic_expressions",
+        "name": "Dynamic Expressions",
+        "description": "The face is a short video that changes from a neutral face to the full expression, instead of a still photograph, and the participant names the emotion shown.",
+        "comparison": "Moving faces of one emotion against moving faces of other emotions, in accuracy and speed of naming.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces",
+            "video"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_intensity"
+        ],
+        "material": "Short videos of faces changing from a neutral to a full expression of one of six basic emotions.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_categorization"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__expression_matching",
+        "name": "Expression Matching",
+        "description": "Two faces are shown and the participant says whether they show the same expression, or picks the face that matches a target face, instead of naming a category.",
+        "comparison": "Pairs of faces with the same expression against pairs with different expressions.",
+        "rules": {
+          "rule_asks": "compare"
+        },
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_intensity"
+        ],
+        "material": "Pairs or sets of faces showing basic emotions, one of which may match a target face.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_categorization"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__dimensional_ratings",
+        "name": "Dimensional Ratings",
+        "description": "The participant places each face on continuous scales, such as how pleasant it looks and how aroused, instead of choosing an emotion category.",
+        "comparison": "Faces showing one emotion against another, in their pleasantness and arousal ratings.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_intensity"
+        ],
+        "material": "Photographs of faces showing basic emotions, with continuous rating scales.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_categorization"
+        ],
+        "candidates": [
+          "cand_respond_to_rule__rule_asks__rate"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__eye_region_photographs",
+        "name": "Eye-Region Photographs",
+        "description": "Photographs show only the eye region of an actor, each with four mental-state words; the participant chooses the word that best describes what the person is thinking or feeling. The revised test has 36 items.",
+        "comparison": "The word that fits the eyes against the other three words offered.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "explicit_social_task",
+            "social_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words",
+            "faces"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_alternatives",
+          "number_of_trials",
+          "stimulus_intensity"
+        ],
+        "material": "Photographs of the eye region of actors' faces, each with four mental-state words ranging from basic emotions to complex states.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_perspective_taking"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__dynamic_eyes",
+        "name": "Dynamic Eyes",
+        "description": "Short video clips of the eye region in motion replace the still photographs, and the participant chooses among four mental-state words as before.",
+        "comparison": "The word that fits the moving eyes against the other three words offered.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "explicit_social_task",
+            "social_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces",
+            "video",
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_alternatives",
+          "number_of_trials",
+          "stimulus_intensity"
+        ],
+        "material": "Short video clips of the eye region of actors, each with four mental-state words.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_perspective_taking"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__full_face_vs_eyes_only",
+        "name": "Full-Face vs. Eyes-Only",
+        "description": "The participant chooses among the same kind of words for whole faces in one condition and for the eye region alone in another.",
+        "comparison": "Choices for whole faces against choices for the eye region alone.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "explicit_social_task",
+            "social_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words",
+            "faces"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_alternatives",
+          "number_of_trials",
+          "stimulus_intensity"
+        ],
+        "material": "Photographs of whole faces and of their eye region alone, each with four mental-state words.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_perspective_taking"
+        ],
+        "candidates": [
+          "cand_uncaptured__reading_the_mind_in_the_eyes_task__full_face_vs_eyes_only"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__emotional_expressions",
+        "name": "Emotional Expressions",
+        "description": "Faces showing fear, anger, happiness or another emotion are shown among neutral faces, while brain activity is recorded. The participant makes a simple judgment that is not about the emotion, such as whether the face is male or female.",
+        "comparison": "Brain responses to faces showing an emotion against responses to neutral faces.",
+        "note": "Added 2026-12-14 with the widening of the task; no reference checked yet.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ]
+        },
+        "material": "Photographs of faces with emotional and neutral expressions.",
+        "hed_process_ids": [
+          "hed_emotion_recognition"
+        ]
       }
     ],
     "source_task_numbers": [
-      49
+      49,
+      40,
+      38
     ],
     "status": "complete",
     "families": [
@@ -7873,12 +8229,22 @@
         "role": "primary",
         "confidence": "high",
         "rationale": "Passive presentation of faces versus objects to isolate a perceptual response"
+      },
+      {
+        "family_id": "emotion",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "From the Facial Expression Judgment Task, merged into this task on 2026-12-14"
+      },
+      {
+        "family_id": "social_cognition_and_games",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "From the Facial Expression Judgment Task, merged into this task on 2026-12-14"
       }
     ],
     "hed_process_ids": [
-      "hed_face_perception",
-      "hed_visual_object_recognition",
-      "hed_visual_perception"
+      "hed_face_perception"
     ],
     "references": [
       {
@@ -8048,341 +8414,7 @@
         "roles": [
           "unknown"
         ]
-      }
-    ]
-  },
-  {
-    "hedtsk_id": "hedtsk_facial_emotion_recognition",
-    "canonical_name": "Facial Expression Judgment Task",
-    "aliases": [
-      "Facial Emotion Recognition Task",
-      "Ekman Faces Task",
-      "Facial Emotion Recognition",
-      "Reading the Mind in the Eyes Task",
-      "RMET",
-      "Eyes Test",
-      "Baron-Cohen Eyes Task",
-      "Reading the Mind in the Eyes Test",
-      "RMET Short Form",
-      "RMET Child Version"
-    ],
-    "short_definition": "Judging what a face or the eyes express, a basic emotion or a more complex mental state, by choosing a word for it, matching it or rating it; accuracy, response time or ratings index how expressions are read.",
-    "description": "Participants see a face, or only the region around the eyes, in a photograph or a short video, and judge what it expresses. They choose a word for it from a fixed set, say whether two faces show the same expression, or rate the face on scales such as pleasantness and arousal. The states range from the six basic emotions (anger, disgust, fear, happiness, sadness, surprise) and a neutral face, as in Ekman and Friesen's Pictures of Facial Affect, to complex states such as \"sarcastic\" or \"despondent\", as in Baron-Cohen's Reading the Mind in the Eyes Test, where 36 photographs of the eye region each come with four words. Accuracy, response time or ratings are compared across states, expression intensities and the part of the face shown. The task is widely used in clinical research on autism, schizophrenia and mood disorders.",
-    "inclusion_test": {
-      "procedure": [
-        "Participants see a face, or the region around the eyes, showing an emotion or another mental state.",
-        "They judge what it expresses: they choose a word for it from a fixed set, say whether two faces match, or rate the face on a scale."
-      ],
-      "manipulations": [
-        "Emotion category",
-        "Expression intensity (morphed continua)",
-        "Presentation duration",
-        "Face race/gender",
-        "Stimulus format (dynamic video vs. still photograph)",
-        "Context cue (congruent or conflicting body posture or scene)",
-        "Number of items (typically 36)",
-        "Response options",
-        "Basic vs. complex mental states"
-      ],
-      "measurements": [
-        "Accuracy per emotion",
-        "Confusion matrices",
-        "Unbiased hit rate",
-        "RT",
-        "Total correct",
-        "Comparison to normative data",
-        "Errors by emotion category"
-      ],
-      "comparison": "Faces or eyes showing one emotion or mental state against faces or eyes showing another, in how accurately and quickly the state is judged."
-    },
-    "game_type": "respond_to_rule",
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
-    "task_facets": {
-      "emotional_aspect": [
-        "explicit_emotion_task",
-        "emotional_stimuli"
-      ]
-    },
-    "settings": [
-      "stimulus_intensity"
-    ],
-    "variants": [
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__original_form",
-        "name": "Emotion Labeling",
-        "description": "Photographs of faces, each showing one of six basic emotions or a neutral expression, appear one at a time and the participant picks the emotion shown from a fixed list.",
-        "comparison": "Faces of one emotion against faces of other emotions, in accuracy and response time for naming the emotion.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "faces"
-          ],
-          "social_aspect": [
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Photographs of faces of varying race and gender showing one of six basic emotions or a neutral expression, from validated sets such as Ekman and Friesen's.",
-        "hed_process_ids": [
-          "hed_categorization"
-        ]
       },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__dynamic_expressions",
-        "name": "Dynamic Expressions",
-        "description": "The face is a short video that changes from a neutral face to the full expression, instead of a still photograph, and the participant names the emotion shown.",
-        "comparison": "Moving faces of one emotion against moving faces of other emotions, in accuracy and speed of naming.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "faces",
-            "video"
-          ],
-          "social_aspect": [
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Short videos of faces changing from a neutral to a full expression of one of six basic emotions.",
-        "hed_process_ids": [
-          "hed_categorization"
-        ]
-      },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__expression_matching",
-        "name": "Expression Matching",
-        "description": "Two faces are shown and the participant says whether they show the same expression, or picks the face that matches a target face, instead of naming a category.",
-        "comparison": "Pairs of faces with the same expression against pairs with different expressions.",
-        "rules": {
-          "rule_asks": "compare"
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "faces"
-          ],
-          "social_aspect": [
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Pairs or sets of faces showing basic emotions, one of which may match a target face.",
-        "hed_process_ids": [
-          "hed_categorization"
-        ]
-      },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__dimensional_ratings",
-        "name": "Dimensional Ratings",
-        "description": "The participant places each face on continuous scales, such as how pleasant it looks and how aroused, instead of choosing an emotion category.",
-        "comparison": "Faces showing one emotion against another, in their pleasantness and arousal ratings.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "faces"
-          ],
-          "social_aspect": [
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Photographs of faces showing basic emotions, with continuous rating scales.",
-        "hed_process_ids": [
-          "hed_categorization"
-        ],
-        "candidates": [
-          "cand_respond_to_rule__rule_asks__rate"
-        ]
-      },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__eye_region_photographs",
-        "name": "Eye-Region Photographs",
-        "description": "Photographs show only the eye region of an actor, each with four mental-state words; the participant chooses the word that best describes what the person is thinking or feeling. The revised test has 36 items.",
-        "comparison": "The word that fits the eyes against the other three words offered.",
-        "task_facets": {
-          "social_aspect": [
-            "explicit_social_task",
-            "social_stimuli"
-          ],
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "words",
-            "faces"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "number_of_alternatives",
-          "number_of_trials"
-        ],
-        "material": "Photographs of the eye region of actors' faces, each with four mental-state words ranging from basic emotions to complex states.",
-        "hed_process_ids": [
-          "hed_perspective_taking"
-        ]
-      },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__dynamic_eyes",
-        "name": "Dynamic Eyes",
-        "description": "Short video clips of the eye region in motion replace the still photographs, and the participant chooses among four mental-state words as before.",
-        "comparison": "The word that fits the moving eyes against the other three words offered.",
-        "task_facets": {
-          "social_aspect": [
-            "explicit_social_task",
-            "social_stimuli"
-          ],
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "faces",
-            "video",
-            "words"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "number_of_alternatives",
-          "number_of_trials"
-        ],
-        "material": "Short video clips of the eye region of actors, each with four mental-state words.",
-        "hed_process_ids": [
-          "hed_perspective_taking"
-        ]
-      },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__full_face_vs_eyes_only",
-        "name": "Full-Face vs. Eyes-Only",
-        "description": "The participant chooses among the same kind of words for whole faces in one condition and for the eye region alone in another.",
-        "comparison": "Choices for whole faces against choices for the eye region alone.",
-        "task_facets": {
-          "social_aspect": [
-            "explicit_social_task",
-            "social_stimuli"
-          ],
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "words",
-            "faces"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "number_of_alternatives",
-          "number_of_trials"
-        ],
-        "material": "Photographs of whole faces and of their eye region alone, each with four mental-state words.",
-        "hed_process_ids": [
-          "hed_perspective_taking"
-        ],
-        "candidates": [
-          "cand_uncaptured__reading_the_mind_in_the_eyes_task__full_face_vs_eyes_only"
-        ]
-      }
-    ],
-    "source_task_numbers": [
-      40,
-      38
-    ],
-    "status": "complete",
-    "families": [
-      {
-        "family_id": "emotion",
-        "role": "primary",
-        "confidence": "high",
-        "rationale": "Identify the emotion category of a face"
-      },
-      {
-        "family_id": "social_cognition_and_games",
-        "role": "secondary",
-        "confidence": "review",
-        "rationale": "From the Reading the Mind in the Eyes Task, merged into this task on 2026-12-13"
-      }
-    ],
-    "hed_process_ids": [
-      "hed_emotion_recognition",
-      "hed_face_perception",
-      "hed_social_perception"
-    ],
-    "references": [
       {
         "title": null,
         "authors": "Ekman, P., & Friesen, W. V.",
