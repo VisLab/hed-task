@@ -5,20 +5,17 @@
 
 **Also known as:** TOL, Shallice Tower Task, Tower of London, Tower of London - Drexel, TOL-DX, Tower of Hanoi Task, Tower of Hanoi
 
-Discs or balls stand on pegs in a start arrangement, and the participant moves them one at a time, under the task's rules, to reach a goal arrangement in as few moves as possible. Problems that need more moves are compared with problems that need fewer. The time spent before the first move and the moves made beyond the minimum show how the solution is planned.
+Discs or balls stand on pegs in a start arrangement, and the participant moves them one at a time, under the puzzle's rules (such as limited room on a peg, or never placing a larger disc on a smaller one), to reach a goal arrangement in as few moves as possible. Problems that need more moves are compared with problems that need fewer. The time spent before the first move and the moves made beyond the minimum show how the solution is planned.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Discs or balls stand on pegs in a start arrangement, and a goal arrangement is shown or stated. The participant moves them one at a time, under the task's rules, to reach the goal in as few moves as possible.
+- Does: Discs or balls stand on pegs in a start arrangement, and a goal arrangement is shown or stated. The participant moves them one at a time, under the puzzle's rules, to reach the goal in as few moves as possible.
 - Compares: Problems that need more moves against problems that need fewer.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-set-size">set size</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
@@ -29,7 +26,6 @@ one of the variables and records at least one of the measures below.
   - Number of discs
   - Time constraints
   - One-touch (planning only) vs. execution versions
-  - Number of disks
 - Measures:
   - Number of problems solved in minimum moves
   - Excess moves
@@ -51,6 +47,12 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -59,26 +61,31 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-computerized-vs-physical-versions"></span>Computerized vs. Physical Versions
-  - The balls and pegs are shown on a screen and moved by mouse rather than being handled; the problem itself is unchanged.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
+  - The beads and pegs are shown on a screen and moved with the mouse instead of being handled; the problems themselves are the same as with the physical set.
+  - - Compares: Problems that need more moves against problems that need fewer, on a screen against with physical pieces.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-tower-of-hanoi"></span>Tower of Hanoi
 
     Cognitive Atlas: [Tower of Hanoi](https://www.cognitiveatlas.org/task/id/trm_4da87e7282f92)
-  - Provisional: name and description still to be written. Before the 2026-12-13 merge the Tower of Hanoi Task record described this form: A puzzle with disks of different sizes on three pegs. All disks must be moved to another peg, one at a time, without ever placing a larger disk on a smaller one. More moves are needed than in the Tower of London, and the rule about sizes must be kept in mind.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+  - Disks of different sizes are stacked on one of three pegs. The participant moves all of them to another peg, one at a time, without ever putting a larger disk on a smaller one, in as few moves as possible.
+  - - Compares: Puzzles with more disks, which need more moves, against puzzles with fewer disks.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-tower-of-london"></span>Tower of London
 
     Cognitive Atlas: [Tower of London](https://www.cognitiveatlas.org/task/id/trm_4da87e439c411)
-  - Provisional: name and description still to be written. Before the 2026-12-13 merge the Tower of London Task record described this form: The Tower of London Task is a planning and problem-solving task. Participants are presented with two configurations of colored beads on pegs: a start state and a goal state. They must plan and execute a sequence of moves to transform the start state into the goal state in the minimum number of moves, following movement constraints (one bead at a time, peg capacity limits). Problem difficulty is manipulated by the minimum number of moves required (2-7). Performance is measured by moves to solution, planning time, and accuracy. The task is a key measure of prefrontal executive function, particularly planning and look-ahead.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+  - Colored beads stand on three pegs of different lengths, in a start arrangement, and a picture shows the goal arrangement. The participant moves one bead at a time, never more than a peg can hold, to reach the goal in as few moves as possible; problems need from 2 to 7 moves.
+  - - Compares: Problems that need more moves against problems that need fewer.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-tower-of-london-freiburg-tol-f"></span>Tower of London - Freiburg (TOL-F)
-  - A named computerized research version with problems selected to control difficulty features.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
+  - A computerized research version of the Tower of London in which the problems are chosen so that other features that make a problem hard are kept under control; the participant moves the beads with the mouse.
+  - - Compares: Problems that need more moves against problems that need fewer, with other difficulty features controlled.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-tower-with-time-pressure"></span>Tower with Time Pressure
-  - A time limit per problem or an instruction to be fast is added on top of the requirement to use the fewest moves.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+  - A time limit for each problem, or an instruction to be fast, is added to the requirement to reach the goal in as few moves as possible.
+  - - Compares: Problems that need more moves against problems that need fewer, under time pressure.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 ```
 
 ## Key references

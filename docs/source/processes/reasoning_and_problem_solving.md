@@ -18,7 +18,7 @@ This category contains 11 processes.
 
 Mapping of relational structure from a source domain to a target domain.
 
-**Tasks that engage this process:** [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md)
+**Tasks that engage this process:** [Matrix Reasoning Task](../tasks/hedtsk_ravens_progressive_matrices.md)
 
 **Fundamental references**
 
@@ -31,7 +31,7 @@ Mapping of relational structure from a source domain to a target domain.
 
 Assignment of instances to categories according to their features.
 
-**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Category Learning Task](../tasks/hedtsk_category_learning.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Priming Task](../tasks/hedtsk_priming.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
+**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Category Learning Task](../tasks/hedtsk_category_learning.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Priming Task](../tasks/hedtsk_priming.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
 
 **Fundamental references**
 
@@ -82,7 +82,7 @@ Inference in which the conclusion follows necessarily from the premises.
 
 Generation and evaluation of alternative explanations against evidence.
 
-**Tasks that engage this process:** [Category Learning Task](../tasks/hedtsk_category_learning.md), [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md), [Wason Selection Task](../tasks/hedtsk_wason_selection.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
+**Tasks that engage this process:** [Category Learning Task](../tasks/hedtsk_category_learning.md), [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md), [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md), [Wason Selection Task](../tasks/hedtsk_wason_selection.md)
 
 **Further references**
 
@@ -95,7 +95,7 @@ Generation and evaluation of alternative explanations against evidence.
 
 Inference from specific instances to general principles; probabilistic rather than necessary.
 
-**Tasks that engage this process:** [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md), [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md)
+**Tasks that engage this process:** [Matrix Reasoning Task](../tasks/hedtsk_ravens_progressive_matrices.md), [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md)
 
 **Fundamental references**
 

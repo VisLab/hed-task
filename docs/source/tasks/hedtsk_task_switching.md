@@ -5,14 +5,15 @@
 
 **Also known as:** Set Shifting, Alternating Runs
 
-Task Switching paradigms measure cognitive flexibility by requiring participants to alternate between two or more classification tasks. Participants view stimuli (e.g., bivalent alphanumeric characters like "G3") and perform different classifications depending on a task cue (letter: vowel/consonant; digit: odd/even). Tasks alternate in predictable sequences (e.g., AABB) or are cued on each trial. The primary measures are switch costs (increased RT and errors when switching tasks vs. repeating the same task) and mixing costs (increased RT in mixed-task blocks vs. single-task blocks). Switch costs reflect the time for task-set reconfiguration.
+The participant classifies a stimulus by one of two or more rules, and which rule applies changes from trial to trial: it is signalled by a cue, follows a schedule known in advance, or is chosen by the participant. Trials on which the rule changes are slower and less accurate than trials on which it repeats (the switch cost), and trials in blocks that mix rules are slower than trials in blocks with a single rule (the mixing cost). Both costs are taken to reflect the time needed to reconfigure the task set.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants alternate between two (or more) simple tasks on the same stimuli, cued by an explicit cue or a predictable alternation schedule.
+- Does: A stimulus appears on each trial, to be classified by one of two or more simple rules. The participant applies the rule that holds on that trial, as signalled by a cue, given by a known schedule or chosen by themselves, and responds.
+- Compares: Trials on which the rule changes (switch) against trials on which it stays the same (repeat).
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Competitor: Depends on the variation
 - Cue: Depends on the variation
@@ -23,11 +24,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: Bivalent characters such as a letter-digit pair (G3), classified by the letter (vowel or consonant) or the digit (odd or even) as the cue directs.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -63,6 +59,13 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -73,36 +76,43 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-alternating-runs-aabb"></span>Alternating Runs (AABB)
 
     Cognitive Atlas: [alternating runs paradigm](https://www.cognitiveatlas.org/task/id/trm_4da88b8b60ffb)
-  - No cue is given; the task changes on a fixed, known schedule (two trials of each), often marked by the stimulus stepping around a grid, and the participant must keep track.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
+  - No cue is shown. The participant changes task after every second trial (two letter judgments, two digit judgments, and so on), a schedule known in advance and often helped by the stimulus stepping around the cells of a grid.
+  - - Compares: Switch trials against repeat trials within a known alternating schedule.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+* - <span id="variation-cued-letter-digit-switching"></span>Cued Letter-Digit Switching
+  - Each trial shows a letter-digit pair such as G3 and a cue that says whether to judge the letter (vowel or consonant) or the digit (odd or even). The order of the cues is random, so the participant must change task on some trials and repeat it on others.
+  - - Compares: Switch trials against repeat trials.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
 * - <span id="variation-mixing-cost-paradigm"></span>Mixing Cost Paradigm
-  - Pure blocks in which the rule never changes are added and compared with the mixed blocks of the base form.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
+  - Blocks in which only one task is done are given as well as blocks in which a cue changes the task from trial to trial, so that the cost of mixing tasks can be measured.
+  - - Compares: Trials in blocks that mix the tasks against trials in blocks with a single task.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
 * - <span id="variation-predictable-vs-random-task-sequences"></span>Predictable vs. Random Task Sequences
-  - A fixed, known order of tasks with no cue is compared with the standard random, cued order.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-* - <span id="variation-task-switching-task-original-form"></span>Task Switching Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
-    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+  - In some blocks the tasks follow a fixed order known in advance, with no cue; in other blocks the order is random and each trial is cued.
+  - - Compares: Switch against repeat trials in a predictable task sequence against a random one.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
 * - <span id="variation-task-switching-with-conflict"></span>Task Switching with Conflict
-  - The stimuli are built as Stroop or flanker items, so an irrelevant dimension competes with the response as well as the previous task's rule.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
+  - The stimuli are built like Stroop or flanker items, so that a part of the stimulus that is irrelevant to the current task calls for the other response, and a cue says which task to do.
+  - - Compares: Switch against repeat trials, with the irrelevant part of the stimulus conflicting against agreeing with the response.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
     - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
 * - <span id="variation-univalent-vs-bivalent-stimuli"></span>Univalent vs. Bivalent Stimuli
-  - Stimuli that afford only one of the rules (letters only, digits only) are compared with the standard bivalent stimuli that afford both, which removes the previous rule as a competitor in the univalent condition.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+  - Some stimuli afford only one of the tasks (a letter alone, a digit alone) and others afford both (a letter and a digit together); a cue says which task to do.
+  - - Compares: Switch against repeat trials with stimuli that afford one task against stimuli that afford both.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
 * - <span id="variation-voluntary-task-switching"></span>Voluntary Task Switching
-  - The participant chooses which task to do on each trial, with no cue, and is asked to use both about equally often and in a random order.
-  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
+  - No cue is given. On each trial the participant chooses which of the two tasks to do, trying to use both about equally often and in a random order.
+  - - Compares: Trials on which the participant chose to switch against trials on which they chose to repeat.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
 ```
 

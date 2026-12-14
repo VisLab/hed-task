@@ -5,14 +5,15 @@
 
 **Also known as:** EEfRT, Effort Expenditure for Rewards Task, Effort Discounting Task, Effort-Cost Paradigm, Effort Choice Task
 
-Effort-based decision-making tasks measure the willingness to exert physical or cognitive effort in exchange for reward. In the Effort Expenditure for Rewards Task (EEfRT; Treadway et al., 2009), participants on each trial choose between an easy task (e.g., pressing a button with the dominant index finger 30 times in 7 seconds for a small reward) and a hard task (pressing with the non-dominant pinky finger 100 times in 21 seconds for a larger, variable reward). Reward magnitude and probability are manipulated across trials to map the effort-reward tradeoff. The proportion of hard-task choices is the primary measure, indexing motivational drive. Effort discounting variants (Botvinick, Huffstetler, & McGuire, 2009) use a titration procedure to find the reward value at which effortful and easy options are equally preferred (the indifference point). The paradigm has become central to research on motivational anhedonia - the reduced willingness to exert effort for reward that characterizes depression, schizophrenia, and Parkinson's disease. Computational models decompose behavior into effort sensitivity, reward sensitivity, and probability weighting parameters. The framework connects to dopaminergic theories of motivation: effort willingness is modulated by dopamine function in the ventral striatum and anterior cingulate cortex.
+Effort-based decision-making tasks measure how much effort a person is willing to spend for a reward. On each trial the participant chooses between an easy option for a small reward and a hard option (more button presses, a harder grip squeeze, a harder memory task) for a larger one, and then carries out the chosen effort; in other forms they decide how long to keep working as the requirement rises, or when to leave a source whose rewards shrink. Reward size and probability are varied to map the trade-off between effort and reward, and the proportion of hard choices, or the point at which the participant gives up, is the main measure. The paradigm is central to research on motivational anhedonia (the reduced willingness to work for reward in depression, schizophrenia and Parkinson's disease) and connects to dopamine function in the ventral striatum and anterior cingulate. Computational models separate effort sensitivity, reward sensitivity and probability weighting.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: On each trial, participants choose between a low-effort/low-reward option and a high-effort/high-reward option, then execute the chosen action. Trials vary reward magnitude and probability.
+- Does: The participant chooses between an easier option with a smaller reward and a harder option with a larger one, or decides how long to keep working as the effort needed rises. The chosen effort is then carried out; trials vary the reward magnitude and probability.
+- Compares: Choices of the more effortful option against the easier one, or longer against shorter persistence, as the reward offered for the effort changes.
 - Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
 - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
 - Option set: Depends on the variation
@@ -22,13 +23,9 @@ What every variation of the task has. The terms of the game are defined in the
 - Sign: Depends on the variation
 - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
 - What: Depends on the variation
-- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Real: Depends on the variation
 - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>, <a href="vocabulary.html#setting-reward-probability">reward probability</a>
 - Combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-produce-movement">produce movement</a> (The effort task chosen is carried out after each choice)
-- Material: Pairs of offers, an easy task for a small reward against a hard task (such as 100 button presses) for a larger reward of stated probability.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -65,6 +62,13 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -73,8 +77,9 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-apple-gathering"></span>Apple-Gathering
-  - A foraging structure in which each press on a tree yields fewer apples than the last and the participant decides when to leave for the next tree at a travel-time cost, so the choice is stay-or-leave with experienced diminishing returns.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
+  - The participant presses to pick apples from a tree; each press yields fewer apples than the last, and at any time they may leave for a new tree at the cost of travel time. The choice is whether to stay and keep pressing or to leave.
+  - - Compares: Staying on a tree as it yields less against leaving for a new one.
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
@@ -83,8 +88,9 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-cognitive-effort-discounting"></span>Cognitive Effort Discounting
-  - The effort is a level of the n-back task, experienced beforehand, rather than a bout of button pressing, and the amount offered for the easy option is adjusted until the participant is indifferent.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
+  - The effort is a level of the n-back memory task, which the participant has first experienced, instead of button pressing. The amount offered for the easy level is adjusted until the participant is indifferent between the two levels.
+  - - Compares: Choices of a harder n-back level against an easier one as the reward for the easier one changes.
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
@@ -94,8 +100,9 @@ The forms of the task that studies use, each described in full.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
     - Also engages: [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
 * - <span id="variation-demand-selection"></span>Demand Selection
-  - Two unlabeled options lead to the same kind of task, differing only in how often the task switches; nothing is paid and the difference is learned by experience, so the choice weighs effort alone.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
+  - Two unlabeled options each lead to the same kind of task and differ only in how often the task switches. Nothing is paid, and the participant learns by experience which option is harder, so the choice weighs effort alone.
+  - - Compares: Choices of the option with more task switches against the option with fewer.
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
@@ -104,8 +111,9 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-effort-discounting-titration"></span>Effort Discounting Titration
-  - For each effort level the easy-option reward is adjusted after each choice until the participant is indifferent.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
+  - For each effort level the reward offered for the easy option is adjusted after each choice until the participant is equally willing to take either option, which gives an indifference point for each level.
+  - - Compares: The reward at which the hard and the easy option are chosen equally often, at each effort level.
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
@@ -113,19 +121,10 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-* - <span id="variation-effort-based-decision-making-task-original-form"></span>Effort-Based Decision-Making Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
-    - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
-    - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
-    - What: <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-grip-force-effort"></span>Grip-Force Effort
-  - The effort is a hand-grip squeeze at a stated share of the participant's maximum, accepted or rejected offer by offer or chosen between offers.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
+  - The effort is a squeeze of a hand grip at a stated share of the participant's maximum. Offers are accepted or rejected one at a time, or the participant chooses between two offers.
+  - - Compares: Willingness to squeeze harder for a larger reward against squeezing less for a smaller one.
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
@@ -134,13 +133,25 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-grip-force-device">grip force device</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-progressive-ratio"></span>Progressive Ratio
-  - A single response requirement that rises after each reward, which the participant may abandon at any time, replaces the two-offer choice; the breakpoint, the last requirement met, is the measure. Before 2026-12-13 the Instrumental Conditioning Task held a copy of this form.
-  - - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
+  - The participant makes one response again and again for a reward, and the number of responses required for the next reward rises after each reward; they may stop at any time. The last requirement they complete, the breakpoint, is the measure.
+  - - Compares: Continued responding at higher response requirements against giving up at lower ones.
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>, <a href="vocabulary.html#motivator-what-food">food</a>, <a href="vocabulary.html#motivator-what-points">points</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-food">food</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-two-offer-effort-choice"></span>Two-Offer Effort Choice
+  - On each trial the participant chooses between an easy option, such as 30 button presses for a small reward, and a hard option, such as 100 presses for a larger reward of stated probability, and then carries out the chosen effort. Reward size and probability change from trial to trial.
+  - - Compares: Choices of the hard, larger-reward option against the easy, small-reward option as the reward and its probability change.
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
+    - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - What: <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 ```

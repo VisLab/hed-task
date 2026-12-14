@@ -6,12 +6,12 @@
       "IAPS Viewing",
       "Passive Viewing Task"
     ],
-    "short_definition": "Passive or instructed viewing of emotionally valenced images (IAPS, GAPED, NAPS, OASIS) while physiological, neural, or rating responses to valence and arousal are recorded.",
-    "description": "Participants passively view color photographs from the International Affective Picture System (IAPS), a validated database of 1,182 images varying in emotional valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Images are presented for 3-5 seconds each without requiring an overt response. Post-viewing, participants rate valence and arousal on 9-point scales. The task serves as a standardized emotion elicitation tool in neuroimaging, consistently activating amygdala (for high-arousal images), visual cortex (enhanced processing of emotional stimuli), and prefrontal regions.",
+    "short_definition": "Viewing of pictures chosen for their emotional content while ratings of valence and arousal, or physiological and neural responses, are recorded.",
+    "description": "Participants look at color photographs chosen for their emotional content, such as those of the International Affective Picture System (IAPS), a validated set of 1,182 images that vary in valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Each picture is shown for a few seconds and no overt response is needed; afterwards the participant may rate valence and arousal on 9-point scales. The task is a standard way to evoke emotion in neuroimaging and psychophysiology, and it consistently activates the amygdala (for high-arousal images), visual cortex (enhanced processing of emotional pictures) and prefrontal regions.",
     "inclusion_test": {
       "procedure": [
-        "Participants view emotionally valenced images (e.g., IAPS) presented for several seconds each.",
-        "Participants may rate valence and arousal or simply view while physiological signals are recorded."
+        "Participants view emotionally valenced pictures, each shown for several seconds.",
+        "Participants may rate valence and arousal, or simply view while physiological signals are recorded."
       ],
       "manipulations": [
         "Emotional valence (positive, negative, neutral) and arousal level of the images",
@@ -25,7 +25,8 @@
         "Corrugator and zygomatic EMG",
         "ERP components (LPP)",
         "fMRI amygdala/PFC activation"
-      ]
+      ],
+      "comparison": "Pleasant or unpleasant pictures against neutral pictures, in ratings and in physiological and neural responses."
     },
     "game_type": "experience_passively",
     "motivators": {
@@ -34,46 +35,62 @@
       ]
     },
     "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "pictures"
-      ],
       "emotional_aspect": [
         "explicit_emotion_task",
         "emotional_stimuli"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "population": [
-        "young_adults"
       ]
     },
-    "material": "Color photographs from a validated set such as the International Affective Picture System, varying in emotional valence (pleasant, unpleasant, neutral) and arousal.",
     "variants": [
       {
         "variant_id": "hedvar_affective_picture_viewing__original_form",
-        "name": "Affective Picture Viewing Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "IAPS Picture Viewing",
+        "description": "The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed, and afterwards the participant may rate each picture's valence and arousal.",
+        "comparison": "Pleasant or unpleasant pictures against neutral pictures, in ratings and in physiological and neural responses.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Color photographs from a validated set such as the International Affective Picture System, varying in emotional valence (pleasant, unpleasant, neutral) and arousal."
       },
       {
         "variant_id": "hedvar_affective_picture_viewing__category_specific_selection",
         "name": "Category-Specific Selection",
-        "note": "Pictures are chosen to evoke one discrete emotion at a time and shown in blocks of a single emotion instead of a mixed valence-by-arousal set.",
+        "description": "Pictures are chosen to evoke one discrete emotion at a time, such as fear or disgust, and are shown in blocks of a single emotion instead of a mixed set that varies in pleasantness and arousal.",
+        "comparison": "Pictures of one discrete emotion against neutral pictures or pictures of another emotion.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Photographs chosen to evoke a single discrete emotion, shown in blocks of one emotion."
       }
     ],
     "source_task_numbers": [
@@ -1428,19 +1445,19 @@
   },
   {
     "hedtsk_id": "hedtsk_balloon_analog_risk",
-    "canonical_name": "Balloon Analog Risk Task",
+    "canonical_name": "Sequential Risk-Taking Task",
     "aliases": [
+      "Balloon Analog Risk Task",
       "BART",
       "Balloon Task",
       "Balloon Analog Risk"
     ],
-    "short_definition": "Sequential pumping of a virtual balloon for monetary reward with stochastic popping; average pumps per un-popped balloon indexes risk-taking.",
-    "description": "Participants inflate a virtual balloon by clicking a pump button, earning money with each pump. The balloon may explode at any point, causing loss of all accumulated earnings for that trial. Participants can cash out at any time to save their earnings. The average number of pumps before cashing out indexes risk-taking propensity. BART risk-taking correlates with real-world risky behaviors. fMRI reveals activation in ventromedial PFC, anterior insula, and striatal regions during risk assessment.",
+    "short_definition": "Sequential pumping of a virtual balloon that may burst at any pump, with the choice to stop and keep the earnings; the number of pumps indexes risk-taking.",
+    "description": "Participants pump a virtual balloon one pump at a time. Each pump changes what is at stake on that balloon and carries a risk that the balloon bursts, which ends the trial and loses what was at stake; the participant can stop at any time and keep what they have, and then a new balloon follows. The number of pumps taken before stopping indexes risk-taking and correlates with risky behavior in everyday life. fMRI shows activation in ventromedial prefrontal cortex, anterior insula and striatal regions during risk assessment.",
     "inclusion_test": {
       "procedure": [
-        "Participants sequentially pump a virtual balloon for incremental monetary reward.",
-        "Each pump risks the balloon popping and losing that trial's earnings.",
-        "They can stop and bank at any time."
+        "The participant pumps a virtual balloon one pump at a time; each pump changes what is at stake and may burst the balloon.",
+        "The participant can stop at any time and keep what the balloon has earned, after which a new balloon follows."
       ],
       "manipulations": [
         "Explosion probability function (risk schedule)",
@@ -1454,7 +1471,8 @@
         "Total earnings",
         "Pump-by-pump decision sequences",
         "Response rate across trial segments"
-      ]
+      ],
+      "comparison": "Pumping on against stopping, balloon after balloon, across balloons or conditions that differ in the risk of bursting or in what is at stake."
     },
     "game_type": "choose_for_payoff",
     "rules": {
@@ -1464,83 +1482,135 @@
       "incentive": [
         "outcome"
       ],
-      "earned_by": "choice",
-      "what": [
-        "money"
-      ],
-      "real": [
-        "paid",
-        "hypothetical"
-      ]
+      "earned_by": "choice"
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "value_amounts",
-        "game_objects"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "feedback": [
-        "trial_feedback"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_trials",
       "reward_magnitude",
       "reward_probability"
     ],
-    "material": "A virtual balloon that grows with each pump and may pop, with the money earned on the trial shown.",
     "variants": [
       {
         "variant_id": "hedvar_balloon_analog_risk__original_form",
-        "name": "Balloon Analog Risk Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Standard BART",
+        "description": "A balloon appears with a pump button. Each pump adds money to a temporary bank and may burst the balloon, which loses the money of that balloon; the participant can collect the money at any time, and a new balloon follows. The bursting points are random and differ between balloons.",
+        "comparison": "Pumping on against collecting the money, balloon after balloon.",
         "motivators": {
-          "sign": "both"
+          "sign": "both",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts",
+            "game_objects"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "A virtual balloon that grows with each pump and may pop, with the money earned on the trial shown."
       },
       {
         "variant_id": "hedvar_balloon_analog_risk__bart_y_youth_version",
         "name": "BART-Y (Youth Version)",
-        "note": "A named children's instrument with points toward a prize, a simpler display and a progress meter; the pump-or-collect decision is unchanged.",
+        "description": "A version for children and adolescents with a simpler display and a progress meter, in which the points earned count toward a prize. The participant pumps a balloon or collects the points, as in other versions of the task.",
+        "comparison": "Pumping on against collecting the points, balloon after balloon, in children and adolescents.",
         "motivators": {
-          "sign": "both"
+          "sign": "both",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts",
+            "game_objects"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "children",
             "adolescents"
           ]
-        }
+        },
+        "material": "A simplified balloon display with a progress meter and points that count toward a prize."
       },
       {
         "variant_id": "hedvar_balloon_analog_risk__variable_explosion_probability",
         "name": "Variable Explosion Probability",
-        "note": "Balloon color signals which hidden pop schedule applies, so the participant learns within the session which colors are risky.",
+        "description": "The color of the balloon tells which hidden bursting schedule applies, so that over the session the participant learns which colors are risky and which are safe.",
+        "comparison": "Pumps taken on balloons of colors with a low risk of bursting against colors with a high risk.",
         "rules": {
           "contingency_cue": "per_trial_cue"
         },
         "motivators": {
-          "sign": "both"
+          "sign": "both",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts",
+            "game_objects"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "Balloons of different colors, each color with its own hidden bursting schedule.",
         "hed_process_ids": [
           "hed_associative_learning"
         ]
@@ -1548,31 +1618,83 @@
       {
         "variant_id": "hedvar_balloon_analog_risk__social_context_bart",
         "name": "Social Context BART",
-        "note": "The participant plays while observed, or sees how other people pumped, instead of playing alone.",
+        "description": "The participant pumps balloons while being watched, or after seeing how many pumps other people took, instead of playing alone.",
+        "comparison": "Pumps taken when observed or shown what others did against pumps taken when playing alone.",
         "motivators": {
-          "sign": "both"
+          "sign": "both",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
-          "population": [
-            "young_adults"
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts",
+            "game_objects"
           ],
           "social_aspect": [
             "being_observed"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A virtual balloon with the money earned shown, and an observer or the pumps of other players."
       },
       {
         "variant_id": "hedvar_balloon_analog_risk__bart_with_loss_domain",
         "name": "BART with Loss Domain",
-        "note": "Each balloon starts full of money and every pump removes some while raising the chance of a larger loss, so the same pump-or-stop structure is framed as accepting loss rather than chasing gain.",
+        "description": "Each balloon starts full of money and every pump removes some of it while raising the chance of a larger loss, so the same pump-or-stop decision is framed as accepting loss rather than chasing gain.",
+        "comparison": "Pumping on against stopping when each pump costs money instead of earning it.",
         "motivators": {
-          "sign": "loss"
+          "sign": "loss",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts",
+            "game_objects"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "A balloon that starts full of money, with money removed by each pump and a rising chance of a larger loss.",
         "hed_process_ids": [
           "hed_avoidance_motivation"
         ]
@@ -3251,11 +3373,11 @@
       "5-Trial Adjusting Delay",
       "Five-Trial Adjusting Delay Discounting Task"
     ],
-    "short_definition": "Repeated choices between smaller-sooner and larger-later rewards at varying delays; indifference points estimate a temporal discount function.",
-    "description": "Participants make repeated choices between a smaller immediate reward and a larger delayed reward (e.g., \"$10 now or $25 in 1 week\"). The immediate amount or delay is systematically varied to estimate indifference points, yielding a discount rate reflecting how steeply the subjective value of rewards declines with delay. Steeper discounting reflects greater impulsivity. fMRI reveals differential activation of ventromedial PFC and nucleus accumbens (immediate preference) versus dorsolateral PFC and posterior parietal cortex (delayed preference), supporting dual-system valuation models.",
+    "short_definition": "Repeated choices between a smaller sooner and a larger later reward at varying delays; the choices show how steeply value falls with delay.",
+    "description": "Participants choose between a smaller reward available sooner and a larger reward available later (for example, \"$10 now or $25 in 1 week\"). Amounts and delays vary, and often one option is adjusted until the participant is indifferent between the two, which gives a discount rate showing how steeply the value of a reward falls with delay. Steeper discounting reflects greater impulsivity. fMRI shows differential activation of ventromedial prefrontal cortex and nucleus accumbens (preference for the immediate reward) against dorsolateral prefrontal cortex and posterior parietal cortex (preference for the delayed reward), supporting dual-system models of valuation.",
     "inclusion_test": {
       "procedure": [
-        "Participants choose between a smaller immediate reward and a larger delayed reward across many trials with varying amounts and delays."
+        "Participants choose between a smaller reward available sooner and a larger reward available later, across many trials with varying amounts and delays."
       ],
       "manipulations": [
         "Reward magnitude",
@@ -3272,7 +3394,8 @@
         "Indifference point at each delay",
         "Discount rate k (hyperbolic model)",
         "Area under the discount curve (AUC)"
-      ]
+      ],
+      "comparison": "Choices of the larger later reward against the smaller sooner one as the delay and the amounts change."
     },
     "game_type": "choose_for_payoff",
     "rules": {
@@ -3283,102 +3406,155 @@
       "incentive": [
         "outcome"
       ],
-      "earned_by": "choice",
-      "what": [
-        "money"
-      ],
-      "real": [
-        "paid",
-        "hypothetical"
-      ]
+      "earned_by": "choice"
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "reward_magnitude"
     ],
-    "material": "Pairs of money offers, a smaller amount now against a larger amount after a delay (such as $10 now or $25 in 1 week).",
     "variants": [
       {
         "variant_id": "hedvar_delay_discounting__original_form",
-        "name": "Delay Discounting Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Adjusting-Amount Discounting",
+        "description": "On each trial the participant chooses between a smaller reward now and a larger reward after a delay (such as $10 now or $25 in 1 week). The immediate amount is adjusted up or down after each choice until the participant is equally happy with either, and this is repeated for several delays.",
+        "comparison": "Choices of the larger later reward against the smaller sooner one, giving an indifference point at each delay.",
         "rules": {
           "outcome_knowledge": "described"
         },
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "adaptive_trials",
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of money offers, a smaller amount now against a larger amount after a delay (such as $10 now or $25 in 1 week)."
       },
       {
         "variant_id": "hedvar_delay_discounting__fixed_choice_discrete_trials",
         "name": "Fixed-Choice Discrete Trials",
-        "note": "A fixed list of now-versus-later questions (for example the 27-item Monetary Choice Questionnaire) with no adjustment based on earlier answers.",
+        "description": "The participant answers a fixed list of now-or-later questions, such as the 27-item Monetary Choice Questionnaire, and the questions do not change with earlier answers. The pattern of answers gives the discount rate.",
+        "comparison": "Choices of the larger later reward against the smaller sooner one across a fixed set of amounts and delays.",
         "rules": {
           "outcome_knowledge": "described"
         },
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts"
           ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A fixed list of pairs of money offers, a smaller amount now against a larger amount after a delay."
       },
       {
         "variant_id": "hedvar_delay_discounting__magnitude_manipulation",
         "name": "Magnitude Manipulation",
-        "note": "The whole procedure is run in separate blocks for small, medium and large reward magnitudes.",
+        "description": "The whole procedure is run in separate blocks for small, medium and large reward amounts, to see whether the discount rate depends on how large the reward is.",
+        "comparison": "Discounting of small rewards against medium and large ones.",
         "rules": {
           "outcome_knowledge": "described"
         },
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "self_paced_trials",
             "adaptive_trials",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of money offers of a smaller amount now and a larger amount later, in blocks of small, medium or large amounts."
       },
       {
         "variant_id": "hedvar_delay_discounting__experiential_discounting",
         "name": "Experiential Discounting",
-        "note": "Delays are seconds to a minute and are actually waited out, with the reward delivered after each wait, so outcomes are experienced rather than only described.",
+        "description": "Delays last seconds to a minute and are actually waited out: after each choice the participant waits and then receives the reward, so they experience the outcomes instead of only reading about them.",
+        "comparison": "Choices of the larger later reward against the smaller sooner one when the delays are waited out.",
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "adaptive_trials",
@@ -3386,49 +3562,91 @@
           ],
           "feedback": [
             "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Small rewards and delays of seconds to a minute, with the reward delivered after each wait."
       },
       {
         "variant_id": "hedvar_delay_discounting__gain_vs_loss_framing",
         "name": "Gain vs. Loss Framing",
-        "note": "Choices between paying a smaller amount now or a larger amount later are added alongside the usual gain choices.",
+        "description": "Besides the usual choices between receiving a smaller amount now or a larger amount later, the participant also chooses between paying a smaller amount now or a larger amount later.",
+        "comparison": "Discounting of delayed gains against discounting of delayed losses.",
         "rules": {
           "outcome_knowledge": "described"
         },
         "motivators": {
-          "sign": "both"
+          "sign": "both",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
           ],
           "trial_structure": [
             "adaptive_trials",
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of money offers, some to receive and some to pay, a smaller amount now against a larger amount later."
       },
       {
         "variant_id": "hedvar_delay_discounting__cross_commodity_discounting",
         "name": "Cross-Commodity Discounting",
-        "note": "The rewards are something other than money, or the two options are in different commodities, described in words.",
+        "description": "The rewards are something other than money, or the two options are different kinds of reward, and are described in words.",
+        "comparison": "Discounting of non-monetary rewards, or of one kind of reward against another, against discounting of money.",
         "rules": {
           "outcome_knowledge": "described"
         },
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts",
             "words"
           ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "adaptive_trials",
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Rewards of kinds other than money, described in words, available now or after a delay."
       }
     ],
     "source_task_numbers": [
@@ -3602,11 +3820,11 @@
       "Probability Discounting"
     ],
     "short_definition": "Choosing between described options that differ in amount and in the probability of getting it, such as a sure amount against a gamble; the choices show how risk lowers the value of a reward.",
-    "description": "On each trial the participant chooses between options whose amounts and probabilities are stated: a sure amount against a gamble, or two gambles, possibly with losses as well as gains. Choices across amounts and probabilities show how much risk the participant will take for a larger amount, and how losses weigh against gains.",
+    "description": "On each trial the participant chooses between options whose amounts and probabilities are stated: a sure amount against a gamble, or two gambles, possibly with losses as well as gains. Sometimes one option is adjusted until the participant is indifferent between the two. Choices across amounts and probabilities show how much risk the participant will take for a larger amount, and how losses weigh against gains.",
     "inclusion_test": {
       "procedure": [
         "Two options are described by their amounts and their probabilities.",
-        "The participant chooses one; the choice may be played out for real."
+        "The participant chooses one; the choice may be played out for real, and one option may be adjusted until the participant is indifferent."
       ],
       "manipulations": [
         "Probability of the larger amount",
@@ -3630,45 +3848,49 @@
       "incentive": [
         "outcome"
       ],
-      "earned_by": "choice",
-      "what": [
-        "money"
-      ],
-      "real": [
-        "paid",
-        "hypothetical"
-      ],
-      "sign": "gain"
+      "earned_by": "choice"
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "population": [
-        "young_adults"
-      ],
-      "stimulus_type": [
-        "value_amounts"
-      ],
-      "trial_structure": [
-        "adaptive_trials",
-        "self_paced_trials"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "reward_magnitude",
       "reward_probability"
     ],
-    "material": "Amounts of money with stated probabilities, shown as numbers, wheels or bars.",
     "variants": [
       {
         "variant_id": "hedvar_risky_choice__probabilistic_discounting",
         "name": "Probabilistic Discounting",
-        "note": "A smaller sure amount is set against a larger amount paid with a stated probability, and the sure amount is adjusted until the participant is indifferent; how value falls with the odds against is the measure."
+        "description": "The participant chooses between a smaller sure amount and a larger amount that is paid only with a stated probability. The sure amount is adjusted after each choice until they are indifferent between the two, and this is repeated for several probabilities.",
+        "comparison": "Choices of the larger risky amount against the smaller sure one, at different probabilities.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "adaptive_trials",
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A smaller sure amount of money against a larger amount with a stated probability, shown as numbers, wheels or bars."
       }
     ],
     "status": "complete",
@@ -6282,11 +6504,12 @@
       "Cognitive Reappraisal Task",
       "ER Task"
     ],
-    "short_definition": "View affective images under instructions to reappraise or passively view; self-reported affect, physiological responses, and neural activity index emotion regulation ability.",
-    "description": "Participants view emotionally evocative stimuli (typically IAPS images) and are instructed to either passively view them (\"look\" condition) or regulate their emotional response using cognitive reappraisal (e.g., reinterpreting a car accident as a movie scene). After each trial, participants rate their emotional experience. Reappraisal successfully reduces subjective negative affect and modulates neural activity: it increases dorsolateral and ventrolateral PFC activation while decreasing amygdala activation, demonstrating top-down prefrontal regulation of emotion generation systems.",
+    "short_definition": "Viewing of affective material under instructions to regulate the emotional response, or none; self-reported affect, physiological responses and neural activity index emotion regulation.",
+    "description": "Participants view emotionally evocative pictures or film clips and either look as they normally would or are asked to change their emotional response, for example by reinterpreting the scene, hiding their reaction, or doing another task; in some forms no instruction is given and regulation is inferred. After each trial they usually rate how they feel, and skin conductance, facial muscle activity and brain activity may be recorded as well. Regulation lowers the reported feeling and changes neural activity: reappraisal raises dorsolateral and ventrolateral prefrontal activity and lowers amygdala activity, which shows top-down prefrontal control of emotion.",
     "inclusion_test": {
       "procedure": [
-        "Participants view emotionally evocative images and are instructed to regulate their emotional response using a specified strategy (e.g., cognitive reappraisal, suppression, or distraction) or to simply attend."
+        "Participants view emotionally evocative pictures or clips.",
+        "They are told to regulate their emotional response in a specified way, or to simply attend, or are given no instruction."
       ],
       "manipulations": [
         "Regulation strategy (reappraise, distance, suppress, distract, accept, attend)",
@@ -6300,7 +6523,8 @@
         "Physiological responses (SCR, corrugator EMG, startle)",
         "fMRI prefrontal-amygdala modulation",
         "ERP (LPP reduction)"
-      ]
+      ],
+      "comparison": "Emotional responses when the participant regulates their feelings, or is led to, against responses when they simply view."
     },
     "game_type": "experience_passively",
     "motivators": {
@@ -6308,31 +6532,20 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "Emotionally evocative photographs, typically from the IAPS, of negative or positive valence.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_emotion_regulation__original_form",
-        "name": "Emotion Regulation Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Cognitive Reappraisal",
+        "description": "Emotionally evocative pictures, usually negative photographs, are shown. On some trials the participant just looks; on others they are told to reinterpret what they see so that it feels less emotional, for instance seeing a car accident as a scene in a film. After each picture they rate how they feel.",
+        "comparison": "Pictures viewed with reappraisal against pictures just looked at, in rated feeling and in physiological and brain responses.",
         "rules": {
           "instruction": "regulate"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
           ],
@@ -6340,25 +6553,27 @@
             "regulation_instruction",
             "explicit_emotion_task",
             "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Emotionally evocative photographs, typically from the IAPS, of negative or positive valence."
       },
       {
         "variant_id": "hedvar_emotion_regulation__distraction_attentional_deployment",
         "name": "Distraction/Attentional Deployment",
-        "note": "A second task (mental arithmetic or letter memory) runs while the picture is on screen, so regulation works through the competing task rather than an instruction about the picture.",
+        "description": "While a picture is on the screen the participant does a second task, such as mental arithmetic or remembering letters, so that attention is drawn away from the picture; they then rate how they feel.",
+        "comparison": "Pictures viewed during a distracting task against pictures viewed alone.",
         "rules": {
           "instruction": "regulate"
-        },
-        "task_facets": {
-          "stimulus_type": [
-            "pictures"
-          ],
-          "emotional_aspect": [
-            "regulation_instruction",
-            "explicit_emotion_task",
-            "emotional_stimuli"
-          ]
         },
         "combined_with": [
           {
@@ -6367,6 +6582,30 @@
             "note": "An arithmetic or letter task is done during viewing."
           }
         ],
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "emotional_aspect": [
+            "regulation_instruction",
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Emotionally evocative pictures shown while an arithmetic or letter task is done.",
         "hed_process_ids": [
           "hed_divided_attention"
         ]
@@ -6374,11 +6613,15 @@
       {
         "variant_id": "hedvar_emotion_regulation__expressive_suppression",
         "name": "Expressive Suppression",
-        "note": "The instruction is to keep face and body still while viewing a picture or film clip.",
+        "description": "The participant is told to keep their face and body still, hiding any sign of feeling, while they watch a picture or a film clip.",
+        "comparison": "Viewing with the expression held back against viewing freely.",
         "rules": {
           "instruction": "regulate"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "video"
@@ -6387,17 +6630,32 @@
             "regulation_instruction",
             "explicit_emotion_task",
             "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Emotionally evocative pictures or film clips."
       },
       {
         "variant_id": "hedvar_emotion_regulation__situation_selection_modification",
         "name": "Situation Selection/Modification",
-        "note": "The participant chooses which picture or clip to be exposed to or ends a clip early, so regulation happens through choice over exposure rather than through a stance toward a stimulus already present.",
+        "description": "The participant chooses which picture or clip to be shown, or ends a clip early, so that they regulate by choosing how much they are exposed rather than by changing how they see what is on screen.",
+        "comparison": "Chosen exposure against assigned exposure to emotional material, in how it is chosen and how it feels.",
         "rules": {
           "instruction": "regulate"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "video"
@@ -6406,8 +6664,19 @@
             "regulation_instruction",
             "explicit_emotion_task",
             "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Emotionally evocative pictures or clips, with a choice of which to see or a way to stop the clip.",
         "candidates": [
           "cand_experience_passively__instruction__choose_exposure"
         ]
@@ -6415,11 +6684,15 @@
       {
         "variant_id": "hedvar_emotion_regulation__up_regulation",
         "name": "Up-Regulation",
-        "note": "The participant is told to make the feeling stronger rather than weaker.",
+        "description": "The participant is told to make their feeling stronger rather than weaker while they view the picture.",
+        "comparison": "Viewing with the instruction to increase the feeling against just looking.",
         "rules": {
           "instruction": "regulate"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
           ],
@@ -6427,8 +6700,19 @@
             "regulation_instruction",
             "explicit_emotion_task",
             "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Emotionally evocative photographs, typically from the IAPS.",
         "candidates": [
           "cand_uncaptured__emotion_regulation_task__up_regulation"
         ]
@@ -6436,19 +6720,34 @@
       {
         "variant_id": "hedvar_emotion_regulation__implicit_emotion_regulation",
         "name": "Implicit Emotion Regulation",
-        "note": "No regulation instruction is given; regulation is inferred from responses after a self-control prime or from spontaneous recovery.",
+        "description": "No instruction to regulate is given. Regulation is inferred from how the participant responds to emotional pictures after a task that primes self-control, or from how the feeling recovers on its own.",
+        "comparison": "Responses to emotional pictures after a self-control prime, or as the feeling recovers, against responses without them.",
         "rules": {
           "instruction": "none"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
           ],
           "emotional_aspect": [
             "emotional_stimuli",
             "explicit_emotion_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Emotionally evocative pictures, with a self-control prime or a recovery period."
       }
     ],
     "source_task_numbers": [
@@ -7579,16 +7878,18 @@
   },
   {
     "hedtsk_id": "hedtsk_facial_emotion_recognition",
-    "canonical_name": "Facial Emotion Recognition Task",
+    "canonical_name": "Facial Expression Judgment Task",
     "aliases": [
+      "Facial Emotion Recognition Task",
       "Ekman Faces Task",
       "Facial Emotion Recognition"
     ],
-    "short_definition": "Identification of an emotion category from a face image; accuracy and RT per emotion index emotion decoding ability.",
-    "description": "Participants view photographs of facial expressions (typically from the Ekman and Friesen Pictures of Facial Affect or similar validated sets) and identify the emotion portrayed. The standard set includes six basic emotions (anger, disgust, fear, happiness, sadness, surprise) plus neutral. Accuracy and RT are measured across emotion categories. The task engages a network including the amygdala (particularly for fear), fusiform face area, superior temporal sulcus, and prefrontal cortex. It is widely used in clinical research on schizophrenia, autism, and mood disorders.",
+    "short_definition": "Judging the emotion shown by a face, by naming it, matching it or rating it; accuracy, response time or ratings per emotion index emotion decoding.",
+    "description": "Participants look at photographs of faces showing an emotion and judge the expression: they name the emotion from a fixed set, say whether two faces show the same expression, or rate the face on scales such as pleasantness and arousal. The standard stimuli show six basic emotions (anger, disgust, fear, happiness, sadness, surprise) and a neutral face, for instance from Ekman and Friesen's Pictures of Facial Affect. Accuracy, response time or ratings are compared across emotions and expression intensities. The task engages the amygdala (particularly for fear), the fusiform face area, the superior temporal sulcus and prefrontal cortex, and is widely used in clinical research on schizophrenia, autism and mood disorders.",
     "inclusion_test": {
       "procedure": [
-        "Participants view face photographs displaying basic emotions and identify the expressed emotion from a fixed set (happy, sad, angry, fearful, disgusted, surprised, neutral)."
+        "Participants view faces showing an emotion.",
+        "They judge the expression: they name the emotion from a fixed set, say whether two faces match, or rate the face on a scale."
       ],
       "manipulations": [
         "Emotion category",
@@ -7603,7 +7904,8 @@
         "Confusion matrices",
         "Unbiased hit rate",
         "RT"
-      ]
+      ],
+      "comparison": "Faces showing one emotion against faces showing another, in how accurately and quickly the emotion is judged."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -7612,75 +7914,130 @@
       ]
     },
     "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
       "emotional_aspect": [
         "explicit_emotion_task",
         "emotional_stimuli"
-      ],
-      "social_aspect": [
-        "social_stimuli"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
       ]
     },
     "settings": [
       "stimulus_intensity"
     ],
-    "material": "Photographs of faces of varying race and gender showing one of six basic emotions or a neutral expression, from validated sets such as Ekman and Friesen's.",
     "variants": [
       {
         "variant_id": "hedvar_facial_emotion_recognition__original_form",
-        "name": "Facial Emotion Recognition Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Emotion Labeling",
+        "description": "Photographs of faces, each showing one of six basic emotions or a neutral expression, appear one at a time and the participant picks the emotion shown from a fixed list.",
+        "comparison": "Faces of one emotion against faces of other emotions, in accuracy and response time for naming the emotion.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Photographs of faces of varying race and gender showing one of six basic emotions or a neutral expression, from validated sets such as Ekman and Friesen's."
       },
       {
         "variant_id": "hedvar_facial_emotion_recognition__dynamic_expressions",
         "name": "Dynamic Expressions",
-        "note": "The face is a short video unfolding from neutral to full expression instead of a still photograph.",
+        "description": "The face is a short video that changes from a neutral face to the full expression, instead of a still photograph, and the participant names the emotion shown.",
+        "comparison": "Moving faces of one emotion against moving faces of other emotions, in accuracy and speed of naming.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "faces",
             "video"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Short videos of faces changing from a neutral to a full expression of one of six basic emotions."
       },
       {
         "variant_id": "hedvar_facial_emotion_recognition__expression_matching",
         "name": "Expression Matching",
-        "note": "The participant decides whether two faces show the same expression, or picks the match to a target face, instead of naming a category.",
+        "description": "Two faces are shown and the participant says whether they show the same expression, or picks the face that matches a target face, instead of naming a category.",
+        "comparison": "Pairs of faces with the same expression against pairs with different expressions.",
         "rules": {
           "rule_asks": "compare"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs or sets of faces showing basic emotions, one of which may match a target face."
       },
       {
         "variant_id": "hedvar_facial_emotion_recognition__dimensional_ratings",
         "name": "Dimensional Ratings",
-        "note": "The participant places each face on continuous scales (pleasantness, arousal) instead of choosing an emotion category.",
+        "description": "The participant places each face on continuous scales, such as how pleasant it looks and how aroused, instead of choosing an emotion category.",
+        "comparison": "Faces showing one emotion against another, in their pleasantness and arousal ratings.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Photographs of faces showing basic emotions, with continuous rating scales.",
         "candidates": [
           "cand_respond_to_rule__rule_asks__rate"
         ]
@@ -11626,19 +11983,18 @@
   },
   {
     "hedtsk_id": "hedtsk_iowa_gambling",
-    "canonical_name": "Iowa Gambling Task",
+    "canonical_name": "Deck Gambling Task",
     "aliases": [
+      "Iowa Gambling Task",
       "IGT",
       "Iowa Gambling"
     ],
-    "short_definition": "Repeated choices among four decks with hidden reward and loss distributions; preference shift toward advantageous decks indexes affective decision making.",
-    "description": "Participants choose cards from four decks to maximize winnings. Two decks (A, B) have high wins but higher losses (net loss); two decks (C, D) have smaller wins but minimal losses (net gain). Over 100 trials, healthy participants gradually learn to prefer advantageous decks. The IGT is particularly sensitive to ventromedial prefrontal cortex damage; vmPFC patients fail to develop a preference for advantageous decks despite normal intellectual functioning. The task operationalizes the Somatic Marker Hypothesis.",
+    "short_definition": "Repeated choices among four decks with hidden wins and losses; a shift toward the decks that gain over time indexes affective decision making.",
+    "description": "Participants choose cards one at a time from four decks to win as much money as they can. Each card gives a win and sometimes a loss: two decks give large wins but larger losses and lose money over time, and two give smaller wins and small losses and gain over time. Over about 100 choices healthy participants learn to prefer the decks that gain. The task is sensitive to damage of ventromedial prefrontal cortex, where patients fail to develop that preference despite normal intellectual functioning, and it operationalizes the Somatic Marker Hypothesis.",
     "inclusion_test": {
       "procedure": [
-        "Four decks of cards are presented.",
-        "Participants draw one card at a time from any deck.",
-        "Each draw yields a reward and sometimes a penalty.",
-        "Two decks are advantageous (smaller rewards, smaller penalties, net positive) and two are disadvantageous (larger rewards, larger penalties, net negative)."
+        "Four decks of cards are shown, and the participant draws one card at a time from any deck.",
+        "Each draw gives a win and sometimes a loss; two decks gain over time and two lose over time."
       ],
       "manipulations": [
         "Reward/penalty schedule",
@@ -11651,7 +12007,8 @@
         "Net score (advantageous - disadvantageous deck selections)",
         "Learning curve across blocks",
         "Anticipatory SCR before deck selection"
-      ]
+      ],
+      "comparison": "Choices of the decks that gain over time against choices of the decks with large wins that lose over time, as play goes on."
     },
     "game_type": "choose_for_payoff",
     "motivators": {
@@ -11659,95 +12016,169 @@
         "outcome"
       ],
       "sign": "both",
-      "earned_by": "choice",
-      "what": [
-        "money"
-      ],
-      "real": [
-        "paid",
-        "hypothetical"
-      ]
+      "earned_by": "choice"
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "feedback": [
-        "trial_feedback"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_trials",
       "reward_probability"
     ],
-    "material": "Four decks of cards, each draw showing a money win and sometimes a loss, two decks with large wins and larger losses and two with small wins and small losses.",
     "variants": [
       {
         "variant_id": "hedvar_iowa_gambling__original_form",
-        "name": "Iowa Gambling Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Standard IGT",
+        "description": "The participant draws cards one at a time from any of four decks to win as much money as they can. Each card gives a win and sometimes a loss; two decks give large wins but larger losses and lose money overall, and two give small wins and small losses and gain overall. Nothing is said about the decks, and over about 100 draws people learn to prefer the good ones.",
+        "comparison": "Choices of the advantageous decks against the disadvantageous decks, block by block.",
+        "motivators": {
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts",
             "game_objects"
           ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Four decks of cards, each draw showing a money win and sometimes a loss, two decks with large wins and larger losses and two with small wins and small losses."
       },
       {
         "variant_id": "hedvar_iowa_gambling__soochow_gambling_task_sgt",
         "name": "Soochow Gambling (SGT)",
-        "note": "A named redesign whose only change is a payoff schedule that pits win frequency against win amount.",
+        "description": "Four decks again, but the payoff schedule is arranged so that how often a deck wins is set against how much it wins overall: the decks that are best over time are not the ones that win most often.",
+        "comparison": "Choices of decks that are best overall against decks that win more often.",
+        "motivators": {
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts",
             "game_objects"
           ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Four decks of cards with money wins and losses, arranged so that win frequency and overall gain differ."
       },
       {
         "variant_id": "hedvar_iowa_gambling__child_versions",
         "name": "Child Versions",
-        "note": "Named children's instruments (Hungry Donkey, Children's Gambling Task) with a cartoon character, fewer trials and simpler feedback on the same payoff structure.",
+        "description": "A version for children, such as the Hungry Donkey or the Children's Gambling Task: the same kind of choice among options with good and bad long-run results, with a cartoon character, fewer trials and simpler feedback.",
+        "comparison": "Choices of the advantageous options against the disadvantageous ones, in children.",
+        "motivators": {
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "game_objects",
             "value_amounts"
           ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "children"
           ]
-        }
+        },
+        "material": "Cartoon pictures of options with simple win and loss feedback."
       },
       {
         "variant_id": "hedvar_iowa_gambling__igt_with_explicit_probabilities",
         "name": "IGT with Explicit Probabilities",
-        "note": "The win and loss amounts and probabilities of each deck are stated before play, so the options are described rather than discovered.",
+        "description": "The win and loss amounts and probabilities of each deck are stated before play, so the participant chooses among described options instead of learning them by drawing cards.",
+        "comparison": "Choices of the advantageous decks against the disadvantageous ones when the odds are stated.",
         "rules": {
           "outcome_knowledge": "described"
         },
+        "motivators": {
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts",
             "game_objects"
           ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Four decks whose win and loss amounts and probabilities are stated, with cards drawn from them."
       }
     ],
     "source_task_numbers": [
@@ -13504,30 +13935,26 @@
       "Social Incentive Delay"
     ],
     "short_definition": "A cue says what can be won or lost on the trial, and a fast enough response to the target that follows earns it; responses and brain activity after cues that promise something, against neutral cues, show the anticipation of reward.",
-    "description": "Each trial begins with a cue that says what can be won or lost, such as money or a smiling face, or that nothing is at stake. After a short wait a target appears and the participant responds as fast as possible; a fast enough response earns the reward or avoids the loss. Responses and brain activity after cues that promise something are compared with those after neutral cues, to measure the anticipation and the receipt of reward.",
+    "description": "Each trial begins with a cue that says what can be won or lost, such as money or a smiling face, or that nothing is at stake. After a short wait a target appears and the participant responds as fast as possible (in some forms with more effort than a key press, or not at all); a fast enough response earns the reward or avoids the loss, and the outcome is shown. Responses and brain activity after cues that promise something are compared with those after neutral cues, to measure the anticipation and the receipt of reward.",
     "inclusion_test": {
       "procedure": [
-        "A cue signals potential reward, loss, or neutral outcome.",
-        "After a delay, a target appears and participants make a speeded response.",
-        "Outcome depends on response speed."
+        "A cue signals a possible reward, a possible loss, or that nothing is at stake.",
+        "After a delay a target appears and the participant makes a speeded response; whether the reward is earned or the loss avoided depends on how fast the response is.",
+        "The outcome of the trial is shown."
       ],
       "manipulations": [
-        "Cue type (reward magnitude, loss magnitude, neutral)",
-        "Target duration (titrated to ~66% hit rate)",
-        "Cue content (drug-related vs. neutral)",
-        "Response effort (grip force or repeated presses vs. single press)",
-        "Cue type (social reward, social non-reward, non-social control)",
-        "Target duration (titrated)",
-        "Reward magnitude",
-        "Reward type within session (social vs. monetary, cued per trial)"
+        "Cue type (reward, loss or neutral; monetary or social; magnitude)",
+        "Cue content (drug-related vs. neutral; familiar vs. unfamiliar faces)",
+        "Target duration (titrated to about a 66% hit rate)",
+        "Response effort (grip force or repeated presses vs. a single press)",
+        "Reward type within a session (social vs. monetary, cued per trial)",
+        "Active response vs. passive viewing"
       ],
       "measurements": [
-        "RT by cue condition",
-        "fMRI activation in ventral striatum (anticipation) and medial PFC (outcome)",
+        "Reaction time by cue condition",
         "Hit rate",
-        "RT by cue type",
-        "fMRI ventral striatum activation",
-        "Comparison of social vs. monetary reward anticipation signals"
+        "fMRI activation in the ventral striatum (anticipation) and medial prefrontal cortex (outcome)",
+        "Comparison of social and monetary reward anticipation signals"
       ],
       "comparison": "Trials whose cue promises a reward or threatens a loss against trials whose cue promises nothing."
     },
@@ -13541,24 +13968,21 @@
         "outcome"
       ],
       "sign": "both",
-      "earned_by": "performance",
-      "real": [
-        "paid"
-      ]
+      "earned_by": "performance"
     },
-    "task_facets": {
-      "feedback": [
-        "trial_feedback"
-      ]
-    },
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_incentive_delay__original_form",
         "name": "Monetary Incentive Delay",
-        "note": "Provisional: name and description still to be written. Before the 2026-12-13 merge the Monetary Incentive Delay Task record described this form: The Monetary Incentive Delay Task is the dominant paradigm for neuroimaging studies of reward anticipation and consumption. On each trial, a cue signals the potential outcome: reward (gain), loss avoidance, or neutral. After a variable delay period, participants respond to a briefly presented target; successful responses earn the reward (or avoid the loss). The critical contrast is neural activity during the anticipation period (cue-to-target), which robustly activates the ventral striatum/nucleus accumbens, versus the outcome period (after response), which more strongly engages ventromedial prefrontal cortex. The MID has been widely adopted in clinical neuroimaging of addiction, depression, and schizophrenia.",
+        "description": "On each trial a cue shows whether the participant can win money, avoid losing money, or neither. After a variable delay a target flashes briefly; a fast enough key press wins the money or avoids the loss, and the outcome is shown. The length of the target is adjusted so that the participant succeeds on about two thirds of trials.",
+        "comparison": "Cues for a possible money gain or loss against neutral cues, in response speed and brain activity.",
         "motivators": {
           "what": [
             "money"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
@@ -13577,6 +14001,9 @@
             "fixed_time_trials",
             "adaptive_trials"
           ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "young_adults"
           ]
@@ -13589,10 +14016,14 @@
       {
         "variant_id": "hedvar_incentive_delay__mid_with_drug_cues",
         "name": "MID with Drug Cues",
-        "note": "The cues or rewards are pictures of a substance and the task is run with people who use that substance.",
+        "description": "Money can be won or lost after a cue, but the cues or rewards are pictures of a substance and the participants are people who use that substance.",
+        "comparison": "Cues related to the substance against neutral cues, in response speed and brain activity.",
         "motivators": {
           "what": [
             "money"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
@@ -13611,11 +14042,14 @@
             "fixed_time_trials",
             "adaptive_trials"
           ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "patients"
           ]
         },
-        "material": "A cue signalling a possible money gain, a possible loss or nothing, a briefly shown target, and the outcome of the trial.",
+        "material": "Pictures of a substance as cues or rewards, a briefly shown target, and the outcome of the trial.",
         "hed_process_ids": [
           "hed_response_execution"
         ]
@@ -13623,10 +14057,14 @@
       {
         "variant_id": "hedvar_incentive_delay__passive_mid",
         "name": "Passive MID",
-        "note": "The cue and outcome are shown but the participant presses nothing, with wins and losses following a preset schedule.",
+        "description": "The participant sees the cues and the outcomes but presses nothing; wins and losses follow a preset schedule.",
+        "comparison": "Brain responses to cues that precede a possible gain or loss against neutral cues, with no response.",
         "motivators": {
           "what": [
             "money"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
@@ -13643,11 +14081,14 @@
           "trial_structure": [
             "fixed_time_trials"
           ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "young_adults"
           ]
         },
-        "material": "A cue signalling a possible money gain, a possible loss or nothing, a briefly shown target, and the outcome of the trial.",
+        "material": "A cue signalling a possible money gain, a possible loss or nothing, and the outcome, which follows a preset schedule.",
         "hed_process_ids": [
           "hed_response_execution"
         ],
@@ -13658,10 +14099,14 @@
       {
         "variant_id": "hedvar_incentive_delay__mid_with_effort_component",
         "name": "MID with Effort Component",
-        "note": "Instead of one quick press the participant must squeeze a hand grip hard enough or press a key many times to earn the cued reward.",
+        "description": "Instead of one quick press the participant must squeeze a hand grip hard enough, or press a key many times, to earn the cued reward.",
+        "comparison": "Effort and speed for cued rewards against neutral cues, when the reward needs more than a single press.",
         "motivators": {
           "what": [
             "money"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
@@ -13681,11 +14126,14 @@
             "fixed_time_trials",
             "adaptive_trials"
           ],
+          "feedback": [
+            "trial_feedback"
+          ],
           "population": [
             "young_adults"
           ]
         },
-        "material": "A cue signalling a possible money gain, a possible loss or nothing, a briefly shown target, and the outcome of the trial.",
+        "material": "A cue signalling a possible money gain, a possible loss or nothing, a target that calls for a hard squeeze or many presses, and the outcome of the trial.",
         "hed_process_ids": [
           "hed_response_execution",
           "hed_effort_allocation"
@@ -13697,19 +14145,17 @@
       {
         "variant_id": "hedvar_incentive_delay__social_incentive_delay",
         "name": "Social Incentive Delay",
-        "note": "Provisional: name and description still to be written. Before the 2026-12-13 merge the Social Incentive Delay Task record described this form: The Social Incentive Delay Task is a variant of the Monetary Incentive Delay Task (Task 63) that replaces monetary outcomes with social rewards and punishments. Cues signal the potential for positive social feedback (e.g., a smiling face with a thumbs-up), negative social feedback (e.g., a frowning face with a thumbs-down), or neutral outcomes. Participants then respond to a target stimulus, and outcome delivery depends on response speed. The SID was developed to compare the neural substrates of social versus non-social reward anticipation and consumption, testing whether social rewards engage the same striatal dopaminergic circuitry as monetary rewards. The task has been particularly impactful in autism spectrum disorder research, where reduced social reward sensitivity is hypothesized.",
+        "description": "A cue shows a smiling face for a possible social reward, a frowning face for a possible social loss, or a neutral face or shape for nothing. After a short delay a target appears; a fast enough press brings positive social feedback, such as a smiling face with a thumbs-up, or avoids negative feedback.",
+        "comparison": "Cues for social reward or loss against neutral cues, in response speed and brain activity.",
         "motivators": {
           "what": [
             "social"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
-          "emotional_aspect": [
-            "emotional_stimuli"
-          ],
-          "population": [
-            "young_adults"
-          ],
           "stimulus_modality": [
             "visual"
           ],
@@ -13717,6 +14163,9 @@
             "shapes",
             "words",
             "faces"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli"
           ],
           "social_aspect": [
             "social_stimuli"
@@ -13728,6 +14177,12 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "settings": [
@@ -13741,19 +14196,17 @@
       {
         "variant_id": "hedvar_incentive_delay__sid_with_personalized_social_stimuli",
         "name": "SID with Personalized Social Stimuli",
-        "note": "The reward faces are photographs of people the participant knows rather than strangers.",
+        "description": "A cue announces possible social feedback and a fast press on the target brings it; the faces that give the feedback are photographs of people the participant knows rather than strangers.",
+        "comparison": "Cues for feedback from familiar people against neutral cues.",
         "motivators": {
           "what": [
             "social"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
-          "emotional_aspect": [
-            "emotional_stimuli"
-          ],
-          "population": [
-            "young_adults"
-          ],
           "stimulus_modality": [
             "visual"
           ],
@@ -13761,6 +14214,9 @@
             "shapes",
             "words",
             "faces"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli"
           ],
           "social_aspect": [
             "social_stimuli"
@@ -13772,12 +14228,18 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "settings": [
           "reward_magnitude"
         ],
-        "material": "A cue (a smiling face, a neutral face or a geometric shape), a target, and feedback faces such as a smiling face with a thumbs-up or a frowning face with a thumbs-down.",
+        "material": "A cue, a target, and feedback faces that are photographs of people the participant knows.",
         "hed_process_ids": [
           "hed_social_perception"
         ],
@@ -13788,19 +14250,17 @@
       {
         "variant_id": "hedvar_incentive_delay__sid_vs_mid_within_subjects",
         "name": "SID vs. MID within-Subjects",
-        "note": "Social and monetary trials are run in the same session with the cue saying which kind of reward is at stake.",
+        "description": "Social and monetary trials are mixed in one session: the cue says whether a face or money is at stake, and a fast press on the target earns it.",
+        "comparison": "Cues for social reward against cues for money, and each against neutral cues.",
         "motivators": {
           "what": [
             "social"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
-          "emotional_aspect": [
-            "emotional_stimuli"
-          ],
-          "population": [
-            "young_adults"
-          ],
           "stimulus_modality": [
             "visual"
           ],
@@ -13809,6 +14269,9 @@
             "faces",
             "words",
             "value_amounts"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli"
           ],
           "social_aspect": [
             "social_stimuli"
@@ -13821,12 +14284,18 @@
             "fixed_time_trials",
             "adaptive_trials",
             "interleaved_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "settings": [
           "reward_magnitude"
         ],
-        "material": "A cue (a smiling face, a neutral face or a geometric shape), a target, and feedback faces such as a smiling face with a thumbs-up or a frowning face with a thumbs-down.",
+        "material": "Cues for social feedback (smiling or frowning faces) or for money, a target, and the outcome of the trial.",
         "hed_process_ids": [
           "hed_social_perception"
         ]
@@ -13834,19 +14303,17 @@
       {
         "variant_id": "hedvar_incentive_delay__sid_with_real_social_interaction",
         "name": "SID with Real Social Interaction",
-        "note": "The social reward is delivered live by an experimenter or confederate over a video link instead of by a stored photograph.",
+        "description": "After a cue and a fast press on the target, the social feedback is given live by an experimenter or confederate over a video link instead of by a stored photograph.",
+        "comparison": "Live social reward against neutral cues.",
         "motivators": {
           "what": [
             "social"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
-          "emotional_aspect": [
-            "emotional_stimuli"
-          ],
-          "population": [
-            "young_adults"
-          ],
           "stimulus_modality": [
             "visual",
             "auditory"
@@ -13855,6 +14322,9 @@
             "shapes",
             "words",
             "faces"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli"
           ],
           "social_aspect": [
             "social_stimuli",
@@ -13868,12 +14338,18 @@
           "trial_structure": [
             "fixed_time_trials",
             "adaptive_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "settings": [
           "reward_magnitude"
         ],
-        "material": "A cue (a smiling face, a neutral face or a geometric shape), a target, and feedback faces such as a smiling face with a thumbs-up or a frowning face with a thumbs-down.",
+        "material": "A cue, a target, and live feedback from a person over a video link.",
         "hed_process_ids": [
           "hed_social_perception",
           "hed_speech_perception"
@@ -24448,8 +24924,9 @@
   },
   {
     "hedtsk_id": "hedtsk_ravens_progressive_matrices",
-    "canonical_name": "Raven's Progressive Matrices Task",
+    "canonical_name": "Matrix Reasoning Task",
     "aliases": [
+      "Raven's Progressive Matrices Task",
       "Raven's Progressive Matrices Test",
       "Raven's Progressive Matrices",
       "RPM",
@@ -24458,13 +24935,15 @@
       "Advanced Progressive Matrices",
       "APM",
       "WAIS Matrix Reasoning",
-      "Sandia Matrices"
+      "Sandia Matrices",
+      "Shortened Raven's (15-Item)"
     ],
-    "short_definition": "Matrix completion items requiring induction of a rule from a 3x3 array of figures; items correct is a standard measure of non-verbal reasoning.",
-    "description": "Participants view a matrix pattern with a missing element and select the correct completion from a set of alternatives. The patterns involve systematic variations in features such as shape, size, color, orientation, and number, governed by rules that increase in complexity across test items. Solving each item requires extracting the governing rules and applying them to predict the missing element. Raven's Progressive Matrices is the most widely used culture-reduced measure of fluid intelligence (Gf) and abstract relational reasoning, and is among the most extensively studied psychometric instruments in all of psychology. It has been central to debates about the neural basis of general intelligence, g-loading, and the structure of reasoning.",
+    "short_definition": "Choosing the piece that completes a patterned grid by finding the rules that govern it; items correct measures abstract reasoning.",
+    "description": "The participant sees a grid of figures with one part missing and picks, from several alternatives, the piece that completes it. The figures change from cell to cell according to hidden rules, such as shape, size, color, orientation or number, and later items require more rules to be combined. Finding the rules and applying them to the missing cell takes abstract reasoning, and the number of items solved is a standard, culture-reduced measure of fluid intelligence.",
     "inclusion_test": {
       "procedure": [
-        "Participants view a 3x3 matrix of geometric patterns with one cell missing and select the pattern that completes the matrix from a set of alternatives."
+        "A grid of figures is shown with one part missing, together with a set of alternatives.",
+        "The participant finds the rules that govern the figures and picks the alternative that completes the grid."
       ],
       "manipulations": [
         "Number of relational rules to integrate",
@@ -24477,7 +24956,8 @@
         "Number correct (raw score, often converted to IQ-scale)",
         "Accuracy by item difficulty",
         "Response time"
-      ]
+      ],
+      "comparison": "Items that combine more or harder rules against items with fewer or easier rules (an ability test: the score is compared across people)."
     },
     "game_type": "solve_problem",
     "motivators": {
@@ -24485,19 +24965,11 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "abstract_patterns"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_alternatives",
       "number_of_rules"
     ],
-    "material": "3x3 matrices of geometric patterns that vary in shape, size, color, orientation and number, with one cell missing and a set of candidate completions.",
     "candidates": [
       "cand_solve_problem__answer_form__choose_option",
       "cand_solve_problem__representation__figural_matrix"
@@ -24505,9 +24977,16 @@
     "variants": [
       {
         "variant_id": "hedvar_ravens_progressive_matrices__original_form",
-        "name": "Raven's Progressive Matrices Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Standard Progressive Matrices",
+        "description": "Printed items of rising difficulty each show a 3x3 pattern with one cell missing. The participant chooses the piece that completes it from a set of alternatives and marks it on paper, with or without an overall time limit.",
+        "comparison": "Correct answers on items that combine more rules against items with fewer, across people.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "abstract_patterns"
+          ],
           "task_io_device": [
             "writing_device"
           ],
@@ -24518,13 +24997,21 @@
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Printed 3x3 matrices of geometric patterns with one cell missing and a set of alternatives to choose from."
       },
       {
         "variant_id": "hedvar_ravens_progressive_matrices__colored_progressive_matrices_cpm",
         "name": "Colored Progressive Matrices (CPM)",
-        "note": "A named easier 36-item instrument with colored backgrounds for children, older adults and patients.",
+        "description": "A shorter and easier set of 36 printed items with colored backgrounds, made for children, older adults and patients; the participant chooses the missing piece and marks it on paper.",
+        "comparison": "Correct answers on harder items against easier items, across people.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "abstract_patterns"
+          ],
           "task_io_device": [
             "writing_device"
           ],
@@ -24537,13 +25024,21 @@
             "older_adults",
             "patients"
           ]
-        }
+        },
+        "material": "Printed 3x3 colored matrices with one cell missing and a set of alternatives to choose from."
       },
       {
         "variant_id": "hedvar_ravens_progressive_matrices__computerized_adaptive_version",
         "name": "Computerized Adaptive Version",
-        "note": "The items are given on a computer and the next item is picked from the answers so far, so fewer items are needed.",
+        "description": "The items are shown on a computer and the next item is chosen from the answers so far, so that fewer items are needed to find the participant's level; the participant picks the answer with a key.",
+        "comparison": "Correct answers on harder items against easier items, with item difficulty adapted to each person.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "abstract_patterns"
+          ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons"
@@ -24555,24 +25050,8 @@
           "population": [
             "young_adults"
           ]
-        }
-      },
-      {
-        "variant_id": "hedvar_ravens_progressive_matrices__shortened_versions_15_item",
-        "name": "Shortened Versions (15-Item)",
-        "note": "A named 15-item selection used as a quick screen.",
-        "task_facets": {
-          "task_io_device": [
-            "writing_device"
-          ],
-          "trial_structure": [
-            "self_paced_trials",
-            "deadline_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        }
+        },
+        "material": "On-screen 3x3 matrices of geometric patterns with one cell missing and a set of alternatives, with the next item chosen by the answers so far."
       }
     ],
     "source_task_numbers": [
@@ -25379,12 +25858,12 @@
       "RAT",
       "Remote Associates"
     ],
-    "short_definition": "Three cue words linked to a single fourth word; solution rate and solution time index semantic search and insight.",
-    "description": "The Remote Associates Test measures creative thinking through convergent semantic association. On each trial, participants are given three seemingly unrelated words (e.g., \"cottage,\" \"Swiss,\" \"cake\") and must find a single word that connects all three (answer: \"cheese\"). The task requires searching semantic memory broadly, suppressing dominant but incorrect associations, and recognizing the linking concept. RAT performance correlates with measures of creativity, insight problem-solving, and divergent thinking. The task has also been used to study the \"Aha!\" moment - the subjective experience of sudden insight - and its neural correlates in the right anterior superior temporal gyrus.",
+    "short_definition": "Finding the one word that links three given words; solution rate and time index semantic search and insight.",
+    "description": "On each trial the participant is given three words that seem unrelated and must find a fourth word that links all three, for example cottage, Swiss and cake with cheese. Solving takes a broad search of semantic memory, setting aside tempting but wrong associates, and noticing the link, sometimes with a sudden sense of insight. The number of items solved and the time taken measure convergent creative thinking.",
     "inclusion_test": {
       "procedure": [
-        "Three seemingly unrelated words are presented (e.g., PINE, CRAB, SAUCE).",
-        "Participants find a single word that forms a compound or common phrase with each (APPLE)."
+        "Three seemingly unrelated words are presented (for example pine, crab, sauce).",
+        "The participant finds a single word that forms a compound or common phrase with, or is related to, each of them (apple)."
       ],
       "manipulations": [
         "Item difficulty (associative strength of solution to each cue)",
@@ -25396,7 +25875,8 @@
         "Number correct",
         "RT to solution",
         "Solution probability as a function of associative strength"
-      ]
+      ],
+      "comparison": "Items whose answer is weakly linked to the three words against items whose answer is strongly linked."
     },
     "game_type": "solve_problem",
     "motivators": {
@@ -25404,25 +25884,10 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "words"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_trials"
     ],
-    "material": "Sets of three words (such as cottage, Swiss, cake) that each form a compound or phrase with one solution word, of varying associative strength.",
     "candidates": [
       "cand_solve_problem__answer_form__produce_word",
       "cand_solve_problem__representation__words",
@@ -25431,25 +25896,55 @@
     "variants": [
       {
         "variant_id": "hedvar_remote_associates__original_form",
-        "name": "Remote Associates Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Classic RAT",
+        "description": "Three words appear and the participant has a limited time to type or say a fourth word that goes with all three; the link may be a compound, a phrase or a relation of meaning.",
+        "comparison": "Items whose answer is weakly linked to the three words against items whose answer is strongly linked.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Triples of words, each linked to one answer word by a compound, a phrase or meaning, with answers of varying associative strength."
       },
       {
         "variant_id": "hedvar_remote_associates__compound_rat_crat",
         "name": "Compound RAT (CRAT)",
-        "note": "Items are restricted to those whose answer forms a compound word or phrase with each cue, rather than being related by meaning alone.",
+        "description": "Three words appear and the participant has a limited time to find the fourth word; here the answer always forms a compound word or phrase with each of the three words (pine, crab and sauce go with apple), never a link of meaning alone.",
+        "comparison": "Compound items whose answer is weakly linked to the three words against compound items whose answer is strongly linked.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "deadline_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Triples of words, each forming a compound word or phrase with one answer word.",
         "candidates": [
           "cand_uncaptured__remote_associates_task__compound_rat_crat"
         ]
@@ -25457,12 +25952,27 @@
       {
         "variant_id": "hedvar_remote_associates__timed_vs_untimed_rat",
         "name": "Timed vs. Untimed RAT",
-        "note": "Items are given with no time limit in one arm, sometimes with a break before unsolved items are retried, so the time-limit constraint is removed.",
+        "description": "Three words appear with no time limit; the participant keeps working until they find the fourth word or give up, sometimes with a break before the unsolved items are tried again.",
+        "comparison": "Items solved with no time limit against items solved under a time limit.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Triples of words, each linked to one answer word, given without a time limit."
       }
     ],
     "source_task_numbers": [
@@ -29788,11 +30298,12 @@
       "Set Shifting",
       "Alternating Runs"
     ],
-    "short_definition": "Alternation between two or more simple tasks on cue; switch-cost RT and errors index task-set reconfiguration.",
-    "description": "Task Switching paradigms measure cognitive flexibility by requiring participants to alternate between two or more classification tasks. Participants view stimuli (e.g., bivalent alphanumeric characters like \"G3\") and perform different classifications depending on a task cue (letter: vowel/consonant; digit: odd/even). Tasks alternate in predictable sequences (e.g., AABB) or are cued on each trial. The primary measures are switch costs (increased RT and errors when switching tasks vs. repeating the same task) and mixing costs (increased RT in mixed-task blocks vs. single-task blocks). Switch costs reflect the time for task-set reconfiguration.",
+    "short_definition": "Classifying stimuli by a rule that changes from trial to trial; the costs of switching and of mixing rules index task-set reconfiguration.",
+    "description": "The participant classifies a stimulus by one of two or more rules, and which rule applies changes from trial to trial: it is signalled by a cue, follows a schedule known in advance, or is chosen by the participant. Trials on which the rule changes are slower and less accurate than trials on which it repeats (the switch cost), and trials in blocks that mix rules are slower than trials in blocks with a single rule (the mixing cost). Both costs are taken to reflect the time needed to reconfigure the task set.",
     "inclusion_test": {
       "procedure": [
-        "Participants alternate between two (or more) simple tasks on the same stimuli, cued by an explicit cue or a predictable alternation schedule."
+        "A stimulus appears on each trial, to be classified by one of two or more simple rules.",
+        "The participant applies the rule that holds on that trial, as signalled by a cue, given by a known schedule or chosen by themselves, and responds."
       ],
       "manipulations": [
         "Switch vs. repeat trials",
@@ -29810,7 +30321,8 @@
         "Switch cost (switch - repeat RT and accuracy)",
         "Mixing cost (mixed block - pure block)",
         "Preparation effect (switch cost reduction with longer CSI)"
-      ]
+      ],
+      "comparison": "Trials on which the rule changes (switch) against trials on which it stays the same (repeat)."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -29821,55 +30333,71 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "numbers",
-        "letters"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "Bivalent characters such as a letter-digit pair (G3), classified by the letter (vowel or consonant) or the digit (odd or even) as the cue directs.",
+    "task_facets": {},
     "candidates": [
       "cand_setting__number_of_tasks"
     ],
     "variants": [
       {
         "variant_id": "hedvar_task_switching__original_form",
-        "name": "Task Switching Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Cued Letter-Digit Switching",
+        "description": "Each trial shows a letter-digit pair such as G3 and a cue that says whether to judge the letter (vowel or consonant) or the digit (odd or even). The order of the cues is random, so the participant must change task on some trials and repeat it on others.",
+        "comparison": "Switch trials against repeat trials.",
         "rules": {
           "competitor": "previous_rule",
           "cue": "rule_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Bivalent characters such as a letter-digit pair (G3), classified by the letter (vowel or consonant) or the digit (odd or even) as the cue directs."
       },
       {
         "variant_id": "hedvar_task_switching__alternating_runs_aabb",
         "name": "Alternating Runs (AABB)",
-        "note": "No cue is given; the task changes on a fixed, known schedule (two trials of each), often marked by the stimulus stepping around a grid, and the participant must keep track.",
+        "description": "No cue is shown. The participant changes task after every second trial (two letter judgments, two digit judgments, and so on), a schedule known in advance and often helped by the stimulus stepping around the cells of a grid.",
+        "comparison": "Switch trials against repeat trials within a known alternating schedule.",
         "rules": {
           "competitor": "previous_rule"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Letter-digit pairs shown in the cells of a grid, moving in a fixed order that marks the task schedule.",
         "candidates": [
           "cand_respond_to_rule__rule_stability__switches_on_schedule"
         ]
@@ -29877,16 +30405,32 @@
       {
         "variant_id": "hedvar_task_switching__voluntary_task_switching",
         "name": "Voluntary Task Switching",
-        "note": "The participant chooses which task to do on each trial, with no cue, and is asked to use both about equally often and in a random order.",
+        "description": "No cue is given. On each trial the participant chooses which of the two tasks to do, trying to use both about equally often and in a random order.",
+        "comparison": "Trials on which the participant chose to switch against trials on which they chose to repeat.",
         "rules": {
           "competitor": "previous_rule"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Letter-digit pairs, with the task chosen by the participant on every trial.",
         "candidates": [
           "cand_respond_to_rule__rule_stability__switches_by_choice"
         ]
@@ -29894,18 +30438,34 @@
       {
         "variant_id": "hedvar_task_switching__mixing_cost_paradigm",
         "name": "Mixing Cost Paradigm",
-        "note": "Pure blocks in which the rule never changes are added and compared with the mixed blocks of the base form.",
+        "description": "Blocks in which only one task is done are given as well as blocks in which a cue changes the task from trial to trial, so that the cost of mixing tasks can be measured.",
+        "comparison": "Trials in blocks that mix the tasks against trials in blocks with a single task.",
         "rules": {
           "competitor": "previous_rule",
           "cue": "rule_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "blocked_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Letter-digit pairs, in blocks of one task and in mixed blocks with a cue for each trial.",
         "candidates": [
           "cand_respond_to_rule__rule_stability__contrasted"
         ]
@@ -29913,16 +30473,32 @@
       {
         "variant_id": "hedvar_task_switching__univalent_vs_bivalent_stimuli",
         "name": "Univalent vs. Bivalent Stimuli",
-        "note": "Stimuli that afford only one of the rules (letters only, digits only) are compared with the standard bivalent stimuli that afford both, which removes the previous rule as a competitor in the univalent condition.",
+        "description": "Some stimuli afford only one of the tasks (a letter alone, a digit alone) and others afford both (a letter and a digit together); a cue says which task to do.",
+        "comparison": "Switch against repeat trials with stimuli that afford one task against stimuli that afford both.",
         "rules": {
           "cue": "rule_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Single letters, single digits and letter-digit pairs, with a cue before each.",
         "candidates": [
           "cand_respond_to_rule__competitor__contrasted"
         ]
@@ -29930,16 +30506,32 @@
       {
         "variant_id": "hedvar_task_switching__predictable_vs_random_task_sequences",
         "name": "Predictable vs. Random Task Sequences",
-        "note": "A fixed, known order of tasks with no cue is compared with the standard random, cued order.",
+        "description": "In some blocks the tasks follow a fixed order known in advance, with no cue; in other blocks the order is random and each trial is cued.",
+        "comparison": "Switch against repeat trials in a predictable task sequence against a random one.",
         "rules": {
           "competitor": "previous_rule"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Letter-digit pairs, in a fixed known task order or a random cued order.",
         "candidates": [
           "cand_respond_to_rule__rule_stability__switches_on_schedule"
         ]
@@ -29947,17 +30539,33 @@
       {
         "variant_id": "hedvar_task_switching__task_switching_with_conflict",
         "name": "Task Switching with Conflict",
-        "note": "The stimuli are built as Stroop or flanker items, so an irrelevant dimension competes with the response as well as the previous task's rule.",
+        "description": "The stimuli are built like Stroop or flanker items, so that a part of the stimulus that is irrelevant to the current task calls for the other response, and a cue says which task to do.",
+        "comparison": "Switch against repeat trials, with the irrelevant part of the stimulus conflicting against agreeing with the response.",
         "rules": {
           "competitor": "irrelevant_dimension",
           "cue": "rule_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials",
             "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Stimuli in which an irrelevant dimension agrees or conflicts with the correct response, each preceded by a cue.",
         "hed_process_ids": [
           "hed_interference_control"
         ]
@@ -30555,18 +31163,17 @@
       "Tower of Hanoi"
     ],
     "short_definition": "Moving discs or balls one at a time between pegs to reach a goal arrangement in as few moves as possible; time before the first move and moves beyond the minimum measure planning.",
-    "description": "Discs or balls stand on pegs in a start arrangement, and the participant moves them one at a time, under the task's rules, to reach a goal arrangement in as few moves as possible. Problems that need more moves are compared with problems that need fewer. The time spent before the first move and the moves made beyond the minimum show how the solution is planned.",
+    "description": "Discs or balls stand on pegs in a start arrangement, and the participant moves them one at a time, under the puzzle's rules (such as limited room on a peg, or never placing a larger disc on a smaller one), to reach a goal arrangement in as few moves as possible. Problems that need more moves are compared with problems that need fewer. The time spent before the first move and the moves made beyond the minimum show how the solution is planned.",
     "inclusion_test": {
       "procedure": [
         "Discs or balls stand on pegs in a start arrangement, and a goal arrangement is shown or stated.",
-        "The participant moves them one at a time, under the task's rules, to reach the goal in as few moves as possible."
+        "The participant moves them one at a time, under the puzzle's rules, to reach the goal in as few moves as possible."
       ],
       "manipulations": [
         "Problem difficulty (minimum moves: 2-7)",
         "Number of discs",
         "Time constraints",
-        "One-touch (planning only) vs. execution versions",
-        "Number of disks"
+        "One-touch (planning only) vs. execution versions"
       ],
       "measurements": [
         "Number of problems solved in minimum moves",
@@ -30583,17 +31190,7 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "game_objects"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "set_size"
     ],
@@ -30607,10 +31204,20 @@
       {
         "variant_id": "hedvar_tower__original_form",
         "name": "Tower of London",
-        "note": "Provisional: name and description still to be written. Before the 2026-12-13 merge the Tower of London Task record described this form: The Tower of London Task is a planning and problem-solving task. Participants are presented with two configurations of colored beads on pegs: a start state and a goal state. They must plan and execute a sequence of moves to transform the start state into the goal state in the minimum number of moves, following movement constraints (one bead at a time, peg capacity limits). Problem difficulty is manipulated by the minimum number of moves required (2-7). Performance is measured by moves to solution, planning time, and accuracy. The task is a key measure of prefrontal executive function, particularly planning and look-ahead.",
+        "description": "Colored beads stand on three pegs of different lengths, in a start arrangement, and a picture shows the goal arrangement. The participant moves one bead at a time, never more than a peg can hold, to reach the goal in as few moves as possible; problems need from 2 to 7 moves.",
+        "comparison": "Problems that need more moves against problems that need fewer.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "Colored beads on three pegs, in a start configuration and a goal configuration."
@@ -30618,43 +31225,73 @@
       {
         "variant_id": "hedvar_tower__tower_of_london_freiburg_tol_f",
         "name": "Tower of London - Freiburg (TOL-F)",
-        "note": "A named computerized research version with problems selected to control difficulty features.",
+        "description": "A computerized research version of the Tower of London in which the problems are chosen so that other features that make a problem hard are kept under control; the participant moves the beads with the mouse.",
+        "comparison": "Problems that need more moves against problems that need fewer, with other difficulty features controlled.",
         "task_facets": {
-          "trial_structure": [
-            "self_paced_trials"
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
           ],
           "task_io_device": [
             "computer_screen",
             "mouse"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "material": "Colored beads on three pegs, in a start configuration and a goal configuration."
+        "material": "Colored beads on three pegs, shown on a screen, in a start configuration and a goal configuration."
       },
       {
         "variant_id": "hedvar_tower__computerized_vs_physical_versions",
         "name": "Computerized vs. Physical Versions",
-        "note": "The balls and pegs are shown on a screen and moved by mouse rather than being handled; the problem itself is unchanged.",
+        "description": "The beads and pegs are shown on a screen and moved with the mouse instead of being handled; the problems themselves are the same as with the physical set.",
+        "comparison": "Problems that need more moves against problems that need fewer, on a screen against with physical pieces.",
         "task_facets": {
-          "trial_structure": [
-            "self_paced_trials"
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
           ],
           "task_io_device": [
             "computer_screen",
             "mouse"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "material": "Colored beads on three pegs, in a start configuration and a goal configuration."
+        "material": "Colored beads on three pegs, shown on a screen, in a start configuration and a goal configuration."
       },
       {
         "variant_id": "hedvar_tower__tower_with_time_pressure",
         "name": "Tower with Time Pressure",
-        "note": "A time limit per problem or an instruction to be fast is added on top of the requirement to use the fewest moves.",
+        "description": "A time limit for each problem, or an instruction to be fast, is added to the requirement to reach the goal in as few moves as possible.",
+        "comparison": "Problems that need more moves against problems that need fewer, under time pressure.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "material": "Colored beads on three pegs, in a start configuration and a goal configuration.",
+        "material": "Colored beads on three pegs, in a start configuration and a goal configuration, with a time limit for each problem.",
         "candidates": [
           "cand_solve_problem__constraint__minimum_moves_and_time_limit"
         ]
@@ -30662,10 +31299,20 @@
       {
         "variant_id": "hedvar_tower__tower_of_hanoi",
         "name": "Tower of Hanoi",
-        "note": "Provisional: name and description still to be written. Before the 2026-12-13 merge the Tower of Hanoi Task record described this form: A puzzle with disks of different sizes on three pegs. All disks must be moved to another peg, one at a time, without ever placing a larger disk on a smaller one. More moves are needed than in the Tower of London, and the rule about sizes must be kept in mind.",
+        "description": "Disks of different sizes are stacked on one of three pegs. The participant moves all of them to another peg, one at a time, without ever putting a larger disk on a smaller one, in as few moves as possible.",
+        "comparison": "Puzzles with more disks, which need more moves, against puzzles with fewer disks.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "game_objects"
+          ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "Disks of graded sizes stacked on three pegs."
@@ -30927,11 +31574,12 @@
       "Trail Making",
       "D-KEFS Trail Making"
     ],
-    "short_definition": "Paper-and-pencil sequencing: connect numbered circles (Part A) or alternate numbers and letters (Part B) as fast as possible. B-A difference indexes set switching.",
-    "description": "The Trail Making Test is a widely used neuropsychological assessment consisting of two parts. In Part A, participants draw lines connecting consecutively numbered circles (1->2->3->...) as quickly as possible, measuring visual scanning and psychomotor speed. In Part B, participants alternate between numbers and letters (1->A->2->B->3->C->...), adding demands for cognitive flexibility and task-switching. The derived score (B-A) isolates the switching cost from baseline motor and visual search speed. The TMT is among the most sensitive measures of general brain dysfunction and is included in virtually every neuropsychological test battery. Digital tablet versions now capture rich kinematic data (velocity, pressure, pauses).",
+    "short_definition": "Connecting circles in order as fast as possible, in one sequence or by alternating between two; the difference in time between the two indexes set switching.",
+    "description": "The participant connects circles scattered over a page or a screen, as fast as possible, in a set order: in one sequence (Part A: 1, 2, 3 ...) or by alternating between two sequences (Part B: 1, A, 2, B, 3, C ...). Part B adds switching between two sequences, and keeping the place in each, to the visual search and movement speed that Part A needs, so the difference between the two completion times (B minus A) isolates cognitive flexibility. The test is used widely in neuropsychological assessment, on paper, on a tablet that records pen movement, or spoken aloud.",
     "inclusion_test": {
       "procedure": [
-        "Participants connect numbered circles in order (Part A: 1-2-3...) or alternate between numbers and letters (Part B: 1-A-2-B-3-C...), drawing lines as quickly as possible."
+        "Circles marked with numbers or letters are scattered over a page or a screen.",
+        "The participant connects them as fast as possible, drawing a line from one to the next or saying the order aloud: in one sequence in Part A, and alternating between two sequences in Part B."
       ],
       "manipulations": [
         "Part A vs. Part B",
@@ -30943,7 +31591,8 @@
         "B-minus-A difference (executive component)",
         "B/A ratio",
         "Errors"
-      ]
+      ],
+      "comparison": "Connecting in alternation between two sequences (Part B) against connecting in one sequence (Part A)."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -30956,26 +31605,19 @@
         "instructed_emphasis"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "continuous_recording"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_targets"
     ],
-    "material": "Circles numbered from 1 (Part A), or numbered and lettered circles to connect alternately (Part B), on paper or a tablet.",
     "candidates": [
       "cand_respond_to_rule__rule_stability__alternates_on_fixed_schedule"
     ],
     "variants": [
       {
         "variant_id": "hedvar_trail_making__original_form",
-        "name": "Trail Making Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Trail Making Test (Parts A and B)",
+        "description": "On a printed page the participant draws a line, without lifting the pencil, through numbered circles in order (Part A) and then through circles alternately numbered and lettered, 1-A-2-B-3-C and so on (Part B), each part timed.",
+        "comparison": "Part B (alternating numbers and letters) against Part A (numbers only).",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -30986,21 +31628,36 @@
           ],
           "task_io_device": [
             "writing_device"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Circles numbered from 1 (Part A), and numbered and lettered circles to connect alternately (Part B), on paper or a tablet."
       },
       {
         "variant_id": "hedvar_trail_making__oral_trail_making",
         "name": "Oral Trail Making Test",
-        "note": "The alternating sequence is said aloud with no page, so the answer is spoken rather than drawn and there is no visual search.",
+        "description": "The participant says the sequences aloud with no page in front of them, counting 1, 2, 3 and then alternating between numbers and letters, so that the answer is spoken and nothing has to be found on a page.",
+        "comparison": "Saying an alternating number-letter sequence against saying a number sequence.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
           ],
           "task_io_device": [
             "microphone"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "No page: the numbers and letters are said aloud, timed and scored by an examiner.",
         "hed_process_ids": [
           "hed_speech_production",
           "hed_auditory_perception"
@@ -31012,7 +31669,8 @@
       {
         "variant_id": "hedvar_trail_making__color_trails",
         "name": "Color Trails Test",
-        "note": "A named instrument in which letters are replaced by a second colored number set so the test is language-free.",
+        "description": "Circles carry numbers in two colors. The participant connects them in number order (Trail 1), and then alternates between the two colors while counting up (Trail 2), so that no letters or language are needed.",
+        "comparison": "Connecting in alternation between two colors against connecting numbers in order.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -31022,13 +31680,21 @@
           ],
           "task_io_device": [
             "writing_device"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Numbered circles in two colors, on paper."
       },
       {
         "variant_id": "hedvar_trail_making__comprehensive_trail_making_test_ctmt",
         "name": "Comprehensive Trail Making Test (CTMT)",
-        "note": "A named five-subtest battery that adds distractor circles and number-word switching.",
+        "description": "A battery of five timed trails on paper in which the participant connects circles in order; later trails add distractor circles to be passed over and switching between numerals and number words.",
+        "comparison": "Trails that alternate between sequences or contain distractors against plain number trails.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -31040,8 +31706,15 @@
           ],
           "task_io_device": [
             "writing_device"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Circles marked with numbers, letters or number words, with distractor circles in some trails, on paper."
       }
     ],
     "source_task_numbers": [
@@ -34736,12 +35409,12 @@
       "Wason",
       "Card Selection Task"
     ],
-    "short_definition": "Four cards with letters and numbers under a conditional rule; participants choose cards to turn over to test the rule. Indexes conditional reasoning and content effects.",
-    "description": "The Wason Selection Task is the classic test of conditional reasoning. Participants see four cards, each showing information on both sides. A conditional rule is stated (e.g., \"If a card has an A on one side, then it has a 2 on the other\"). Cards show one side each (e.g., A, B, 2, 7), and participants must select which cards need to be turned over to test the rule. The correct answer is the card showing A (potentially confirming) and the card showing 7 (potentially falsifying), but most participants incorrectly select A and 2 (confirmation bias). When the rule is reframed in terms of social contracts (e.g., \"If you drink alcohol, you must be over 21\"), performance dramatically improves, supporting evolutionary theories of cheater-detection modules.",
+    "short_definition": "Choosing which of four cards to turn over to test a conditional rule; the choices index conditional reasoning and content effects.",
+    "description": "The participant sees four cards, each showing one side, and a conditional rule (if P then Q), and chooses which cards must be turned over to find out whether the rule is true. The logically correct choice is the card that shows P and the card that shows not-Q, the two that could break the rule, but most participants choose cards that could only confirm it. How often the correct cards are chosen depends strongly on the content of the rule.",
     "inclusion_test": {
       "procedure": [
-        "Participants see four cards showing one side each and a conditional rule (if P then Q).",
-        "They select which cards must be turned over to test the rule."
+        "Four cards show one side each, and a conditional rule (if P then Q) is stated.",
+        "The participant selects which cards must be turned over to find out whether the rule is true."
       ],
       "manipulations": [
         "Rule content (abstract vs. deontic/social contract)",
@@ -34753,7 +35426,8 @@
         "Proportion selecting logically correct cards (P and not-Q)",
         "Error patterns",
         "Facilitation from social-contract framing"
-      ]
+      ],
+      "comparison": "Choices of cards that could show the rule false against choices of cards that could only confirm it."
     },
     "game_type": "solve_problem",
     "motivators": {
@@ -34761,24 +35435,10 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "writing_device"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_rules"
     ],
-    "material": "Four cards showing one side each (such as A, B, 2, 7) and a conditional rule, abstract or framed as a social contract.",
     "candidates": [
       "cand_solve_problem__answer_form__select_cards",
       "cand_solve_problem__representation__cards"
@@ -34786,28 +35446,56 @@
     "variants": [
       {
         "variant_id": "hedvar_wason_selection__original_form",
-        "name": "Wason Selection Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Abstract Selection",
+        "description": "Four cards show A, B, 2 and 7 on their visible side and the rule says: if a card has an A on one side, it has a 2 on the other. The participant says, or marks on paper, which cards must be turned over to test the rule.",
+        "comparison": "Choices of the card that could break the rule (7) against choices of cards that could only confirm it (2).",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "game_objects",
             "text"
+          ],
+          "task_io_device": [
+            "writing_device"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Four cards showing one side each (such as A, B, 2, 7) and an abstract conditional rule."
       },
       {
         "variant_id": "hedvar_wason_selection__social_contract_versions",
         "name": "Social Contract Versions",
-        "note": "The rule is a benefit-for-requirement exchange and the participant looks for cheaters.",
+        "description": "The rule is an exchange of a benefit for a requirement, such as 'if you drink alcohol, you must be over 21', and the cards show people, with a drink on one side and an age on the other. The participant chooses which cards to turn over to find out whether someone is cheating.",
+        "comparison": "Choices of cards that could show cheating against choices of cards that could not, for a rule framed as a social contract.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "game_objects",
             "text"
           ],
           "social_aspect": [
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "writing_device"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Four cards showing people's drinks and ages, and a rule framed as a social contract."
       }
     ],
     "source_task_numbers": [
@@ -35032,32 +35720,34 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "writing_device"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "population": [
-        "young_adults"
-      ],
-      "stimulus_type": [
-        "numbers"
-      ],
-      "feedback": [
-        "trial_feedback"
-      ]
-    },
-    "material": "Number triples proposed by the participant; one example triple (2-4-6) to start.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_rule_discovery__wason_2_4_6",
         "name": "Wason 2-4-6",
-        "note": "The experimenter says that 2-4-6 fits a hidden rule. The participant proposes number triples, is told whether each fits, and states the rule when sure of it.",
+        "description": "The experimenter says that the triple 2-4-6 fits a hidden rule. The participant writes down number triples of their own, is told whether each fits, and states the rule when sure of it.",
+        "comparison": "Triples the participant expects to fit against triples expected not to fit.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers"
+          ],
+          "task_io_device": [
+            "writing_device"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Number triples proposed by the participant, starting from the example 2-4-6.",
         "candidates": [
           "cand_solve_problem__answer_form__propose_and_test",
           "cand_solve_problem__representation__numbers_and_letters"
@@ -35472,20 +36162,20 @@
   },
   {
     "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-    "canonical_name": "Wisconsin Card Sorting Task",
+    "canonical_name": "Rule Shifting Task",
     "aliases": [
+      "Wisconsin Card Sorting Task",
       "Wisconsin Card Sorting Test",
       "WCST",
       "Card Sorting Task",
       "Short Form WCST"
     ],
-    "short_definition": "Sort cards by a hidden rule (color, form, or number) using only correct/incorrect feedback; after runs of correct sorts the rule silently switches. Perseverative errors index set-shifting.",
-    "description": "The WCST tests cognitive flexibility, set-shifting, and learning from feedback. Participants match cards displaying varying numbers of colored symbols to four reference cards according to an unannounced sorting rule (color, shape, or number). After 10 consecutive correct sorts, the rule changes without warning. Feedback (\"correct\"/\"incorrect\") is provided after each sort. The test measures categories completed, perseverative errors (continued use of the previous rule), non-perseverative errors, and the ability to maintain set. It is the gold-standard clinical test of prefrontal executive function.",
+    "short_definition": "Sorting items by a hidden rule found from feedback while the rule changes; perseverative errors index set-shifting.",
+    "description": "The participant sorts cards, one at a time, by a rule that is not announced - for example color, shape or number - and learns the rule only from right-or-wrong feedback. After a run of correct sorts the rule changes, with or without a signal, and the participant must notice the change and find the new rule. Perseverative errors (sorting by the old rule), the number of rules found and the trials needed to find each measure cognitive flexibility and set-shifting.",
     "inclusion_test": {
       "procedure": [
-        "Cards vary on three dimensions (color, form, number).",
-        "Participants sort cards to match a target according to an undisclosed rule (e.g., color), receiving feedback.",
-        "After a run of correct sorts, the rule changes without warning."
+        "Cards or stimuli vary on several features, and the participant sorts or chooses by a rule that is not announced.",
+        "Feedback after each response is the only way to find the rule; the rule then changes, with or without a signal, and the participant has to find the new one."
       ],
       "manipulations": [
         "Number of sorting categories",
@@ -35499,7 +36189,8 @@
         "Perseverative errors (continuing to sort by old rule)",
         "Total errors",
         "Trials to first category"
-      ]
+      ],
+      "comparison": "Responses after a rule change, which may keep the old rule, against responses under the rule that was just found."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -35511,79 +36202,111 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "feedback": [
-        "trial_feedback"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_alternatives"
     ],
-    "material": "Cards that vary in the color, shape and number of their symbols, some ambiguous, sorted against four reference cards.",
     "candidates": [
       "cand_setting__criterion_run_length"
     ],
     "variants": [
       {
         "variant_id": "hedvar_wisconsin_card_sorting__original_form",
-        "name": "Wisconsin Card Sorting Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Wisconsin Card Sorting Test",
+        "description": "The participant sorts cards, which differ in the color, shape and number of their symbols, under one of four reference cards and is told only 'right' or 'wrong'. After a run of correct sorts the rule changes with no warning, and the participant must find the new one.",
+        "comparison": "Sorts that keep the old rule after a silent rule change against sorts under the rule just found.",
         "rules": {
           "rule_stability": "shifts_unsignalled"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "game_objects"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Cards that vary in the color, shape and number of their symbols, some ambiguous, sorted against four reference cards."
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__modified_wcst_with_explicit_cues",
         "name": "Modified WCST with Explicit Cues",
-        "note": "The participant is told when the rule changes (and sometimes which rules are possible), so the rule change is signalled instead of silent while the rule itself is still found from feedback.",
+        "description": "The participant sorts cards by a hidden rule found from feedback, as in the standard test, but is told when the rule changes, and sometimes which rules are possible, though not which rule now holds.",
+        "comparison": "Sorts after a signalled rule change against sorts under the rule just found.",
         "rules": {
           "rule_stability": "switches_on_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "game_objects"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Cards that vary in the color, shape and number of their symbols, sorted against four reference cards, with a signal at each rule change."
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__berg_card_sorting",
         "name": "Berg Card Sorting Test",
-        "note": "A named simplified precursor with fewer cards and clearly separated sorting features, available as a computerized form.",
+        "description": "A simpler card-sorting test with fewer cards and sorting features that never overlap; the participant finds the rule from feedback and the rule changes without warning. It can be given on a computer.",
+        "comparison": "Sorts that keep the old rule after a silent rule change against sorts under the rule just found.",
         "rules": {
           "rule_stability": "shifts_unsignalled"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "game_objects"
           ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A smaller set of cards whose color, shape and number are clearly separated, sorted against reference cards."
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__intra_extra_dimensional_set_shifting_ied",
         "name": "Intra-/Extra-Dimensional Set Shifting (IED)",
-        "note": "A named CANTAB instrument in which the participant learns by feedback which of two shapes is correct and the rule shifts in stages, first within the same feature and then to a different feature.",
+        "description": "On a touch screen the participant sees two shapes or lines and learns from feedback which one is correct. After each learned stage the rule changes without warning, first within the same feature (another shape) and then to a different feature (lines instead of shapes).",
+        "comparison": "Shifts to a different feature against shifts within the same feature.",
         "rules": {
           "rule_stability": "shifts_unsignalled"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes",
             "abstract_patterns"
@@ -35591,21 +36314,45 @@
           "task_io_device": [
             "computer_screen",
             "touch_surface"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of shapes and lines on a touch screen, with a correct and an incorrect member."
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__reversal_only_wcst",
         "name": "Reversal-Only WCST",
-        "note": "Only two sorting rules are used, so every silent rule change is a reversal to the other rule rather than discovery of a new rule among three.",
+        "description": "Only two sorting rules are used, so that every silent rule change makes the participant go back to the other rule, instead of finding a new one among three.",
+        "comparison": "Sorts after a reversal to the other rule against sorts under the rule just found.",
         "rules": {
           "rule_stability": "shifts_unsignalled"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "game_objects"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Cards that vary in the color, shape and number of their symbols, sorted by one of two rules.",
         "hed_process_ids": [
           "hed_reversal_learning"
         ]
@@ -35613,15 +36360,29 @@
       {
         "variant_id": "hedvar_wisconsin_card_sorting__probabilistic_wcst",
         "name": "Probabilistic WCST",
-        "note": "The feedback is wrong on a proportion of trials, so a \"wrong\" may be noise rather than a rule change.",
+        "description": "The feedback is wrong on some trials, so a 'wrong' may be noise rather than a change of rule, and the participant has to decide when the rule has really changed.",
+        "comparison": "Sorts after misleading feedback against sorts after correct feedback, and after real rule changes.",
         "rules": {
           "rule_stability": "shifts_unsignalled"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "game_objects"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Cards that vary in the color, shape and number of their symbols, sorted against reference cards, with the feedback wrong on a proportion of trials.",
         "candidates": [
           "cand_uncaptured__wisconsin_card_sorting_task__probabilistic_wcst"
         ]
@@ -36872,12 +37633,12 @@
       "Effort-Cost Paradigm",
       "Effort Choice Task"
     ],
-    "short_definition": "Participants choose between a low-effort/low-reward option and a high-effort/high-reward option on each trial; the indifference point indexes effort discounting and motivational willingness to exert effort for reward.",
-    "description": "Effort-based decision-making tasks measure the willingness to exert physical or cognitive effort in exchange for reward. In the Effort Expenditure for Rewards Task (EEfRT; Treadway et al., 2009), participants on each trial choose between an easy task (e.g., pressing a button with the dominant index finger 30 times in 7 seconds for a small reward) and a hard task (pressing with the non-dominant pinky finger 100 times in 21 seconds for a larger, variable reward). Reward magnitude and probability are manipulated across trials to map the effort-reward tradeoff. The proportion of hard-task choices is the primary measure, indexing motivational drive. Effort discounting variants (Botvinick, Huffstetler, & McGuire, 2009) use a titration procedure to find the reward value at which effortful and easy options are equally preferred (the indifference point). The paradigm has become central to research on motivational anhedonia - the reduced willingness to exert effort for reward that characterizes depression, schizophrenia, and Parkinson's disease. Computational models decompose behavior into effort sensitivity, reward sensitivity, and probability weighting parameters. The framework connects to dopaminergic theories of motivation: effort willingness is modulated by dopamine function in the ventral striatum and anterior cingulate cortex.",
+    "short_definition": "The participant decides how much effort to spend for a reward, by choosing between an easier and a harder option or by deciding how long to keep working; the choices index the willingness to exert effort.",
+    "description": "Effort-based decision-making tasks measure how much effort a person is willing to spend for a reward. On each trial the participant chooses between an easy option for a small reward and a hard option (more button presses, a harder grip squeeze, a harder memory task) for a larger one, and then carries out the chosen effort; in other forms they decide how long to keep working as the requirement rises, or when to leave a source whose rewards shrink. Reward size and probability are varied to map the trade-off between effort and reward, and the proportion of hard choices, or the point at which the participant gives up, is the main measure. The paradigm is central to research on motivational anhedonia (the reduced willingness to work for reward in depression, schizophrenia and Parkinson's disease) and connects to dopamine function in the ventral striatum and anterior cingulate. Computational models separate effort sensitivity, reward sensitivity and probability weighting.",
     "inclusion_test": {
       "procedure": [
-        "On each trial, participants choose between a low-effort/low-reward option and a high-effort/high-reward option, then execute the chosen action.",
-        "Trials vary reward magnitude and probability."
+        "The participant chooses between an easier option with a smaller reward and a harder option with a larger one, or decides how long to keep working as the effort needed rises.",
+        "The chosen effort is then carried out; trials vary the reward magnitude and probability."
       ],
       "manipulations": [
         "Reward magnitude (small vs. large)",
@@ -36895,34 +37656,21 @@
         "RT for choice",
         "Completion rate on hard trials",
         "Computational model parameters (effort sensitivity, reward sensitivity, probability weighting)"
-      ]
+      ],
+      "comparison": "Choices of the more effortful option against the easier one, or longer against shorter persistence, as the reward offered for the effort changes."
     },
     "game_type": "choose_for_payoff",
     "rules": {
       "tradeoff": "amount_vs_effort"
     },
     "motivators": {
-      "earned_by": "choice",
-      "real": [
-        "paid"
-      ]
+      "earned_by": "choice"
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "feedback": [
-        "trial_feedback"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "reward_magnitude",
       "reward_probability"
     ],
-    "material": "Pairs of offers, an easy task for a small reward against a hard task (such as 100 button presses) for a larger reward of stated probability.",
     "combined_with": [
       {
         "game_type": "produce_movement",
@@ -36936,8 +37684,9 @@
     "variants": [
       {
         "variant_id": "hedvar_effort_based_decision_making__original_form",
-        "name": "Effort-Based Decision-Making Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Two-Offer Effort Choice",
+        "description": "On each trial the participant chooses between an easy option, such as 30 button presses for a small reward, and a hard option, such as 100 presses for a larger reward of stated probability, and then carries out the chosen effort. Reward size and probability change from trial to trial.",
+        "comparison": "Choices of the hard, larger-reward option against the easy, small-reward option as the reward and its probability change.",
         "rules": {
           "option_set": "two_described",
           "outcome_knowledge": "described"
@@ -36950,9 +37699,15 @@
           "what": [
             "money",
             "effort_cost"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts"
           ],
@@ -36962,13 +37717,21 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of offers, an easy task for a small reward against a hard task (such as 100 button presses) for a larger reward of stated probability."
       },
       {
         "variant_id": "hedvar_effort_based_decision_making__cognitive_effort_discounting",
         "name": "Cognitive Effort Discounting",
-        "note": "The effort is a level of the n-back task, experienced beforehand, rather than a bout of button pressing, and the amount offered for the easy option is adjusted until the participant is indifferent.",
+        "description": "The effort is a level of the n-back memory task, which the participant has first experienced, instead of button pressing. The amount offered for the easy level is adjusted until the participant is indifferent between the two levels.",
+        "comparison": "Choices of a harder n-back level against an easier one as the reward for the easier one changes.",
         "rules": {
           "option_set": "two_described",
           "outcome_knowledge": "described"
@@ -36981,9 +37744,15 @@
           "what": [
             "money",
             "effort_cost"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts"
           ],
@@ -36994,8 +37763,15 @@
           "trial_structure": [
             "self_paced_trials",
             "adaptive_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Pairs of offers of different n-back levels, with an amount of money for the easier one.",
         "hed_process_ids": [
           "hed_working_memory"
         ]
@@ -37003,7 +37779,8 @@
       {
         "variant_id": "hedvar_effort_based_decision_making__grip_force_effort",
         "name": "Grip-Force Effort",
-        "note": "The effort is a hand-grip squeeze at a stated share of the participant's maximum, accepted or rejected offer by offer or chosen between offers.",
+        "description": "The effort is a squeeze of a hand grip at a stated share of the participant's maximum. Offers are accepted or rejected one at a time, or the participant chooses between two offers.",
+        "comparison": "Willingness to squeeze harder for a larger reward against squeezing less for a smaller one.",
         "rules": {
           "option_set": "two_described",
           "outcome_knowledge": "described"
@@ -37016,9 +37793,15 @@
           "what": [
             "money",
             "effort_cost"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts"
           ],
@@ -37028,13 +37811,21 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Offers of a reward for squeezing a hand grip at a stated share of the participant's maximum."
       },
       {
         "variant_id": "hedvar_effort_based_decision_making__effort_discounting_titration",
         "name": "Effort Discounting Titration",
-        "note": "For each effort level the easy-option reward is adjusted after each choice until the participant is indifferent.",
+        "description": "For each effort level the reward offered for the easy option is adjusted after each choice until the participant is equally willing to take either option, which gives an indifference point for each level.",
+        "comparison": "The reward at which the hard and the easy option are chosen equally often, at each effort level.",
         "rules": {
           "option_set": "two_described",
           "outcome_knowledge": "described"
@@ -37047,9 +37838,15 @@
           "what": [
             "money",
             "effort_cost"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts"
           ],
@@ -37060,13 +37857,21 @@
           "trial_structure": [
             "self_paced_trials",
             "adaptive_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of offers with an adjustable reward for the easy option and a fixed hard option, for each effort level."
       },
       {
         "variant_id": "hedvar_effort_based_decision_making__progressive_ratio",
         "name": "Progressive Ratio",
-        "note": "A single response requirement that rises after each reward, which the participant may abandon at any time, replaces the two-offer choice; the breakpoint, the last requirement met, is the measure. Before 2026-12-13 the Instrumental Conditioning Task held a copy of this form.",
+        "description": "The participant makes one response again and again for a reward, and the number of responses required for the next reward rises after each reward; they may stop at any time. The last requirement they complete, the breakpoint, is the measure.",
+        "comparison": "Continued responding at higher response requirements against giving up at lower ones.",
         "rules": {
           "option_set": "one_option_with_stop"
         },
@@ -37080,9 +37885,15 @@
             "effort_cost",
             "food",
             "points"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "value_amounts",
             "food"
@@ -37093,13 +37904,21 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A single response with a requirement that rises after each reward, and the reward earned (money, food or points)."
       },
       {
         "variant_id": "hedvar_effort_based_decision_making__demand_selection",
         "name": "Demand Selection",
-        "note": "Two unlabeled options lead to the same kind of task, differing only in how often the task switches; nothing is paid and the difference is learned by experience, so the choice weighs effort alone.",
+        "description": "Two unlabeled options each lead to the same kind of task and differ only in how often the task switches. Nothing is paid, and the participant learns by experience which option is harder, so the choice weighs effort alone.",
+        "comparison": "Choices of the option with more task switches against the option with fewer.",
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -37107,9 +37926,15 @@
           "sign": "loss",
           "what": [
             "effort_cost"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "game_objects"
           ],
@@ -37119,8 +37944,15 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Two unlabeled options, each leading to a task that switches more or less often.",
         "candidates": [
           "cand_choose_for_payoff__tradeoff__effort_avoidance"
         ]
@@ -37128,7 +37960,8 @@
       {
         "variant_id": "hedvar_effort_based_decision_making__apple_gathering",
         "name": "Apple-Gathering",
-        "note": "A foraging structure in which each press on a tree yields fewer apples than the last and the participant decides when to leave for the next tree at a travel-time cost, so the choice is stay-or-leave with experienced diminishing returns.",
+        "description": "The participant presses to pick apples from a tree; each press yields fewer apples than the last, and at any time they may leave for a new tree at the cost of travel time. The choice is whether to stay and keep pressing or to leave.",
+        "comparison": "Staying on a tree as it yields less against leaving for a new one.",
         "rules": {
           "option_set": "one_option_with_stop"
         },
@@ -37140,9 +37973,15 @@
           "what": [
             "money",
             "effort_cost"
+          ],
+          "real": [
+            "paid"
           ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures",
             "value_amounts"
@@ -37153,8 +37992,15 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A tree that yields fewer apples with each press, and a travel delay to the next tree."
       }
     ],
     "source_task_numbers": [],
@@ -42054,12 +42900,12 @@
       "Serial Subtraction",
       "Serial Sevens"
     ],
-    "short_definition": "Participant works out the answer to an arithmetic problem in the head, without paper or a calculator, and gives the result; speed and accuracy are measured as the size and kind of the problem change.",
-    "description": "A problem of addition, subtraction, multiplication or division is shown or spoken, and the participant works out the answer mentally and says, types or selects it. Difficulty is set by the size of the numbers, by the operation, and by whether a digit must be carried or borrowed. Small problems such as single-digit sums are mostly recalled from memory; larger ones have to be calculated in steps while intermediate results are held in mind, so response time rises with problem size. The task is used to study number processing and calculation in their own right, and also as a way to load working memory or to put a participant under stress. In the load and stress uses the usual form is serial subtraction: the participant counts down from a starting number in steps of a fixed amount for a block of time. When each response in a list is to be judged against the item before it rather than worked out, the task is not this one.",
+    "short_definition": "The participant works out arithmetic in their head and gives or checks the result; speed and accuracy are measured as the size and kind of the problem change.",
+    "description": "A numerical problem is shown or spoken, and the participant works out the answer in their head, without paper or a calculator, and says, types or selects it, or says whether a shown answer is right. Difficulty is set by the size of the numbers, the operation and whether a digit must be carried or borrowed: small problems are mostly recalled from memory and larger ones are calculated in steps, so response time rises with problem size. The task is used to study number processing and calculation in their own right, and also to load working memory or to put a participant under stress.",
     "inclusion_test": {
       "procedure": [
-        "An arithmetic problem is shown or spoken.",
-        "The participant works out the answer in the head, with no paper, fingers or calculator, and gives the result."
+        "An arithmetic problem is shown or spoken, or a starting number and a step size are given.",
+        "The participant works out the answer in the head, with no paper, fingers or calculator, and gives the result or says whether a shown result is right."
       ],
       "manipulations": [
         "Problem size (number of digits)",
@@ -42073,7 +42919,8 @@
         "Accuracy",
         "Number of problems or steps completed in a fixed time",
         "Reported strategy (recalled or calculated)"
-      ]
+      ],
+      "comparison": "Larger or harder problems against smaller or easier problems."
     },
     "game_type": "solve_problem",
     "motivators": {
@@ -42081,23 +42928,19 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_trials"
     ],
-    "material": "Arithmetic problems made of numbers and an operation sign, one problem at a time.",
     "candidates": [
       "cand_solve_problem__answer_form__verbal_answer"
     ],
     "variants": [
       {
         "variant_id": "hedvar_mental_arithmetic__original_form",
-        "name": "Mental Arithmetic Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Visual Mental Arithmetic",
+        "description": "Arithmetic problems such as 47 + 38 appear one at a time. The participant works out each answer in their head and gives it, at their own pace.",
+        "comparison": "Larger or harder problems against smaller or easier problems.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -42107,13 +42950,18 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Single arithmetic problems made of two numbers and an operation sign, shown one at a time."
       },
       {
         "variant_id": "hedvar_mental_arithmetic__serial_subtraction",
         "name": "Serial Subtraction",
-        "note": "Instead of separate problems, the participant is given a starting number and a step and keeps subtracting the step from the last result for a block of time; only the start is presented.",
+        "description": "The participant is given a starting number and a step, for example 1,022 and 7, and counts down aloud by that step, as fast and as accurately as they can, for a block of time while an examiner notes the errors. Only the starting number is presented.",
+        "comparison": "Counting down in hard steps (such as 7) against easy steps (such as 1 or 2).",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -42121,18 +42969,23 @@
           "stimulus_type": [
             "numbers"
           ],
+          "task_io_device": [
+            "examiner"
+          ],
           "trial_structure": [
             "continuous_recording"
           ],
-          "task_io_device": [
-            "examiner"
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A starting number and a step size, given aloud; no problems are shown after the start."
       },
       {
         "variant_id": "hedvar_mental_arithmetic__answer_verification",
         "name": "Answer Verification",
-        "note": "The problem is shown with an answer, and the participant says whether the answer is right or wrong instead of producing it.",
+        "description": "A problem is shown together with an answer, such as 47 + 38 = 85, and the participant says whether the shown answer is right or wrong instead of producing it.",
+        "comparison": "Problems shown with a true answer against problems shown with a false answer.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -42140,14 +42993,18 @@
           "stimulus_type": [
             "math_expressions"
           ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Arithmetic problems each followed by a true or a false answer, shown one at a time.",
         "candidates": [
           "cand_solve_problem__answer_form__choose_option"
         ]
@@ -42155,7 +43012,8 @@
       {
         "variant_id": "hedvar_mental_arithmetic__arithmetic_under_stress",
         "name": "Arithmetic under Time Pressure and Evaluation",
-        "note": "Problems are given under a tight time limit, with feedback on errors and an observer or a shown comparison with other people's scores, in order to put the participant under stress.",
+        "description": "Problems are given under a tight time limit; the participant gets feedback on errors and is watched by an observer or shown how other people scored, in order to put them under stress.",
+        "comparison": "Arithmetic under time pressure and evaluation against the same arithmetic without them.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -42163,24 +43021,29 @@
           "stimulus_type": [
             "math_expressions"
           ],
+          "emotional_aspect": [
+            "emotion_induction"
+          ],
+          "social_aspect": [
+            "being_observed"
+          ],
           "trial_structure": [
             "fixed_time_trials"
           ],
           "feedback": [
             "trial_feedback"
           ],
-          "emotional_aspect": [
-            "emotion_induction"
-          ],
-          "social_aspect": [
-            "being_observed"
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Arithmetic problems shown one at a time under a short time limit, with feedback and an observer or a shown comparison with other people's scores."
       },
       {
         "variant_id": "hedvar_mental_arithmetic__spoken_problems",
         "name": "Spoken Problems",
-        "note": "The problems are heard instead of read, so the numbers themselves have to be held in mind while the answer is worked out.",
+        "description": "Each problem is read aloud to the participant, who works out the answer in their head and gives it, so the numbers have to be kept in mind while they are being calculated.",
+        "comparison": "Larger or harder problems against smaller or easier ones, heard instead of seen.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -42190,8 +43053,12 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Arithmetic problems read aloud, one at a time."
       }
     ],
     "source_task_numbers": [],

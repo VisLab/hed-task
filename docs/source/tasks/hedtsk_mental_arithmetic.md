@@ -5,19 +5,18 @@
 
 **Also known as:** Mental Calculation Task, Arithmetic Task, Mental Arithmetic, Serial Subtraction, Serial Sevens
 
-A problem of addition, subtraction, multiplication or division is shown or spoken, and the participant works out the answer mentally and says, types or selects it. Difficulty is set by the size of the numbers, by the operation, and by whether a digit must be carried or borrowed. Small problems such as single-digit sums are mostly recalled from memory; larger ones have to be calculated in steps while intermediate results are held in mind, so response time rises with problem size. The task is used to study number processing and calculation in their own right, and also as a way to load working memory or to put a participant under stress. In the load and stress uses the usual form is serial subtraction: the participant counts down from a starting number in steps of a fixed amount for a block of time. When each response in a list is to be judged against the item before it rather than worked out, the task is not this one.
+A numerical problem is shown or spoken, and the participant works out the answer in their head, without paper or a calculator, and says, types or selects it, or says whether a shown answer is right. Difficulty is set by the size of the numbers, the operation and whether a digit must be carried or borrowed: small problems are mostly recalled from memory and larger ones are calculated in steps, so response time rises with problem size. The task is used to study number processing and calculation in their own right, and also to load working memory or to put a participant under stress.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: An arithmetic problem is shown or spoken. The participant works out the answer in the head, with no paper, fingers or calculator, and gives the result.
+- Does: An arithmetic problem is shown or spoken, or a starting number and a step size are given. The participant works out the answer in the head, with no paper, fingers or calculator, and gives the result or says whether a shown result is right.
+- Compares: Larger or harder problems against smaller or easier problems.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
-- Material: Arithmetic problems made of numbers and an operation sign, one problem at a time.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -48,6 +47,10 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -56,33 +59,38 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-answer-verification"></span>Answer Verification
-  - The problem is shown with an answer, and the participant says whether the answer is right or wrong instead of producing it.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - A problem is shown together with an answer, such as 47 + 38 = 85, and the participant says whether the shown answer is right or wrong instead of producing it.
+  - - Compares: Problems shown with a true answer against problems shown with a false answer.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-arithmetic-under-time-pressure-and-evaluation"></span>Arithmetic under Time Pressure and Evaluation
-  - Problems are given under a tight time limit, with feedback on errors and an observer or a shown comparison with other people's scores, in order to put the participant under stress.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - Problems are given under a tight time limit; the participant gets feedback on errors and is watched by an observer or shown how other people scored, in order to put them under stress.
+  - - Compares: Arithmetic under time pressure and evaluation against the same arithmetic without them.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-being-observed">being observed</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-* - <span id="variation-mental-arithmetic-task-original-form"></span>Mental Arithmetic Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-serial-subtraction"></span>Serial Subtraction
-  - Instead of separate problems, the participant is given a starting number and a step and keeps subtracting the step from the last result for a block of time; only the start is presented.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - The participant is given a starting number and a step, for example 1,022 and 7, and counts down aloud by that step, as fast and as accurately as they can, for a block of time while an examiner notes the errors. Only the starting number is presented.
+  - - Compares: Counting down in hard steps (such as 7) against easy steps (such as 1 or 2).
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
 * - <span id="variation-spoken-problems"></span>Spoken Problems
-  - The problems are heard instead of read, so the numbers themselves have to be held in mind while the answer is worked out.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - Each problem is read aloud to the participant, who works out the answer in their head and gives it, so the numbers have to be kept in mind while they are being calculated.
+  - - Compares: Larger or harder problems against smaller or easier ones, heard instead of seen.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-visual-mental-arithmetic"></span>Visual Mental Arithmetic
+  - Arithmetic problems such as 47 + 38 appear one at a time. The participant works out each answer in their head and gives it, at their own pace.
+  - - Compares: Larger or harder problems against smaller or easier problems.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 ```

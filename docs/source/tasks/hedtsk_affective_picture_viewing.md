@@ -5,24 +5,20 @@
 
 **Also known as:** IAPS Viewing, Passive Viewing Task
 
-Participants passively view color photographs from the International Affective Picture System (IAPS), a validated database of 1,182 images varying in emotional valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Images are presented for 3-5 seconds each without requiring an overt response. Post-viewing, participants rate valence and arousal on 9-point scales. The task serves as a standardized emotion elicitation tool in neuroimaging, consistently activating amygdala (for high-arousal images), visual cortex (enhanced processing of emotional stimuli), and prefrontal regions.
+Participants look at color photographs chosen for their emotional content, such as those of the International Affective Picture System (IAPS), a validated set of 1,182 images that vary in valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Each picture is shown for a few seconds and no overt response is needed; afterwards the participant may rate valence and arousal on 9-point scales. The task is a standard way to evoke emotion in neuroimaging and psychophysiology, and it consistently activates the amygdala (for high-arousal images), visual cortex (enhanced processing of emotional pictures) and prefrontal regions.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants view emotionally valenced images (e.g., IAPS) presented for several seconds each. Participants may rate valence and arousal or simply view while physiological signals are recorded.
+- Does: Participants view emotionally valenced pictures, each shown for several seconds. Participants may rate valence and arousal, or simply view while physiological signals are recorded.
+- Compares: Pleasant or unpleasant pictures against neutral pictures, in ratings and in physiological and neural responses.
 - Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
 - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-attend">attend</a>
 - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
 - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: Color photographs from a validated set such as the International Affective Picture System, varying in emotional valence (pleasant, unpleasant, neutral) and arousal.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -54,6 +50,13 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -61,12 +64,14 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-affective-picture-viewing-task-original-form"></span>Affective Picture Viewing Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-category-specific-selection"></span>Category-Specific Selection
-  - Pictures are chosen to evoke one discrete emotion at a time and shown in blocks of a single emotion instead of a mixed valence-by-arousal set.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+  - Pictures are chosen to evoke one discrete emotion at a time, such as fear or disgust, and are shown in blocks of a single emotion instead of a mixed set that varies in pleasantness and arousal.
+  - - Compares: Pictures of one discrete emotion against neutral pictures or pictures of another emotion.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+* - <span id="variation-iaps-picture-viewing"></span>IAPS Picture Viewing
+  - The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed, and afterwards the participant may rate each picture's valence and arousal.
+  - - Compares: Pleasant or unpleasant pictures against neutral pictures, in ratings and in physiological and neural responses.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 ```
 
 ## Studies compared with this task

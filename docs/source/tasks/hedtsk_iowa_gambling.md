@@ -1,18 +1,19 @@
 (hedtsk_iowa_gambling)=
-# Iowa Gambling Task
+# Deck Gambling Task
 
 **Family:** [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md)
 
-**Also known as:** IGT, Iowa Gambling
+**Also known as:** Iowa Gambling Task, IGT, Iowa Gambling
 
-Participants choose cards from four decks to maximize winnings. Two decks (A, B) have high wins but higher losses (net loss); two decks (C, D) have smaller wins but minimal losses (net gain). Over 100 trials, healthy participants gradually learn to prefer advantageous decks. The IGT is particularly sensitive to ventromedial prefrontal cortex damage; vmPFC patients fail to develop a preference for advantageous decks despite normal intellectual functioning. The task operationalizes the Somatic Marker Hypothesis.
+Participants choose cards one at a time from four decks to win as much money as they can. Each card gives a win and sometimes a loss: two decks give large wins but larger losses and lose money over time, and two give smaller wins and small losses and gain over time. Over about 100 choices healthy participants learn to prefer the decks that gain. The task is sensitive to damage of ventromedial prefrontal cortex, where patients fail to develop that preference despite normal intellectual functioning, and it operationalizes the Somatic Marker Hypothesis.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Four decks of cards are presented. Participants draw one card at a time from any deck. Each draw yields a reward and sometimes a penalty. Two decks are advantageous (smaller rewards, smaller penalties, net positive) and two are disadvantageous (larger rewards, larger penalties, net negative).
+- Does: Four decks of cards are shown, and the participant draws one card at a time from any deck. Each draw gives a win and sometimes a loss; two decks gain over time and two lose over time.
+- Compares: Choices of the decks that gain over time against choices of the decks with large wins that lose over time, as play goes on.
 - Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
 - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
 - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
@@ -21,14 +22,9 @@ What every variation of the task has. The terms of the game are defined in the
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
 - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
 - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-- What: <a href="vocabulary.html#motivator-what-money">money</a>
-- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- What: Depends on the variation
+- Real: Depends on the variation
 - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-reward-probability">reward probability</a>
-- Material: Four decks of cards, each draw showing a money win and sometimes a loss, two decks with large wins and larger losses and two with small wins and small losses.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -59,6 +55,15 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -67,23 +72,27 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-child-versions"></span>Child Versions
-  - Named children's instruments (Hungry Donkey, Children's Gambling Task) with a cartoon character, fewer trials and simpler feedback on the same payoff structure.
-  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+  - A version for children, such as the Hungry Donkey or the Children's Gambling Task: the same kind of choice among options with good and bad long-run results, with a cartoon character, fewer trials and simpler feedback.
+  - - Compares: Choices of the advantageous options against the disadvantageous ones, in children.
+    - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Population: <a href="vocabulary.html#facet-population-children">children</a>
 * - <span id="variation-igt-with-explicit-probabilities"></span>IGT with Explicit Probabilities
-  - The win and loss amounts and probabilities of each deck are stated before play, so the options are described rather than discovered.
-  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-* - <span id="variation-iowa-gambling-task-original-form"></span>Iowa Gambling Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+  - The win and loss amounts and probabilities of each deck are stated before play, so the participant chooses among described options instead of learning them by drawing cards.
+  - - Compares: Choices of the advantageous decks against the disadvantageous ones when the odds are stated.
+    - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-soochow-gambling-sgt"></span>Soochow Gambling (SGT)
-  - A named redesign whose only change is a payoff schedule that pits win frequency against win amount.
-  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+  - Four decks again, but the payoff schedule is arranged so that how often a deck wins is set against how much it wins overall: the decks that are best over time are not the ones that win most often.
+  - - Compares: Choices of decks that are best overall against decks that win more often.
+    - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-standard-igt"></span>Standard IGT
+  - The participant draws cards one at a time from any of four decks to win as much money as they can. Each card gives a win and sometimes a loss; two decks give large wins but larger losses and lose money overall, and two give small wins and small losses and gain overall. Nothing is said about the decks, and over about 100 draws people learn to prefer the good ones.
+  - - Compares: Choices of the advantageous decks against the disadvantageous decks, block by block.
+    - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```

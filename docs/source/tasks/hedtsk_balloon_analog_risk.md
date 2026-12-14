@@ -1,18 +1,19 @@
 (hedtsk_balloon_analog_risk)=
-# Balloon Analog Risk Task
+# Sequential Risk-Taking Task
 
 **Family:** [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md)
 
-**Also known as:** BART, Balloon Task, Balloon Analog Risk
+**Also known as:** Balloon Analog Risk Task, BART, Balloon Task, Balloon Analog Risk
 
-Participants inflate a virtual balloon by clicking a pump button, earning money with each pump. The balloon may explode at any point, causing loss of all accumulated earnings for that trial. Participants can cash out at any time to save their earnings. The average number of pumps before cashing out indexes risk-taking propensity. BART risk-taking correlates with real-world risky behaviors. fMRI reveals activation in ventromedial PFC, anterior insula, and striatal regions during risk assessment.
+Participants pump a virtual balloon one pump at a time. Each pump changes what is at stake on that balloon and carries a risk that the balloon bursts, which ends the trial and loses what was at stake; the participant can stop at any time and keep what they have, and then a new balloon follows. The number of pumps taken before stopping indexes risk-taking and correlates with risky behavior in everyday life. fMRI shows activation in ventromedial prefrontal cortex, anterior insula and striatal regions during risk assessment.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants sequentially pump a virtual balloon for incremental monetary reward. Each pump risks the balloon popping and losing that trial's earnings. They can stop and bank at any time.
+- Does: The participant pumps a virtual balloon one pump at a time; each pump changes what is at stake and may burst the balloon. The participant can stop at any time and keep what the balloon has earned, after which a new balloon follows.
+- Compares: Pumping on against stopping, balloon after balloon, across balloons or conditions that differ in the risk of bursting or in what is at stake.
 - Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
 - Contingency cue: Depends on the variation
 - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
@@ -22,15 +23,9 @@ What every variation of the task has. The terms of the game are defined in the
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
 - Sign: Depends on the variation
 - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-- What: <a href="vocabulary.html#motivator-what-money">money</a>
-- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- What: Depends on the variation
+- Real: Depends on the variation
 - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>, <a href="vocabulary.html#setting-reward-probability">reward probability</a>
-- Material: A virtual balloon that grows with each pump and may pop, with the money earned on the trial shown.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -63,6 +58,16 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -70,27 +75,32 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-balloon-analog-risk-task-original-form"></span>Balloon Analog Risk Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-bart-with-loss-domain"></span>BART with Loss Domain
-  - Each balloon starts full of money and every pump removes some while raising the chance of a larger loss, so the same pump-or-stop structure is framed as accepting loss rather than chasing gain.
-  - - Sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
+  - Each balloon starts full of money and every pump removes some of it while raising the chance of a larger loss, so the same pump-or-stop decision is framed as accepting loss rather than chasing gain.
+  - - Compares: Pumping on against stopping when each pump costs money instead of earning it.
+    - Sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
 * - <span id="variation-bart-y-youth-version"></span>BART-Y (Youth Version)
-  - A named children's instrument with points toward a prize, a simpler display and a progress meter; the pump-or-collect decision is unchanged.
-  - - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+  - A version for children and adolescents with a simpler display and a progress meter, in which the points earned count toward a prize. The participant pumps a balloon or collects the points, as in other versions of the task.
+  - - Compares: Pumping on against collecting the points, balloon after balloon, in children and adolescents.
+    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - Population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-adolescents">adolescents</a>
 * - <span id="variation-social-context-bart"></span>Social Context BART
-  - The participant plays while observed, or sees how other people pumped, instead of playing alone.
-  - - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+  - The participant pumps balloons while being watched, or after seeing how many pumps other people took, instead of playing alone.
+  - - Compares: Pumps taken when observed or shown what others did against pumps taken when playing alone.
+    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-being-observed">being observed</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-standard-bart"></span>Standard BART
+  - A balloon appears with a pump button. Each pump adds money to a temporary bank and may burst the balloon, which loses the money of that balloon; the participant can collect the money at any time, and a new balloon follows. The bursting points are random and differ between balloons.
+  - - Compares: Pumping on against collecting the money, balloon after balloon.
+    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-variable-explosion-probability"></span>Variable Explosion Probability
-  - Balloon color signals which hidden pop schedule applies, so the participant learns within the session which colors are risky.
-  - - Contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a>
+  - The color of the balloon tells which hidden bursting schedule applies, so that over the session the participant learns which colors are risky and which are safe.
+  - - Compares: Pumps taken on balloons of colors with a low risk of bursting against colors with a high risk.
+    - Contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a>
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)

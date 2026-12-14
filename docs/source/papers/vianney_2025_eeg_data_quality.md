@@ -135,7 +135,7 @@ While EEG is recorded, the participant works for two to five minutes on Raven's 
 
 ### Relation to the catalog
 
-**Base form of [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md).** Named Raven's progressive matrix task, citing Raven (2000); the paper gives only its duration (two to five minutes), not the version, items, answer format or device, so the match rests on the name. The device facet is empty because the paper does not say it, not because none was used. No score of the task is reported; the recording serves as a task condition for EEG data quality. The recording lasts only two to five minutes, so at most a few items can have been given: a reduced item set whose size and selection the paper does not state.
+**Base form of [Matrix Reasoning Task](../tasks/hedtsk_ravens_progressive_matrices.md).** Named Raven's progressive matrix task, citing Raven (2000); the paper gives only its duration (two to five minutes), not the version, items, answer format or device, so the match rests on the name. The device facet is empty because the paper does not say it, not because none was used. No score of the task is reported; the recording serves as a task condition for EEG data quality. The recording lasts only two to five minutes, so at most a few items can have been given: a reduced item set whose size and selection the paper does not state.
 
 The model differs from the base form on 2 answers; they are marked in the table below.
 

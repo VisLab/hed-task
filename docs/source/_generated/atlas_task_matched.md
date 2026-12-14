@@ -12,7 +12,6 @@
 | [AX-CPT task](https://www.cognitiveatlas.org/task/id/trm_4c40d2a93ea15) | `exact` | [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md) | - | - |
 | [Continuous Performance Test - AX version](https://www.cognitiveatlas.org/task/id/trm_551f0c294ce23) | `exact` | [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md) | - | - |
 | [AX-DPX](https://www.cognitiveatlas.org/task/id/trm_515495b718cd6) | `close` | [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md) | - | AX-DPX is a CPT variant, not a dot-probe task |
-| [balloon analogue risk task](https://www.cognitiveatlas.org/task/id/trm_4d559bcd67c18) | `exact` | [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [biological motion task](https://www.cognitiveatlas.org/task/id/trm_4f245326e2eaf) | `exact` | [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Biological Motion Perception (Passive Viewing) Paradigm](https://www.cognitiveatlas.org/task/id/trm_58a5d31f5c72d) | `close` | [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md) | - | Passive-viewing variant |
 | [gender discrimination task](https://www.cognitiveatlas.org/task/id/trm_4f241c8d4a75c) | `close` | [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md) | Gender/Identity Discrimination | - |
@@ -25,6 +24,9 @@
 | [Change Detection Task](https://www.cognitiveatlas.org/task/id/trm_5154906cbead5) | `exact` | [Change Detection Task](../tasks/hedtsk_change_detection.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Regularity and Change Detection](https://www.cognitiveatlas.org/task/id/trm_5519c329eb334) | `related` | [Change Detection Task](../tasks/hedtsk_change_detection.md) | - | Regularity and change detection |
 | [contextual cueing task](https://www.cognitiveatlas.org/task/id/trm_4f24492504ca0) | `exact` | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [Iowa Gambling Task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949ae5) | `exact` | [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [gambling fMRI task paradigm](https://www.cognitiveatlas.org/task/id/trm_550b5c1a7f4db) | `related` | [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - | Generic gambling fMRI paradigm |
+| [gambling task](https://www.cognitiveatlas.org/task/id/trm_4f24496a80587) | `related` | [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - | Generic gambling task |
 | [Five-Trial Adjusting Delay Discounting Task](https://www.cognitiveatlas.org/task/id/tsk_qBdQueJHSouuF) | `exact` | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | - | A named edition of the task, listed among its aliases. |
 | [temporal discounting task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e98) | `exact` | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Delay Discounting Titration](https://www.cognitiveatlas.org/task/id/trm_566748c929afc) | `close` | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | - | Titration procedure |
@@ -39,9 +41,9 @@
 | [reappraisal task](https://www.cognitiveatlas.org/task/id/trm_4f2420b042165) | `exact` | [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md) | - | Atlas entry names Reinterpretation/Reappraisal, recorded here as the standard form. |
 | [Eriksen flanker task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a4f) | `exact` | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [multi-source interference task](https://www.cognitiveatlas.org/task/id/trm_5696b61ff253e) | `related` | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | - | MSIT combines flanker, Simon and Stroop conflict; not a listed flanker variation |
-| [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | `close` | [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [facial expression of emotion](https://www.cognitiveatlas.org/task/id/tsk_4HuWbAQzF0tgZ) | `close` | [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Facial expression of emotion |
-| [Penn Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_56a2a6ce24586) | `close` | [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Penn implementation |
+| [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | `close` | [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [facial expression of emotion](https://www.cognitiveatlas.org/task/id/tsk_4HuWbAQzF0tgZ) | `close` | [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Facial expression of emotion |
+| [Penn Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_56a2a6ce24586) | `close` | [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Penn implementation |
 | [false belief task](https://www.cognitiveatlas.org/task/id/trm_4f2456027809f) | `exact` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [False Belief task](https://www.cognitiveatlas.org/task/id/trm_5845a809e30d5) | `exact` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Duplicate of trm_4f2456027809f |
 | [theory of mind task](https://www.cognitiveatlas.org/task/id/trm_4c8a8467304e2) | `close` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Generic theory-of-mind entry |
@@ -62,12 +64,11 @@
 | [instrumental learning task](https://www.cognitiveatlas.org/task/id/trm_4f2414059baa8) | `exact` | [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [operant task](https://www.cognitiveatlas.org/task/id/trm_50240f06af135) | `exact` | [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md) | - | Alias entry of trm_4f2414059baa8 |
 | [Interval Estimation Task](https://www.cognitiveatlas.org/task/id/tsk_YShVp2KOuWrSS) | `related` | [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [Iowa Gambling Task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949ae5) | `exact` | [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [gambling fMRI task paradigm](https://www.cognitiveatlas.org/task/id/trm_550b5c1a7f4db) | `related` | [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - | Generic gambling fMRI paradigm |
-| [gambling task](https://www.cognitiveatlas.org/task/id/trm_4f24496a80587) | `related` | [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - | Generic gambling task |
 | [Eye tracking paradigms](https://www.cognitiveatlas.org/task/id/trm_55217b48995ce) | `related` | [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md) | - | Eye-tracking reading methods |
 | [syntactic task](https://www.cognitiveatlas.org/task/id/trm_4f244a453522b) | `related` | [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md) | - | Generic syntactic task |
 | [lexical decision task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949b38) | `exact` | [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [Raven's Progressive Matrices Test](https://www.cognitiveatlas.org/task/id/tsk_SJ4Q7gOYfy25Y) | `exact` | [Matrix Reasoning Task](../tasks/hedtsk_ravens_progressive_matrices.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [Raven's Advanced Progressive Matrices](https://www.cognitiveatlas.org/task/id/trm_4f24211a03b07) | `close` | [Matrix Reasoning Task](../tasks/hedtsk_ravens_progressive_matrices.md) | - | Advanced form; definition absent |
 | [meditation task](https://www.cognitiveatlas.org/task/id/trm_4fb4175126374) | `exact` | [Meditation Task](../tasks/hedtsk_meditation.md) | - | Same task; the Atlas entry covers any school of meditation, recorded here as variants. |
 | [Corsi Blocks](https://www.cognitiveatlas.org/task/id/trm_4da881dace79c) | `exact` | [Memory Span Task](../tasks/hedtsk_memory_span.md) | Corsi Board | The Corsi Board variation of the Memory Span Task |
 | [digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a0d) | `exact` | [Memory Span Task](../tasks/hedtsk_memory_span.md) | Spoken Digit Span | The Spoken Digit Span variation of the Memory Span Task |
@@ -132,8 +133,6 @@
 | [rapid serial visual presentation task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949879) | `exact` | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [attentional blink paradigm](https://www.cognitiveatlas.org/task/id/trm_551f06a08dcc4) | `close` | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | - | Attentional blink is an RSVP paradigm |
 | [target detection task](https://www.cognitiveatlas.org/task/id/trm_4f242499b8952) | `related` | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | - | Generic target detection |
-| [Raven's Progressive Matrices Test](https://www.cognitiveatlas.org/task/id/tsk_SJ4Q7gOYfy25Y) | `exact` | [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [Raven's Advanced Progressive Matrices](https://www.cognitiveatlas.org/task/id/trm_4f24211a03b07) | `close` | [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md) | - | Advanced form; definition absent |
 | [Cambridge Face Memory Test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949912) | `exact` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | CFMT-Faces | The CFMT-Faces variation of the Recognition Memory Task |
 | [continuous recognition paradigm](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499c7) | `exact` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | Continuous Recognition | - |
 | [recognition memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d40) | `exact` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | - | Primary match from hed_task_to_atlas.tsv |
@@ -154,9 +153,11 @@
 | [Probabilistic gambling task](https://www.cognitiveatlas.org/task/id/trm_4d54b61a14a14) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Choice among gambles of stated probability |
 | [Risk Preferences Task](https://www.cognitiveatlas.org/task/id/tsk_22KTtBdDDjZrU) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Risk-preference elicitation by choice among gambles |
 | [risky lotteries task](https://www.cognitiveatlas.org/task/id/tsk_wPIAFIkSlX3Tm) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Choice among lotteries, a form of risky choice |
+| [Wisconsin card sorting test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949f21) | `exact` | [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [backward masking](https://www.cognitiveatlas.org/task/id/trm_4a3fd79d09b6d) | `exact` | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [auditory masking task](https://www.cognitiveatlas.org/task/id/trm_551b1b6f6a262) | `close` | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | - | The auditory forms of the Sensory Masking Task |
 | [Tone Detection (JND)](https://www.cognitiveatlas.org/task/id/trm_5519c5f2ad56f) | `related` | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | - | Tone detection threshold |
+| [balloon analogue risk task](https://www.cognitiveatlas.org/task/id/trm_4d559bcd67c18) | `exact` | [Sequential Risk-Taking Task](../tasks/hedtsk_balloon_analog_risk.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [serial reaction time task](https://www.cognitiveatlas.org/task/id/trm_4f241c735e7f6) | `exact` | [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [choice reaction time task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949934) | `related` | [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md) | - | Choice RT is a component, not the SRT paradigm |
 | [simple reaction time task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949dc8) | `related` | [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md) | - | Simple RT is a component, not the SRT paradigm |
@@ -320,4 +321,3 @@
 | [Parallel/serial search](https://www.cognitiveatlas.org/task/id/trm_551b06cf9783b) | `close` | [Visual Search Task](../tasks/hedtsk_visual_search.md) | - | Parallel/serial search framing |
 | [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17) | `close` | [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md) | - | Atlas entry is mirror tracing, the mirror forms of this task |
 | [Wason card selection task](https://www.cognitiveatlas.org/task/id/trm_4f2449bdcb0b1) | `exact` | [Wason Selection Task](../tasks/hedtsk_wason_selection.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [Wisconsin card sorting test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949f21) | `exact` | [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md) | - | Primary match from hed_task_to_atlas.tsv |

@@ -88,7 +88,7 @@ Estimation of likelihoods of events, often deviating from normative Bayes.
 
 Neural and behavioral evaluation of outcome uncertainty.
 
-**Tasks that engage this process:** [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Risky Choice Task](../tasks/hedtsk_risky_choice.md), [Trust Game Task](../tasks/hedtsk_trust_game.md)
+**Tasks that engage this process:** [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Risky Choice Task](../tasks/hedtsk_risky_choice.md), [Sequential Risk-Taking Task](../tasks/hedtsk_balloon_analog_risk.md), [Trust Game Task](../tasks/hedtsk_trust_game.md)
 
 **Fundamental references**
 
@@ -121,7 +121,7 @@ Assignment of a subjective value to a prospective option, integrating reward mag
 
 Choice among options that differ in subjective value, computed across attributes.
 
-**Tasks that engage this process:** [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Risky Choice Task](../tasks/hedtsk_risky_choice.md), [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md), [Visual Search Task](../tasks/hedtsk_visual_search.md)
+**Tasks that engage this process:** [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Risky Choice Task](../tasks/hedtsk_risky_choice.md), [Sequential Risk-Taking Task](../tasks/hedtsk_balloon_analog_risk.md), [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md), [Visual Search Task](../tasks/hedtsk_visual_search.md)
 
 **Fundamental references**
 

@@ -6,13 +6,13 @@
 | [Attention Network Task](../tasks/hedtsk_attention_network.md) | `exact` | [attention networks test](https://www.cognitiveatlas.org/task/id/trm_4da6304c9aa23) | Second entry ANT task trm_551f0857e1db8 duplicates this |
 | [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md) | `exact` | [autobiographical memory task](https://www.cognitiveatlas.org/task/id/trm_4f244d2a54e27) | - |
 | [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md) | `exact` | [AX-CPT task](https://www.cognitiveatlas.org/task/id/trm_4c40d2a93ea15) | Two more AX entries: Continuous Performance Test - AX version (exact) and AX-DPX (close) |
-| [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md) | `exact` | [balloon analogue risk task](https://www.cognitiveatlas.org/task/id/trm_4d559bcd67c18) | Best-annotated Atlas task entry: 12 concepts |
 | [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md) | `exact` | [biological motion task](https://www.cognitiveatlas.org/task/id/trm_4f245326e2eaf) | Canonical entry; trm_58a5d31f5c72d is a passive-viewing variant |
 | [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md) | `close` | [rubber hand illusion](https://www.cognitiveatlas.org/task/id/trm_4e5bb14d814a8) | Atlas covers the rubber hand illusion only, not the wider family |
 | [Category Learning Task](../tasks/hedtsk_category_learning.md) | `exact` | [Probabilistic classification task](https://www.cognitiveatlas.org/task/id/trm_4cacf22a22d80) | Three weather-prediction variants exist separately |
 | [Causal Learning Task](../tasks/hedtsk_causal_learning.md) | `none` | - | No causal or contingency learning entry |
 | [Change Detection Task](../tasks/hedtsk_change_detection.md) | `exact` | [Change Detection Task](https://www.cognitiveatlas.org/task/id/trm_5154906cbead5) | - |
 | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | `exact` | [contextual cueing task](https://www.cognitiveatlas.org/task/id/trm_4f24492504ca0) | - |
+| [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md) | `exact` | [Iowa Gambling Task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949ae5) | - |
 | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | `exact` | [temporal discounting task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e98) | Atlas name is temporal discounting task, alias delay discounting |
 | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | `exact` | [delayed match to sample task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499e3) | - |
 | [Dictator Game Task](../tasks/hedtsk_dictator_game.md) | `none` | - | Atlas has ultimatum, trust and prisoner's dilemma but no dictator game |
@@ -22,7 +22,7 @@
 | [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md) | `exact` | [Emotion Regulation Task](https://www.cognitiveatlas.org/task/id/trm_56bbea82c12bb) | 510-char definition but zero concepts |
 | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | `exact` | [Eriksen flanker task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a4f) | - |
 | [Face Processing Task](../tasks/hedtsk_face_processing.md) | `none` | - | Atlas has generic fMRI localizer entries but no face or FFA localizer |
-| [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md) | `close` | [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | Atlas Emotion Recognition Task is not Ekman-faces specific |
+| [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | `close` | [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | Atlas Emotion Recognition Task is not Ekman-faces specific |
 | [False Belief Task](../tasks/hedtsk_false_belief.md) | `exact` | [false belief task](https://www.cognitiveatlas.org/task/id/trm_4f2456027809f) | Duplicated in the Atlas as trm_5845a809e30d5 |
 | [Free Recall Task](../tasks/hedtsk_free_recall.md) | `close` | [recall test](https://www.cognitiveatlas.org/task/id/trm_4f2411c91ae5e) | Atlas recall test is generic; the Rey Auditory Verbal Learning Task is a variation |
 | [Go/No-Go Task](../tasks/hedtsk_go_no_go.md) | `exact` | [go/no-go task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a93) | - |
@@ -32,9 +32,9 @@
 | [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md) | `exact` | [instrumental learning task](https://www.cognitiveatlas.org/task/id/trm_4f2414059baa8) | operant task trm_50240f06af135 is an alias entry with more concepts |
 | [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md) | `related` | [Interval Estimation Task](https://www.cognitiveatlas.org/task/id/tsk_YShVp2KOuWrSS) | Interval Estimation Task measures cue-to-outcome timing, not action-effect agency |
 | [Interoceptive Detection Task](../tasks/hedtsk_interoceptive_detection.md) | `none` | - | No heartbeat detection entry; Atlas interoception entries are an fMRI task and a questionnaire |
-| [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md) | `exact` | [Iowa Gambling Task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949ae5) | - |
 | [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md) | `none` | - | Atlas syntactic task is generic; Birkbeck test is a clinical instrument |
 | [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md) | `exact` | [lexical decision task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949b38) | - |
+| [Matrix Reasoning Task](../tasks/hedtsk_ravens_progressive_matrices.md) | `exact` | [Raven's Progressive Matrices Test](https://www.cognitiveatlas.org/task/id/tsk_SJ4Q7gOYfy25Y) | Missed by the 2025 harvest, which dropped entries with non-ASCII names |
 | [Meditation Task](../tasks/hedtsk_meditation.md) | `exact` | [meditation task](https://www.cognitiveatlas.org/task/id/trm_4fb4175126374) | The Atlas entry covers any school of meditation; the schools are variants here |
 | [Memory Span Task](../tasks/hedtsk_memory_span.md) | `close` | [digit span task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a0d) | Atlas digit span task and Corsi Blocks are variations of this task; spatial span test matches its Corsi forms |
 | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | `exact` | [mental arithmetic task](https://www.cognitiveatlas.org/task/id/trm_4f24179122380) | Atlas also has Counting/Calculation trm_4c898b02722d2, which is wider (it includes counting) |
@@ -62,7 +62,6 @@
 | [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md) | `close` | [PEBL Perceptual Vigilance Task](https://www.cognitiveatlas.org/task/id/trm_50b55d8a6da00) | Atlas entry is the PEBL software implementation, not the generic PVT |
 | [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md) | `exact` | [dot motion task](https://www.cognitiveatlas.org/task/id/trm_4f244ad7dcde7) | - |
 | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | `exact` | [rapid serial visual presentation task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949879) | Attentional blink is a separate Atlas entry trm_551f06a08dcc4 |
-| [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md) | `exact` | [Raven's Progressive Matrices Test](https://www.cognitiveatlas.org/task/id/tsk_SJ4Q7gOYfy25Y) | Missed by the 2025 harvest, which dropped entries with non-ASCII names |
 | [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md) | `none` | - | No RMET entry |
 | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | `exact` | [recognition memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d40) | The Cambridge Face Memory Test and the Mnemonic similarity task are variations of this task |
 | [Remember/Know Task](../tasks/hedtsk_remember_know.md) | `exact` | [remember/know task](https://www.cognitiveatlas.org/task/id/trm_4da63146f12d7) | 28-char definition, zero concepts |
@@ -71,8 +70,10 @@
 | [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md) | `close` | [finger tapping task](https://www.cognitiveatlas.org/task/id/trm_4c898f079d05e) | Atlas finger tapping task is the finger forms of this task |
 | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | `exact` | [choice task between risky and non-risky options](https://www.cognitiveatlas.org/task/id/trm_4d55a2bbcfdff) | Mixed gambles, Holt and Laury, risky lotteries and other gamble tasks are close matches |
 | [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md) | `none` | - | No Atlas entry names the 2-4-6 or a rule-discovery task |
+| [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md) | `exact` | [Wisconsin card sorting test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949f21) | - |
 | [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md) | `none` | - | No self-referential encoding entry |
 | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | `exact` | [backward masking](https://www.cognitiveatlas.org/task/id/trm_4a3fd79d09b6d) | Atlas name is backward masking; its auditory masking task matches the auditory forms |
+| [Sequential Risk-Taking Task](../tasks/hedtsk_balloon_analog_risk.md) | `exact` | [balloon analogue risk task](https://www.cognitiveatlas.org/task/id/trm_4d559bcd67c18) | Best-annotated Atlas task entry: 12 concepts |
 | [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md) | `exact` | [serial reaction time task](https://www.cognitiveatlas.org/task/id/trm_4f241c735e7f6) | Definition is absent, stored as the string None |
 | [Simon Task](../tasks/hedtsk_simon.md) | `exact` | [Simon task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949dbb) | - |
 | [Source Memory Task](../tasks/hedtsk_source_memory.md) | `exact` | [source memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949dd6) | - |
@@ -97,4 +98,3 @@
 | [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md) | `close` | [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17) | Atlas mirror tracing task is the mirror forms of this task |
 | [Wason Selection Task](../tasks/hedtsk_wason_selection.md) | `exact` | [Wason card selection task](https://www.cognitiveatlas.org/task/id/trm_4f2449bdcb0b1) | - |
 | [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md) | `none` | - | No weapons identification or shooter bias entry |
-| [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md) | `exact` | [Wisconsin card sorting test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949f21) | - |

@@ -52,7 +52,7 @@ trm_4c40d2a93ea15	AX-CPT task	558	4	paradigm	exact	task	hedtsk_ax_continuous_per
 trm_515495b718cd6	AX-DPX	352	2	paradigm	close	task	hedtsk_ax_continuous_performance	AX Continuous Performance Task			AX-DPX is a CPT variant, not a dot-probe task
 tsk_4a57abb94989b	backward digit span task	228	4	paradigm	close	task	hedtsk_memory_span	Memory Span Task			Atlas entry names Backward Digit Span, recorded here as a manipulation of this task.
 trm_4a3fd79d09b6d	backward masking	226	3	paradigm	exact	task	hedtsk_sensory_masking	Sensory Masking Task			Primary match from hed_task_to_atlas.tsv
-trm_4d559bcd67c18	balloon analogue risk task	400	12	paradigm	exact	task	hedtsk_balloon_analog_risk	Balloon Analog Risk Task			Primary match from hed_task_to_atlas.tsv
+trm_4d559bcd67c18	balloon analogue risk task	400	12	paradigm	exact	task	hedtsk_balloon_analog_risk	Sequential Risk-Taking Task			Primary match from hed_task_to_atlas.tsv
 trm_55a6a8e81b7f4	Barratt Impulsiveness Scale	406	3	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_523e10cad0ce6	battelle developmental inventory	248	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_553e77887abc7	Becker-Degroot-Marschak (BDM) procedure	282	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -222,7 +222,7 @@ trm_4b749b8829eee	embedded figures test	258	3	paradigm	none						Experimental pa
 trm_551efd8a98162	emotion expression identification	100	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_A1AEVp7clZsCB	Emotion Identification Task	511	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_550b5b066d37b	emotion processing fMRI task paradigm	1117	5	imaging_protocol	none						Imaging protocol label, not an experimental paradigm
-trm_50f734f86b11a	Emotion Recognition Task	867	2	paradigm	close	task	hedtsk_facial_emotion_recognition	Facial Emotion Recognition Task			Primary match from hed_task_to_atlas.tsv
+trm_50f734f86b11a	Emotion Recognition Task	867	2	paradigm	close	task	hedtsk_facial_emotion_recognition	Facial Expression Judgment Task			Primary match from hed_task_to_atlas.tsv
 trm_56bbead1a7ed4	Emotion Regulation Questionnaire	250	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 tsk_EeJGKBAbpHkIm	Emotion Regulation Strategies Scale	471		questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_56bbea82c12bb	Emotion Regulation Task	510		paradigm	exact	task	hedtsk_emotion_regulation	Emotion Regulation Task			Primary match from hed_task_to_atlas.tsv
@@ -248,7 +248,7 @@ trm_4f2421a62cdf8	face working memory task	212		paradigm	none						Face working 
 tsk_xQrUFIhZsBUFE	Facial Expression Display Task	115		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_02fiuOOFboHmh	facial expression observation	57		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_JaF5u33GgYRT3	Facial Expression Observing Task	143		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-tsk_4HuWbAQzF0tgZ	facial expression of emotion	64		paradigm	close	task	hedtsk_facial_emotion_recognition	Facial Emotion Recognition Task			Facial expression of emotion
+tsk_4HuWbAQzF0tgZ	facial expression of emotion	64		paradigm	close	task	hedtsk_facial_emotion_recognition	Facial Expression Judgment Task			Facial expression of emotion
 trm_5090b32d6b376	facial recognition task	213		paradigm	none						Face identity recognition, not emotion recognition
 tsk_4a57abb949a78	Fagerstrom Test for Nicotine Dependence	84		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4f2456027809f	false belief task	625	1	paradigm	exact	task	hedtsk_false_belief	False Belief Task			Primary match from hed_task_to_atlas.tsv
@@ -276,8 +276,8 @@ trm_553e85265f51e	functional localizer fMRI tasks	536	9	imaging_protocol	none			
 tsk_5UPYiqtoX3yUf	Future Events Structured Interview	596	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_gskvlEiCHg899	Future Orientation Scale of the Time Perspective Survey (child version)	623	2	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_56a915fe77945	future time perspective questionnaire	342	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
-trm_550b5c1a7f4db	gambling fMRI task paradigm	1805		imaging_protocol	related	task	hedtsk_iowa_gambling	Iowa Gambling Task			Generic gambling fMRI paradigm
-trm_4f24496a80587	gambling task	71		paradigm	related	task	hedtsk_iowa_gambling	Iowa Gambling Task			Generic gambling task
+trm_550b5c1a7f4db	gambling fMRI task paradigm	1805		imaging_protocol	related	task	hedtsk_iowa_gambling	Deck Gambling Task			Generic gambling fMRI paradigm
+trm_4f24496a80587	gambling task	71		paradigm	related	task	hedtsk_iowa_gambling	Deck Gambling Task			Generic gambling task
 trm_551b14d7d5882	gating	4	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4f241c8d4a75c	gender discrimination task	116		paradigm	close	variant	hedtsk_biological_motion_perception	Biological Motion Perception Task	hedvar_biological_motion_perception__gender_identity_discrimination	Gender/Identity Discrimination	
 trm_4f24237f2ed47	general knowledge task	203		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -339,7 +339,7 @@ tsk_QlXQe5gup7UFj	International Physical Activity Questionnaire - Short Form (IP
 tsk_Rpfz9hVRPtUcq	Interoceptive Attentiveness fMRI Task	812	1	imaging_protocol	none						Imaging protocol label, not an experimental paradigm
 tsk_YShVp2KOuWrSS	Interval Estimation Task	447		paradigm	related	task	hedtsk_intentional_binding	Intentional Binding Task			Primary match from hed_task_to_atlas.tsv
 tsk_4a57abb949ad7	intradimensional shift task	346	3	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-tsk_4a57abb949ae5	Iowa Gambling Task	1005	2	paradigm	exact	task	hedtsk_iowa_gambling	Iowa Gambling Task			Primary match from hed_task_to_atlas.tsv
+tsk_4a57abb949ae5	Iowa Gambling Task	1005	2	paradigm	exact	task	hedtsk_iowa_gambling	Deck Gambling Task			Primary match from hed_task_to_atlas.tsv
 tsk_4a57abb949af3	Ishihara plates for color blindness	361	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4c8990480ad0f	isometric force	95	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da869646e5d1	item recognition task	172		paradigm	close	task	hedtsk_sternberg_item_recognition	Sternberg Item Recognition Task			Item recognition
@@ -538,7 +538,7 @@ tsk_osfnJ7DNe8DB0	Pearlin Mastery Scale	402	2	questionnaire	close	task	hedtsk_ta
 trm_50b55d8a6da00	PEBL Perceptual Vigilance Task	340	1	paradigm	close	task	hedtsk_psychomotor_vigilance	Psychomotor Vigilance Task			Primary match from hed_task_to_atlas.tsv
 trm_50f9952c2311a	Penn Conditional Exclusion Test	606	1	battery	none						Standardized test battery, outside the catalog's scope
 trm_4b4a537644d76	Penn continuous performance task	550	3	battery	close	task	hedtsk_oddball	Oddball Task			Penn implementation of a continuous performance test, a variation of the Oddball Task
-trm_56a2a6ce24586	Penn Emotion Recognition Task	709	1	battery	close	task	hedtsk_facial_emotion_recognition	Facial Emotion Recognition Task			Penn implementation
+trm_56a2a6ce24586	Penn Emotion Recognition Task	709	1	battery	close	task	hedtsk_facial_emotion_recognition	Facial Expression Judgment Task			Penn implementation
 trm_50f99e56117fe	Penn Face Memory Test	335	1	battery	close	task	hedtsk_recognition_memory	Recognition Memory Task			Penn face memory instrument
 trm_56a2a622cdfbd	Penn Facial Memory Test Delayed Memory	703		battery	none						Standardized test battery, outside the catalog's scope
 trm_569fc84bd541d	Penn Fractal N-Back	746	2	battery	none						Standardized test battery, outside the catalog's scope
@@ -597,8 +597,8 @@ tsk_QN7TaO3lQgQpv	Rapid Marital Interaction Coding System (RMICS)	758	2	paradigm
 trm_4b86dbcd8ff78	rapid serial object transformation	291	3	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_4a57abb949879	rapid serial visual presentation task	203	3	paradigm	exact	task	hedtsk_rapid_serial_visual_presentation	Rapid Serial Visual Presentation Task			Primary match from hed_task_to_atlas.tsv
 trm_50f8516279419	Rapid Visual Information Processing	663	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4f24211a03b07	Raven's Advanced Progressive Matrices	4		paradigm	close	task	hedtsk_ravens_progressive_matrices	Raven's Progressive Matrices Task			Advanced form; definition absent
-tsk_SJ4Q7gOYfy25Y	Raven's Progressive Matrices Test	492	1	paradigm	exact	task	hedtsk_ravens_progressive_matrices	Raven's Progressive Matrices Task			Primary match from hed_task_to_atlas.tsv
+trm_4f24211a03b07	Raven's Advanced Progressive Matrices	4		paradigm	close	task	hedtsk_ravens_progressive_matrices	Matrix Reasoning Task			Advanced form; definition absent
+tsk_SJ4Q7gOYfy25Y	Raven's Progressive Matrices Test	492	1	paradigm	exact	task	hedtsk_ravens_progressive_matrices	Matrix Reasoning Task			Primary match from hed_task_to_atlas.tsv
 trm_551efd39a74dd	Re-entrant processing	4	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_50f84e8ab7af8	Reaction Time	585	1	paradigm	none						Generic reaction time entry
 trm_4c8a82ba8a538	reading (covert)	99		paradigm	none						Covert reading, not a span task
@@ -835,7 +835,7 @@ trm_4c8a8575d1e55	whistling	114	1	paradigm	none						Experimental paradigm with 
 trm_53c4465b0466f	why/how task	788	3	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_569989ef8cff4	willingness to wait task	435		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4b86c55f3d5df	WISC-R Mazes	69	4	battery	none						Standardized test battery, outside the catalog's scope
-tsk_4a57abb949f21	Wisconsin card sorting test	516	5	paradigm	exact	task	hedtsk_wisconsin_card_sorting	Wisconsin Card Sorting Task			Primary match from hed_task_to_atlas.tsv
+tsk_4a57abb949f21	Wisconsin card sorting test	516	5	paradigm	exact	task	hedtsk_wisconsin_card_sorting	Rule Shifting Task			Primary match from hed_task_to_atlas.tsv
 tsk_4a57abb949f2f	word attack	215	3	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4f240fbdf1601	word comprehension task	55		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da633dbb5817	word fluency test	28		paradigm	close	task	hedtsk_verbal_fluency	Verbal Fluency Task			Word fluency

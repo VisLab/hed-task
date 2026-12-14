@@ -5,14 +5,15 @@
 
 **Also known as:** Trail Making Test, TMT, Trails A/B, Trail Making, D-KEFS Trail Making
 
-The Trail Making Test is a widely used neuropsychological assessment consisting of two parts. In Part A, participants draw lines connecting consecutively numbered circles (1->2->3->...) as quickly as possible, measuring visual scanning and psychomotor speed. In Part B, participants alternate between numbers and letters (1->A->2->B->3->C->...), adding demands for cognitive flexibility and task-switching. The derived score (B-A) isolates the switching cost from baseline motor and visual search speed. The TMT is among the most sensitive measures of general brain dysfunction and is included in virtually every neuropsychological test battery. Digital tablet versions now capture rich kinematic data (velocity, pressure, pauses).
+The participant connects circles scattered over a page or a screen, as fast as possible, in a set order: in one sequence (Part A: 1, 2, 3 ...) or by alternating between two sequences (Part B: 1, A, 2, B, 3, C ...). Part B adds switching between two sequences, and keeping the place in each, to the visual search and movement speed that Part A needs, so the difference between the two completion times (B minus A) isolates cognitive flexibility. The test is used widely in neuropsychological assessment, on paper, on a tablet that records pen movement, or spoken aloud.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants connect numbered circles in order (Part A: 1-2-3...) or alternate between numbers and letters (Part B: 1-A-2-B-3-C...), drawing lines as quickly as possible.
+- Does: Circles marked with numbers or letters are scattered over a page or a screen. The participant connects them as fast as possible, drawing a line from one to the next or saying the order aloud: in one sequence in Part A, and alternating between two sequences in Part B.
+- Compares: Connecting in alternation between two sequences (Part B) against connecting in one sequence (Part A).
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
@@ -22,10 +23,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>
-- Material: Circles numbered from 1 (Part A), or numbered and lettered circles to connect alternately (Part B), on paper or a tablet.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -56,6 +54,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -66,23 +69,27 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-color-trails-test"></span>Color Trails Test
 
     Cognitive Atlas: [Color Trails Test](https://www.cognitiveatlas.org/task/id/trm_4da633fe917c4)
-  - A named instrument in which letters are replaced by a second colored number set so the test is language-free.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - Circles carry numbers in two colors. The participant connects them in number order (Trail 1), and then alternates between the two colors while counting up (Trail 2), so that no letters or language are needed.
+  - - Compares: Connecting in alternation between two colors against connecting numbers in order.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 * - <span id="variation-comprehensive-trail-making-test-ctmt"></span>Comprehensive Trail Making Test (CTMT)
-  - A named five-subtest battery that adds distractor circles and number-word switching.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - A battery of five timed trails on paper in which the participant connects circles in order; later trails add distractor circles to be passed over and switching between numerals and number words.
+  - - Compares: Trails that alternate between sequences or contain distractors against plain number trails.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 * - <span id="variation-oral-trail-making-test"></span>Oral Trail Making Test
-  - The alternating sequence is said aloud with no page, so the answer is spoken rather than drawn and there is no visual search.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - The participant says the sequences aloud with no page in front of them, counting 1, 2, 3 and then alternating between numbers and letters, so that the answer is spoken and nothing has to be found on a page.
+  - - Compares: Saying an alternating number-letter sequence against saying a number sequence.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-* - <span id="variation-trail-making-task-original-form"></span>Trail Making Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+* - <span id="variation-trail-making-test-parts-a-and-b"></span>Trail Making Test (Parts A and B)
+  - On a printed page the participant draws a line, without lifting the pencil, through numbered circles in order (Part A) and then through circles alternately numbered and lettered, 1-A-2-B-3-C and so on (Part B), each part timed.
+  - - Compares: Part B (alternating numbers and letters) against Part A (numbers only).
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 ```

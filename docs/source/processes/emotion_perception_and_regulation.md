@@ -58,7 +58,7 @@ Reinterpretation of an emotional stimulus to change its affective impact.
 
 Identification of emotional states from cues such as facial expression or vocal prosody.
 
-**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md), [Dot-Probe Task](../tasks/hedtsk_dot_probe.md), [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Navon Task](../tasks/hedtsk_navon.md), [Priming Task](../tasks/hedtsk_priming.md), [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md), [Simon Task](../tasks/hedtsk_simon.md), [Stroop Task](../tasks/hedtsk_stroop.md)
+**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md), [Dot-Probe Task](../tasks/hedtsk_dot_probe.md), [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Navon Task](../tasks/hedtsk_navon.md), [Priming Task](../tasks/hedtsk_priming.md), [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md), [Simon Task](../tasks/hedtsk_simon.md), [Stroop Task](../tasks/hedtsk_stroop.md)
 
 **Fundamental references**
 
@@ -71,7 +71,7 @@ Identification of emotional states from cues such as facial expression or vocal 
 
 Processes by which individuals influence which emotions they have, when, and how they experience and express them.
 
-**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md), [Ultimatum Game Task](../tasks/hedtsk_ultimatum_game.md)
+**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md), [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md), [Ultimatum Game Task](../tasks/hedtsk_ultimatum_game.md)
 
 **Fundamental references**
 

@@ -5,14 +5,14 @@
 
 **Also known as:** Risky Decision-Making, Gamble Choice Task, Probability Discounting
 
-On each trial the participant chooses between options whose amounts and probabilities are stated: a sure amount against a gamble, or two gambles, possibly with losses as well as gains. Choices across amounts and probabilities show how much risk the participant will take for a larger amount, and how losses weigh against gains.
+On each trial the participant chooses between options whose amounts and probabilities are stated: a sure amount against a gamble, or two gambles, possibly with losses as well as gains. Sometimes one option is adjusted until the participant is indifferent between the two. Choices across amounts and probabilities show how much risk the participant will take for a larger amount, and how losses weigh against gains.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Two options are described by their amounts and their probabilities. The participant chooses one; the choice may be played out for real.
+- Does: Two options are described by their amounts and their probabilities. The participant chooses one; the choice may be played out for real, and one option may be adjusted until the participant is indifferent.
 - Compares: Options with a lower probability, or a possible loss, against safer ones, in how often they are chosen for the amount they offer.
 - Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
 - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
@@ -20,17 +20,11 @@ What every variation of the task has. The terms of the game are defined in the
 - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
 - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount vs risk</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-- Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+- Sign: Depends on the variation
 - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-- What: <a href="vocabulary.html#motivator-what-money">money</a>
-- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- What: Depends on the variation
+- Real: Depends on the variation
 - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>, <a href="vocabulary.html#setting-reward-probability">reward probability</a>
-- Material: Amounts of money with stated probabilities, shown as numbers, wheels or bars.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -57,6 +51,17 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+The variation also has, beyond the base form:
+
+- Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 25 75
 :header-rows: 1
@@ -64,12 +69,12 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
 * - <span id="variation-probabilistic-discounting"></span>Probabilistic Discounting
-  - A smaller sure amount is set against a larger amount paid with a stated probability, and the sure amount is adjusted until the participant is indifferent; how value falls with the odds against is the measure.
+  - The participant chooses between a smaller sure amount and a larger amount that is paid only with a stated probability. The sure amount is adjusted after each choice until they are indifferent between the two, and this is repeated for several probabilities.
 ```
 
 ## Studies compared with this task
 
-- [Valdebenito-Oyarzo et al. (2024)](../papers/valdebenito_oyarzo_2024_ambiguity.md), Probabilistic decision-making task under risk and ambiguity (dataset label pdm): new variant; 4 differences (draft model)
+- [Valdebenito-Oyarzo et al. (2024)](../papers/valdebenito_oyarzo_2024_ambiguity.md), Probabilistic decision-making task under risk and ambiguity (dataset label pdm): new variant; 3 differences (draft model)
 
 ## Key references
 

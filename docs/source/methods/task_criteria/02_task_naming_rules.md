@@ -33,7 +33,7 @@ An **alias** is an alternative name for the same task. Aliases are:
 - Eponymous names (e.g., "Galton-Crovitz Task" for the cue-word variant of Autobiographical Memory Task)
 - Common shortened forms (e.g., "Antisaccade" for Anti-Saccade Task)
 - Instrument-specific names (e.g., "IAPS Viewing" for Affective Picture Viewing Task)
-- Named editions: a published package of the task under its own name that changes only its items, length or norms (e.g., "Short Form WCST" for Wisconsin Card Sorting Task)
+- Named editions: a published package of the task under its own name that changes only its items, length or norms (e.g., "Short Form WCST" for the Rule Shifting Task)
 
 An alias is not a variation: it is another name for the task, so that a search for it finds the task. A variation is another form of the task, recorded with its own game values, description and comparison. When the literature names one form as if it were a task (Tower of London, Mnemonic Similarity Task), that name is both an alias of the task and, close to it, the name of the variation.
 

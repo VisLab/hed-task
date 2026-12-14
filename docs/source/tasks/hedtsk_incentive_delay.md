@@ -5,14 +5,14 @@
 
 **Also known as:** MID, Monetary Incentive Delay, Social Incentive Delay Task, SID, Social Incentive Delay
 
-Each trial begins with a cue that says what can be won or lost, such as money or a smiling face, or that nothing is at stake. After a short wait a target appears and the participant responds as fast as possible; a fast enough response earns the reward or avoids the loss. Responses and brain activity after cues that promise something are compared with those after neutral cues, to measure the anticipation and the receipt of reward.
+Each trial begins with a cue that says what can be won or lost, such as money or a smiling face, or that nothing is at stake. After a short wait a target appears and the participant responds as fast as possible (in some forms with more effort than a key press, or not at all); a fast enough response earns the reward or avoids the loss, and the outcome is shown. Responses and brain activity after cues that promise something are compared with those after neutral cues, to measure the anticipation and the receipt of reward.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A cue signals potential reward, loss, or neutral outcome. After a delay, a target appears and participants make a speeded response. Outcome depends on response speed.
+- Does: A cue signals a possible reward, a possible loss, or that nothing is at stake. After a delay a target appears and the participant makes a speeded response; whether the reward is earned or the loss avoided depends on how fast the response is. The outcome of the trial is shown.
 - Compares: Trials whose cue promises a reward or threatens a loss against trials whose cue promises nothing.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a>
@@ -26,28 +26,23 @@ What every variation of the task has. The terms of the game are defined in the
 - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
 - Earned by: <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
 - What: Depends on the variation
-- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Real: Depends on the variation
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
 
 - Varies:
-  - Cue type (reward magnitude, loss magnitude, neutral)
-  - Target duration (titrated to ~66% hit rate)
-  - Cue content (drug-related vs. neutral)
-  - Response effort (grip force or repeated presses vs. single press)
-  - Cue type (social reward, social non-reward, non-social control)
-  - Target duration (titrated)
-  - Reward magnitude
-  - Reward type within session (social vs. monetary, cued per trial)
+  - Cue type (reward, loss or neutral; monetary or social; magnitude)
+  - Cue content (drug-related vs. neutral; familiar vs. unfamiliar faces)
+  - Target duration (titrated to about a 66% hit rate)
+  - Response effort (grip force or repeated presses vs. a single press)
+  - Reward type within a session (social vs. monetary, cued per trial)
+  - Active response vs. passive viewing
 - Measures:
-  - RT by cue condition
-  - FMRI activation in ventral striatum (anticipation) and medial PFC (outcome)
+  - Reaction time by cue condition
   - Hit rate
-  - RT by cue type
-  - FMRI ventral striatum activation
-  - Comparison of social vs. monetary reward anticipation signals
+  - FMRI activation in the ventral striatum (anticipation) and medial prefrontal cortex (outcome)
+  - Comparison of social and monetary reward anticipation signals
 
 ## Cognitive processes
 
@@ -63,6 +58,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -71,8 +71,9 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-mid-with-drug-cues"></span>MID with Drug Cues
-  - The cues or rewards are pictures of a substance and the task is run with people who use that substance.
-  - - What: <a href="vocabulary.html#motivator-what-money">money</a>
+  - Money can be won or lost after a cue, but the cues or rewards are pictures of a substance and the participants are people who use that substance.
+  - - Compares: Cues related to the substance against neutral cues, in response speed and brain activity.
+    - What: <a href="vocabulary.html#motivator-what-money">money</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -80,8 +81,9 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-patients">patients</a>
     - Also engages: [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
 * - <span id="variation-mid-with-effort-component"></span>MID with Effort Component
-  - Instead of one quick press the participant must squeeze a hand grip hard enough or press a key many times to earn the cued reward.
-  - - What: <a href="vocabulary.html#motivator-what-money">money</a>
+  - Instead of one quick press the participant must squeeze a hand grip hard enough, or press a key many times, to earn the cued reward.
+  - - Compares: Effort and speed for cued rewards against neutral cues, when the reward needs more than a single press.
+    - What: <a href="vocabulary.html#motivator-what-money">money</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-grip-force-device">grip force device</a>
@@ -91,8 +93,9 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-monetary-incentive-delay"></span>Monetary Incentive Delay
 
     Cognitive Atlas: [monetary incentive delay task](https://www.cognitiveatlas.org/task/id/trm_4f23fc8c42d28)
-  - Provisional: name and description still to be written. Before the 2026-12-13 merge the Monetary Incentive Delay Task record described this form: The Monetary Incentive Delay Task is the dominant paradigm for neuroimaging studies of reward anticipation and consumption. On each trial, a cue signals the potential outcome: reward (gain), loss avoidance, or neutral. After a variable delay period, participants respond to a briefly presented target; successful responses earn the reward (or avoid the loss). The critical contrast is neural activity during the anticipation period (cue-to-target), which robustly activates the ventral striatum/nucleus accumbens, versus the outcome period (after response), which more strongly engages ventromedial prefrontal cortex. The MID has been widely adopted in clinical neuroimaging of addiction, depression, and schizophrenia.
-  - - What: <a href="vocabulary.html#motivator-what-money">money</a>
+  - On each trial a cue shows whether the participant can win money, avoid losing money, or neither. After a variable delay a target flashes briefly; a fast enough key press wins the money or avoids the loss, and the outcome is shown. The length of the target is adjusted so that the participant succeeds on about two thirds of trials.
+  - - Compares: Cues for a possible money gain or loss against neutral cues, in response speed and brain activity.
+    - What: <a href="vocabulary.html#motivator-what-money">money</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -100,8 +103,9 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
 * - <span id="variation-passive-mid"></span>Passive MID
-  - The cue and outcome are shown but the participant presses nothing, with wins and losses following a preset schedule.
-  - - What: <a href="vocabulary.html#motivator-what-money">money</a>
+  - The participant sees the cues and the outcomes but presses nothing; wins and losses follow a preset schedule.
+  - - Compares: Brain responses to cues that precede a possible gain or loss against neutral cues, with no response.
+    - What: <a href="vocabulary.html#motivator-what-money">money</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -109,8 +113,9 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
 * - <span id="variation-sid-vs-mid-within-subjects"></span>SID vs. MID within-Subjects
-  - Social and monetary trials are run in the same session with the cue saying which kind of reward is at stake.
-  - - What: <a href="vocabulary.html#motivator-what-social">social</a>
+  - Social and monetary trials are mixed in one session: the cue says whether a face or money is at stake, and a fast press on the target earns it.
+  - - Compares: Cues for social reward against cues for money, and each against neutral cues.
+    - What: <a href="vocabulary.html#motivator-what-social">social</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -121,8 +126,9 @@ The forms of the task that studies use, each described in full.
     - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
     - Also engages: [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 * - <span id="variation-sid-with-personalized-social-stimuli"></span>SID with Personalized Social Stimuli
-  - The reward faces are photographs of people the participant knows rather than strangers.
-  - - What: <a href="vocabulary.html#motivator-what-social">social</a>
+  - A cue announces possible social feedback and a fast press on the target brings it; the faces that give the feedback are photographs of people the participant knows rather than strangers.
+  - - Compares: Cues for feedback from familiar people against neutral cues.
+    - What: <a href="vocabulary.html#motivator-what-social">social</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -133,8 +139,9 @@ The forms of the task that studies use, each described in full.
     - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
     - Also engages: [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 * - <span id="variation-sid-with-real-social-interaction"></span>SID with Real Social Interaction
-  - The social reward is delivered live by an experimenter or confederate over a video link instead of by a stored photograph.
-  - - What: <a href="vocabulary.html#motivator-what-social">social</a>
+  - After a cue and a fast press on the target, the social feedback is given live by an experimenter or confederate over a video link instead of by a stored photograph.
+  - - Compares: Live social reward against neutral cues.
+    - What: <a href="vocabulary.html#motivator-what-social">social</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -145,8 +152,9 @@ The forms of the task that studies use, each described in full.
     - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
     - Also engages: [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
 * - <span id="variation-social-incentive-delay"></span>Social Incentive Delay
-  - Provisional: name and description still to be written. Before the 2026-12-13 merge the Social Incentive Delay Task record described this form: The Social Incentive Delay Task is a variant of the Monetary Incentive Delay Task (Task 63) that replaces monetary outcomes with social rewards and punishments. Cues signal the potential for positive social feedback (e.g., a smiling face with a thumbs-up), negative social feedback (e.g., a frowning face with a thumbs-down), or neutral outcomes. Participants then respond to a target stimulus, and outcome delivery depends on response speed. The SID was developed to compare the neural substrates of social versus non-social reward anticipation and consumption, testing whether social rewards engage the same striatal dopaminergic circuitry as monetary rewards. The task has been particularly impactful in autism spectrum disorder research, where reduced social reward sensitivity is hypothesized.
-  - - What: <a href="vocabulary.html#motivator-what-social">social</a>
+  - A cue shows a smiling face for a possible social reward, a frowning face for a possible social loss, or a neutral face or shape for nothing. After a short delay a target appears; a fast enough press brings positive social feedback, such as a smiling face with a thumbs-up, or avoids negative feedback.
+  - - Compares: Cues for social reward or loss against neutral cues, in response speed and brain activity.
+    - What: <a href="vocabulary.html#motivator-what-social">social</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>

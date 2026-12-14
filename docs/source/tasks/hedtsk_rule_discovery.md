@@ -16,13 +16,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Compares: Items the participant expects to fit against items expected not to fit, and their relation to finding the rule.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: Number triples proposed by the participant; one example triple (2-4-6) to start.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -47,6 +40,15 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+The variation also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 25 75
 :header-rows: 1
@@ -54,7 +56,7 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
 * - <span id="variation-wason-2-4-6"></span>Wason 2-4-6
-  - The experimenter says that 2-4-6 fits a hidden rule. The participant proposes number triples, is told whether each fits, and states the rule when sure of it.
+  - The experimenter says that the triple 2-4-6 fits a hidden rule. The participant writes down number triples of their own, is told whether each fits, and states the rule when sure of it.
 ```
 
 ## Key references

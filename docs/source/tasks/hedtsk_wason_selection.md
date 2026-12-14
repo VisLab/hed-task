@@ -5,22 +5,18 @@
 
 **Also known as:** Wason, Card Selection Task
 
-The Wason Selection Task is the classic test of conditional reasoning. Participants see four cards, each showing information on both sides. A conditional rule is stated (e.g., "If a card has an A on one side, then it has a 2 on the other"). Cards show one side each (e.g., A, B, 2, 7), and participants must select which cards need to be turned over to test the rule. The correct answer is the card showing A (potentially confirming) and the card showing 7 (potentially falsifying), but most participants incorrectly select A and 2 (confirmation bias). When the rule is reframed in terms of social contracts (e.g., "If you drink alcohol, you must be over 21"), performance dramatically improves, supporting evolutionary theories of cheater-detection modules.
+The participant sees four cards, each showing one side, and a conditional rule (if P then Q), and chooses which cards must be turned over to find out whether the rule is true. The logically correct choice is the card that shows P and the card that shows not-Q, the two that could break the rule, but most participants choose cards that could only confirm it. How often the correct cards are chosen depends strongly on the content of the rule.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants see four cards showing one side each and a conditional rule (if P then Q). They select which cards must be turned over to test the rule.
+- Does: Four cards show one side each, and a conditional rule (if P then Q) is stated. The participant selects which cards must be turned over to find out whether the rule is true.
+- Compares: Choices of cards that could show the rule false against choices of cards that could only confirm it.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
-- Material: Four cards showing one side each (such as A, B, 2, 7) and a conditional rule, abstract or framed as a social contract.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -49,7 +45,11 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40
@@ -58,12 +58,13 @@ Every variation listed here also has, beyond the base form:
 * - Variation
   - Description
   - Variation differences
+* - <span id="variation-abstract-selection"></span>Abstract Selection
+  - Four cards show A, B, 2 and 7 on their visible side and the rule says: if a card has an A on one side, it has a 2 on the other. The participant says, or marks on paper, which cards must be turned over to test the rule.
+  - - Compares: Choices of the card that could break the rule (7) against choices of cards that could only confirm it (2).
 * - <span id="variation-social-contract-versions"></span>Social Contract Versions
-  - The rule is a benefit-for-requirement exchange and the participant looks for cheaters.
-  - - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-* - <span id="variation-wason-selection-task-original-form"></span>Wason Selection Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - -
+  - The rule is an exchange of a benefit for a requirement, such as 'if you drink alcohol, you must be over 21', and the cards show people, with a drink on one side and an age on the other. The participant chooses which cards to turn over to find out whether someone is cheating.
+  - - Compares: Choices of cards that could show cheating against choices of cards that could not, for a rule framed as a social contract.
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 ```
 
 ## Key references

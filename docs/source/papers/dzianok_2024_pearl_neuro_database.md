@@ -31,7 +31,7 @@ Dzianok, P., &amp; Kublik, E. (2024). PEARL-Neuro Database: EEG, fMRI, health an
 |---|---|---|---|
 | 1 | demographic and health questionnaire (with AUDIT) | not modeled here; catalog task [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | - |
 | 2 | Beck Depression Inventory, Rosenberg Self-Esteem Scale, Mini-COPE, NEO-FFI, handedness inventory | not modeled here; catalog task [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | Polish adaptations. |
-| 3 | Raven's Progressive Matrices, standard version | not modeled here; catalog task [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md) | Time limited to 30 minutes. |
+| 3 | Raven's Progressive Matrices, standard version | not modeled here; catalog task [Matrix Reasoning Task](../tasks/hedtsk_ravens_progressive_matrices.md) | Time limited to 30 minutes. |
 | 4 | California Verbal Learning Test | not modeled here | Given by the researcher. Not in the catalog; hedtsk_free_recall is the nearest list-learning task. |
 | 5 | buccal swab for APOE and PICALM genotyping | not modeled here | After the tests. |
 

@@ -5,7 +5,7 @@ hedtsk_artificial_grammar_learning	Artificial Grammar Learning Task	none						No
 hedtsk_attention_network	Attention Network Task	related	COGPO_00059	Flanker Task Paradigm	owl	287		ANT is a cued flanker task; CogPO has Flanker Task and Posner Task but not their combination.
 hedtsk_autobiographical_memory	Autobiographical Memory Task	close	COGPO_00055	Episodic Recall Paradigm	owl	489	1	Episodic Recall names autobiographical recall as its typical case.
 hedtsk_ax_continuous_performance	AX Continuous Performance Task	none						No CogPO class names this task.
-hedtsk_balloon_analog_risk	Balloon Analog Risk Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no risk-taking paradigm in CogPO.
+hedtsk_balloon_analog_risk	Sequential Risk-Taking Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no risk-taking paradigm in CogPO.
 hedtsk_biological_motion_perception	Biological Motion Perception Task	related	COGPO_00044	Action Observation Paradigm	owl	110	1	Point-light displays are viewed moving body parts; Action Observation is broader.
 hedtsk_body_ownership_illusion	Body Ownership Illusion Task	none						No body-representation class; Tactile Monitor/Discrimination is a stimulus class, not this paradigm.
 hedtsk_causal_learning	Causal Learning Task	none						No contingency or causal-learning class in CogPO.
@@ -21,7 +21,7 @@ hedtsk_effort_based_decision_making	Effort-Based Decision-Making Task	related	CO
 hedtsk_emotion_regulation	Emotion Regulation Task	none						No emotion-regulation class in CogPO.
 hedtsk_eriksen_flanker	Eriksen Flanker Task	exact	COGPO_00059	Flanker Task Paradigm	owl	287	1	Same paradigm.
 hedtsk_face_processing	Face Processing Task	close	COGPO_00057	Face Monitor or Discrimination Paradigm	owl	345	1	Passive face viewing is the first case of Face Monitor or Discrimination.
-hedtsk_facial_emotion_recognition	Facial Emotion Recognition Task	close	COGPO_00057	Face Monitor or Discrimination Paradigm	owl	345		Emotion discrimination is one case of Face Monitor or Discrimination.
+hedtsk_facial_emotion_recognition	Facial Expression Judgment Task	close	COGPO_00057	Face Monitor or Discrimination Paradigm	owl	345		Emotion discrimination is one case of Face Monitor or Discrimination.
 hedtsk_false_belief	False Belief Task	close	COGPO_00104	Theory of Mind Task Paradigm	owl	248	1	Theory of Mind Task Paradigm is the class; False Belief is its standard instance.
 hedtsk_metamemory_judgment	Metamemory Judgment Task	none						No metacognition class in CogPO.
 hedtsk_rhythmic_movement	Rhythmic Movement Task	close	COGPO_00056	Finger Tapping Paradigm	owl	150	1	Finger Tapping Paradigm is the finger forms of this task.
@@ -33,7 +33,7 @@ hedtsk_implicit_association	Implicit Association Task	none						No implicit-atti
 hedtsk_incentive_delay	Incentive Delay Task	close	COGPO_00081	Reward Task Paradigm	owl	182	1	The Reward Task class describes MID directly, but it is a class.
 hedtsk_instrumental_conditioning	Instrumental Conditioning Task	none						CogPO's Classical Conditioning is Pavlovian; there is no instrumental class.
 hedtsk_intentional_binding	Intentional Binding Task	none						No agency or time-perception class in CogPO.
-hedtsk_iowa_gambling	Iowa Gambling Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no gambling or risky-choice paradigm in CogPO.
+hedtsk_iowa_gambling	Deck Gambling Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no gambling or risky-choice paradigm in CogPO.
 hedtsk_language_comprehension	Language Comprehension Task	close	COGPO_00105	Syntactic Discrimination Paradigm	owl	273	2	Syntactic Discrimination is grammaticality judgement, one procedure among the forms of this task.
 hedtsk_lexical_decision	Lexical Decision Task	close	COGPO_00088	Semantic Monitor/Discrimination Paradigm	owl	282	2	Word/pseudoword judgement is the first case of Semantic Monitor/Discrimination.
 hedtsk_meditation	Meditation Task	none						CogPO has no meditation class.
@@ -65,7 +65,7 @@ hedtsk_psychological_refractory_period	Psychological Refractory Period Task	rela
 hedtsk_psychomotor_vigilance	Psychomotor Vigilance Task	related	COGPO_00099	Visual Distractor/Visual Attention Paradigm	owl	396		Press when a target appears is the first example of Visual Distractor/Visual Attention.
 hedtsk_random_dot_kinematogram	Random Dot Kinematogram Task	none						Random Dots is a CogPO stimulus, but there is no motion-discrimination paradigm.
 hedtsk_rapid_serial_visual_presentation	Rapid Serial Visual Presentation Task	related	COGPO_00099	Visual Distractor/Visual Attention Paradigm	owl	396		Target detection in a rapid stream falls in Visual Distractor/Visual Attention.
-hedtsk_ravens_progressive_matrices	Raven's Progressive Matrices Task	related	COGPO_00038	Deductive Reasoning Paradigm	owl	226		Deductive Reasoning is defined loosely enough to admit matrix reasoning, which is inductive.
+hedtsk_ravens_progressive_matrices	Matrix Reasoning Task	related	COGPO_00038	Deductive Reasoning Paradigm	owl	226		Deductive Reasoning is defined loosely enough to admit matrix reasoning, which is inductive.
 hedtsk_reading_the_mind_in_the_eyes	Reading the Mind in the Eyes Task	close	COGPO_00104	Theory of Mind Task Paradigm	owl	248		A theory-of-mind task; False Belief is the class's primary Catalog match.
 hedtsk_remember_know	Remember/Know Task	related	COGPO_00035	Cued Explicit Recognition Paradigm	owl	280		A recognition test with a phenomenological judgement; Cued Explicit Recognition is the nearest class.
 hedtsk_remote_associates	Remote Associates Task	none						No insight or creativity class in CogPO.
@@ -96,4 +96,4 @@ hedtsk_virtual_radial_arm_maze	Virtual Radial Arm Maze Task	none						No spatial
 hedtsk_visual_search	Visual Search Task	close	COGPO_00099	Visual Distractor/Visual Attention Paradigm	owl	396	1	Visual Distractor/Visual Attention is CogPO's catch-all; visual search is its central case.
 hedtsk_wason_selection	Wason Selection Task	close	COGPO_00038	Deductive Reasoning Paradigm	owl	226	1	A deductive reasoning task; Deductive Reasoning is the class.
 hedtsk_weapons_identification	Weapons Identification Task	none						No implicit-bias class in CogPO.
-hedtsk_wisconsin_card_sorting	Wisconsin Card Sorting Task	exact	COGPO_00098	Wisconsin Card Sorting Test Paradigm	owl	515	1	Same paradigm.
+hedtsk_wisconsin_card_sorting	Rule Shifting Task	exact	COGPO_00098	Wisconsin Card Sorting Test Paradigm	owl	515	1	Same paradigm.

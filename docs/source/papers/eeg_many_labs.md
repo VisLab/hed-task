@@ -431,7 +431,7 @@ Yeung, N., & Sanfey, A. G. (2004). Independent coding of reward magnitude and va
 **Gambling game with two colored cards (chosen and alternative outcomes)**
 
 - Game type: Choose for a payoff
-- Catalog: new variant of [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md)
+- Catalog: new variant of [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md)
 - Rules: contingency cue: none; contingency stability: fixed; option set: k hidden outcome; outcome knowledge: experienced (nearest value); tradeoff: amount vs risk
 - Motivators: incentive: outcome; sign: both; earned by: choice; what: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: game objects, value amounts; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials; feedback: trial feedback, block feedback
@@ -608,7 +608,7 @@ Eimer, M., Holmes, A., & McGlone, F. P. (2003). The role of spatial attention in
 **Emotion task**
 
 - Game type: Respond under a rule
-- Catalog: new variant of [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md)
+- Catalog: new variant of [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md)
 - Rules: competitor: none; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: faces, shapes; emotional aspect: emotional stimuli, explicit emotion task; social aspect: social stimuli; task io device: keys or buttons, computer screen; trial structure: fixed time trials, blocked trials, interleaved trials

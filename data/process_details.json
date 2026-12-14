@@ -180,7 +180,7 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_category_learning",
@@ -818,7 +818,7 @@
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_multi_armed_bandit",
@@ -923,7 +923,7 @@
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
       "task_count": 4,
@@ -1008,7 +1008,7 @@
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_multi_armed_bandit",
@@ -2955,7 +2955,7 @@
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
       "task_count": 13,
@@ -3112,7 +3112,7 @@
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
       "task_count": 7,
@@ -3351,7 +3351,7 @@
         },
         {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Emotion Recognition Task"
+          "canonical_name": "Facial Expression Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_go_no_go",
@@ -3436,7 +3436,7 @@
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_pavlovian_conditioning",
@@ -3799,7 +3799,7 @@
         },
         {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Emotion Recognition Task"
+          "canonical_name": "Facial Expression Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_paired_associates_learning",
@@ -4126,7 +4126,7 @@
         },
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
-          "canonical_name": "Raven's Progressive Matrices Task"
+          "canonical_name": "Matrix Reasoning Task"
         }
       ],
       "task_count": 3,
@@ -4449,7 +4449,7 @@
         },
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
-          "canonical_name": "Raven's Progressive Matrices Task"
+          "canonical_name": "Matrix Reasoning Task"
         },
         {
           "hedtsk_id": "hedtsk_recognition_memory",
@@ -4949,7 +4949,7 @@
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
       "task_count": 3,
@@ -5508,7 +5508,7 @@
         },
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_delay_discounting",
@@ -9872,7 +9872,7 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
-          "canonical_name": "Raven's Progressive Matrices Task"
+          "canonical_name": "Matrix Reasoning Task"
         }
       ],
       "task_count": 1,
@@ -9933,7 +9933,7 @@
         },
         {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Emotion Recognition Task"
+          "canonical_name": "Facial Expression Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_implicit_association",
@@ -9957,7 +9957,7 @@
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
       "task_count": 10,
@@ -10187,7 +10187,7 @@
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
       "task_count": 4,
@@ -10236,7 +10236,7 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
-          "canonical_name": "Raven's Progressive Matrices Task"
+          "canonical_name": "Matrix Reasoning Task"
         },
         {
           "hedtsk_id": "hedtsk_rule_discovery",
@@ -10788,7 +10788,7 @@
         },
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_effort_based_decision_making",
@@ -10800,7 +10800,7 @@
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_probabilistic_reward_learning",
@@ -10885,7 +10885,7 @@
         },
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_go_no_go",
@@ -11112,7 +11112,7 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_effort_based_decision_making",
@@ -13208,7 +13208,7 @@
         },
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
-          "canonical_name": "Raven's Progressive Matrices Task"
+          "canonical_name": "Matrix Reasoning Task"
         },
         {
           "hedtsk_id": "hedtsk_sternberg_item_recognition",
@@ -14136,7 +14136,7 @@
         },
         {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Emotion Recognition Task"
+          "canonical_name": "Facial Expression Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_false_belief",
@@ -14732,11 +14732,11 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_risky_choice",
@@ -14915,7 +14915,7 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_delay_discounting",
@@ -14931,7 +14931,7 @@
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_multi_armed_bandit",

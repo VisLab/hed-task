@@ -35,7 +35,7 @@ Two identical faces appear briefly left and right of fixation, with two small li
 
 ### Relation to the catalog
 
-**New variant of [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md).** The faces of six basic emotions from the Ekman and Friesen set are classified, but only as emotional or neutral, with one emotion per block against neutral faces and two irrelevant lines in every display. None of the catalog variants (dynamic, in context, matching, ratings) is this binary emotional-versus-neutral detection.
+**New variant of [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md).** The faces of six basic emotions from the Ekman and Friesen set are classified, but only as emotional or neutral, with one emotion per block against neutral faces and two irrelevant lines in every display. None of the catalog variants (dynamic, in context, matching, ratings) is this binary emotional-versus-neutral detection.
 
 The model differs from the base form on 2 answers; they are marked in the table below.
 
