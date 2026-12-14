@@ -717,10 +717,6 @@ Base game `choose_for_payoff[option_set=stimulus_pairs,tradeoff=probability_lear
 
 - <a href="hedtsk_probabilistic_reward_learning.html#variation-symbol-pair-pst">Symbol-Pair PST</a>
 - <a href="hedtsk_probabilistic_reward_learning.html#variation-gain-only-and-loss-only-variants">Gain-Only and Loss-Only Variants</a>
-- <a href="hedtsk_probabilistic_reward_learning.html#variation-two-stimulus-reversal">Two-Stimulus Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed); no phases
-- <a href="hedtsk_probabilistic_reward_learning.html#variation-multi-dimensional-reversal">Multi-Dimensional Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed); tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-rule-learning">rule learning</a> (base: probability learning); no phases
-- <a href="hedtsk_probabilistic_reward_learning.html#variation-reward-vs-punishment-reversal">Reward vs. Punishment Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed); no phases
-- <a href="hedtsk_probabilistic_reward_learning.html#variation-pst-with-volatility">PST with Volatility</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed)
 
 ### [Risky Choice](hedtsk_risky_choice.md)
 
@@ -738,6 +734,10 @@ Base game `choose_for_payoff[contingency_stability=rule_shift,option_set=stimulu
 - <a href="hedtsk_wisconsin_card_sorting.html#variation-intra-extra-dimensional-set-shifting-ied">Intra-/Extra-Dimensional Set Shifting (IED)</a> - another game: option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a> (base: stimulus dependent)
 - <a href="hedtsk_wisconsin_card_sorting.html#variation-reversal-only-wcst">Reversal-Only WCST</a>
 - <a href="hedtsk_wisconsin_card_sorting.html#variation-probabilistic-wcst">Probabilistic WCST</a>
+- <a href="hedtsk_wisconsin_card_sorting.html#variation-two-stimulus-reversal">Two-Stimulus Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: rule shift); option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a> (base: stimulus dependent); tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a> (base: rule learning)
+- <a href="hedtsk_wisconsin_card_sorting.html#variation-multi-dimensional-reversal">Multi-Dimensional Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: rule shift); option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a> (base: stimulus dependent)
+- <a href="hedtsk_wisconsin_card_sorting.html#variation-reward-vs-punishment-reversal">Reward vs. Punishment Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: rule shift); option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a> (base: stimulus dependent); tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a> (base: rule learning)
+- <a href="hedtsk_wisconsin_card_sorting.html#variation-pst-with-volatility">PST with Volatility</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: rule shift); option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a> (base: stimulus dependent); tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a> (base: rule learning); phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
 
 ### [Sequential Risk-Taking](hedtsk_balloon_analog_risk.md)
 

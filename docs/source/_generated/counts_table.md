@@ -8,5 +8,5 @@
 | Game facets, and their values | 11, 112 | [Game vocabulary](tasks/vocabulary.md) |
 | Cognitive processes | 172 | [Cognitive processes](processes/index.md) |
 | Process categories | 19 | [Cognitive processes](processes/index.md) |
-| Task-to-process links | 406 | [Task-process links](task_process_links.md) |
+| Task-to-process links | 402 | [Task-process links](task_process_links.md) |
 | Processes engaged by at least one task | 138 | [Task-process links](task_process_links.md) |

@@ -835,9 +835,13 @@
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
           "canonical_name": "Radial Arm Maze Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": "A Neural Substrate of Prediction and Reward",
@@ -918,15 +922,11 @@
           "canonical_name": "Multi-Armed Bandit Task"
         },
         {
-          "hedtsk_id": "hedtsk_probabilistic_reward_learning",
-          "canonical_name": "Probabilistic Reward Learning Task"
-        },
-        {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
           "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 3,
       "references": [
         {
           "title": "Perseverative interference in monkeys following selective lesions of the inferior prefrontal convexity",
@@ -1021,9 +1021,13 @@
         {
           "hedtsk_id": "hedtsk_two_stage_decision",
           "canonical_name": "Two-Stage Decision Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": "A Neural Substrate of Prediction and Reward",
@@ -1102,9 +1106,13 @@
         {
           "hedtsk_id": "hedtsk_probabilistic_reward_learning",
           "canonical_name": "Probabilistic Reward Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "A framework for studying the neurobiology of value-based decision making",
@@ -2926,10 +2934,6 @@
           "canonical_name": "Navon Task"
         },
         {
-          "hedtsk_id": "hedtsk_probabilistic_reward_learning",
-          "canonical_name": "Probabilistic Reward Learning Task"
-        },
-        {
           "hedtsk_id": "hedtsk_prospective_memory",
           "canonical_name": "Prospective Memory Task"
         },
@@ -2954,7 +2958,7 @@
           "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 12,
+      "task_count": 11,
       "references": [
         {
           "title": "Task switching",
@@ -10833,9 +10837,13 @@
         {
           "hedtsk_id": "hedtsk_probabilistic_reward_learning",
           "canonical_name": "Probabilistic Reward Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": null,
@@ -10930,9 +10938,13 @@
         {
           "hedtsk_id": "hedtsk_probabilistic_reward_learning",
           "canonical_name": "Probabilistic Reward Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": null,

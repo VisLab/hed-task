@@ -579,7 +579,7 @@ trm_5266bc6473fd8	Preschool Language Scale	190	2	questionnaire	close	task	hedtsk
 tsk_KRl3zbyaJcKWM	prisoner's dilemma (PD)	1366		paradigm	exact	task	hedtsk_prisoners_dilemma	Prisoner's Dilemma Task			Primary match from hed_task_to_atlas.tsv
 trm_4cacf22a22d80	Probabilistic classification task	386	9	paradigm	exact	task	hedtsk_category_learning	Category Learning Task			Primary match from hed_task_to_atlas.tsv
 trm_4d54b61a14a14	Probabilistic gambling task	454	1	paradigm	close	task	hedtsk_risky_choice	Risky Choice Task			Choice among gambles of stated probability
-trm_4da6318f7381b	probabilistic reversal learning task	142	1	paradigm	close	task	hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task			Probabilistic reversal: the reversal forms of the Probabilistic Reward Learning Task
+trm_4da6318f7381b	probabilistic reversal learning task	142	1	paradigm	close	task	hedtsk_wisconsin_card_sorting	Rule Shifting Task			Probabilistic reversal: the reversal forms of the Rule Shifting Task
 trm_5667483dcc371	Probabilistic Selection Task	1316	1	paradigm	exact	variant	hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task	hedvar_probabilistic_reward_learning__original_form	Symbol-Pair PST	The Symbol-Pair PST variation of the Probabilistic Reward Learning Task
 trm_4f241325579c6	problem solving task	57		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4f244860c702c	prospective memory task	187		paradigm	exact	task	hedtsk_prospective_memory	Prospective Memory Task			Primary match from hed_task_to_atlas.tsv
@@ -624,7 +624,7 @@ trm_4c8a834779883	rest eyes open	102		paradigm	exact	task	hedtsk_rest	Rest Task	
 trm_558c4d3105abf	retinotopic mapping task	187		imaging_protocol	none						Imaging protocol label, not an experimental paradigm
 trm_551b0fd03d7d8	retinotopic representation	4	1	imaging_protocol	none						Imaging protocol label, not an experimental paradigm
 trm_4da87f81bc2c8	retrieval-induced forgetting task	28		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-tsk_4a57abb949d4e	reversal learning task	337	2	paradigm	exact	variant	hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task	hedvar_probabilistic_reward_learning__two_stimulus_reversal	Two-Stimulus Reversal	The Two-Stimulus Reversal variation of the Probabilistic Reward Learning Task
+tsk_4a57abb949d4e	reversal learning task	337	2	paradigm	exact	variant	hedtsk_wisconsin_card_sorting	Rule Shifting Task	hedvar_wisconsin_card_sorting__two_stimulus_reversal	Two-Stimulus Reversal	The Two-Stimulus Reversal variation of the Rule Shifting Task
 trm_5181fb7bf350b	reversal weather prediction	545		paradigm	close	task	hedtsk_category_learning	Category Learning Task			Reversal weather prediction
 trm_4da88ae0f2952	Rey Auditory Verbal Learning Task	591	1	paradigm	exact	variant	hedtsk_free_recall	Free Recall Task	hedvar_free_recall__ravlt	RAVLT	The RAVLT variation of the Free Recall Task
 trm_4da880396c76b	Rey-Ostereith Complex Figure Test	28		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog

@@ -23921,13 +23921,10 @@
       "PSS",
       "Frank Task",
       "Probabilistic Selection",
-      "Reversal Learning Task",
-      "PRL",
-      "Probabilistic Reversal Learning",
       "Probabilistic Selection Task"
     ],
-    "short_definition": "Stimuli are learned from probabilistic reward feedback; choices show how values are learned from gains and losses and updated when the contingencies change.",
-    "description": "Participants choose repeatedly between stimuli, usually in pairs, each rewarded with a fixed probability, and learn from feedback which is better. In some forms the stimuli are then recombined in a test without feedback, which separates learning from positive and from negative outcomes. In others the contingencies reverse or change during the session, and the errors after the change, especially choices of the stimulus that used to be rewarded, show how flexibly the learned values are updated.",
+    "short_definition": "Stimuli are learned from probabilistic reward feedback; choices show how values are learned from gains and from losses.",
+    "description": "Participants choose repeatedly between stimuli, usually in pairs, each rewarded with a fixed probability, and learn from feedback which is better. In some forms the stimuli are then recombined in a test without feedback, which separates learning from positive and from negative outcomes.",
     "inclusion_test": {
       "procedure": [
         "Participants choose between stimuli, usually in pairs, and receive probabilistic feedback.",
@@ -23941,22 +23938,14 @@
         "Dopaminergic manipulation (medication status in Parkinson's)",
         "Amount of training (extended or to criterion)",
         "Feedback type (win-only vs. loss-only vs. correct/incorrect)",
-        "Probability stability (volatile vs. stable)",
-        "Number of reversals",
-        "Deterministic vs. probabilistic feedback",
-        "Stimulus discriminability",
-        "Serial vs. spatial reversals",
-        "Feedback type (reward vs. punishment reversal)"
+        "Stimulus discriminability"
       ],
       "measurements": [
         "Training accuracy",
         "Transfer test accuracy (choose-A vs. avoid-B dissociation)",
-        "Fit to actor-critic or opponent-actor learning models",
-        "Errors to criterion on initial discrimination and on reversals",
-        "Perseverative errors (continuing to choose previously correct stimulus)",
-        "Reversal cost"
+        "Fit to actor-critic or opponent-actor learning models"
       ],
-      "comparison": "Choices of stimuli learned from probabilistic feedback, compared between stimuli of high and low reward probability, between learning from gains and from losses, or before against after the contingencies change."
+      "comparison": "Choices of stimuli learned from probabilistic feedback, compared between stimuli of high and low reward probability, or between learning from gains and from losses."
     },
     "game_type": "choose_for_payoff",
     "rules": {
@@ -24062,210 +24051,6 @@
         },
         "material": "Pairs of symbols, each linked with a fixed probability to a win or nothing, or to a loss or nothing.",
         "hed_process_ids": [
-          "hed_approach_motivation",
-          "hed_avoidance_motivation",
-          "hed_value_learning"
-        ]
-      },
-      {
-        "variant_id": "hedvar_probabilistic_reward_learning__two_stimulus_reversal",
-        "name": "Two-Stimulus Reversal",
-        "description": "The participant learns by feedback which of two stimuli is rewarded. Once they reach a criterion the assignment is swapped without warning, and they must find the newly rewarded stimulus.",
-        "comparison": "Errors after the reversal, including choices of the stimulus that used to be rewarded, against errors before it.",
-        "rules": {
-          "contingency_stability": "reversal"
-        },
-        "motivators": {
-          "sign": "gain",
-          "what": [
-            "points",
-            "money",
-            "signal_only"
-          ],
-          "real": [
-            "paid"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "shapes"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "feedback": [
-            "trial_feedback"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "stimulus_similarity"
-        ],
-        "material": "Two stimuli, one rewarded and one not, whose assignment reverses once the participant reaches criterion.",
-        "hed_process_ids": [
-          "hed_reversal_learning",
-          "hed_set_shifting"
-        ]
-      },
-      {
-        "variant_id": "hedvar_probabilistic_reward_learning__multi_dimensional_reversal",
-        "name": "Multi-Dimensional Reversal",
-        "description": "Stimuli differ on several features, of which only one predicts reward. A reversal can switch the rewarded value within that feature or move reward to a different feature altogether.",
-        "comparison": "Errors after a reversal within the rewarded feature against after a switch to another feature.",
-        "rules": {
-          "contingency_stability": "reversal",
-          "tradeoff": "rule_learning"
-        },
-        "motivators": {
-          "sign": "gain",
-          "what": [
-            "points",
-            "money",
-            "signal_only"
-          ],
-          "real": [
-            "paid"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "shapes"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "feedback": [
-            "trial_feedback"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "stimulus_similarity"
-        ],
-        "material": "Stimuli that differ on several features, one of which predicts reward, with reversals within or between features.",
-        "hed_process_ids": [
-          "hed_reversal_learning",
-          "hed_set_shifting"
-        ],
-        "candidates": [
-          "cand_uncaptured__reversal_learning_task__multi_dimensional_reversal"
-        ]
-      },
-      {
-        "variant_id": "hedvar_probabilistic_reward_learning__reward_vs_punishment_reversal",
-        "name": "Reward vs. Punishment Reversal",
-        "description": "Feedback is a win or no win in some blocks and a loss or no loss in others, and the better stimulus reverses during the session.",
-        "comparison": "Reversal errors in blocks with win feedback against blocks with loss feedback.",
-        "rules": {
-          "contingency_stability": "reversal"
-        },
-        "motivators": {
-          "sign": "both",
-          "what": [
-            "points",
-            "money",
-            "signal_only"
-          ],
-          "real": [
-            "paid"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "shapes",
-            "value_amounts"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials",
-            "blocked_trials"
-          ],
-          "feedback": [
-            "trial_feedback"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "stimulus_similarity"
-        ],
-        "material": "Two stimuli, one better than the other, with win-or-nothing feedback in some blocks and loss-or-nothing in others.",
-        "hed_process_ids": [
-          "hed_reversal_learning",
-          "hed_set_shifting"
-        ]
-      },
-      {
-        "variant_id": "hedvar_probabilistic_reward_learning__pst_with_volatility",
-        "name": "PST with Volatility",
-        "description": "The probabilities attached to the symbols change partway through training, so what was learned has to be revised.",
-        "comparison": "Choices before the probabilities change against choices after.",
-        "rules": {
-          "contingency_stability": "reversal"
-        },
-        "motivators": {
-          "sign": "both",
-          "what": [
-            "signal_only"
-          ]
-        },
-        "phases": [
-          "acquisition",
-          "transfer"
-        ],
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "symbols"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "feedback": [
-            "trial_feedback"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "stimulus_similarity"
-        ],
-        "material": "Pairs of symbols whose reward probabilities change partway through training.",
-        "hed_process_ids": [
-          "hed_reversal_learning",
-          "hed_set_shifting",
           "hed_approach_motivation",
           "hed_avoidance_motivation",
           "hed_value_learning"
@@ -37601,29 +37386,41 @@
       "Wisconsin Card Sorting Test",
       "WCST",
       "Card Sorting Task",
-      "Short Form WCST"
+      "Short Form WCST",
+      "Reversal Learning Task",
+      "PRL",
+      "Probabilistic Reversal Learning"
     ],
-    "short_definition": "Sorting items by a hidden rule found from feedback while the rule changes; perseverative errors index set-shifting.",
-    "description": "The participant sorts cards, one at a time, by a rule that is not announced - for example color, shape or number - and learns the rule only from right-or-wrong feedback. After a run of correct sorts the rule changes, with or without a signal, and the participant must notice the change and find the new rule. Perseverative errors (sorting by the old rule), the number of rules found and the trials needed to find each measure cognitive flexibility and set-shifting.",
+    "short_definition": "Finding out from feedback which choice is right, and finding it again when that changes without warning: the rewarded item swaps (a reversal) or the deciding feature moves (a shift); errors that keep to the old answer measure flexibility.",
+    "description": "On each trial the participant chooses or sorts and is told whether the choice was right, or wins or loses points, and so learns what makes a choice right: one stimulus of a pair, or a feature such as color, shape or number. Once it is learned it changes, usually without warning. In a reversal the other stimulus, or another value of the same feature, becomes the right one; in a shift a different feature decides. Errors that keep to the old answer (perseverative errors), the trials needed to learn each new answer and the number of changes completed measure cognitive flexibility. The feedback may be reliable or probabilistic, and the change may be signalled.",
     "inclusion_test": {
       "procedure": [
-        "Cards or stimuli vary on several features, and the participant sorts or chooses by a rule that is not announced.",
-        "Feedback after each response is the only way to find the rule; the rule then changes, with or without a signal, and the participant has to find the new one."
+        "On each trial the participant chooses an item or sorts a card and receives feedback (right or wrong, or points).",
+        "Once the right answer is learned, it changes: another item or value becomes right, or another feature decides.",
+        "Responses after each change are compared with responses under the answer just learned."
       ],
       "manipulations": [
         "Number of sorting categories",
         "Number of consecutive correct before shift",
         "Ambiguous cards",
         "Computerized vs. manual administration",
-        "Rule-change signaling (explicit cue vs. silent change)"
+        "Rule-change signaling (explicit cue vs. silent change)",
+        "Kind of change (reversal within a feature, shift to another feature)",
+        "Number of reversals",
+        "Serial vs. spatial reversals",
+        "Deterministic vs. probabilistic feedback",
+        "Feedback type (reward vs. punishment)",
+        "Probability stability (volatile vs. stable)"
       ],
       "measurements": [
         "Categories completed",
         "Perseverative errors (continuing to sort by old rule)",
         "Total errors",
-        "Trials to first category"
+        "Trials to first category",
+        "Errors to criterion on initial discrimination and on reversals",
+        "Reversal cost"
       ],
-      "comparison": "Responses after a rule change, which may keep the old rule, against responses under the rule that was just found."
+      "comparison": "Responses after what decides the right choice changes (a reversal within a feature or a shift to another feature), which may keep the old answer, against responses under the answer just learned."
     },
     "game_type": "choose_for_payoff",
     "rules": {
@@ -37631,11 +37428,7 @@
       "option_set": "stimulus_dependent",
       "tradeoff": "rule_learning"
     },
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
+    "motivators": {},
     "task_facets": {},
     "settings": [
       "number_of_alternatives"
@@ -37666,7 +37459,18 @@
             "young_adults"
           ]
         },
-        "material": "Cards that vary in the color, shape and number of their symbols, some ambiguous, sorted against four reference cards."
+        "material": "Cards that vary in the color, shape and number of their symbols, some ambiguous, sorted against four reference cards.",
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use"
+        ]
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__modified_wcst_with_explicit_cues",
@@ -37693,7 +37497,18 @@
         "material": "Cards that vary in the color, shape and number of their symbols, sorted against four reference cards, with a signal at each rule change.",
         "rules": {
           "contingency_cue": "change_signal"
-        }
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use"
+        ]
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__berg_card_sorting",
@@ -37721,7 +37536,18 @@
             "young_adults"
           ]
         },
-        "material": "A smaller set of cards whose color, shape and number are clearly separated, sorted against reference cards."
+        "material": "A smaller set of cards whose color, shape and number are clearly separated, sorted against reference cards.",
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use"
+        ]
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__intra_extra_dimensional_set_shifting_ied",
@@ -37753,7 +37579,18 @@
         "material": "Pairs of shapes and lines on a touch screen, with a correct and an incorrect member.",
         "rules": {
           "option_set": "stimulus_pairs"
-        }
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use"
+        ]
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__reversal_only_wcst",
@@ -37779,8 +37616,17 @@
         },
         "material": "Cards that vary in the color, shape and number of their symbols, sorted by one of two rules.",
         "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use",
           "hed_reversal_learning"
-        ]
+        ],
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        }
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__probabilistic_wcst",
@@ -37807,6 +37653,259 @@
         "material": "Cards that vary in the color, shape and number of their symbols, sorted against reference cards, with the feedback wrong on a proportion of trials.",
         "candidates": [
           "cand_uncaptured__wisconsin_card_sorting_task__probabilistic_wcst"
+        ],
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use"
+        ]
+      },
+      {
+        "variant_id": "hedvar_wisconsin_card_sorting__two_stimulus_reversal",
+        "name": "Two-Stimulus Reversal",
+        "description": "The participant learns by feedback which of two stimuli is rewarded. Once they reach a criterion the assignment is swapped without warning, and they must find the newly rewarded stimulus.",
+        "comparison": "Errors after the reversal, including choices of the stimulus that used to be rewarded, against errors before it.",
+        "rules": {
+          "contingency_stability": "reversal",
+          "option_set": "stimulus_pairs",
+          "tradeoff": "probability_learning"
+        },
+        "motivators": {
+          "incentive": [
+            "outcome"
+          ],
+          "earned_by": "choice",
+          "sign": "gain",
+          "what": [
+            "points",
+            "money",
+            "signal_only"
+          ],
+          "real": [
+            "paid"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "feedback_reliability",
+          "number_of_trials",
+          "set_size",
+          "stimulus_similarity"
+        ],
+        "material": "Two stimuli, one rewarded and one not, whose assignment reverses once the participant reaches criterion.",
+        "hed_process_ids": [
+          "hed_reinforcement_learning",
+          "hed_reversal_learning",
+          "hed_reward_prediction_error"
+        ]
+      },
+      {
+        "variant_id": "hedvar_wisconsin_card_sorting__multi_dimensional_reversal",
+        "name": "Multi-Dimensional Reversal",
+        "description": "Stimuli differ on several features, of which only one predicts reward. A reversal can switch the rewarded value within that feature or move reward to a different feature altogether.",
+        "comparison": "Errors after a reversal within the rewarded feature against after a switch to another feature.",
+        "rules": {
+          "contingency_stability": "reversal",
+          "option_set": "stimulus_pairs"
+        },
+        "motivators": {
+          "incentive": [
+            "outcome"
+          ],
+          "earned_by": "choice",
+          "sign": "gain",
+          "what": [
+            "points",
+            "money",
+            "signal_only"
+          ],
+          "real": [
+            "paid"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "feedback_reliability",
+          "number_of_trials",
+          "set_size",
+          "stimulus_similarity"
+        ],
+        "material": "Stimuli that differ on several features, one of which predicts reward, with reversals within or between features.",
+        "hed_process_ids": [
+          "hed_reinforcement_learning",
+          "hed_reversal_learning",
+          "hed_reward_prediction_error"
+        ],
+        "candidates": [
+          "cand_uncaptured__reversal_learning_task__multi_dimensional_reversal"
+        ]
+      },
+      {
+        "variant_id": "hedvar_wisconsin_card_sorting__reward_vs_punishment_reversal",
+        "name": "Reward vs. Punishment Reversal",
+        "description": "Feedback is a win or no win in some blocks and a loss or no loss in others, and the better stimulus reverses during the session.",
+        "comparison": "Reversal errors in blocks with win feedback against blocks with loss feedback.",
+        "rules": {
+          "contingency_stability": "reversal",
+          "option_set": "stimulus_pairs",
+          "tradeoff": "probability_learning"
+        },
+        "motivators": {
+          "incentive": [
+            "outcome"
+          ],
+          "earned_by": "choice",
+          "sign": "both",
+          "what": [
+            "points",
+            "money",
+            "signal_only"
+          ],
+          "real": [
+            "paid"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes",
+            "value_amounts"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "feedback_reliability",
+          "number_of_trials",
+          "set_size",
+          "stimulus_similarity"
+        ],
+        "material": "Two stimuli, one better than the other, with win-or-nothing feedback in some blocks and loss-or-nothing in others.",
+        "hed_process_ids": [
+          "hed_reinforcement_learning",
+          "hed_reversal_learning",
+          "hed_reward_prediction_error"
+        ]
+      },
+      {
+        "variant_id": "hedvar_wisconsin_card_sorting__pst_with_volatility",
+        "name": "PST with Volatility",
+        "description": "The probabilities attached to the symbols change partway through training, so what was learned has to be revised.",
+        "comparison": "Choices before the probabilities change against choices after.",
+        "rules": {
+          "contingency_stability": "reversal",
+          "option_set": "stimulus_pairs",
+          "tradeoff": "probability_learning"
+        },
+        "motivators": {
+          "incentive": [
+            "outcome"
+          ],
+          "earned_by": "choice",
+          "sign": "both",
+          "what": [
+            "signal_only"
+          ]
+        },
+        "phases": [
+          "acquisition",
+          "transfer"
+        ],
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "symbols"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "feedback_reliability",
+          "number_of_trials",
+          "set_size",
+          "stimulus_similarity"
+        ],
+        "material": "Pairs of symbols whose reward probabilities change partway through training.",
+        "hed_process_ids": [
+          "hed_approach_motivation",
+          "hed_avoidance_motivation",
+          "hed_reinforcement_learning",
+          "hed_reversal_learning",
+          "hed_reward_prediction_error",
+          "hed_value_learning"
         ]
       }
     ],
@@ -37820,14 +37919,16 @@
         "role": "primary",
         "confidence": "high",
         "rationale": "Discover and switch a hidden sorting rule"
+      },
+      {
+        "family_id": "conditioning_and_reinforcement",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "The reversal forms of the Probabilistic Reward Learning Task moved here on 2026-12-14"
       }
     ],
     "hed_process_ids": [
-      "hed_set_shifting",
-      "hed_hypothesis_testing",
-      "hed_error_detection",
-      "hed_categorization",
-      "hed_strategy_use"
+      "hed_set_shifting"
     ],
     "references": [
       {

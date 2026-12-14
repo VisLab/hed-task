@@ -55,7 +55,7 @@ hedtsk_picture_naming	Picture Naming Task	exact	tsk_4a57abb949cfb	picture naming
 hedtsk_posner_spatial_cueing	Posner Spatial Cueing Task	exact	tsk_4a57abb949d17	Posner cueing task	309	5	1	
 hedtsk_priming	Priming Task	close	trm_553e73e29cf7d	contextual semantic priming task	1040	1	3	Atlas entry is contextual semantic priming, a narrower paradigm
 hedtsk_prisoners_dilemma	Prisoner's Dilemma Task	exact	tsk_KRl3zbyaJcKWM	prisoner's dilemma (PD)	1366		1	1366-char definition but zero concepts
-hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task	close	trm_5667483dcc371	Probabilistic Selection Task	1316	1	3	No Atlas entry for the general task; the Atlas Probabilistic Selection Task and reversal learning task are variations of it
+hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task	close	trm_5667483dcc371	Probabilistic Selection Task	1316	1	1	No Atlas entry for the general task; the Atlas Probabilistic Selection Task is a variation of it
 hedtsk_prospective_memory	Prospective Memory Task	exact	trm_4f244860c702c	prospective memory task	187		1	Zero concepts
 hedtsk_psychological_refractory_period	Psychological Refractory Period Task	exact	trm_51c453f64d2a6	psychological refractory period (PRP) paradigm	235	3	1	
 hedtsk_psychomotor_vigilance	Psychomotor Vigilance Task	close	trm_50b55d8a6da00	PEBL Perceptual Vigilance Task	340	1	2	Atlas entry is the PEBL software implementation, not the generic PVT
@@ -95,4 +95,4 @@ hedtsk_visual_search	Visual Search Task	exact	trm_4f2447fe67fb9	visual search ta
 hedtsk_visuomotor_adaptation	Visuomotor Adaptation Task	close	trm_4f244a67d5b17	mirror tracing task	99		1	Atlas mirror tracing task is the mirror forms of this task
 hedtsk_wason_selection	Wason Selection Task	exact	trm_4f2449bdcb0b1	Wason card selection task	99	2	1	
 hedtsk_weapons_identification	Weapons Identification Task	none						No weapons identification or shooter bias entry
-hedtsk_wisconsin_card_sorting	Rule Shifting Task	exact	tsk_4a57abb949f21	Wisconsin card sorting test	516	5	1	
+hedtsk_wisconsin_card_sorting	Rule Shifting Task	exact	tsk_4a57abb949f21	Wisconsin card sorting test	516	5	3	

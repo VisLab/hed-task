@@ -13,9 +13,9 @@ Tasks are filed under 20 **task families** by what the participant does,
 not by which process the task is thought to measure. The list of cognitive processes covers that
 other axis, and the two cross-link. Families are organizational, not a hierarchy. Every
 task has one **primary** family, where its page is filed, and may be cross-listed under
-others as a **secondary** member; 19 tasks are cross-listed at present. The
+others as a **secondary** member; 20 tasks are cross-listed at present. The
 assignments are curation decisions and are expected to change as the task catalog grows;
-23 memberships are marked `review`. The
+24 memberships are marked `review`. The
 [task family assignment rules](../methods/task_criteria/06_task_family_assignment.md)
 say how families are assigned.
 
@@ -51,7 +51,7 @@ Ways in:
 | [Recall and recognition memory tests](families/recall_and_recognition.md) | 6 | - |
 | [Memory control and prospective memory tasks](families/memory_control.md) | 4 | - |
 | [Metacognition, agency and interoception tasks](families/metacognition_and_interoception.md) | 4 | 1 |
-| [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md) | 9 | 1 |
+| [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md) | 9 | 2 |
 | [Motor performance and speeded response tasks](families/motor_performance.md) | 6 | 2 |
 | [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md) | 9 | - |
 | [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md) | 6 | - |
