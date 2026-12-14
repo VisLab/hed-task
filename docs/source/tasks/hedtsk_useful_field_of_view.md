@@ -71,7 +71,7 @@ Every variation listed here also has, beyond the base form:
   - A vehicle, a car or a truck, is shown briefly in a box at the center of the screen and then covered by a mask. The participant says which vehicle it was, and a staircase shortens or lengthens the display to find the time at which they are 75 percent correct.
   - - Compares: Display times needed for accurate identification of the central vehicle.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
-    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played)
 * - <span id="variation-subtest-2-divided-attention"></span>Subtest 2: Divided Attention
   - While the central vehicle is shown, a second car appears at one of several places toward the edge of the display. The participant says which central vehicle it was and where the peripheral car was, and a staircase finds the shortest display time at which they are accurate.
   - - Compares: Display times needed when the central and the peripheral job are done together against the central job alone.

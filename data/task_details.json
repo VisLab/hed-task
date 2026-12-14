@@ -257,7 +257,7 @@
     ],
     "combined_with": [
       {
-        "task": "hedtsk_fixate",
+        "game_type": "hold_state",
         "how": "chained",
         "note": "Gaze is held on the fixation target until the peripheral target appears."
       }
@@ -1103,7 +1103,7 @@
     ],
     "combined_with": [
       {
-        "task": "hedtsk_fixate",
+        "game_type": "hold_state",
         "how": "throughout",
         "note": "Gaze is held on the fixation target while the main game is played."
       }
@@ -5122,33 +5122,35 @@
     ]
   },
   {
-    "hedtsk_id": "hedtsk_digit_symbol_substitution",
-    "canonical_name": "Digit Symbol Substitution Task",
+    "hedtsk_id": "hedtsk_symbol_substitution",
+    "canonical_name": "Symbol Substitution Task",
     "aliases": [
       "Digit Symbol Substitution Test",
       "DSST",
       "SDMT",
       "Symbol Digit Modalities",
       "Coding Test",
-      "Digit Symbol Substitution"
+      "Digit Symbol Substitution",
+      "Digit Symbol Substitution Task"
     ],
-    "short_definition": "Timed paper-and-pencil or computerized task: substitute digits for symbols (or vice versa) using a visible key; items completed in a fixed interval index processing speed.",
-    "description": "The Digit Symbol Substitution Test (also known as Symbol Digit Modalities Test, SDMT, in its symbol-to-digit variant) is one of the most sensitive neuropsychological measures of processing speed and cognitive efficiency. Participants view a key pairing digits 1-9 with unique abstract symbols. They then fill in the corresponding symbol for each digit in a series (DSST) or write the digit for each symbol (SDMT), working as quickly and accurately as possible for 90-120 seconds. The number of correct substitutions is the primary score. The DSST/SDMT is included in the WAIS and is among the most sensitive tests for detecting cognitive impairment from neurological conditions, medication side effects, and normal aging.",
+    "short_definition": "Items are matched to their partner in a visible digit-symbol key as fast as possible for a fixed time; the number of correct substitutions indexes processing speed.",
+    "description": "The participant is given a key that pairs each of nine digits with a unique symbol. They then work through a long series of items and, for each one, write or say the partner that the key gives (the symbol for a digit, or the digit for a symbol), as quickly and accurately as they can for a fixed time of about two minutes. The number of correct substitutions is a sensitive measure of processing speed and falls with neurological conditions, some medications and aging.",
     "inclusion_test": {
       "procedure": [
-        "A key pairs digits 1-9 with unique symbols.",
-        "Participants fill in the correct symbol below each digit in a long sequence, working as quickly as possible for 90-120 seconds."
+        "A key pairs each of nine digits with a unique symbol and stays in view.",
+        "The participant works through a long series of items, giving for each its partner from the key, as quickly and accurately as possible until the time limit (90 to 120 seconds)."
       ],
       "manipulations": [
         "Time limit",
-        "Paired vs. free recall variants",
-        "Incidental learning (recall symbols after test)"
+        "Direction of the lookup (digit to symbol, or symbol to digit)",
+        "Whether the pairs are tested by surprise recall afterwards (incidental learning)"
       ],
       "measurements": [
         "Number of correct substitutions in the time limit",
         "Errors",
         "Incidental recall of pairs"
-      ]
+      ],
+      "comparison": "Correct substitutions completed in the time limit, set against other people or other conditions (an ability test: there is no contrast between kinds of trial)."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -5159,79 +5161,111 @@
         "instructed_emphasis"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "numbers",
-        "symbols"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "block_duration"
     ],
-    "material": "A key pairing the digits 1-9 with abstract symbols, and a long series of digits (or symbols) to fill in.",
     "variants": [
       {
-        "variant_id": "hedvar_digit_symbol_substitution__original_form",
-        "name": "Digit Symbol Substitution Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "variant_id": "hedvar_symbol_substitution__original_form",
+        "name": "Digit-to-Symbol Substitution",
+        "description": "A printed key pairs the digits 1 to 9 with symbols. Under each digit in a long row the participant writes the symbol that goes with it, one after another, for a fixed time of 90 to 120 seconds.",
+        "comparison": "Correct substitutions in the time limit, across people or conditions.",
         "rules": {
           "stream": "continuous"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "symbols"
+          ],
           "task_io_device": [
             "writing_device"
           ],
           "trial_structure": [
             "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A printed key of the digits 1-9 with their symbols, and rows of digits with an empty box under each."
       },
       {
-        "variant_id": "hedvar_digit_symbol_substitution__sdmt_symbol_to_digit_smith",
+        "variant_id": "hedvar_symbol_substitution__sdmt_symbol_to_digit_smith",
         "name": "SDMT (Symbol-to-Digit; Smith)",
-        "note": "A named instrument that reverses the lookup direction, so the rows show symbols and the participant writes the paired digit.",
+        "description": "The rows show symbols, and under each the participant writes the digit that the key pairs with it, instead of writing a symbol for each digit.",
+        "comparison": "Correct digit-for-symbol substitutions in the time limit, across people or conditions.",
         "rules": {
           "stream": "continuous"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "symbols"
+          ],
           "task_io_device": [
             "writing_device"
           ],
           "trial_structure": [
             "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A printed key of symbols with their digits, and rows of symbols with an empty box under each."
       },
       {
-        "variant_id": "hedvar_digit_symbol_substitution__oral_sdmt",
+        "variant_id": "hedvar_symbol_substitution__oral_sdmt",
         "name": "Oral SDMT",
-        "note": "The participant says each digit aloud and the examiner writes it down.",
+        "description": "The participant looks at the rows of symbols and says aloud the digit that goes with each, while an examiner writes down the answers, so no writing is needed.",
+        "comparison": "Correct spoken digits in the time limit, across people or conditions.",
         "rules": {
           "stream": "continuous"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "symbols"
+          ],
           "task_io_device": [
             "microphone"
           ],
           "trial_structure": [
             "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A key of symbols with their digits and rows of symbols to read out, with an examiner recording the answers.",
         "hed_process_ids": [
           "hed_speech_production"
         ]
       },
       {
-        "variant_id": "hedvar_digit_symbol_substitution__computerized_dsst_sdmt",
+        "variant_id": "hedvar_symbol_substitution__computerized_dsst_sdmt",
         "name": "Computerized DSST/SDMT",
-        "note": "Items appear one at a time on a screen and each key press or tap brings the next, so the continuous page becomes a series of self-paced discrete trials timed individually.",
+        "description": "A key stays on the screen and one item appears at a time; the participant presses a key or taps to give its partner, and the next item appears at once, so every answer is timed.",
+        "comparison": "Correct substitutions in the time limit, with the time of each answer, across people or conditions.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "symbols"
+          ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons",
@@ -5239,23 +5273,20 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An on-screen key and a series of single items shown one at a time."
       },
       {
-        "variant_id": "hedvar_digit_symbol_substitution__paired_associate_variant",
+        "variant_id": "hedvar_symbol_substitution__paired_associate_variant",
         "name": "Paired-Associate Variant",
-        "note": "After the timed substitution the key is removed and the participant is asked without warning which symbol went with each digit, adding a surprise cued-recall test of the pairs.",
+        "description": "After the timed substitution the key is taken away, and without warning the participant is asked which symbol went with each digit.",
+        "comparison": "Pairs recalled after the substitution against pairs not recalled, alongside the substitution score.",
         "rules": {
           "stream": "continuous"
-        },
-        "task_facets": {
-          "task_io_device": [
-            "writing_device"
-          ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
         },
         "combined_with": [
           {
@@ -5264,6 +5295,25 @@
             "note": "The digit-symbol pairs used in the substitution are then tested by surprise cued recall."
           }
         ],
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "numbers",
+            "symbols"
+          ],
+          "task_io_device": [
+            "writing_device"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A key of digits and symbols for the timed substitution, then a surprise recall sheet of the digits.",
         "hed_process_ids": [
           "hed_recall"
         ]
@@ -5865,7 +5915,7 @@
     "task_facets": {},
     "combined_with": [
       {
-        "task": "hedtsk_fixate",
+        "game_type": "hold_state",
         "how": "throughout",
         "note": "Gaze is held on the fixation target while the main game is played."
       }
@@ -8404,18 +8454,20 @@
     ]
   },
   {
-    "hedtsk_id": "hedtsk_finger_tapping",
-    "canonical_name": "Finger Tapping Task",
+    "hedtsk_id": "hedtsk_rhythmic_movement",
+    "canonical_name": "Rhythmic Movement Task",
     "aliases": [
       "FTT",
       "Tapping Task",
-      "Finger Tapping"
+      "Finger Tapping",
+      "Finger Tapping Task"
     ],
-    "short_definition": "Repetitive single-finger or sequence tapping at fastest or paced rates; taps-per-interval and tap-timing variability index motor speed and rhythm control.",
-    "description": "Participants tap their fingers (typically index finger) in a repetitive manner at a self-paced or externally paced rate. Self-paced tapping is typically at 2-3 Hz; externally paced versions use an auditory or visual metronome. The task consists of tapping blocks (20-40 seconds) alternating with rest periods. Performance metrics include tapping frequency, inter-tap interval variability, and accuracy. It is the most commonly used simple motor paradigm for motor cortex mapping, clinical motor assessment, and studying motor control. Contralateral primary motor cortex and supplementary motor area are consistently activated.",
+    "short_definition": "A movement is repeated over and over, at the participant's own rate, as fast as possible or in time with a beat; the rate and the steadiness of the intervals index motor speed and timing.",
+    "description": "The participant repeats a movement, most often tapping a finger on a key, but also tapping a foot, clapping or moving the body to music, at their own rate, as fast as possible, or in time with a pacing signal such as a metronome. The movement runs in blocks of a few tens of seconds, usually alternating with rest. The rate and the steadiness of the intervals between movements measure motor speed and timing, and the brain activity during the movement is a standard way to map the motor system. The movement or rhythm is one the participant can already make; nothing is learned.",
     "inclusion_test": {
       "procedure": [
-        "Participants tap a key or button with a single finger as rapidly as possible (maximum rate) or in synchrony with a metronome (paced tapping)."
+        "The participant repeats a movement, such as tapping a finger or a foot, at their own rate or in time with a signal.",
+        "Blocks of movement of 20 to 40 seconds alternate with rest periods."
       ],
       "manipulations": [
         "Hand (dominant vs. non-dominant)",
@@ -8428,7 +8480,8 @@
         "Tapping rate (taps/sec)",
         "Inter-tap interval variability",
         "Synchronization error and drift in paced conditions"
-      ]
+      ],
+      "comparison": "Movement under one condition against movement under another, such as one hand against the other, self-paced against paced, or one pattern against another, or movement blocks against rest."
     },
     "game_type": "produce_movement",
     "motivators": {
@@ -8436,20 +8489,11 @@
         "instructed_emphasis"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "continuous_recording",
-        "blocked_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "block_duration",
       "presentation_rate"
     ],
-    "material": "A metronome beat (a tone or a light) to tap in time with, in the paced form; the self-paced form presents nothing.",
     "candidates": [
       "cand_produce_movement__movement__single_tap",
       "cand_produce_movement__pacing__self_paced",
@@ -8457,35 +8501,57 @@
     ],
     "variants": [
       {
-        "variant_id": "hedvar_finger_tapping__original_form",
-        "name": "Finger Tapping Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "variant_id": "hedvar_rhythmic_movement__original_form",
+        "name": "Self-Paced Finger Tapping",
+        "description": "The participant taps one finger on a key over and over for a block of several tens of seconds, at a comfortable rate of about two to three taps a second, with nothing presented to pace them, and rests between blocks.",
+        "comparison": "Tapping blocks against rest, or one hand against the other.",
         "task_facets": {
           "task_io_device": [
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Nothing is presented; the participant taps a key at their own rate.",
+        "hed_process_ids": [
+          "hed_fine_motor_control"
+        ]
       },
       {
-        "variant_id": "hedvar_finger_tapping__auditorily_paced_tapping",
+        "variant_id": "hedvar_rhythmic_movement__auditorily_paced_tapping",
         "name": "Auditorily-Paced Tapping",
-        "note": "The participant taps in time with a metronome click, so pacing is external.",
+        "description": "The participant taps one finger on a key in time with a series of clicks heard through headphones, trying to land each tap on a click.",
+        "comparison": "Taps timed to the clicks against the clicks themselves (timing error and drift), at different rates.",
         "rules": {
           "pacing": "externally_paced"
         },
         "task_facets": {
-          "task_io_device": [
-            "keys_or_buttons",
-            "headphones"
-          ],
           "stimulus_modality": [
             "auditory"
           ],
           "stimulus_type": [
             "clicks"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "headphones"
+          ],
+          "trial_structure": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A metronome series of clicks at a set rate.",
         "hed_process_ids": [
+          "hed_fine_motor_control",
           "hed_auditory_perception"
         ],
         "candidates": [
@@ -8493,25 +8559,35 @@
         ]
       },
       {
-        "variant_id": "hedvar_finger_tapping__visually_paced_tapping",
+        "variant_id": "hedvar_rhythmic_movement__visually_paced_tapping",
         "name": "Visually-Paced Tapping",
-        "note": "The pacing signal is a flashing shape on a screen instead of a sound.",
+        "description": "The participant taps one finger on a key in time with a shape that flashes on a screen, trying to land each tap on a flash.",
+        "comparison": "Taps timed to the flashes against the flashes themselves (timing error and drift), at different rates.",
         "rules": {
           "pacing": "externally_paced"
         },
         "task_facets": {
-          "task_io_device": [
-            "computer_screen",
-            "keys_or_buttons"
-          ],
           "stimulus_modality": [
             "visual"
           ],
           "stimulus_type": [
             "shapes"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A shape flashing on a screen at a set rate.",
         "hed_process_ids": [
+          "hed_fine_motor_control",
           "hed_visual_perception"
         ],
         "candidates": [
@@ -8519,31 +8595,53 @@
         ]
       },
       {
-        "variant_id": "hedvar_finger_tapping__unimanual_vs_bimanual",
+        "variant_id": "hedvar_rhythmic_movement__unimanual_vs_bimanual",
         "name": "Unimanual vs. Bimanual",
-        "note": "Both hands tap at once, in unison or alternating, instead of one hand.",
+        "description": "Both hands tap at once, in unison or alternating, instead of one hand tapping alone.",
+        "comparison": "Tapping with both hands against tapping with one hand, in unison against alternating.",
         "task_facets": {
           "task_io_device": [
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A key under each hand; nothing is presented.",
+        "hed_process_ids": [
+          "hed_fine_motor_control"
+        ],
         "candidates": [
           "cand_uncaptured__finger_tapping_task__unimanual_vs_bimanual"
         ]
       },
       {
-        "variant_id": "hedvar_finger_tapping__sequential_multi_finger",
+        "variant_id": "hedvar_rhythmic_movement__sequential_multi_finger",
         "name": "Sequential Multi-Finger",
-        "note": "A fixed order of fingers is tapped over and over instead of one finger repeating.",
+        "description": "A fixed order of fingers, such as index, middle, ring, little, is tapped over and over on a row of keys, instead of one finger repeating.",
+        "comparison": "Tapping a finger sequence against tapping with a single finger, or longer sequences against shorter ones.",
         "rules": {
           "movement": "sequence"
         },
         "task_facets": {
           "task_io_device": [
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A row of keys and a fixed order of fingers to repeat.",
         "hed_process_ids": [
+          "hed_fine_motor_control",
           "hed_motor_sequence_learning"
         ],
         "candidates": [
@@ -8551,25 +8649,35 @@
         ]
       },
       {
-        "variant_id": "hedvar_finger_tapping__complex_rhythmic_patterns",
+        "variant_id": "hedvar_rhythmic_movement__complex_rhythmic_patterns",
         "name": "Complex Rhythmic Patterns",
-        "note": "One finger reproduces a rhythm with unequal intervals (long-short-short) rather than tapping an even beat.",
+        "description": "The participant listens to a rhythm made of unequal intervals, such as long-short-short, and taps it with one finger, instead of tapping an even beat.",
+        "comparison": "Tapping an uneven rhythm against tapping an even beat.",
         "rules": {
           "movement": "sequence"
         },
         "task_facets": {
-          "task_io_device": [
-            "keys_or_buttons",
-            "headphones"
-          ],
           "stimulus_modality": [
             "auditory"
           ],
           "stimulus_type": [
             "clicks"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "headphones"
+          ],
+          "trial_structure": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A repeated pattern of clicks with unequal intervals.",
         "hed_process_ids": [
+          "hed_fine_motor_control",
           "hed_auditory_perception"
         ],
         "candidates": [
@@ -8577,22 +8685,32 @@
         ]
       },
       {
-        "variant_id": "hedvar_finger_tapping__continuation_paradigm",
+        "variant_id": "hedvar_rhythmic_movement__continuation_paradigm",
         "name": "Continuation Paradigm",
-        "note": "The participant taps along with a metronome, then keeps the same rate unaided after it stops.",
+        "description": "The participant taps in time with a metronome and then, when it stops, keeps tapping at the same rate by themselves.",
+        "comparison": "Tapping with the pacing signal against tapping without it after the signal has stopped.",
         "task_facets": {
-          "task_io_device": [
-            "keys_or_buttons",
-            "headphones"
-          ],
           "stimulus_modality": [
             "auditory"
           ],
           "stimulus_type": [
             "clicks"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "headphones"
+          ],
+          "trial_structure": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A metronome that runs for some taps and then stops.",
         "hed_process_ids": [
+          "hed_fine_motor_control",
           "hed_auditory_perception"
         ],
         "candidates": [
@@ -8613,7 +8731,6 @@
       }
     ],
     "hed_process_ids": [
-      "hed_fine_motor_control",
       "hed_motor_timing",
       "hed_response_execution",
       "hed_motor_preparation"
@@ -12553,20 +12670,21 @@
     ]
   },
   {
-    "hedtsk_id": "hedtsk_mirror_tracing",
-    "canonical_name": "Mirror Tracing Task",
+    "hedtsk_id": "hedtsk_visuomotor_adaptation",
+    "canonical_name": "Visuomotor Adaptation Task",
     "aliases": [
       "MTT",
       "Mirror Drawing",
-      "Mirror Tracing"
+      "Mirror Tracing",
+      "Mirror Tracing Task"
     ],
-    "short_definition": "Tracing of a figure viewed only in a mirror; error and completion time across trials index visuomotor adaptation and procedural learning.",
-    "description": "The Mirror Tracing Task measures procedural motor learning and sensorimotor adaptation. Participants trace a shape (typically a star outline) while viewing their hand only through a mirror, which reverses the visual feedback left-right. This creates a conflict between visual and proprioceptive information that must be resolved through practice. Performance improves across trials as participants learn to adapt their motor commands to the reversed visual input. Measures include tracing time, number of errors (deviations from the path), and the rate of improvement across trials. The task is a classic demonstration that procedural/implicit memory is preserved in amnesia (H.M. could learn this task despite profound declarative memory loss).",
+    "short_definition": "Tracing or reaching with altered visual feedback of the hand (mirror, rotation, prism shift); errors and time across trials index visuomotor adaptation and procedural learning.",
+    "description": "The participant traces a path or reaches to targets with the hand while the visual feedback of the movement is altered, for example seen in a mirror, turned by a fixed angle or shifted sideways by prism goggles. The altered view conflicts with the felt movement, and over repeated trials the participant adapts. Tracing time, errors and the rate of improvement measure sensorimotor adaptation and procedural learning, which stays intact in amnesia.",
     "inclusion_test": {
       "procedure": [
-        "Participants trace a path (star, maze) while viewing their hand only through a mirror, which reverses visual-motor mapping.",
-        "They must stay within path boundaries.",
-        "Optional: Tracing is practiced in one session and retested hours or days later with no practice between."
+        "The participant traces a path or reaches to targets with the hand while the visual feedback of the movement is altered, for example reversed in a mirror.",
+        "They keep the movement accurate despite the conflict between what they see and what they feel, over repeated trials.",
+        "Optional: tracing is practiced in one session and retested hours or days later with no practice between."
       ],
       "manipulations": [
         "Path complexity",
@@ -12579,7 +12697,8 @@
         "Tracing time",
         "Number of boundary errors",
         "Improvement across trials (learning curve)"
-      ]
+      ],
+      "comparison": "Movement with altered visual feedback against movement with normal feedback, and early trials against late trials as the participant adapts."
     },
     "game_type": "produce_movement",
     "motivators": {
@@ -12587,24 +12706,10 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "shapes"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_trials"
     ],
-    "material": "A path to trace, such as a star outline or a maze, with the hand seen only in a mirror.",
     "candidates": [
       "cand_produce_movement__movement__trace",
       "cand_produce_movement__pacing__self_paced",
@@ -12613,58 +12718,116 @@
     ],
     "variants": [
       {
-        "variant_id": "hedvar_mirror_tracing__original_form",
-        "name": "Mirror Tracing Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "variant_id": "hedvar_visuomotor_adaptation__original_form",
+        "name": "Mirror Star Tracing",
+        "description": "The participant traces the outline of a star, or another path, with a pencil while seeing the paper and their hand only in a mirror that reverses the view, and tries to stay inside the lines across several trials.",
+        "comparison": "Tracing with the mirror-reversed view against tracing with a direct view, and early against late trials.",
         "rules": {
           "movement": "traced_path"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
           "task_io_device": [
             "writing_device"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A star outline to trace on paper, and a mirror or screen that hides the hand and shows the page reversed."
       },
       {
-        "variant_id": "hedvar_mirror_tracing__computerized_mirror_tracing",
+        "variant_id": "hedvar_visuomotor_adaptation__computerized_mirror_tracing",
         "name": "Computerized Mirror Tracing",
-        "note": "The reversal is done in software with a mouse or stylus, with no physical mirror and no felt contact with the track edge.",
+        "description": "The participant moves a mouse or stylus to trace a path shown on a screen while the cursor's movement is mirror-reversed by the software; there is no physical mirror and no feel of the track's edge.",
+        "comparison": "Tracing with a reversed cursor against a normal cursor, and early against late trials.",
         "rules": {
           "movement": "traced_path"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
           "task_io_device": [
             "computer_screen",
             "mouse",
             "stylus"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A path on a screen and a cursor whose movement is mirrored in software."
       },
       {
-        "variant_id": "hedvar_mirror_tracing__rotation_non_mirror_variants",
+        "variant_id": "hedvar_visuomotor_adaptation__rotation_non_mirror_variants",
         "name": "Rotation (Non-Mirror) Variants",
-        "note": "The cursor moves in a direction rotated by a fixed angle from the hand's movement instead of mirrored. This is the visuomotor rotation paradigm, which could stand as a task of its own.",
+        "description": "The cursor moves in a direction turned by a fixed angle from the hand's movement, instead of mirror-reversed, while the participant traces a path with a mouse or stylus.",
+        "comparison": "Tracing with the rotated cursor against a normal cursor, and early against late trials.",
         "rules": {
           "movement": "traced_path"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
           "task_io_device": [
             "computer_screen",
             "mouse",
             "stylus"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A path on a screen and a cursor whose movement is rotated by a fixed angle.",
         "candidates": [
           "cand_produce_movement__guidance__rotated"
         ]
       },
       {
-        "variant_id": "hedvar_mirror_tracing__prism_adaptation_analog",
+        "variant_id": "hedvar_visuomotor_adaptation__prism_adaptation_analog",
         "name": "Prism Adaptation Analog",
-        "note": "The participant wears prism goggles that shift the scene sideways and reaches to targets instead of tracing a shape. This is prism adaptation, which could stand as a task of its own.",
+        "description": "The participant wears goggles with prisms that shift the scene sideways and reaches to visible targets instead of tracing a shape; the first reaches miss and then adapt.",
+        "comparison": "Reaches with the shifted view against reaches without it, and early against late reaches.",
         "rules": {
           "movement": "aimed_movement"
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Prism goggles that shift the view sideways, and targets to reach to.",
         "hed_process_ids": [
           "hed_reaching"
         ],
@@ -12674,17 +12837,31 @@
         ]
       },
       {
-        "variant_id": "hedvar_mirror_tracing__dual_hand_mirror_tracing",
+        "variant_id": "hedvar_visuomotor_adaptation__dual_hand_mirror_tracing",
         "name": "Dual-Hand Mirror Tracing",
-        "note": "Both hands trace at once, each with mirror-reversed feedback.",
+        "description": "Both hands trace paths at the same time, each seeing its movement mirror-reversed.",
+        "comparison": "Tracing with both hands in the reversed view against tracing with one hand.",
         "rules": {
           "movement": "traced_path"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
           "task_io_device": [
             "writing_device"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Two paths to trace, one for each hand, seen only in a mirror.",
         "candidates": [
           "cand_uncaptured__mirror_tracing_task__dual_hand_mirror_tracing"
         ]
@@ -14067,13 +14244,13 @@
       "Sequence Learning",
       "Finger Sequence Task"
     ],
-    "short_definition": "Repeated execution of a fixed finger sequence; within- and across-session speed and accuracy changes index motor skill learning.",
-    "description": "Participants are trained to execute finger sequences (e.g., pressing buttons in a specific order: 4-1-3-2-4) either continuously or in discrete blocks. Learning is indexed by decreasing RT, reduced movement duration, and decreased errors. Neuroimaging shows early learning engages cerebellum and prefrontal cortex, while consolidated sequences show greater striatal and reduced cerebellar engagement, reflecting a shift from explicit, attention-demanding processes to implicit, automatic execution. Sleep promotes offline consolidation of motor sequences.",
+    "short_definition": "A fixed movement pattern is practiced repeatedly; the gain in speed and accuracy across practice and sessions indexes motor skill learning.",
+    "description": "The participant practices a movement pattern that stays the same or repeats, over many repetitions in blocks, as quickly and accurately as possible. Most often it is a fixed sequence of finger presses such as 4-1-3-2-4, but it can be a series of reaches, steps, eye movements, spoken syllables or notes played or sung, or a dance. With practice they get faster and make fewer errors, and the skill can be retested after sleep or transferred to the other side of the body or to a new sequence. The change in speed and accuracy across practice measures motor skill learning.",
     "inclusion_test": {
       "procedure": [
-        "Participants repeatedly perform a fixed sequence of finger movements (e.g., 4-1-3-2-4) in response to spatial cues.",
+        "Participants practice a movement pattern that stays the same or repeats, such as a fixed series of key presses, reaches or steps, in blocks, as quickly and accurately as they can.",
         "Over practice, performance speeds up and becomes more automatic.",
-        "Optional: After practice the sequence is performed with the other hand, other fingers or mirror-reversed."
+        "Optional: after practice the pattern is performed with the other side of the body, another effector or mirror-reversed."
       ],
       "manipulations": [
         "Sequence length and complexity",
@@ -14088,7 +14265,8 @@
         "Error rate",
         "Offline gains (improvement after sleep)",
         "Transfer to new sequences"
-      ]
+      ],
+      "comparison": "Later practice against earlier practice, and practiced patterns against new ones."
     },
     "game_type": "produce_movement",
     "motivators": {
@@ -14096,19 +14274,11 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "list_length",
       "number_of_repetitions"
     ],
-    "material": "Spatial cues or a digit sequence (such as 4-1-3-2-4) naming the fingers to press in order.",
     "candidates": [
       "cand_produce_movement__movement__sequence",
       "cand_produce_movement__pacing__fastest_possible",
@@ -14117,13 +14287,17 @@
     "variants": [
       {
         "variant_id": "hedvar_motor_sequence_learning__original_form",
-        "name": "Motor Sequence Learning Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Keypress Sequence Learning",
+        "description": "A digit sequence such as 4-1-3-2-4, or a row of spatial cues, names the keys to press, and the participant presses them in that order over and over, as fast and accurately as possible, in blocks of practice.",
+        "comparison": "Later blocks against earlier blocks of practice, and the trained sequence against untrained ones.",
         "rules": {
           "movement": "sequence",
           "pacing": "fastest_possible"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "numbers",
             "symbols"
@@ -14135,18 +14309,29 @@
           "trial_structure": [
             "continuous_recording",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Spatial cues or a digit sequence (such as 4-1-3-2-4) naming the fingers to press in order.",
+        "hed_process_ids": [
+          "hed_fine_motor_control"
+        ]
       },
       {
         "variant_id": "hedvar_motor_sequence_learning__finger_opposition",
         "name": "Finger Opposition",
-        "note": "The thumb touches the other fingers in a fixed order with no keys or screen; the sequence is given by instruction.",
+        "description": "The thumb touches each of the other fingers in a fixed order, over and over and as fast as possible, with no keys or screen; the order is given by instruction.",
+        "comparison": "Later against earlier practice, in speed and errors.",
         "rules": {
           "movement": "sequence",
           "pacing": "fastest_possible"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "numbers",
             "symbols"
@@ -14154,18 +14339,32 @@
           "trial_structure": [
             "continuous_recording",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A finger order given by instruction, such as thumb to index, middle, ring and little finger.",
+        "hed_process_ids": [
+          "hed_fine_motor_control"
+        ]
       },
       {
         "variant_id": "hedvar_motor_sequence_learning__transfer_tests",
         "name": "Transfer Tests",
-        "note": "After practice the sequence is performed with the other hand, with other fingers, or mirror-reversed.",
+        "description": "After practice the participant performs the trained sequence with the other hand, with other fingers or mirror-reversed, to test what has been learned.",
+        "comparison": "The trained sequence with the new hand or fingers against the same sequence with the trained ones.",
         "rules": {
           "movement": "sequence",
           "pacing": "fastest_possible"
         },
+        "phases": [
+          "transfer"
+        ],
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "numbers",
             "symbols"
@@ -14177,21 +14376,29 @@
           "trial_structure": [
             "continuous_recording",
             "blocked_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "phases": [
-          "transfer"
+        "material": "A trained key sequence, then a test of it with the other hand, other fingers or a mirrored order.",
+        "hed_process_ids": [
+          "hed_fine_motor_control"
         ]
       },
       {
         "variant_id": "hedvar_motor_sequence_learning__continuous_tracking_sequence",
         "name": "Continuous Tracking + Sequence",
-        "note": "The participant follows a moving target with a joystick, and part of the target's path secretly repeats.",
+        "description": "The participant follows a moving target with a joystick or mouse, and part of the target's path secretly repeats from trial to trial while the rest is new each time.",
+        "comparison": "Tracking of the repeating part of the path against tracking of parts that never repeat.",
         "rules": {
           "movement": "traced_path",
           "pacing": "externally_paced"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "shapes"
           ],
@@ -14202,8 +14409,15 @@
           ],
           "trial_structure": [
             "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A moving target on a screen whose path contains a repeating segment.",
+        "hed_process_ids": [
+          "hed_fine_motor_control"
+        ],
         "candidates": [
           "cand_produce_movement__movement__trace",
           "cand_produce_movement__pacing__externally_paced"
@@ -14226,7 +14440,6 @@
       "hed_motor_sequence_learning",
       "hed_procedural_memory",
       "hed_motor_planning",
-      "hed_fine_motor_control",
       "hed_consolidation"
     ],
     "references": [
@@ -14918,7 +15131,7 @@
     ],
     "combined_with": [
       {
-        "task": "hedtsk_fixate",
+        "game_type": "hold_state",
         "how": "throughout",
         "note": "Gaze is held on the fixation target while the main game is played."
       }
@@ -20782,7 +20995,7 @@
     ],
     "combined_with": [
       {
-        "task": "hedtsk_fixate",
+        "game_type": "hold_state",
         "how": "throughout",
         "note": "Gaze is held on the fixation target while the main game is played."
       }
@@ -22815,13 +23028,13 @@
       "PRP",
       "Psychological Refractory Period"
     ],
-    "short_definition": "Two tasks presented with a short SOA; RT for the second task lengthens as SOA shortens, indexing a central response-selection bottleneck.",
-    "description": "Two stimuli are presented in rapid succession (S1 then S2, separated by a variable stimulus onset asynchrony or SOA), each requiring its own speeded response (R1 and R2). The robust finding is that R2 is slowed as the SOA decreases - the psychological refractory period effect - because central response-selection processes for S2 must wait until response selection for S1 is complete. Pashler (1994) provided the definitive review establishing the central bottleneck model: perceptual processing and motor execution can overlap between tasks, but response selection (choosing which response to make) represents a serial bottleneck. The PRP paradigm remains the primary tool for mapping the architecture of cognitive processing stages and understanding the limits of multitasking.",
+    "short_definition": "Two stimuli, each needing its own speeded response, are presented close together; the second response slows as the interval shortens, showing a central bottleneck.",
+    "description": "Two stimuli are presented in quick succession, separated by a variable interval (the stimulus onset asynchrony, SOA), and each needs its own speeded response. The response to the second stimulus is slowed as the interval shortens, because the stage in which a response is chosen can serve only one stimulus at a time. The slowing shows the limits of doing two things at once and where in processing they arise.",
     "inclusion_test": {
       "procedure": [
-        "Two stimuli requiring separate speeded responses are presented in rapid succession with a variable stimulus-onset asynchrony (SOA).",
-        "Both responses are required.",
-        "Optional: Thousands of trials are run across several sessions to see whether the second-response slowing shrinks with practice."
+        "Two or more stimuli that each need a separate speeded response are presented in rapid succession, with a variable stimulus onset asynchrony (SOA).",
+        "A response is required to every stimulus.",
+        "Optional: thousands of trials are run across several sessions to see whether the slowing of the second response shrinks with practice."
       ],
       "manipulations": [
         "SOA between S1 and S2 (50-1000 ms)",
@@ -22834,7 +23047,8 @@
         "RT2 as a function of SOA (PRP effect: RT2 slowing at short SOAs)",
         "RT1 (usually unaffected)",
         "Locus of interference per bottleneck models"
-      ]
+      ],
+      "comparison": "Responses to the second stimulus when it follows the first closely (short SOA) against when it follows it after a long delay."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -22842,21 +23056,13 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "fixed_time_trials",
-        "interleaved_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "Two stimuli in rapid succession at a variable onset asynchrony, each calling for its own speeded response.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_psychological_refractory_period__original_form",
-        "name": "Psychological Refractory Period Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Auditory-Visual PRP",
+        "description": "One stimulus, such as a tone, is classified with a key press, and a second, such as a digit or letter, follows after a varied short interval and is classified with another response; both are made as fast as possible.",
+        "comparison": "Second responses at short intervals against second responses at long intervals.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
@@ -22871,20 +23077,22 @@
             "headphones",
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "in_quick_succession",
-            "note": "A second speeded classification whose stimulus follows the first at a varied short interval."
-          }
-        ]
+        "material": "A tone and a digit or letter, presented in quick succession at a variable interval, each with its own response."
       },
       {
         "variant_id": "hedvar_psychological_refractory_period__visual_visual_prp",
         "name": "Visual-Visual PRP",
-        "note": "Both stimuli are visual, shown at different positions, for example a colored patch then a letter.",
+        "description": "Both stimuli are visual and appear at different positions, for example a colored patch and then a letter, each needing its own speeded key press.",
+        "comparison": "Second responses at short intervals against second responses at long intervals, with both tasks visual.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -22896,20 +23104,22 @@
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "in_quick_succession",
-            "note": "A second speeded classification whose stimulus follows the first at a varied short interval."
-          }
-        ]
+        "material": "Two visual stimuli at different positions, such as a colored patch then a letter, at a variable interval."
       },
       {
         "variant_id": "hedvar_psychological_refractory_period__prp_with_ideomotor_compatible_tasks",
         "name": "PRP with Ideomotor-Compatible Tasks",
-        "note": "The two tasks are chosen so that the response naturally matches the stimulus, for example saying \"A\" on hearing \"A\" or pressing the key under a touched finger.",
+        "description": "The two tasks are chosen so that each response naturally matches its stimulus, for example saying \"A\" on hearing \"A\", or pressing the key under a touched finger.",
+        "comparison": "Second responses at short against long intervals, with ideomotor-compatible tasks against the usual arbitrary stimulus-response mappings.",
         "task_facets": {
           "stimulus_modality": [
             "auditory",
@@ -22928,15 +23138,16 @@
             "headphones",
             "microphone",
             "stimulator"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "in_quick_succession",
-            "note": "A second speeded classification whose stimulus follows the first at a varied short interval."
-          }
-        ],
+        "material": "Two stimuli, such as spoken letters or touches on a finger, each with the response that matches it.",
         "hed_process_ids": [
           "hed_somatosensory_perception"
         ],
@@ -22947,7 +23158,20 @@
       {
         "variant_id": "hedvar_psychological_refractory_period__triple_task_prp",
         "name": "Triple-Task PRP",
-        "note": "Three stimuli arrive in quick succession within one trial, and each needs its own response, so three responses overlap instead of two.",
+        "description": "Three stimuli arrive in quick succession within one trial and each needs its own response, so three responses overlap instead of two.",
+        "comparison": "Second and third responses at short intervals against the same responses at long intervals.",
+        "combined_with": [
+          {
+            "game_type": "respond_to_rule",
+            "how": "in_quick_succession",
+            "note": "Second speeded classification."
+          },
+          {
+            "game_type": "respond_to_rule",
+            "how": "in_quick_succession",
+            "note": "Third speeded classification."
+          }
+        ],
         "task_facets": {
           "stimulus_modality": [
             "visual",
@@ -22962,20 +23186,16 @@
             "headphones",
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "in_quick_succession",
-            "note": "Second speeded classification."
-          },
-          {
-            "game_type": "respond_to_rule",
-            "how": "in_quick_succession",
-            "note": "Third speeded classification."
-          }
-        ]
+        "material": "Three stimuli in quick succession at variable intervals, each with its own speeded response."
       }
     ],
     "source_task_numbers": [
@@ -23164,6 +23384,13 @@
         "roles": [
           "unknown"
         ]
+      }
+    ],
+    "combined_with": [
+      {
+        "game_type": "respond_to_rule",
+        "how": "in_quick_succession",
+        "note": "A second speeded classification whose stimulus follows the first at a varied short interval."
       }
     ]
   },
@@ -23907,7 +24134,7 @@
         "comparison": "Fields with a larger share of dots moving together against fields with a smaller share.",
         "combined_with": [
           {
-            "task": "hedtsk_fixate",
+            "game_type": "hold_state",
             "how": "throughout",
             "note": "Gaze is held on the fixation target while the main game is played."
           }
@@ -23939,7 +24166,7 @@
         "comparison": "Pulses of coherent motion at different moments of a trial, in how far each sways the choice.",
         "combined_with": [
           {
-            "task": "hedtsk_fixate",
+            "game_type": "hold_state",
             "how": "throughout",
             "note": "Gaze is held on the fixation target while the main game is played."
           }
@@ -23974,7 +24201,7 @@
         "comparison": "Choices among four or more directions against choices between two.",
         "combined_with": [
           {
-            "task": "hedtsk_fixate",
+            "game_type": "hold_state",
             "how": "throughout",
             "note": "Gaze is held on the fixation target while the main game is played."
           }
@@ -32171,7 +32398,7 @@
         },
         "combined_with": [
           {
-            "task": "hedtsk_fixate",
+            "game_type": "hold_state",
             "how": "throughout",
             "note": "Gaze is held on the fixation target while the main game is played."
           }
@@ -41308,26 +41535,38 @@
       "Resting State",
       "Resting-State Recording",
       "Rest Block",
-      "Baseline Rest"
+      "Baseline Rest",
+      "Fixate Task",
+      "Fixation Block",
+      "Fixation Baseline",
+      "Central Fixation"
     ],
-    "short_definition": "Participant stays awake, still and unoccupied for a block of several minutes while spontaneous activity is recorded; the block is a baseline for task blocks or a resting-state recording in its own right.",
-    "description": "The participant is asked to remain awake and relaxed, to keep still, and to do nothing in particular while the recording runs, typically for three to ten minutes. No stimulus is presented for processing and no response is required. Rest blocks appear at the start or end of a session as a baseline, between task blocks as a recovery period, or as the whole recording in resting-state studies of spontaneous brain activity and functional connectivity. Eye state is the standard manipulation: eyes closed removes visual input and raises occipital alpha; eyes open is often paired with a fixation cross to limit eye movement. When a cross is merely provided and the instruction is to rest, the block is a Rest Task; when the instruction is to hold gaze on the target and gaze is monitored or required, it is a Fixate Task. With no task to direct it, thought wanders: participants report thinking about themselves, their own past and their plans, and recent experience is replayed in a way that supports later memory. What the participant was thinking can be sampled afterwards by asking.",
+    "short_definition": "The participant stays awake and still for a block, with nothing to process and no response to make, the eyes closed or on a fixation target; the block is a baseline for task blocks or a resting-state recording in its own right.",
+    "description": "The participant stays awake, relaxed and still, and does nothing in particular, for a block with no stimulus to process and no response to make, while brain or body activity is recorded. The eyes are closed, or open and kept on a fixation cross or dot. Rest serves as a baseline at the start or end of a session, as the block between task blocks (the fixation baseline of block-design fMRI and of many EEG designs), or as the whole recording in resting-state studies. With no task to direct it, thought wanders, and what the participant was thinking can be asked afterwards. Holding gaze on a target throughout the trials of another task, as in spatial cueing, is recorded in that task as a second game of holding a state, combined throughout.",
     "inclusion_test": {
       "procedure": [
-        "Participant remains awake, still and relaxed with no stimulus to process and no response to make, for a block typically lasting 3 to 10 minutes."
+        "The participant remains awake and still, with no stimulus to process and no response to make, for a block of seconds to minutes.",
+        "The eyes are closed, or open and kept on a fixation target."
       ],
       "manipulations": [
         "Eye state (open or closed)",
         "Block duration",
         "Position relative to task blocks (before, between, after)",
-        "Instruction to let the mind wander versus to stay alert"
+        "Instruction to let the mind wander versus to stay alert",
+        "Target form and size",
+        "Background (blank, static scene)",
+        "Whether gaze is monitored and fed back"
       ],
       "measurements": [
         "Spontaneous EEG or MEG spectra and microstates",
         "Resting-state fMRI connectivity",
         "Heart rate and respiration",
-        "Self-reported drowsiness or thought content after the block"
-      ]
+        "Self-reported drowsiness or thought content after the block",
+        "Baseline neural activity for contrast with task blocks",
+        "Fixation stability (gaze dispersion, saccade and blink counts) when eye-tracked",
+        "Fixation breaks during the other task's trials"
+      ],
+      "comparison": "Rest blocks against task blocks, or one eye state against another (closed, open, on a fixation target)."
     },
     "game_type": "hold_state",
     "motivators": {
@@ -41335,22 +41574,59 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "continuous_recording"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "block_duration"
     ],
     "variants": [
       {
         "variant_id": "hedvar_rest__original_form",
-        "name": "Rest Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written."
+        "name": "Resting-State Recording",
+        "description": "The participant sits still and relaxed, awake, with eyes closed or open on a fixation cross, for three to ten minutes while spontaneous activity is recorded, with nothing to process and nothing to do.",
+        "comparison": "Rest against task blocks, or eyes closed against eyes open.",
+        "task_facets": {
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Nothing is presented except, with the eyes open, a fixation cross.",
+        "hed_process_ids": [
+          "hed_self_referential_processing",
+          "hed_autobiographical_memory",
+          "hed_consolidation"
+        ]
+      },
+      {
+        "variant_id": "hedvar_rest__fixation_cross_block",
+        "name": "Fixation Cross Block",
+        "description": "A fixation cross or dot is shown at the center of a blank or static background for the whole block. The participant keeps looking at it and makes no response.",
+        "comparison": "Looking at the fixation target during the block against the blocks of other tasks it serves as a baseline for.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "symbols"
+          ],
+          "task_io_device": [
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A fixation cross or dot at the center of the screen, on a blank or static background.",
+        "hed_process_ids": [
+          "hed_sustained_attention",
+          "hed_goal_maintenance",
+          "hed_response_inhibition"
+        ]
       }
     ],
     "source_task_numbers": [],
@@ -41361,13 +41637,16 @@
         "role": "primary",
         "confidence": "high",
         "rationale": "No task is set; thought is left to arise on its own"
+      },
+      {
+        "family_id": "response_inhibition",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "From the Fixate Task, merged into this task on 2026-12-13"
       }
     ],
     "hed_process_ids": [
-      "hed_mind_wandering",
-      "hed_self_referential_processing",
-      "hed_autobiographical_memory",
-      "hed_consolidation"
+      "hed_mind_wandering"
     ],
     "references": [
       {
@@ -41565,101 +41844,7 @@
         "roles": [
           "experiment"
         ]
-      }
-    ]
-  },
-  {
-    "hedtsk_id": "hedtsk_fixate",
-    "canonical_name": "Fixate Task",
-    "aliases": [
-      "Fixation Block",
-      "Fixation Baseline",
-      "Central Fixation"
-    ],
-    "short_definition": "Participant holds gaze on a fixation target. It is used in two ways: as a block of its own with nothing else to do, as a baseline or control, and as a job held throughout another task so that the eyes stay still while that task is performed.",
-    "description": "A fixation target, usually a cross or dot at the centre of the screen, is shown and the participant is instructed to keep looking at it for the duration of the block. Nothing else is presented and no response is made. Fixation blocks serve as the implicit baseline in block-design fMRI, as the inter-block interval in many EEG designs, and as the control condition for localizers. Gaze may be monitored with an eye tracker, but that is a matter of measurement and does not make a different task. The distinction from an eyes-open Rest Task is the instruction: here fixation is the required activity, not a convenience. Fixation is also held throughout other tasks, as in spatial cueing, where attention moves to the cued location while the eyes stay on the cross; there it is a second job done alongside the main one. In both uses the participant keeps attention on the target and holds back the urge to look away.",
-    "inclusion_test": {
-      "procedure": [
-        "Participant maintains gaze on a fixation target for the block, with no other stimulus to process and no response to make.",
-        "Or, participant holds gaze on the target throughout the trials of another task while performing that task."
-      ],
-      "manipulations": [
-        "Block duration",
-        "Target form and size",
-        "Background (blank, static scene)",
-        "Whether gaze is monitored and fed back"
-      ],
-      "measurements": [
-        "Baseline neural activity for contrast with task blocks",
-        "Fixation stability (gaze dispersion, saccade and blink counts) when eye-tracked",
-        "Fixation breaks during the other task's trials"
-      ],
-      "comparison": "Looking at the fixation target during the block against the blocks of other tasks it serves as a baseline for."
-    },
-    "game_type": "hold_state",
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
-    "task_facets": {},
-    "settings": [
-      "block_duration"
-    ],
-    "variants": [
-      {
-        "variant_id": "hedvar_fixate__original_form",
-        "name": "Fixation Cross Block",
-        "description": "A fixation cross or dot is shown at the center of a blank or static background for the whole block. The participant keeps looking at it and makes no response.",
-        "comparison": "Looking at the fixation target during the block against the blocks of other tasks it serves as a baseline for.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "symbols"
-          ],
-          "task_io_device": [
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "continuous_recording"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "A fixation cross or dot at the center of the screen, on a blank or static background."
-      }
-    ],
-    "source_task_numbers": [],
-    "status": "complete",
-    "families": [
-      {
-        "family_id": "response_inhibition",
-        "role": "primary",
-        "confidence": "high",
-        "rationale": "Eye movements away from the target are withheld throughout"
       },
-      {
-        "family_id": "attentional_cueing",
-        "role": "secondary",
-        "confidence": "high",
-        "rationale": "Held throughout cueing tasks so that attention moves while the eyes stay still"
-      },
-      {
-        "family_id": "visual_search_and_tracking",
-        "role": "secondary",
-        "confidence": "high",
-        "rationale": "Held throughout tracking tasks so that items are followed by attention, not by gaze"
-      }
-    ],
-    "hed_process_ids": [
-      "hed_sustained_attention",
-      "hed_goal_maintenance",
-      "hed_response_inhibition"
-    ],
-    "references": [
       {
         "title": "When zero is not zero: The problem of ambiguous baseline conditions in fMRI",
         "authors": "Stark, C. E. L., & Squire, L. R.",
@@ -41699,11 +41884,11 @@
       "Self-Report Block",
       "Survey"
     ],
-    "short_definition": "Participant reads or hears a series of questionnaire items and records a response to each; the instrument administered is a parameter of the block, not a variant.",
-    "description": "A self-report instrument is administered as a block of the session, before, between or after task blocks. Items are presented on paper, on screen or read aloud, and the participant answers each in the instrument's response format. There is no time pressure and no stimulus other than the items themselves. The Catalog does not list instruments as tasks; answering one is this task, and which instrument was used is a parameter of it. Each item is a stimulus and each answer a response, but no answer is correct. To answer, the participant reads and understands the item, recalls what is relevant from their own experience, judges how it applies to them, and picks the response option that fits. A computerized administration records when each item was shown and answered.",
+    "short_definition": "The participant reads or hears a series of questionnaire items and records a response to each; which instrument is given is a parameter of the block, not a form.",
+    "description": "The participant reads or hears the items of a self-report questionnaire and answers each in the instrument's response format, as a block before, between or after task blocks, with no time pressure. No answer is correct: to respond, the participant understands the item, recalls what is relevant from their own experience, judges how it applies to them and picks the option that fits. The instrument used is a parameter of the task, not a variation of it.",
     "inclusion_test": {
       "procedure": [
-        "Participant reads or hears each item of a questionnaire and records a response to it, in the instrument's format, with no time pressure."
+        "The participant reads or hears each item of a questionnaire and records a response to it, in the instrument's format, with no time pressure."
       ],
       "manipulations": [
         "The instrument administered (a parameter, not a variant)",
@@ -41715,7 +41900,8 @@
         "Item responses and derived scale scores",
         "Per-item response times when computerized",
         "Physiological recording during completion is incidental"
-      ]
+      ],
+      "comparison": "Answers and scale scores of one person or group against another's, or before a task block against after it (there is no contrast between kinds of trial)."
     },
     "game_type": "report_on_self",
     "motivators": {
@@ -41723,18 +41909,7 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_type": [
-        "text"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "The items of a self-report instrument, on paper, on screen or read aloud, with the instrument's response options.",
+    "task_facets": {},
     "candidates": [
       "cand_report_on_self__report_of__questionnaire_item",
       "cand_report_on_self__prompt__items"
@@ -41742,30 +41917,52 @@
     "variants": [
       {
         "variant_id": "hedvar_take_questionnaire__original_form",
-        "name": "Take Questionnaire Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "On-Screen Questionnaire",
+        "description": "Each item appears on a screen with its response options, and the participant answers with a key press or a tap at their own pace; the time of each answer can be recorded.",
+        "comparison": "Answers and scale scores across people or groups, or before against after a task block.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
           ],
+          "stimulus_type": [
+            "text"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "The items of a self-report instrument shown on a screen with the instrument's response options."
       },
       {
         "variant_id": "hedvar_take_questionnaire__interviewer_administered_questionnaire",
         "name": "Interviewer-Administered Questionnaire",
-        "note": "An interviewer reads each item aloud and the participant answers in speech, the interviewer recording the answers.",
+        "description": "An interviewer reads each item aloud and the participant answers in speech, and the interviewer records the answers.",
+        "comparison": "Answers given aloud to an interviewer against answers recorded on a screen, or across people or groups.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
           ],
+          "stimulus_type": [
+            "text"
+          ],
           "task_io_device": [
             "examiner"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "The items of a self-report instrument read aloud by an interviewer, with the instrument's response options.",
         "hed_process_ids": [
           "hed_speech_perception"
         ]
@@ -42060,12 +42257,12 @@
       "Mindfulness Meditation",
       "Meditation Block"
     ],
-    "short_definition": "Participant sits still, usually with eyes closed, and keeps attention on the breath for a block of several minutes, bringing it back whenever it wanders; nothing is presented and nothing is reported during the block.",
-    "description": "The participant is asked to sit quietly, usually with eyes closed, and to keep attention on the sensations of breathing. When they notice that the mind has wandered they are to bring attention back to the breath without judging the lapse. The block lasts from a few minutes to half an hour, and no stimulus is presented and no response is required while it runs. The task is used to study the state itself, to compare people with long practice against novices, and to compare meditation against rest or instructed mind wandering in the same people. Other practices replace the breath with another object or with none: a silently repeated phrase, open awareness of whatever arises, or feelings of goodwill toward others. What happened during the block can be asked afterwards, for example how deep the meditation was or how often the mind wandered. When the participant must press a button on each breath, or whenever they catch the mind wandering, there is a response to score and the task is no longer only holding a state.",
+    "short_definition": "The participant sits quietly for a block of several minutes and practices an instructed form of meditation, such as following the breath; nothing is presented and nothing is reported during the block.",
+    "description": "The participant sits quietly, usually with eyes closed, for a block of several minutes to half an hour and practices a form of meditation. Most often attention is kept on the breath and brought back, without judgment, whenever the mind wanders; other practices use another object, such as a silently repeated phrase or feelings of goodwill, or none, as in open awareness of whatever arises. No stimulus is presented and no response is made while the block runs, though what happened can be asked afterwards. The state is compared between long-term practitioners and novices, and against rest or instructed mind wandering in the same people; if a button must be pressed on each breath, there is a response to score and the task is no longer only holding a state.",
     "inclusion_test": {
       "procedure": [
-        "Participant sits still, usually with eyes closed, for a block of several minutes with no stimulus to process and no response to make.",
-        "The instruction is to keep attention on a chosen object, usually the breath, and to return to it whenever attention wanders."
+        "The participant sits still, usually with eyes closed, for a block of several minutes with no stimulus to process and no response to make.",
+        "The instruction is to practice a form of meditation, with a chosen object of attention or with open awareness, and to return to it whenever attention wanders."
       ],
       "manipulations": [
         "Kind of practice (focused attention, open monitoring, mantra, loving-kindness)",
@@ -42079,68 +42276,121 @@
         "fMRI activity and connectivity during the block",
         "Heart rate and respiration",
         "Ratings after the block (depth of meditation, mind wandering, drowsiness)"
-      ]
+      ],
+      "comparison": "Meditation against rest or instructed mind wandering in the same people, or practitioners against novices."
     },
     "game_type": "hold_state",
+    "rules": {
+      "attention_instruction": "directed"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "continuous_recording"
-      ],
-      "population": [
-        "adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "block_duration"
     ],
     "variants": [
       {
         "variant_id": "hedvar_meditation__original_form",
-        "name": "Meditation Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written."
+        "name": "Focused-Attention Meditation",
+        "description": "The participant sits with eyes closed and keeps attention on the sensations of breathing; when they notice that the mind has wandered they bring attention back to the breath without judging the lapse.",
+        "comparison": "Meditation against rest, or against instructed mind wandering.",
+        "task_facets": {
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "adults"
+          ]
+        },
+        "material": "Nothing is presented; an instruction names the breath as the object of attention."
       },
       {
         "variant_id": "hedvar_meditation__open_monitoring",
         "name": "Open Monitoring Meditation",
-        "note": "There is no single object of attention; the participant stays aware of whatever thoughts, sounds or sensations arise, without following any of them."
+        "description": "There is no single object of attention; the participant stays aware of whatever thoughts, sounds or sensations arise, without following any of them.",
+        "comparison": "Open-monitoring meditation against focused attention, rest or instructed mind wandering.",
+        "task_facets": {
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "adults"
+          ]
+        },
+        "material": "Nothing is presented; an instruction to stay open to whatever arises."
       },
       {
         "variant_id": "hedvar_meditation__mantra",
         "name": "Mantra Meditation",
-        "note": "The participant silently repeats a word or phrase and returns to it when attention wanders, instead of attending to the breath."
+        "description": "The participant silently repeats a word or phrase and returns to it when attention wanders, instead of attending to the breath.",
+        "comparison": "Mantra meditation against rest or against attending to the breath.",
+        "task_facets": {
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "adults"
+          ]
+        },
+        "material": "Nothing is presented; a word or phrase to repeat silently."
       },
       {
         "variant_id": "hedvar_meditation__loving_kindness",
         "name": "Loving-Kindness Meditation",
-        "note": "The participant brings to mind feelings of goodwill and compassion toward themselves and other people, instead of attending to the breath.",
+        "description": "The participant brings to mind feelings of goodwill and compassion toward themselves and other people, instead of attending to the breath.",
+        "comparison": "Loving-kindness meditation against rest or against attending to the breath.",
         "task_facets": {
           "emotional_aspect": [
             "emotion_induction"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "adults"
           ]
-        }
+        },
+        "material": "Nothing is presented; an instruction to call up feelings of goodwill."
       },
       {
         "variant_id": "hedvar_meditation__own_practice",
         "name": "Practitioner's Own Practice",
-        "note": "Long-term practitioners are asked to do the practice of their own tradition, so what is done in the block differs between groups."
+        "description": "Long-term practitioners are asked to do the practice of their own tradition, so what is done in the block differs between people.",
+        "comparison": "Practitioners doing their own practice against novices or against rest.",
+        "task_facets": {
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "adults"
+          ]
+        },
+        "material": "Nothing is presented; each practitioner follows the practice of their own tradition."
       },
       {
         "variant_id": "hedvar_meditation__guided",
         "name": "Guided Meditation",
-        "note": "Recorded spoken instructions lead the participant through the block, instead of a single instruction given before it.",
+        "description": "Recorded spoken instructions lead the participant through the block, instead of a single instruction given before it.",
+        "comparison": "Guided meditation against rest or against unguided meditation.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
           ],
           "task_io_device": [
             "headphones"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "adults"
           ]
-        }
+        },
+        "material": "A recording of spoken instructions played through headphones."
       }
     ],
     "source_task_numbers": [],
@@ -42205,10 +42455,10 @@
       "Motor Imagery Paradigm"
     ],
     "short_definition": "On a cue, the participant imagines making a movement of a part of the body - a hand, a foot, the tongue, the legs in walking - for a few seconds without moving; the measure is the brain activity recorded while the movement is imagined.",
-    "description": "A cue, often an arrow or a word, tells the participant which movement to imagine, and the participant imagines making it for a few seconds while keeping still. The movement is most often grasping with a hand or opening and closing it; a foot, the tongue, or walking are also used. Periods of imagery alternate with rest. The instruction is usually to imagine the feeling of making the movement and not to picture it from outside, and muscle activity may be recorded to check that no movement is made. Nothing is produced, so the measure is the recording made during the imagery: the drop in mu and beta rhythm power over the sensorimotor cortex, the activity of motor areas in fMRI, or how well a classifier tells one imagined movement from another. The task is a common way of operating a brain-computer interface: a decoder turns the recording into the movement of a bar, a ball or a cursor that the participant watches. Imagining is not a motor action, so the task stays this one whatever the imagery moves on a screen. When the movement is really made, or attempted by someone who cannot make it, the task is no longer imagery.",
+    "description": "On a cue the participant imagines making a movement of a part of the body, such as grasping with a hand, moving a foot or the tongue, or walking, for a few seconds while keeping still, and periods of imagery alternate with rest. Nothing is produced, so the measure is the recording made during imagery: the drop in mu and beta power over sensorimotor cortex, the activity of motor areas in fMRI, or how well a classifier tells one imagined movement from another. The recording is often turned into the movement of a display or device in a brain-computer interface; imagining stays the task whatever the display moves, but when the movement is really made, or attempted, it is no longer imagery.",
     "inclusion_test": {
       "procedure": [
-        "A cue tells the participant which movement to imagine, and the participant imagines making it for a few seconds without moving.",
+        "A cue tells the participant which movement to imagine, or a block of imagery begins, and the participant imagines making the movement for a few seconds without moving.",
         "No response is made; periods of imagery alternate with rest."
       ],
       "manipulations": [
@@ -42223,7 +42473,8 @@
         "fMRI activity of motor areas during imagery",
         "Accuracy of classifying the imagined movement from the recording",
         "Muscle activity (EMG), to check that no movement is made"
-      ]
+      ],
+      "comparison": "Periods of imagining a movement against rest, or imagining one movement against imagining another."
     },
     "game_type": "imagine_action",
     "motivators": {
@@ -42231,21 +42482,17 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_trials",
       "number_of_alternatives"
     ],
-    "material": "A cue for each movement, such as an arrow pointing to the left or the right.",
     "variants": [
       {
         "variant_id": "hedvar_motor_imagery__original_form",
-        "name": "Motor Imagery Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Left-Right Hand Imagery",
+        "description": "A cue, such as an arrow pointing left or right, tells the participant which hand to imagine closing or grasping with; they imagine it for a few seconds without moving and then rest.",
+        "comparison": "Imagery of one hand against imagery of the other hand, and against rest.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -42255,13 +42502,18 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "adults"
           ]
-        }
+        },
+        "material": "An arrow cue for each imagined hand movement."
       },
       {
         "variant_id": "hedvar_motor_imagery__other_body_parts",
         "name": "Other Body Parts",
-        "note": "The imagined movement is of the feet, the tongue or another part of the body instead of a hand, or several body parts are cued in one run.",
+        "description": "The imagined movement is of the feet, the tongue or another part of the body instead of a hand, or several body parts are cued in one run.",
+        "comparison": "Imagery of one body part against imagery of another, and against rest.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -42271,13 +42523,18 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "adults"
           ]
-        }
+        },
+        "material": "A cue for each body part to imagine, such as an arrow or a picture."
       },
       {
         "variant_id": "hedvar_motor_imagery__blocked_imagery",
         "name": "Blocked Imagery",
-        "note": "The same movement is imagined over and over through a block of 20 s or more that alternates with rest blocks, instead of one cued movement per trial.",
+        "description": "The same movement is imagined over and over through a block of 20 seconds or more that alternates with rest blocks, instead of one cued movement per trial.",
+        "comparison": "Imagery blocks against rest blocks.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -42287,13 +42544,22 @@
           ],
           "trial_structure": [
             "blocked_trials"
+          ],
+          "population": [
+            "adults"
           ]
-        }
+        },
+        "material": "A cue marking the start of each imagery block and each rest block."
       },
       {
         "variant_id": "hedvar_motor_imagery__with_neurofeedback",
         "name": "With Neurofeedback",
-        "note": "A bar, a ball or another display moves with the recording while the participant imagines, so the participant sees how well the imagery is being picked up.",
+        "description": "A bar, a ball or another display moves with the recording while the participant imagines, so they can see how well the imagery is being picked up.",
+        "comparison": "Imagery of one movement against imagery of another, with a display that responds to the recording.",
+        "phases": [
+          "calibration",
+          "closed_loop_use"
+        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -42301,26 +42567,30 @@
           "stimulus_type": [
             "symbols"
           ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
           "task_io_device": [
             "computer_screen",
             "brain_computer_interface"
           ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "feedback": [
             "continuous_feedback"
+          ],
+          "population": [
+            "adults"
           ]
         },
-        "phases": [
-          "calibration",
-          "closed_loop_use"
-        ]
+        "material": "A cue for each movement and a display driven by the participant's recorded brain activity."
       },
       {
         "variant_id": "hedvar_motor_imagery__cursor_control",
         "name": "Cursor Control",
-        "note": "A decoder turns the recording into the movement of a cursor, and on each trial the participant uses the imagery to bring the cursor to a target, on one axis or two.",
+        "description": "A decoder turns the recording into the movement of a cursor, and on each trial the participant uses imagery to bring the cursor to a target on the screen, on one axis or two.",
+        "comparison": "Imagery for one target against imagery for another, scored by whether the cursor reaches the target.",
+        "phases": [
+          "closed_loop_use"
+        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -42328,25 +42598,27 @@
           "stimulus_type": [
             "shapes"
           ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
           "task_io_device": [
             "computer_screen",
             "brain_computer_interface"
           ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "feedback": [
             "continuous_feedback"
+          ],
+          "population": [
+            "adults"
           ]
         },
-        "phases": [
-          "closed_loop_use"
-        ]
+        "material": "A cursor and targets on a screen, with the cursor moved by the decoded recording."
       },
       {
         "variant_id": "hedvar_motor_imagery__imagined_walking_with_exoskeleton",
         "name": "Imagined Walking with an Exoskeleton",
-        "note": "The participant imagines walking while an exoskeleton moves the legs through the steps, so the imagined movement is at the same time imposed on the limbs.",
+        "description": "The participant imagines walking while an exoskeleton moves their legs through the steps, so the imagined movement is at the same time imposed on the limbs.",
+        "comparison": "Imagined walking with the legs moved by the exoskeleton against rest.",
         "task_facets": {
           "stimulus_modality": [
             "visual",
@@ -42356,18 +42628,23 @@
             "symbols",
             "imposed_movement"
           ],
+          "task_io_device": [
+            "body_moving_device"
+          ],
           "trial_structure": [
             "fixed_time_trials"
           ],
-          "task_io_device": [
-            "body_moving_device"
+          "population": [
+            "adults"
           ]
-        }
+        },
+        "material": "A cue to imagine walking, and an exoskeleton that moves the legs through the steps."
       },
       {
         "variant_id": "hedvar_motor_imagery__visual_imagery_instruction",
         "name": "Visual Imagery Instruction",
-        "note": "The participant is told to picture the movement as it would look, instead of imagining the feeling of making it.",
+        "description": "The participant is told to picture the movement as it would look, instead of imagining the feeling of making it.",
+        "comparison": "Imagery of the sight of the movement against imagery of its feel, and against rest.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -42377,8 +42654,12 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "adults"
           ]
-        }
+        },
+        "material": "A cue for each movement, with the instruction to picture how it looks."
       }
     ],
     "source_task_numbers": [],

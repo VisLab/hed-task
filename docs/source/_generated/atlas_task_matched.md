@@ -32,8 +32,6 @@
 | [delayed match to sample task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499e3) | `exact` | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [delayed nonmatch to sample task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499f1) | `close` | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | - | Non-match rule |
 | [match to sample visual search](https://www.cognitiveatlas.org/task/id/trm_50f852c084fde) | `related` | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | - | Match-to-sample embedded in visual search |
-| [symbol-digit substitution](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e44) | `exact` | [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [digit/symbol coding test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a25) | `close` | [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md) | - | Digit/symbol coding |
 | [directed forgetting task](https://www.cognitiveatlas.org/task/id/trm_4da87f383435b) | `exact` | [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Sternberg Directed Forgetting](https://www.cognitiveatlas.org/task/id/trm_56674c7c2fa4f) | `close` | [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md) | - | Sternberg directed forgetting |
 | [attention bias](https://www.cognitiveatlas.org/task/id/trm_50df0d8dc717b) | `close` | [Dot-Probe Task](../tasks/hedtsk_dot_probe.md) | - | Primary match from hed_task_to_atlas.tsv |
@@ -47,10 +45,6 @@
 | [false belief task](https://www.cognitiveatlas.org/task/id/trm_4f2456027809f) | `exact` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [False Belief task](https://www.cognitiveatlas.org/task/id/trm_5845a809e30d5) | `exact` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Duplicate of trm_4f2456027809f |
 | [theory of mind task](https://www.cognitiveatlas.org/task/id/trm_4c8a8467304e2) | `close` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Generic theory-of-mind entry |
-| [finger tapping task](https://www.cognitiveatlas.org/task/id/trm_4c898f079d05e) | `exact` | [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [Continuous Tapping Task](https://www.cognitiveatlas.org/task/id/tsk_zaClbCwuCeWt2) | `close` | [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md) | - | Continuous tapping |
-| [Tapping task](https://www.cognitiveatlas.org/task/id/trm_534692ef3b5df) | `close` | [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md) | - | Generic tapping |
-| [fixation task](https://www.cognitiveatlas.org/task/id/trm_4c898f72228f3) | `exact` | [Fixate Task](../tasks/hedtsk_fixate.md) | - | - |
 | [Rey Auditory Verbal Learning Task](https://www.cognitiveatlas.org/task/id/trm_4da88ae0f2952) | `exact` | [Free Recall Task](../tasks/hedtsk_free_recall.md) | RAVLT | The RAVLT variation of the Free Recall Task |
 | [California Verbal Learning Test](https://www.cognitiveatlas.org/task/id/trm_4da6331cdeeb5) | `close` | [Free Recall Task](../tasks/hedtsk_free_recall.md) | - | CVLT, same word-list paradigm |
 | [California Verbal Learning Test-II](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949900) | `close` | [Free Recall Task](../tasks/hedtsk_free_recall.md) | - | CVLT-II |
@@ -87,7 +81,6 @@
 | [mental arithmetic task](https://www.cognitiveatlas.org/task/id/trm_4f24179122380) | `exact` | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | - | Same task: arithmetic worked out with no external record. |
 | [Counting/Calculation](https://www.cognitiveatlas.org/task/id/trm_4c898b02722d2) | `close` | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | - | The Atlas entry also covers counting, which this task does not. |
 | [mental rotation task](https://www.cognitiveatlas.org/task/id/trm_4c8990810541d) | `exact` | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17) | `exact` | [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [imagined movement](https://www.cognitiveatlas.org/task/id/trm_4c899005b11d5) | `exact` | [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md) | - | Same task: a movement is imagined and not made. |
 | [bimanual coordination task](https://www.cognitiveatlas.org/task/id/trm_4f244f997615c) | `close` | [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md) | - | Atlas entry is bimanual coordination in general, not sequence learning. Atlas entry names Bimanual Coordination, recorded here as a manipulation of this task. |
 | [sequence recall/learning](https://www.cognitiveatlas.org/task/id/trm_4c8a83cac75f5) | `close` | [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md) | - | Primary match from hed_task_to_atlas.tsv |
@@ -149,8 +142,12 @@
 | [Spatial Recognition Memory](https://www.cognitiveatlas.org/task/id/trm_50f733d7305a1) | `close` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | - | Spatial recognition memory |
 | [remember/know task](https://www.cognitiveatlas.org/task/id/trm_4da63146f12d7) | `exact` | [Remember/Know Task](../tasks/hedtsk_remember_know.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Remote Associates Test](https://www.cognitiveatlas.org/task/id/tsk_ZMTNk4Oce5b2j) | `exact` | [Remote Associates Task](../tasks/hedtsk_remote_associates.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [fixation task](https://www.cognitiveatlas.org/task/id/trm_4c898f72228f3) | `exact` | [Rest Task](../tasks/hedtsk_rest.md) | Fixation Cross Block | The Fixation Cross Block variation of the Rest Task |
 | [rest eyes open](https://www.cognitiveatlas.org/task/id/trm_4c8a834779883) | `exact` | [Rest Task](../tasks/hedtsk_rest.md) | - | Atlas entry names Eyes-Open Rest, recorded here as the standard form. |
 | [rest eyes closed](https://www.cognitiveatlas.org/task/id/trm_54e69c642d89b) | `close` | [Rest Task](../tasks/hedtsk_rest.md) | - | Atlas entry names Eyes-Closed Rest, recorded here as a manipulation of this task. |
+| [Continuous Tapping Task](https://www.cognitiveatlas.org/task/id/tsk_zaClbCwuCeWt2) | `close` | [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md) | - | Continuous tapping |
+| [finger tapping task](https://www.cognitiveatlas.org/task/id/trm_4c898f079d05e) | `close` | [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md) | - | Atlas entry is finger tapping, the finger forms of this task |
+| [Tapping task](https://www.cognitiveatlas.org/task/id/trm_534692ef3b5df) | `close` | [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md) | - | Generic tapping |
 | [choice task between risky and non-risky options](https://www.cognitiveatlas.org/task/id/trm_4d55a2bbcfdff) | `exact` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Choice between a risky and a sure option |
 | [Holt and Laury Risk Titrator](https://www.cognitiveatlas.org/task/id/trm_56674f71483b0) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Paired lotteries with rising probability, a form of risky choice |
 | [mixed gambles task](https://www.cognitiveatlas.org/task/id/trm_4cacee4a1d875) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Mixed gambles (gains and losses), a form of risky choice |
@@ -184,6 +181,8 @@
 | [negative priming task](https://www.cognitiveatlas.org/task/id/trm_4f244d64e45bc) | `close` | [Stroop Task](../tasks/hedtsk_stroop.md) | - | Atlas entry is the general negative priming paradigm; the Catalog's row is its Stroop form. Atlas entry names Negative Priming Stroop, recorded here as a manipulation of this task. |
 | [picture-word Stroop test](https://www.cognitiveatlas.org/task/id/trm_4dadbfd771a54) | `close` | [Stroop Task](../tasks/hedtsk_stroop.md) | Picture-Word Interference | Picture-word Stroop: the Picture-Word Interference variation of the Stroop Task |
 | [Stroop-like Arrows Task](https://www.cognitiveatlas.org/task/id/tsk_ZnDT4SbTZ2Bye) | `close` | [Stroop Task](../tasks/hedtsk_stroop.md) | - | Arrow Stroop-like task |
+| [symbol-digit substitution](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e44) | `exact` | [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [digit/symbol coding test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a25) | `close` | [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md) | - | Digit/symbol coding |
 | [aberrant behavior checklist - community](https://www.cognitiveatlas.org/task/id/trm_523c7a0a73cf5) | `close` | [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | - | Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task |
 | [adolescent symptom inventory](https://www.cognitiveatlas.org/task/id/trm_523df616da8a6) | `close` | [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | - | Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task |
 | [Adult ADHD Clinical Diagnostic Scale](https://www.cognitiveatlas.org/task/id/trm_5586ff878155d) | `close` | [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | - | Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task |
@@ -319,5 +318,6 @@
 | [visual search task](https://www.cognitiveatlas.org/task/id/trm_4f2447fe67fb9) | `exact` | [Visual Search Task](../tasks/hedtsk_visual_search.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [conjunction search task](https://www.cognitiveatlas.org/task/id/trm_4f24194bce29f) | `close` | [Visual Search Task](../tasks/hedtsk_visual_search.md) | - | Atlas entry names Conjunction Search, recorded here as a manipulation of this task. |
 | [Parallel/serial search](https://www.cognitiveatlas.org/task/id/trm_551b06cf9783b) | `close` | [Visual Search Task](../tasks/hedtsk_visual_search.md) | - | Parallel/serial search framing |
+| [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17) | `close` | [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md) | - | Atlas entry is mirror tracing, the mirror forms of this task |
 | [Wason card selection task](https://www.cognitiveatlas.org/task/id/trm_4f2449bdcb0b1) | `exact` | [Wason Selection Task](../tasks/hedtsk_wason_selection.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Wisconsin card sorting test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949f21) | `exact` | [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md) | - | Primary match from hed_task_to_atlas.tsv |

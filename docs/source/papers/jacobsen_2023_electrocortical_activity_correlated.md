@@ -46,7 +46,7 @@ Healthy young adults, wearing earplugs and looking straight ahead, walk naturall
 
 ### Relation to the catalog
 
-**New task.** No catalog task has the game type Keep control, and none models walking or locomotor adaptation, so no task is named and no differences are computed. Mirror Tracing (hedtsk_mirror_tracing), with its prism adaptation variant, is the nearest catalog task in kind (adapting a movement to a lasting change in sensorimotor relations), but it is an upper-limb visuomotor task with a different game.
+**New task.** No catalog task has the game type Keep control, and none models walking or locomotor adaptation, so no task is named and no differences are computed. Mirror Tracing (hedtsk_visuomotor_adaptation), with its prism adaptation variant, is the nearest catalog task in kind (adapting a movement to a lasting change in sensorimotor relations), but it is an upper-limb visuomotor task with a different game.
 
 ### Game model
 

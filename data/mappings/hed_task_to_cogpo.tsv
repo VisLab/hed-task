@@ -14,7 +14,7 @@ hedtsk_contextual_cueing	Contextual Cueing Task	none						No implicit-learning o
 hedtsk_delay_discounting	Delay Discounting Task	exact	COGPO_00046	Delay Discounting Task Paradigm	owl	254	1	Same paradigm.
 hedtsk_delayed_match_to_sample	Delayed Match-to-Sample Task	exact	Delayed_Match_To_Sample_Paradigm	Delayed Match To Sample Paradigm	wiki	294	2	On the CogPO wiki; the OWL has only Delayed Non Match To Sample, the Catalog's DNMS variation.
 hedtsk_dictator_game	Dictator Game Task	none						No economic-game or social-decision class in CogPO.
-hedtsk_digit_symbol_substitution	Digit Symbol Substitution Task	none						No processing-speed class in CogPO.
+hedtsk_symbol_substitution	Symbol Substitution Task	none						No processing-speed class in CogPO.
 hedtsk_directed_forgetting	Directed Forgetting Task	none						No intentional-forgetting class; Encoding Paradigm is the nearest phase.
 hedtsk_dot_probe	Dot-Probe Task	none						No attentional-bias class in CogPO.
 hedtsk_effort_based_decision_making	Effort-Based Decision-Making Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no effort paradigm in CogPO.
@@ -24,8 +24,7 @@ hedtsk_face_processing	Face Processing Task	close	COGPO_00057	Face Monitor or Di
 hedtsk_facial_emotion_recognition	Facial Emotion Recognition Task	close	COGPO_00057	Face Monitor or Discrimination Paradigm	owl	345		Emotion discrimination is one case of Face Monitor or Discrimination.
 hedtsk_false_belief	False Belief Task	close	COGPO_00104	Theory of Mind Task Paradigm	owl	248	1	Theory of Mind Task Paradigm is the class; False Belief is its standard instance.
 hedtsk_metamemory_judgment	Metamemory Judgment Task	none						No metacognition class in CogPO.
-hedtsk_finger_tapping	Finger Tapping Task	exact	COGPO_00056	Finger Tapping Paradigm	owl	150	1	Same paradigm.
-hedtsk_fixate	Fixate Task	exact	COGPO_00053	Fixation Paradigm	owl	115	1	Same paradigm.
+hedtsk_rhythmic_movement	Rhythmic Movement Task	close	COGPO_00056	Finger Tapping Paradigm	owl	150	1	Finger Tapping Paradigm is the finger forms of this task.
 hedtsk_free_recall	Free Recall Task	exact	COGPO_00061	Free Word List Recall Paradigm	owl	175	2	Same paradigm.
 hedtsk_go_no_go	Go/No-Go Task	exact	COGPO_00054	Go/No-Go Paradigm	owl	295	1	Same paradigm.
 hedtsk_interoceptive_detection	Interoceptive Detection Task	none						CogPO has an Interoceptive Modality but no interoception paradigm.
@@ -41,7 +40,7 @@ hedtsk_meditation	Meditation Task	none						CogPO has no meditation class.
 hedtsk_memory_span	Memory Span Task	none						No span or spatial working-memory class in CogPO.
 hedtsk_mental_arithmetic	Mental Arithmetic Task	close	COGPO_00036	Counting or Calculation Paradigm	owl	175	1	The CogPO class also covers counting, which this task does not.
 hedtsk_mental_rotation	Mental Rotation Task	exact	COGPO_00077	Mental Rotation Paradigm	owl	276	1	Same paradigm.
-hedtsk_mirror_tracing	Mirror Tracing Task	related	COGPO_00040	Drawing Paradigm	owl	144	1	Drawing Paradigm is the motor act without the mirror-reversal manipulation.
+hedtsk_visuomotor_adaptation	Visuomotor Adaptation Task	related	COGPO_00040	Drawing Paradigm	owl	144	1	Drawing Paradigm is the motor act without the mirror-reversal manipulation.
 hedtsk_mismatch_negativity	Mismatch Negativity Task	close	COGPO_00072	Auditory Oddball Paradigm	owl	98	1	A passive auditory oddball; CogPO has no MMN class and no passive-oddball distinction.
 hedtsk_motor_imagery	Motor Imagery Task	exact	COGPO_00069	Imagined Movement Paradigm	owl	155	1	Same paradigm.
 hedtsk_motor_sequence_learning	Motor Sequence Learning Task	exact	COGPO_00106	Sequence Recall/Learning Paradigm	owl	224	1	Same paradigm.
@@ -70,7 +69,7 @@ hedtsk_ravens_progressive_matrices	Raven's Progressive Matrices Task	related	COG
 hedtsk_reading_the_mind_in_the_eyes	Reading the Mind in the Eyes Task	close	COGPO_00104	Theory of Mind Task Paradigm	owl	248		A theory-of-mind task; False Belief is the class's primary Catalog match.
 hedtsk_remember_know	Remember/Know Task	related	COGPO_00035	Cued Explicit Recognition Paradigm	owl	280		A recognition test with a phenomenological judgement; Cued Explicit Recognition is the nearest class.
 hedtsk_remote_associates	Remote Associates Task	none						No insight or creativity class in CogPO.
-hedtsk_rest	Rest Task	exact	COGPO_00086	Rest Paradigm	owl	135	1	Same paradigm.
+hedtsk_rest	Rest Task	exact	COGPO_00086	Rest Paradigm	owl	135	2	Same paradigm.
 hedtsk_risky_choice	Risky Choice Task	none						CogPO has no risky-choice or gambling class.
 hedtsk_rule_discovery	Rule Discovery Task	none						No CogPO class names this task.
 hedtsk_self_referential_encoding	Self-Referential Encoding Task	related	COGPO_00052	Encoding Paradigm	owl	165		An intentional encoding task with a self-reference manipulation; Encoding Paradigm is the phase, not a task.

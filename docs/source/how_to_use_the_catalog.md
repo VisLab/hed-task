@@ -113,7 +113,7 @@ in HED annotations and dataset metadata is still being decided. For a dataset:
    does not list, model it (next section) and propose it rather than forcing a fit.
 
 Resting runs, fixation blocks and questionnaire blocks are tagged the same way:
-`hedtsk_rest` (eyes open or closed is one of its manipulations), `hedtsk_fixate`, or
+`hedtsk_rest` (eyes open, closed or on a fixation target is one of its manipulations), or
 `hedtsk_take_questionnaire`, with the processes their pages list. Feedback has no task
 identifier of its own; it is an event of the task it belongs to, tagged
 `Task-event-role/Feedback`.

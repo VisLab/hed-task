@@ -46,7 +46,7 @@ A target appears at the left or right edge of the screen, and the participant op
 
 ### Relation to the catalog
 
-**New variant of [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md).** The catalog has no task of cued, executed limb movements recorded for their brain activity; Finger Tapping is the nearest Make a movement task, as in the Guttmann-Flury (2025) model. Here a screen target picks the fist, both fists or both feet, the hand is opened and closed until the target goes, and the measure is the EEG, not tapping rate or timing. It is the executed twin of the imagery runs.
+**New variant of [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md).** The catalog has no task of cued, executed limb movements recorded for their brain activity; Finger Tapping is the nearest Make a movement task, as in the Guttmann-Flury (2025) model. Here a screen target picks the fist, both fists or both feet, the hand is opened and closed until the target goes, and the measure is the EEG, not tapping rate or timing. It is the executed twin of the imagery runs.
 
 The model differs from the base form on 5 answers; they are marked in the table below.
 
@@ -232,6 +232,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Experiment Protocol: "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:" (source: dataset readme)<br>value, Levels: ""BASE1T0": "baseline (eyes open)", "BASE2T0": "baseline (eyes closed)"" (source: dataset sidecar)<br>Each baseline run has a set eye state and no target or task, so the participant holds an instructed state while the recording runs. The instruction itself is not given; that eyes were to be open in one run and closed in the other implies one was given. |
+| Rule: *What is the player told to do with their attention while holding the state?* | <a href="../tasks/vocabulary.html#rule-hold-state-attention-instruction-none">none</a> (default) | none | inferred | The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Neither the paper nor the dataset files mention payment, a reward, a score or an emphasis on speed; nothing is won or lost. |
 | Phases | none | none | inferred | Nothing beyond the two runs is described. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Experiment Protocol: "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:" (source: dataset readme)<br>value, Levels: ""BASE1T0": "baseline (eyes open)", "BASE2T0": "baseline (eyes closed)"" (source: dataset sidecar)<br>Each baseline is one continuous minute with no trials: the README names no target or event in it, and the sidecar has a single code for each baseline run. |
@@ -285,7 +286,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): 2 answers are still `assumed`
 - Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): 5 answers are `stated` only by a dataset file, not by the paper
-- Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): 5 differences from the base form of hedtsk_finger_tapping
+- Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): 5 differences from the base form of hedtsk_rhythmic_movement
 - Executed fist or feet movement, Tasks 1 and 3 (dataset label motion):   rule pacing: 'cued_start', catalog 'self_paced'
 - Executed fist or feet movement, Tasks 1 and 3 (dataset label motion):   rule selection: 'cued', catalog 'fixed'
 - Executed fist or feet movement, Tasks 1 and 3 (dataset label motion):   motivator incentive: ['instructions_only'], catalog ['instructed_emphasis']

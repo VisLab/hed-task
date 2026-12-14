@@ -135,7 +135,7 @@ A red rectangle appears to the left or the right of a fixation cross for 4 s, an
 
 ### Relation to the catalog
 
-**New variant of [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md).** The catalog has no task of cued, executed hand movements for decoding; Finger Tapping is the nearest Make a movement task. Here the whole hand grasps three times in a 4-s window, the hand is chosen by a visual cue on each trial, and the measure is ERD/ERS, not tapping rate or timing. The task is the executed twin of the Motor Imagery base form (hedtsk_motor_imagery), which lists 'the same movement really made' as a comparison condition.
+**New variant of [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md).** The catalog has no task of cued, executed hand movements for decoding; Finger Tapping is the nearest Make a movement task. Here the whole hand grasps three times in a 4-s window, the hand is chosen by a visual cue on each trial, and the measure is ERD/ERS, not tapping rate or timing. The task is the executed twin of the Motor Imagery base form (hedtsk_motor_imagery), which lists 'the same movement really made' as a comparison condition.
 
 The model differs from the base form on 5 answers; they are marked in the table below.
 
@@ -429,7 +429,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Motor imagery of hand grasping (MI):   facet stimulus_type: ['shapes'], catalog ['symbols']
 - Motor imagery of hand grasping (MI):   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
 - Motor execution of hand grasping (ME): 1 answers are still `assumed`
-- Motor execution of hand grasping (ME): 5 differences from the base form of hedtsk_finger_tapping
+- Motor execution of hand grasping (ME): 5 differences from the base form of hedtsk_rhythmic_movement
 - Motor execution of hand grasping (ME):   rule pacing: 'cued_start', catalog 'self_paced'
 - Motor execution of hand grasping (ME):   rule selection: 'cued', catalog 'fixed'
 - Motor execution of hand grasping (ME):   motivator incentive: ['instructions_only'], catalog ['instructed_emphasis']

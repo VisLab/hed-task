@@ -147,7 +147,7 @@ trm_553e73e29cf7d	contextual semantic priming task	1040	1	paradigm	close	task	he
 trm_57c0c34e61fdf	Continuous Performance Task	4		paradigm	close	task	hedtsk_oddball	Oddball Task			The Catalog's continuous performance tests are variations of the Oddball Task
 trm_551f0c294ce23	Continuous Performance Test - AX version	558	1	paradigm	exact	task	hedtsk_ax_continuous_performance	AX Continuous Performance Task			
 tsk_4a57abb9499c7	continuous recognition paradigm	525	3	paradigm	exact	variant	hedtsk_recognition_memory	Recognition Memory Task	hedvar_recognition_memory__continuous_recognition	Continuous Recognition	
-tsk_zaClbCwuCeWt2	Continuous Tapping Task	228		paradigm	close	task	hedtsk_finger_tapping	Finger Tapping Task			Continuous tapping
+tsk_zaClbCwuCeWt2	Continuous Tapping Task	228		paradigm	close	task	hedtsk_rhythmic_movement	Rhythmic Movement Task			Continuous tapping
 trm_5519c85ed1e8d	contour integration task	142	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_551b0bb59173d	contour interpolation task	105	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_502be67697201	contrast detection task	115	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -192,7 +192,7 @@ trm_56674d6aa9faf	Dietary Decisions Task	497	2	paradigm	none						Experimental p
 trm_5272806688e63	Differential Ability Scales	385	9	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da89077f19ae	digit cancellation task	190	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_4a57abb949a0d	digit span task	218	4	paradigm	exact	variant	hedtsk_memory_span	Memory Span Task	hedvar_memory_span__original_form	Spoken Digit Span	The Spoken Digit Span variation of the Memory Span Task
-tsk_4a57abb949a25	digit/symbol coding test	370	4	paradigm	close	task	hedtsk_digit_symbol_substitution	Digit Symbol Substitution Task			Digit/symbol coding
+tsk_4a57abb949a25	digit/symbol coding test	370	4	paradigm	close	task	hedtsk_symbol_substitution	Symbol Substitution Task			Digit/symbol coding
 trm_566747c3d757f	Dimensions task	614		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da87f383435b	directed forgetting task	275	4	paradigm	exact	task	hedtsk_directed_forgetting	Directed Forgetting Task			Primary match from hed_task_to_atlas.tsv
 trm_55217a446eb3b	Discourse content questions	4	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -257,11 +257,11 @@ trm_4f241fe40a950	fame judgment task	132		paradigm	none						Experimental paradi
 trm_59cd03eeeab30	Fictitious event ordering	303		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_551b0d687ee33	figure ground task	75		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4c898da401420	film viewing	107		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4c898f079d05e	finger tapping task	70	3	paradigm	exact	task	hedtsk_finger_tapping	Finger Tapping Task			Primary match from hed_task_to_atlas.tsv
+trm_4c898f079d05e	finger tapping task	70	3	paradigm	close	task	hedtsk_rhythmic_movement	Rhythmic Movement Task			Atlas entry is finger tapping, the finger forms of this task
 trm_4f24226fa2903	Fitts task	201	1	paradigm	none						Fitts law pointing, not finger tapping
 trm_56ab12e0f1a61	Five Facet Mindfulness Questionnaire	105	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 tsk_qBdQueJHSouuF	Five-Trial Adjusting Delay Discounting Task	836	1	paradigm	exact	task	hedtsk_delay_discounting	Delay Discounting Task			A named edition of the task, listed among its aliases.
-trm_4c898f72228f3	fixation task	35	5	paradigm	exact	task	hedtsk_fixate	Fixate Task			
+trm_4c898f72228f3	fixation task	35	5	paradigm	exact	variant	hedtsk_rest	Rest Task	hedvar_rest__fixation_cross_block	Fixation Cross Block	The Fixation Cross Block variation of the Rest Task
 trm_4c898f8f297ac	flashing checkerboard	38		imaging_protocol	none						Imaging protocol label, not an experimental paradigm
 trm_4c898fad429ed	flexion/extension	81	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_qsprWaphqkwim	fMRI Facial Emotion Paradigm	728	2	imaging_protocol	none						Imaging protocol label, not an experimental paradigm
@@ -406,7 +406,7 @@ tsk_4a57abb949bb1	Mini Mental State Examination	452	1	paradigm	none						Experim
 trm_4fbd2d71adf87	minimal feature match task 	155		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_55a6c80b2c1d6	Minnesota Multiphasic Personality Inventory	555		questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_5176cf2c19e89	mirror reading task	114		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4f244a67d5b17	mirror tracing task	99		paradigm	exact	task	hedtsk_mirror_tracing	Mirror Tracing Task			Primary match from hed_task_to_atlas.tsv
+trm_4f244a67d5b17	mirror tracing task	99		paradigm	close	task	hedtsk_visuomotor_adaptation	Visuomotor Adaptation Task			Atlas entry is mirror tracing, the mirror forms of this task
 trm_4e8dd3dfd9fff	mixed event-related probe	280		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4cacee4a1d875	mixed gambles task	457	10	paradigm	close	task	hedtsk_risky_choice	Risky Choice Task			Mixed gambles (gains and losses), a form of risky choice
 tsk_RXmB56vrYW66T	Mnemonic similarity task	464		paradigm	close	task	hedtsk_recognition_memory	Recognition Memory Task			The Mnemonic Similarity forms of the Recognition Memory Task
@@ -732,7 +732,7 @@ trm_4c8a840d6f969	subjective emotional picture discrimination	189	1	paradigm	non
 trm_552184243d7ab	Surface properties of object paradigms	183	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da86cfe8cf1b	sustained attention to response task	118	3	paradigm	exact	variant	hedtsk_go_no_go	Go/No-Go Task	hedvar_go_no_go__digit_sart	Digit SART	The Digit SART variation of the Go/No-Go Task
 trm_50b66c50ca2ac	Symbol Counter Task	825		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-tsk_4a57abb949e44	symbol-digit substitution	491		paradigm	exact	task	hedtsk_digit_symbol_substitution	Digit Symbol Substitution Task			Primary match from hed_task_to_atlas.tsv
+tsk_4a57abb949e44	symbol-digit substitution	491		paradigm	exact	task	hedtsk_symbol_substitution	Symbol Substitution Task			Primary match from hed_task_to_atlas.tsv
 tsk_4a57abb949e5b	Symptom Checklist-90-Revised 	274	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_5873e2469dd0d	synatcting and semantic fMRI task paradigm	667		imaging_protocol	none						Imaging protocol label, not an experimental paradigm
 trm_4e31d031bc8c2	synchrony judgment task	183	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -740,7 +740,7 @@ tsk_4a57abb949e7c	syntactic acceptability judgement task	158	3	paradigm	none				
 trm_4c8a842512a33	syntactic discrimination	194	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4f244a453522b	syntactic task	63		paradigm	related	task	hedtsk_language_comprehension	Language Comprehension Task			Generic syntactic task
 trm_4c8a843d8d352	tactile monitor/discrimination	336	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_534692ef3b5df	Tapping task	288		paradigm	close	task	hedtsk_finger_tapping	Finger Tapping Task			Generic tapping
+trm_534692ef3b5df	Tapping task	288		paradigm	close	task	hedtsk_rhythmic_movement	Rhythmic Movement Task			Generic tapping
 trm_4f242499b8952	target detection task	297	3	paradigm	related	task	hedtsk_rapid_serial_visual_presentation	Rapid Serial Visual Presentation Task			Generic target detection
 trm_566745bbf272a	task switching (3x2)	549	1	paradigm	close	task	hedtsk_task_switching	Task Switching Task			3x2 design
 tsk_n4koOyLJMyobG	task-set learning	205		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog

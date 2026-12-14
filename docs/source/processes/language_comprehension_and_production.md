@@ -218,7 +218,7 @@ Extraction of linguistic content from the acoustic speech signal, including phon
 
 Planning and articulation of spoken output; the motor component of articulation is covered under vocal-motor control in Motor Preparation, Timing, and Execution.
 
-**Tasks that engage this process:** [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Priming Task](../tasks/hedtsk_priming.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Trail Making Task](../tasks/hedtsk_trail_making.md), [Verb Generation Task](../tasks/hedtsk_verb_generation.md)
+**Tasks that engage this process:** [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Priming Task](../tasks/hedtsk_priming.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md), [Trail Making Task](../tasks/hedtsk_trail_making.md), [Verb Generation Task](../tasks/hedtsk_verb_generation.md)
 
 **Fundamental references**
 

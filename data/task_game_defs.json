@@ -941,7 +941,23 @@
       "name": "Hold a state",
       "what_the_player_does": "The player keeps a bodily or mental state as instructed while the recording runs.",
       "boundary": "Nothing is presented that calls for a response and nothing is reported; holding the instructed state is the whole job (rest, fixation, meditation). A state that takes its own course with no instruction, such as sleep, is Be observed.",
-      "rules": []
+      "rules": [
+        {
+          "rule": "attention_instruction",
+          "question": "What is the player told to do with their attention while holding the state?",
+          "default": "none",
+          "values": [
+            {
+              "value": "none",
+              "definition": "No instruction about attention or thought: the player stays awake and still, the eyes closed or on a fixation target (rest)."
+            },
+            {
+              "value": "directed",
+              "definition": "Attention or thought is directed and kept in a set way: on an object such as the breath or a mantra, on a feeling to cultivate, or in open monitoring of whatever arises (meditation), or on a kind of thought, such as recalling past events (instructed mind wandering)."
+            }
+          ]
+        }
+      ]
     },
     {
       "game_type": "be_observed",

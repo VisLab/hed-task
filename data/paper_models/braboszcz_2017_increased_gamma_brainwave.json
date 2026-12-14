@@ -206,7 +206,15 @@
         ],
         "reasoning": "The participant keeps an instructed mental state, attention on the breath and then a meditative practice, for the whole recording. Nothing is presented that calls for a response and nothing is reported during the block; the ratings come in a separate questionnaire afterwards. That is the boundary of hold_state. imagine_action does not fit: there are no cues calling for an imagined action, only one state held through each 10-minute sub-block, which its boundary assigns to hold_state. The switch from breath focus to the tradition practice after 10 minutes changes the state to be held; it is recorded as a manipulation."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "directed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Attention is kept on the breath and then on a meditative practice."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -744,7 +752,15 @@
         ],
         "reasoning": "The participant keeps an instructed mental activity, recalling non-emotional autobiographical events, for the whole recording, with nothing presented and nothing reported during it. The Discussion describes the same block as letting the mind wander freely through those memories; on either reading it is one instructed state held for the block. That is hold_state. imagine_action (thinking) is not chosen because there are no cues for separate imagined acts: one instruction holds for the whole block, which its boundary assigns to hold_state. report_on_self does not fit because the memories are not reported; the ratings come in a separate questionnaire afterwards."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "directed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Thought is directed to recalling autobiographical events."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [

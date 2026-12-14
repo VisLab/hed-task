@@ -142,7 +142,15 @@
         ],
         "reasoning": "The participant sits with the eyes open for 4 minutes while EEG is recorded, with nothing presented and nothing to answer; that is the instructed resting state of Hold a state. The paper does not give the instruction, but a resting-state recording is one in which the participant is asked to sit and rest, and the recording was made in the laboratory, not on a ward, so it is not Be observed."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -837,7 +845,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no walking or locomotion task. Its Make a movement tasks (hedtsk_finger_tapping, hedtsk_mirror_tracing, hedtsk_motor_sequence_learning) are hand movements, and walking appears only as an imagined movement in a variant of Motor Imagery (hedvar_motor_imagery__imagined_walking_with_exoskeleton). Proposed new task: steady walking (on a treadmill or over ground) while brain activity is recorded."
+        "note": "The catalog has no walking or locomotion task. Its Make a movement tasks (hedtsk_rhythmic_movement, hedtsk_visuomotor_adaptation, hedtsk_motor_sequence_learning) are hand movements, and walking appears only as an imagined movement in a variant of Motor Imagery (hedvar_motor_imagery__imagined_walking_with_exoskeleton). Proposed new task: steady walking (on a treadmill or over ground) while brain activity is recorded."
       },
       "processes": [
         {

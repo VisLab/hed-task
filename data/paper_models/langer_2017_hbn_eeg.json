@@ -279,7 +279,15 @@
         ],
         "reasoning": "Nothing calls for a response."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -951,8 +959,8 @@
       "material": "Four peripheral vertical-grating disks (radius 2 degrees) at 5 degrees eccentricity, at polar angles of 20 degrees above and 45 degrees below the horizontal meridian, flickering at 25 Hz with the upper disks in opposite phase to the lower, with or without a full-contrast grating surround that is parallel or orthogonal to them, around a central fixation spot.",
       "combined_with": [
         {
-          "game_type": "",
-          "task": "hedtsk_fixate",
+          "game_type": "hold_state",
+          "task": "",
           "how": "throughout",
           "note": "The only instruction is to keep fixation on the central spot."
         }
@@ -1976,8 +1984,8 @@
       "material": "Two overlaid gratings tilted left and right in an annulus around a central fixation dot, flickering at 20 and 25 Hz from a 50% contrast baseline; smiley and sad faces as feedback; a recorded warning voice.",
       "combined_with": [
         {
-          "game_type": "",
-          "task": "hedtsk_fixate",
+          "game_type": "hold_state",
+          "task": "",
           "how": "throughout",
           "note": "Participant Instructions: 'Fixate on the central dot.'"
         }
@@ -3366,7 +3374,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_visual_search",
         "hedvar_id": "",
-        "note": "The procedure is a visual search (is a target among the items, yes or no), with the targets shown beside each row and the score taken as rows done in a time limit. hedtsk_digit_symbol_substitution shares the purpose (processing speed) and the timed page format but its job is to write the symbol paired with a digit from a key (rule_asks generate), which does not happen here."
+        "note": "The procedure is a visual search (is a target among the items, yes or no), with the targets shown beside each row and the score taken as rows done in a time limit. hedtsk_symbol_substitution shares the purpose (processing speed) and the timed page format but its job is to write the symbol paired with a digit from a key (rule_asks generate), which does not happen here."
       },
       "processes": [
         {

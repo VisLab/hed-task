@@ -179,7 +179,8 @@ but they are needed to compare two tasks or to rebuild one.
   type, and the way the two are combined: in quick
   succession, throughout, interleaved, inserted or chained. The main game is the one the
   task's measure comes from. Holding the eyes on a fixation point while a cueing task
-  is played is the Fixate Task combined `throughout`; verifying an equation between the
+  is played is the game of holding a state, as in the fixation form of the Rest Task,
+  combined `throughout`; verifying an equation between the
   items of a memory list, in the Operation Span Task, is a game of responding under a
   rule combined `interleaved`.
 

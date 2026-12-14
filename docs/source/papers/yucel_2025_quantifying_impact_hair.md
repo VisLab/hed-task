@@ -60,6 +60,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | stated | Methods, Experimental paradigms: "During the resting-state measurement, participants were instructed to remain as still and mentally idle as possible."<br>The participant is told to keep still and mentally idle; nothing is presented and nothing is reported, so the whole job is to hold an instructed state. |
+| Rule: *What is the player told to do with their attention while holding the state?* | <a href="../tasks/vocabulary.html#rule-hold-state-attention-instruction-none">none</a> (default) | none | inferred | The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | The paper mentions no reward or payment tied to the rest runs; the participant rests because asked to. |
 | Phases | none | none | inferred | Each run is one unbroken rest period. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | stated | Methods, Experimental paradigms: "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task."<br>Each rest run is a single 3-min recording with no trials. |
@@ -121,7 +122,7 @@ The participant sits in front of a screen holding a rubber ball in each hand. A 
 
 ### Relation to the catalog
 
-**New variant of [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md).** The nearest catalog task is the Finger Tapping Task, the simple repeated motor task used to map motor cortex, which the paper calls a widely used motor task in fNIRS. Here the whole hand squeezes a rubber ball instead of a finger tapping a key, a word cue names the hand on each trial, and left and right trials are interleaved in fixed-time trials rather than blocks. The hand-grasping execution task of hed-task data/paper_models/guttmann_flury_2025_dataset_combining_eeg.json is matched the same way.
+**New variant of [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md).** The nearest catalog task is the Finger Tapping Task, the simple repeated motor task used to map motor cortex, which the paper calls a widely used motor task in fNIRS. Here the whole hand squeezes a rubber ball instead of a finger tapping a key, a word cue names the hand on each trial, and left and right trials are interleaved in fixed-time trials rather than blocks. The hand-grasping execution task of hed-task data/paper_models/guttmann_flury_2025_dataset_combining_eeg.json is matched the same way.
 
 The model differs from the base form on 5 answers; they are marked in the table below.
 
@@ -202,7 +203,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Resting state, runs 1 and 2 (dataset labels 001RestingLH, 002RestingRH, 003RestingLH, 004RestingRH): 1 answers are still `assumed`
 - Resting state, runs 1 and 2 (dataset labels 001RestingLH, 002RestingRH, 003RestingLH, 004RestingRH): 0 differences from the base form of hedtsk_rest
 - Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH): 1 answers are still `assumed`
-- Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH): 5 differences from the base form of hedtsk_finger_tapping
+- Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH): 5 differences from the base form of hedtsk_rhythmic_movement
 - Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH):   rule pacing: 'cued_start', catalog 'self_paced'
 - Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH):   rule selection: 'cued', catalog 'fixed'
 - Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH):   motivator incentive: ['instructions_only'], catalog ['instructed_emphasis']

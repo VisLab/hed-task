@@ -395,7 +395,15 @@
         ],
         "reasoning": "The participant keeps an instructed eye state and gaze while the recording runs; the voice prompts say only which state to hold and call for no response, which is Hold a state. An eyes-open block with a fixation cross is rest, not a separate fixation game."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -4039,7 +4047,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_visual_search",
         "hedvar_id": "",
-        "note": "A visual search (is a target among the items, yes or no) with the targets shown beside each row and a timed page format. hedtsk_digit_symbol_substitution shares the purpose (processing speed) but its job is to write a paired symbol, which does not happen here."
+        "note": "A visual search (is a target among the items, yes or no) with the targets shown beside each row and a timed page format. hedtsk_symbol_substitution shares the purpose (processing speed) but its job is to write a paired symbol, which does not happen here."
       },
       "processes": [
         {

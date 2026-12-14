@@ -45,7 +45,7 @@ A white cue at the center of a 5 x 5 grid of dots glides up, down, left or right
 
 ### Relation to the catalog
 
-**New task; compared with the variant "Prism Adaptation Analog" of [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md).** No catalog task is a cued reach: the catalog's Make a movement tasks are Finger Tapping, Motor Sequence Learning and Mirror Tracing. The nearest is the Prism Adaptation Analog variant of Mirror Tracing, the only catalog entry whose movement is a reach to a target (register candidate cand_produce_movement__movement__reach_to_target), named here only for comparison: its point is adapting to a shifted view of the hand, while here the hand is not seen at all and the reach copies a demonstrated direction, speed and extent. A center-out reaching task, with variants for cued speed and distance, would be a new catalog task.
+**New task; compared with the variant "Prism Adaptation Analog" of [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md).** No catalog task is a cued reach: the catalog's Make a movement tasks are Finger Tapping, Motor Sequence Learning and Mirror Tracing. The nearest is the Prism Adaptation Analog variant of Mirror Tracing, the only catalog entry whose movement is a reach to a target (register candidate cand_produce_movement__movement__reach_to_target), named here only for comparison: its point is adapting to a shifted view of the hand, while here the hand is not seen at all and the reach copies a demonstrated direction, speed and extent. A center-out reaching task, with variants for cued speed and distance, would be a new catalog task.
 
 The model differs from that variant on 3 answers; they are marked in the table below.
 
@@ -87,7 +87,7 @@ and *no value fits* means the answer was left empty.
 
 ### Combined games
 
-- Fixate Task, throughout. The participant follows the moving cue with the eyes and then keeps the eyes on the stopped cue while the hand moves, to keep eye and hand movements apart and limit saccades during the reach. Following the moving cue is smooth pursuit rather than fixation; the vocabulary has no separate task for it.
+- hold state, throughout. The participant follows the moving cue with the eyes and then keeps the eyes on the stopped cue while the hand moves, to keep eye and hand movements apart and limit saccades during the reach. Following the moving cue is smooth pursuit rather than fixation; the vocabulary has no separate task for it.
 
 ### Procedure, manipulations and measurements
 
@@ -156,7 +156,7 @@ Not stated in the paper: the cue's shape and size, the screen size and viewing d
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Four-direction center-out reaching with quick or slow speed and near or far distance: 3 differences from hedvar_mirror_tracing__prism_adaptation_analog
+- Four-direction center-out reaching with quick or slow speed and near or far distance: 3 differences from hedvar_visuomotor_adaptation__prism_adaptation_analog
 - Four-direction center-out reaching with quick or slow speed and near or far distance:   rule selection: 'demonstrated', catalog 'fixed'
 - Four-direction center-out reaching with quick or slow speed and near or far distance:   facet trial_structure: ['deadline_trials', 'interleaved_trials', 'self_paced_trials'], catalog ['self_paced_trials']
-- Four-direction center-out reaching with quick or slow speed and near or far distance:   combined_with: [('hedtsk_fixate', 'throughout')], catalog []
+- Four-direction center-out reaching with quick or slow speed and near or far distance:   combined_with: [('hold_state', 'throughout')], catalog []

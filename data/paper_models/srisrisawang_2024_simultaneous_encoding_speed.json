@@ -567,8 +567,8 @@
       "material": "A 5 x 5 grid of dots on a monitor with a white cue that moves from the center to a near or far dot (and back) and turns green or red as feedback; the right hand, holding a computer mouse with a marker on the index finger, moves inside a covered box where a camera tracks it; a stripe of fabric tape on the desk in front of the box is the resting place for the base of the hand and the tracking boundary.",
       "combined_with": [
         {
-          "game_type": "",
-          "task": "hedtsk_fixate",
+          "game_type": "hold_state",
+          "task": "",
           "how": "throughout",
           "note": "The participant follows the moving cue with the eyes and then keeps the eyes on the stopped cue while the hand moves, to keep eye and hand movements apart and limit saccades during the reach. Following the moving cue is smooth pursuit rather than fixation; the vocabulary has no separate task for it."
         }
@@ -817,8 +817,8 @@
       ],
       "catalog_match": {
         "relation": "new_task",
-        "hedtsk_id": "hedtsk_mirror_tracing",
-        "hedvar_id": "hedvar_mirror_tracing__prism_adaptation_analog",
+        "hedtsk_id": "hedtsk_visuomotor_adaptation",
+        "hedvar_id": "hedvar_visuomotor_adaptation__prism_adaptation_analog",
         "note": "No catalog task is a cued reach: the catalog's Make a movement tasks are Finger Tapping, Motor Sequence Learning and Mirror Tracing. The nearest is the Prism Adaptation Analog variant of Mirror Tracing, the only catalog entry whose movement is a reach to a target (register candidate cand_produce_movement__movement__reach_to_target), named here only for comparison: its point is adapting to a shifted view of the hand, while here the hand is not seen at all and the reach copies a demonstrated direction, speed and extent. A center-out reaching task, with variants for cued speed and distance, would be a new catalog task."
       },
       "processes": [

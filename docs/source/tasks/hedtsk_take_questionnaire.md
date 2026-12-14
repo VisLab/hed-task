@@ -5,20 +5,17 @@
 
 **Also known as:** Questionnaire Block, Questionnaire Administration, Self-Report Block, Survey
 
-A self-report instrument is administered as a block of the session, before, between or after task blocks. Items are presented on paper, on screen or read aloud, and the participant answers each in the instrument's response format. There is no time pressure and no stimulus other than the items themselves. The Catalog does not list instruments as tasks; answering one is this task, and which instrument was used is a parameter of it. Each item is a stimulus and each answer a response, but no answer is correct. To answer, the participant reads and understands the item, recalls what is relevant from their own experience, judges how it applies to them, and picks the response option that fits. A computerized administration records when each item was shown and answered.
+The participant reads or hears the items of a self-report questionnaire and answers each in the instrument's response format, as a block before, between or after task blocks, with no time pressure. No answer is correct: to respond, the participant understands the item, recalls what is relevant from their own experience, judges how it applies to them and picks the option that fits. The instrument used is a parameter of the task, not a variation of it.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participant reads or hears each item of a questionnaire and records a response to it, in the instrument's format, with no time pressure.
+- Does: The participant reads or hears each item of a questionnaire and records a response to it, in the instrument's format, with no time pressure.
+- Compares: Answers and scale scores of one person or group against another's, or before a task block against after it (there is no contrast between kinds of trial).
 - Game type: <a href="vocabulary.html#game-report-on-self">Report on yourself</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: The items of a self-report instrument, on paper, on screen or read aloud, with the instrument's response options.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -49,6 +46,12 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -57,13 +60,15 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-interviewer-administered-questionnaire"></span>Interviewer-Administered Questionnaire
-  - An interviewer reads each item aloud and the participant answers in speech, the interviewer recording the answers.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - An interviewer reads each item aloud and the participant answers in speech, and the interviewer records the answers.
+  - - Compares: Answers given aloud to an interviewer against answers recorded on a screen, or across people or groups.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
-* - <span id="variation-take-questionnaire-task-original-form"></span>Take Questionnaire Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+* - <span id="variation-on-screen-questionnaire"></span>On-Screen Questionnaire
+  - Each item appears on a screen with its response options, and the participant answers with a key press or a tap at their own pace; the time of each answer can be recorded.
+  - - Compares: Answers and scale scores across people or groups, or before against after a task block.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 

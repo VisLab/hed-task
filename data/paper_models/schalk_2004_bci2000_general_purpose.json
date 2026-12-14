@@ -606,7 +606,7 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_finger_tapping",
+        "hedtsk_id": "hedtsk_rhythmic_movement",
         "hedvar_id": "",
         "note": "The catalog has no task of cued, executed limb movements recorded for their brain activity; Finger Tapping is the nearest Make a movement task, as in the Guttmann-Flury (2025) model. Here a screen target picks the fist, both fists or both feet, the hand is opened and closed until the target goes, and the measure is the EEG, not tapping rate or timing. It is the executed twin of the imagery runs."
       },
@@ -1182,7 +1182,15 @@
         ],
         "reasoning": "Each baseline run has a set eye state and no target or task, so the participant holds an instructed state while the recording runs. The instruction itself is not given; that eyes were to be open in one run and closed in the other implies one was given."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [

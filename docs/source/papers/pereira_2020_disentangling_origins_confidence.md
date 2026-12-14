@@ -364,7 +364,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   facet stimulus_type: ['random_dots', 'tones'], catalog ['random_dots']
 - Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   facet trial_structure: ['adaptive_trials', 'blocked_trials', 'deadline_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
-- Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   combined_with: [('report_on_self', 'inserted')], catalog [('hedtsk_fixate', 'throughout')]
+- Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   combined_with: [('report_on_self', 'inserted')], catalog [('hold_state', 'throughout')]
 - Observation condition: confidence rating for an observed decision (dataset task label main): 1 answers are still `assumed`
 - Observation condition: confidence rating for an observed decision (dataset task label main): 2 differences from the base form of hedtsk_interoceptive_detection
 - Observation condition: confidence rating for an observed decision (dataset task label main):   facet stimulus_modality: ['visual'], catalog ['somatic']
@@ -373,4 +373,4 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Simultaneous choice and confidence condition (follow-up experiment 1): 3 differences from the base form of hedtsk_random_dot_kinematogram
 - Simultaneous choice and confidence condition (follow-up experiment 1):   rule competitor: 'none', catalog 'noise_or_mask'
 - Simultaneous choice and confidence condition (follow-up experiment 1):   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Simultaneous choice and confidence condition (follow-up experiment 1):   combined_with: [], catalog [('hedtsk_fixate', 'throughout')]
+- Simultaneous choice and confidence condition (follow-up experiment 1):   combined_with: [], catalog [('hold_state', 'throughout')]

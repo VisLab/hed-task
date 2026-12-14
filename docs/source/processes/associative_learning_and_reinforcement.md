@@ -14,7 +14,7 @@ This category contains 13 processes.
 
 Learning of co-occurrence relations between stimuli or between stimuli and responses.
 
-**Tasks that engage this process:** [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Category Learning Task](../tasks/hedtsk_category_learning.md), [Causal Learning Task](../tasks/hedtsk_causal_learning.md), [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md), [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md)
+**Tasks that engage this process:** [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Category Learning Task](../tasks/hedtsk_category_learning.md), [Causal Learning Task](../tasks/hedtsk_causal_learning.md), [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md)
 
 **Further references**
 

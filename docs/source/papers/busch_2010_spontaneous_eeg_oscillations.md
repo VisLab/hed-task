@@ -148,4 +148,4 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Cued detection of threshold light flashes:   rule response_demand: 'withhold_on_some', catalog 'always_respond'
 - Cued detection of threshold light flashes:   facet stimulus_type: ['lights', 'symbols'], catalog ['shapes', 'symbols']
 - Cued detection of threshold light flashes:   facet trial_structure: ['adaptive_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Cued detection of threshold light flashes:   combined_with: [], catalog [('hedtsk_fixate', 'throughout')]
+- Cued detection of threshold light flashes:   combined_with: [], catalog [('hold_state', 'throughout')]

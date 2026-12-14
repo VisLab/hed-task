@@ -31,7 +31,7 @@ own anchor, which the task pages link to. The source files are
 ## Game rules
 
 Each game type has its own rules. A rule a task does not state takes its default; a
-task states a rule only to give another answer. 5 game types have no rules: Solve a puzzle, Find the way, Report on yourself, Hold a state, Be observed.
+task states a rule only to give another answer. 4 game types have no rules: Solve a puzzle, Find the way, Report on yourself, Be observed.
 
 ### Respond under a rule
 
@@ -398,6 +398,17 @@ Rules of the game type `keep_control`.
 | <span id="rule-keep-control-challenge-moving-target"></span>`moving_target` | The player follows something that moves, such as a lead vehicle kept at a fixed distance or a target tracked with a cursor. |
 | <span id="rule-keep-control-challenge-hazards-and-goals"></span>`hazards_and_goals` | The scene holds things to avoid and things to collect or hit, and the player deals with them as they come. |
 | <span id="rule-keep-control-challenge-reach-target"></span>`reach_target` | The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display. |
+
+### Hold a state
+
+Rules of the game type `hold_state`.
+
+<span id="rule-hold-state-attention-instruction"></span>**What is the player told to do with their attention while holding the state?** Rule `attention_instruction`, default `none`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-hold-state-attention-instruction-none"></span>`none` | No instruction about attention or thought: the player stays awake and still, the eyes closed or on a fixation target (rest). |
+| <span id="rule-hold-state-attention-instruction-directed"></span>`directed` | Attention or thought is directed and kept in a set way: on an object such as the breath or a mantra, on a feeling to cultivate, or in open monitoring of whatever arises (meditation), or on a kind of thought, such as recalling past events (instructed mind wandering). |
 
 ## Game motivators
 

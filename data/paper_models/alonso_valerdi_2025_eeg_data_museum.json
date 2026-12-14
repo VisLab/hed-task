@@ -142,7 +142,15 @@
         ],
         "reasoning": "The paper calls the first recording the resting state and a one-minute baseline; nothing is presented and nothing is reported, so it is an instructed rest, which is Hold a state. The paper does not give the instruction itself; that the participant was asked to rest is inferred from the words resting state."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [

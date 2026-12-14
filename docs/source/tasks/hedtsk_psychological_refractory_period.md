@@ -5,14 +5,15 @@
 
 **Also known as:** PRP, Psychological Refractory Period
 
-Two stimuli are presented in rapid succession (S1 then S2, separated by a variable stimulus onset asynchrony or SOA), each requiring its own speeded response (R1 and R2). The robust finding is that R2 is slowed as the SOA decreases - the psychological refractory period effect - because central response-selection processes for S2 must wait until response selection for S1 is complete. Pashler (1994) provided the definitive review establishing the central bottleneck model: perceptual processing and motor execution can overlap between tasks, but response selection (choosing which response to make) represents a serial bottleneck. The PRP paradigm remains the primary tool for mapping the architecture of cognitive processing stages and understanding the limits of multitasking.
+Two stimuli are presented in quick succession, separated by a variable interval (the stimulus onset asynchrony, SOA), and each needs its own speeded response. The response to the second stimulus is slowed as the interval shortens, because the stage in which a response is chosen can serve only one stimulus at a time. The slowing shows the limits of doing two things at once and where in processing they arise.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Two stimuli requiring separate speeded responses are presented in rapid succession with a variable stimulus-onset asynchrony (SOA). Both responses are required. Optional: Thousands of trials are run across several sessions to see whether the second-response slowing shrinks with practice.
+- Does: Two or more stimuli that each need a separate speeded response are presented in rapid succession, with a variable stimulus onset asynchrony (SOA). A response is required to every stimulus. Optional: thousands of trials are run across several sessions to see whether the slowing of the second response shrinks with practice.
+- Compares: Responses to the second stimulus when it follows the first closely (short SOA) against when it follows it after a long delay.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
@@ -21,9 +22,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: Two stimuli in rapid succession at a variable onset asynchrony, each calling for its own speeded response.
+- Combined with: <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A second speeded classification whose stimulus follows the first at a varied short interval)
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -54,6 +53,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -61,31 +65,31 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
+* - <span id="variation-auditory-visual-prp"></span>Auditory-Visual PRP
+  - One stimulus, such as a tone, is classified with a key press, and a second, such as a digit or letter, follows after a varied short interval and is classified with another response; both are made as fast as possible.
+  - - Compares: Second responses at short intervals against second responses at long intervals.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-prp-with-ideomotor-compatible-tasks"></span>PRP with Ideomotor-Compatible Tasks
-  - The two tasks are chosen so that the response naturally matches the stimulus, for example saying "A" on hearing "A" or pressing the key under a touched finger.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
+  - The two tasks are chosen so that each response naturally matches its stimulus, for example saying "A" on hearing "A", or pressing the key under a touched finger.
+  - - Compares: Second responses at short against long intervals, with ideomotor-compatible tasks against the usual arbitrary stimulus-response mappings.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
-    - Combined with: <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A second speeded classification whose stimulus follows the first at a varied short interval)
     - Also engages: [Somatosensory perception](../processes/face_and_object_perception.md#hed-somatosensory-perception)
-* - <span id="variation-psychological-refractory-period-task-original-form"></span>Psychological Refractory Period Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Combined with: <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A second speeded classification whose stimulus follows the first at a varied short interval)
 * - <span id="variation-triple-task-prp"></span>Triple-Task PRP
-  - Three stimuli arrive in quick succession within one trial, and each needs its own response, so three responses overlap instead of two.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - Three stimuli arrive in quick succession within one trial and each needs its own response, so three responses overlap instead of two.
+  - - Compares: Second and third responses at short intervals against the same responses at long intervals.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Combined with: <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (Second speeded classification); <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (Third speeded classification)
 * - <span id="variation-visual-visual-prp"></span>Visual-Visual PRP
-  - Both stimuli are visual, shown at different positions, for example a colored patch then a letter.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - Both stimuli are visual and appear at different positions, for example a colored patch and then a letter, each needing its own speeded key press.
+  - - Compares: Second responses at short intervals against second responses at long intervals, with both tasks visual.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Combined with: <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A second speeded classification whose stimulus follows the first at a varied short interval)
 ```
 
 ## Key references

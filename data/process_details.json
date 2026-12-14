@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 99,
+  "total_tasks": 98,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -195,10 +195,6 @@
           "canonical_name": "Contextual Cueing Task"
         },
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
           "hedtsk_id": "hedtsk_implicit_association",
           "canonical_name": "Implicit Association Task"
         },
@@ -217,6 +213,10 @@
         {
           "hedtsk_id": "hedtsk_stop_signal",
           "canonical_name": "Stop-Signal Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         }
       ],
       "task_count": 10,
@@ -1210,10 +1210,6 @@
           "canonical_name": "Contextual Cueing Task"
         },
         {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
-        },
-        {
           "hedtsk_id": "hedtsk_instrumental_conditioning",
           "canonical_name": "Instrumental Conditioning Task"
         },
@@ -1252,6 +1248,10 @@
         {
           "hedtsk_id": "hedtsk_psychomotor_vigilance",
           "canonical_name": "Psychomotor Vigilance Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
         },
         {
           "hedtsk_id": "hedtsk_sensory_masking",
@@ -2813,8 +2813,8 @@
           "canonical_name": "AX Continuous Performance Task"
         },
         {
-          "hedtsk_id": "hedtsk_fixate",
-          "canonical_name": "Fixate Task"
+          "hedtsk_id": "hedtsk_rest",
+          "canonical_name": "Rest Task"
         },
         {
           "hedtsk_id": "hedtsk_task_switching",
@@ -4412,16 +4412,8 @@
           "canonical_name": "Biological Motion Perception Task"
         },
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
           "hedtsk_id": "hedtsk_face_processing",
           "canonical_name": "Face Processing Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
         },
         {
           "hedtsk_id": "hedtsk_interoceptive_detection",
@@ -4464,8 +4456,16 @@
           "canonical_name": "Recognition Memory Task"
         },
         {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
+        },
+        {
           "hedtsk_id": "hedtsk_sensory_masking",
           "canonical_name": "Sensory Masking Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_useful_field_of_view",
@@ -4650,16 +4650,16 @@
           "canonical_name": "Category Learning Task"
         },
         {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
-        },
-        {
           "hedtsk_id": "hedtsk_motor_sequence_learning",
           "canonical_name": "Motor Sequence Learning Task"
         },
         {
           "hedtsk_id": "hedtsk_serial_reaction_time",
           "canonical_name": "Serial Reaction Time Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         }
       ],
       "task_count": 5,
@@ -4944,8 +4944,8 @@
           "canonical_name": "Language Comprehension Task"
         },
         {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
@@ -5523,10 +5523,6 @@
           "canonical_name": "Eriksen Flanker Task"
         },
         {
-          "hedtsk_id": "hedtsk_fixate",
-          "canonical_name": "Fixate Task"
-        },
-        {
           "hedtsk_id": "hedtsk_go_no_go",
           "canonical_name": "Go/No-Go Task"
         },
@@ -5549,6 +5545,10 @@
         {
           "hedtsk_id": "hedtsk_oddball",
           "canonical_name": "Oddball Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rest",
+          "canonical_name": "Rest Task"
         },
         {
           "hedtsk_id": "hedtsk_simon",
@@ -6679,10 +6679,6 @@
       "definition": "Planning and articulation of spoken output; the motor component of articulation is covered under vocal-motor control in Motor Preparation, Timing, and Execution.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
           "hedtsk_id": "hedtsk_phonological_awareness",
           "canonical_name": "Phonological Awareness Task"
         },
@@ -6697,6 +6693,10 @@
         {
           "hedtsk_id": "hedtsk_stroop",
           "canonical_name": "Stroop Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_trail_making",
@@ -7940,12 +7940,12 @@
       "definition": "Retrieval of items without an external cue provided at test (free or cued recall).",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
           "hedtsk_id": "hedtsk_free_recall",
           "canonical_name": "Free Recall Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_think_no_think",
@@ -8806,16 +8806,16 @@
       "definition": "Precise control of small-amplitude movements, typically of the hand and fingers.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
-        },
-        {
           "hedtsk_id": "hedtsk_motor_sequence_learning",
           "canonical_name": "Motor Sequence Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         }
       ],
       "task_count": 3,
@@ -8930,10 +8930,6 @@
           "canonical_name": "Intentional Binding Task"
         },
         {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
-        },
-        {
           "hedtsk_id": "hedtsk_motor_imagery",
           "canonical_name": "Motor Imagery Task"
         },
@@ -8944,6 +8940,10 @@
         {
           "hedtsk_id": "hedtsk_trail_making",
           "canonical_name": "Trail Making Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         }
       ],
       "task_count": 6,
@@ -9000,16 +9000,16 @@
           "canonical_name": "Anti-Saccade Task"
         },
         {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
-        },
-        {
           "hedtsk_id": "hedtsk_motor_imagery",
           "canonical_name": "Motor Imagery Task"
         },
         {
           "hedtsk_id": "hedtsk_psychological_refractory_period",
           "canonical_name": "Psychological Refractory Period Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
         },
         {
           "hedtsk_id": "hedtsk_serial_reaction_time",
@@ -9098,12 +9098,12 @@
       "definition": "Acquisition of a skilled sequence of movements through repetition.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
-        },
-        {
           "hedtsk_id": "hedtsk_motor_sequence_learning",
           "canonical_name": "Motor Sequence Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
         },
         {
           "hedtsk_id": "hedtsk_serial_reaction_time",
@@ -9183,8 +9183,8 @@
       "definition": "Production or estimation of temporal intervals in motor output.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
         }
       ],
       "task_count": 1,
@@ -9309,8 +9309,8 @@
       "definition": "Goal-directed arm movement toward a spatial target.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         }
       ],
       "task_count": 1,
@@ -9386,14 +9386,6 @@
       "definition": "Overt production of a selected response in accordance with task demands.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
-        },
-        {
           "hedtsk_id": "hedtsk_incentive_delay",
           "canonical_name": "Incentive Delay Task"
         },
@@ -9406,12 +9398,20 @@
           "canonical_name": "Psychomotor Vigilance Task"
         },
         {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
+        },
+        {
           "hedtsk_id": "hedtsk_serial_reaction_time",
           "canonical_name": "Serial Reaction Time Task"
         },
         {
           "hedtsk_id": "hedtsk_stop_signal",
           "canonical_name": "Stop-Signal Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_trail_making",
@@ -9684,8 +9684,8 @@
       "definition": "Recalibration of movement in response to perturbations of the mapping between vision and action.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         }
       ],
       "task_count": 1,
@@ -11983,10 +11983,6 @@
           "canonical_name": "Contextual Cueing Task"
         },
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
           "hedtsk_id": "hedtsk_dot_probe",
           "canonical_name": "Dot-Probe Task"
         },
@@ -12037,6 +12033,10 @@
         {
           "hedtsk_id": "hedtsk_stroop",
           "canonical_name": "Stroop Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_trail_making",
@@ -12263,10 +12263,6 @@
           "canonical_name": "AX Continuous Performance Task"
         },
         {
-          "hedtsk_id": "hedtsk_fixate",
-          "canonical_name": "Fixate Task"
-        },
-        {
           "hedtsk_id": "hedtsk_go_no_go",
           "canonical_name": "Go/No-Go Task"
         },
@@ -12293,6 +12289,10 @@
         {
           "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
           "canonical_name": "Rapid Serial Visual Presentation Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rest",
+          "canonical_name": "Rest Task"
         },
         {
           "hedtsk_id": "hedtsk_useful_field_of_view",
@@ -13191,10 +13191,6 @@
       "definition": "System for the short-term maintenance, updating, and manipulation of task-relevant information over delays of seconds.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
           "hedtsk_id": "hedtsk_effort_based_decision_making",
           "canonical_name": "Effort-Based Decision-Making Task"
         },
@@ -13217,6 +13213,10 @@
         {
           "hedtsk_id": "hedtsk_sternberg_item_recognition",
           "canonical_name": "Sternberg Item Recognition Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_tower",

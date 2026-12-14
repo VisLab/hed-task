@@ -217,7 +217,7 @@ Memory for intentions to act at a future time or on a future event.
 
 Retrieval of items without an external cue provided at test (free or cued recall).
 
-**Tasks that engage this process:** [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
+**Tasks that engage this process:** [Free Recall Task](../tasks/hedtsk_free_recall.md), [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 (hed-recognition)=
 ## Recognition

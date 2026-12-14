@@ -41,7 +41,7 @@ Yücel, M. A., Aasted, C. M., Petkov, M. P., Borsook, D., Boas, D. A., &amp; Bec
 | Step | Part | Model | Note |
 |---|---|---|---|
 | 1 | thermal painful stimulation | not modeled here | Named only by the dataset; no catalog task for receiving somatic stimuli. |
-| 2 | finger tapping | not modeled here; catalog task [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md) | Named only by the dataset; form not described. |
+| 2 | finger tapping | not modeled here; catalog task [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md) | Named only by the dataset; form not described. |
 
 ## Innocuous and noxious electrical stimulation of the left thumb
 

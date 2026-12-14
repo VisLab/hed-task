@@ -30,7 +30,7 @@ Reed, C. L., Siqi-Liu, A., Lydic, K., Lodge, M., Chitre, A., Denaro, C., Petropo
 | 1 | demographic questionnaire | not modeled here; catalog task [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | - |
 | 2 | visual working memory (delayed match-to-sample of colored squares, iPad) | not modeled here; catalog task [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | Not in the dataset; order of the four tests counterbalanced. |
 | 3 | spatial working memory (delayed match-to-sample of dot locations, iPad) | not modeled here; catalog task [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | Not in the dataset. |
-| 4 | digit symbol substitution (iPad, 90 s) | not modeled here; catalog task [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md) | Not in the dataset. |
+| 4 | digit symbol substitution (iPad, 90 s) | not modeled here; catalog task [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md) | Not in the dataset. |
 | 5 | task switching (iPad) | not modeled here; catalog task [Task Switching Task](../tasks/hedtsk_task_switching.md) | Not in the dataset. |
 | 6 | visual oddball with EEG | modeled below: **visual oddball** | Five blocks of 40 trials; position relative to the other tests not stated. |
 

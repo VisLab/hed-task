@@ -88,6 +88,7 @@ Amodio, D. M., Master, S. L., Yee, C. M., & Taylor, S. E. (2008). Neurocognitive
 
 - Game type: Hold a state
 - Catalog: base form of [Rest Task](../tasks/hedtsk_rest.md)
+- Rules: attention instruction: none
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: auditory; stimulus type: text; task io device: loudspeaker; trial structure: continuous recording, blocked trials
 - Game model limits: The whole task is Hold a state, which has no rule answers, so the model does not say that the eyes are open for four 1-minute intervals and closed for four, in a counterbalanced order, on the experimenter's instruction over the intercom; that is only in the procedure and the settings.

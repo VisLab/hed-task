@@ -38,3 +38,4 @@
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-thing">What does the player keep under control?</a> | `vehicle` | `own_body`, `cursor`, `game_character` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-dimensions">How many things, or quantities of one thing, does the player control at once?</a> | `one` | `several` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-challenge">What makes keeping control hard?</a> | `hold_steady` | `disturbances`, `sustained_disturbance`, `moving_target`, `hazards_and_goals`, `reach_target` |
+| Hold a state | <a href="tasks/vocabulary.html#rule-hold-state-attention-instruction">What is the player told to do with their attention while holding the state?</a> | `none` | `directed` |

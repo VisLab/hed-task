@@ -16,7 +16,6 @@
 | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | exact | [Delay Discounting Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Delay_Discounting_Task_Paradigm) | Same paradigm. |
 | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | exact | [Delayed Match To Sample Paradigm](http://www.wiki.cogpo.org/index.php?title=Delayed_Match_To_Sample_Paradigm) | On the CogPO wiki; the OWL has only Delayed Non Match To Sample, the Catalog's DNMS variation. |
 | [Dictator Game Task](../tasks/hedtsk_dictator_game.md) | none | - | No economic-game or social-decision class in CogPO. |
-| [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md) | none | - | No processing-speed class in CogPO. |
 | [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md) | none | - | No intentional-forgetting class; Encoding Paradigm is the nearest phase. |
 | [Dot-Probe Task](../tasks/hedtsk_dot_probe.md) | none | - | No attentional-bias class in CogPO. |
 | [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no effort paradigm in CogPO. |
@@ -25,8 +24,6 @@
 | [Face Processing Task](../tasks/hedtsk_face_processing.md) | close | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Passive face viewing is the first case of Face Monitor or Discrimination. |
 | [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md) | close | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Emotion discrimination is one case of Face Monitor or Discrimination. |
 | [False Belief Task](../tasks/hedtsk_false_belief.md) | close | [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) | Theory of Mind Task Paradigm is the class; False Belief is its standard instance. |
-| [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md) | exact | [Finger Tapping Paradigm](http://www.wiki.cogpo.org/index.php?title=Finger_Tapping_Paradigm) | Same paradigm. |
-| [Fixate Task](../tasks/hedtsk_fixate.md) | exact | [Fixation Paradigm](http://www.wiki.cogpo.org/index.php?title=Fixation_Paradigm) | Same paradigm. |
 | [Free Recall Task](../tasks/hedtsk_free_recall.md) | exact | [Free Word List Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Free_Word_List_Recall_Paradigm) | Same paradigm. |
 | [Go/No-Go Task](../tasks/hedtsk_go_no_go.md) | exact | [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm) | Same paradigm. |
 | [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md) | related | [Action Observation Paradigm](http://www.wiki.cogpo.org/index.php?title=Action_Observation_Paradigm) | Observed finger movements as stimuli; Action Observation is passive viewing of actions. |
@@ -43,7 +40,6 @@
 | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | close | [Counting or Calculation Paradigm](http://www.wiki.cogpo.org/index.php?title=Counting_or_Calculation_Paradigm) | The CogPO class also covers counting, which this task does not. |
 | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | exact | [Mental Rotation Paradigm](http://www.wiki.cogpo.org/index.php?title=Mental_Rotation_Paradigm) | Same paradigm. |
 | [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md) | none | - | No metacognition class in CogPO. |
-| [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | related | [Drawing Paradigm](http://www.wiki.cogpo.org/index.php?title=Drawing_Paradigm) | Drawing Paradigm is the motor act without the mirror-reversal manipulation. |
 | [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md) | close | Auditory Oddball Paradigm | A passive auditory oddball; CogPO has no MMN class and no passive-oddball distinction. |
 | [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md) | exact | [Imagined Movement Paradigm](http://www.wiki.cogpo.org/index.php?title=Imagined_Movement_Paradigm) | Same paradigm. |
 | [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md) | exact | [Sequence Recall/Learning Paradigm](http://www.wiki.cogpo.org/index.php?title=Sequence_Recall_or_Learning_Paradigm) | Same paradigm. |
@@ -72,6 +68,7 @@
 | [Remember/Know Task](../tasks/hedtsk_remember_know.md) | related | [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm) | A recognition test with a phenomenological judgement; Cued Explicit Recognition is the nearest class. |
 | [Remote Associates Task](../tasks/hedtsk_remote_associates.md) | none | - | No insight or creativity class in CogPO. |
 | [Rest Task](../tasks/hedtsk_rest.md) | exact | [Rest Paradigm](http://www.wiki.cogpo.org/index.php?title=Rest_Paradigm) | Same paradigm. |
+| [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md) | close | [Finger Tapping Paradigm](http://www.wiki.cogpo.org/index.php?title=Finger_Tapping_Paradigm) | Finger Tapping Paradigm is the finger forms of this task. |
 | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | none | - | CogPO has no risky-choice or gambling class. |
 | [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md) | none | - | No CogPO class names this task. |
 | [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md) | related | [Encoding Paradigm](http://www.wiki.cogpo.org/index.php?title=Encoding_Paradigm) | An intentional encoding task with a self-reference manipulation; Encoding Paradigm is the phase, not a task. |
@@ -82,6 +79,7 @@
 | [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md) | exact | [Sternberg Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Sternberg_Task_Paradigm) | Same paradigm. |
 | [Stop-Signal Task](../tasks/hedtsk_stop_signal.md) | close | [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm) | Response inhibition with a stop signal; CogPO has Go/No-Go only. |
 | [Stroop Task](../tasks/hedtsk_stroop.md) | exact | [Stroop Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Stroop_Task_Paradigm) | Same paradigm; CogPO folds in the emotional forms as well. |
+| [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md) | none | - | No processing-speed class in CogPO. |
 | [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | none | - | CogPO has no questionnaire class. |
 | [Task Switching Task](../tasks/hedtsk_task_switching.md) | exact | [Task Switching Paradigm](http://www.wiki.cogpo.org/index.php?title=Task_Switching_Paradigm) | Same paradigm. |
 | [Think/No-Think Task](../tasks/hedtsk_think_no_think.md) | none | - | No memory-suppression class in CogPO. |
@@ -96,6 +94,7 @@
 | [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md) | none | - | No spatial-navigation class in CogPO. |
 | [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md) | none | - | No spatial-navigation class in CogPO. |
 | [Visual Search Task](../tasks/hedtsk_visual_search.md) | close | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Visual Distractor/Visual Attention is CogPO's catch-all; visual search is its central case. |
+| [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md) | related | [Drawing Paradigm](http://www.wiki.cogpo.org/index.php?title=Drawing_Paradigm) | Drawing Paradigm is the motor act without the mirror-reversal manipulation. |
 | [Wason Selection Task](../tasks/hedtsk_wason_selection.md) | close | [Deductive Reasoning Paradigm](http://www.wiki.cogpo.org/index.php?title=Deductive_Reasoning_Paradigm) | A deductive reasoning task; Deductive Reasoning is the class. |
 | [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md) | none | - | No implicit-bias class in CogPO. |
 | [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md) | exact | [Wisconsin Card Sorting Test Paradigm](http://www.wiki.cogpo.org/index.php?title=Wisconsin_Card_Sorting_Test_Paradigm) | Same paradigm. |

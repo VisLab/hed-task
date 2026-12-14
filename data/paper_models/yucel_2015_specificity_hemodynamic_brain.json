@@ -150,7 +150,7 @@
         {
           "what": "finger tapping",
           "task_label": "",
-          "catalog_task": "hedtsk_finger_tapping",
+          "catalog_task": "hedtsk_rhythmic_movement",
           "note": "Named only by the dataset; form not described."
         }
       ]

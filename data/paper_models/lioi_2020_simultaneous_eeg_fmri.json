@@ -617,7 +617,7 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_finger_tapping",
+        "hedtsk_id": "hedtsk_rhythmic_movement",
         "hedvar_id": "",
         "note": "The catalog's block-design motor paradigm is Finger Tapping. Here the whole right hand is clenched once a second, with no key or button and nothing recorded of the movement, so it is a form not in the catalog; the closest catalog task is named."
       },

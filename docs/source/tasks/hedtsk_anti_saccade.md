@@ -25,7 +25,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-eccentricity">eccentricity</a>
-- Combined with: <a href="vocabulary.html#how-chained">chained</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target until the peripheral target appears)
+- Combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target until the peripheral target appears)
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.

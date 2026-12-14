@@ -284,7 +284,15 @@
         ],
         "reasoning": "The participant's job is focused-attention meditation on the breath for each 5-min block: one instructed mental state kept for the whole block, with no stimulus calling for a response and nothing reported during it. That is the boundary of hold_state, and the catalog Meditation Task is hold_state. The square is the recorded theta shown back to the participant; it calls for no discrete response, so the feedback is coded under the feedback facet, the closed_loop_use phase and the brain_computer_interface device rather than as a different game. keep_control is not taken: nothing outward (body, vehicle, cursor, game character) is steered, and the square is not moved to a place. imagine_action is not taken: there are no cues for separate imagined acts, and its boundary assigns one state kept through the recording to hold_state."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "directed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Focused-attention meditation: attention is kept on the breath."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [

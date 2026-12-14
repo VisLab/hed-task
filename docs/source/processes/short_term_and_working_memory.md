@@ -141,7 +141,7 @@ Short-term storage and manipulation of visual information; capacity limited to ~
 
 System for the short-term maintenance, updating, and manipulation of task-relevant information over delays of seconds.
 
-**Tasks that engage this process:** [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), [Tower Task](../tasks/hedtsk_tower.md), [Trail Making Task](../tasks/hedtsk_trail_making.md), [Visual Search Task](../tasks/hedtsk_visual_search.md)
+**Tasks that engage this process:** [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md), [Tower Task](../tasks/hedtsk_tower.md), [Trail Making Task](../tasks/hedtsk_trail_making.md), [Visual Search Task](../tasks/hedtsk_visual_search.md)
 
 **Fundamental references**
 

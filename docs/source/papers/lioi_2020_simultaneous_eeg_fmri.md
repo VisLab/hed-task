@@ -58,7 +58,7 @@ In alternating 20 s blocks the participant rests, looking at a fixation cross, o
 
 ### Relation to the catalog
 
-**New variant of [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md).** The catalog's block-design motor paradigm is Finger Tapping. Here the whole right hand is clenched once a second, with no key or button and nothing recorded of the movement, so it is a form not in the catalog; the closest catalog task is named.
+**New variant of [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md).** The catalog's block-design motor paradigm is Finger Tapping. Here the whole right hand is clenched once a second, with no key or button and nothing recorded of the movement, so it is a form not in the catalog; the closest catalog task is named.
 
 The model differs from the base form on 4 answers; they are marked in the table below.
 
@@ -344,7 +344,7 @@ Not stated in the paper for XP2: the rest and task block lengths (from the datas
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Motor localizer, XP1 (dataset label motorloc): 1 answers are still `assumed`
-- Motor localizer, XP1 (dataset label motorloc): 4 differences from the base form of hedtsk_finger_tapping
+- Motor localizer, XP1 (dataset label motorloc): 4 differences from the base form of hedtsk_rhythmic_movement
 - Motor localizer, XP1 (dataset label motorloc):   rule pacing: 'cued_start', catalog 'self_paced'
 - Motor localizer, XP1 (dataset label motorloc):   motivator incentive: ['instructions_only'], catalog ['instructed_emphasis']
 - Motor localizer, XP1 (dataset label motorloc):   facet task_io_device: ['computer_screen'], catalog ['keys_or_buttons']

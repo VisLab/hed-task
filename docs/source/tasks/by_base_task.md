@@ -19,7 +19,7 @@ Base game `respond_to_rule[reference=held_in_mind,rule_asks=detect]`. *Is someth
 
 ### [Anti-Saccade](hedtsk_anti_saccade.md)
 
-Base game `respond_to_rule[response_demand=respond_opposite,rule_asks=localize] + hedtsk_fixate(chained)`. *Must the player ever hold back?* The player responds away from the stimulus, such as looking to the side opposite it. *What does the rule ask about each stimulus?* Say where the stimulus is. Combined with: <a href="vocabulary.html#how-chained">chained</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target until the peripheral target appears).
+Base game `respond_to_rule[response_demand=respond_opposite,rule_asks=localize] + hold_state(chained)`. *Must the player ever hold back?* The player responds away from the stimulus, such as looking to the side opposite it. *What does the rule ask about each stimulus?* Say where the stimulus is. Combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target until the peripheral target appears).
 
 - <a href="hedtsk_anti_saccade.html#variation-dot-anti-saccade">Dot Anti-Saccade</a>
 - <a href="hedtsk_anti_saccade.html#variation-prosaccade-control-condition">Prosaccade (Control Condition)</a> - another game: response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: respond opposite)
@@ -31,7 +31,7 @@ Base game `respond_to_rule[response_demand=respond_opposite,rule_asks=localize] 
 
 ### [Attention Network](hedtsk_attention_network.md)
 
-Base game `respond_to_rule[competitor=neighbouring_items,cue=location_cue] + hedtsk_fixate(throughout)`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *Does a cue come before the target?* A cue says where the target will appear. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played).
+Base game `respond_to_rule[competitor=neighbouring_items,cue=location_cue] + hold_state(throughout)`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *Does a cue come before the target?* A cue says where the target will appear. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
 
 - <a href="hedtsk_attention_network.html#variation-arrow-ant">Arrow ANT</a>
 - <a href="hedtsk_attention_network.html#variation-ant-i-callejas-et-al">ANT-I (Callejas et al.)</a>
@@ -71,19 +71,9 @@ Base game `respond_to_rule[competitor=neighbouring_items,rule_source=hidden_regu
 - <a href="hedtsk_contextual_cueing.html#variation-dynamic-contextual-cueing">Dynamic Contextual Cueing</a>
 - <a href="hedtsk_contextual_cueing.html#variation-transfer-of-contextual-cueing">Transfer of Contextual Cueing</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
 
-### [Digit Symbol Substitution](hedtsk_digit_symbol_substitution.md)
-
-Base game `respond_to_rule[rule_asks=generate,stream=continuous]`. *What does the rule ask about each stimulus?* Produce an associated item, such as a verb for a noun. *How do the stimuli arrive?* The stimulus runs continuously with no trial boundaries (tracking, drawing through a display).
-
-- <a href="hedtsk_digit_symbol_substitution.html#variation-digit-symbol-substitution-task-original-form">Digit Symbol Substitution Task, original form</a>
-- <a href="hedtsk_digit_symbol_substitution.html#variation-sdmt-symbol-to-digit-smith">SDMT (Symbol-to-Digit; Smith)</a>
-- <a href="hedtsk_digit_symbol_substitution.html#variation-oral-sdmt">Oral SDMT</a>
-- <a href="hedtsk_digit_symbol_substitution.html#variation-computerized-dsst-sdmt">Computerized DSST/SDMT</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a> (base: continuous)
-- <a href="hedtsk_digit_symbol_substitution.html#variation-paired-associate-variant">Paired-Associate Variant</a> - another game: combined with [Paired Associates Learning Task](hedtsk_paired_associates_learning.md) (chained)
-
 ### [Dot-Probe](hedtsk_dot_probe.md)
 
-Base game `respond_to_rule[cue=location_cue,rule_asks=localize] + hedtsk_fixate(throughout)`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say where the stimulus is. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played).
+Base game `respond_to_rule[cue=location_cue,rule_asks=localize] + hold_state(throughout)`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say where the stimulus is. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
 
 - <a href="hedtsk_dot_probe.html#variation-face-dot-probe">Face Dot-Probe</a>
 - <a href="hedtsk_dot_probe.html#variation-word-dot-probe">Word Dot-Probe</a>
@@ -258,7 +248,7 @@ Base game `respond_to_rule[rule_asks=identify]`. *What does the rule ask about e
 
 ### [Posner Spatial Cueing](hedtsk_posner_spatial_cueing.md)
 
-Base game `respond_to_rule[cue=location_cue,rule_asks=detect] + hedtsk_fixate(throughout)`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say whether a target is there. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played).
+Base game `respond_to_rule[cue=location_cue,rule_asks=detect] + hold_state(throughout)`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say whether a target is there. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
 
 - <a href="hedtsk_posner_spatial_cueing.html#variation-peripheral-spatial-cueing">Peripheral Spatial Cueing</a>
 - <a href="hedtsk_posner_spatial_cueing.html#variation-double-cue-paradigm">Double-Cue Paradigm</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-alerting-cue">alerting cue</a> (base: location cue)
@@ -286,9 +276,9 @@ Base game `respond_to_rule[competitor=preceding_prime]`. Same base game as [Weap
 
 ### [Psychological Refractory Period](hedtsk_psychological_refractory_period.md)
 
-Base game `respond_to_rule + respond_to_rule(in_quick_succession)`. Every rule takes the default of the game type.
+Base game `respond_to_rule + respond_to_rule(in_quick_succession)`. Every rule takes the default of the game type. Combined with: <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A second speeded classification whose stimulus follows the first at a varied short interval).
 
-- <a href="hedtsk_psychological_refractory_period.html#variation-psychological-refractory-period-task-original-form">Psychological Refractory Period Task, original form</a>
+- <a href="hedtsk_psychological_refractory_period.html#variation-auditory-visual-prp">Auditory-Visual PRP</a>
 - <a href="hedtsk_psychological_refractory_period.html#variation-visual-visual-prp">Visual-Visual PRP</a>
 - <a href="hedtsk_psychological_refractory_period.html#variation-prp-with-ideomotor-compatible-tasks">PRP with Ideomotor-Compatible Tasks</a>
 - <a href="hedtsk_psychological_refractory_period.html#variation-triple-task-prp">Triple-Task PRP</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (in quick succession)
@@ -303,7 +293,7 @@ Base game `respond_to_rule[rule_asks=detect]`. *What does the rule ask about eac
 
 ### [Random Dot Kinematogram](hedtsk_random_dot_kinematogram.md)
 
-Base game `respond_to_rule[competitor=noise_or_mask] + hedtsk_fixate(throughout)`. Same base game as [Useful Field of View Task](hedtsk_useful_field_of_view.md). *What competes with the correct response?* Noise or a mask degrades the target.
+Base game `respond_to_rule[competitor=noise_or_mask] + hold_state(throughout)`. Same base game as [Useful Field of View Task](hedtsk_useful_field_of_view.md). *What competes with the correct response?* Noise or a mask degrades the target.
 
 - <a href="hedtsk_random_dot_kinematogram.html#variation-two-direction-dot-motion">Two-Direction Dot Motion</a>
 - <a href="hedtsk_random_dot_kinematogram.html#variation-pulse-paradigm">Pulse Paradigm</a>
@@ -396,6 +386,16 @@ Base game `respond_to_rule[competitor=irrelevant_dimension]`. Same base game as 
 - <a href="hedtsk_stroop.html#variation-subliminal-emotional-stroop">Subliminal Emotional Stroop</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-distractor">preceding distractor</a> (base: irrelevant dimension)
 - <a href="hedtsk_stroop.html#variation-picture-word-interference">Picture-Word Interference</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> (base: classify)
 
+### [Symbol Substitution](hedtsk_symbol_substitution.md)
+
+Base game `respond_to_rule[rule_asks=generate,stream=continuous]`. *What does the rule ask about each stimulus?* Produce an associated item, such as a verb for a noun. *How do the stimuli arrive?* The stimulus runs continuously with no trial boundaries (tracking, drawing through a display).
+
+- <a href="hedtsk_symbol_substitution.html#variation-digit-to-symbol-substitution">Digit-to-Symbol Substitution</a>
+- <a href="hedtsk_symbol_substitution.html#variation-sdmt-symbol-to-digit-smith">SDMT (Symbol-to-Digit; Smith)</a>
+- <a href="hedtsk_symbol_substitution.html#variation-oral-sdmt">Oral SDMT</a>
+- <a href="hedtsk_symbol_substitution.html#variation-computerized-dsst-sdmt">Computerized DSST/SDMT</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a> (base: continuous)
+- <a href="hedtsk_symbol_substitution.html#variation-paired-associate-variant">Paired-Associate Variant</a> - another game: combined with [Paired Associates Learning Task](hedtsk_paired_associates_learning.md) (chained)
+
 ### [Task Switching](hedtsk_task_switching.md)
 
 Base game `respond_to_rule[competitor=previous_rule,cue=rule_cue,rule_stability=switches_on_cue]`. *What competes with the correct response?* The rule that was in force a moment ago still favours its own response. *Does a cue come before the target?* A cue says which rule to apply. *Does the rule change during play?* The rule changes and a cue says which rule applies.
@@ -419,11 +419,11 @@ Base game `respond_to_rule[reference=held_in_mind,rule_asks=localize,stream=cont
 
 ### [Useful Field of View](hedtsk_useful_field_of_view.md)
 
-Base game `respond_to_rule[competitor=noise_or_mask] + hedtsk_fixate(throughout)`. Same base game as [Random Dot Kinematogram Task](hedtsk_random_dot_kinematogram.md). *What competes with the correct response?* Noise or a mask degrades the target.
+Base game `respond_to_rule[competitor=noise_or_mask] + hold_state(throughout)`. Same base game as [Random Dot Kinematogram Task](hedtsk_random_dot_kinematogram.md). *What competes with the correct response?* Noise or a mask degrades the target.
 
 - <a href="hedtsk_useful_field_of_view.html#variation-subtest-1-processing-speed">Subtest 1: Processing Speed</a>
-- <a href="hedtsk_useful_field_of_view.html#variation-subtest-2-divided-attention">Subtest 2: Divided Attention</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without [Fixate Task](hedtsk_fixate.md) (throughout)
-- <a href="hedtsk_useful_field_of_view.html#variation-subtest-3-selective-attention">Subtest 3: Selective Attention</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a> (base: noise or mask); combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without [Fixate Task](hedtsk_fixate.md) (throughout)
+- <a href="hedtsk_useful_field_of_view.html#variation-subtest-2-divided-attention">Subtest 2: Divided Attention</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without <a href="vocabulary.html#game-hold-state">hold state</a> (throughout)
+- <a href="hedtsk_useful_field_of_view.html#variation-subtest-3-selective-attention">Subtest 3: Selective Attention</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a> (base: noise or mask); combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without <a href="vocabulary.html#game-hold-state">hold state</a> (throughout)
 
 ### [Verb Generation](hedtsk_verb_generation.md)
 
@@ -561,7 +561,7 @@ Base game `study_then_test[inserted_judgment=after_failed_recall,studied_materia
 
 ### [Multiple Object Tracking](hedtsk_multiple_object_tracking.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=forced_choice] + hedtsk_fixate(throughout)`. *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played).
+Base game `study_then_test[retention_interval=seconds,test_form=forced_choice] + hold_state(throughout)`. *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
 
 - <a href="hedtsk_multiple_object_tracking.html#variation-classic-mot">Classic MOT</a>
 - <a href="hedtsk_multiple_object_tracking.html#variation-identity-mot-mit">Identity-MOT (MIT)</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a> (base: items); test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a> (base: forced choice)
@@ -890,36 +890,36 @@ Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_be
 
 The player carries out or learns a movement pattern. Game type <a href="vocabulary.html#game-produce-movement">produce movement</a>; 3 tasks.
 
-### [Finger Tapping](hedtsk_finger_tapping.md)
-
-Base game `produce_movement`. Every rule takes the default of the game type.
-
-- <a href="hedtsk_finger_tapping.html#variation-finger-tapping-task-original-form">Finger Tapping Task, original form</a>
-- <a href="hedtsk_finger_tapping.html#variation-auditorily-paced-tapping">Auditorily-Paced Tapping</a> - another game: pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a> (base: self paced)
-- <a href="hedtsk_finger_tapping.html#variation-visually-paced-tapping">Visually-Paced Tapping</a> - another game: pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a> (base: self paced)
-- <a href="hedtsk_finger_tapping.html#variation-unimanual-vs-bimanual">Unimanual vs. Bimanual</a>
-- <a href="hedtsk_finger_tapping.html#variation-sequential-multi-finger">Sequential Multi-Finger</a> - another game: movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a> (base: repeated movement)
-- <a href="hedtsk_finger_tapping.html#variation-complex-rhythmic-patterns">Complex Rhythmic Patterns</a> - another game: movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a> (base: repeated movement)
-- <a href="hedtsk_finger_tapping.html#variation-continuation-paradigm">Continuation Paradigm</a>
-
-### [Mirror Tracing](hedtsk_mirror_tracing.md)
-
-Base game `produce_movement[movement=traced_path]`. *What movement is made?* A continuous movement along a path or shape: tracing, drawing, handwriting.
-
-- <a href="hedtsk_mirror_tracing.html#variation-mirror-tracing-task-original-form">Mirror Tracing Task, original form</a>
-- <a href="hedtsk_mirror_tracing.html#variation-computerized-mirror-tracing">Computerized Mirror Tracing</a>
-- <a href="hedtsk_mirror_tracing.html#variation-rotation-non-mirror-variants">Rotation (Non-Mirror) Variants</a>
-- <a href="hedtsk_mirror_tracing.html#variation-prism-adaptation-analog">Prism Adaptation Analog</a> - another game: movement: <a href="vocabulary.html#rule-produce-movement-movement-aimed-movement">aimed movement</a> (base: traced path)
-- <a href="hedtsk_mirror_tracing.html#variation-dual-hand-mirror-tracing">Dual-Hand Mirror Tracing</a>
-
 ### [Motor Sequence Learning](hedtsk_motor_sequence_learning.md)
 
 Base game `produce_movement[movement=sequence,pacing=fastest_possible]`. *What movement is made?* An ordered series of different movements: a series of key presses, a rhythm. *What sets the timing of the movement?* As fast as the player can.
 
-- <a href="hedtsk_motor_sequence_learning.html#variation-motor-sequence-learning-task-original-form">Motor Sequence Learning Task, original form</a>
+- <a href="hedtsk_motor_sequence_learning.html#variation-keypress-sequence-learning">Keypress Sequence Learning</a>
 - <a href="hedtsk_motor_sequence_learning.html#variation-finger-opposition">Finger Opposition</a>
 - <a href="hedtsk_motor_sequence_learning.html#variation-transfer-tests">Transfer Tests</a> - another game: phases: <a href="vocabulary.html#phase-transfer">transfer</a>
 - <a href="hedtsk_motor_sequence_learning.html#variation-continuous-tracking-sequence">Continuous Tracking + Sequence</a> - another game: movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a> (base: sequence); pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a> (base: fastest possible)
+
+### [Rhythmic Movement](hedtsk_rhythmic_movement.md)
+
+Base game `produce_movement`. Every rule takes the default of the game type.
+
+- <a href="hedtsk_rhythmic_movement.html#variation-self-paced-finger-tapping">Self-Paced Finger Tapping</a>
+- <a href="hedtsk_rhythmic_movement.html#variation-auditorily-paced-tapping">Auditorily-Paced Tapping</a> - another game: pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a> (base: self paced)
+- <a href="hedtsk_rhythmic_movement.html#variation-visually-paced-tapping">Visually-Paced Tapping</a> - another game: pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a> (base: self paced)
+- <a href="hedtsk_rhythmic_movement.html#variation-unimanual-vs-bimanual">Unimanual vs. Bimanual</a>
+- <a href="hedtsk_rhythmic_movement.html#variation-sequential-multi-finger">Sequential Multi-Finger</a> - another game: movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a> (base: repeated movement)
+- <a href="hedtsk_rhythmic_movement.html#variation-complex-rhythmic-patterns">Complex Rhythmic Patterns</a> - another game: movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a> (base: repeated movement)
+- <a href="hedtsk_rhythmic_movement.html#variation-continuation-paradigm">Continuation Paradigm</a>
+
+### [Visuomotor Adaptation](hedtsk_visuomotor_adaptation.md)
+
+Base game `produce_movement[movement=traced_path]`. *What movement is made?* A continuous movement along a path or shape: tracing, drawing, handwriting.
+
+- <a href="hedtsk_visuomotor_adaptation.html#variation-mirror-star-tracing">Mirror Star Tracing</a>
+- <a href="hedtsk_visuomotor_adaptation.html#variation-computerized-mirror-tracing">Computerized Mirror Tracing</a>
+- <a href="hedtsk_visuomotor_adaptation.html#variation-rotation-non-mirror-variants">Rotation (Non-Mirror) Variants</a>
+- <a href="hedtsk_visuomotor_adaptation.html#variation-prism-adaptation-analog">Prism Adaptation Analog</a> - another game: movement: <a href="vocabulary.html#rule-produce-movement-movement-aimed-movement">aimed movement</a> (base: traced path)
+- <a href="hedtsk_visuomotor_adaptation.html#variation-dual-hand-mirror-tracing">Dual-Hand Mirror Tracing</a>
 
 ## Imagine performing an action
 
@@ -929,7 +929,7 @@ On a cue, the player imagines performing an action - moving, speaking, thinking 
 
 Base game `imagine_action`. Every rule takes the default of the game type.
 
-- <a href="hedtsk_motor_imagery.html#variation-motor-imagery-task-original-form">Motor Imagery Task, original form</a>
+- <a href="hedtsk_motor_imagery.html#variation-left-right-hand-imagery">Left-Right Hand Imagery</a>
 - <a href="hedtsk_motor_imagery.html#variation-other-body-parts">Other Body Parts</a>
 - <a href="hedtsk_motor_imagery.html#variation-blocked-imagery">Blocked Imagery</a>
 - <a href="hedtsk_motor_imagery.html#variation-with-neurofeedback">With Neurofeedback</a> - another game: phases: <a href="vocabulary.html#phase-calibration">calibration</a>, <a href="vocabulary.html#phase-closed-loop-use">closed loop use</a>
@@ -1082,24 +1082,18 @@ Base game `report_on_self`. Same base game as [Autobiographical Memory Task](hed
 
 Base game `report_on_self`. Same base game as [Autobiographical Memory Task](hedtsk_autobiographical_memory.md), [Intentional Binding Task](hedtsk_intentional_binding.md), [Interoceptive Detection Task](hedtsk_interoceptive_detection.md).
 
-- <a href="hedtsk_take_questionnaire.html#variation-take-questionnaire-task-original-form">Take Questionnaire Task, original form</a>
+- <a href="hedtsk_take_questionnaire.html#variation-on-screen-questionnaire">On-Screen Questionnaire</a>
 - <a href="hedtsk_take_questionnaire.html#variation-interviewer-administered-questionnaire">Interviewer-Administered Questionnaire</a>
 
 ## Hold a state
 
-The player keeps a bodily or mental state as instructed while the recording runs. Game type <a href="vocabulary.html#game-hold-state">hold state</a>; 3 tasks.
-
-### [Fixate](hedtsk_fixate.md)
-
-Base game `hold_state`. Same base game as [Meditation Task](hedtsk_meditation.md), [Rest Task](hedtsk_rest.md).
-
-- <a href="hedtsk_fixate.html#variation-fixation-cross-block">Fixation Cross Block</a>
+The player keeps a bodily or mental state as instructed while the recording runs. Game type <a href="vocabulary.html#game-hold-state">hold state</a>; 2 tasks.
 
 ### [Meditation](hedtsk_meditation.md)
 
-Base game `hold_state`. Same base game as [Fixate Task](hedtsk_fixate.md), [Rest Task](hedtsk_rest.md).
+Base game `hold_state[attention_instruction=directed]`. *What is the player told to do with their attention while holding the state?* Attention or thought is directed and kept in a set way: on an object such as the breath or a mantra, on a feeling to cultivate, or in open monitoring of whatever arises (meditation), or on a kind of thought, such as recalling past events (instructed mind wandering).
 
-- <a href="hedtsk_meditation.html#variation-meditation-task-original-form">Meditation Task, original form</a>
+- <a href="hedtsk_meditation.html#variation-focused-attention-meditation">Focused-Attention Meditation</a>
 - <a href="hedtsk_meditation.html#variation-open-monitoring-meditation">Open Monitoring Meditation</a>
 - <a href="hedtsk_meditation.html#variation-mantra-meditation">Mantra Meditation</a>
 - <a href="hedtsk_meditation.html#variation-loving-kindness-meditation">Loving-Kindness Meditation</a>
@@ -1108,9 +1102,10 @@ Base game `hold_state`. Same base game as [Fixate Task](hedtsk_fixate.md), [Rest
 
 ### [Rest](hedtsk_rest.md)
 
-Base game `hold_state`. Same base game as [Fixate Task](hedtsk_fixate.md), [Meditation Task](hedtsk_meditation.md).
+Base game `hold_state`. Every rule takes the default of the game type.
 
-- <a href="hedtsk_rest.html#variation-rest-task-original-form">Rest Task, original form</a>
+- <a href="hedtsk_rest.html#variation-resting-state-recording">Resting-State Recording</a>
+- <a href="hedtsk_rest.html#variation-fixation-cross-block">Fixation Cross Block</a>
 
 ## Be observed
 

@@ -212,7 +212,15 @@
         ],
         "reasoning": "The participant keeps an instructed state, eyes closed, with nothing presented and nothing to report, which is Hold a state. The paper names the run but does not quote the instruction; recording with the eyes closed in a resting-state run implies an instruction to close them."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -547,7 +555,15 @@
         ],
         "reasoning": "The participant is told to keep the eyes on a point and blink as little as possible, with nothing presented and nothing to report: Hold a state."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [

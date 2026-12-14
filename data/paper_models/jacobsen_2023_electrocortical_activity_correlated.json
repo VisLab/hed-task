@@ -695,7 +695,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task has the game type Keep control, and none models walking or locomotor adaptation, so no task is named and no differences are computed. Mirror Tracing (hedtsk_mirror_tracing), with its prism adaptation variant, is the nearest catalog task in kind (adapting a movement to a lasting change in sensorimotor relations), but it is an upper-limb visuomotor task with a different game."
+        "note": "No catalog task has the game type Keep control, and none models walking or locomotor adaptation, so no task is named and no differences are computed. Mirror Tracing (hedtsk_visuomotor_adaptation), with its prism adaptation variant, is the nearest catalog task in kind (adapting a movement to a lasting change in sensorimotor relations), but it is an upper-limb visuomotor task with a different game."
       },
       "processes": [
         {

@@ -53,7 +53,7 @@ Adjustment of behavior following an error, including post-error slowing and impr
 
 Recognition that a response was incorrect, indexed by the error-related negativity (ERN) and by error awareness.
 
-**Tasks that engage this process:** [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md), [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
+**Tasks that engage this process:** [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md), [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
 
 **Fundamental references**
 
@@ -150,7 +150,7 @@ Competing activation of two or more response representations on a single trial, 
 
 Suppression of a prepotent or already-initiated response when it becomes inappropriate, indexed behaviorally by stop-signal reaction time or commission errors.
 
-**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Fixate Task](../tasks/hedtsk_fixate.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Oddball Task](../tasks/hedtsk_oddball.md), [Simon Task](../tasks/hedtsk_simon.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
+**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Oddball Task](../tasks/hedtsk_oddball.md), [Rest Task](../tasks/hedtsk_rest.md), [Simon Task](../tasks/hedtsk_simon.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 **Fundamental references**
 
