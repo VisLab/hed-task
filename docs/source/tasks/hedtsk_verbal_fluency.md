@@ -5,20 +5,18 @@
 
 **Also known as:** FAS Test, Controlled Oral Word Association Test, COWAT, Letter Fluency, Phonemic Fluency, Category Fluency, Semantic Fluency
 
-Participants produce as many unique words as possible in a fixed interval (typically 60 seconds) that satisfy a constraint: a starting letter (phonemic/letter fluency, e.g., F, A, S) or a semantic category (e.g., animals, fruits). Phonemic fluency loads heavily on left frontal executive systems involved in strategic search and self-monitoring, while semantic fluency additionally engages temporal-lobe semantic stores. Beyond raw word count, temporal analyses of clustering (runs of semantically or phonemically similar words) and switching (transitions between clusters) dissociate automatic retrieval from effortful executive search. Verbal fluency is one of the most widely administered neuropsychological tasks, sensitive to frontal-lobe lesions, neurodegenerative disease (especially Alzheimer's vs. frontotemporal dementia), schizophrenia, and normal aging. Its brevity, minimal equipment needs, and robust normative data make it a cornerstone of clinical assessment batteries.
+The participant produces as many different items as possible in a fixed time (often 60 seconds) that meet a constraint: a starting letter, a semantic category, a grammatical class, alternating categories, or - outside words - drawing new designs. Letter fluency loads on frontal executive search and self-monitoring; category fluency also draws on temporal semantic stores. Beyond the count, the runs of similar words (clustering) and the changes between runs (switching) separate automatic retrieval from effortful search. The task is sensitive to frontal lesions, dementia, schizophrenia and ageing and is a mainstay of clinical test batteries.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participant generates words aloud matching a letter or category constraint within a timed interval. An examiner records all responses.
+- Does: Participant produces items aloud, or draws them, under a constraint within a timed interval. An examiner records all responses.
+- Compares: Items produced under one kind of constraint against items produced under another.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
-- Material: A starting letter (such as F, A or S) or a semantic category (such as animals) given by the examiner.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -52,6 +50,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -60,34 +63,39 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-action-verb-fluency"></span>Action / Verb Fluency
-  - The constraint is a grammatical class, verbs for things people can do, a third constraint type beside letter and category.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - The participant says as many verbs as they can, for things that people can do, in a fixed time.
+  - - Compares: Verbs produced for actions against words produced for a category.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
 * - <span id="variation-design-fluency"></span>Design Fluency
-  - The participant draws as many different designs as possible on a grid of dots, joining dots with a fixed number of lines, instead of saying words.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - The participant draws as many different designs as possible in a fixed time on a grid of dots, joining the dots with a set number of lines, instead of saying words.
+  - - Compares: New designs drawn against repeated designs and rule breaks.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
     - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+* - <span id="variation-letter-fluency"></span>Letter Fluency
+  - The examiner names a letter and the participant says as many different words starting with it as they can in a fixed time, usually a minute; the examiner records them.
+  - - Compares: Words produced for an easy starting letter against a hard one.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
 * - <span id="variation-semantic-category-fluency"></span>Semantic / Category Fluency
 
     Cognitive Atlas: [category fluency test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949923), [semantic fluency task](https://www.cognitiveatlas.org/task/id/trm_4f241bd52b509) (close match)
-  - The constraint is a semantic category such as animals instead of a starting letter.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - The examiner names a category, such as animals, and the participant says as many members of it as they can in a fixed time.
+  - - Compares: Words produced for a broad category against a narrow one.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
 * - <span id="variation-switching-fluency"></span>Switching Fluency
-  - The participant alternates between two categories word by word for one minute.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - The participant alternates between two categories, one word at a time, for a minute.
+  - - Compares: Words produced when alternating between two categories against producing from one category freely.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-* - <span id="variation-verbal-fluency-task-original-form"></span>Verbal Fluency Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
 ```
 
 ## Key references

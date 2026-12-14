@@ -10465,7 +10465,8 @@
         "Added thought probes during the task",
         "Stimulus type (shapes, colors or oriented lines vs. digits)",
         "Response rule (switching during the run vs. fixed)",
-        "Number of withhold items (multiple targets vs. one)"
+        "Number of withhold items (multiple targets vs. one)",
+        "Stimulus class as the no-go item (nonwords vs. words)"
       ],
       "measurements": [
         "Commission errors (false alarms to No-Go)",
@@ -11102,6 +11103,44 @@
           "hed_mind_wandering",
           "hed_self_monitoring",
           "hed_metacognitive_monitoring"
+        ]
+      },
+      {
+        "variant_id": "hedvar_go_no_go__lexical_go_no_go",
+        "name": "Lexical Go/No-Go",
+        "description": "The participant presses a key for one class of string (words) and holds back for the other (nonwords), instead of having a key for each.",
+        "comparison": "Responses to words (go) against withheld responses to nonwords (no-go).",
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words",
+            "pseudowords"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Printed words, which are answered, and nonwords, which are not.",
+        "hed_process_ids": [
+          "hed_lexical_access",
+          "hed_word_recognition",
+          "hed_semantic_processing",
+          "hed_reading",
+          "hed_categorization"
         ]
       }
     ],
@@ -13039,8 +13078,8 @@
       "LDT",
       "Lexical Decision"
     ],
-    "short_definition": "Speeded word/nonword judgment; RT and accuracy index lexical access and are sensitive to frequency, priming, and context.",
-    "description": "Participants view letter strings and must rapidly determine whether each string is a valid word or a nonword by pressing designated response buttons. Stimuli include high- and low-frequency words and pronounceable nonwords. RT and accuracy to words versus nonwords indexes lexical access efficiency. The task is often combined with priming manipulations to examine semantic, phonological, or morphological processing. It is one of the most fundamental paradigms in psycholinguistics.",
+    "short_definition": "Speeded word/nonword judgment; RT and accuracy index lexical access and are sensitive to frequency and context.",
+    "description": "Participants see or hear strings of letters or sounds, one at a time, and decide as quickly as they can whether each is a real word or a nonword. Stimuli include words of high and low frequency and pronounceable nonwords. Speed and accuracy for words against nonwords, and for words that differ in frequency or other properties, show how efficiently words are recognized and retrieved from memory. It is one of the most basic paradigms in psycholinguistics and the response task of many priming studies.",
     "inclusion_test": {
       "procedure": [
         "Letter strings, or spoken items, are presented one at a time.",
@@ -13053,15 +13092,15 @@
         "Nonword type (pseudoword vs. random)",
         "Priming (semantic, associative, morphological)",
         "Language mix (words from two languages in one list)",
-        "Number of words per participant (megastudy)",
-        "Response format (go/no-go vs. two-key decision)"
+        "Number of words per participant (megastudy)"
       ],
       "measurements": [
         "RT and accuracy",
         "Frequency effect",
         "Priming effect (primed - unprimed RT)",
         "d-prime"
-      ]
+      ],
+      "comparison": "Real words against nonwords, and words that differ in a lexical property such as frequency."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -13069,43 +13108,59 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "fixed_time_trials"
-      ]
-    },
-    "material": "Real words, varying in frequency, length and orthographic neighborhood, and nonwords that are pronounceable or random, usually printed as letter strings, sometimes spoken.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_lexical_decision__original_form",
-        "name": "Lexical Decision Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Visual LDT",
+        "description": "Printed letter strings appear one at a time and the participant presses one key if the string is a real word and another if it is not, as quickly as possible.",
+        "comparison": "Real words against nonwords, and high-frequency against low-frequency words, in speed and accuracy.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words",
+            "pseudowords"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Printed real words, varying in frequency, length and orthographic neighborhood, and pronounceable or random nonwords."
       },
       {
         "variant_id": "hedvar_lexical_decision__auditory_ldt",
         "name": "Auditory LDT",
-        "note": "The items are spoken through headphones instead of printed; the word/nonword decision is unchanged.",
+        "description": "The items are spoken through headphones instead of printed; the participant still presses a key for a word or a nonword.",
+        "comparison": "Spoken words against spoken nonwords, and high-frequency against low-frequency words, in speed and accuracy.",
         "task_facets": {
-          "population": [
-            "young_adults"
-          ],
           "stimulus_modality": [
             "auditory"
+          ],
+          "stimulus_type": [
+            "pseudowords",
+            "words"
           ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons"
           ],
-          "stimulus_type": [
-            "pseudowords",
-            "words"
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Spoken real words and pronounceable nonwords, varying in frequency and length.",
         "hed_process_ids": [
           "hed_speech_perception"
         ]
@@ -13113,50 +13168,55 @@
       {
         "variant_id": "hedvar_lexical_decision__ldt_with_different_nonword_types",
         "name": "LDT with Different Nonword Types",
-        "note": "The nonwords are made more or less word-like (pseudohomophones, transposed-letter strings, consonant strings); the decision is unchanged and nonword type is the difficulty factor.",
+        "description": "The nonwords are made more or less word-like - pseudohomophones, transposed-letter strings or consonant strings - and the participant decides word or nonword as before.",
+        "comparison": "Nonwords of one type against nonwords of another, in how often and how slowly they are rejected.",
         "task_facets": {
-          "population": [
-            "young_adults"
+          "stimulus_modality": [
+            "visual"
           ],
           "stimulus_type": [
             "words",
             "pseudowords",
             "letters"
           ],
-          "stimulus_modality": [
-            "visual"
-          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_lexical_decision__bilingual_ldt",
-        "name": "Bilingual LDT",
-        "note": "Words from two of the participant's languages are mixed in one list and the decision is \"a word in either language\" or \"a word in the named language\"; the classification structure is unchanged.",
-        "task_facets": {
-          "population": [
-            "bilinguals"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_lexical_decision__go_no_go_ldt",
-        "name": "Go/No-Go LDT",
-        "note": "The participant presses for one class (words) and withholds for the other, instead of having a key for each.",
-        "rules": {
-          "response_demand": "withhold_on_some"
-        },
-        "task_facets": {
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
         },
-        "hed_process_ids": [
-          "hed_response_inhibition"
-        ]
+        "material": "Printed real words and nonwords of one of several types: pseudohomophones, transposed-letter strings, consonant strings."
+      },
+      {
+        "variant_id": "hedvar_lexical_decision__bilingual_ldt",
+        "name": "Bilingual LDT",
+        "description": "Words from two of the participant's languages are mixed in one list and the participant decides whether each string is a word in either language, or in the named language.",
+        "comparison": "Words of one language against words of the other, and against nonwords, in speed and accuracy.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words",
+            "pseudowords"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "bilinguals"
+          ]
+        },
+        "material": "Printed words from two languages and nonwords, in one list."
       }
     ],
     "source_task_numbers": [
@@ -21354,11 +21414,12 @@
       "Rhyme Judgment",
       "Phoneme Deletion"
     ],
-    "short_definition": "Rhyme judgment, phoneme deletion, or phoneme blending tasks index sensitivity to the sound structure of language.",
-    "description": "Participants view or hear pairs of words and judge whether they rhyme. The task requires analysis of the sound structure of words, comparison of phonological representations, and a binary decision. Control conditions involve matching for orthographic similarity or judging word identity. fMRI reveals activation in left inferior frontal regions (pars opercularis), left temporoparietal areas, and left superior temporal cortex. The task is widely used in reading research and dyslexia studies, as phonological awareness is a strong predictor of reading ability.",
+    "short_definition": "Judging, producing or manipulating the sounds of spoken words (rhyme, phonemes, syllables); accuracy indexes sensitivity to the sound structure of language.",
+    "description": "The participant listens to spoken words and judges, picks out, produces or counts a part of their sound structure - the rhyme, the first sound, single sounds or syllables. Examples are deciding whether two words rhyme, removing a sound from a word, or blending separate sounds into a word. Accuracy and speed show how well the sound structure of words can be analysed, which is a strong predictor of reading ability and is used in reading research and in studies of dyslexia.",
     "inclusion_test": {
       "procedure": [
-        "Participants make explicit judgments about the sound structure of spoken words: rhyme detection, phoneme deletion, phoneme segmentation, or blending."
+        "Spoken words, or their sounds, are presented.",
+        "Participants judge, identify, produce or count a part of the sound structure: rhyme, onset, phoneme or syllable."
       ],
       "manipulations": [
         "Task type (rhyme, onset, phoneme deletion, blending)",
@@ -21369,7 +21430,8 @@
         "Accuracy",
         "RT",
         "Correlation with reading ability in developmental populations"
-      ]
+      ],
+      "comparison": "Accuracy and speed on a sound-structure operation for items of different complexity, or for different units (rhyme, onset, phoneme, syllable)."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -21377,61 +21439,91 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "auditory"
-      ],
-      "stimulus_type": [
-        "words"
-      ],
-      "task_io_device": [
-        "headphones",
-        "microphone"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ]
-    },
-    "material": "Spoken words (or nonwords) of varying complexity, judged for rhyme, onset, blending or the sounds left when a phoneme is deleted.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_phonological_awareness__original_form",
-        "name": "Phonological Awareness Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Rhyme Judgment",
+        "description": "Two spoken words are heard and the participant says whether they rhyme.",
+        "comparison": "Rhyming against non-rhyming pairs, matched or not for spelling, in accuracy and speed.",
         "rules": {
           "rule_asks": "compare"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "headphones",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of spoken words that rhyme or not, with or without similar spelling."
       },
       {
         "variant_id": "hedvar_phonological_awareness__rhyme_oddity",
         "name": "Rhyme Oddity",
-        "note": "Three or four words are heard and the participant picks the one that does not rhyme, instead of judging whether a pair rhymes.",
+        "description": "Three or four spoken words are heard and the participant picks the one that does not rhyme with the others.",
+        "comparison": "The odd word out against the rhyming words, in accuracy and speed.",
         "rules": {
           "rule_asks": "identify"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "headphones",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Sets of three or four spoken words, all but one rhyming."
       },
       {
         "variant_id": "hedvar_phonological_awareness__rhyme_production",
         "name": "Rhyme Production",
-        "note": "One word is heard and the participant produces words that rhyme with it instead of judging a given pair.",
+        "description": "One spoken word is heard and the participant says words that rhyme with it.",
+        "comparison": "Rhymes produced for words that differ in difficulty, in number and accuracy.",
         "rules": {
           "rule_asks": "generate"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "headphones",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "Single spoken words for which rhymes are produced.",
         "hed_process_ids": [
           "hed_speech_production"
         ]
@@ -21439,28 +21531,58 @@
       {
         "variant_id": "hedvar_phonological_awareness__onset_detection",
         "name": "Onset Detection",
-        "note": "The participant names the first sound of a spoken word (or, in a second form, judges whether two words share an onset, which keeps compare); the unit is the onset rather than the rhyme.",
+        "description": "The participant names the first sound of a spoken word, or judges whether two spoken words start with the same sound.",
+        "comparison": "Onsets named or matched correctly against incorrectly, for words that differ in difficulty.",
         "rules": {
           "rule_asks": "identify"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "headphones",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Spoken words, singly or in pairs, whose first sounds are named or compared."
       },
       {
         "variant_id": "hedvar_phonological_awareness__phoneme_deletion",
         "name": "Phoneme Deletion",
-        "note": "The participant removes a named sound from a spoken word and says what is left, producing a new item rather than judging one.",
+        "description": "The participant removes a named sound from a spoken word and says the word that is left.",
+        "comparison": "Accuracy of the remaining word for deletions that differ in difficulty.",
         "rules": {
           "rule_asks": "generate"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "headphones",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "Spoken words (or nonwords) with a named sound to remove.",
         "hed_process_ids": [
           "hed_speech_production"
         ]
@@ -21468,15 +21590,30 @@
       {
         "variant_id": "hedvar_phonological_awareness__phoneme_substitution",
         "name": "Phoneme Substitution",
-        "note": "The participant replaces one sound in a spoken word with another and says the new word; a task type not enumerated in the list.",
+        "description": "The participant replaces one sound in a spoken word with another and says the new word.",
+        "comparison": "Accuracy of the new word for substitutions that differ in difficulty.",
         "rules": {
           "rule_asks": "generate"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "headphones",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "Spoken words with a sound to replace and the sound to put in its place.",
         "hed_process_ids": [
           "hed_speech_production"
         ]
@@ -21484,15 +21621,30 @@
       {
         "variant_id": "hedvar_phonological_awareness__phoneme_segmentation",
         "name": "Phoneme Segmentation",
-        "note": "The participant says each sound of a word separately and in order (in some versions counts them) instead of judging a pair.",
+        "description": "The participant says each sound of a spoken word separately and in order, or in some versions counts them.",
+        "comparison": "Words split into the right sounds against wrongly split, for words of different length and complexity.",
         "rules": {
           "rule_asks": "generate"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "headphones",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "Spoken words of different length and complexity.",
         "hed_process_ids": [
           "hed_speech_production"
         ]
@@ -21500,15 +21652,30 @@
       {
         "variant_id": "hedvar_phonological_awareness__blending",
         "name": "Blending",
-        "note": "The sounds of a word are played one at a time and the participant says the word they make, so the input is phonemes and the output a generated word.",
+        "description": "The sounds of a word are played one at a time and the participant says the word that they make.",
+        "comparison": "Words correctly blended against not blended, for words of different length and complexity.",
         "rules": {
           "rule_asks": "generate"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "headphones",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "Separate spoken sounds that make up a word or nonword.",
         "hed_process_ids": [
           "hed_speech_production"
         ],
@@ -21519,15 +21686,30 @@
       {
         "variant_id": "hedvar_phonological_awareness__spoonerisms",
         "name": "Spoonerisms",
-        "note": "Two words are heard and the participant swaps their first sounds and says the result, generating two new words while holding both in mind; a task type not enumerated in the list.",
+        "description": "Two spoken words are heard and the participant swaps their first sounds and says the two new words.",
+        "comparison": "Correct swaps against errors, for word pairs that differ in difficulty.",
         "rules": {
           "rule_asks": "generate"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "headphones",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "young_adults"
           ]
         },
+        "material": "Pairs of spoken words whose first sounds are to be swapped.",
         "hed_process_ids": [
           "hed_speech_production",
           "hed_verbal_working_memory"
@@ -21536,15 +21718,30 @@
       {
         "variant_id": "hedvar_phonological_awareness__syllable_awareness_tasks",
         "name": "Syllable Awareness Tasks",
-        "note": "The unit is the syllable rather than the phoneme and children count or tap them (the deletion and blending forms would be generate); an easier form for younger children.",
+        "description": "Children hear spoken words and count or tap the syllables in each; it is an easier unit for younger children.",
+        "comparison": "Syllables counted correctly against incorrectly, for words of different length.",
         "rules": {
           "rule_asks": "count"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "headphones",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "population": [
             "children"
           ]
-        }
+        },
+        "material": "Spoken words of one to several syllables."
       }
     ],
     "source_task_numbers": [
@@ -21743,12 +21940,12 @@
       "Object Naming",
       "Confrontation Naming"
     ],
-    "short_definition": "Naming of pictured objects; RT and errors index lexical retrieval and are sensitive to name agreement, frequency, and age of acquisition.",
-    "description": "Participants view photographs or line drawings of common objects, animals, or scenes and name each item aloud as quickly and accurately as possible. Naming latency (RT from stimulus onset to vocal response onset) is the primary measure. The task engages multiple stages of language production: conceptual identification, lemma retrieval, phonological encoding, and articulation. fMRI reveals activation in left inferior frontal regions (Broca's area) and temporal cortex. The task is widely used in aphasia research and studies of language production.",
+    "short_definition": "Naming of pictured items; RT and errors index lexical retrieval and are sensitive to name agreement, frequency and age of acquisition.",
+    "description": "Participants see pictures of common objects, actions or people and name each one aloud as quickly and as accurately as they can. The time from the picture's appearance to the start of the spoken name is the main measure; it reflects the stages of producing a word: recognizing the concept, retrieving the word, finding its sounds and speaking. Times and errors are compared across pictures and contexts that make retrieval harder or easier, such as rare against common names, or related against unrelated pictures in one block. The task is widely used in aphasia research and in studies of language production.",
     "inclusion_test": {
       "procedure": [
-        "Line drawings or photographs of objects are presented one at a time.",
-        "Participants name each object as quickly as possible."
+        "Pictures are presented one at a time.",
+        "Participants name each picture aloud as quickly as possible."
       ],
       "manipulations": [
         "Object frequency",
@@ -21756,7 +21953,6 @@
         "Visual complexity",
         "Phonological or semantic context (blocked naming)",
         "Response release (delayed go signal vs. immediate naming)",
-        "Naming language (cued per trial; switch vs. repeat)",
         "Retrieval report (know, tip-of-the-tongue, do not know) with partial information",
         "Hint after failed naming (first sound or meaning)"
       ],
@@ -21764,7 +21960,8 @@
         "Naming latency",
         "Error type (semantic, phonological)",
         "Frequency and agreement effects"
-      ]
+      ],
+      "comparison": "Pictures that are harder to name (rarer, less agreed names, more complex, or named among related items) against easier ones."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -21775,24 +21972,23 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "task_io_device": [
-        "computer_screen",
-        "microphone"
-      ]
-    },
-    "material": "Line drawings or photographs of common objects and animals, varying in object frequency, name agreement and visual complexity.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_picture_naming__original_form",
-        "name": "Picture Naming Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Immediate Picture Naming",
+        "description": "Line drawings or photographs of common objects appear one at a time and the participant names each one aloud as fast as possible.",
+        "comparison": "Naming of pictures that differ in object frequency, name agreement or visual complexity.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
           ],
           "trial_structure": [
             "fixed_time_trials"
@@ -21800,15 +21996,24 @@
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Line drawings or photographs of common objects and animals, varying in object frequency, name agreement and visual complexity."
       },
       {
         "variant_id": "hedvar_picture_naming__blocked_cyclic_naming",
         "name": "Blocked-Cyclic Naming",
-        "note": "A small picture set is named repeatedly in cycles, in blocks that are all one category or mixed, so that related names compete across trials.",
+        "description": "A small set of pictures is named over and over in cycles, in blocks made of one category or of mixed categories, so that related names compete across trials.",
+        "comparison": "Naming in blocks of related pictures against blocks of unrelated pictures.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
           ],
           "trial_structure": [
             "fixed_time_trials",
@@ -21817,15 +22022,24 @@
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "A small set of pictures named repeatedly, in single-category or mixed-category blocks."
       },
       {
         "variant_id": "hedvar_picture_naming__object_action_naming",
         "name": "Object + Action Naming",
-        "note": "Pictures of actions are added and the participant names the action with a verb or the object with a noun, in separate or mixed blocks.",
+        "description": "Pictures of actions are named with a verb and pictures of objects with a noun, in separate or mixed blocks.",
+        "comparison": "Naming of actions against naming of objects.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
           ],
           "trial_structure": [
             "fixed_time_trials"
@@ -21834,49 +22048,16 @@
             "young_adults"
           ]
         },
+        "material": "Pictures of objects and of actions.",
         "candidates": [
           "cand_uncaptured__picture_naming_task__object_action_naming"
         ]
       },
       {
-        "variant_id": "hedvar_picture_naming__bilingual_picture_naming",
-        "name": "Bilingual Picture Naming",
-        "note": "A cue on each trial tells a bilingual participant which language to name the picture in, and trials where the language switches are compared with repeats.",
-        "rules": {
-          "cue": "rule_cue",
-          "rule_stability": "switches_on_cue"
-        },
-        "task_facets": {
-          "stimulus_type": [
-            "pictures"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "bilinguals"
-          ]
-        },
-        "hed_process_ids": [
-          "hed_set_shifting"
-        ]
-      },
-      {
         "variant_id": "hedvar_picture_naming__tip_of_the_tongue_tot_paradigm",
         "name": "Tip-of-the-Tongue (TOT) Paradigm",
-        "note": "Rarely named items and famous faces provoke states where the name is known but cannot be produced, and the participant reports know / tip-of-the-tongue / do not know plus any partial information, adding a report on their own retrieval state to the naming job.",
-        "task_facets": {
-          "stimulus_type": [
-            "pictures",
-            "faces"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
+        "description": "Rarely named items and famous faces are shown; when the name cannot be produced the participant reports whether they know it, have it on the tip of the tongue, or do not know it, with any partial information.",
+        "comparison": "Named items against items reported as on the tip of the tongue and items reported as not known.",
         "combined_with": [
           {
             "game_type": "report_on_self",
@@ -21884,6 +22065,26 @@
             "note": "When naming fails, the player reports their retrieval state and what they partly know."
           }
         ],
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures",
+            "faces"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Pictures of rarely named objects and of famous faces.",
         "hed_process_ids": [
           "hed_feeling_of_knowing",
           "hed_metacognitive_monitoring"
@@ -21892,13 +22093,21 @@
       {
         "variant_id": "hedvar_picture_naming__naming_with_phonological_semantic_cues",
         "name": "Naming with Phonological/Semantic Cues",
-        "note": "When naming fails a hint is given (the first sound, or a description of the meaning), and whether the hint brings out the name is recorded.",
+        "description": "When naming fails, a hint is given - the first sound of the name or a description of its meaning - and the participant tries again.",
+        "comparison": "Names retrieved after a sound hint against after a meaning hint.",
         "rules": {
           "cue": "feature_cue"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
           ],
           "trial_structure": [
             "fixed_time_trials"
@@ -21906,7 +22115,8 @@
           "population": [
             "young_adults"
           ]
-        }
+        },
+        "material": "Pictures that are hard to name, each with a first-sound hint and a meaning hint ready."
       }
     ],
     "source_task_numbers": [
@@ -26974,11 +27184,7 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "proportion_congruent"
     ],
@@ -26986,11 +27192,9 @@
       {
         "variant_id": "hedvar_priming__original_form",
         "name": "Semantic Priming",
-        "note": "Provisional: name and description still to be written. Before the 2026-12-13 merge the Semantic Priming Task record described this form: Word pairs are presented in sequence: a prime word followed by a target. Prime-target relationships are manipulated (semantically related, unrelated, or neutral). Participants typically make lexical decisions on the target. Semantic priming is measured as faster RT to related versus unrelated pairs, reflecting automatic spreading activation through semantic memory networks. SOA manipulation distinguishes automatic (short SOA) from strategic (long SOA) priming.",
+        "description": "A prime word is shown and then a target word or nonword, and the participant decides whether the target is a real word. The prime is related to the target by meaning or association, or is unrelated, and the delay between them can be short or long.",
+        "comparison": "Targets after a semantically related prime word against targets after an unrelated one.",
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
           "stimulus_modality": [
             "visual"
           ],
@@ -27001,6 +27205,12 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "A prime word followed by a target word or nonword, the pair related by association or category or unrelated.",
@@ -27014,11 +27224,9 @@
       {
         "variant_id": "hedvar_priming__cross_modal_priming",
         "name": "Cross-Modal Priming",
-        "note": "The prime is spoken and the target printed, or the reverse; the decision is unchanged.",
+        "description": "The prime is spoken and the target printed, or the prime is printed and the target spoken; the participant still decides whether the target is a word.",
+        "comparison": "Targets after a related prime in the other modality against targets after an unrelated one.",
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
           "stimulus_modality": [
             "visual",
             "auditory"
@@ -27031,6 +27239,12 @@
             "computer_screen",
             "headphones",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "A prime word followed by a target word or nonword, the pair related by association or category or unrelated.",
@@ -27045,11 +27259,9 @@
       {
         "variant_id": "hedvar_priming__sentence_context_priming",
         "name": "Sentence Context Priming",
-        "note": "The prime is a sentence frame rather than a word and the target either fits it or not; a level of the prime-type manipulation.",
+        "description": "A sentence frame is shown in place of a prime word, and the participant decides whether the word or nonword that follows is a real word; the word either fits the sentence or does not.",
+        "comparison": "Targets that fit the sentence frame against targets that do not.",
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
           "stimulus_modality": [
             "visual"
           ],
@@ -27061,9 +27273,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "material": "A prime word followed by a target word or nonword, the pair related by association or category or unrelated.",
+        "material": "A sentence frame followed by a target word or nonword that fits it or does not.",
         "hed_process_ids": [
           "hed_semantic_processing",
           "hed_lexical_access",
@@ -27074,11 +27292,9 @@
       {
         "variant_id": "hedvar_priming__picture_word_priming",
         "name": "Picture-Word Priming",
-        "note": "The prime is a picture and the target a word, or the reverse, so the relation is conceptual rather than lexical.",
+        "description": "A picture is shown and then a word or nonword, or the reverse, and the participant decides whether the word is real; picture and word are related in meaning or unrelated.",
+        "comparison": "Targets after a prime of related meaning against targets after an unrelated one.",
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
           "stimulus_modality": [
             "visual"
           ],
@@ -27090,9 +27306,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "material": "A prime word followed by a target word or nonword, the pair related by association or category or unrelated.",
+        "material": "A picture followed by a target word or nonword, or the reverse, related in meaning or unrelated.",
         "hed_process_ids": [
           "hed_semantic_processing",
           "hed_lexical_access",
@@ -27104,12 +27326,9 @@
       {
         "variant_id": "hedvar_priming__affective_priming",
         "name": "Affective Priming",
-        "note": "Provisional: name and description still to be written. Before the 2026-12-13 merge the Affective Priming Task record described this form: Participants categorize target stimuli (e.g., judge words as \"good\" or \"bad\") that are immediately preceded by briefly presented prime stimuli (words, faces, or images) of matching or mismatching emotional valence. The affective priming effect (faster RT for congruent vs. incongruent prime-target pairs) reflects automatic activation of evaluative representations. Subliminal variants (very brief prime exposure) provide evidence for unconscious emotional processing.",
+        "description": "A word, face or picture of positive or negative feeling is flashed briefly, and the participant then judges a target word as good or bad. Prime and target have the same or opposite emotional value, and with very short primes the prime is not consciously seen.",
+        "comparison": "Targets after a prime of the same emotional value against targets after a prime of the opposite value.",
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials",
-            "interleaved_trials"
-          ],
           "stimulus_modality": [
             "visual"
           ],
@@ -27123,6 +27342,13 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "A briefly shown prime (a word, face or image of positive or negative valence) followed by a target word to be judged good or bad.",
@@ -27137,15 +27363,12 @@
       {
         "variant_id": "hedvar_priming__pronunciation_naming",
         "name": "Pronunciation/Naming",
-        "note": "The participant reads the target word aloud instead of judging its valence, so the response names the word itself rather than its category.",
+        "description": "The participant reads the target word aloud instead of judging it good or bad, after a briefly shown prime of the same or the opposite emotional value.",
+        "comparison": "Naming time for targets after a prime of the same emotional value against the opposite value.",
         "rules": {
           "rule_asks": "identify"
         },
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials",
-            "interleaved_trials"
-          ],
           "stimulus_modality": [
             "visual"
           ],
@@ -27158,9 +27381,16 @@
           "task_io_device": [
             "computer_screen",
             "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "material": "A briefly shown prime (a word, face or image of positive or negative valence) followed by a target word to be judged good or bad.",
+        "material": "A briefly shown emotional prime followed by a target word to be read aloud.",
         "hed_process_ids": [
           "hed_affective_priming",
           "hed_emotion_recognition",
@@ -27173,12 +27403,9 @@
       {
         "variant_id": "hedvar_priming__affective_picture_word_priming",
         "name": "Affective Picture-Word Priming",
-        "note": "The prime is an emotional photograph instead of a word; the target word is still judged good or bad.",
+        "description": "The prime is an emotional photograph instead of a word; the target word is judged good or bad.",
+        "comparison": "Targets after a picture of the same emotional value against a picture of the opposite value.",
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials",
-            "interleaved_trials"
-          ],
           "stimulus_modality": [
             "visual"
           ],
@@ -27193,9 +27420,16 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "material": "A briefly shown prime (a word, face or image of positive or negative valence) followed by a target word to be judged good or bad.",
+        "material": "A briefly shown emotional photograph followed by a target word to be judged good or bad.",
         "hed_process_ids": [
           "hed_affective_priming",
           "hed_emotion_recognition",
@@ -27207,12 +27441,9 @@
       {
         "variant_id": "hedvar_priming__face_face_priming",
         "name": "Face-Face Priming",
-        "note": "Both prime and target are emotional faces and the target's expression is classified (happy or angry) instead of a word being judged good or bad.",
+        "description": "A briefly shown emotional face is followed by a target face, and the participant classifies the target's expression, for example as happy or angry.",
+        "comparison": "Target expressions after a prime face of the same emotion against a prime face of the opposite emotion.",
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials",
-            "interleaved_trials"
-          ],
           "stimulus_modality": [
             "visual"
           ],
@@ -27223,15 +27454,22 @@
             "explicit_emotion_task",
             "emotional_stimuli"
           ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
           ],
-          "social_aspect": [
-            "social_stimuli"
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "material": "A briefly shown prime (a word, face or image of positive or negative valence) followed by a target word to be judged good or bad.",
+        "material": "A briefly shown emotional face followed by a target face whose expression is classified.",
         "hed_process_ids": [
           "hed_affective_priming",
           "hed_emotion_recognition",
@@ -27244,12 +27482,9 @@
       {
         "variant_id": "hedvar_priming__cross_modal_affective_priming",
         "name": "Cross-Modal Affective Priming",
-        "note": "The prime is heard through headphones while the target is a written word; the judgment is unchanged.",
+        "description": "The prime is heard through headphones while the target is a written word; the participant judges the target as good or bad.",
+        "comparison": "Targets after a spoken prime of the same emotional value against the opposite value.",
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials",
-            "interleaved_trials"
-          ],
           "stimulus_modality": [
             "auditory",
             "visual"
@@ -27265,9 +27500,16 @@
             "computer_screen",
             "keys_or_buttons",
             "headphones"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "material": "A briefly shown prime (a word, face or image of positive or negative valence) followed by a target word to be judged good or bad.",
+        "material": "A spoken word of positive or negative valence followed by a written target word to be judged good or bad.",
         "hed_process_ids": [
           "hed_affective_priming",
           "hed_emotion_recognition",
@@ -27280,11 +27522,9 @@
       {
         "variant_id": "hedvar_priming__masked_priming_ldt",
         "name": "Masked Priming LDT",
-        "note": "A prime word is flashed for about 50 ms between masks before each target, adding a preceding prime whose relatedness to the target is varied.",
+        "description": "A prime word is flashed for about 50 ms between masks before each target, too briefly to be seen clearly, and the participant decides whether the target is a word.",
+        "comparison": "Targets after a related masked prime word against targets after an unrelated one.",
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
           "stimulus_modality": [
             "visual"
           ],
@@ -27295,9 +27535,15 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "material": "Real words, varying in frequency, length and orthographic neighborhood, and nonwords that are pronounceable or random, usually printed as letter strings, sometimes spoken.",
+        "material": "Real words and nonwords as targets, each preceded by a masked prime word.",
         "hed_process_ids": [
           "hed_lexical_access",
           "hed_word_recognition",
@@ -27309,11 +27555,9 @@
       {
         "variant_id": "hedvar_priming__cross_modal_ldt",
         "name": "Cross-Modal LDT",
-        "note": "A spoken prime (word or sentence) is played before or during a printed target, or the reverse, adding a prime in a second modality.",
+        "description": "A spoken word or sentence is played before or during a printed target, or the reverse, and the participant decides whether the target is a word.",
+        "comparison": "Targets after a related spoken prime against targets after an unrelated one.",
         "task_facets": {
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
           "stimulus_modality": [
             "visual",
             "auditory"
@@ -27327,9 +27571,15 @@
             "computer_screen",
             "headphones",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
-        "material": "Real words, varying in frequency, length and orthographic neighborhood, and nonwords that are pronounceable or random, usually printed as letter strings, sometimes spoken.",
+        "material": "A spoken word or sentence and a printed target word or nonword, or the reverse.",
         "hed_process_ids": [
           "hed_lexical_access",
           "hed_word_recognition",
@@ -27357,6 +27607,9 @@
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "settings": [
@@ -27810,19 +28063,19 @@
       "Sentence Comprehension",
       "Self-Paced Reading"
     ],
-    "short_definition": "Reading or listening to sentences, passages or stories, sometimes with a question afterwards; reading times, eye movements or brain responses show how language is understood as it comes in.",
-    "description": "The participant reads or listens to language - single sentences, passages or whole stories - shown all at once, a word or a phrase at a time at a fixed pace or at the participant's own pace, or heard as continuous speech. No judgment is asked while it runs, though a question about the content may follow. Reading times, eye movements or brain responses at places that are hard to understand, such as a temporarily ambiguous or an unexpected word, are compared with those at easier places, or related to the language as it unfolds.",
+    "short_definition": "Reading or listening to sentences, passages or stories; reading times, eye movements or brain responses show how language is understood as it comes in.",
+    "description": "The participant reads or listens to language - single sentences, passages or whole stories - shown all at once, a word or a phrase at a time at the participant's own pace, or heard as continuous speech. Usually no judgment is asked while it runs; a question about the content, or a judgment of acceptability at a signal, may follow. Reading times, eye movements or brain responses at places that are hard to understand, such as a temporarily ambiguous or an unexpected word, are compared with those at easier places, or are related to the language as it unfolds.",
     "inclusion_test": {
       "procedure": [
         "Sentences, passages or stories are read or heard.",
-        "No judgment is made while they run; a question about the content may follow."
+        "No judgment is made while they run; a question about the content or a judgment of acceptability may follow."
       ],
       "manipulations": [
         "Ambiguity type (main verb/reduced relative, NP/S, etc.)",
         "Disambiguation point",
         "Plausibility",
         "Context sentences",
-        "Response signal lag after the sentence",
+        "Delay of a response signal after the sentence, where one is used",
         "Syntactic ambiguity at the critical region (reduced relative clause, garden-path)",
         "Semantic plausibility (plausible vs. implausible continuation)",
         "Discourse coherence (coherent vs. incoherent continuation)",
@@ -27842,7 +28095,7 @@
         "Wrap-up effects (sentence-final reading time)",
         "Reading time differences between conditions at the critical region"
       ],
-      "comparison": "Places that are hard to understand (ambiguous, implausible or unpredictable) against easier places, where the material is built to contrast them."
+      "comparison": "Places in the language that are hard to understand (ambiguous, implausible or unpredictable) against easier places, or the response at each word against a property of that word."
     },
     "game_type": "experience_passively",
     "motivators": {
@@ -27850,19 +28103,13 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_type": [
-        "text"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_language_comprehension__original_form",
         "name": "Garden-Path Reading",
-        "note": "Provisional: name and description still to be written. Before the 2026-12-13 merge the Sentence Comprehension Task record described this form: Participants read sentences containing temporary syntactic ambiguities (garden-path sentences) that initially lead to an incorrect parse before disambiguating information forces reanalysis. Classic example: \"The horse raced past the barn fell.\" Sentences may be presented word-by-word (self-paced reading) or while eye movements are tracked. Comprehension is assessed via subsequent questions. Neuroimaging reveals left inferior frontal and temporal activation during syntactic reanalysis. The task probes how the parser uses syntactic, semantic, and probabilistic cues in real-time language processing.",
+        "description": "The participant reads sentences that contain a temporary syntactic ambiguity, such as 'The horse raced past the barn fell', at their own pace and answers a question about each one afterwards.",
+        "comparison": "Reading at the disambiguating word of an ambiguous sentence against the same place in an unambiguous one.",
         "rules": {
           "report_after": "comprehension_question"
         },
@@ -27870,12 +28117,18 @@
           "stimulus_modality": [
             "visual"
           ],
+          "stimulus_type": [
+            "text"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "Written sentences with a temporary syntactic ambiguity (garden-path sentences such as The horse raced past the barn fell), varying in ambiguity type, disambiguation point, plausibility and preceding context.",
@@ -27890,13 +28143,17 @@
       {
         "variant_id": "hedvar_language_comprehension__eye_tracking_reading",
         "name": "Eye-Tracking Reading",
-        "note": "The whole sentence is shown at once and gaze is recorded instead of key-press reading times.",
+        "description": "The whole sentence is shown at once and the participant reads it freely while the eyes are tracked, so gaze time at each word and looks back to earlier words are recorded instead of key-press times.",
+        "comparison": "Gaze time and looks back at the disambiguating word of an ambiguous sentence against an unambiguous one.",
         "rules": {
           "report_after": "comprehension_question"
         },
         "task_facets": {
           "stimulus_modality": [
             "visual"
+          ],
+          "stimulus_type": [
+            "text"
           ],
           "task_io_device": [
             "computer_screen",
@@ -27905,6 +28162,9 @@
           ],
           "trial_structure": [
             "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "Written sentences with a temporary syntactic ambiguity (garden-path sentences such as The horse raced past the barn fell), varying in ambiguity type, disambiguation point, plausibility and preceding context.",
@@ -27919,7 +28179,8 @@
       {
         "variant_id": "hedvar_language_comprehension__speed_accuracy_tradeoff_sat_studies",
         "name": "Speed-Accuracy Tradeoff (SAT) Studies",
-        "note": "The participant judges each sentence's acceptability at a response signal that comes at one of several delays after the sentence ends.",
+        "description": "The participant reads a sentence and judges whether it is acceptable at a signal that comes at one of several delays after the sentence ends, so accuracy is traced as a function of time.",
+        "comparison": "Judgment accuracy at short against long delays after the sentence, for ambiguous against control sentences.",
         "rules": {
           "report_after": "judgment"
         },
@@ -27927,12 +28188,18 @@
           "stimulus_modality": [
             "visual"
           ],
+          "stimulus_type": [
+            "text"
+          ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
           ],
           "trial_structure": [
             "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "Written sentences with a temporary syntactic ambiguity (garden-path sentences such as The horse raced past the barn fell), varying in ambiguity type, disambiguation point, plausibility and preceding context.",
@@ -27947,20 +28214,27 @@
       {
         "variant_id": "hedvar_language_comprehension__self_paced_reading",
         "name": "Self-Paced Reading",
-        "note": "Provisional: name and description still to be written. Before the 2026-12-13 merge the Self-Paced Reading Task record described this form: Self-Paced Reading is the primary behavioral paradigm for studying online language comprehension at the sentence and discourse level. Participants read text presented one word or phrase at a time by pressing a button to advance; the time between button presses at each region is the dependent measure. In the non-cumulative (moving-window) variant, each new word replaces the previous one; in the cumulative variant, words accumulate on screen. Reading time elevations at critical regions reveal processing difficulty caused by syntactic ambiguity (garden-path effects), semantic anomaly, coherence breaks, anaphor resolution, predictability violations, and discourse-level inference demands. The paradigm was developed as an accessible alternative to eye-tracking that preserves the temporal dynamics of incremental comprehension while requiring minimal equipment. Spillover effects (elevated reading times on words following the critical region) are routinely analyzed. Comprehension questions after each trial ensure participants are reading for meaning. Self-paced reading has been central to testing models of sentence processing (surprisal theory, expectation-based parsing), discourse representation theory (situation models), and cross-linguistic processing differences.",
+        "description": "A sentence or passage is revealed a word or a phrase at a time: each key press shows the next piece and hides the previous one, and the time between presses is the reading time. A question follows each item.",
+        "comparison": "Reading time at the critical word or phrase against the same place in a control sentence.",
         "rules": {
           "report_after": "comprehension_question"
         },
         "task_facets": {
-          "trial_structure": [
-            "self_paced_trials"
-          ],
           "stimulus_modality": [
             "visual"
+          ],
+          "stimulus_type": [
+            "text"
           ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "Sentences or passages revealed one word or phrase at a time, with a comprehension question after each.",
@@ -27974,20 +28248,27 @@
       {
         "variant_id": "hedvar_language_comprehension__cumulative_self_paced_reading",
         "name": "Cumulative Self-Paced Reading",
-        "note": "Earlier words stay on screen after each press so the reader can look back.",
+        "description": "As in self-paced reading, each key press shows the next word or phrase, but the earlier words stay on screen so the reader can look back at them.",
+        "comparison": "Reading time at the critical region against a control sentence, with the earlier words still visible.",
         "rules": {
           "report_after": "comprehension_question"
         },
         "task_facets": {
-          "trial_structure": [
-            "self_paced_trials"
-          ],
           "stimulus_modality": [
             "visual"
+          ],
+          "stimulus_type": [
+            "text"
           ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "Sentences or passages revealed one word or phrase at a time, with a comprehension question after each.",
@@ -28004,7 +28285,8 @@
       {
         "variant_id": "hedvar_language_comprehension__maze",
         "name": "Sentence Maze",
-        "note": "At every position two words are shown and the participant chooses the one that continues the sentence correctly, so choice time replaces reading time.",
+        "description": "At every position two words are shown, one that continues the sentence correctly and one that does not, and the participant picks the correct one, so choice time replaces reading time.",
+        "comparison": "Choice time at a critical word against the same place in a control sentence.",
         "rules": {
           "report_after": "comprehension_question"
         },
@@ -28016,15 +28298,21 @@
           }
         ],
         "task_facets": {
-          "trial_structure": [
-            "self_paced_trials"
-          ],
           "stimulus_modality": [
             "visual"
+          ],
+          "stimulus_type": [
+            "text"
           ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "Sentences or passages revealed one word or phrase at a time, with a comprehension question after each.",
@@ -28038,20 +28326,27 @@
       {
         "variant_id": "hedvar_language_comprehension__cross_modal_self_paced_listening",
         "name": "Cross-Modal Self-Paced Listening",
-        "note": "The sentence is spoken in segments and each press plays the next segment.",
+        "description": "The sentence is spoken in segments; each key press plays the next segment, and the time between presses is the listening time.",
+        "comparison": "Listening time at the critical segment against the same place in a control sentence.",
         "rules": {
           "report_after": "comprehension_question"
         },
         "task_facets": {
-          "trial_structure": [
-            "self_paced_trials"
-          ],
           "stimulus_modality": [
             "auditory"
+          ],
+          "stimulus_type": [
+            "text"
           ],
           "task_io_device": [
             "headphones",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
         "material": "Sentences or passages revealed one word or phrase at a time, with a comprehension question after each.",
@@ -31040,7 +31335,8 @@
         "Block type (pure vs. mixed)",
         "Response-stimulus interval",
         "Stimulus type (univalent vs. bivalent)",
-        "Added conflict from an irrelevant stimulus dimension"
+        "Added conflict from an irrelevant stimulus dimension",
+        "Rule switched (language of naming vs. task on the stimulus)"
       ],
       "measurements": [
         "Switch cost (switch - repeat RT and accuracy)",
@@ -31293,6 +31589,43 @@
         "material": "Stimuli in which an irrelevant dimension agrees or conflicts with the correct response, each preceded by a cue.",
         "hed_process_ids": [
           "hed_interference_control"
+        ]
+      },
+      {
+        "variant_id": "hedvar_task_switching__language_switching_picture_naming",
+        "name": "Language Switching (Picture Naming)",
+        "description": "A cue on each trial tells a bilingual participant which language to name the picture in.",
+        "comparison": "Trials on which the naming language switches against trials on which it repeats.",
+        "rules": {
+          "cue": "rule_cue",
+          "rule_asks": "identify"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "bilinguals"
+          ]
+        },
+        "material": "Pictures, each with a cue for the language of the name.",
+        "hed_process_ids": [
+          "hed_naming",
+          "hed_lexical_access",
+          "hed_language_production",
+          "hed_visual_object_recognition",
+          "hed_semantic_processing",
+          "hed_speech_production"
         ]
       }
     ],
@@ -34341,8 +34674,8 @@
       "Verb Gen",
       "Verb Generation"
     ],
-    "short_definition": "Produce a verb associated with each presented noun; indexes lexical-semantic retrieval and inhibition of prepotent responses, with well-known left-prefrontal activation.",
-    "description": "The Verb Generation Task is a semantic retrieval and language production paradigm. Participants see or hear a concrete noun (e.g., \"hammer\") and must generate an associated verb (e.g., \"hit\" or \"pound\"). The task requires accessing semantic knowledge, selecting among competing responses, and executing a language production response. It robustly activates left inferior frontal gyrus (Broca's area) and anterior cingulate cortex, and is one of the most frequently used language tasks in neuroimaging. Performance is measured by response latency, accuracy, and the specificity/typicality of verb selections.",
+    "short_definition": "Produce a verb associated with each presented noun; indexes lexical-semantic retrieval and selection among competing answers.",
+    "description": "The participant sees or hears a concrete noun, such as 'hammer', and produces an associated verb, such as 'hit' or 'pound', saying it, thinking it or writing it. The task needs semantic knowledge, a choice among competing answers and a language production response. It reliably activates the left inferior frontal gyrus (Broca's area) and the anterior cingulate and is one of the most used language tasks in neuroimaging. Response time, accuracy and the typicality of the verbs show how demanding the retrieval is.",
     "inclusion_test": {
       "procedure": [
         "A concrete noun is presented (e.g., HAMMER).",
@@ -34361,7 +34694,8 @@
         "Competition effect (slower for nouns with many associates)",
         "Repetition suppression",
         "fMRI left IFG (Broca's area) activation"
-      ]
+      ],
+      "comparison": "Nouns with many competing verb associates against nouns with few, and new nouns against repeated ones."
     },
     "game_type": "respond_to_rule",
     "rules": {
@@ -34372,54 +34706,82 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "words"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "material": "Concrete nouns (such as hammer), seen or heard, varying in imageability, frequency and number of competing verb associates.",
+    "task_facets": {},
     "variants": [
       {
         "variant_id": "hedvar_verb_generation__original_form",
-        "name": "Verb Generation Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Overt Verb Generation",
+        "description": "A concrete noun is shown or heard and the participant says aloud a verb that goes with it, such as 'hit' for 'hammer', as quickly as possible.",
+        "comparison": "Verbs for nouns with many competing associates against verbs for nouns with few, in speed and choice.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
           "task_io_device": [
             "computer_screen",
             "microphone"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Concrete nouns (such as hammer), seen or heard, varying in imageability, frequency and number of competing verb associates."
       },
       {
         "variant_id": "hedvar_verb_generation__covert_verb_generation",
         "name": "Covert Verb Generation",
-        "note": "The verb is thought but not spoken and a key press marks when it has come to mind, to avoid speech movement in the scanner.",
+        "description": "The verb is thought of but not spoken, and a key press marks when it has come to mind, so that speech movements do not disturb recording in the scanner.",
+        "comparison": "Time to a thought verb for nouns with many competing associates against nouns with few.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Concrete nouns (such as hammer), seen or heard, varying in imageability, frequency and number of competing verb associates."
       },
       {
         "variant_id": "hedvar_verb_generation__written_verb_generation",
         "name": "Written Verb Generation",
-        "note": "The verb is typed or written instead of spoken.",
+        "description": "The verb is typed or written instead of spoken.",
+        "comparison": "Written verbs for nouns with many competing associates against nouns with few.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Concrete nouns (such as hammer), seen or heard, varying in imageability, frequency and number of competing verb associates."
       }
     ],
     "source_task_numbers": [
@@ -37590,11 +37952,11 @@
       "Category Fluency",
       "Semantic Fluency"
     ],
-    "short_definition": "Generate as many words as possible within a time limit matching a phonemic (letter) or semantic (category) constraint; production count and clustering/switching patterns index executive-lexical retrieval.",
-    "description": "Participants produce as many unique words as possible in a fixed interval (typically 60 seconds) that satisfy a constraint: a starting letter (phonemic/letter fluency, e.g., F, A, S) or a semantic category (e.g., animals, fruits). Phonemic fluency loads heavily on left frontal executive systems involved in strategic search and self-monitoring, while semantic fluency additionally engages temporal-lobe semantic stores. Beyond raw word count, temporal analyses of clustering (runs of semantically or phonemically similar words) and switching (transitions between clusters) dissociate automatic retrieval from effortful executive search. Verbal fluency is one of the most widely administered neuropsychological tasks, sensitive to frontal-lobe lesions, neurodegenerative disease (especially Alzheimer's vs. frontotemporal dementia), schizophrenia, and normal aging. Its brevity, minimal equipment needs, and robust normative data make it a cornerstone of clinical assessment batteries.",
+    "short_definition": "Generate as many items as possible within a time limit under a letter, category or other constraint; the count and the clustering and switching patterns index executive and lexical retrieval.",
+    "description": "The participant produces as many different items as possible in a fixed time (often 60 seconds) that meet a constraint: a starting letter, a semantic category, a grammatical class, alternating categories, or - outside words - drawing new designs. Letter fluency loads on frontal executive search and self-monitoring; category fluency also draws on temporal semantic stores. Beyond the count, the runs of similar words (clustering) and the changes between runs (switching) separate automatic retrieval from effortful search. The task is sensitive to frontal lesions, dementia, schizophrenia and ageing and is a mainstay of clinical test batteries.",
     "inclusion_test": {
       "procedure": [
-        "Participant generates words aloud matching a letter or category constraint within a timed interval.",
+        "Participant produces items aloud, or draws them, under a constraint within a timed interval.",
         "An examiner records all responses."
       ],
       "manipulations": [
@@ -37611,7 +37973,8 @@
         "Cluster size (mean words per semantic/phonemic cluster)",
         "Number of switches between clusters",
         "Temporal production curve (words per 15-s quartile)"
-      ]
+      ],
+      "comparison": "Items produced under one kind of constraint against items produced under another."
     },
     "game_type": "solve_problem",
     "motivators": {
@@ -37619,18 +37982,10 @@
         "instructed_emphasis"
       ]
     },
-    "task_facets": {
-      "trial_structure": [
-        "continuous_recording"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "block_duration"
     ],
-    "material": "A starting letter (such as F, A or S) or a semantic category (such as animals) given by the examiner.",
     "candidates": [
       "cand_solve_problem__answer_form__produce_many",
       "cand_solve_problem__representation__words",
@@ -37639,8 +37994,9 @@
     "variants": [
       {
         "variant_id": "hedvar_verbal_fluency__original_form",
-        "name": "Verbal Fluency Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Letter Fluency",
+        "description": "The examiner names a letter and the participant says as many different words starting with it as they can in a fixed time, usually a minute; the examiner records them.",
+        "comparison": "Words produced for an easy starting letter against a hard one.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -37650,13 +38006,21 @@
           ],
           "task_io_device": [
             "examiner"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A starting letter (such as F, A or S) given by the examiner."
       },
       {
         "variant_id": "hedvar_verbal_fluency__semantic_category_fluency",
         "name": "Semantic / Category Fluency",
-        "note": "The constraint is a semantic category such as animals instead of a starting letter.",
+        "description": "The examiner names a category, such as animals, and the participant says as many members of it as they can in a fixed time.",
+        "comparison": "Words produced for a broad category against a narrow one.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -37666,13 +38030,21 @@
           ],
           "task_io_device": [
             "examiner"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A semantic category (such as animals or tools) given by the examiner."
       },
       {
         "variant_id": "hedvar_verbal_fluency__action_verb_fluency",
         "name": "Action / Verb Fluency",
-        "note": "The constraint is a grammatical class, verbs for things people can do, a third constraint type beside letter and category.",
+        "description": "The participant says as many verbs as they can, for things that people can do, in a fixed time.",
+        "comparison": "Verbs produced for actions against words produced for a category.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -37682,13 +38054,21 @@
           ],
           "task_io_device": [
             "examiner"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An instruction to name actions, given by the examiner."
       },
       {
         "variant_id": "hedvar_verbal_fluency__switching_fluency",
         "name": "Switching Fluency",
-        "note": "The participant alternates between two categories word by word for one minute.",
+        "description": "The participant alternates between two categories, one word at a time, for a minute.",
+        "comparison": "Words produced when alternating between two categories against producing from one category freely.",
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -37698,8 +38078,15 @@
           ],
           "task_io_device": [
             "examiner"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Two semantic categories given by the examiner, to be used in turn.",
         "hed_process_ids": [
           "hed_set_shifting"
         ]
@@ -37707,7 +38094,8 @@
       {
         "variant_id": "hedvar_verbal_fluency__design_fluency",
         "name": "Design Fluency",
-        "note": "The participant draws as many different designs as possible on a grid of dots, joining dots with a fixed number of lines, instead of saying words.",
+        "description": "The participant draws as many different designs as possible in a fixed time on a grid of dots, joining the dots with a set number of lines, instead of saying words.",
+        "comparison": "New designs drawn against repeated designs and rule breaks.",
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -37717,8 +38105,15 @@
           ],
           "task_io_device": [
             "writing_device"
+          ],
+          "trial_structure": [
+            "continuous_recording"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Grids of dots on paper, on which designs are drawn with a fixed number of lines.",
         "hed_process_ids": [
           "hed_visual_perception"
         ],

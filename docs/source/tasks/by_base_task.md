@@ -113,6 +113,7 @@ Base game `respond_to_rule[response_demand=withhold_on_some]`. *Must the player 
 - <a href="hedtsk_go_no_go.html#variation-child-adapted-sart">Child-Adapted SART</a>
 - <a href="hedtsk_go_no_go.html#variation-gradual-onset-cpt-gradcpt">Gradual-Onset CPT (gradCPT)</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials)
 - <a href="hedtsk_go_no_go.html#variation-conners-cpt-3">Conners&#x27; CPT-3</a>
+- <a href="hedtsk_go_no_go.html#variation-lexical-go-no-go">Lexical Go/No-Go</a>
 
 ### [Imitation-Inhibition](hedtsk_imitation_inhibition.md)
 
@@ -151,11 +152,10 @@ Base game `respond_to_rule[cue=incentive_cue,rule_asks=detect]`. *Does a cue com
 
 Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Facial Expression Judgment Task](hedtsk_facial_emotion_recognition.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md). Every rule takes the default of the game type.
 
-- <a href="hedtsk_lexical_decision.html#variation-lexical-decision-task-original-form">Lexical Decision Task, original form</a>
+- <a href="hedtsk_lexical_decision.html#variation-visual-ldt">Visual LDT</a>
 - <a href="hedtsk_lexical_decision.html#variation-auditory-ldt">Auditory LDT</a>
 - <a href="hedtsk_lexical_decision.html#variation-ldt-with-different-nonword-types">LDT with Different Nonword Types</a>
 - <a href="hedtsk_lexical_decision.html#variation-bilingual-ldt">Bilingual LDT</a>
-- <a href="hedtsk_lexical_decision.html#variation-go-no-go-ldt">Go/No-Go LDT</a> - another game: response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a> (base: always respond)
 
 ### [Mental Rotation](hedtsk_mental_rotation.md)
 
@@ -216,7 +216,7 @@ Base game `respond_to_rule[response_demand=withhold_on_some,rule_asks=detect,tar
 
 Base game `respond_to_rule[rule_asks=compare]`. Same base game as [Mental Rotation Task](hedtsk_mental_rotation.md). *What does the rule ask about each stimulus?* Say whether the stimulus matches a reference or an earlier item.
 
-- <a href="hedtsk_phonological_awareness.html#variation-phonological-awareness-task-original-form">Phonological Awareness Task, original form</a>
+- <a href="hedtsk_phonological_awareness.html#variation-rhyme-judgment">Rhyme Judgment</a>
 - <a href="hedtsk_phonological_awareness.html#variation-rhyme-oddity">Rhyme Oddity</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> (base: compare)
 - <a href="hedtsk_phonological_awareness.html#variation-rhyme-production">Rhyme Production</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a> (base: compare)
 - <a href="hedtsk_phonological_awareness.html#variation-onset-detection">Onset Detection</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> (base: compare)
@@ -231,10 +231,9 @@ Base game `respond_to_rule[rule_asks=compare]`. Same base game as [Mental Rotati
 
 Base game `respond_to_rule[rule_asks=identify]`. *What does the rule ask about each stimulus?* Say which one the stimulus is, by name.
 
-- <a href="hedtsk_picture_naming.html#variation-picture-naming-task-original-form">Picture Naming Task, original form</a>
+- <a href="hedtsk_picture_naming.html#variation-immediate-picture-naming">Immediate Picture Naming</a>
 - <a href="hedtsk_picture_naming.html#variation-blocked-cyclic-naming">Blocked-Cyclic Naming</a>
 - <a href="hedtsk_picture_naming.html#variation-object-action-naming">Object + Action Naming</a>
-- <a href="hedtsk_picture_naming.html#variation-bilingual-picture-naming">Bilingual Picture Naming</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a> (base: none); rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a> (base: fixed)
 - <a href="hedtsk_picture_naming.html#variation-tip-of-the-tongue-tot-paradigm">Tip-of-the-Tongue (TOT) Paradigm</a> - another game: combined with <a href="vocabulary.html#game-report-on-self">report on self</a> (inserted)
 - <a href="hedtsk_picture_naming.html#variation-naming-with-phonological-semantic-cues">Naming with Phonological/Semantic Cues</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a> (base: none)
 
@@ -391,6 +390,7 @@ Base game `respond_to_rule[competitor=previous_rule,cue=rule_cue,rule_stability=
 - <a href="hedtsk_task_switching.html#variation-univalent-vs-bivalent-stimuli">Univalent vs. Bivalent Stimuli</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (base: previous rule)
 - <a href="hedtsk_task_switching.html#variation-predictable-vs-random-task-sequences">Predictable vs. Random Task Sequences</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a> (base: rule cue)
 - <a href="hedtsk_task_switching.html#variation-task-switching-with-conflict">Task Switching with Conflict</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a> (base: previous rule)
+- <a href="hedtsk_task_switching.html#variation-language-switching-picture-naming">Language Switching (Picture Naming)</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (base: previous rule); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> (base: classify)
 
 ### [Trail Making](hedtsk_trail_making.md)
 
@@ -413,7 +413,7 @@ Base game `respond_to_rule[competitor=noise_or_mask] + hold_state(throughout)`. 
 
 Base game `respond_to_rule[rule_asks=generate]`. *What does the rule ask about each stimulus?* Produce an associated item, such as a verb for a noun.
 
-- <a href="hedtsk_verb_generation.html#variation-verb-generation-task-original-form">Verb Generation Task, original form</a>
+- <a href="hedtsk_verb_generation.html#variation-overt-verb-generation">Overt Verb Generation</a>
 - <a href="hedtsk_verb_generation.html#variation-covert-verb-generation">Covert Verb Generation</a>
 - <a href="hedtsk_verb_generation.html#variation-written-verb-generation">Written Verb Generation</a>
 
@@ -872,7 +872,7 @@ Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_anima
 
 Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
-- <a href="hedtsk_verbal_fluency.html#variation-verbal-fluency-task-original-form">Verbal Fluency Task, original form</a>
+- <a href="hedtsk_verbal_fluency.html#variation-letter-fluency">Letter Fluency</a>
 - <a href="hedtsk_verbal_fluency.html#variation-semantic-category-fluency">Semantic / Category Fluency</a>
 - <a href="hedtsk_verbal_fluency.html#variation-action-verb-fluency">Action / Verb Fluency</a>
 - <a href="hedtsk_verbal_fluency.html#variation-switching-fluency">Switching Fluency</a>

@@ -2926,10 +2926,6 @@
           "canonical_name": "Navon Task"
         },
         {
-          "hedtsk_id": "hedtsk_picture_naming",
-          "canonical_name": "Picture Naming Task"
-        },
-        {
           "hedtsk_id": "hedtsk_probabilistic_reward_learning",
           "canonical_name": "Probabilistic Reward Learning Task"
         },
@@ -2958,7 +2954,7 @@
           "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 13,
+      "task_count": 12,
       "references": [
         {
           "title": "Task switching",
@@ -4342,6 +4338,10 @@
           "canonical_name": "Stroop Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_visual_search",
           "canonical_name": "Visual Search Task"
         },
@@ -4350,7 +4350,7 @@
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": "How Does the Brain Solve Visual Object Recognition?",
@@ -5531,10 +5531,6 @@
           "canonical_name": "Implicit Association Task"
         },
         {
-          "hedtsk_id": "hedtsk_lexical_decision",
-          "canonical_name": "Lexical Decision Task"
-        },
-        {
           "hedtsk_id": "hedtsk_n_back",
           "canonical_name": "N-Back Task"
         },
@@ -5563,7 +5559,7 @@
           "canonical_name": "Think/No-Think Task"
         }
       ],
-      "task_count": 17,
+      "task_count": 16,
       "references": [
         {
           "title": "On the ability to inhibit thought and action: A theory of an act of control.",
@@ -5811,11 +5807,15 @@
           "canonical_name": "Stroop Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_verb_generation",
           "canonical_name": "Verb Generation Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 4,
       "references": [
         {
           "title": "The spatial and temporal signatures of word production components: a critical update",
@@ -5860,6 +5860,10 @@
       "definition": "Retrieval of word-level representations (form and meaning) from memory.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         },
@@ -5884,6 +5888,10 @@
           "canonical_name": "Stroop Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_verb_generation",
           "canonical_name": "Verb Generation Task"
         },
@@ -5892,7 +5900,7 @@
           "canonical_name": "Verbal Fluency Task"
         }
       ],
-      "task_count": 8,
+      "task_count": 10,
       "references": [
         {
           "title": "Interaction of information in word recognition.",
@@ -5948,9 +5956,13 @@
         {
           "hedtsk_id": "hedtsk_stroop",
           "canonical_name": "Stroop Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "Response Latencies in Naming Objects",
@@ -6177,6 +6189,10 @@
       "definition": "Visual processing of written text, integrating orthography, phonology, and meaning.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         },
@@ -6193,7 +6209,7 @@
           "canonical_name": "Stroop Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": "DRC: A dual route cascaded model of visual word recognition and reading aloud.",
@@ -6355,6 +6371,10 @@
           "canonical_name": "Free Recall Task"
         },
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         },
@@ -6379,11 +6399,15 @@
           "canonical_name": "Stroop Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_verb_generation",
           "canonical_name": "Verb Generation Task"
         }
       ],
-      "task_count": 8,
+      "task_count": 10,
       "references": [
         {
           "title": "Reading Senseless Sentences: Brain Potentials Reflect Semantic Incongruity",
@@ -6695,6 +6719,10 @@
           "canonical_name": "Symbol Substitution Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_trail_making",
           "canonical_name": "Trail Making Task"
         },
@@ -6703,7 +6731,7 @@
           "canonical_name": "Verb Generation Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": "A theory of lexical access in speech production",
@@ -6913,6 +6941,10 @@
       "definition": "Identification of a word as a lexical item from its perceptual input.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         },
@@ -6925,7 +6957,7 @@
           "canonical_name": "Priming Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 4,
       "references": [
         {
           "title": "Interaction of information in word recognition.",
@@ -9932,6 +9964,10 @@
           "canonical_name": "Facial Expression Judgment Task"
         },
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
           "hedtsk_id": "hedtsk_implicit_association",
           "canonical_name": "Implicit Association Task"
         },
@@ -9956,7 +9992,7 @@
           "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 10,
+      "task_count": 11,
       "references": [
         {
           "title": "Natural categories",

@@ -192,7 +192,7 @@ Assignment of visual input to a shape category prior to semantic identification.
 
 Identification of objects from visual input, invariant over viewpoint, size, and lighting.
 
-**Tasks that engage this process:** [Face Processing Task](../tasks/hedtsk_face_processing.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Priming Task](../tasks/hedtsk_priming.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Visual Search Task](../tasks/hedtsk_visual_search.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
+**Tasks that engage this process:** [Face Processing Task](../tasks/hedtsk_face_processing.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Priming Task](../tasks/hedtsk_priming.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Task Switching Task](../tasks/hedtsk_task_switching.md), [Visual Search Task](../tasks/hedtsk_visual_search.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
 
 **Further references**
 

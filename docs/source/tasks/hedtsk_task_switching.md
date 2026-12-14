@@ -18,7 +18,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Competitor: Depends on the variation
 - Cue: Depends on the variation
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+- Rule asks: Depends on the variation
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
@@ -39,6 +39,7 @@ one of the variables and records at least one of the measures below.
   - Response-stimulus interval
   - Stimulus type (univalent vs. bivalent)
   - Added conflict from an irrelevant stimulus dimension
+  - Rule switched (language of naming vs. task on the stimulus)
 - Measures:
   - Switch cost (switch - repeat RT and accuracy)
   - Mixing cost (mixed block - pure block)
@@ -62,9 +63,6 @@ The forms of the task that studies use, each described in full.
 Every variation listed here also has, beyond the base form:
 
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40
@@ -79,41 +77,79 @@ Every variation listed here also has, beyond the base form:
   - No cue is shown. The participant changes task after every second trial (two letter judgments, two digit judgments, and so on), a schedule known in advance and often helped by the stimulus stepping around the cells of a grid.
   - - Compares: Switch trials against repeat trials within a known alternating schedule.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-cued-letter-digit-switching"></span>Cued Letter-Digit Switching
   - Each trial shows a letter-digit pair such as G3 and a cue that says whether to judge the letter (vowel or consonant) or the digit (odd or even). The order of the cues is random, so the participant must change task on some trials and repeat it on others.
   - - Compares: Switch trials against repeat trials.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-language-switching-picture-naming"></span>Language Switching (Picture Naming)
+  - A cue on each trial tells a bilingual participant which language to name the picture in.
+  - - Compares: Trials on which the naming language switches against trials on which it repeats.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-bilinguals">bilinguals</a>
+    - Also engages: [Naming](../processes/language_comprehension_and_production.md#hed-naming), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Language production](../processes/language_comprehension_and_production.md#hed-language-production), [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-mixing-cost-paradigm"></span>Mixing Cost Paradigm
   - Blocks in which only one task is done are given as well as blocks in which a cue changes the task from trial to trial, so that the cost of mixing tasks can be measured.
   - - Compares: Trials in blocks that mix the tasks against trials in blocks with a single task.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-predictable-vs-random-task-sequences"></span>Predictable vs. Random Task Sequences
   - In some blocks the tasks follow a fixed order known in advance, with no cue; in other blocks the order is random and each trial is cued.
   - - Compares: Switch against repeat trials in a predictable task sequence against a random one.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-task-switching-with-conflict"></span>Task Switching with Conflict
   - The stimuli are built like Stroop or flanker items, so that a part of the stimulus that is irrelevant to the current task calls for the other response, and a cue says which task to do.
   - - Compares: Switch against repeat trials, with the irrelevant part of the stimulus conflicting against agreeing with the response.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
 * - <span id="variation-univalent-vs-bivalent-stimuli"></span>Univalent vs. Bivalent Stimuli
   - Some stimuli afford only one of the tasks (a letter alone, a digit alone) and others afford both (a letter and a digit together); a cue says which task to do.
   - - Compares: Switch against repeat trials with stimuli that afford one task against stimuli that afford both.
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-voluntary-task-switching"></span>Voluntary Task Switching
   - No cue is given. On each trial the participant chooses which of the two tasks to do, trying to use both about equally often and in a random order.
   - - Compares: Trials on which the participant chose to switch against trials on which they chose to repeat.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 
 ## Key references

@@ -5,14 +5,15 @@
 
 **Also known as:** Rhyme Judgment, Phoneme Deletion
 
-Participants view or hear pairs of words and judge whether they rhyme. The task requires analysis of the sound structure of words, comparison of phonological representations, and a binary decision. Control conditions involve matching for orthographic similarity or judging word identity. fMRI reveals activation in left inferior frontal regions (pars opercularis), left temporoparietal areas, and left superior temporal cortex. The task is widely used in reading research and dyslexia studies, as phonological awareness is a strong predictor of reading ability.
+The participant listens to spoken words and judges, picks out, produces or counts a part of their sound structure - the rhyme, the first sound, single sounds or syllables. Examples are deciding whether two words rhyme, removing a sound from a word, or blending separate sounds into a word. Accuracy and speed show how well the sound structure of words can be analysed, which is a strong predictor of reading ability and is used in reading research and in studies of dyslexia.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants make explicit judgments about the sound structure of spoken words: rhyme detection, phoneme deletion, phoneme segmentation, or blending.
+- Does: Spoken words, or their sounds, are presented. Participants judge, identify, produce or count a part of the sound structure: rhyme, onset, phoneme or syllable.
+- Compares: Accuracy and speed on a sound-structure operation for items of different complexity, or for different units (rhyme, onset, phoneme, syllable).
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
 - Rule asks: Depends on the variation
@@ -21,11 +22,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Material: Spoken words (or nonwords) of varying complexity, judged for rhyme, onset, blending or the sounds left when a phoneme is deleted.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -54,6 +50,13 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -62,50 +65,60 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-blending"></span>Blending
-  - The sounds of a word are played one at a time and the participant says the word they make, so the input is phonemes and the output a generated word.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
+  - The sounds of a word are played one at a time and the participant says the word that they make.
+  - - Compares: Words correctly blended against not blended, for words of different length and complexity.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-onset-detection"></span>Onset Detection
-  - The participant names the first sound of a spoken word (or, in a second form, judges whether two words share an onset, which keeps compare); the unit is the onset rather than the rhyme.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
+  - The participant names the first sound of a spoken word, or judges whether two spoken words start with the same sound.
+  - - Compares: Onsets named or matched correctly against incorrectly, for words that differ in difficulty.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-phoneme-deletion"></span>Phoneme Deletion
-  - The participant removes a named sound from a spoken word and says what is left, producing a new item rather than judging one.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
+  - The participant removes a named sound from a spoken word and says the word that is left.
+  - - Compares: Accuracy of the remaining word for deletions that differ in difficulty.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-phoneme-segmentation"></span>Phoneme Segmentation
-  - The participant says each sound of a word separately and in order (in some versions counts them) instead of judging a pair.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
+  - The participant says each sound of a spoken word separately and in order, or in some versions counts them.
+  - - Compares: Words split into the right sounds against wrongly split, for words of different length and complexity.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-phoneme-substitution"></span>Phoneme Substitution
-  - The participant replaces one sound in a spoken word with another and says the new word; a task type not enumerated in the list.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
+  - The participant replaces one sound in a spoken word with another and says the new word.
+  - - Compares: Accuracy of the new word for substitutions that differ in difficulty.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
-* - <span id="variation-phonological-awareness-task-original-form"></span>Phonological Awareness Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
+* - <span id="variation-rhyme-judgment"></span>Rhyme Judgment
+  - Two spoken words are heard and the participant says whether they rhyme.
+  - - Compares: Rhyming against non-rhyming pairs, matched or not for spelling, in accuracy and speed.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-rhyme-oddity"></span>Rhyme Oddity
-  - Three or four words are heard and the participant picks the one that does not rhyme, instead of judging whether a pair rhymes.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
+  - Three or four spoken words are heard and the participant picks the one that does not rhyme with the others.
+  - - Compares: The odd word out against the rhyming words, in accuracy and speed.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-rhyme-production"></span>Rhyme Production
-  - One word is heard and the participant produces words that rhyme with it instead of judging a given pair.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
+  - One spoken word is heard and the participant says words that rhyme with it.
+  - - Compares: Rhymes produced for words that differ in difficulty, in number and accuracy.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-spoonerisms"></span>Spoonerisms
-  - Two words are heard and the participant swaps their first sounds and says the result, generating two new words while holding both in mind; a task type not enumerated in the list.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
+  - Two spoken words are heard and the participant swaps their first sounds and says the two new words.
+  - - Compares: Correct swaps against errors, for word pairs that differ in difficulty.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production), [Verbal working memory](../processes/short_term_and_working_memory.md#hed-verbal-working-memory)
 * - <span id="variation-syllable-awareness-tasks"></span>Syllable Awareness Tasks
-  - The unit is the syllable rather than the phoneme and children count or tap them (the deletion and blending forms would be generate); an easier form for younger children.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>
+  - Children hear spoken words and count or tap the syllables in each; it is an easier unit for younger children.
+  - - Compares: Syllables counted correctly against incorrectly, for words of different length.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>
     - Population: <a href="vocabulary.html#facet-population-children">children</a>
 ```
 

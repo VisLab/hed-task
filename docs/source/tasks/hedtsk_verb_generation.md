@@ -5,7 +5,7 @@
 
 **Also known as:** Verb Gen, Verb Generation
 
-The Verb Generation Task is a semantic retrieval and language production paradigm. Participants see or hear a concrete noun (e.g., "hammer") and must generate an associated verb (e.g., "hit" or "pound"). The task requires accessing semantic knowledge, selecting among competing responses, and executing a language production response. It robustly activates left inferior frontal gyrus (Broca's area) and anterior cingulate cortex, and is one of the most frequently used language tasks in neuroimaging. Performance is measured by response latency, accuracy, and the specificity/typicality of verb selections.
+The participant sees or hears a concrete noun, such as 'hammer', and produces an associated verb, such as 'hit' or 'pound', saying it, thinking it or writing it. The task needs semantic knowledge, a choice among competing answers and a language production response. It reliably activates the left inferior frontal gyrus (Broca's area) and the anterior cingulate and is one of the most used language tasks in neuroimaging. Response time, accuracy and the typicality of the verbs show how demanding the retrieval is.
 
 ## Base form
 
@@ -13,6 +13,7 @@ What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: A concrete noun is presented (e.g., HAMMER). Participants generate an associated verb (e.g., 'hit' or 'pound') as quickly as possible. Optional: The same noun list is repeated across blocks until responses become automatic, then a new list is introduced.
+- Compares: Nouns with many competing verb associates against nouns with few, and new nouns against repeated ones.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
@@ -21,11 +22,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: Concrete nouns (such as hammer), seen or heard, varying in imageability, frequency and number of competing verb associates.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -56,6 +52,13 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -64,14 +67,17 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-covert-verb-generation"></span>Covert Verb Generation
-  - The verb is thought but not spoken and a key press marks when it has come to mind, to avoid speech movement in the scanner.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-* - <span id="variation-verb-generation-task-original-form"></span>Verb Generation Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+  - The verb is thought of but not spoken, and a key press marks when it has come to mind, so that speech movements do not disturb recording in the scanner.
+  - - Compares: Time to a thought verb for nouns with many competing associates against nouns with few.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+* - <span id="variation-overt-verb-generation"></span>Overt Verb Generation
+  - A concrete noun is shown or heard and the participant says aloud a verb that goes with it, such as 'hit' for 'hammer', as quickly as possible.
+  - - Compares: Verbs for nouns with many competing associates against verbs for nouns with few, in speed and choice.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
 * - <span id="variation-written-verb-generation"></span>Written Verb Generation
   - The verb is typed or written instead of spoken.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+  - - Compares: Written verbs for nouns with many competing associates against nouns with few.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
 ```
 
 ## Key references
