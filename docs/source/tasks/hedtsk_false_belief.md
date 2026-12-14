@@ -5,19 +5,19 @@
 
 **Also known as:** Sally-Anne Task, Theory of Mind Task, ToM Task
 
-The False Belief Task assesses the ability to attribute mental states to others that differ from reality. In the classic Sally-Anne version, Sally places an object in location A and leaves; Anne moves the object to location B. Participants are asked where Sally will look for the object. Correct performance (location A) requires representing Sally's false belief rather than the true state of the world. Adult neuroimaging versions use animated vignettes requiring belief reasoning. fMRI consistently activates medial prefrontal cortex, precuneus, and right temporoparietal junction.
+Participants watch, read or hear about a character whose belief differs from what is true, and say or show what the character thinks or will do. In the classic Sally-Anne story, Sally puts an object in one place and leaves, and Anne moves it; the participant is asked where Sally will look for it. A correct answer requires representing Sally's false belief and not the true state of the world. Performance indexes mentalizing and engages medial prefrontal cortex, precuneus and the right temporoparietal junction.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants hear or read vignettes in which a character holds a belief that conflicts with reality (e.g., Sally-Anne scenario), then predict the character's behavior.
+- Does: Participants watch, read or hear about a character who holds a belief that conflicts with reality. They say or show what the character believes or will do.
+- Compares: Trials on which the character's belief differs from reality (false belief) against trials on which it matches reality (true belief).
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
 - Incentive: Depends on the variation
 - Sign: Depends on the variation
 - Earned by: Depends on the variation
-- Material: Short stories, told, read or acted out with pictures or objects, in which a character believes an object is where it no longer is (the Sally-Anne scenario).
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -29,7 +29,6 @@ one of the variables and records at least one of the measures below.
   - Story complexity
   - Story type (unexpected contents vs. moved object)
   - Belief structure (two differing beliefs, neither false)
-  - Task type (animated shapes described vs. false belief question)
   - Story format (text, speech or cartoon vs. acted with props)
   - Competition (planting a false belief against an opponent)
 - Measures:
@@ -52,6 +51,10 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -60,47 +63,38 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-adult-false-belief-with-reaction-time"></span>Adult False Belief with Reaction Time
-  - Adults answer many short scenarios by speeded key press, so the answer is a choice among keys and response time is the measure.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - Adults read or watch many short scenarios and answer each by pressing one of several keys, so response time as well as accuracy is measured.
+  - - Compares: Accuracy and response time for false-belief scenarios against true-belief scenarios.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-* - <span id="variation-animated-triangles-heider-simmel"></span>Animated Triangles (Heider-Simmel)
-  - The participant watches shapes move as if with intentions and describes what happened, scored for mental-state language; there is no false belief and no correct answer.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-video">video</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>
 * - <span id="variation-anticipatory-looking"></span>Anticipatory Looking
-  - The answer is where the participant looks just before the character acts, recorded by an eye tracker, instead of a spoken answer.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - The participant watches a video of a character whose object is moved while the character is away, and an eye tracker records where the participant looks just before the character acts, instead of a spoken answer.
+  - - Compares: Looks to the place where the character believes the object is against looks to where it really is.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-video">video</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
     - Population: <a href="vocabulary.html#facet-population-children">children</a>
 * - <span id="variation-cartoon-story-vignette-tasks"></span>Cartoon/Story Vignette Tasks
-  - The false-belief story is given as text, speech or a cartoon strip rather than acted with props.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - The false-belief story is given as text, speech or a cartoon strip, and the participant answers a question about what the character believes, instead of watching it acted out with props.
+  - - Compares: Answers about the character's belief when it is false against when it is true.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
     - Population: <a href="vocabulary.html#facet-population-children">children</a>
 * - <span id="variation-competitive-false-belief-deception"></span>Competitive False Belief (Deception)
-  - The participant plays against a real opponent and wins by planting a false belief, for example by pointing to the wrong hiding place, so the answer becomes a move in a game rather than a report.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+  - The participant plays against a real opponent and wins by planting a false belief in the opponent, for example by pointing to the wrong hiding place, so the answer is a move in a game and not a report.
+  - - Compares: Moves that plant a false belief in the opponent against moves that do not.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -108,24 +102,24 @@ The forms of the task that studies use, each described in full.
     - Population: <a href="vocabulary.html#facet-population-children">children</a>
     - Combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (The belief worked out decides the move against an opponent)
     - Also engages: [Competition](../processes/social_cognition_and_strategic_social_choice.md#hed-competition)
-* - <span id="variation-false-belief-task-original-form"></span>False Belief Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>
 * - <span id="variation-implicit-false-belief-looking-time"></span>Implicit False Belief (Looking Time)
-  - Infants watch an actor search where the actor should believe the object is or where it really is, and looking time is recorded; no question is asked.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.
+  - - Compares: Looking time when the actor searches where the object really is against where the actor should believe it is.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
     - Population: <a href="vocabulary.html#facet-population-infants">infants</a>
+* - <span id="variation-unexpected-transfer-story"></span>Unexpected-Transfer Story
+  - A child is told or shown a story, with pictures or objects, in which a character puts an object in one place and leaves; the object is moved while the character is away, and the child is asked where the character will look for it.
+  - - Compares: Answers about where the character will look when the character's belief is false against when it is true.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+    - Population: <a href="vocabulary.html#facet-population-children">children</a>
 ```
 
 ## Key references

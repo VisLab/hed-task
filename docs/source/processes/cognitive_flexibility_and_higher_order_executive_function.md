@@ -56,7 +56,7 @@ Flexible reconfiguration of the task set in response to a change in task demands
 
 Selection and implementation of a cognitive procedure chosen to improve performance on a task.
 
-**Tasks that engage this process:** [Category Learning Task](../tasks/hedtsk_category_learning.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md), [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md), [Tower Task](../tasks/hedtsk_tower.md), [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md)
+**Tasks that engage this process:** [Category Learning Task](../tasks/hedtsk_category_learning.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md), [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md), [Tower Task](../tasks/hedtsk_tower.md)
 
 **Fundamental references**
 

@@ -13,9 +13,9 @@ Tasks are filed under 20 **task families** by what the participant does,
 not by which process the task is thought to measure. The list of cognitive processes covers that
 other axis, and the two cross-link. Families are organizational, not a hierarchy. Every
 task has one **primary** family, where its page is filed, and may be cross-listed under
-others as a **secondary** member; 18 tasks are cross-listed at present. The
+others as a **secondary** member; 19 tasks are cross-listed at present. The
 assignments are curation decisions and are expected to change as the task catalog grows;
-21 memberships are marked `review`. The
+22 memberships are marked `review`. The
 [task family assignment rules](../methods/task_criteria/06_task_family_assignment.md)
 say how families are assigned.
 
@@ -55,7 +55,7 @@ Ways in:
 | [Motor performance and speeded response tasks](families/motor_performance.md) | 6 | 2 |
 | [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md) | 9 | - |
 | [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md) | 6 | - |
-| [Social cognition and social choice tasks](families/social_cognition_and_games.md) | 6 | 1 |
+| [Social cognition and social choice tasks](families/social_cognition_and_games.md) | 6 | 2 |
 | [Emotion elicitation and regulation tasks](families/emotion.md) | 3 | 1 |
 | [Language comprehension and production tasks](families/language.md) | 7 | 2 |
 | [Spatial cognition and navigation tasks](families/spatial_navigation.md) | 3 | - |

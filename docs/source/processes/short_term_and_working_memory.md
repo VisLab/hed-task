@@ -87,7 +87,7 @@ Covert repetition of material to refresh its representation in short-term memory
 
 Short-term storage of spatial locations and spatial relations.
 
-**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Memory Span Task](../tasks/hedtsk_memory_span.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md)
+**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Memory Span Task](../tasks/hedtsk_memory_span.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md)
 
 **Fundamental references**
 

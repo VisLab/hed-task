@@ -25,6 +25,7 @@
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-tradeoff">What is traded against what?</a> | `amount_vs_risk` | `amount_vs_effort`, `explore_vs_exploit`, `probability_learning`, `amount_vs_delay`, `rule_learning` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-exit-option">Can a player opt out?</a> | `none` | `available` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-move-order">In what order?</a> | `sequential` | `simultaneous` |
+| Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-other-player-move">What does the other player decide?</a> | `same_choice` | `accept_or_reject`, `none` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-partner">Who is the other player?</a> | `human` | `computer`, `group` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-players-acting">Who makes a move?</a> | `both` | `several` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-repetition">Is the game played once or repeatedly?</a> | `one_shot` | `iterated` |

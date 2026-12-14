@@ -155,7 +155,7 @@ Direct learning of a mapping from states to actions without necessarily estimati
 
 Learning to select actions that maximize cumulative reward through experience with reward prediction errors.
 
-**Tasks that engage this process:** [Category Learning Task](../tasks/hedtsk_category_learning.md), [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md), [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md), [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md)
+**Tasks that engage this process:** [Category Learning Task](../tasks/hedtsk_category_learning.md), [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md), [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md), [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md)
 
 **Fundamental references**
 

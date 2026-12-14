@@ -75,7 +75,7 @@ Identification of an individual from face-specific features.
 
 Recognition and processing of faces as a specialized perceptual category; N170-sensitive, FFA-dependent.
 
-**Tasks that engage this process:** [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Priming Task](../tasks/hedtsk_priming.md), [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
+**Tasks that engage this process:** [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Priming Task](../tasks/hedtsk_priming.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
 
 **Fundamental references**
 
@@ -107,7 +107,7 @@ Perception of taste qualities (sweet, sour, salty, bitter, umami).
 
 Detection and interpretation of moving stimuli; includes global motion and optic flow.
 
-**Tasks that engage this process:** [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md), [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md)
+**Tasks that engage this process:** [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md), [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md), [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md)
 
 **Fundamental references**
 

@@ -273,6 +273,14 @@ Rules of the game type `interact_with_agent`.
 | <span id="rule-interact-with-agent-move-order-sequential"></span>`sequential` | The players move in turn and the second sees the first move. |
 | <span id="rule-interact-with-agent-move-order-simultaneous"></span>`simultaneous` | The players move at the same time, without seeing the other's move. |
 
+<span id="rule-interact-with-agent-other-player-move"></span>**What does the other player decide?** Rule `other_player_move`, default `same_choice`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-interact-with-agent-other-player-move-same-choice"></span>`same_choice` | The other player makes the same kind of move as the first: cooperate or defect, an amount to give or to return, a hand in Rock-Paper-Scissors. |
+| <span id="rule-interact-with-agent-other-player-move-accept-or-reject"></span>`accept_or_reject` | The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing. |
+| <span id="rule-interact-with-agent-other-player-move-none"></span>`none` | The other player only receives and makes no move. |
+
 <span id="rule-interact-with-agent-partner"></span>**Who is the other player?** Rule `partner`, default `human`.
 
 | Value | Definition |
@@ -285,8 +293,8 @@ Rules of the game type `interact_with_agent`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-interact-with-agent-players-acting-both"></span>`both` | Two players, each of whom makes a move. |
-| <span id="rule-interact-with-agent-players-acting-several"></span>`several` | More than two players make a move. |
+| <span id="rule-interact-with-agent-players-acting-both"></span>`both` | Two players. |
+| <span id="rule-interact-with-agent-players-acting-several"></span>`several` | More than two players. |
 
 <span id="rule-interact-with-agent-repetition"></span>**Is the game played once or repeatedly?** Rule `repetition`, default `one_shot`.
 

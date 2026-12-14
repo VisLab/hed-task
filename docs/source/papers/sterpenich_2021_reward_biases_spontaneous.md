@@ -167,7 +167,7 @@ The participant steers with a trackball through a virtual maze (built on the gam
 
 ### Relation to the catalog
 
-**Base form of [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md).** Finding a fixed goal from the same start over repeated trials in a virtual environment; the catalog lists maze layouts and large-scale environments as manipulations of this task. Here it is a corridor maze with arrows added each block, the goal is reachable only at the end, and the outcome is rigged. No path measure is reported.
+**Base form of [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md).** Finding a fixed goal from the same start over repeated trials in a virtual environment; the catalog lists maze layouts and large-scale environments as manipulations of this task. Here it is a corridor maze with arrows added each block, the goal is reachable only at the end, and the outcome is rigged. No path measure is reported.
 
 The model differs from the base form on 8 answers; they are marked in the table below.
 
@@ -362,7 +362,7 @@ The participant is put at a new place in the maze of the maze game and asked to 
 
 ### Relation to the catalog
 
-**New variant of [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md).** Like a probe of a learned goal location from a new start, but in a corridor maze, two days after learning, with the goal being the old start point and a single 30-s distance measure.
+**New variant of [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md).** Like a probe of a learned goal location from a new start, but in a corridor maze, two days after learning, with the goal being the old start point and a single 30-s distance measure.
 
 The model differs from the base form on 3 answers; they are marked in the table below.
 

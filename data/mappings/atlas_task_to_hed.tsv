@@ -414,7 +414,7 @@ trm_4da891d43240c	modified Erickson Scale of Communication Attitudes	114		questi
 trm_4f23fc8c42d28	monetary incentive delay task	137		paradigm	exact	variant	hedtsk_incentive_delay	Incentive Delay Task	hedvar_incentive_delay__original_form	Monetary Incentive Delay	The Monetary Incentive Delay variation of the Incentive Delay Task
 trm_57964b8a66aed	Montreal Cognitive Assessment	523	7	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_57ebe6583f52d	Moral Dilemma Task	223		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4da890a9bd7a3	Morris water maze	174	1	paradigm	close	task	hedtsk_virtual_morris_water_maze	Virtual Morris Water Maze Task			Primary match from hed_task_to_atlas.tsv
+trm_4da890a9bd7a3	Morris water maze	174	1	paradigm	close	task	hedtsk_virtual_morris_water_maze	Place Navigation Task			Primary match from hed_task_to_atlas.tsv
 trm_553fc63a54ae6	motion discrimination task	155		paradigm	close	variant	hedtsk_random_dot_kinematogram	Random Dot Kinematogram Task	hedvar_random_dot_kinematogram__multi_alternative_motion_discrimination	Multi-Alternative Motion Discrimination	
 trm_5536be03400e7	Motion processing	4	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_uzbPk1YB47Iqd	motivational go/no-go learning task	1545	5	paradigm	close	task	hedtsk_go_no_go	Go/No-Go Task			Adds reward motivation
@@ -568,7 +568,7 @@ tsk_Jb7hdmvDY3rLV	pleasantness rating task	159		paradigm	none						Experimental 
 trm_5696b316c220a	Plus-minus	109		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_zMlmDcfxjld0K	point subtraction aggression paradigm	109		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4c89926767870	pointing task	92	4	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4da87fdd7820e	Porteus maze test	122	1	paradigm	related	task	hedtsk_virtual_radial_arm_maze	Virtual Radial Arm Maze Task			Porteus maze, a planning maze
+trm_4da87fdd7820e	Porteus maze test	122	1	paradigm	related	task	hedtsk_virtual_radial_arm_maze	Radial Arm Maze Task			Porteus maze, a planning maze
 trm_4fbd2b6fd33c5	position of gap match task	93		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_4a57abb949d09	Positive and Negative Affect Scale	742	3	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 tsk_bc6vIpoShChdF	Positive and Negative Affect Schedule (PANAS)- Child Version	505	3	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog

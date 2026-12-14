@@ -834,7 +834,7 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
-          "canonical_name": "Virtual Radial Arm Maze Task"
+          "canonical_name": "Radial Arm Maze Task"
         }
       ],
       "task_count": 7,
@@ -3108,7 +3108,7 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
-          "canonical_name": "Virtual Morris Water Maze Task"
+          "canonical_name": "Place Navigation Task"
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
@@ -3370,10 +3370,6 @@
           "canonical_name": "Priming Task"
         },
         {
-          "hedtsk_id": "hedtsk_reading_the_mind_in_the_eyes",
-          "canonical_name": "Reading the Mind in the Eyes Task"
-        },
-        {
           "hedtsk_id": "hedtsk_simon",
           "canonical_name": "Simon Task"
         },
@@ -3382,7 +3378,7 @@
           "canonical_name": "Stroop Task"
         }
       ],
-      "task_count": 13,
+      "task_count": 12,
       "references": [
         {
           "title": null,
@@ -3810,10 +3806,6 @@
           "canonical_name": "Priming Task"
         },
         {
-          "hedtsk_id": "hedtsk_reading_the_mind_in_the_eyes",
-          "canonical_name": "Reading the Mind in the Eyes Task"
-        },
-        {
           "hedtsk_id": "hedtsk_recognition_memory",
           "canonical_name": "Recognition Memory Task"
         },
@@ -3826,7 +3818,7 @@
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 10,
+      "task_count": 9,
       "references": [
         {
           "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception",
@@ -3954,6 +3946,10 @@
       "definition": "Detection and interpretation of moving stimuli; includes global motion and optic flow.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_animated_shapes",
+          "canonical_name": "Animated Shapes Task"
+        },
+        {
           "hedtsk_id": "hedtsk_biological_motion_perception",
           "canonical_name": "Biological Motion Perception Task"
         },
@@ -3962,7 +3958,7 @@
           "canonical_name": "Random Dot Kinematogram Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "A selective impairment of motion perception following lesions of the middle temporal visual area (MT)",
@@ -7345,11 +7341,11 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
-          "canonical_name": "Virtual Morris Water Maze Task"
+          "canonical_name": "Place Navigation Task"
         },
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
-          "canonical_name": "Virtual Radial Arm Maze Task"
+          "canonical_name": "Radial Arm Maze Task"
         }
       ],
       "task_count": 10,
@@ -8270,11 +8266,11 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
-          "canonical_name": "Virtual Morris Water Maze Task"
+          "canonical_name": "Place Navigation Task"
         },
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
-          "canonical_name": "Virtual Radial Arm Maze Task"
+          "canonical_name": "Radial Arm Maze Task"
         }
       ],
       "task_count": 15,
@@ -12895,11 +12891,11 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
-          "canonical_name": "Virtual Morris Water Maze Task"
+          "canonical_name": "Place Navigation Task"
         },
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
-          "canonical_name": "Virtual Radial Arm Maze Task"
+          "canonical_name": "Radial Arm Maze Task"
         }
       ],
       "task_count": 7,
@@ -13815,8 +13811,16 @@
       "definition": "Representation of another's viewpoint, visual or cognitive.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_animated_shapes",
+          "canonical_name": "Animated Shapes Task"
+        },
+        {
           "hedtsk_id": "hedtsk_dictator_game",
           "canonical_name": "Dictator Game Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_facial_emotion_recognition",
+          "canonical_name": "Facial Expression Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_false_belief",
@@ -13831,15 +13835,11 @@
           "canonical_name": "Prisoner's Dilemma Task"
         },
         {
-          "hedtsk_id": "hedtsk_reading_the_mind_in_the_eyes",
-          "canonical_name": "Reading the Mind in the Eyes Task"
-        },
-        {
           "hedtsk_id": "hedtsk_trust_game",
           "canonical_name": "Trust Game Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": null,
@@ -14127,6 +14127,10 @@
       "definition": "Visual perception of socially relevant stimuli, including faces, bodies, and actions.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_animated_shapes",
+          "canonical_name": "Animated Shapes Task"
+        },
+        {
           "hedtsk_id": "hedtsk_biological_motion_perception",
           "canonical_name": "Biological Motion Perception Task"
         },
@@ -14145,10 +14149,6 @@
         {
           "hedtsk_id": "hedtsk_incentive_delay",
           "canonical_name": "Incentive Delay Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_reading_the_mind_in_the_eyes",
-          "canonical_name": "Reading the Mind in the Eyes Task"
         },
         {
           "hedtsk_id": "hedtsk_wason_selection",
@@ -14379,11 +14379,11 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
-          "canonical_name": "Virtual Morris Water Maze Task"
+          "canonical_name": "Place Navigation Task"
         },
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
-          "canonical_name": "Virtual Radial Arm Maze Task"
+          "canonical_name": "Radial Arm Maze Task"
         }
       ],
       "task_count": 7,

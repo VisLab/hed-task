@@ -67,7 +67,7 @@ Catalog-to-Atlas table asks whether the Atlas contains a given paradigm; the
 Atlas-to-Catalog table asks, for each Atlas entry, whether the Catalog covers it.
 
 Three tasks are `none` in the first table yet appear in the second with `related` rows:
-Self-Paced Reading, Sentence Comprehension and Virtual Radial Arm Maze. The Atlas has
+Self-Paced Reading, Sentence Comprehension and Radial Arm Maze. The Atlas has
 no entry that *is* any of those paradigms, but it does hold adjacent entries
 (`Eye tracking paradigms`, `syntactic task`, `Porteus maze test`). Both statements are
 true.

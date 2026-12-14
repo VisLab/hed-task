@@ -5,32 +5,28 @@
 
 **Also known as:** Dictator Game, DG
 
-One player (dictator) unilaterally decides how much of an endowment to give to an anonymous recipient, who has no power to reject. Despite having complete power, many dictators give 20-30% of their endowment, reflecting intrinsic fairness concerns. fMRI shows generous allocations activate reward regions (ventral striatum, OFC) and empathy regions (anterior insula, ACC), suggesting altruistic choices engage similar neural systems as personal reward.
+One player is given a sum of money and decides alone how much of it to give to one or more other people, who cannot reject or change the division. Because nothing forces the player to give, what they give shows their social preferences: many give 20-30% of the sum. The amounts given are compared across conditions that change who the recipient is, who can see the choice, or how the sum was obtained. fMRI shows that generous allocations activate reward regions (ventral striatum, OFC) and empathy regions (anterior insula, ACC).
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants in the dictator role are endowed with a sum and decide how much (if any) to give to an anonymous recipient. The recipient has no choice but to accept.
+- Does: A participant receives a sum of money and decides how to divide it between themselves and one or more others. The others cannot reject or change the division.
+- Compares: Amounts given when the recipient, the audience or the origin of the sum differ, against giving nothing.
 - Game type: <a href="vocabulary.html#game-interact-with-agent">Play against another player</a>
 - Exit option: Depends on the variation
 - Move order: Depends on the variation
+- Other player move: <a href="vocabulary.html#rule-interact-with-agent-other-player-move-none">none</a>
 - Partner: Depends on the variation
 - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
 - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-- Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+- Sign: Depends on the variation
 - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-- What: <a href="vocabulary.html#motivator-what-money">money</a>
-- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- What: Depends on the variation
+- Real: Depends on the variation
 - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
-- Material: An endowment of money, of which the participant gives any share to an anonymous recipient.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -62,6 +58,17 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -69,40 +76,47 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
+* - <span id="variation-anonymous-one-shot-dictator-game"></span>Anonymous One-Shot Dictator Game
+  - The participant is given a sum of money and decides, once, how much of it to give to an anonymous person who cannot respond; the rest is kept.
+  - - Compares: Amounts given to the anonymous recipient against giving nothing.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-audience-observation-effects"></span>Audience/Observation Effects
-  - The allocation is made where the experimenter or another person can see or will learn of it instead of under full anonymity.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+  - The participant decides how much to give where the experimenter or another person can see the choice or will learn of it, instead of under full anonymity.
+  - - Compares: Amounts given when the choice can be seen against amounts given in full anonymity.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-being-observed">being observed</a>
 * - <span id="variation-charitable-giving-dictator"></span>Charitable Giving Dictator
-  - The recipient is a named charity rather than an anonymous person, so the other party is an organization.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
-* - <span id="variation-dictator-game-task-original-form"></span>Dictator Game Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+  - The participant decides how much of the sum to give to a named charity rather than to an anonymous person.
+  - - Compares: Amounts given to a charity against amounts given to an anonymous person.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-double-dictator"></span>Double Dictator
-  - Both players are endowed and each decides at the same time how much to give the other, so every participant is both giver and recipient.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
+  - Both players are given a sum and each decides at the same time how much to give the other, so every participant is both giver and recipient.
+  - - Compares: Amounts given when each player is also a recipient against amounts given by a single dictator.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-earned-vs-windfall-endowment"></span>Earned vs. Windfall Endowment
-  - The participant either earns the endowment in a prior task or is simply handed it before making the same allocation.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+  - The participant either earns the sum in a prior task or is simply handed it, and then decides how much to give to an anonymous recipient.
+  - - Compares: Amounts given from an earned sum against amounts given from a sum that was handed over.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-exit-option"></span>Exit Option
-  - Before allocating, the participant may decline to play and keep a slightly smaller sum, and the recipient never learns that a game existed.
-  - - Exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a>
+  - Before dividing the sum, the participant may decline to play and keep a slightly smaller fixed amount, in which case the recipient never learns that a game existed; otherwise the participant divides the sum as usual.
+  - - Compares: Amounts given by those who play when an exit is offered against amounts given when no exit is offered.
+    - Exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a>
     - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-n-person-dictator"></span>N-Person Dictator
-  - The money is divided among several recipients rather than one, possibly in different amounts.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+  - The participant divides the money among several recipients instead of one, and may give them different amounts.
+  - - Compares: Amounts given to several recipients against amounts given to a single recipient.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 ```

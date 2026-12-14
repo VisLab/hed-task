@@ -1,6 +1,7 @@
 | Task | Match | CogPO paradigm class | Note |
 |---|---|---|---|
 | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | close | [Subjective Emotional Picture Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Subjective_Emotional_Picture_Discrimination_Paradigm) | Subjective Emotional Picture Discrimination is the rated-picture case; Passive Viewing Paradigm is the unrated one. |
+| [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md) | close | [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) | A theory-of-mind task: intentions are read from moving shapes. |
 | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | exact | [Anti-Saccades Paradigm](http://www.wiki.cogpo.org/index.php?title=Anti-Saccades_Paradigm) | Same paradigm. |
 | [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md) | none | - | No implicit-learning class in CogPO. |
 | [Attention Network Task](../tasks/hedtsk_attention_network.md) | related | [Flanker Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Flanker_Task_Paradigm) | ANT is a cued flanker task; CogPO has Flanker Task and Posner Task but not their combination. |
@@ -53,6 +54,7 @@
 | [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md) | close | [Classical Conditioning Paradigm](http://www.wiki.cogpo.org/index.php?title=Classical_Conditioning_Paradigm) | Classical Conditioning Paradigm is the class; fear conditioning is one member. |
 | [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md) | exact | [Phonological Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Phonological_Discrimination_Paradigm) | Phonological Discrimination lists rhyming, syllable counting and homophones. |
 | [Picture Naming Task](../tasks/hedtsk_picture_naming.md) | exact | [Naming (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Naming_%28Overt%29_Paradigm) | Naming (Overt); CogPO also has a covert class the Catalog does not split off. |
+| [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md) | none | - | No spatial-navigation class in CogPO. |
 | [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md) | exact | [Posner Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Posner_Task_Paradigm) | Same paradigm. |
 | [Priming Task](../tasks/hedtsk_priming.md) | related | [Semantic Monitor/Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Semantic_Monitor_or_Discrimination_Paradigm) | Priming with a lexical or semantic judgement; CogPO has no priming class. |
 | [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md) | none | - | No economic-game class in CogPO. |
@@ -60,9 +62,9 @@
 | [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md) | none | - | No prospective-memory class in CogPO. |
 | [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md) | related | [Divided Auditory Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Divided_Auditory_Attention_Paradigm) | Divided Auditory Attention is CogPO's only dual-task class; PRP has a different structure. |
 | [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md) | related | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Press when a target appears is the first example of Visual Distractor/Visual Attention. |
+| [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md) | none | - | No spatial-navigation class in CogPO. |
 | [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md) | none | - | Random Dots is a CogPO stimulus, but there is no motion-discrimination paradigm. |
 | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | related | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Target detection in a rapid stream falls in Visual Distractor/Visual Attention. |
-| [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md) | close | [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) | A theory-of-mind task; False Belief is the class's primary Catalog match. |
 | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | exact | [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm) | Cued Explicit Recognition is old/new recognition of a studied list. |
 | [Remember/Know Task](../tasks/hedtsk_remember_know.md) | related | [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm) | A recognition test with a phenomenological judgement; Cued Explicit Recognition is the nearest class. |
 | [Remote Associates Task](../tasks/hedtsk_remote_associates.md) | none | - | No insight or creativity class in CogPO. |
@@ -92,8 +94,6 @@
 | [Useful Field of View Task](../tasks/hedtsk_useful_field_of_view.md) | related | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Peripheral target detection with distractors falls in Visual Distractor/Visual Attention. |
 | [Verb Generation Task](../tasks/hedtsk_verb_generation.md) | close | [Word Generation (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Word_Generation_%28Overt%29_Paradigm) | Semantic word generation; CogPO splits overt and covert, and its covert class maps to the Covert Verb Generation variation. |
 | [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md) | close | [Word Generation (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Word_Generation_%28Overt%29_Paradigm) | Letter and category fluency are the orthographic and semantic cases of Word Generation (Overt). |
-| [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md) | none | - | No spatial-navigation class in CogPO. |
-| [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md) | none | - | No spatial-navigation class in CogPO. |
 | [Visual Search Task](../tasks/hedtsk_visual_search.md) | close | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Visual Distractor/Visual Attention is CogPO's catch-all; visual search is its central case. |
 | [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md) | related | [Drawing Paradigm](http://www.wiki.cogpo.org/index.php?title=Drawing_Paradigm) | Drawing Paradigm is the motor act without the mirror-reversal manipulation. |
 | [Wason Selection Task](../tasks/hedtsk_wason_selection.md) | close | [Deductive Reasoning Paradigm](http://www.wiki.cogpo.org/index.php?title=Deductive_Reasoning_Paradigm) | A deductive reasoning task; Deductive Reasoning is the class. |

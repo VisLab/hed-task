@@ -4321,12 +4321,12 @@
       "Dictator Game",
       "DG"
     ],
-    "short_definition": "One-shot allocation task in which a proposer unilaterally divides an endowment between self and a passive receiver; indexes altruism and social preferences.",
-    "description": "One player (dictator) unilaterally decides how much of an endowment to give to an anonymous recipient, who has no power to reject. Despite having complete power, many dictators give 20-30% of their endowment, reflecting intrinsic fairness concerns. fMRI shows generous allocations activate reward regions (ventral striatum, OFC) and empathy regions (anterior insula, ACC), suggesting altruistic choices engage similar neural systems as personal reward.",
+    "short_definition": "A player divides a sum of money between self and one or more others who cannot respond; the amount given indexes altruism and social preferences.",
+    "description": "One player is given a sum of money and decides alone how much of it to give to one or more other people, who cannot reject or change the division. Because nothing forces the player to give, what they give shows their social preferences: many give 20-30% of the sum. The amounts given are compared across conditions that change who the recipient is, who can see the choice, or how the sum was obtained. fMRI shows that generous allocations activate reward regions (ventral striatum, OFC) and empathy regions (anterior insula, ACC).",
     "inclusion_test": {
       "procedure": [
-        "Participants in the dictator role are endowed with a sum and decide how much (if any) to give to an anonymous recipient.",
-        "The recipient has no choice but to accept."
+        "A participant receives a sum of money and decides how to divide it between themselves and one or more others.",
+        "The others cannot reject or change the division."
       ],
       "manipulations": [
         "Endowment size",
@@ -4342,45 +4342,23 @@
         "Amount allocated to recipient",
         "Proportion of fair (50-50) splits",
         "Distribution of allocations across participants"
-      ]
+      ],
+      "comparison": "Amounts given when the recipient, the audience or the origin of the sum differ, against giving nothing."
     },
     "game_type": "interact_with_agent",
+    "rules": {
+      "other_player_move": "none"
+    },
     "motivators": {
       "incentive": [
         "outcome"
       ],
-      "sign": "gain",
-      "earned_by": "choice",
-      "what": [
-        "money"
-      ],
-      "real": [
-        "paid",
-        "hypothetical"
-      ]
+      "earned_by": "choice"
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "value_amounts"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "reward_magnitude"
     ],
-    "material": "An endowment of money, of which the participant gives any share to an anonymous recipient.",
     "candidates": [
       "cand_interact_with_agent__players_acting__one",
       "cand_interact_with_agent__move_order__single_move"
@@ -4388,36 +4366,121 @@
     "variants": [
       {
         "variant_id": "hedvar_dictator_game__original_form",
-        "name": "Dictator Game Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Anonymous One-Shot Dictator Game",
+        "description": "The participant is given a sum of money and decides, once, how much of it to give to an anonymous person who cannot respond; the rest is kept.",
+        "comparison": "Amounts given to the anonymous recipient against giving nothing.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An endowment of money, of which the participant gives any share to an anonymous recipient."
       },
       {
         "variant_id": "hedvar_dictator_game__double_dictator",
         "name": "Double Dictator",
-        "note": "Both players are endowed and each decides at the same time how much to give the other, so every participant is both giver and recipient.",
+        "description": "Both players are given a sum and each decides at the same time how much to give the other, so every participant is both giver and recipient.",
+        "comparison": "Amounts given when each player is also a recipient against amounts given by a single dictator.",
         "rules": {
-          "move_order": "simultaneous"
+          "move_order": "simultaneous",
+          "other_player_move": "same_choice"
+        },
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An endowment for each of two players, each deciding how much to give the other."
       },
       {
         "variant_id": "hedvar_dictator_game__earned_vs_windfall_endowment",
         "name": "Earned vs. Windfall Endowment",
-        "note": "The participant either earns the endowment in a prior task or is simply handed it before making the same allocation.",
-        "task_facets": {
-          "social_aspect": [
-            "social_interaction"
+        "description": "The participant either earns the sum in a prior task or is simply handed it, and then decides how much to give to an anonymous recipient.",
+        "comparison": "Amounts given from an earned sum against amounts given from a sum that was handed over.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
           ]
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "An endowment of money that is either earned in a prior task or given as a windfall.",
         "candidates": [
           "cand_uncaptured__dictator_game_task__earned_vs_windfall_endowment"
         ]
@@ -4425,36 +4488,120 @@
       {
         "variant_id": "hedvar_dictator_game__audience_observation_effects",
         "name": "Audience/Observation Effects",
-        "note": "The allocation is made where the experimenter or another person can see or will learn of it instead of under full anonymity.",
+        "description": "The participant decides how much to give where the experimenter or another person can see the choice or will learn of it, instead of under full anonymity.",
+        "comparison": "Amounts given when the choice can be seen against amounts given in full anonymity.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction",
             "being_observed"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An endowment of money, given under conditions in which the choice is or is not seen by someone."
       },
       {
         "variant_id": "hedvar_dictator_game__n_person_dictator",
         "name": "N-Person Dictator",
-        "note": "The money is divided among several recipients rather than one, possibly in different amounts.",
+        "description": "The participant divides the money among several recipients instead of one, and may give them different amounts.",
+        "comparison": "Amounts given to several recipients against amounts given to a single recipient.",
         "rules": {
           "partner": "group"
         },
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An endowment of money to divide among several recipients."
       },
       {
         "variant_id": "hedvar_dictator_game__charitable_giving_dictator",
         "name": "Charitable Giving Dictator",
-        "note": "The recipient is a named charity rather than an anonymous person, so the other party is an organization.",
-        "task_facets": {
-          "social_aspect": [
-            "social_interaction"
+        "description": "The participant decides how much of the sum to give to a named charity rather than to an anonymous person.",
+        "comparison": "Amounts given to a charity against amounts given to an anonymous person.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
           ]
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "An endowment of money, of which the participant gives any share to a named charity.",
         "candidates": [
           "cand_interact_with_agent__partner__organization"
         ]
@@ -4462,15 +4609,43 @@
       {
         "variant_id": "hedvar_dictator_game__exit_option",
         "name": "Exit Option",
-        "note": "Before allocating, the participant may decline to play and keep a slightly smaller sum, and the recipient never learns that a game existed.",
+        "description": "Before dividing the sum, the participant may decline to play and keep a slightly smaller fixed amount, in which case the recipient never learns that a game existed; otherwise the participant divides the sum as usual.",
+        "comparison": "Amounts given by those who play when an exit is offered against amounts given when no exit is offered.",
         "rules": {
           "exit_option": "available"
         },
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An endowment of money, a smaller guaranteed sum for opting out, and an anonymous recipient."
       }
     ],
     "source_task_numbers": [
@@ -7882,14 +8057,21 @@
     "aliases": [
       "Facial Emotion Recognition Task",
       "Ekman Faces Task",
-      "Facial Emotion Recognition"
+      "Facial Emotion Recognition",
+      "Reading the Mind in the Eyes Task",
+      "RMET",
+      "Eyes Test",
+      "Baron-Cohen Eyes Task",
+      "Reading the Mind in the Eyes Test",
+      "RMET Short Form",
+      "RMET Child Version"
     ],
-    "short_definition": "Judging the emotion shown by a face, by naming it, matching it or rating it; accuracy, response time or ratings per emotion index emotion decoding.",
-    "description": "Participants look at photographs of faces showing an emotion and judge the expression: they name the emotion from a fixed set, say whether two faces show the same expression, or rate the face on scales such as pleasantness and arousal. The standard stimuli show six basic emotions (anger, disgust, fear, happiness, sadness, surprise) and a neutral face, for instance from Ekman and Friesen's Pictures of Facial Affect. Accuracy, response time or ratings are compared across emotions and expression intensities. The task engages the amygdala (particularly for fear), the fusiform face area, the superior temporal sulcus and prefrontal cortex, and is widely used in clinical research on schizophrenia, autism and mood disorders.",
+    "short_definition": "Judging what a face or the eyes express, a basic emotion or a more complex mental state, by choosing a word for it, matching it or rating it; accuracy, response time or ratings index how expressions are read.",
+    "description": "Participants see a face, or only the region around the eyes, in a photograph or a short video, and judge what it expresses. They choose a word for it from a fixed set, say whether two faces show the same expression, or rate the face on scales such as pleasantness and arousal. The states range from the six basic emotions (anger, disgust, fear, happiness, sadness, surprise) and a neutral face, as in Ekman and Friesen's Pictures of Facial Affect, to complex states such as \"sarcastic\" or \"despondent\", as in Baron-Cohen's Reading the Mind in the Eyes Test, where 36 photographs of the eye region each come with four words. Accuracy, response time or ratings are compared across states, expression intensities and the part of the face shown. The task is widely used in clinical research on autism, schizophrenia and mood disorders.",
     "inclusion_test": {
       "procedure": [
-        "Participants view faces showing an emotion.",
-        "They judge the expression: they name the emotion from a fixed set, say whether two faces match, or rate the face on a scale."
+        "Participants see a face, or the region around the eyes, showing an emotion or another mental state.",
+        "They judge what it expresses: they choose a word for it from a fixed set, say whether two faces match, or rate the face on a scale."
       ],
       "manipulations": [
         "Emotion category",
@@ -7897,15 +8079,21 @@
         "Presentation duration",
         "Face race/gender",
         "Stimulus format (dynamic video vs. still photograph)",
-        "Context cue (congruent or conflicting body posture or scene)"
+        "Context cue (congruent or conflicting body posture or scene)",
+        "Number of items (typically 36)",
+        "Response options",
+        "Basic vs. complex mental states"
       ],
       "measurements": [
         "Accuracy per emotion",
         "Confusion matrices",
         "Unbiased hit rate",
-        "RT"
+        "RT",
+        "Total correct",
+        "Comparison to normative data",
+        "Errors by emotion category"
       ],
-      "comparison": "Faces showing one emotion against faces showing another, in how accurately and quickly the emotion is judged."
+      "comparison": "Faces or eyes showing one emotion or mental state against faces or eyes showing another, in how accurately and quickly the state is judged."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -7949,7 +8137,10 @@
             "young_adults"
           ]
         },
-        "material": "Photographs of faces of varying race and gender showing one of six basic emotions or a neutral expression, from validated sets such as Ekman and Friesen's."
+        "material": "Photographs of faces of varying race and gender showing one of six basic emotions or a neutral expression, from validated sets such as Ekman and Friesen's.",
+        "hed_process_ids": [
+          "hed_categorization"
+        ]
       },
       {
         "variant_id": "hedvar_facial_emotion_recognition__dynamic_expressions",
@@ -7978,7 +8169,10 @@
             "young_adults"
           ]
         },
-        "material": "Short videos of faces changing from a neutral to a full expression of one of six basic emotions."
+        "material": "Short videos of faces changing from a neutral to a full expression of one of six basic emotions.",
+        "hed_process_ids": [
+          "hed_categorization"
+        ]
       },
       {
         "variant_id": "hedvar_facial_emotion_recognition__expression_matching",
@@ -8009,7 +8203,10 @@
             "young_adults"
           ]
         },
-        "material": "Pairs or sets of faces showing basic emotions, one of which may match a target face."
+        "material": "Pairs or sets of faces showing basic emotions, one of which may match a target face.",
+        "hed_process_ids": [
+          "hed_categorization"
+        ]
       },
       {
         "variant_id": "hedvar_facial_emotion_recognition__dimensional_ratings",
@@ -8038,13 +8235,132 @@
           ]
         },
         "material": "Photographs of faces showing basic emotions, with continuous rating scales.",
+        "hed_process_ids": [
+          "hed_categorization"
+        ],
         "candidates": [
           "cand_respond_to_rule__rule_asks__rate"
+        ]
+      },
+      {
+        "variant_id": "hedvar_facial_emotion_recognition__eye_region_photographs",
+        "name": "Eye-Region Photographs",
+        "description": "Photographs show only the eye region of an actor, each with four mental-state words; the participant chooses the word that best describes what the person is thinking or feeling. The revised test has 36 items.",
+        "comparison": "The word that fits the eyes against the other three words offered.",
+        "task_facets": {
+          "social_aspect": [
+            "explicit_social_task",
+            "social_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words",
+            "faces"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_alternatives",
+          "number_of_trials"
+        ],
+        "material": "Photographs of the eye region of actors' faces, each with four mental-state words ranging from basic emotions to complex states.",
+        "hed_process_ids": [
+          "hed_perspective_taking"
+        ]
+      },
+      {
+        "variant_id": "hedvar_facial_emotion_recognition__dynamic_eyes",
+        "name": "Dynamic Eyes",
+        "description": "Short video clips of the eye region in motion replace the still photographs, and the participant chooses among four mental-state words as before.",
+        "comparison": "The word that fits the moving eyes against the other three words offered.",
+        "task_facets": {
+          "social_aspect": [
+            "explicit_social_task",
+            "social_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces",
+            "video",
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_alternatives",
+          "number_of_trials"
+        ],
+        "material": "Short video clips of the eye region of actors, each with four mental-state words.",
+        "hed_process_ids": [
+          "hed_perspective_taking"
+        ]
+      },
+      {
+        "variant_id": "hedvar_facial_emotion_recognition__full_face_vs_eyes_only",
+        "name": "Full-Face vs. Eyes-Only",
+        "description": "The participant chooses among the same kind of words for whole faces in one condition and for the eye region alone in another.",
+        "comparison": "Choices for whole faces against choices for the eye region alone.",
+        "task_facets": {
+          "social_aspect": [
+            "explicit_social_task",
+            "social_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words",
+            "faces"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_alternatives",
+          "number_of_trials"
+        ],
+        "material": "Photographs of whole faces and of their eye region alone, each with four mental-state words.",
+        "hed_process_ids": [
+          "hed_perspective_taking"
+        ],
+        "candidates": [
+          "cand_uncaptured__reading_the_mind_in_the_eyes_task__full_face_vs_eyes_only"
         ]
       }
     ],
     "source_task_numbers": [
-      40
+      40,
+      38
     ],
     "status": "complete",
     "families": [
@@ -8053,12 +8369,17 @@
         "role": "primary",
         "confidence": "high",
         "rationale": "Identify the emotion category of a face"
+      },
+      {
+        "family_id": "social_cognition_and_games",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "From the Reading the Mind in the Eyes Task, merged into this task on 2026-12-13"
       }
     ],
     "hed_process_ids": [
       "hed_emotion_recognition",
       "hed_face_perception",
-      "hed_categorization",
       "hed_social_perception"
     ],
     "references": [
@@ -8229,6 +8550,174 @@
         "roles": [
           "unknown"
         ]
+      },
+      {
+        "title": "The \"Reading the Mind in the Eyes\" Test Revised Version: A Study with Normal Adults, and Adults with Asperger Syndrome or High-functioning Autism",
+        "authors": "Baron-Cohen, S., Wheelwright, S., Hill, J., Raste, Y., & Plumb, I.",
+        "year": 2001,
+        "journal": "Journal of Child Psychology and Psychiatry",
+        "venue": "Journal of Child Psychology and Psychiatry",
+        "venue_type": "journal",
+        "volume": "42",
+        "issue": "2",
+        "pages": "241-251",
+        "ids": {
+          "doi": "10.1111/1469-7610.00715",
+          "openalex_id": "W4294333904",
+          "pmid": "11280420",
+          "pmcid": null,
+          "s2_id": "4fb57daf528fbd668853cd619e59ee37aca01548",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1111/1469-7610.00715",
+        "oa_status": "closed",
+        "citation_string": "Baron-Cohen, S., Wheelwright, S., Hill, J., Raste, Y., & Plumb, I. (2001). The \"Reading the Mind in the Eyes\" test revised version: A study with normal adults, and adults with Asperger syndrome or high-functioning autism. *Journal of Child Psychology and Psychiatry*, 42(2), 241-251.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Cross-cultural Reading the Mind in the Eyes: An fMRI Investigation",
+        "authors": "Adams, R. B., Rule, N. O., Franklin, R. G., Wang, E., Stevenson, M. T., Yoshikawa, S., Nomura, M., Sato, W., Kveraga, K., & Ambady, N.",
+        "year": 2010,
+        "journal": "Journal of Cognitive Neuroscience",
+        "venue": "Journal of Cognitive Neuroscience",
+        "venue_type": "journal",
+        "volume": "22",
+        "issue": "1",
+        "pages": "97-108",
+        "ids": {
+          "doi": "10.1162/jocn.2009.21187",
+          "openalex_id": "W2143477889",
+          "pmid": "19199419",
+          "pmcid": null,
+          "s2_id": "f52a4a7c7db3d1cfbbfdeb44f4f1702958ac923e",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1162/jocn.2009.21187",
+        "oa_status": "green",
+        "citation_string": "Adams, R. B., Rule, N. O., Franklin, R. G., et al. (2010). Cross-cultural reading the mind in the eyes: An fMRI investigation. *Journal of Cognitive Neuroscience*, 22(1), 97-108.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Theory of mind is not theory of emotion: A cautionary note on the Reading the Mind in the Eyes Test.",
+        "authors": "Oakley, B. F. M., Brewer, R., Bird, G., & Catmur, C.",
+        "year": 2016,
+        "journal": "Journal of Abnormal Psychology",
+        "venue": "Journal of Abnormal Psychology",
+        "venue_type": "journal",
+        "volume": "125",
+        "issue": "6",
+        "pages": "818-823",
+        "ids": {
+          "doi": "10.1037/abn0000182",
+          "openalex_id": "W2399838843",
+          "pmid": "27505409",
+          "pmcid": "PMC4976760",
+          "s2_id": "c9441dabac188a7f6325a066d881c2335c6713eb",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1037/abn0000182",
+        "oa_status": "hybrid",
+        "citation_string": "Oakley, B. F. M., Brewer, R., Bird, G., & Catmur, C. (2016). Theory of mind is not theory of emotion: A cautionary note on the Reading the Mind in the Eyes Test. *Journal of Abnormal Psychology*, 125(6), 818-823.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "A psychometric analysis of the reading the mind in the eyes test: toward a brief form for research and applied settings",
+        "authors": "Olderbak, S., Wilhelm, O., Olaru, G., Geiger, M., Brenneman, M. W., & Roberts, R. D.",
+        "year": 2015,
+        "journal": "Frontiers in Psychology",
+        "venue": "Frontiers in Psychology",
+        "venue_type": "journal",
+        "volume": "6",
+        "issue": null,
+        "pages": null,
+        "ids": {
+          "doi": "10.3389/fpsyg.2015.01503",
+          "openalex_id": "W2112864572",
+          "pmid": "26500578",
+          "pmcid": "PMC4593947",
+          "s2_id": "c87a5827c41ed2addaefca348c5b461423d835b7",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.3389/fpsyg.2015.01503",
+        "oa_status": "gold",
+        "citation_string": "Olderbak, S., Wilhelm, O., Olaru, G., et al. (2015). A psychometric analysis of the Reading the Mind in the Eyes test: Toward a brief form. *Frontiers in Psychology*, 6, 1503.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Genome-wide meta-analysis of cognitive empathy: heritability, and correlates with sex, neuropsychiatric conditions and cognition",
+        "authors": "Warrier, V., Toro, R., Chakrabarti, B., B\u00f8rglum, A. D., Grove, J., Hinds, D. A., Bourgeron, T., & Baron-Cohen, S.",
+        "year": 2017,
+        "journal": "Molecular Psychiatry",
+        "venue": "Molecular Psychiatry",
+        "venue_type": "journal",
+        "volume": "23",
+        "issue": "6",
+        "pages": "1402-1409",
+        "ids": {
+          "doi": "10.1038/mp.2017.122",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1038/mp.2017.122",
+        "oa_status": "unknown",
+        "citation_string": "Warrier, V., Grasby, K. L., Uzefovsky, F., et al. (2018). Genome-wide meta-analysis of cognitive empathy: Heritability and correlates with sex, neuropsychiatric conditions and cognition. *Molecular Psychiatry*, 23(6), 1402-1409.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-09-19",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "The \"Reading the Mind in the Eyes\" test: Systematic review of psychometric properties and a validation study in Italy",
+        "authors": "Vellante, M., Baron-Cohen, S., Melis, M., Marrone, M., Petretto, D. R., Masala, C., & Preti, A.",
+        "year": 2013,
+        "journal": "Cognitive Neuropsychiatry",
+        "venue": "Cognitive Neuropsychiatry",
+        "venue_type": "journal",
+        "volume": "18",
+        "issue": "4",
+        "pages": "326-354",
+        "ids": {
+          "doi": "10.1080/13546805.2012.721728",
+          "openalex_id": "W2070605229",
+          "pmid": "23106125",
+          "pmcid": "PMC6345369",
+          "s2_id": "3f32e29b61732ee720124630296070bce62331e9",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1080/13546805.2012.721728",
+        "oa_status": "green",
+        "citation_string": "Vellante, M., Baron-Cohen, S., Melis, M., et al. (2013). The \"Reading the Mind in the Eyes\" test: Systematic review of psychometric properties and a validation study in Italy. *Cognitive Neuropsychiatry*, 18(4), 326-354.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
       }
     ]
   },
@@ -8240,11 +8729,12 @@
       "Theory of Mind Task",
       "ToM Task"
     ],
-    "short_definition": "Wimmer & Perner-style narrative in which a protagonist holds a belief the participant knows to be false; correct prediction of the protagonist's action indexes mentalizing.",
-    "description": "The False Belief Task assesses the ability to attribute mental states to others that differ from reality. In the classic Sally-Anne version, Sally places an object in location A and leaves; Anne moves the object to location B. Participants are asked where Sally will look for the object. Correct performance (location A) requires representing Sally's false belief rather than the true state of the world. Adult neuroimaging versions use animated vignettes requiring belief reasoning. fMRI consistently activates medial prefrontal cortex, precuneus, and right temporoparietal junction.",
+    "short_definition": "Judging what a character believes or will do when the character's belief differs from reality; correct predictions index mentalizing.",
+    "description": "Participants watch, read or hear about a character whose belief differs from what is true, and say or show what the character thinks or will do. In the classic Sally-Anne story, Sally puts an object in one place and leaves, and Anne moves it; the participant is asked where Sally will look for it. A correct answer requires representing Sally's false belief and not the true state of the world. Performance indexes mentalizing and engages medial prefrontal cortex, precuneus and the right temporoparietal junction.",
     "inclusion_test": {
       "procedure": [
-        "Participants hear or read vignettes in which a character holds a belief that conflicts with reality (e.g., Sally-Anne scenario), then predict the character's behavior."
+        "Participants watch, read or hear about a character who holds a belief that conflicts with reality.",
+        "They say or show what the character believes or will do."
       ],
       "manipulations": [
         "True belief vs. false belief conditions",
@@ -8253,7 +8743,6 @@
         "Story complexity",
         "Story type (unexpected contents vs. moved object)",
         "Belief structure (two differing beliefs, neither false)",
-        "Task type (animated shapes described vs. false belief question)",
         "Story format (text, speech or cartoon vs. acted with props)",
         "Competition (planting a false belief against an opponent)"
       ],
@@ -8261,12 +8750,12 @@
         "Accuracy on false-belief vs. true-belief questions",
         "RT",
         "pass/fail classification in developmental studies"
-      ]
+      ],
+      "comparison": "Trials on which the character's belief differs from reality (false belief) against trials on which it matches reality (true belief)."
     },
     "game_type": "solve_problem",
     "motivators": {},
     "task_facets": {},
-    "material": "Short stories, told, read or acted out with pictures or objects, in which a character believes an object is where it no longer is (the Sally-Anne scenario).",
     "candidates": [
       "cand_solve_problem__answer_form__verbal_answer",
       "cand_solve_problem__representation__narrative"
@@ -8274,8 +8763,9 @@
     "variants": [
       {
         "variant_id": "hedvar_false_belief__original_form",
-        "name": "False Belief Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Unexpected-Transfer Story",
+        "description": "A child is told or shown a story, with pictures or objects, in which a character puts an object in one place and leaves; the object is moved while the character is away, and the child is asked where the character will look for it.",
+        "comparison": "Answers about where the character will look when the character's belief is false against when it is true.",
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -8304,12 +8794,14 @@
           "population": [
             "children"
           ]
-        }
+        },
+        "material": "A story told, read or acted out with pictures or objects, in which a character believes an object is where it no longer is."
       },
       {
         "variant_id": "hedvar_false_belief__implicit_false_belief_looking_time",
         "name": "Implicit False Belief (Looking Time)",
-        "note": "Infants watch an actor search where the actor should believe the object is or where it really is, and looking time is recorded; no question is asked.",
+        "description": "Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.",
+        "comparison": "Looking time when the actor searches where the object really is against where the actor should believe it is.",
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -8339,6 +8831,7 @@
             "infants"
           ]
         },
+        "material": "Short staged or filmed scenes in which an actor searches for an object that was moved without the actor's knowledge.",
         "candidates": [
           "cand_uncaptured__false_belief_task__implicit_false_belief_looking_time"
         ]
@@ -8346,7 +8839,8 @@
       {
         "variant_id": "hedvar_false_belief__anticipatory_looking",
         "name": "Anticipatory Looking",
-        "note": "The answer is where the participant looks just before the character acts, recorded by an eye tracker, instead of a spoken answer.",
+        "description": "The participant watches a video of a character whose object is moved while the character is away, and an eye tracker records where the participant looks just before the character acts, instead of a spoken answer.",
+        "comparison": "Looks to the place where the character believes the object is against looks to where it really is.",
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -8375,49 +8869,16 @@
             "children"
           ]
         },
+        "material": "A video in which a character reaches for an object that was moved without the character's knowledge.",
         "candidates": [
           "cand_solve_problem__answer_form__gaze_prediction"
         ]
       },
       {
-        "variant_id": "hedvar_false_belief__animated_triangles_heider_simmel",
-        "name": "Animated Triangles (Heider-Simmel)",
-        "note": "The participant watches shapes move as if with intentions and describes what happened, scored for mental-state language; there is no false belief and no correct answer.",
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "video",
-            "shapes"
-          ],
-          "social_aspect": [
-            "explicit_social_task"
-          ],
-          "task_io_device": [
-            "computer_screen",
-            "microphone"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "children"
-          ]
-        },
-        "candidates": [
-          "cand_uncaptured__false_belief_task__animated_triangles_heider_simmel"
-        ]
-      },
-      {
         "variant_id": "hedvar_false_belief__cartoon_story_vignette_tasks",
         "name": "Cartoon/Story Vignette Tasks",
-        "note": "The false-belief story is given as text, speech or a cartoon strip rather than acted with props.",
+        "description": "The false-belief story is given as text, speech or a cartoon strip, and the participant answers a question about what the character believes, instead of watching it acted out with props.",
+        "comparison": "Answers about the character's belief when it is false against when it is true.",
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -8445,12 +8906,14 @@
           "population": [
             "children"
           ]
-        }
+        },
+        "material": "False-belief stories given as text, speech or a cartoon strip."
       },
       {
         "variant_id": "hedvar_false_belief__adult_false_belief_with_reaction_time",
         "name": "Adult False Belief with Reaction Time",
-        "note": "Adults answer many short scenarios by speeded key press, so the answer is a choice among keys and response time is the measure.",
+        "description": "Adults read or watch many short scenarios and answer each by pressing one of several keys, so response time as well as accuracy is measured.",
+        "comparison": "Accuracy and response time for false-belief scenarios against true-belief scenarios.",
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -8480,6 +8943,7 @@
             "young_adults"
           ]
         },
+        "material": "Many short scenarios, as text or video, each followed by a question answered by key press.",
         "candidates": [
           "cand_solve_problem__answer_form__choose_option"
         ]
@@ -8487,7 +8951,8 @@
       {
         "variant_id": "hedvar_false_belief__competitive_false_belief_deception",
         "name": "Competitive False Belief (Deception)",
-        "note": "The participant plays against a real opponent and wins by planting a false belief, for example by pointing to the wrong hiding place, so the answer becomes a move in a game rather than a report.",
+        "description": "The participant plays against a real opponent and wins by planting a false belief in the opponent, for example by pointing to the wrong hiding place, so the answer is a move in a game and not a report.",
+        "comparison": "Moves that plant a false belief in the opponent against moves that do not.",
         "motivators": {
           "incentive": [
             "outcome"
@@ -8495,6 +8960,13 @@
           "sign": "gain",
           "earned_by": "joint_moves"
         },
+        "combined_with": [
+          {
+            "game_type": "interact_with_agent",
+            "how": "chained",
+            "note": "The belief worked out decides the move against an opponent."
+          }
+        ],
         "task_facets": {
           "stimulus_modality": [
             "visual",
@@ -8519,13 +8991,7 @@
             "children"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "interact_with_agent",
-            "how": "chained",
-            "note": "The belief worked out decides the move against an opponent."
-          }
-        ],
+        "material": "A hiding game with props or pictures, in which the participant tries to mislead an opponent about where an object is.",
         "hed_process_ids": [
           "hed_competition"
         ],
@@ -8806,6 +9272,144 @@
         "verified_on": "2026-04-20",
         "roles": [
           "unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "hedtsk_id": "hedtsk_animated_shapes",
+    "canonical_name": "Animated Shapes Task",
+    "aliases": [
+      "Heider-Simmel Animation Task",
+      "Animated Triangles Task",
+      "Frith-Happe Animations"
+    ],
+    "short_definition": "Watching simple shapes move and describing what happened; how often the description gives the shapes intentions and mental states indexes spontaneous mentalizing.",
+    "description": "The participant watches short animations in which simple shapes, usually triangles, move about. In some animations the movements look as if one shape is coaxing, mocking or chasing another; in others the shapes move at random or only toward a goal. After each animation the participant describes what happened, or answers a question about it, and the answer is scored for how far it gives the shapes intentions and mental states. There is no belief to track and no correct answer.",
+    "inclusion_test": {
+      "procedure": [
+        "The participant watches a short animation of simple shapes that move.",
+        "The participant describes what happened or answers a question about it."
+      ],
+      "manipulations": [
+        "Movement type (mental-state, goal-directed or random)",
+        "Response format (free description vs. forced choice)"
+      ],
+      "measurements": [
+        "Intentionality score of the description",
+        "Appropriateness score",
+        "Accuracy of forced-choice answers"
+      ],
+      "comparison": "Animations whose movements suggest intentions or mental states against animations whose shapes move at random, in how the movements are described."
+    },
+    "game_type": "solve_problem",
+    "motivators": {
+      "incentive": [
+        "instructions_only"
+      ]
+    },
+    "task_facets": {},
+    "variants": [
+      {
+        "variant_id": "hedvar_animated_shapes__animated_triangles_heider_simmel",
+        "name": "Animated Triangles (Heider-Simmel)",
+        "description": "The participant watches shapes move as if with intentions and describes what happened; the description is scored for mental-state language, and there is no false belief and no correct answer.",
+        "comparison": "Descriptions of shapes that move as if with intentions against descriptions of shapes that move randomly.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "video",
+            "shapes"
+          ],
+          "social_aspect": [
+            "explicit_social_task"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "children"
+          ]
+        },
+        "material": "Animations of moving triangles whose movements suggest intentions, or move at random.",
+        "candidates": [
+          "cand_uncaptured__false_belief_task__animated_triangles_heider_simmel"
+        ]
+      }
+    ],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "social_cognition_and_games",
+        "role": "primary",
+        "confidence": "high",
+        "rationale": "Attribute intentions to moving shapes"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_social_perception",
+      "hed_perspective_taking",
+      "hed_motion_perception"
+    ],
+    "references": [
+      {
+        "title": "An experimental study of apparent behavior",
+        "authors": "Heider, F., & Simmel, M.",
+        "year": 1944,
+        "journal": "American Journal of Psychology",
+        "venue": "American Journal of Psychology",
+        "venue_type": "journal",
+        "volume": "57",
+        "issue": "2",
+        "pages": "243-259",
+        "ids": {
+          "doi": "10.2307/1416950",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.2307/1416950",
+        "oa_status": "unknown",
+        "citation_string": "Heider, F., & Simmel, M. (1944). An experimental study of apparent behavior. *American Journal of Psychology*, 57(2), 243-259.",
+        "source": "assistant",
+        "confidence": "review",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Do triangles play tricks? Attribution of mental states to animated shapes in normal and abnormal development",
+        "authors": "Abell, F., Happe, F., & Frith, U.",
+        "year": 2000,
+        "journal": "Cognitive Development",
+        "venue": "Cognitive Development",
+        "venue_type": "journal",
+        "volume": "15",
+        "issue": "1",
+        "pages": "1-16",
+        "ids": {
+          "doi": "10.1016/S0885-2014(00)00014-9",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/S0885-2014(00)00014-9",
+        "oa_status": "unknown",
+        "citation_string": "Abell, F., Happe, F., & Frith, U. (2000). Do triangles play tricks? Attribution of mental states to animated shapes in normal and abnormal development. *Cognitive Development*, 15(1), 1-16.",
+        "source": "assistant",
+        "confidence": "review",
+        "roles": [
+          "historical"
         ]
       }
     ]
@@ -12809,12 +13413,12 @@
       "Shepard-Metzler Task",
       "Mental Rotation"
     ],
-    "short_definition": "Judgment of whether two rotated objects are identical or mirror images; RT scales linearly with angular disparity, indexing mental rotation.",
-    "description": "Participants view pairs of 3D objects (block figures, letters, or geometric forms) and determine whether they are identical (one is a rotated version of the other) or mirror images. Objects are rotated at angles ranging from 0 to 180 degrees relative to each other. The well-established finding is that RT increases linearly with angular disparity, suggesting an analog mental rotation process. The task measures spatial visualization ability, mental imagery, and visuospatial working memory. Sex differences in mental rotation are among the most reliable cognitive sex differences.",
+    "short_definition": "Judging whether a turned figure is the same as a reference or its mirror image; response time grows with the angle of turn, indexing mental rotation.",
+    "description": "Participants judge whether a figure that is turned away from a reference orientation is the same as the reference or its mirror image; the figure may be shown with a second figure to compare or alone, and may be a block figure, a letter or a hand. The more the figure is turned, the longer the judgment takes, and response time rises roughly linearly with the angle, which suggests that the figure is rotated in the mind. The task measures spatial visualization and visuospatial working memory.",
     "inclusion_test": {
       "procedure": [
-        "Two figures (3-D block shapes, letters, or hands) are presented at different orientations.",
-        "Participants judge whether they are the same or mirror-reversed."
+        "A figure is shown turned through some angle from a reference orientation, alone or together with a second figure.",
+        "Participants judge whether the figure is the same as the reference or its mirror image (for hands, whether it is a left or a right hand)."
       ],
       "manipulations": [
         "Angular disparity between the two figures (0-180 degrees)",
@@ -12828,7 +13432,8 @@
         "RT as a function of angular disparity (linear slope = rotation rate)",
         "Accuracy",
         "The RT-angle linear function"
-      ]
+      ],
+      "comparison": "Judgments of figures turned through a larger angle against figures turned through a smaller angle."
     },
     "game_type": "respond_to_rule",
     "motivators": {
@@ -12836,48 +13441,52 @@
         "instructions_only"
       ]
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "trial_structure": [
-        "fixed_time_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "viewpoint_angle"
     ],
-    "material": "Pairs of 2D or 3D figures (block figures, letters or hands) rotated relative to each other, identical or mirror-reversed.",
     "variants": [
       {
         "variant_id": "hedvar_mental_rotation__original_form",
-        "name": "Mental Rotation Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Paired Block-Figure Rotation",
+        "description": "Two figures, usually 3D block shapes, are shown side by side at different orientations; the participant presses a key to say whether they are the same figure turned or mirror images of each other.",
+        "comparison": "Judgments of pairs turned through a larger angle against pairs turned through a smaller angle.",
         "rules": {
           "rule_asks": "compare"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
           ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pairs of 2D or 3D figures (block figures, letters or hands) turned relative to each other, identical or mirror-reversed."
       },
       {
         "variant_id": "hedvar_mental_rotation__2d_shape_rotation",
         "name": "2D Shape Rotation",
-        "note": "Flat letters, digits or polygons are rotated in the picture plane and a single rotated item is judged normal or mirror-reversed against its remembered canonical form, instead of being compared with a partner on screen.",
+        "description": "A single flat letter, digit or polygon, turned in the picture plane, is judged to be normal or mirror-reversed against its remembered upright form, instead of being compared with a partner on screen.",
+        "comparison": "Judgments of items turned through a larger angle against items turned through a smaller angle.",
         "rules": {
           "reference": "held_in_mind",
           "rule_asks": "compare"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "letters",
             "numbers",
@@ -12886,57 +13495,77 @@
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Single letters, digits or polygons turned in the picture plane, normal or mirror-reversed."
       },
       {
         "variant_id": "hedvar_mental_rotation__body_part_rotation_hand_laterality",
         "name": "Body Part Rotation (Hand Laterality)",
-        "note": "A single picture of a hand in some orientation is classified as left or right, instead of two pictures being compared as same or mirrored.",
+        "description": "A single picture of a hand in some orientation is classified as a left or a right hand, instead of two pictures being compared as same or mirrored.",
+        "comparison": "Judgments of hands turned through a larger angle against hands turned through a smaller angle.",
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
           ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Pictures of left and right hands in different orientations."
       },
       {
         "variant_id": "hedvar_mental_rotation__mirror_vs_identical_discrimination",
         "name": "Mirror vs. Identical Discrimination",
-        "note": "One rotated figure is shown per trial and judged as the standard or its mirror image, so the comparison is against a figure held in memory.",
+        "description": "One turned figure is shown per trial and judged to be the standard figure or its mirror image, so the comparison is with a figure held in memory.",
+        "comparison": "Judgments of figures turned through a larger angle against figures turned through a smaller angle.",
         "rules": {
           "reference": "held_in_mind",
           "rule_asks": "compare"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
           ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Single figures turned through different angles, either the standard figure or its mirror image."
       },
       {
         "variant_id": "hedvar_mental_rotation__embodied_motor_assisted_rotation",
         "name": "Embodied/Motor-Assisted Rotation",
-        "note": "While judging, the participant turns a handle or rotates the hand in the same or the opposite direction as the imagined rotation; whether the two directions agree is the factor of interest.",
+        "description": "While judging, the participant turns a handle or rotates a hand in the same or the opposite direction as the imagined rotation.",
+        "comparison": "Judgments when the hand turns the same way as the imagined rotation against when it turns the opposite way.",
         "rules": {
           "rule_asks": "compare"
-        },
-        "task_facets": {
-          "stimulus_type": [
-            "pictures"
-          ],
-          "task_io_device": [
-            "computer_screen",
-            "keys_or_buttons",
-            "joystick"
-          ]
         },
         "combined_with": [
           {
@@ -12944,16 +13573,40 @@
             "how": "throughout",
             "note": "A hand movement is made while the rotation judgment is formed."
           }
-        ]
+        ],
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "keys_or_buttons",
+            "joystick"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Figures turned through different angles, with a handle or a hand movement made during the judgment."
       },
       {
         "variant_id": "hedvar_mental_rotation__virtual_reality_mental_rotation",
         "name": "Virtual Reality Mental Rotation",
-        "note": "The objects are rendered in stereoscopic 3D through a head-mounted display and may be walked around or handled; the same-or-mirror judgment is unchanged.",
+        "description": "The objects are shown in stereoscopic 3D through a head-mounted display and may be walked around or handled; the participant still judges whether they are the same or mirror images.",
+        "comparison": "Judgments of objects turned through a larger angle against objects turned through a smaller angle, seen in virtual reality.",
         "rules": {
           "rule_asks": "compare"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
           ],
@@ -12961,27 +13614,45 @@
             "immersive_display",
             "handheld_controller"
           ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
           "experimental_environment": [
             "virtual_world"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "3D objects shown in a head-mounted display, turned through different angles."
       },
       {
         "variant_id": "hedvar_mental_rotation__egocentric_vs_allocentric_rotation",
         "name": "Egocentric vs. Allocentric Rotation",
-        "note": "In one condition the participant imagines turning themselves to a new viewpoint and reports what they would see; in the other they imagine the object turning while staying still.",
+        "description": "In one condition the participant imagines turning themselves to a new viewpoint and reports what they would see; in the other they imagine the object turning while they stay still.",
+        "comparison": "Judgments when imagining oneself turning against judgments when imagining the object turning.",
         "rules": {
           "rule_asks": "compare"
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
           "stimulus_type": [
             "pictures"
           ],
           "task_io_device": [
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "Pictures of objects or scenes, with an instruction to imagine turning oneself or the object.",
         "hed_process_ids": [
           "hed_perspective_taking"
         ],
@@ -21906,12 +22577,12 @@
       "Iterated Prisoner's Dilemma",
       "Iterated PD"
     ],
-    "short_definition": "Two-player one-shot or iterated game with cooperate/defect choices and asymmetric payoffs; choice patterns index cooperation and strategic reasoning.",
-    "description": "The Prisoner's Dilemma is a canonical game theory paradigm for studying cooperation and defection under strategic interdependence. Two players simultaneously choose to cooperate or defect. Mutual cooperation yields moderate rewards for both; mutual defection yields low rewards for both; but if one defects while the other cooperates, the defector receives the highest reward and the cooperator receives nothing (or a penalty). The dominant strategy in single-shot play is to defect, yet human participants frequently cooperate, particularly in iterated versions. The task is central to research on trust, reciprocity, altruism, and the neural substrates of social decision-making.",
+    "short_definition": "Players choose to cooperate or defect, or how much to cooperate, with payoffs that depend on every player's choice; choices index cooperation and strategic reasoning.",
+    "description": "Players choose whether to cooperate or defect, or how much to cooperate, and what each earns depends on all the choices. Mutual cooperation pays more than mutual defection, but defecting against a cooperator pays the most and leaves the cooperator with the least. Defection is the best reply in single-shot play, yet people often cooperate, especially when the game is repeated. The task is central to research on trust, reciprocity and the neural basis of social decision-making.",
     "inclusion_test": {
       "procedure": [
-        "Two players simultaneously choose to cooperate or defect.",
-        "Payoffs depend on both choices according to a matrix where mutual cooperation beats mutual defection but defection is individually tempting."
+        "Players choose whether (or how much) to cooperate; the payoffs depend on all the choices.",
+        "Mutual cooperation pays more than mutual defection, but defecting against a cooperator pays the most."
       ],
       "manipulations": [
         "Payoff matrix values",
@@ -21928,91 +22599,153 @@
         "Payoff earned",
         "Tit-for-tat and other strategy classification",
         "First-move cooperation"
-      ]
+      ],
+      "comparison": "Cooperating against defecting, when the payoffs make defection individually tempting but mutual cooperation better for all."
     },
     "game_type": "interact_with_agent",
     "motivators": {
       "incentive": [
         "outcome"
       ],
-      "earned_by": "joint_moves",
-      "what": [
-        "money"
-      ],
-      "real": [
-        "paid",
-        "hypothetical"
-      ]
+      "earned_by": "joint_moves"
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "value_amounts"
-      ],
-      "social_aspect": [
-        "social_interaction"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "reward_magnitude"
     ],
-    "material": "A payoff matrix of money amounts for each combination of the two players' choices to cooperate or defect.",
     "candidates": [
       "cand_interact_with_agent__second_mover_options__cooperate_defect"
     ],
     "variants": [
       {
         "variant_id": "hedvar_prisoners_dilemma__original_form",
-        "name": "Prisoner's Dilemma Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "One-Shot Prisoner's Dilemma",
+        "description": "Two players choose at the same time, without knowing the other's choice, whether to cooperate or defect, once. Mutual cooperation pays moderately, mutual defection pays little, and defecting against a cooperator pays the most.",
+        "comparison": "Cooperating against defecting, with a payoff matrix that makes defection individually tempting.",
         "rules": {
           "move_order": "simultaneous"
         },
         "motivators": {
-          "sign": "gain"
-        }
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A payoff matrix of money amounts for each combination of the two players' choices to cooperate or defect."
       },
       {
         "variant_id": "hedvar_prisoners_dilemma__iterated_pd_repeated_games",
         "name": "Iterated PD (Repeated Games)",
-        "note": "The same two players choose repeatedly and see each other's past choices after every round, so conditional strategies become possible.",
+        "description": "The same two players choose repeatedly and see each other's past choices after every round, so strategies that depend on the partner's earlier choices become possible.",
+        "comparison": "Cooperation after the partner cooperated against cooperation after the partner defected.",
         "rules": {
           "move_order": "simultaneous",
           "repetition": "iterated"
         },
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
           "feedback": [
             "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A payoff matrix played over many rounds, with the partner's previous choice shown after each round."
       },
       {
         "variant_id": "hedvar_prisoners_dilemma__sequential_pd",
         "name": "Sequential PD",
-        "note": "One player chooses first and the second sees that choice before choosing.",
+        "description": "One player chooses first, and the second player sees that choice before choosing to cooperate or defect.",
+        "comparison": "Cooperation by the second player after the first cooperated against after the first defected.",
         "motivators": {
-          "sign": "gain"
-        }
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A payoff matrix of money amounts, with one player's choice shown to the other before the other chooses."
       },
       {
         "variant_id": "hedvar_prisoners_dilemma__multiplayer_public_goods_version",
         "name": "Multiplayer/Public Goods Version",
-        "note": "Several players each contribute an amount to a shared pool that is multiplied and divided equally among all, so there are many players and each chooses an amount rather than simply cooperating or defecting.",
+        "description": "Several players each decide how much of their money to put into a shared pool, which is multiplied and divided equally among all; each chooses an amount, not simply cooperate or defect.",
+        "comparison": "Amounts put into the shared pool against amounts kept.",
         "rules": {
           "move_order": "simultaneous",
           "partner": "group",
@@ -22020,8 +22753,37 @@
           "transfer_transformation": "multiplied"
         },
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "An endowment for each of several players and a shared pool that is multiplied and divided equally.",
         "candidates": [
           "cand_interact_with_agent__move_granularity__amount"
         ]
@@ -22029,13 +22791,43 @@
       {
         "variant_id": "hedvar_prisoners_dilemma__pd_with_punishment_option",
         "name": "PD with Punishment Option",
-        "note": "After the choices are revealed, a player or an observing third party can pay from their own money to reduce a defector's earnings.",
+        "description": "After the choices are revealed, a player or an observing third party can pay from their own money to reduce a defector's earnings.",
+        "comparison": "Cooperation and costly punishment of defectors against play without a punishment option.",
         "rules": {
           "move_order": "simultaneous"
         },
         "motivators": {
-          "sign": "both"
+          "sign": "both",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A payoff matrix, with a cost of money for reducing another player's earnings.",
         "candidates": [
           "cand_interact_with_agent__punishment_option__player_or_third_party"
         ]
@@ -22043,25 +22835,85 @@
       {
         "variant_id": "hedvar_prisoners_dilemma__pd_against_computer_opponents",
         "name": "PD against Computer Opponents",
-        "note": "The other player is a program following a fixed strategy such as always cooperate, always defect or tit-for-tat, and the participant may or may not be told.",
+        "description": "The other player is a program that follows a fixed strategy, such as always cooperate, always defect or tit-for-tat, and the participant may or may not be told that it is a program.",
+        "comparison": "Cooperation against programs that follow different strategies.",
         "rules": {
           "move_order": "simultaneous",
           "partner": "computer"
         },
         "motivators": {
-          "sign": "gain"
-        }
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A payoff matrix played against a program with a fixed strategy."
       },
       {
         "variant_id": "hedvar_prisoners_dilemma__pd_with_reputation_information",
         "name": "PD with Reputation Information",
-        "note": "Before choosing, the participant is shown how often the current partner cooperated in earlier games with other people.",
+        "description": "Before choosing, the participant is shown how often the current partner cooperated in earlier games with other people.",
+        "comparison": "Cooperation with partners who cooperated often against partners who cooperated rarely.",
         "rules": {
           "move_order": "simultaneous"
         },
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A payoff matrix, with each partner's record of cooperation in earlier games.",
         "candidates": [
           "cand_uncaptured__prisoner_s_dilemma_task__pd_with_reputation_information"
         ]
@@ -22069,13 +22921,43 @@
       {
         "variant_id": "hedvar_prisoners_dilemma__continuous_pd",
         "name": "Continuous PD",
-        "note": "Each player chooses how much to cooperate on a scale, for example how much of an endowment to transfer to the partner, rather than making a yes-or-no choice.",
+        "description": "Each player chooses how much to cooperate on a scale, for example how much of an endowment to give the partner, instead of making a yes-or-no choice.",
+        "comparison": "Amounts given to the partner against amounts kept, on a scale.",
         "rules": {
           "move_order": "simultaneous"
         },
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "An endowment for each player, with a payoff that depends on how much each gives the other.",
         "candidates": [
           "cand_interact_with_agent__move_granularity__amount"
         ]
@@ -22083,14 +22965,44 @@
       {
         "variant_id": "hedvar_prisoners_dilemma__optional_prisoners_dilemma",
         "name": "Optional Prisoner's Dilemma",
-        "note": "Each player may opt out for a guaranteed small payoff, and those who play face the usual choice.",
+        "description": "Each player may opt out for a guaranteed small payoff, and those who play make the usual choice between cooperating and defecting.",
+        "comparison": "Cooperation among players who chose to play against opting out for the small payoff.",
         "rules": {
           "exit_option": "available",
           "move_order": "simultaneous"
         },
         "motivators": {
-          "sign": "gain"
-        }
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A payoff matrix of money amounts and a small guaranteed payoff for opting out."
       }
     ],
     "source_task_numbers": [
@@ -24207,19 +25119,20 @@
   },
   {
     "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
-    "canonical_name": "Virtual Radial Arm Maze Task",
+    "canonical_name": "Radial Arm Maze Task",
     "aliases": [
+      "Virtual Radial Arm Maze Task",
       "Radial Arm Maze",
       "vRAM",
       "Virtual Radial Arm Maze",
       "RAM"
     ],
-    "short_definition": "Virtual multi-arm maze in which participants retrieve rewards from each arm once; working-memory and reference-memory errors index spatial memory.",
-    "description": "The Virtual Radial Arm Maze is a spatial memory task adapted from the rodent paradigm. Participants navigate a central platform connected to 8 (or more) radial arms, some of which contain rewards. They must visit all rewarded arms while avoiding revisits (working memory errors) and unbaited arms (reference memory errors). The task dissociates reference memory (knowing which arms are baited across trials) from working memory (remembering which arms have been visited within a trial). Virtual versions rendered on computer screens or in VR maintain the spatial navigation demands while enabling human testing with precise measurement. The task engages hippocampal spatial memory systems and has been used extensively in pharmacological and developmental research.",
+    "short_definition": "Moving through a virtual maze with arms radiating from a center to collect rewards from baited arms; revisits and entries into never-baited arms index working and reference memory.",
+    "description": "Participants move through a virtual maze in which arms radiate from a central platform, some of them baited with rewards, and collect each reward once, remembering from spatial cues which arms they have already visited. Revisiting an arm shows a failure of working memory, and entering an arm that is never baited shows a failure of reference memory. The task, adapted from the rodent paradigm, engages hippocampal spatial memory and is used in pharmacological and developmental research.",
     "inclusion_test": {
       "procedure": [
-        "In a virtual radial arm maze (typically 8 arms radiating from a center), some arms are baited with reward.",
-        "Participants visit arms to collect rewards, using spatial cues to remember which arms have been visited."
+        "Participants move through a virtual maze with arms radiating from a central platform, some of them baited with reward.",
+        "They visit arms to collect the rewards, using spatial cues to remember which arms they have visited."
       ],
       "manipulations": [
         "Number of arms",
@@ -24232,44 +25145,25 @@
         "Reference memory errors (entering never-baited arms)",
         "Working memory errors (re-entering already-visited baited arms)",
         "Total errors to criterion"
-      ]
+      ],
+      "comparison": "Visits to arms already visited or never baited against visits to baited arms not yet visited."
     },
     "game_type": "navigate",
     "motivators": {
       "incentive": [
         "outcome"
       ],
-      "sign": "gain",
-      "earned_by": "performance",
-      "what": [
-        "points"
-      ],
-      "real": [
-        "hypothetical"
-      ]
+      "earned_by": "performance"
     },
     "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "scenes"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
       "experimental_environment": [
         "virtual_world"
-      ],
-      "population": [
-        "young_adults"
       ]
     },
     "settings": [
       "number_of_alternatives",
       "number_of_targets"
     ],
-    "material": "A virtual maze of eight or more arms radiating from a central platform, some baited with rewards, with cues inside or outside the maze.",
     "candidates": [
       "cand_navigate__goal__rewards_in_arms",
       "cand_navigate__cues__distal",
@@ -24278,27 +25172,73 @@
     "variants": [
       {
         "variant_id": "hedvar_virtual_radial_arm_maze__original_form",
-        "name": "Virtual Radial Arm Maze Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "Eight-Arm Baited Maze",
+        "description": "Participants steer through a virtual maze of eight arms around a central platform on a computer screen, collect rewards from the baited arms, and try not to enter an arm twice or an arm that is never baited.",
+        "comparison": "Entries into arms already visited and into never-baited arms against entries into baited arms not yet visited.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "points"
+          ],
+          "real": [
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "scenes"
+          ],
           "task_io_device": [
             "joystick",
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A virtual maze of eight or more arms radiating from a central platform, some baited with rewards, with cues inside or outside the maze."
       },
       {
         "variant_id": "hedvar_virtual_radial_arm_maze__partially_baited_maze_4_of_8",
         "name": "Partially Baited Maze (4 of 8)",
-        "note": "Only the same four arms are ever baited, so the participant must also learn across trials which arms are worth entering, on top of remembering which arms were already visited in the trial.",
+        "description": "Only the same four arms are ever baited, so the participant must learn across trials which arms are worth entering as well as remember which arms were already visited in the trial.",
+        "comparison": "Entries into never-baited arms against entries into the four baited arms.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "points"
+          ],
+          "real": [
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "scenes"
+          ],
           "task_io_device": [
             "joystick",
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A virtual eight-arm maze in which the same four arms are baited on every trial.",
         "candidates": [
           "cand_navigate__memory_demand__within_and_across_trials"
         ]
@@ -24306,25 +25246,71 @@
       {
         "variant_id": "hedvar_virtual_radial_arm_maze__virtual_reality_immersive_vr",
         "name": "Virtual Reality (Immersive VR)",
-        "note": "The maze is shown in a head-mounted display that tracks head and body movement instead of on a monitor steered by joystick.",
+        "description": "The maze is shown in a head-mounted display that tracks head and body movement, instead of on a monitor steered with a joystick.",
+        "comparison": "Entries into arms already visited and into never-baited arms against entries into baited arms not yet visited.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "points"
+          ],
+          "real": [
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "scenes"
+          ],
           "task_io_device": [
             "immersive_display",
             "motion_capture"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A virtual maze of eight or more arms, seen in a head-mounted display and walked through."
       },
       {
         "variant_id": "hedvar_virtual_radial_arm_maze__maze_with_landmarks",
         "name": "Maze with Landmarks",
-        "note": "Distinctive objects are placed on the room walls (far) or inside the arms (near), so arms can be told apart by both distal and proximal cues.",
+        "description": "Distinctive objects are placed on the walls of the room (far) or inside the arms (near), so that the arms can be told apart by distant and by close cues.",
+        "comparison": "Entries into arms already visited when the cues are far against when they are near.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "points"
+          ],
+          "real": [
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "scenes"
+          ],
           "task_io_device": [
             "joystick",
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A virtual maze whose room walls or arms carry distinctive objects.",
         "candidates": [
           "cand_navigate__cues__both"
         ]
@@ -24332,14 +25318,37 @@
       {
         "variant_id": "hedvar_virtual_radial_arm_maze__probabilistic_reward_maze",
         "name": "Probabilistic Reward Maze",
-        "note": "Each arm pays off only some of the time, so the participant learns across trials which arms are most often rewarded rather than avoiding arms already emptied.",
+        "description": "Each arm pays off only some of the time, so the participant learns across trials which arms are most often rewarded and does not simply avoid arms already emptied.",
+        "comparison": "Visits to arms that pay often against visits to arms that pay rarely.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "points"
+          ],
+          "real": [
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "scenes"
+          ],
           "task_io_device": [
             "joystick",
             "keys_or_buttons",
             "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
         },
+        "material": "A virtual maze whose arms each pay off with a fixed probability.",
         "hed_process_ids": [
           "hed_reinforcement_learning"
         ],
@@ -25243,298 +26252,6 @@
         "url": "https://doi.org/10.1016/j.intell.2014.10.005",
         "oa_status": "green",
         "citation_string": "Hayes, T. R., Petrov, A. A., & Sederberg, P. B. (2015). Do we really become smarter when our fluid-intelligence test scores improve? *Intelligence*, 48, 1-14.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      }
-    ]
-  },
-  {
-    "hedtsk_id": "hedtsk_reading_the_mind_in_the_eyes",
-    "canonical_name": "Reading the Mind in the Eyes Task",
-    "aliases": [
-      "RMET",
-      "Eyes Test",
-      "Baron-Cohen Eyes Task",
-      "Reading the Mind in the Eyes Test",
-      "RMET Short Form",
-      "RMET Child Version"
-    ],
-    "short_definition": "Choice of the best-matching mental-state word for a photograph of the eye region; accuracy indexes complex emotion and mental-state inference.",
-    "description": "Participants view photographs showing only the eye and eyebrow region of actors and select which of four mental state descriptors best describes the person's thoughts or feelings. The revised version contains 36 photographs, each with four choices ranging from basic emotions to complex cognitive states (e.g., \"sarcastic,\" \"despondent\"). The task indexes affective theory of mind and shows deficits in autism spectrum conditions. Performance correlates with amygdala and left inferior frontal gyrus activity.",
-    "inclusion_test": {
-      "procedure": [
-        "Participants view photographs of the eye region of faces and select the mental state (from four word options) that best describes what the person is thinking or feeling."
-      ],
-      "manipulations": [
-        "Number of items (typically 36)",
-        "Response options",
-        "Presentation duration",
-        "Basic vs. complex mental states",
-        "Stimulus format (dynamic video vs. still photograph)"
-      ],
-      "measurements": [
-        "Total correct",
-        "Comparison to normative data",
-        "Errors by emotion category"
-      ]
-    },
-    "game_type": "respond_to_rule",
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "emotional_aspect": [
-        "explicit_emotion_task",
-        "emotional_stimuli"
-      ],
-      "social_aspect": [
-        "explicit_social_task",
-        "social_stimuli"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
-    "settings": [
-      "number_of_alternatives",
-      "number_of_trials"
-    ],
-    "material": "Photographs of the eye region of actors' faces, each with four mental-state words ranging from basic emotions to complex states.",
-    "variants": [
-      {
-        "variant_id": "hedvar_reading_the_mind_in_the_eyes__original_form",
-        "name": "Reading the Mind in the Eyes Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
-        "task_facets": {
-          "stimulus_type": [
-            "words",
-            "faces"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_reading_the_mind_in_the_eyes__dynamic_eyes",
-        "name": "Dynamic Eyes",
-        "note": "Short video clips of the eye region in motion replace the still photographs; the four-word choice is unchanged.",
-        "task_facets": {
-          "stimulus_type": [
-            "faces",
-            "video",
-            "words"
-          ]
-        }
-      },
-      {
-        "variant_id": "hedvar_reading_the_mind_in_the_eyes__full_face_vs_eyes_only",
-        "name": "Full-Face vs. Eyes-Only",
-        "note": "The same choices are made for whole faces in one condition and the eye region alone in another, to measure what is lost when only the eyes are visible.",
-        "task_facets": {
-          "stimulus_type": [
-            "words",
-            "faces"
-          ]
-        },
-        "candidates": [
-          "cand_uncaptured__reading_the_mind_in_the_eyes_task__full_face_vs_eyes_only"
-        ]
-      }
-    ],
-    "source_task_numbers": [
-      38
-    ],
-    "status": "complete",
-    "families": [
-      {
-        "family_id": "social_cognition_and_games",
-        "role": "primary",
-        "confidence": "high",
-        "rationale": "Infer a mental state from the eye region"
-      }
-    ],
-    "hed_process_ids": [
-      "hed_perspective_taking",
-      "hed_emotion_recognition",
-      "hed_social_perception",
-      "hed_face_perception"
-    ],
-    "references": [
-      {
-        "title": "The \"Reading the Mind in the Eyes\" Test Revised Version: A Study with Normal Adults, and Adults with Asperger Syndrome or High-functioning Autism",
-        "authors": "Baron-Cohen, S., Wheelwright, S., Hill, J., Raste, Y., & Plumb, I.",
-        "year": 2001,
-        "journal": "Journal of Child Psychology and Psychiatry",
-        "venue": "Journal of Child Psychology and Psychiatry",
-        "venue_type": "journal",
-        "volume": "42",
-        "issue": "2",
-        "pages": "241-251",
-        "ids": {
-          "doi": "10.1111/1469-7610.00715",
-          "openalex_id": "W4294333904",
-          "pmid": "11280420",
-          "pmcid": null,
-          "s2_id": "4fb57daf528fbd668853cd619e59ee37aca01548",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1111/1469-7610.00715",
-        "oa_status": "closed",
-        "citation_string": "Baron-Cohen, S., Wheelwright, S., Hill, J., Raste, Y., & Plumb, I. (2001). The \"Reading the Mind in the Eyes\" test revised version: A study with normal adults, and adults with Asperger syndrome or high-functioning autism. *Journal of Child Psychology and Psychiatry*, 42(2), 241-251.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "Cross-cultural Reading the Mind in the Eyes: An fMRI Investigation",
-        "authors": "Adams, R. B., Rule, N. O., Franklin, R. G., Wang, E., Stevenson, M. T., Yoshikawa, S., Nomura, M., Sato, W., Kveraga, K., & Ambady, N.",
-        "year": 2010,
-        "journal": "Journal of Cognitive Neuroscience",
-        "venue": "Journal of Cognitive Neuroscience",
-        "venue_type": "journal",
-        "volume": "22",
-        "issue": "1",
-        "pages": "97-108",
-        "ids": {
-          "doi": "10.1162/jocn.2009.21187",
-          "openalex_id": "W2143477889",
-          "pmid": "19199419",
-          "pmcid": null,
-          "s2_id": "f52a4a7c7db3d1cfbbfdeb44f4f1702958ac923e",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1162/jocn.2009.21187",
-        "oa_status": "green",
-        "citation_string": "Adams, R. B., Rule, N. O., Franklin, R. G., et al. (2010). Cross-cultural reading the mind in the eyes: An fMRI investigation. *Journal of Cognitive Neuroscience*, 22(1), 97-108.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "Theory of mind is not theory of emotion: A cautionary note on the Reading the Mind in the Eyes Test.",
-        "authors": "Oakley, B. F. M., Brewer, R., Bird, G., & Catmur, C.",
-        "year": 2016,
-        "journal": "Journal of Abnormal Psychology",
-        "venue": "Journal of Abnormal Psychology",
-        "venue_type": "journal",
-        "volume": "125",
-        "issue": "6",
-        "pages": "818-823",
-        "ids": {
-          "doi": "10.1037/abn0000182",
-          "openalex_id": "W2399838843",
-          "pmid": "27505409",
-          "pmcid": "PMC4976760",
-          "s2_id": "c9441dabac188a7f6325a066d881c2335c6713eb",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1037/abn0000182",
-        "oa_status": "hybrid",
-        "citation_string": "Oakley, B. F. M., Brewer, R., Bird, G., & Catmur, C. (2016). Theory of mind is not theory of emotion: A cautionary note on the Reading the Mind in the Eyes Test. *Journal of Abnormal Psychology*, 125(6), 818-823.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "historical"
-        ]
-      },
-      {
-        "title": "A psychometric analysis of the reading the mind in the eyes test: toward a brief form for research and applied settings",
-        "authors": "Olderbak, S., Wilhelm, O., Olaru, G., Geiger, M., Brenneman, M. W., & Roberts, R. D.",
-        "year": 2015,
-        "journal": "Frontiers in Psychology",
-        "venue": "Frontiers in Psychology",
-        "venue_type": "journal",
-        "volume": "6",
-        "issue": null,
-        "pages": null,
-        "ids": {
-          "doi": "10.3389/fpsyg.2015.01503",
-          "openalex_id": "W2112864572",
-          "pmid": "26500578",
-          "pmcid": "PMC4593947",
-          "s2_id": "c87a5827c41ed2addaefca348c5b461423d835b7",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.3389/fpsyg.2015.01503",
-        "oa_status": "gold",
-        "citation_string": "Olderbak, S., Wilhelm, O., Olaru, G., et al. (2015). A psychometric analysis of the Reading the Mind in the Eyes test: Toward a brief form. *Frontiers in Psychology*, 6, 1503.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Genome-wide meta-analysis of cognitive empathy: heritability, and correlates with sex, neuropsychiatric conditions and cognition",
-        "authors": "Warrier, V., Toro, R., Chakrabarti, B., B\u00f8rglum, A. D., Grove, J., Hinds, D. A., Bourgeron, T., & Baron-Cohen, S.",
-        "year": 2017,
-        "journal": "Molecular Psychiatry",
-        "venue": "Molecular Psychiatry",
-        "venue_type": "journal",
-        "volume": "23",
-        "issue": "6",
-        "pages": "1402-1409",
-        "ids": {
-          "doi": "10.1038/mp.2017.122",
-          "openalex_id": null,
-          "pmid": null,
-          "pmcid": null,
-          "s2_id": null,
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1038/mp.2017.122",
-        "oa_status": "unknown",
-        "citation_string": "Warrier, V., Grasby, K. L., Uzefovsky, F., et al. (2018). Genome-wide meta-analysis of cognitive empathy: Heritability and correlates with sex, neuropsychiatric conditions and cognition. *Molecular Psychiatry*, 23(6), 1402-1409.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-09-19",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "The \"Reading the Mind in the Eyes\" test: Systematic review of psychometric properties and a validation study in Italy",
-        "authors": "Vellante, M., Baron-Cohen, S., Melis, M., Marrone, M., Petretto, D. R., Masala, C., & Preti, A.",
-        "year": 2013,
-        "journal": "Cognitive Neuropsychiatry",
-        "venue": "Cognitive Neuropsychiatry",
-        "venue_type": "journal",
-        "volume": "18",
-        "issue": "4",
-        "pages": "326-354",
-        "ids": {
-          "doi": "10.1080/13546805.2012.721728",
-          "openalex_id": "W2070605229",
-          "pmid": "23106125",
-          "pmcid": "PMC6345369",
-          "s2_id": "3f32e29b61732ee720124630296070bce62331e9",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1080/13546805.2012.721728",
-        "oa_status": "green",
-        "citation_string": "Vellante, M., Baron-Cohen, S., Melis, M., et al. (2013). The \"Reading the Mind in the Eyes\" test: Systematic review of psychometric properties and a validation study in Italy. *Cognitive Neuropsychiatry*, 18(4), 326-354.",
         "source": "crossref",
         "confidence": "high",
         "verified_on": "2026-04-20",
@@ -31900,13 +32617,12 @@
       "TG",
       "Investment Game"
     ],
-    "short_definition": "Two-stage exchange in which an investor transfers a fraction of an endowment (multiplied on receipt), and a trustee returns some fraction; amounts transferred index trust and reciprocity.",
-    "description": "A sequential two-player game in which the investor decides how much of an endowment to send to the trustee; the sent amount is multiplied (typically 3x), and the trustee decides how much to return. The investor faces a dilemma: trusting yields potentially higher mutual payoffs but risks exploitation. fMRI reveals that trust decisions engage theory-of-mind regions (medial PFC, temporoparietal junction) and reward regions (ventral striatum) that track mutual cooperation and reciprocity.",
+    "short_definition": "Two-stage exchange in which an investor sends part of a sum (multiplied on the way) to a trustee, who returns some of it; amounts sent index trust and amounts returned index reciprocity.",
+    "description": "One player, the investor, is given a sum of money and chooses how much to send to another player, the trustee. The amount sent is multiplied (typically tripled), and the trustee decides how much to send back. Sending more can make both players better off but risks that the trustee keeps it all, so the amount sent indexes trust and the amount returned indexes trustworthiness and reciprocity. fMRI shows that trust decisions engage theory-of-mind regions (medial PFC, temporoparietal junction) and reward regions (ventral striatum).",
     "inclusion_test": {
       "procedure": [
-        "An investor receives an endowment and chooses how much to send to a trustee.",
-        "The amount is multiplied (typically tripled).",
-        "The trustee decides how much to return to the investor."
+        "An investor receives a sum of money and chooses how much to send to a trustee.",
+        "The amount sent is multiplied, and the trustee decides how much to send back to the investor."
       ],
       "manipulations": [
         "Multiplication factor",
@@ -31919,7 +32635,8 @@
         "Amount invested (trust)",
         "Amount returned (trustworthiness)",
         "Investment and return ratios"
-      ]
+      ],
+      "comparison": "Amounts sent, and returned, when the partner, the information about the partner or the number of rounds differ, against sending nothing."
     },
     "game_type": "interact_with_agent",
     "rules": {
@@ -31929,38 +32646,12 @@
       "incentive": [
         "outcome"
       ],
-      "sign": "gain",
-      "earned_by": "joint_moves",
-      "what": [
-        "money"
-      ],
-      "real": [
-        "paid",
-        "hypothetical"
-      ]
+      "earned_by": "joint_moves"
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "value_amounts"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "reward_magnitude"
     ],
-    "material": "An endowment of money, the amount sent (multiplied, typically tripled) and the amount returned.",
     "candidates": [
       "cand_interact_with_agent__second_mover_options__return_amount",
       "cand_setting__multiplier"
@@ -31968,39 +32659,123 @@
     "variants": [
       {
         "variant_id": "hedvar_trust_game__original_form",
-        "name": "Trust Game Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "One-Shot Trust Game",
+        "description": "An investor is given a sum of money, sends any part of it to an anonymous trustee, and the amount sent is multiplied, typically tripled. The trustee then decides how much to send back. The game is played once.",
+        "comparison": "Amounts sent against keeping the whole sum, and amounts returned against keeping the whole multiplied amount.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An endowment of money, the amount sent (multiplied, typically tripled) and the amount returned."
       },
       {
         "variant_id": "hedvar_trust_game__one_shot_vs_repeated",
         "name": "One-Shot vs. Repeated",
-        "note": "The exchange is repeated with the same partner over several rounds with each return shown, rather than played once with a stranger.",
+        "description": "The exchange is repeated with the same partner over several rounds, with each return shown, instead of being played once with a stranger.",
+        "comparison": "Amounts sent as rounds proceed against amounts sent in a single one-shot exchange.",
         "rules": {
           "repetition": "iterated"
         },
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction"
           ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
           "feedback": [
             "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An endowment of money each round, the amount sent (multiplied) and the amount returned, shown after each round."
       },
       {
         "variant_id": "hedvar_trust_game__partner_selection_trust_game",
         "name": "Partner Selection Trust Game",
-        "note": "The investor first chooses which of several possible trustees to play with, from information about them, and then plays the usual game.",
-        "task_facets": {
-          "social_aspect": [
-            "social_interaction"
+        "description": "The investor first chooses which of several possible trustees to play with, using information about them, and then plays the usual game with that trustee.",
+        "comparison": "Amounts sent to the trustee the investor chose against amounts sent to a trustee assigned at random.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
           ]
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "An endowment of money, information about several possible trustees, the amount sent (multiplied) and the amount returned.",
         "candidates": [
           "cand_uncaptured__trust_game_task__partner_selection_trust_game"
         ]
@@ -32008,23 +32783,79 @@
       {
         "variant_id": "hedvar_trust_game__anonymous_vs_face_to_face",
         "name": "Anonymous vs. Face-to-Face",
-        "note": "Players either learn nothing about each other or meet, see a photograph or interact over video before playing.",
+        "description": "Players either learn nothing about each other or meet, see a photograph or talk over video before playing.",
+        "comparison": "Amounts sent to anonymous partners against amounts sent to partners who were seen or met.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
+        },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction",
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "An endowment of money, the amount sent (multiplied) and the amount returned, with photographs or video of the partner in some conditions."
       },
       {
         "variant_id": "hedvar_trust_game__social_identity_manipulation",
         "name": "Social Identity Manipulation",
-        "note": "The investor is told the trustee is an in-group or an out-group member and transfers to the two are compared.",
-        "task_facets": {
-          "social_aspect": [
-            "social_interaction"
+        "description": "The investor is told that the trustee belongs to the investor's own group or to another group, and then plays the usual game.",
+        "comparison": "Amounts sent to trustees of the investor's own group against amounts sent to trustees of another group.",
+        "motivators": {
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
           ]
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "An endowment of money, a statement of the trustee's group, the amount sent (multiplied) and the amount returned.",
         "hed_process_ids": [
           "hed_in_group_out_group_processing"
         ]
@@ -32688,12 +33519,12 @@
       "Ultimatum Game",
       "UG"
     ],
-    "short_definition": "Proposer offers a division of an endowment; responder accepts or rejects. Rejection of unfair offers indexes inequity aversion and strategic punishment.",
-    "description": "Two players divide a sum of money. The proposer suggests a division; the responder accepts (both get the proposed split) or rejects (both get nothing). Typically played with computer-controlled offers varying from fair (50-50) to unfair (90-10). Unfair offers activate the anterior insula (negative emotion, inequity aversion) and are rejected at high rates, even at personal cost. The task demonstrates the interplay between emotional reactions and rational economic considerations in social decision-making.",
+    "short_definition": "A proposer offers a division of a sum and a responder accepts or rejects it; rejection of unfair offers indexes inequity aversion and costly punishment.",
+    "description": "Two players divide a sum of money. The proposer suggests a division, and the responder accepts it, in which case both get the proposed shares, or rejects it, in which case both get nothing. Offers are often computer-controlled and range from fair (50-50) to unfair (90-10). Unfair offers are rejected at high rates, even at a personal cost, and activate the anterior insula, which shows the interplay of emotional reactions and economic reasoning in social decisions.",
     "inclusion_test": {
       "procedure": [
-        "A proposer splits a sum of money.",
-        "The responder can accept (both keep their shares) or reject (neither gets anything)."
+        "A proposer divides a sum of money between themselves and a responder.",
+        "The responder accepts, and both keep their shares, or rejects, and neither gets anything."
       ],
       "manipulations": [
         "Offer fairness (proportion offered)",
@@ -32711,112 +33542,191 @@
         "Minimum acceptable offer",
         "Proposer strategy (modal offer)",
         "fMRI anterior insula activation to unfair offers"
-      ]
+      ],
+      "comparison": "Rejection of unfair offers against rejection of fair offers, or offers made under different conditions of partner, information or role."
     },
     "game_type": "interact_with_agent",
+    "rules": {
+      "other_player_move": "accept_or_reject"
+    },
     "motivators": {
       "incentive": [
         "outcome"
       ],
-      "earned_by": "joint_moves",
-      "what": [
-        "money"
-      ],
-      "real": [
-        "paid",
-        "hypothetical"
-      ]
+      "earned_by": "joint_moves"
     },
-    "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "value_amounts"
-      ],
-      "task_io_device": [
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
-      "population": [
-        "young_adults"
-      ]
-    },
+    "task_facets": {},
     "settings": [
       "number_of_trials",
       "reward_magnitude"
     ],
-    "material": "A proposed split of a sum of money, from fair (50-50) to unfair (90-10).",
     "candidates": [
       "cand_interact_with_agent__second_mover_options__accept_reject"
     ],
     "variants": [
       {
         "variant_id": "hedvar_ultimatum_game__original_form",
-        "name": "Ultimatum Game Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.",
+        "name": "One-Shot Ultimatum Game",
+        "description": "The proposer suggests how to divide a sum of money, often by a computer-controlled offer from fair (50-50) to unfair (90-10), and the responder accepts or rejects it. The game is played once.",
+        "comparison": "Rejections of unfair offers against rejections of fair offers.",
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A proposed split of a sum of money, from fair (50-50) to unfair (90-10)."
       },
       {
         "variant_id": "hedvar_ultimatum_game__strategy_method",
         "name": "Strategy Method",
-        "note": "The responder commits to a minimum acceptable offer, or an accept/reject answer for every possible offer, before seeing the actual offer, so the two moves are effectively made without knowledge of each other.",
+        "description": "The responder says, before seeing the actual offer, the lowest offer they would accept or whether they would accept each possible offer, so the two moves are made without knowledge of each other.",
+        "comparison": "Acceptance of each possible offer, from fair to unfair, in advance of the actual offer.",
         "rules": {
           "move_order": "simultaneous"
         },
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A list of possible splits of a sum of money, each to be accepted or rejected in advance."
       },
       {
         "variant_id": "hedvar_ultimatum_game__multi_round_ultimatum",
         "name": "Multi-Round Ultimatum",
-        "note": "The same two players repeat the game over several rounds with outcomes shown, possibly swapping roles.",
+        "description": "The same two players repeat the game over several rounds with the outcomes shown, and may swap roles.",
+        "comparison": "Offers and rejections across rounds against the first round.",
         "rules": {
           "repetition": "iterated"
         },
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction"
           ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
           "feedback": [
             "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A proposed split of a sum of money each round, with the outcome of earlier rounds shown."
       },
       {
         "variant_id": "hedvar_ultimatum_game__third_party_punishment",
         "name": "Third-Party Punishment",
-        "note": "A third player who is not part of the split can pay from their own money to reduce the proposer's earnings after an unfair offer; this observer is usually the participant of interest.",
+        "description": "A third player who is not part of the split can pay from their own money to reduce the proposer's earnings after an unfair offer; this observer is usually the participant of interest.",
+        "comparison": "Punishment of unfair offers against punishment of fair offers, by a player who was not offered anything.",
         "rules": {
           "players_acting": "several"
         },
         "motivators": {
-          "sign": "both"
-        },
-        "task_facets": {
-          "social_aspect": [
-            "social_interaction"
+          "sign": "both",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
           ]
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A proposed split of a sum of money, and a cost in money for reducing the proposer's earnings.",
         "candidates": [
           "cand_interact_with_agent__punishment_option__third_party"
         ]
@@ -32824,45 +33734,120 @@
       {
         "variant_id": "hedvar_ultimatum_game__proposer_competition",
         "name": "Proposer Competition",
-        "note": "Several proposers each make an offer to one responder, who may accept at most one.",
+        "description": "Several proposers each make an offer to one responder, who may accept at most one of them.",
+        "comparison": "Offers made when proposers compete against offers made to a responder by a single proposer.",
         "rules": {
           "players_acting": "several"
         },
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "Several proposed splits of a sum of money, offered to one responder."
       },
       {
         "variant_id": "hedvar_ultimatum_game__anonymous_vs_identified_partners",
         "name": "Anonymous vs. Identified Partners",
-        "note": "Players either stay anonymous or learn who the partner is, see a photo or meet them before playing.",
+        "description": "Players either stay anonymous or learn who the partner is, see a photograph or meet them before playing.",
+        "comparison": "Offers and rejections between anonymous partners against between identified partners.",
         "motivators": {
-          "sign": "gain"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
+          ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
           "social_aspect": [
             "social_interaction",
             "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
           ]
-        }
+        },
+        "material": "A proposed split of a sum of money, with photographs or meetings with the partner in some conditions."
       },
       {
         "variant_id": "hedvar_ultimatum_game__ultimatum_with_earned_vs_windfall_endowment",
         "name": "Ultimatum with Earned vs. Windfall Endowment",
-        "note": "The proposer either earns the sum in a prior task or is simply given it before the same game is played.",
+        "description": "The proposer either earns the sum in a prior task or is simply given it, and then the same game is played.",
+        "comparison": "Offers and rejections when the sum was earned against when it was handed over.",
         "motivators": {
-          "sign": "gain"
-        },
-        "task_facets": {
-          "social_aspect": [
-            "social_interaction"
+          "sign": "gain",
+          "what": [
+            "money"
+          ],
+          "real": [
+            "paid",
+            "hypothetical"
           ]
         },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "value_amounts"
+          ],
+          "social_aspect": [
+            "social_interaction"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A sum of money that is either earned in a prior task or given as a windfall, and a proposed split of it.",
         "candidates": [
           "cand_uncaptured__ultimatum_game_task__ultimatum_with_earned_vs_windfall_endowment"
         ]
@@ -33657,19 +34642,19 @@
   },
   {
     "hedtsk_id": "hedtsk_virtual_morris_water_maze",
-    "canonical_name": "Virtual Morris Water Maze Task",
+    "canonical_name": "Place Navigation Task",
     "aliases": [
+      "Virtual Morris Water Maze Task",
       "vMWM",
       "Morris Water Maze",
       "Virtual Water Maze"
     ],
-    "short_definition": "Navigate a virtual circular arena to find a hidden platform using distal spatial cues; latency and search patterns index allocentric spatial learning and navigation ability.",
-    "description": "In the Virtual Morris Water Maze, participants navigate a virtual environment to find a hidden goal location using environmental landmarks. During acquisition, participants start from different positions and learn the goal location across trials; performance is indexed by path length, latency, and heading error. Probe trials (goal removed) assess retention by measuring search distribution. The task engages hippocampal spatial mapping and is highly sensitive to hippocampal dysfunction. It dissociates place-based (allocentric) from response-based (egocentric) navigation strategies.",
+    "short_definition": "Moving through a virtual space to a goal that has to be located from spatial cues; path, latency and search pattern index spatial learning and navigation.",
+    "description": "Participants move through a virtual space to reach a goal location that is not marked, and must work out where it is from landmarks, boundaries or their own movement. In the usual setup they start from different positions in a circular arena and learn where a hidden platform is across trials; path length, latency and heading error index learning, and probe trials without the platform show where they search. The task engages hippocampal spatial mapping and separates place-based from response-based navigation.",
     "inclusion_test": {
       "procedure": [
-        "Participants navigate a virtual circular arena to find a hidden platform using distal visual cues.",
-        "Across trials, they learn the platform's fixed spatial location.",
-        "Optional: After the location is learned the platform is moved, usually to the opposite side."
+        "Participants move through a virtual space to find, or return to, a location that is not marked.",
+        "They locate it from the environment's landmarks or boundaries, or from their own movement, across trials."
       ],
       "manipulations": [
         "Cue availability and configuration",
@@ -33685,7 +34670,8 @@
         "Probe trial proximity to platform location",
         "Learning curve across trials",
         "Heading error"
-      ]
+      ],
+      "comparison": "Search near the goal location against search elsewhere, as learning proceeds, after the goal is removed, or when the cues are changed."
     },
     "game_type": "navigate",
     "motivators": {
@@ -33694,28 +34680,10 @@
       ]
     },
     "task_facets": {
-      "stimulus_modality": [
-        "visual"
-      ],
-      "stimulus_type": [
-        "scenes"
-      ],
-      "task_io_device": [
-        "joystick",
-        "keys_or_buttons",
-        "computer_screen"
-      ],
-      "trial_structure": [
-        "self_paced_trials"
-      ],
       "experimental_environment": [
         "virtual_world"
-      ],
-      "population": [
-        "young_adults"
       ]
     },
-    "material": "A virtual circular arena with distal landmarks and a hidden (or visible) goal platform.",
     "candidates": [
       "cand_navigate__goal__hidden_platform",
       "cand_navigate__cues__distal",
@@ -33724,13 +34692,55 @@
     "variants": [
       {
         "variant_id": "hedvar_virtual_morris_water_maze__original_form",
-        "name": "Virtual Morris Water Maze Task, original form",
-        "note": "Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written."
+        "name": "Hidden-Platform Water Maze",
+        "description": "Participants navigate a virtual circular arena from different starting positions to find a hidden platform, using distant landmarks, and over trials learn where it is. On probe trials the platform is removed and the search is recorded.",
+        "comparison": "Time and path length to the hidden platform on later trials against earlier trials, and search near the platform's location against elsewhere when it is removed.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "scenes"
+          ],
+          "task_io_device": [
+            "joystick",
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A virtual circular arena with distant landmarks and a hidden (or visible) goal platform."
       },
       {
         "variant_id": "hedvar_virtual_morris_water_maze__path_integration_tasks",
         "name": "Path Integration Tasks",
-        "note": "After moving along a path the landmarks vanish or the scene goes dark, and the participant must return to or point to the start using self-motion alone, remembering the path just taken.",
+        "description": "After moving along a path, the landmarks vanish or the scene goes dark, and the participant must return to, or point to, the start using only their own movement.",
+        "comparison": "Return or pointing errors when only self-motion is available against when landmarks are available.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "scenes"
+          ],
+          "task_io_device": [
+            "joystick",
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A virtual space in which the participant is moved or moves along a path and then loses the landmarks.",
         "candidates": [
           "cand_navigate__goal__return_to_start",
           "cand_navigate__memory_demand__within_trial"
@@ -33739,7 +34749,28 @@
       {
         "variant_id": "hedvar_virtual_morris_water_maze__boundary_based_vs_landmark_based_navigation",
         "name": "Boundary-Based vs. Landmark-Based Navigation",
-        "note": "The environment provides the enclosure's shape, separate landmark objects, or both, and the two are moved independently at test to see which guides the participant.",
+        "description": "The environment offers the shape of its enclosure, separate landmark objects, or both, and at test the two are moved independently to see which guides the participant to the goal.",
+        "comparison": "Search guided by the enclosure's shape against search guided by the landmark objects.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "scenes"
+          ],
+          "task_io_device": [
+            "joystick",
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "A virtual enclosure with landmark objects, whose boundary and landmarks can be moved independently.",
         "candidates": [
           "cand_navigate__cues__boundary_and_landmark"
         ]

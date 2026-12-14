@@ -5,14 +5,15 @@
 
 **Also known as:** MRT, Shepard-Metzler Task, Mental Rotation
 
-Participants view pairs of 3D objects (block figures, letters, or geometric forms) and determine whether they are identical (one is a rotated version of the other) or mirror images. Objects are rotated at angles ranging from 0 to 180 degrees relative to each other. The well-established finding is that RT increases linearly with angular disparity, suggesting an analog mental rotation process. The task measures spatial visualization ability, mental imagery, and visuospatial working memory. Sex differences in mental rotation are among the most reliable cognitive sex differences.
+Participants judge whether a figure that is turned away from a reference orientation is the same as the reference or its mirror image; the figure may be shown with a second figure to compare or alone, and may be a block figure, a letter or a hand. The more the figure is turned, the longer the judgment takes, and response time rises roughly linearly with the angle, which suggests that the figure is rotated in the mind. The task measures spatial visualization and visuospatial working memory.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Two figures (3-D block shapes, letters, or hands) are presented at different orientations. Participants judge whether they are the same or mirror-reversed.
+- Does: A figure is shown turned through some angle from a reference orientation, alone or together with a second figure. Participants judge whether the figure is the same as the reference or its mirror image (for hands, whether it is a left or a right hand).
+- Compares: Judgments of figures turned through a larger angle against figures turned through a smaller angle.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Reference: Depends on the variation
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
@@ -22,11 +23,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-viewpoint-angle">viewpoint angle</a>
-- Material: Pairs of 2D or 3D figures (block figures, letters or hands) rotated relative to each other, identical or mirror-reversed.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -58,6 +55,12 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -66,42 +69,49 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-2d-shape-rotation"></span>2D Shape Rotation
-  - Flat letters, digits or polygons are rotated in the picture plane and a single rotated item is judged normal or mirror-reversed against its remembered canonical form, instead of being compared with a partner on screen.
-  - - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
+  - A single flat letter, digit or polygon, turned in the picture plane, is judged to be normal or mirror-reversed against its remembered upright form, instead of being compared with a partner on screen.
+  - - Compares: Judgments of items turned through a larger angle against items turned through a smaller angle.
+    - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-body-part-rotation-hand-laterality"></span>Body Part Rotation (Hand Laterality)
-  - A single picture of a hand in some orientation is classified as left or right, instead of two pictures being compared as same or mirrored.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+  - A single picture of a hand in some orientation is classified as a left or a right hand, instead of two pictures being compared as same or mirrored.
+  - - Compares: Judgments of hands turned through a larger angle against hands turned through a smaller angle.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-egocentric-vs-allocentric-rotation"></span>Egocentric vs. Allocentric Rotation
-  - In one condition the participant imagines turning themselves to a new viewpoint and reports what they would see; in the other they imagine the object turning while staying still.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
+  - In one condition the participant imagines turning themselves to a new viewpoint and reports what they would see; in the other they imagine the object turning while they stay still.
+  - - Compares: Judgments when imagining oneself turning against judgments when imagining the object turning.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Also engages: [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
 * - <span id="variation-embodied-motor-assisted-rotation"></span>Embodied/Motor-Assisted Rotation
-  - While judging, the participant turns a handle or rotates the hand in the same or the opposite direction as the imagined rotation; whether the two directions agree is the factor of interest.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
+  - While judging, the participant turns a handle or rotates a hand in the same or the opposite direction as the imagined rotation.
+  - - Compares: Judgments when the hand turns the same way as the imagined rotation against when it turns the opposite way.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-produce-movement">produce movement</a> (A hand movement is made while the rotation judgment is formed)
-* - <span id="variation-mental-rotation-task-original-form"></span>Mental Rotation Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
+* - <span id="variation-mirror-vs-identical-discrimination"></span>Mirror vs. Identical Discrimination
+  - One turned figure is shown per trial and judged to be the standard figure or its mirror image, so the comparison is with a figure held in memory.
+  - - Compares: Judgments of figures turned through a larger angle against figures turned through a smaller angle.
+    - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-* - <span id="variation-mirror-vs-identical-discrimination"></span>Mirror vs. Identical Discrimination
-  - One rotated figure is shown per trial and judged as the standard or its mirror image, so the comparison is against a figure held in memory.
-  - - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
+* - <span id="variation-paired-block-figure-rotation"></span>Paired Block-Figure Rotation
+  - Two figures, usually 3D block shapes, are shown side by side at different orientations; the participant presses a key to say whether they are the same figure turned or mirror images of each other.
+  - - Compares: Judgments of pairs turned through a larger angle against pairs turned through a smaller angle.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-virtual-reality-mental-rotation"></span>Virtual Reality Mental Rotation
-  - The objects are rendered in stereoscopic 3D through a head-mounted display and may be walked around or handled; the same-or-mirror judgment is unchanged.
-  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
+  - The objects are shown in stereoscopic 3D through a head-mounted display and may be walked around or handled; the participant still judges whether they are the same or mirror images.
+  - - Compares: Judgments of objects turned through a larger angle against objects turned through a smaller angle, seen in virtual reality.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-handheld-controller">handheld controller</a>
     - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>

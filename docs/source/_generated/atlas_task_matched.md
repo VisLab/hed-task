@@ -116,6 +116,7 @@
 | [naming (overt)](https://www.cognitiveatlas.org/task/id/trm_4c8990e187dc7) | `close` | [Picture Naming Task](../tasks/hedtsk_picture_naming.md) | - | Overt naming |
 | [object naming task](https://www.cognitiveatlas.org/task/id/trm_4f2448d02d4d9) | `close` | [Picture Naming Task](../tasks/hedtsk_picture_naming.md) | - | Object naming |
 | [Naming tasks](https://www.cognitiveatlas.org/task/id/trm_552174863d51e) | `related` | [Picture Naming Task](../tasks/hedtsk_picture_naming.md) | - | Generic naming-task grouping |
+| [Morris water maze](https://www.cognitiveatlas.org/task/id/trm_4da890a9bd7a3) | `close` | [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Posner cueing task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d17) | `exact` | [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [contextual semantic priming task](https://www.cognitiveatlas.org/task/id/trm_553e73e29cf7d) | `close` | [Priming Task](../tasks/hedtsk_priming.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [orthographic task](https://www.cognitiveatlas.org/task/id/trm_4f24250e0137e) | `related` | [Priming Task](../tasks/hedtsk_priming.md) | - | Atlas entry is any task requiring letter-structure processing; orthographic priming is one such task. Atlas entry names Orthographic Priming, recorded here as a manipulation of this task. |
@@ -128,6 +129,7 @@
 | [psychological refractory period (PRP) paradigm](https://www.cognitiveatlas.org/task/id/trm_51c453f64d2a6) | `exact` | [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [PEBL Perceptual Vigilance Task](https://www.cognitiveatlas.org/task/id/trm_50b55d8a6da00) | `close` | [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [vigilance](https://www.cognitiveatlas.org/task/id/trm_4da88a8e13f26) | `related` | [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md) | - | Vigilance as a construct entry |
+| [Porteus maze test](https://www.cognitiveatlas.org/task/id/trm_4da87fdd7820e) | `related` | [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md) | - | Porteus maze, a planning maze |
 | [dot motion task](https://www.cognitiveatlas.org/task/id/trm_4f244ad7dcde7) | `exact` | [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [motion discrimination task](https://www.cognitiveatlas.org/task/id/trm_553fc63a54ae6) | `close` | [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md) | Multi-Alternative Motion Discrimination | - |
 | [rapid serial visual presentation task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949879) | `exact` | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | - | Primary match from hed_task_to_atlas.tsv |
@@ -314,8 +316,6 @@
 | [phonemic fluency task](https://www.cognitiveatlas.org/task/id/trm_4f241be43458e) | `close` | [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md) | - | Atlas entry names Phonemic / Letter Fluency (FAS), recorded here as the standard form. |
 | [semantic fluency task](https://www.cognitiveatlas.org/task/id/trm_4f241bd52b509) | `close` | [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md) | Semantic / Category Fluency | - |
 | [word fluency test](https://www.cognitiveatlas.org/task/id/trm_4da633dbb5817) | `close` | [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md) | - | Word fluency |
-| [Morris water maze](https://www.cognitiveatlas.org/task/id/trm_4da890a9bd7a3) | `close` | [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [Porteus maze test](https://www.cognitiveatlas.org/task/id/trm_4da87fdd7820e) | `related` | [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md) | - | Porteus maze, a planning maze |
 | [visual search task](https://www.cognitiveatlas.org/task/id/trm_4f2447fe67fb9) | `exact` | [Visual Search Task](../tasks/hedtsk_visual_search.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [conjunction search task](https://www.cognitiveatlas.org/task/id/trm_4f24194bce29f) | `close` | [Visual Search Task](../tasks/hedtsk_visual_search.md) | - | Atlas entry names Conjunction Search, recorded here as a manipulation of this task. |
 | [Parallel/serial search](https://www.cognitiveatlas.org/task/id/trm_551b06cf9783b) | `close` | [Visual Search Task](../tasks/hedtsk_visual_search.md) | - | Parallel/serial search framing |

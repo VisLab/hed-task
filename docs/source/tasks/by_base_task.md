@@ -9,7 +9,7 @@ explains the parts.
 
 ## Respond under a rule
 
-A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 38 tasks.
+A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 37 tasks.
 
 ### [AX Continuous Performance](hedtsk_ax_continuous_performance.md)
 
@@ -40,7 +40,7 @@ Base game `respond_to_rule[competitor=neighbouring_items,cue=location_cue] + hol
 
 ### [Biological Motion Perception](hedtsk_biological_motion_perception.md)
 
-Base game `respond_to_rule`. Same base game as [Facial Expression Judgment Task](hedtsk_facial_emotion_recognition.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md), [Reading the Mind in the Eyes Task](hedtsk_reading_the_mind_in_the_eyes.md). Every rule takes the default of the game type.
+Base game `respond_to_rule`. Same base game as [Facial Expression Judgment Task](hedtsk_facial_emotion_recognition.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_biological_motion_perception.html#variation-point-light-walker">Point-Light Walker</a>
 - <a href="hedtsk_biological_motion_perception.html#variation-action-recognition">Action Recognition</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> (base: classify)
@@ -84,12 +84,15 @@ Base game `respond_to_rule[competitor=neighbouring_items]`. *What competes with 
 
 ### [Facial Expression Judgment](hedtsk_facial_emotion_recognition.md)
 
-Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md), [Reading the Mind in the Eyes Task](hedtsk_reading_the_mind_in_the_eyes.md). Every rule takes the default of the game type.
+Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_facial_emotion_recognition.html#variation-emotion-labeling">Emotion Labeling</a>
 - <a href="hedtsk_facial_emotion_recognition.html#variation-dynamic-expressions">Dynamic Expressions</a>
 - <a href="hedtsk_facial_emotion_recognition.html#variation-expression-matching">Expression Matching</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a> (base: classify)
 - <a href="hedtsk_facial_emotion_recognition.html#variation-dimensional-ratings">Dimensional Ratings</a>
+- <a href="hedtsk_facial_emotion_recognition.html#variation-eye-region-photographs">Eye-Region Photographs</a>
+- <a href="hedtsk_facial_emotion_recognition.html#variation-dynamic-eyes">Dynamic Eyes</a>
+- <a href="hedtsk_facial_emotion_recognition.html#variation-full-face-vs-eyes-only">Full-Face vs. Eyes-Only</a>
 
 ### [Go/No-Go](hedtsk_go_no_go.md)
 
@@ -113,7 +116,7 @@ Base game `respond_to_rule[response_demand=withhold_on_some]`. *Must the player 
 
 ### [Imitation-Inhibition](hedtsk_imitation_inhibition.md)
 
-Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Facial Expression Judgment Task](hedtsk_facial_emotion_recognition.md), [Lexical Decision Task](hedtsk_lexical_decision.md), [Reading the Mind in the Eyes Task](hedtsk_reading_the_mind_in_the_eyes.md). Every rule takes the default of the game type.
+Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Facial Expression Judgment Task](hedtsk_facial_emotion_recognition.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_imitation_inhibition.html#variation-finger-lift-imitation-inhibition">Finger-Lift Imitation-Inhibition</a>
 - <a href="hedtsk_imitation_inhibition.html#variation-kinematic-paradigm-kilner">Kinematic Paradigm (Kilner)</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials); combined with <a href="vocabulary.html#game-produce-movement">produce movement</a> (throughout)
@@ -146,7 +149,7 @@ Base game `respond_to_rule[cue=incentive_cue,rule_asks=detect]`. *Does a cue com
 
 ### [Lexical Decision](hedtsk_lexical_decision.md)
 
-Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Facial Expression Judgment Task](hedtsk_facial_emotion_recognition.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Reading the Mind in the Eyes Task](hedtsk_reading_the_mind_in_the_eyes.md). Every rule takes the default of the game type.
+Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Facial Expression Judgment Task](hedtsk_facial_emotion_recognition.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_lexical_decision.html#variation-lexical-decision-task-original-form">Lexical Decision Task, original form</a>
 - <a href="hedtsk_lexical_decision.html#variation-auditory-ldt">Auditory LDT</a>
@@ -158,7 +161,7 @@ Base game `respond_to_rule`. Same base game as [Biological Motion Perception Tas
 
 Base game `respond_to_rule[rule_asks=compare]`. Same base game as [Phonological Awareness Task](hedtsk_phonological_awareness.md). *What does the rule ask about each stimulus?* Say whether the stimulus matches a reference or an earlier item.
 
-- <a href="hedtsk_mental_rotation.html#variation-mental-rotation-task-original-form">Mental Rotation Task, original form</a>
+- <a href="hedtsk_mental_rotation.html#variation-paired-block-figure-rotation">Paired Block-Figure Rotation</a>
 - <a href="hedtsk_mental_rotation.html#variation-2d-shape-rotation">2D Shape Rotation</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a> (base: none)
 - <a href="hedtsk_mental_rotation.html#variation-body-part-rotation-hand-laterality">Body Part Rotation (Hand Laterality)</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: compare)
 - <a href="hedtsk_mental_rotation.html#variation-mirror-vs-identical-discrimination">Mirror vs. Identical Discrimination</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a> (base: none)
@@ -301,14 +304,6 @@ Base game `respond_to_rule[competitor=neighbouring_items,rule_asks=identify,stre
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-detection-vs-identification">Detection vs. Identification</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a> (base: identify)
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-cross-modal-attentional-blink">Cross-Modal Attentional Blink</a>
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-emotional-attentional-blink">Emotional Attentional Blink</a>
-
-### [Reading the Mind in the Eyes](hedtsk_reading_the_mind_in_the_eyes.md)
-
-Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Facial Expression Judgment Task](hedtsk_facial_emotion_recognition.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
-
-- <a href="hedtsk_reading_the_mind_in_the_eyes.html#variation-reading-the-mind-in-the-eyes-task-original-form">Reading the Mind in the Eyes Task, original form</a>
-- <a href="hedtsk_reading_the_mind_in_the_eyes.html#variation-dynamic-eyes">Dynamic Eyes</a>
-- <a href="hedtsk_reading_the_mind_in_the_eyes.html#variation-full-face-vs-eyes-only">Full-Face vs. Eyes-Only</a>
 
 ### [Sensory Masking](hedtsk_sensory_masking.md)
 
@@ -764,10 +759,10 @@ The player makes a move whose payoff depends on what another player does. Game t
 
 ### [Dictator Game](hedtsk_dictator_game.md)
 
-Base game `interact_with_agent`. Same base game as [Ultimatum Game Task](hedtsk_ultimatum_game.md). Every rule takes the default of the game type.
+Base game `interact_with_agent[other_player_move=none]`. *What does the other player decide?* The other player only receives and makes no move.
 
-- <a href="hedtsk_dictator_game.html#variation-dictator-game-task-original-form">Dictator Game Task, original form</a>
-- <a href="hedtsk_dictator_game.html#variation-double-dictator">Double Dictator</a> - another game: move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a> (base: sequential)
+- <a href="hedtsk_dictator_game.html#variation-anonymous-one-shot-dictator-game">Anonymous One-Shot Dictator Game</a>
+- <a href="hedtsk_dictator_game.html#variation-double-dictator">Double Dictator</a> - another game: move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a> (base: sequential); other player move: <a href="vocabulary.html#rule-interact-with-agent-other-player-move-same-choice">same choice</a> (base: none)
 - <a href="hedtsk_dictator_game.html#variation-earned-vs-windfall-endowment">Earned vs. Windfall Endowment</a>
 - <a href="hedtsk_dictator_game.html#variation-audience-observation-effects">Audience/Observation Effects</a>
 - <a href="hedtsk_dictator_game.html#variation-n-person-dictator">N-Person Dictator</a> - another game: partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a> (base: human)
@@ -778,7 +773,7 @@ Base game `interact_with_agent`. Same base game as [Ultimatum Game Task](hedtsk_
 
 Base game `interact_with_agent[move_order=simultaneous]`. *In what order?* The players move at the same time, without seeing the other's move.
 
-- <a href="hedtsk_prisoners_dilemma.html#variation-prisoner-s-dilemma-task-original-form">Prisoner&#x27;s Dilemma Task, original form</a>
+- <a href="hedtsk_prisoners_dilemma.html#variation-one-shot-prisoner-s-dilemma">One-Shot Prisoner&#x27;s Dilemma</a>
 - <a href="hedtsk_prisoners_dilemma.html#variation-iterated-pd-repeated-games">Iterated PD (Repeated Games)</a> - another game: repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a> (base: one shot)
 - <a href="hedtsk_prisoners_dilemma.html#variation-sequential-pd">Sequential PD</a> - another game: move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a> (base: simultaneous)
 - <a href="hedtsk_prisoners_dilemma.html#variation-multiplayer-public-goods-version">Multiplayer/Public Goods Version</a> - another game: partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a> (base: human); players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a> (base: both); transfer transformation: <a href="vocabulary.html#rule-interact-with-agent-transfer-transformation-multiplied">multiplied</a> (base: none)
@@ -792,7 +787,7 @@ Base game `interact_with_agent[move_order=simultaneous]`. *In what order?* The p
 
 Base game `interact_with_agent[transfer_transformation=multiplied]`. *Is what is sent changed on the way?* What one player sends is multiplied before the other receives it.
 
-- <a href="hedtsk_trust_game.html#variation-trust-game-task-original-form">Trust Game Task, original form</a>
+- <a href="hedtsk_trust_game.html#variation-one-shot-trust-game">One-Shot Trust Game</a>
 - <a href="hedtsk_trust_game.html#variation-one-shot-vs-repeated">One-Shot vs. Repeated</a> - another game: repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a> (base: one shot)
 - <a href="hedtsk_trust_game.html#variation-partner-selection-trust-game">Partner Selection Trust Game</a>
 - <a href="hedtsk_trust_game.html#variation-anonymous-vs-face-to-face">Anonymous vs. Face-to-Face</a>
@@ -800,9 +795,9 @@ Base game `interact_with_agent[transfer_transformation=multiplied]`. *Is what is
 
 ### [Ultimatum Game](hedtsk_ultimatum_game.md)
 
-Base game `interact_with_agent`. Same base game as [Dictator Game Task](hedtsk_dictator_game.md). Every rule takes the default of the game type.
+Base game `interact_with_agent[other_player_move=accept_or_reject]`. *What does the other player decide?* The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing.
 
-- <a href="hedtsk_ultimatum_game.html#variation-ultimatum-game-task-original-form">Ultimatum Game Task, original form</a>
+- <a href="hedtsk_ultimatum_game.html#variation-one-shot-ultimatum-game">One-Shot Ultimatum Game</a>
 - <a href="hedtsk_ultimatum_game.html#variation-strategy-method">Strategy Method</a> - another game: move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a> (base: sequential)
 - <a href="hedtsk_ultimatum_game.html#variation-multi-round-ultimatum">Multi-Round Ultimatum</a> - another game: repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a> (base: one shot)
 - <a href="hedtsk_ultimatum_game.html#variation-third-party-punishment">Third-Party Punishment</a> - another game: players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a> (base: both)
@@ -812,23 +807,28 @@ Base game `interact_with_agent`. Same base game as [Dictator Game Task](hedtsk_d
 
 ## Solve a puzzle
 
-The player works out an answer or a sequence of moves. Game type <a href="vocabulary.html#game-solve-problem">solve problem</a>; 8 tasks.
+The player works out an answer or a sequence of moves. Game type <a href="vocabulary.html#game-solve-problem">solve problem</a>; 9 tasks.
+
+### [Animated Shapes](hedtsk_animated_shapes.md)
+
+Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+
+- <a href="hedtsk_animated_shapes.html#variation-animated-triangles-heider-simmel">Animated Triangles (Heider-Simmel)</a>
 
 ### [False Belief](hedtsk_false_belief.md)
 
-Base game `solve_problem`. Same base game as [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
-- <a href="hedtsk_false_belief.html#variation-false-belief-task-original-form">False Belief Task, original form</a>
+- <a href="hedtsk_false_belief.html#variation-unexpected-transfer-story">Unexpected-Transfer Story</a>
 - <a href="hedtsk_false_belief.html#variation-implicit-false-belief-looking-time">Implicit False Belief (Looking Time)</a>
 - <a href="hedtsk_false_belief.html#variation-anticipatory-looking">Anticipatory Looking</a>
-- <a href="hedtsk_false_belief.html#variation-animated-triangles-heider-simmel">Animated Triangles (Heider-Simmel)</a>
 - <a href="hedtsk_false_belief.html#variation-cartoon-story-vignette-tasks">Cartoon/Story Vignette Tasks</a>
 - <a href="hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a>
 - <a href="hedtsk_false_belief.html#variation-competitive-false-belief-deception">Competitive False Belief (Deception)</a> - another game: combined with <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (chained)
 
 ### [Matrix Reasoning](hedtsk_ravens_progressive_matrices.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_ravens_progressive_matrices.html#variation-standard-progressive-matrices">Standard Progressive Matrices</a>
 - <a href="hedtsk_ravens_progressive_matrices.html#variation-colored-progressive-matrices-cpm">Colored Progressive Matrices (CPM)</a>
@@ -836,7 +836,7 @@ Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_be
 
 ### [Mental Arithmetic](hedtsk_mental_arithmetic.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_mental_arithmetic.html#variation-visual-mental-arithmetic">Visual Mental Arithmetic</a>
 - <a href="hedtsk_mental_arithmetic.html#variation-serial-subtraction">Serial Subtraction</a>
@@ -846,7 +846,7 @@ Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_be
 
 ### [Remote Associates](hedtsk_remote_associates.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_remote_associates.html#variation-classic-rat">Classic RAT</a>
 - <a href="hedtsk_remote_associates.html#variation-compound-rat-crat">Compound RAT (CRAT)</a>
@@ -854,13 +854,13 @@ Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_be
 
 ### [Rule Discovery](hedtsk_rule_discovery.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_rule_discovery.html#variation-wason-2-4-6">Wason 2-4-6</a>
 
 ### [Tower](hedtsk_tower.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_tower.html#variation-tower-of-london">Tower of London</a>
 - <a href="hedtsk_tower.html#variation-tower-of-london-freiburg-tol-f">Tower of London - Freiburg (TOL-F)</a>
@@ -870,7 +870,7 @@ Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_be
 
 ### [Verbal Fluency](hedtsk_verbal_fluency.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_verbal_fluency.html#variation-verbal-fluency-task-original-form">Verbal Fluency Task, original form</a>
 - <a href="hedtsk_verbal_fluency.html#variation-semantic-category-fluency">Semantic / Category Fluency</a>
@@ -880,7 +880,7 @@ Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_be
 
 ### [Wason Selection](hedtsk_wason_selection.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md).
+Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md).
 
 - <a href="hedtsk_wason_selection.html#variation-abstract-selection">Abstract Selection</a>
 - <a href="hedtsk_wason_selection.html#variation-social-contract-versions">Social Contract Versions</a>
@@ -1020,19 +1020,19 @@ Base game `experience_passively[instruction=none]{acquisition,extinction}`. *Wha
 
 The player moves through a space to reach a goal. Game type <a href="vocabulary.html#game-navigate">navigate</a>; 2 tasks.
 
-### [Virtual Morris Water Maze](hedtsk_virtual_morris_water_maze.md)
+### [Place Navigation](hedtsk_virtual_morris_water_maze.md)
 
-Base game `navigate`. Same base game as [Virtual Radial Arm Maze Task](hedtsk_virtual_radial_arm_maze.md).
+Base game `navigate`. Same base game as [Radial Arm Maze Task](hedtsk_virtual_radial_arm_maze.md).
 
-- <a href="hedtsk_virtual_morris_water_maze.html#variation-virtual-morris-water-maze-task-original-form">Virtual Morris Water Maze Task, original form</a>
+- <a href="hedtsk_virtual_morris_water_maze.html#variation-hidden-platform-water-maze">Hidden-Platform Water Maze</a>
 - <a href="hedtsk_virtual_morris_water_maze.html#variation-path-integration-tasks">Path Integration Tasks</a>
 - <a href="hedtsk_virtual_morris_water_maze.html#variation-boundary-based-vs-landmark-based-navigation">Boundary-Based vs. Landmark-Based Navigation</a>
 
-### [Virtual Radial Arm Maze](hedtsk_virtual_radial_arm_maze.md)
+### [Radial Arm Maze](hedtsk_virtual_radial_arm_maze.md)
 
-Base game `navigate`. Same base game as [Virtual Morris Water Maze Task](hedtsk_virtual_morris_water_maze.md).
+Base game `navigate`. Same base game as [Place Navigation Task](hedtsk_virtual_morris_water_maze.md).
 
-- <a href="hedtsk_virtual_radial_arm_maze.html#variation-virtual-radial-arm-maze-task-original-form">Virtual Radial Arm Maze Task, original form</a>
+- <a href="hedtsk_virtual_radial_arm_maze.html#variation-eight-arm-baited-maze">Eight-Arm Baited Maze</a>
 - <a href="hedtsk_virtual_radial_arm_maze.html#variation-partially-baited-maze-4-of-8">Partially Baited Maze (4 of 8)</a>
 - <a href="hedtsk_virtual_radial_arm_maze.html#variation-virtual-reality-immersive-vr">Virtual Reality (Immersive VR)</a>
 - <a href="hedtsk_virtual_radial_arm_maze.html#variation-maze-with-landmarks">Maze with Landmarks</a>

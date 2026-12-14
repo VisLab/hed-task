@@ -1,6 +1,7 @@
 | Task | Match | Atlas entry | Notes |
 |---|---|---|---|
 | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | `close` | [International Affective Picture System](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949aca) | Atlas entry is the IAPS stimulus database, not the viewing procedure |
+| [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md) | `none` | - | No Atlas entry names an animated-shapes task |
 | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | `exact` | [antisaccade/prosaccade task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949869) | - |
 | [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md) | `exact` | [artificial grammar learning task](https://www.cognitiveatlas.org/task/id/trm_4f244a88013ae) | Atlas entry has zero concepts |
 | [Attention Network Task](../tasks/hedtsk_attention_network.md) | `exact` | [attention networks test](https://www.cognitiveatlas.org/task/id/trm_4da6304c9aa23) | Second entry ANT task trm_551f0857e1db8 duplicates this |
@@ -53,6 +54,7 @@
 | [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md) | `exact` | [pavlovian conditioning task](https://www.cognitiveatlas.org/task/id/trm_4c898acd1f28e) | Atlas entry is Pavlovian conditioning in general, the scope of this task |
 | [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md) | `related` | [rhyme verification task](https://www.cognitiveatlas.org/task/id/trm_4d949c5b0e380) | Rhyme verification is one component; no general phonological awareness entry |
 | [Picture Naming Task](../tasks/hedtsk_picture_naming.md) | `exact` | [picture naming task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949cfb) | - |
+| [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md) | `close` | [Morris water maze](https://www.cognitiveatlas.org/task/id/trm_4da890a9bd7a3) | Atlas entry is the animal Morris water maze, not the virtual human version |
 | [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md) | `exact` | [Posner cueing task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d17) | - |
 | [Priming Task](../tasks/hedtsk_priming.md) | `close` | [contextual semantic priming task](https://www.cognitiveatlas.org/task/id/trm_553e73e29cf7d) | Atlas entry is contextual semantic priming, a narrower paradigm |
 | [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md) | `exact` | [prisoner's dilemma (PD)](https://www.cognitiveatlas.org/task/id/tsk_KRl3zbyaJcKWM) | 1366-char definition but zero concepts |
@@ -60,9 +62,9 @@
 | [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md) | `exact` | [prospective memory task](https://www.cognitiveatlas.org/task/id/trm_4f244860c702c) | Zero concepts |
 | [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md) | `exact` | [psychological refractory period (PRP) paradigm](https://www.cognitiveatlas.org/task/id/trm_51c453f64d2a6) | - |
 | [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md) | `close` | [PEBL Perceptual Vigilance Task](https://www.cognitiveatlas.org/task/id/trm_50b55d8a6da00) | Atlas entry is the PEBL software implementation, not the generic PVT |
+| [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md) | `none` | - | No radial arm maze entry; Atlas navigation entries are Morris, Porteus and zoo map |
 | [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md) | `exact` | [dot motion task](https://www.cognitiveatlas.org/task/id/trm_4f244ad7dcde7) | - |
 | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | `exact` | [rapid serial visual presentation task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949879) | Attentional blink is a separate Atlas entry trm_551f06a08dcc4 |
-| [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md) | `none` | - | No RMET entry |
 | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | `exact` | [recognition memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d40) | The Cambridge Face Memory Test and the Mnemonic similarity task are variations of this task |
 | [Remember/Know Task](../tasks/hedtsk_remember_know.md) | `exact` | [remember/know task](https://www.cognitiveatlas.org/task/id/trm_4da63146f12d7) | 28-char definition, zero concepts |
 | [Remote Associates Task](../tasks/hedtsk_remote_associates.md) | `exact` | [Remote Associates Test](https://www.cognitiveatlas.org/task/id/tsk_ZMTNk4Oce5b2j) | 843-char definition but zero concepts |
@@ -92,8 +94,6 @@
 | [Useful Field of View Task](../tasks/hedtsk_useful_field_of_view.md) | `none` | - | No UFOV entry |
 | [Verb Generation Task](../tasks/hedtsk_verb_generation.md) | `exact` | [verb generation task](https://www.cognitiveatlas.org/task/id/trm_4f24183fe80c6) | Zero concepts |
 | [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md) | `exact` | [verbal fluency task](https://www.cognitiveatlas.org/task/id/trm_4f240f1c740da) | Six fluency entries exist: verbal, semantic, phonemic, category, letter, word |
-| [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md) | `close` | [Morris water maze](https://www.cognitiveatlas.org/task/id/trm_4da890a9bd7a3) | Atlas entry is the animal Morris water maze, not the virtual human version |
-| [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md) | `none` | - | No radial arm maze entry; Atlas navigation entries are Morris, Porteus and zoo map |
 | [Visual Search Task](../tasks/hedtsk_visual_search.md) | `exact` | [visual search task](https://www.cognitiveatlas.org/task/id/trm_4f2447fe67fb9) | Definition is absent, stored as the string None |
 | [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md) | `close` | [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17) | Atlas mirror tracing task is the mirror forms of this task |
 | [Wason Selection Task](../tasks/hedtsk_wason_selection.md) | `exact` | [Wason card selection task](https://www.cognitiveatlas.org/task/id/trm_4f2449bdcb0b1) | - |
