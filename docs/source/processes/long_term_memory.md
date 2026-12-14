@@ -37,7 +37,7 @@ Memory for personally experienced events across the lifespan, integrating episod
 
 Post-encoding stabilization of memory traces, dependent on time and often on sleep; includes synaptic and systems consolidation.
 
-**Tasks that engage this process:** [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md), [Rest Task](../tasks/hedtsk_rest.md)
+**Tasks that engage this process:** [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md), [Rest Task](../tasks/hedtsk_rest.md)
 
 **Fundamental references**
 
@@ -260,7 +260,7 @@ Retrieval of contextual detail about a prior event, including source information
 
 Destabilization and re-stabilization of a memory upon retrieval, creating a window for modification.
 
-**Tasks that engage this process:** [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md)
+**Tasks that engage this process:** [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md)
 
 **Fundamental references**
 

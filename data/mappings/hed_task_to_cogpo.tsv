@@ -53,14 +53,14 @@ hedtsk_oddball	Oddball Task	exact	COGPO_00071	Oddball Discrimination Paradigm	ow
 hedtsk_recognition_memory	Recognition Memory Task	exact	COGPO_00035	Cued Explicit Recognition Paradigm	owl	280	1	Cued Explicit Recognition is old/new recognition of a studied list.
 hedtsk_operation_span	Operation Span Task	none						No complex-span class in CogPO.
 hedtsk_paired_associates_learning	Paired Associates Learning Task	exact	COGPO_00078	Paired Associate Recall Paradigm	owl	237	1	Same paradigm.
-hedtsk_pavlovian_fear_conditioning	Pavlovian Fear Conditioning Task	close	COGPO_00042	Classical Conditioning Paradigm	owl	238	1	Classical Conditioning Paradigm is the class; fear conditioning is one member.
+hedtsk_pavlovian_conditioning	Pavlovian Conditioning Task	close	COGPO_00042	Classical Conditioning Paradigm	owl	238	1	Classical Conditioning Paradigm is the class; fear conditioning is one member.
 hedtsk_phonological_awareness	Phonological Awareness Task	exact	COGPO_00080	Phonological Discrimination Paradigm	owl	245	1	Phonological Discrimination lists rhyming, syllable counting and homophones.
 hedtsk_picture_naming	Picture Naming Task	exact	Naming_(Overt)_Paradigm	Naming (Overt) Paradigm	owl	154	2	Naming (Overt); CogPO also has a covert class the Catalog does not split off.
 hedtsk_posner_spatial_cueing	Posner Spatial Cueing Task	exact	COGPO_00083	Posner Task Paradigm	owl	372	1	Same paradigm.
 hedtsk_priming	Priming Task	related	COGPO_00088	Semantic Monitor/Discrimination Paradigm	owl	282		Priming with a lexical or semantic judgement; CogPO has no priming class.
 hedtsk_prisoners_dilemma	Prisoner's Dilemma Task	none						No economic-game class in CogPO.
-hedtsk_probabilistic_classification_learning	Probabilistic Classification Learning Task	none						No category-learning class in CogPO.
-hedtsk_probabilistic_selection	Probabilistic Selection Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no reinforcement-learning paradigm in CogPO.
+hedtsk_category_learning	Category Learning Task	none						No category-learning class in CogPO.
+hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no reinforcement-learning or reversal paradigm in CogPO.
 hedtsk_prospective_memory	Prospective Memory Task	none						No prospective-memory class in CogPO.
 hedtsk_psychological_refractory_period	Psychological Refractory Period Task	related	COGPO_00043	Divided Auditory Attention Paradigm	owl	285		Divided Auditory Attention is CogPO's only dual-task class; PRP has a different structure.
 hedtsk_psychomotor_vigilance	Psychomotor Vigilance Task	related	COGPO_00099	Visual Distractor/Visual Attention Paradigm	owl	396		Press when a target appears is the first example of Visual Distractor/Visual Attention.
@@ -71,7 +71,6 @@ hedtsk_reading_the_mind_in_the_eyes	Reading the Mind in the Eyes Task	close	COGP
 hedtsk_remember_know	Remember/Know Task	related	COGPO_00035	Cued Explicit Recognition Paradigm	owl	280		A recognition test with a phenomenological judgement; Cued Explicit Recognition is the nearest class.
 hedtsk_remote_associates	Remote Associates Task	none						No insight or creativity class in CogPO.
 hedtsk_rest	Rest Task	exact	COGPO_00086	Rest Paradigm	owl	135	1	Same paradigm.
-hedtsk_reversal_learning	Reversal Learning Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no reversal paradigm in CogPO.
 hedtsk_risky_choice	Risky Choice Task	none						CogPO has no risky-choice or gambling class.
 hedtsk_rule_discovery	Rule Discovery Task	none						No CogPO class names this task.
 hedtsk_self_referential_encoding	Self-Referential Encoding Task	related	COGPO_00052	Encoding Paradigm	owl	165		An intentional encoding task with a self-reference manipulation; Encoding Paradigm is the phase, not a task.

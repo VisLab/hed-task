@@ -18,7 +18,7 @@ This category contains 6 processes.
 
 Tendency to engage with stimuli associated with positive outcomes.
 
-**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md)
+**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md)
 
 **Fundamental references**
 
@@ -35,7 +35,7 @@ Tendency to engage with stimuli associated with positive outcomes.
 
 Tendency to disengage from stimuli associated with negative outcomes.
 
-**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md), [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md)
+**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md)
 
 **Fundamental references**
 

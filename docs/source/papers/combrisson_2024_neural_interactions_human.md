@@ -41,7 +41,7 @@ On each trial two abstract symbols appear left and right of a cross and the pati
 
 ### Relation to the catalog
 
-**New variant of [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md).** Learning of stimulus pairs from probabilistic outcomes (0.75/0.25), as in the training phase of the probabilistic selection task, and close to hedvar_probabilistic_selection__gain_only_and_loss_only_variants (win-or-nothing and lose-or-nothing pairs, real money). It differs from that variant in two ways: the gain and the loss pairs are mixed within a session rather than blocked, and there is no transfer test on recombined cues; each session brings four new pairs instead. The paper names its source as Pessiglione et al. (2006) and Palminteri et al. (2012), which are not catalog tasks. hedtsk_instrumental_conditioning (reinforcement schedules, rate of responding) and hedtsk_multi_armed_bandit (explore against exploit) fit less well.
+**New variant of [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md).** Learning of stimulus pairs from probabilistic outcomes (0.75/0.25), as in the training phase of the probabilistic selection task, and close to hedvar_probabilistic_reward_learning__gain_only_and_loss_only_variants (win-or-nothing and lose-or-nothing pairs, real money). It differs from that variant in two ways: the gain and the loss pairs are mixed within a session rather than blocked, and there is no transfer test on recombined cues; each session brings four new pairs instead. The paper names its source as Pessiglione et al. (2006) and Palminteri et al. (2012), which are not catalog tasks. hedtsk_instrumental_conditioning (reinforcement schedules, rate of responding) and hedtsk_multi_armed_bandit (explore against exploit) fit less well.
 
 The model differs from the base form on 6 answers; they are marked in the table below.
 
@@ -139,7 +139,7 @@ Not stated in this paper, and probably in Gueguen et al. (2021), which first rep
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Probabilistic instrumental learning task (dataset label pblt): 6 differences from the base form of hedtsk_probabilistic_selection
+- Probabilistic instrumental learning task (dataset label pblt): 6 differences from the base form of hedtsk_probabilistic_reward_learning
 - Probabilistic instrumental learning task (dataset label pblt):   motivator what: ['money'], catalog ['signal_only']
 - Probabilistic instrumental learning task (dataset label pblt):   motivator real: ['paid'], catalog []
 - Probabilistic instrumental learning task (dataset label pblt):   phases: ['acquisition'], catalog ['acquisition', 'transfer']

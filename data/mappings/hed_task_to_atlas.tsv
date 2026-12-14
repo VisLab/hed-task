@@ -53,14 +53,14 @@ hedtsk_oddball	Oddball Task	exact	tsk_4a57abb949bf6	oddball task	290	6	6
 hedtsk_recognition_memory	Recognition Memory Task	exact	tsk_4a57abb949d40	recognition memory test	2015	2	6	The Cambridge Face Memory Test and the Mnemonic similarity task are variations of this task
 hedtsk_operation_span	Operation Span Task	exact	trm_4c40d10cd776e	operation span task	273	2	3	
 hedtsk_paired_associates_learning	Paired Associates Learning Task	exact	trm_4da88a2a63d97	paired associate learning	306	1	3	
-hedtsk_pavlovian_fear_conditioning	Pavlovian Fear Conditioning Task	close	trm_4c898acd1f28e	pavlovian conditioning task	450	5	3	Atlas entry is Pavlovian conditioning generally, not fear conditioning
+hedtsk_pavlovian_conditioning	Pavlovian Conditioning Task	exact	trm_4c898acd1f28e	pavlovian conditioning task	450	5	3	Atlas entry is Pavlovian conditioning in general, the scope of this task
 hedtsk_phonological_awareness	Phonological Awareness Task	related	trm_4d949c5b0e380	rhyme verification task	146	6	2	Rhyme verification is one component; no general phonological awareness entry
 hedtsk_picture_naming	Picture Naming Task	exact	tsk_4a57abb949cfb	picture naming task	74	3	5	
 hedtsk_posner_spatial_cueing	Posner Spatial Cueing Task	exact	tsk_4a57abb949d17	Posner cueing task	309	5	1	
 hedtsk_priming	Priming Task	close	trm_553e73e29cf7d	contextual semantic priming task	1040	1	3	Atlas entry is contextual semantic priming, a narrower paradigm
 hedtsk_prisoners_dilemma	Prisoner's Dilemma Task	exact	tsk_KRl3zbyaJcKWM	prisoner's dilemma (PD)	1366		1	1366-char definition but zero concepts
-hedtsk_probabilistic_classification_learning	Probabilistic Classification Learning Task	exact	trm_4cacf22a22d80	Probabilistic classification task	386	9	5	Three weather-prediction variants exist separately
-hedtsk_probabilistic_selection	Probabilistic Selection Task	exact	trm_5667483dcc371	Probabilistic Selection Task	1316	1	1	
+hedtsk_category_learning	Category Learning Task	exact	trm_4cacf22a22d80	Probabilistic classification task	386	9	5	Three weather-prediction variants exist separately
+hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task	close	trm_5667483dcc371	Probabilistic Selection Task	1316	1	3	No Atlas entry for the general task; the Atlas Probabilistic Selection Task and reversal learning task are variations of it
 hedtsk_prospective_memory	Prospective Memory Task	exact	trm_4f244860c702c	prospective memory task	187		1	Zero concepts
 hedtsk_psychological_refractory_period	Psychological Refractory Period Task	exact	trm_51c453f64d2a6	psychological refractory period (PRP) paradigm	235	3	1	
 hedtsk_psychomotor_vigilance	Psychomotor Vigilance Task	close	trm_50b55d8a6da00	PEBL Perceptual Vigilance Task	340	1	2	Atlas entry is the PEBL software implementation, not the generic PVT
@@ -71,7 +71,6 @@ hedtsk_reading_the_mind_in_the_eyes	Reading the Mind in the Eyes Task	none						
 hedtsk_remember_know	Remember/Know Task	exact	trm_4da63146f12d7	remember/know task	28		1	28-char definition, zero concepts
 hedtsk_remote_associates	Remote Associates Task	exact	tsk_ZMTNk4Oce5b2j	Remote Associates Test	843		1	843-char definition but zero concepts
 hedtsk_rest	Rest Task	close	trm_4c8a834779883	rest eyes open	102		2	Atlas splits rest by eye state; rest eyes closed trm_54e69c642d89b is the second entry, and each is narrower than the Rest Task
-hedtsk_reversal_learning	Reversal Learning Task	exact	tsk_4a57abb949d4e	reversal learning task	337	2	2	
 hedtsk_risky_choice	Risky Choice Task	exact	trm_4d55a2bbcfdff	choice task between risky and non-risky options	152	1	6	Mixed gambles, Holt and Laury, risky lotteries and other gamble tasks are close matches
 hedtsk_rule_discovery	Rule Discovery Task	none						No Atlas entry names the 2-4-6 or a rule-discovery task
 hedtsk_self_referential_encoding	Self-Referential Encoding Task	none						No self-referential encoding entry

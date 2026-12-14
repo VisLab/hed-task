@@ -54,7 +54,7 @@ A colored shape appears on the left or right of the screen and the participant p
 
 ### Relation to the catalog
 
-**New variant of [Simon Task](../tasks/hedtsk_simon.md).** The training phase meets the Simon inclusion test (color rule, irrelevant left or right side, spatially mapped buttons). It adds a stimulus-specific points schedule tied to congruency and a forced-choice value test after each block, which no Simon variant has; the test is the transfer phase of hedtsk_probabilistic_selection, recorded under combined_with. This is the original study of the task; Cavanagh et al. (2017) ran a faster, easier version with Parkinson's patients. The README of on003518 describes the dataset as this task.
+**New variant of [Simon Task](../tasks/hedtsk_simon.md).** The training phase meets the Simon inclusion test (color rule, irrelevant left or right side, spatially mapped buttons). It adds a stimulus-specific points schedule tied to congruency and a forced-choice value test after each block, which no Simon variant has; the test is the transfer phase of hedtsk_probabilistic_reward_learning, recorded under combined_with. This is the original study of the task; Cavanagh et al. (2017) ran a faster, easier version with Parkinson's patients. The README of on003518 describes the dataset as this task.
 
 The model differs from the base form on 9 answers; they are marked in the table below.
 
@@ -103,7 +103,7 @@ and *no value fits* means the answer was left empty.
 
 ### Combined games
 
-- Probabilistic Selection Task, inserted. After each training block, a testing phase of two-alternative choices between the four stimuli: pick the most rewarding one (48 trials, 3000 ms deadline). Feedback in this test is not stated.
+- Probabilistic Reward Learning Task, inserted. After each training block, a testing phase of two-alternative choices between the four stimuli: pick the most rewarding one (48 trials, 3000 ms deadline). Feedback in this test is not stated.
 
 ### Procedure, manipulations and measurements
 
@@ -179,4 +179,4 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Cost of conflict task (dataset label SimonConflict):   facet stimulus_type: ['shapes', 'value_amounts'], catalog ['shapes']
 - Cost of conflict task (dataset label SimonConflict):   facet task_io_device: ['computer_screen', 'handheld_controller'], catalog ['computer_screen', 'keys_or_buttons']
 - Cost of conflict task (dataset label SimonConflict):   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Cost of conflict task (dataset label SimonConflict):   combined_with: [('hedtsk_probabilistic_selection', 'inserted')], catalog []
+- Cost of conflict task (dataset label SimonConflict):   combined_with: [('hedtsk_probabilistic_reward_learning', 'inserted')], catalog []

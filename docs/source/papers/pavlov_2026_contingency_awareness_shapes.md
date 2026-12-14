@@ -43,7 +43,7 @@ With eyes closed, the participant hears a spoken German word (an animal or a pie
 
 ### Relation to the catalog
 
-**New variant of [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md).** A differential fear conditioning task in which the CS is a compound of a spoken word and a vibration, and only the combination predicts the noise: each word category and each hand is followed by the noise on half the test trials. A first phase presents only the non-reinforced combinations; there is no extinction phase. The variant Compound CS Conditioning has a compound CS but tests its elements afterwards and has a CS+ that is reinforced as a whole, so it is not this task.
+**New variant of [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md).** A differential fear conditioning task in which the CS is a compound of a spoken word and a vibration, and only the combination predicts the noise: each word category and each hand is followed by the noise on half the test trials. A first phase presents only the non-reinforced combinations; there is no extinction phase. The variant Compound CS Conditioning has a compound CS but tests its elements afterwards and has a CS+ that is reinforced as a whole, so it is not this task.
 
 The model differs from the base form on 7 answers; they are marked in the table below.
 
@@ -154,7 +154,7 @@ The participant has nothing to do but listen with eyes closed and feel the vibra
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Semantic fear conditioning (dataset label conditioning): 1 answers use the nearest value
-- Semantic fear conditioning (dataset label conditioning): 7 differences from the base form of hedtsk_pavlovian_fear_conditioning
+- Semantic fear conditioning (dataset label conditioning): 7 differences from the base form of hedtsk_pavlovian_conditioning
 - Semantic fear conditioning (dataset label conditioning):   rule instruction: 'attend', catalog 'none'
 - Semantic fear conditioning (dataset label conditioning):   rule report_after: 'judgment', catalog 'rating'
 - Semantic fear conditioning (dataset label conditioning):   phases: ['acquisition', 'test'], catalog ['acquisition', 'extinction']

@@ -9,6 +9,7 @@
 | [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md) | `exact` | [balloon analogue risk task](https://www.cognitiveatlas.org/task/id/trm_4d559bcd67c18) | Best-annotated Atlas task entry: 12 concepts |
 | [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md) | `exact` | [biological motion task](https://www.cognitiveatlas.org/task/id/trm_4f245326e2eaf) | Canonical entry; trm_58a5d31f5c72d is a passive-viewing variant |
 | [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md) | `close` | [rubber hand illusion](https://www.cognitiveatlas.org/task/id/trm_4e5bb14d814a8) | Atlas covers the rubber hand illusion only, not the wider family |
+| [Category Learning Task](../tasks/hedtsk_category_learning.md) | `exact` | [Probabilistic classification task](https://www.cognitiveatlas.org/task/id/trm_4cacf22a22d80) | Three weather-prediction variants exist separately |
 | [Causal Learning Task](../tasks/hedtsk_causal_learning.md) | `none` | - | No causal or contingency learning entry |
 | [Change Detection Task](../tasks/hedtsk_change_detection.md) | `exact` | [Change Detection Task](https://www.cognitiveatlas.org/task/id/trm_5154906cbead5) | - |
 | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | `exact` | [contextual cueing task](https://www.cognitiveatlas.org/task/id/trm_4f24492504ca0) | - |
@@ -53,14 +54,13 @@
 | [Oddball Task](../tasks/hedtsk_oddball.md) | `exact` | [oddball task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949bf6) | - |
 | [Operation Span Task](../tasks/hedtsk_operation_span.md) | `exact` | [operation span task](https://www.cognitiveatlas.org/task/id/trm_4c40d10cd776e) | - |
 | [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md) | `exact` | [paired associate learning](https://www.cognitiveatlas.org/task/id/trm_4da88a2a63d97) | - |
-| [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md) | `close` | [pavlovian conditioning task](https://www.cognitiveatlas.org/task/id/trm_4c898acd1f28e) | Atlas entry is Pavlovian conditioning generally, not fear conditioning |
+| [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md) | `exact` | [pavlovian conditioning task](https://www.cognitiveatlas.org/task/id/trm_4c898acd1f28e) | Atlas entry is Pavlovian conditioning in general, the scope of this task |
 | [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md) | `related` | [rhyme verification task](https://www.cognitiveatlas.org/task/id/trm_4d949c5b0e380) | Rhyme verification is one component; no general phonological awareness entry |
 | [Picture Naming Task](../tasks/hedtsk_picture_naming.md) | `exact` | [picture naming task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949cfb) | - |
 | [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md) | `exact` | [Posner cueing task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d17) | - |
 | [Priming Task](../tasks/hedtsk_priming.md) | `close` | [contextual semantic priming task](https://www.cognitiveatlas.org/task/id/trm_553e73e29cf7d) | Atlas entry is contextual semantic priming, a narrower paradigm |
 | [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md) | `exact` | [prisoner's dilemma (PD)](https://www.cognitiveatlas.org/task/id/tsk_KRl3zbyaJcKWM) | 1366-char definition but zero concepts |
-| [Probabilistic Classification Learning Task](../tasks/hedtsk_probabilistic_classification_learning.md) | `exact` | [Probabilistic classification task](https://www.cognitiveatlas.org/task/id/trm_4cacf22a22d80) | Three weather-prediction variants exist separately |
-| [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md) | `exact` | [Probabilistic Selection Task](https://www.cognitiveatlas.org/task/id/trm_5667483dcc371) | - |
+| [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md) | `close` | [Probabilistic Selection Task](https://www.cognitiveatlas.org/task/id/trm_5667483dcc371) | No Atlas entry for the general task; the Atlas Probabilistic Selection Task and reversal learning task are variations of it |
 | [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md) | `exact` | [prospective memory task](https://www.cognitiveatlas.org/task/id/trm_4f244860c702c) | Zero concepts |
 | [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md) | `exact` | [psychological refractory period (PRP) paradigm](https://www.cognitiveatlas.org/task/id/trm_51c453f64d2a6) | - |
 | [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md) | `close` | [PEBL Perceptual Vigilance Task](https://www.cognitiveatlas.org/task/id/trm_50b55d8a6da00) | Atlas entry is the PEBL software implementation, not the generic PVT |
@@ -72,7 +72,6 @@
 | [Remember/Know Task](../tasks/hedtsk_remember_know.md) | `exact` | [remember/know task](https://www.cognitiveatlas.org/task/id/trm_4da63146f12d7) | 28-char definition, zero concepts |
 | [Remote Associates Task](../tasks/hedtsk_remote_associates.md) | `exact` | [Remote Associates Test](https://www.cognitiveatlas.org/task/id/tsk_ZMTNk4Oce5b2j) | 843-char definition but zero concepts |
 | [Rest Task](../tasks/hedtsk_rest.md) | `close` | [rest eyes open](https://www.cognitiveatlas.org/task/id/trm_4c8a834779883) | Atlas splits rest by eye state; rest eyes closed trm_54e69c642d89b is the second entry, and each is narrower than the Rest Task |
-| [Reversal Learning Task](../tasks/hedtsk_reversal_learning.md) | `exact` | [reversal learning task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d4e) | - |
 | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | `exact` | [choice task between risky and non-risky options](https://www.cognitiveatlas.org/task/id/trm_4d55a2bbcfdff) | Mixed gambles, Holt and Laury, risky lotteries and other gamble tasks are close matches |
 | [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md) | `none` | - | No Atlas entry names the 2-4-6 or a rule-discovery task |
 | [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md) | `none` | - | No self-referential encoding entry |

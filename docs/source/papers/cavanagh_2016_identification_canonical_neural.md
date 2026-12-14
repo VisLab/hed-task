@@ -135,7 +135,7 @@ Two doors appear and the participant picks one with the left or right trigger of
 
 ### Relation to the catalog
 
-**New task.** A doors guessing task: two doors, outcome random and independent of the choice, used to elicit reward and loss feedback EEG. The catalog has no such task. Nearest by game type is hedtsk_multi_armed_bandit (choose among options with hidden stochastic payoffs), but its inclusion test requires options with different payoff distributions to explore and exploit; here both doors pay the same. hedtsk_iowa_gambling and hedtsk_probabilistic_selection likewise need options that differ.
+**New task.** A doors guessing task: two doors, outcome random and independent of the choice, used to elicit reward and loss feedback EEG. The catalog has no such task. Nearest by game type is hedtsk_multi_armed_bandit (choose among options with hidden stochastic payoffs), but its inclusion test requires options with different payoff distributions to explore and exploit; here both doors pay the same. hedtsk_iowa_gambling and hedtsk_probabilistic_reward_learning likewise need options that differ.
 
 ### Game model
 

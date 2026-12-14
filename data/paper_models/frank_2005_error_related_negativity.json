@@ -925,7 +925,7 @@
       ],
       "catalog_match": {
         "relation": "base_form",
-        "hedtsk_id": "hedtsk_probabilistic_selection",
+        "hedtsk_id": "hedtsk_probabilistic_reward_learning",
         "hedvar_id": "",
         "note": "This is the probabilistic selection task of Frank et al. (2004), the catalog task's source, adapted for ERPs by running training and test three times with new characters. The computed differences (Hiragana as asian_characters against the catalog's symbols; interleaved pairs) describe the same procedure, not a change to it."
       },

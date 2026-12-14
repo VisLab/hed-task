@@ -1138,7 +1138,7 @@
       ],
       "catalog_match": {
         "relation": "base_form",
-        "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
+        "hedtsk_id": "hedtsk_pavlovian_conditioning",
         "hedvar_id": "",
         "note": "The procedure is the catalog's: a CS+ paired with shock, a CS- never paired, acquisition then extinction. What differs is the material and its delivery (coloured room light instead of a shape on a screen) and the added colour-preference ratings, not the procedure, so no new variant is proposed. The three computed differences are the stimulus type (lights for shapes), the device (no screen) and interleaved_trials, which every differential CS+/CS- design has and the catalog record leaves out."
       },

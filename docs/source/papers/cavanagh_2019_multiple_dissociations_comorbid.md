@@ -46,7 +46,7 @@ Two Japanese Hiragana characters appear and the participant presses a button to 
 
 ### Relation to the catalog
 
-**Base form of [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md).** The paper names Frank, Seeberger and O'Reilly (2004), the catalog task's source, for the training and test phases. The computed differences (Hiragana characters as asian_characters and feedback words against the catalog's symbols) describe the material, not a change to the procedure.
+**Base form of [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md).** The paper names Frank, Seeberger and O'Reilly (2004), the catalog task's source, for the training and test phases. The computed differences (Hiragana characters as asian_characters and feedback words against the catalog's symbols) describe the material, not a change to the procedure.
 
 The model differs from the base form on 2 answers; they are marked in the table below.
 
@@ -217,7 +217,7 @@ The paper does not mention this recording; the entry rests on the dataset files 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Probabilistic learning task: 1 answers are still `assumed`
-- Probabilistic learning task: 2 differences from the base form of hedtsk_probabilistic_selection
+- Probabilistic learning task: 2 differences from the base form of hedtsk_probabilistic_reward_learning
 - Probabilistic learning task:   facet stimulus_type: ['asian_characters', 'words'], catalog ['symbols']
 - Probabilistic learning task:   facet trial_structure: ['deadline_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
 - Rest with eyes open and closed in one-minute spans (dataset label Rest): 2 answers are still `assumed`

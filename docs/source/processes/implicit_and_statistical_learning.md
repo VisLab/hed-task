@@ -35,7 +35,7 @@ Memory expressed without conscious recollection, measurable by priming, skill le
 
 Non-declarative memory for skills and procedures, expressed through improved performance rather than conscious recollection.
 
-**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md), [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Probabilistic Classification Learning Task](../tasks/hedtsk_probabilistic_classification_learning.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md)
+**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Category Learning Task](../tasks/hedtsk_category_learning.md), [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md), [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md)
 
 **Fundamental references**
 

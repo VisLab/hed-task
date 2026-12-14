@@ -49,6 +49,17 @@ Base game `respond_to_rule`. Same base game as [Facial Emotion Recognition Task]
 - <a href="hedtsk_biological_motion_perception.html#variation-emotion-from-body-motion">Emotion from Body Motion</a>
 - <a href="hedtsk_biological_motion_perception.html#variation-partial-occluded-displays">Partial/Occluded Displays</a>
 
+### [Category Learning](hedtsk_category_learning.md)
+
+Base game `respond_to_rule[rule_source=learned_from_feedback]`. *Where does the rule come from?* The player works the rule out from right-or-wrong feedback.
+
+- <a href="hedtsk_category_learning.html#variation-weather-prediction">Weather Prediction</a>
+- <a href="hedtsk_category_learning.html#variation-information-integration-category-learning">Information-Integration Category Learning</a>
+- <a href="hedtsk_category_learning.html#variation-rule-based-category-learning-comparison">Rule-Based Category Learning (comparison)</a>
+- <a href="hedtsk_category_learning.html#variation-feedback-vs-observation-learning">Feedback vs. Observation Learning</a>
+- <a href="hedtsk_category_learning.html#variation-transfer-test-variants">Transfer Test Variants</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
+- <a href="hedtsk_category_learning.html#variation-cause-outcome-prediction">Cause-Outcome Prediction</a> - another game: combined with <a href="vocabulary.html#game-study-then-test">study then test</a> (inserted)
+
 ### [Contextual Cueing](hedtsk_contextual_cueing.md)
 
 Base game `respond_to_rule[competitor=neighbouring_items,rule_source=hidden_regularity]`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *Where does the rule come from?* A sequence or layout repeats and the player is not told.
@@ -273,16 +284,6 @@ Base game `respond_to_rule[competitor=preceding_prime]`. Same base game as [Weap
 - <a href="hedtsk_priming.html#variation-cross-modal-ldt">Cross-Modal LDT</a>
 - <a href="hedtsk_priming.html#variation-masked-priming-variant">Masked Priming Variant</a>
 
-### [Probabilistic Classification Learning](hedtsk_probabilistic_classification_learning.md)
-
-Base game `respond_to_rule[rule_source=learned_from_feedback]`. *Where does the rule come from?* The player works the rule out from right-or-wrong feedback.
-
-- <a href="hedtsk_probabilistic_classification_learning.html#variation-probabilistic-classification-learning-task-original-form">Probabilistic Classification Learning Task, original form</a>
-- <a href="hedtsk_probabilistic_classification_learning.html#variation-information-integration-category-learning">Information-Integration Category Learning</a>
-- <a href="hedtsk_probabilistic_classification_learning.html#variation-rule-based-category-learning-comparison">Rule-Based Category Learning (comparison)</a>
-- <a href="hedtsk_probabilistic_classification_learning.html#variation-feedback-vs-observation-learning">Feedback vs. Observation Learning</a>
-- <a href="hedtsk_probabilistic_classification_learning.html#variation-transfer-test-variants">Transfer Test Variants</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
-
 ### [Psychological Refractory Period](hedtsk_psychological_refractory_period.md)
 
 Base game `respond_to_rule + respond_to_rule(in_quick_succession)`. Every rule takes the default of the game type.
@@ -350,7 +351,7 @@ Base game `respond_to_rule[competitor=noise_or_mask,rule_asks=detect]`. *What co
 
 Base game `respond_to_rule[rule_asks=localize,rule_source=hidden_regularity]`. *What does the rule ask about each stimulus?* Say where the stimulus is. *Where does the rule come from?* A sequence or layout repeats and the player is not told.
 
-- <a href="hedtsk_serial_reaction_time.html#variation-serial-reaction-time-task-original-form">Serial Reaction Time Task, original form</a>
+- <a href="hedtsk_serial_reaction_time.html#variation-keypress-srtt">Keypress SRTT</a>
 - <a href="hedtsk_serial_reaction_time.html#variation-alternating-serial-reaction-time-asrt">Alternating Serial Reaction Time (ASRT)</a>
 - <a href="hedtsk_serial_reaction_time.html#variation-arm-reaching-foot-stepping-srtt">Arm-Reaching/Foot-Stepping SRTT</a>
 - <a href="hedtsk_serial_reaction_time.html#variation-cross-modal-srtt">Cross-Modal SRTT</a>
@@ -472,7 +473,7 @@ The player takes material in, holds it over an interval, then shows what they ke
 
 Base game `study_then_test`. Every rule takes the default of the game type.
 
-- <a href="hedtsk_artificial_grammar_learning.html#variation-artificial-grammar-learning-task-original-form">Artificial Grammar Learning Task, original form</a>
+- <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a>
 - <a href="hedtsk_artificial_grammar_learning.html#variation-string-production">String Production</a>
 - <a href="hedtsk_artificial_grammar_learning.html#variation-sequential-agl">Sequential AGL</a>
 - <a href="hedtsk_artificial_grammar_learning.html#variation-cross-modal-agl">Cross-Modal AGL</a>
@@ -481,8 +482,7 @@ Base game `study_then_test`. Every rule takes the default of the game type.
 
 Base game `study_then_test[retention_interval=seconds,studied_material=pairs]`. *How long is it held?* The material is held for seconds. *What is studied?* Pairs of items to be linked.
 
-- <a href="hedtsk_causal_learning.html#variation-causal-learning-task-original-form">Causal Learning Task, original form</a>
-- <a href="hedtsk_causal_learning.html#variation-trial-by-trial-prediction">Trial-by-Trial Prediction</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (interleaved)
+- <a href="hedtsk_causal_learning.html#variation-contingency-judgment">Contingency Judgment</a>
 - <a href="hedtsk_causal_learning.html#variation-summary-vs-sequential-presentation">Summary vs. Sequential Presentation</a>
 - <a href="hedtsk_causal_learning.html#variation-causal-direction-manipulation">Causal Direction Manipulation</a>
 
@@ -666,7 +666,7 @@ Base game `study_then_test[cycles=learn_to_criterion,studied_material=pairs]`. *
 
 ## Choose for a payoff
 
-The player picks an option, sees what it pays, and picks again. Game type <a href="vocabulary.html#game-choose-for-payoff">choose for payoff</a>; 10 tasks.
+The player picks an option, sees what it pays, and picks again. Game type <a href="vocabulary.html#game-choose-for-payoff">choose for payoff</a>; 9 tasks.
 
 ### [Balloon Analog Risk](hedtsk_balloon_analog_risk.md)
 
@@ -705,7 +705,7 @@ Base game `choose_for_payoff[option_set=two_described,outcome_knowledge=describe
 
 Base game `choose_for_payoff[tradeoff=amount_vs_effort]`. *What is traded against what?* A bigger reward against more effort.
 
-- <a href="hedtsk_instrumental_conditioning.html#variation-instrumental-conditioning-task-original-form">Instrumental Conditioning Task, original form</a>
+- <a href="hedtsk_instrumental_conditioning.html#variation-reinforcement-schedule-learning">Reinforcement Schedule Learning</a>
 - <a href="hedtsk_instrumental_conditioning.html#variation-concurrent-choice">Concurrent Choice</a>
 - <a href="hedtsk_instrumental_conditioning.html#variation-devaluation-paradigm">Devaluation Paradigm</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-devaluation">devaluation</a>, <a href="vocabulary.html#phase-test">test</a>
 - <a href="hedtsk_instrumental_conditioning.html#variation-contingency-degradation">Contingency Degradation</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>
@@ -725,28 +725,23 @@ Base game `choose_for_payoff`. Every rule takes the default of the game type.
 
 Base game `choose_for_payoff[tradeoff=explore_vs_exploit]`. *What is traded against what?* Trying other options against staying with the best known one, where values must be tracked.
 
-- <a href="hedtsk_multi_armed_bandit.html#variation-multi-armed-bandit-task-original-form">Multi-Armed Bandit Task, original form</a>
+- <a href="hedtsk_multi_armed_bandit.html#variation-stationary-bandit">Stationary Bandit</a>
 - <a href="hedtsk_multi_armed_bandit.html#variation-restless-volatile-bandit">Restless (Volatile) Bandit</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-drifting">drifting</a> (base: fixed)
 - <a href="hedtsk_multi_armed_bandit.html#variation-contextual-bandit">Contextual Bandit</a> - another game: contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a> (base: none)
 - <a href="hedtsk_multi_armed_bandit.html#variation-four-armed-bandit-with-reversal">Four-Armed Bandit with Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed)
 - <a href="hedtsk_multi_armed_bandit.html#variation-social-bandit">Social Bandit</a>
 - <a href="hedtsk_multi_armed_bandit.html#variation-bandit-with-effort-cost">Bandit with Effort Cost</a>
 
-### [Probabilistic Selection](hedtsk_probabilistic_selection.md)
+### [Probabilistic Reward Learning](hedtsk_probabilistic_reward_learning.md)
 
 Base game `choose_for_payoff[option_set=stimulus_pairs,tradeoff=probability_learning]{acquisition,transfer}`. *What are the options?* Pairs of symbols whose values are learned. *What is traded against what?* Learning which option pays most often. Played in phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>.
 
-- <a href="hedtsk_probabilistic_selection.html#variation-probabilistic-selection-task-original-form">Probabilistic Selection Task, original form</a>
-- <a href="hedtsk_probabilistic_selection.html#variation-gain-only-and-loss-only-variants">Gain-Only and Loss-Only Variants</a>
-- <a href="hedtsk_probabilistic_selection.html#variation-pst-with-volatility">PST with Volatility</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed)
-
-### [Reversal Learning](hedtsk_reversal_learning.md)
-
-Base game `choose_for_payoff[contingency_stability=reversal,option_set=stimulus_pairs,tradeoff=probability_learning]`. *Does what pays change?* What the options pay is swapped at some point, without warning. *What are the options?* Pairs of symbols whose values are learned. *What is traded against what?* Learning which option pays most often.
-
-- <a href="hedtsk_reversal_learning.html#variation-reversal-learning-task-original-form">Reversal Learning Task, original form</a>
-- <a href="hedtsk_reversal_learning.html#variation-multi-dimensional-reversal">Multi-Dimensional Reversal</a>
-- <a href="hedtsk_reversal_learning.html#variation-reward-vs-punishment-reversal">Reward vs. Punishment Reversal</a>
+- <a href="hedtsk_probabilistic_reward_learning.html#variation-symbol-pair-pst">Symbol-Pair PST</a>
+- <a href="hedtsk_probabilistic_reward_learning.html#variation-gain-only-and-loss-only-variants">Gain-Only and Loss-Only Variants</a>
+- <a href="hedtsk_probabilistic_reward_learning.html#variation-two-stimulus-reversal">Two-Stimulus Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed); no phases
+- <a href="hedtsk_probabilistic_reward_learning.html#variation-multi-dimensional-reversal">Multi-Dimensional Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed); no phases
+- <a href="hedtsk_probabilistic_reward_learning.html#variation-reward-vs-punishment-reversal">Reward vs. Punishment Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed); no phases
+- <a href="hedtsk_probabilistic_reward_learning.html#variation-pst-with-volatility">PST with Volatility</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed)
 
 ### [Risky Choice](hedtsk_risky_choice.md)
 
@@ -756,9 +751,9 @@ Base game `choose_for_payoff[option_set=two_described,outcome_knowledge=describe
 
 ### [Two-Stage Decision](hedtsk_two_stage_decision.md)
 
-Base game `choose_for_payoff[contingency_stability=drifting,tradeoff=explore_vs_exploit]`. *Does what pays change?* What each option pays changes gradually. *What is traded against what?* Trying other options against staying with the best known one, where values must be tracked.
+Base game `choose_for_payoff[contingency_stability=drifting,option_set=two_stage,tradeoff=explore_vs_exploit]`. *Does what pays change?* What each option pays changes gradually. *What are the options?* A first choice leads, with fixed probabilities, to one of several second-stage choices, and only the second choice pays; the value of the first depends on where it usually leads. *What is traded against what?* Trying other options against staying with the best known one, where values must be tracked.
 
-- <a href="hedtsk_two_stage_decision.html#variation-two-stage-decision-task-original-form">Two-Stage Decision Task, original form</a>
+- <a href="hedtsk_two_stage_decision.html#variation-drifting-reward-two-stage">Drifting-Reward Two-Stage</a>
 - <a href="hedtsk_two_stage_decision.html#variation-shortened-simplified-versions">Shortened/Simplified Versions</a>
 - <a href="hedtsk_two_stage_decision.html#variation-devaluation-manipulation">Devaluation Manipulation</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-devaluation">devaluation</a>, <a href="vocabulary.html#phase-test">test</a>
 - <a href="hedtsk_two_stage_decision.html#variation-two-stage-with-instructed-knowledge">Two-Stage with Instructed Knowledge</a>
@@ -1008,19 +1003,19 @@ Base game `experience_passively[instruction=none,report_after=none] + experience
 - <a href="hedtsk_mismatch_negativity.html#variation-phoneme-speech-mmn">Phoneme/Speech MMN</a>
 - <a href="hedtsk_mismatch_negativity.html#variation-visual-mmn-vmmn">Visual MMN (vMMN)</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without <a href="vocabulary.html#game-experience-passively">experience passively</a> (throughout)
 
-### [Pavlovian Fear Conditioning](hedtsk_pavlovian_fear_conditioning.md)
+### [Pavlovian Conditioning](hedtsk_pavlovian_conditioning.md)
 
 Base game `experience_passively[instruction=none]{acquisition,extinction}`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it. Played in phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>.
 
-- <a href="hedtsk_pavlovian_fear_conditioning.html#variation-pavlovian-fear-conditioning-task-original-form">Pavlovian Fear Conditioning Task, original form</a>
-- <a href="hedtsk_pavlovian_fear_conditioning.html#variation-contextual-conditioning">Contextual Conditioning</a>
-- <a href="hedtsk_pavlovian_fear_conditioning.html#variation-extinction-recall">Extinction Recall</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
-- <a href="hedtsk_pavlovian_fear_conditioning.html#variation-renewal-context-change">Renewal (Context Change)</a>
-- <a href="hedtsk_pavlovian_fear_conditioning.html#variation-reinstatement">Reinstatement</a>
-- <a href="hedtsk_pavlovian_fear_conditioning.html#variation-reconsolidation-paradigm">Reconsolidation Paradigm</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
-- <a href="hedtsk_pavlovian_fear_conditioning.html#variation-generalization-gradient">Generalization Gradient</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-test">test</a>
-- <a href="hedtsk_pavlovian_fear_conditioning.html#variation-instructed-vs-uninstructed">Instructed vs. Uninstructed</a>
-- <a href="hedtsk_pavlovian_fear_conditioning.html#variation-compound-cs-conditioning">Compound CS Conditioning</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-differential-fear-conditioning">Differential Fear Conditioning</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-contextual-conditioning">Contextual Conditioning</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-extinction-recall">Extinction Recall</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-renewal-context-change">Renewal (Context Change)</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-reinstatement">Reinstatement</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-reconsolidation-paradigm">Reconsolidation Paradigm</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-generalization-gradient">Generalization Gradient</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-test">test</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-instructed-vs-uninstructed">Instructed vs. Uninstructed</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-compound-cs-conditioning">Compound CS Conditioning</a>
 
 ## Find the way
 

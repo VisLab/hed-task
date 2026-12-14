@@ -1048,13 +1048,13 @@
       "candidate_id": "cand_choose_for_payoff__option_set__two_stage",
       "kind": "rule_value",
       "definition": "A first choice leads to a second choice.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-14 as the `option_set` value `two_stage`. The chained choices are what set the Two-Stage Decision Task apart from the Multi-Armed Bandit Task, whose game it otherwise shares; without the value the two tasks were coded alike.",
       "seen_in": [
         "Two-Stage Decision Task"
       ],
-      "promote_when": "Used in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_choose_for_payoff__outcome_knowledge__mixed",

@@ -233,6 +233,7 @@ Rules of the game type `choose_for_payoff`.
 | <span id="rule-choose-for-payoff-option-set-stimulus-pairs"></span>`stimulus_pairs` | Pairs of symbols whose values are learned. |
 | <span id="rule-choose-for-payoff-option-set-two-described"></span>`two_described` | Two options whose payoffs are stated. |
 | <span id="rule-choose-for-payoff-option-set-one-option-with-stop"></span>`one_option_with_stop` | One option to keep taking until the player chooses to stop (pumping a balloon). |
+| <span id="rule-choose-for-payoff-option-set-two-stage"></span>`two_stage` | A first choice leads, with fixed probabilities, to one of several second-stage choices, and only the second choice pays; the value of the first depends on where it usually leads. |
 
 <span id="rule-choose-for-payoff-outcome-knowledge"></span>**How does the player learn what pays?** Rule `outcome_knowledge`, default `experienced`.
 

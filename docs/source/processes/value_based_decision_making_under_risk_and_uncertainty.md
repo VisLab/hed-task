@@ -73,7 +73,7 @@ Choice among options that differ in timing of outcomes; choice between smaller-s
 
 Estimation of likelihoods of events, often deviating from normative Bayes.
 
-**Tasks that engage this process:** [Causal Learning Task](../tasks/hedtsk_causal_learning.md)
+**Tasks that engage this process:** [Category Learning Task](../tasks/hedtsk_category_learning.md), [Causal Learning Task](../tasks/hedtsk_causal_learning.md)
 
 **Fundamental references**
 

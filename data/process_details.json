@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 100,
+  "total_tasks": 99,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -183,6 +183,10 @@
           "canonical_name": "Balloon Analog Risk Task"
         },
         {
+          "hedtsk_id": "hedtsk_category_learning",
+          "canonical_name": "Category Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_causal_learning",
           "canonical_name": "Causal Learning Task"
         },
@@ -207,12 +211,8 @@
           "canonical_name": "Paired Associates Learning Task"
         },
         {
-          "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
-          "canonical_name": "Pavlovian Fear Conditioning Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_probabilistic_classification_learning",
-          "canonical_name": "Probabilistic Classification Learning Task"
+          "hedtsk_id": "hedtsk_pavlovian_conditioning",
+          "canonical_name": "Pavlovian Conditioning Task"
         },
         {
           "hedtsk_id": "hedtsk_stop_signal",
@@ -264,8 +264,8 @@
       "definition": "Decrease in a previously reinforced response when reinforcement is withheld; a form of new inhibitory learning rather than erasure.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
-          "canonical_name": "Pavlovian Fear Conditioning Task"
+          "hedtsk_id": "hedtsk_pavlovian_conditioning",
+          "canonical_name": "Pavlovian Conditioning Task"
         }
       ],
       "task_count": 1,
@@ -709,8 +709,8 @@
           "canonical_name": "Instrumental Conditioning Task"
         },
         {
-          "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
-          "canonical_name": "Pavlovian Fear Conditioning Task"
+          "hedtsk_id": "hedtsk_pavlovian_conditioning",
+          "canonical_name": "Pavlovian Conditioning Task"
         }
       ],
       "task_count": 2,
@@ -809,6 +809,10 @@
       "definition": "Learning to select actions that maximize cumulative reward through experience with reward prediction errors.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_category_learning",
+          "canonical_name": "Category Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_instrumental_conditioning",
           "canonical_name": "Instrumental Conditioning Task"
         },
@@ -821,16 +825,8 @@
           "canonical_name": "Multi-Armed Bandit Task"
         },
         {
-          "hedtsk_id": "hedtsk_probabilistic_classification_learning",
-          "canonical_name": "Probabilistic Classification Learning Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_probabilistic_selection",
-          "canonical_name": "Probabilistic Selection Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_reversal_learning",
-          "canonical_name": "Reversal Learning Task"
+          "hedtsk_id": "hedtsk_probabilistic_reward_learning",
+          "canonical_name": "Probabilistic Reward Learning Task"
         },
         {
           "hedtsk_id": "hedtsk_two_stage_decision",
@@ -841,7 +837,7 @@
           "canonical_name": "Virtual Radial Arm Maze Task"
         }
       ],
-      "task_count": 8,
+      "task_count": 7,
       "references": [
         {
           "title": "A Neural Substrate of Prediction and Reward",
@@ -922,19 +918,15 @@
           "canonical_name": "Multi-Armed Bandit Task"
         },
         {
-          "hedtsk_id": "hedtsk_probabilistic_selection",
-          "canonical_name": "Probabilistic Selection Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_reversal_learning",
-          "canonical_name": "Reversal Learning Task"
+          "hedtsk_id": "hedtsk_probabilistic_reward_learning",
+          "canonical_name": "Probabilistic Reward Learning Task"
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
           "canonical_name": "Wisconsin Card Sorting Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 4,
       "references": [
         {
           "title": "Perseverative interference in monkeys following selective lesions of the inferior prefrontal convexity",
@@ -1023,19 +1015,15 @@
           "canonical_name": "Multi-Armed Bandit Task"
         },
         {
-          "hedtsk_id": "hedtsk_probabilistic_selection",
-          "canonical_name": "Probabilistic Selection Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_reversal_learning",
-          "canonical_name": "Reversal Learning Task"
+          "hedtsk_id": "hedtsk_probabilistic_reward_learning",
+          "canonical_name": "Probabilistic Reward Learning Task"
         },
         {
           "hedtsk_id": "hedtsk_two_stage_decision",
           "canonical_name": "Two-Stage Decision Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 6,
       "references": [
         {
           "title": "A Neural Substrate of Prediction and Reward",
@@ -1112,8 +1100,8 @@
           "canonical_name": "Multi-Armed Bandit Task"
         },
         {
-          "hedtsk_id": "hedtsk_probabilistic_selection",
-          "canonical_name": "Probabilistic Selection Task"
+          "hedtsk_id": "hedtsk_probabilistic_reward_learning",
+          "canonical_name": "Probabilistic Reward Learning Task"
         }
       ],
       "task_count": 2,
@@ -1254,8 +1242,8 @@
           "canonical_name": "Oddball Task"
         },
         {
-          "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
-          "canonical_name": "Pavlovian Fear Conditioning Task"
+          "hedtsk_id": "hedtsk_pavlovian_conditioning",
+          "canonical_name": "Pavlovian Conditioning Task"
         },
         {
           "hedtsk_id": "hedtsk_posner_spatial_cueing",
@@ -2942,16 +2930,16 @@
           "canonical_name": "Picture Naming Task"
         },
         {
+          "hedtsk_id": "hedtsk_probabilistic_reward_learning",
+          "canonical_name": "Probabilistic Reward Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_prospective_memory",
           "canonical_name": "Prospective Memory Task"
         },
         {
           "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
           "canonical_name": "Rapid Serial Visual Presentation Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_reversal_learning",
-          "canonical_name": "Reversal Learning Task"
         },
         {
           "hedtsk_id": "hedtsk_task_switching",
@@ -3099,6 +3087,10 @@
       "definition": "Selection and implementation of a cognitive procedure chosen to improve performance on a task.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_category_learning",
+          "canonical_name": "Category Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_mental_arithmetic",
           "canonical_name": "Mental Arithmetic Task"
         },
@@ -3109,10 +3101,6 @@
         {
           "hedtsk_id": "hedtsk_prisoners_dilemma",
           "canonical_name": "Prisoner's Dilemma Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_probabilistic_classification_learning",
-          "canonical_name": "Probabilistic Classification Learning Task"
         },
         {
           "hedtsk_id": "hedtsk_tower",
@@ -3451,8 +3439,8 @@
           "canonical_name": "Iowa Gambling Task"
         },
         {
-          "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
-          "canonical_name": "Pavlovian Fear Conditioning Task"
+          "hedtsk_id": "hedtsk_pavlovian_conditioning",
+          "canonical_name": "Pavlovian Conditioning Task"
         },
         {
           "hedtsk_id": "hedtsk_think_no_think",
@@ -4658,16 +4646,16 @@
           "canonical_name": "Artificial Grammar Learning Task"
         },
         {
+          "hedtsk_id": "hedtsk_category_learning",
+          "canonical_name": "Category Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_mirror_tracing",
           "canonical_name": "Mirror Tracing Task"
         },
         {
           "hedtsk_id": "hedtsk_motor_sequence_learning",
           "canonical_name": "Motor Sequence Learning Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_probabilistic_classification_learning",
-          "canonical_name": "Probabilistic Classification Learning Task"
         },
         {
           "hedtsk_id": "hedtsk_serial_reaction_time",
@@ -7075,8 +7063,8 @@
           "canonical_name": "Motor Sequence Learning Task"
         },
         {
-          "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
-          "canonical_name": "Pavlovian Fear Conditioning Task"
+          "hedtsk_id": "hedtsk_pavlovian_conditioning",
+          "canonical_name": "Pavlovian Conditioning Task"
         },
         {
           "hedtsk_id": "hedtsk_rest",
@@ -8147,8 +8135,8 @@
       "definition": "Destabilization and re-stabilization of a memory upon retrieval, creating a window for modification.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
-          "canonical_name": "Pavlovian Fear Conditioning Task"
+          "hedtsk_id": "hedtsk_pavlovian_conditioning",
+          "canonical_name": "Pavlovian Conditioning Task"
         }
       ],
       "task_count": 1,
@@ -9936,6 +9924,10 @@
           "canonical_name": "Artificial Grammar Learning Task"
         },
         {
+          "hedtsk_id": "hedtsk_category_learning",
+          "canonical_name": "Category Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_eriksen_flanker",
           "canonical_name": "Eriksen Flanker Task"
         },
@@ -9958,10 +9950,6 @@
         {
           "hedtsk_id": "hedtsk_priming",
           "canonical_name": "Priming Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_probabilistic_classification_learning",
-          "canonical_name": "Probabilistic Classification Learning Task"
         },
         {
           "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
@@ -10045,11 +10033,15 @@
       "definition": "Inference about cause-effect relations from observation and intervention.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_category_learning",
+          "canonical_name": "Category Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_causal_learning",
           "canonical_name": "Causal Learning Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "From covariation to causation: A causal power theory.",
@@ -10182,8 +10174,8 @@
       "definition": "Generation and evaluation of alternative explanations against evidence.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_probabilistic_classification_learning",
-          "canonical_name": "Probabilistic Classification Learning Task"
+          "hedtsk_id": "hedtsk_category_learning",
+          "canonical_name": "Category Learning Task"
         },
         {
           "hedtsk_id": "hedtsk_rule_discovery",
@@ -10811,8 +10803,8 @@
           "canonical_name": "Iowa Gambling Task"
         },
         {
-          "hedtsk_id": "hedtsk_probabilistic_selection",
-          "canonical_name": "Probabilistic Selection Task"
+          "hedtsk_id": "hedtsk_probabilistic_reward_learning",
+          "canonical_name": "Probabilistic Reward Learning Task"
         }
       ],
       "task_count": 6,
@@ -10904,12 +10896,12 @@
           "canonical_name": "Instrumental Conditioning Task"
         },
         {
-          "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
-          "canonical_name": "Pavlovian Fear Conditioning Task"
+          "hedtsk_id": "hedtsk_pavlovian_conditioning",
+          "canonical_name": "Pavlovian Conditioning Task"
         },
         {
-          "hedtsk_id": "hedtsk_probabilistic_selection",
-          "canonical_name": "Probabilistic Selection Task"
+          "hedtsk_id": "hedtsk_probabilistic_reward_learning",
+          "canonical_name": "Probabilistic Reward Learning Task"
         }
       ],
       "task_count": 6,
@@ -14675,11 +14667,15 @@
       "definition": "Estimation of likelihoods of events, often deviating from normative Bayes.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_category_learning",
+          "canonical_name": "Category Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_causal_learning",
           "canonical_name": "Causal Learning Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "Judgment under Uncertainty: Heuristics and Biases",

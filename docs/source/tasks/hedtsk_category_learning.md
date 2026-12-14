@@ -1,18 +1,19 @@
-(hedtsk_probabilistic_classification_learning)=
-# Probabilistic Classification Learning Task
+(hedtsk_category_learning)=
+# Category Learning Task
 
 **Family:** [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md)
 
-**Also known as:** Weather Prediction, Probabilistic Classification Learning, Weather Prediction Task, WPT
+**Also known as:** Weather Prediction, Probabilistic Classification Learning, Weather Prediction Task, WPT, Probabilistic Classification Learning Task
 
-The Weather Prediction Task presents 1-3 cues from a set of 4 possible cards; participants predict a binary outcome (rain/sunshine). Each cue is probabilistically associated with outcomes (e.g., 75%/25%), requiring participants to learn from statistical patterns. Feedback is provided after each prediction. Critically, amnesic patients with medial temporal lobe damage show intact learning despite impaired conscious awareness of the task structure, implicating basal ganglia and striatal systems in implicit probabilistic learning.
+On each trial the participant sees one or more cues, such as cards or shapes, and predicts the category or outcome they belong to, then gets feedback. The cues are related to the outcome only probabilistically, or the category cannot be put into a simple rule, so learning is gradual and shows as a rising accuracy curve. The task shows how categories are learned from feedback, often without awareness of the rule.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants predict an outcome (e.g., rain/sun) based on combinations of cues (cards), where each cue is probabilistically (not deterministically) related to outcomes. Learning is incremental across hundreds of trials. Optional: After learning a test phase uses novel card combinations or reversed outcome links.
+- Does: Participants see cues or stimuli and predict an outcome or category on each trial, with feedback. The link between cues and outcome is probabilistic or too complex for a simple rule, so learning is gradual, over many trials. Optional: a later test uses new or reversed combinations, without feedback.
+- Compares: Learning of the link between cues and outcome from feedback, compared between category structures, feedback types and stages of learning.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
@@ -21,12 +22,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-set-size">set size</a>
-- Material: Four cue cards, one to three shown per trial, each linked with a fixed probability to rain or sunshine.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -59,6 +55,13 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -66,27 +69,39 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-feedback-vs-observation-learning"></span>Feedback vs. Observation Learning
-  - In the observation version each card set is shown with its outcome and the participant only watches; both versions are then tested without feedback.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-* - <span id="variation-information-integration-category-learning"></span>Information-Integration Category Learning
-  - The stimuli become shapes varying continuously on two or more dimensions and the category depends on combining the dimensions in a way that cannot be stated as a rule.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+* - <span id="variation-cause-outcome-prediction"></span>Cause-Outcome Prediction
+  - Before each outcome is shown, the participant predicts whether it will occur and is then told what happened. Afterwards they also rate how strongly the cause produces the outcome.
+  - - Compares: Predictions and ratings across conditions that differ in how often the outcome follows the cause.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-* - <span id="variation-probabilistic-classification-learning-task-original-form"></span>Probabilistic Classification Learning Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+    - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-study-then-test">study then test</a> (A rating of how strongly the cause produces the outcome follows the predictions)
+    - Also engages: [Causal reasoning](../processes/reasoning_and_problem_solving.md#hed-causal-reasoning), [Probability judgment](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-probability-judgment)
+* - <span id="variation-feedback-vs-observation-learning"></span>Feedback vs. Observation Learning
+  - In one version the participant predicts each outcome and is told whether it was right. In the other, each card set is shown together with its outcome and the participant only watches. Both versions are then tested without feedback.
+  - - Compares: Test accuracy after learning by feedback against after learning by observation.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+* - <span id="variation-information-integration-category-learning"></span>Information-Integration Category Learning
+  - The stimuli are shapes that vary continuously on two or more dimensions, and the category depends on combining the dimensions in a way that cannot be put into a rule. The participant learns it from feedback.
+  - - Compares: Learning of categories defined by combining dimensions against categories defined by a single dimension.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 * - <span id="variation-rule-based-category-learning-comparison"></span>Rule-Based Category Learning (comparison)
-  - The stimuli become shapes varying on several continuous dimensions, with the category fixed by one dimension alone so the rule can be found by hypothesis testing.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+  - The stimuli are shapes that vary on several continuous dimensions, and the category is fixed by one dimension alone, so the participant can find the rule by testing hypotheses from the feedback.
+  - - Compares: Learning of categories defined by a single dimension against categories defined by combining dimensions.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
     - Also engages: [Hypothesis testing](../processes/reasoning_and_problem_solving.md#hed-hypothesis-testing)
 * - <span id="variation-transfer-test-variants"></span>Transfer Test Variants
-  - After learning, a test phase uses card combinations never seen in training, or the trained cards with their outcome links reversed.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+  - After learning, a test phase shows card combinations that were never seen in training, or the trained cards with their outcome links reversed.
+  - - Compares: Accuracy on new or reversed combinations against trained combinations.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
+* - <span id="variation-weather-prediction"></span>Weather Prediction
+  - Each trial shows one to three of four cards, and the participant predicts rain or sunshine and is told whether the prediction was right. Each card is linked to the outcome with a fixed probability, so no card set predicts the outcome perfectly.
+  - - Compares: Accuracy for card sets that predict the outcome strongly against weakly, over the course of learning.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 ```
 
 ## Key references

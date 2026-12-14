@@ -1,18 +1,19 @@
-(hedtsk_pavlovian_fear_conditioning)=
-# Pavlovian Fear Conditioning Task
+(hedtsk_pavlovian_conditioning)=
+# Pavlovian Conditioning Task
 
 **Family:** [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md)
 
-**Also known as:** Fear Conditioning, Classical Conditioning, FC
+**Also known as:** Fear Conditioning, Classical Conditioning, FC, Pavlovian Fear Conditioning Task, Pavlovian Fear Conditioning
 
-A neutral conditioned stimulus (CS; auditory tone or visual cue) is paired with an aversive unconditioned stimulus (US; mild shock, loud noise). After conditioning, the CS alone elicits conditioned fear responses including skin conductance increases, heart rate changes, freezing (in animals), and subjective fear ratings (in humans). Extinction is measured in a subsequent phase where the CS is presented without the US. The task is fundamental to understanding emotional learning and has been used extensively to study the amygdala's role in fear acquisition and the prefrontal cortex's role in extinction.
+A neutral cue, such as a tone, a picture or a room, is repeatedly followed by an unpleasant event, such as a mild shock or a loud noise, while a second cue never is. The participant is not asked to do anything about it; fear shows in skin conductance, startle, heart rate, ratings or brain activity. Later phases present the cue without the event and test what is left, so the task shows how fear is learned, lost and returns.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants view a neutral stimulus (CS+) paired with an aversive unconditioned stimulus (US, typically mild shock or loud noise). Another stimulus (CS-) is never paired. Acquisition is followed by extinction (CS+ presented without US). Optional: A day or more after extinction the extinguished CS is tested again without the US to measure retention of extinction. Optional: A single reactivation presentation of the CS a day after acquisition is followed by extinction within a window of minutes to hours. Optional: After acquisition to one CS, cues differing from it by graded amounts are tested and fear is plotted against similarity.
+- Does: A neutral cue (CS+) is repeatedly paired with an unpleasant event (US, typically a mild shock or a loud noise). Another cue (CS-) is never paired with it. Acquisition is usually followed by extinction (the CS+ presented without the US). Optional: later phases test the retention of extinction, the return of fear after a change of setting or after unsignalled events, the effect of a reminder, or the spread of fear to similar cues.
+- Compares: Responses to the cue that predicts the unpleasant event against responses to a cue that does not.
 - Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
 - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
 - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
@@ -20,12 +21,8 @@ What every variation of the task has. The terms of the game are defined in the
 - Sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
 - Earned by: <a href="vocabulary.html#motivator-earned-by-nothing">nothing</a>
 - What: <a href="vocabulary.html#motivator-what-aversive">aversive</a>
-- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-- Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Real: Depends on the variation
 - Settings: <a href="vocabulary.html#setting-reward-probability">reward probability</a>
-- Material: A neutral visual cue or tone (CS+) paired with a mild shock or loud noise, and a second cue (CS-) that is never paired.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -61,6 +58,13 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
+- Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -69,59 +73,68 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-compound-cs-conditioning"></span>Compound CS Conditioning
-  - Two cues (a light and a tone) are presented together before the US and later tested as elements and as a compound.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+  - Two cues, such as a light and a tone, are presented together before the shock, and are later tested alone and as a compound.
+  - - Compares: Fear to each cue alone against fear to the two together.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 * - <span id="variation-contextual-conditioning"></span>Contextual Conditioning
-  - No discrete cue predicts the US; it arrives at unpredictable times within one of two settings, so the setting itself becomes the CS.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+  - No single cue predicts the shock. It comes at unpredictable times in one of two settings, such as two pictured scenes, so the setting itself comes to signal it, and fear is measured in each setting.
+  - - Compares: Fear in the setting where the shock can occur against the setting where it cannot.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
+* - <span id="variation-differential-fear-conditioning"></span>Differential Fear Conditioning
+  - A neutral shape or tone (the CS+) is repeatedly followed by a mild shock or a loud noise, and a second cue (the CS-) never is. In a later phase the CS+ is shown without the shock and the fear response fades.
+  - - Compares: Responses to the CS+ against the CS- during acquisition, and to the CS+ early against late in extinction.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
 * - <span id="variation-extinction-recall"></span>Extinction Recall
-  - A day or more after extinction the extinguished CS is tested again without the US to measure retention of extinction.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+  - A day or more after extinction, the extinguished cue is shown again without the shock, to see how much of the extinction is remembered.
+  - - Compares: Fear to the extinguished cue at the later test against fear at the end of extinction.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
     - Also engages: [Consolidation](../processes/long_term_memory.md#hed-consolidation)
 * - <span id="variation-generalization-gradient"></span>Generalization Gradient
-  - After acquisition to one CS, cues differing from it by graded amounts are tested and fear is plotted against similarity.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+  - After the cue is paired with the shock, cues that differ from it by graded amounts (for example circles of different sizes) are shown without it, and fear is plotted against how similar each cue is to the original.
+  - - Compares: Fear to cues that differ from the paired cue by increasing amounts.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-test">test</a>
 * - <span id="variation-instructed-vs-uninstructed"></span>Instructed vs. Uninstructed
-  - Some participants are told in advance which cue predicts the US, so the contingency is given verbally rather than learned by exposure.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
-    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
-* - <span id="variation-pavlovian-fear-conditioning-task-original-form"></span>Pavlovian Fear Conditioning Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+  - Some participants are told in advance which cue will be followed by the shock, so the link is given in words, while others learn it only by experiencing the pairings.
+  - - Compares: Fear to the cue in participants told the pairing against participants who learn it by experience.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
 * - <span id="variation-reconsolidation-paradigm"></span>Reconsolidation Paradigm
-  - A single reactivation presentation of the CS a day after acquisition is followed by extinction within a window of minutes to hours.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+  - A day after acquisition a single brief showing of the cue reminds the participant of the pairing, and extinction follows within minutes to hours; a later test shows whether the fear memory has changed.
+  - - Compares: Fear after extinction that begins within the window after the reminder against extinction at other times.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
     - Also engages: [Reconsolidation](../processes/long_term_memory.md#hed-reconsolidation)
 * - <span id="variation-reinstatement"></span>Reinstatement
-  - After extinction a few unsignalled USs are given and the CS is then tested, where fear returns.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+  - After extinction a few unsignalled shocks are given, and the cue is then shown again without a shock, where fear returns.
+  - - Compares: Fear to the cue after the unsignalled shocks against before them.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
 * - <span id="variation-renewal-context-change"></span>Renewal (Context Change)
-  - Acquisition in one setting, extinction in another, and the CS tested back in the original or a new setting where fear returns.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+  - The cue is paired with the shock in one setting and extinguished in another. It is then shown without the shock back in the original setting or in a new one, where fear returns.
+  - - Compares: Fear to the extinguished cue in the original or a new setting against in the setting where it was extinguished.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
@@ -148,7 +161,7 @@ The forms of the task that studies use, each described in full.
 
 ## External links
 
-- Cognitive Atlas: [pavlovian conditioning task](https://www.cognitiveatlas.org/task/id/trm_4c898acd1f28e) (close match)
+- Cognitive Atlas: [pavlovian conditioning task](https://www.cognitiveatlas.org/task/id/trm_4c898acd1f28e)
 
 - CogPO: [Classical Conditioning Paradigm](http://www.wiki.cogpo.org/index.php?title=Classical_Conditioning_Paradigm) (close match)
 

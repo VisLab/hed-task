@@ -35,7 +35,7 @@ Two Japanese characters appear side by side and the participant presses the left
 
 ### Relation to the catalog
 
-**Base form of [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md).** This is the probabilistic selection task of Frank et al. (2004), the catalog task's source, adapted for ERPs by running training and test three times with new characters. The computed differences (Hiragana as asian_characters against the catalog's symbols; interleaved pairs) describe the same procedure, not a change to it.
+**Base form of [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md).** This is the probabilistic selection task of Frank et al. (2004), the catalog task's source, adapted for ERPs by running training and test three times with new characters. The computed differences (Hiragana as asian_characters against the catalog's symbols; interleaved pairs) describe the same procedure, not a change to it.
 
 The model differs from the base form on 2 answers; they are marked in the table below.
 
@@ -145,6 +145,6 @@ Not stated in the paper: how many training blocks were run or allowed before the
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Probabilistic selection task (probabilistic cognitive reinforcement learning task): 1 answers are still `assumed`
-- Probabilistic selection task (probabilistic cognitive reinforcement learning task): 2 differences from the base form of hedtsk_probabilistic_selection
+- Probabilistic selection task (probabilistic cognitive reinforcement learning task): 2 differences from the base form of hedtsk_probabilistic_reward_learning
 - Probabilistic selection task (probabilistic cognitive reinforcement learning task):   facet stimulus_type: ['asian_characters', 'symbols'], catalog ['symbols']
 - Probabilistic selection task (probabilistic cognitive reinforcement learning task):   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']

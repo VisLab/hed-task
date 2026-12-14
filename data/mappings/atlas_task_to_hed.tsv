@@ -175,7 +175,7 @@ trm_4f24189031a4a	cyberball task	153		paradigm	none						Experimental paradigm w
 tsk_eDDTJCIrL19Qj	Daily Inventory of Stressful Events (DISE)	674	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_4c898b4b463aa	deception task	86	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4c898b8c2d071	deductive reasoning task	84	6	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_5023ef8eab626	delay conditioning	262	1	paradigm	close	task	hedtsk_pavlovian_fear_conditioning	Pavlovian Fear Conditioning Task			Atlas entry is delay conditioning in general, not fear-specific. Atlas entry names Delay Conditioning, recorded here as the standard form.
+trm_5023ef8eab626	delay conditioning	262	1	paradigm	close	task	hedtsk_pavlovian_conditioning	Pavlovian Conditioning Task			Atlas entry is delay conditioning in general, not fear-specific. Atlas entry names Delay Conditioning, recorded here as the standard form.
 trm_566748c929afc	Delay Discounting Titration	453		paradigm	close	task	hedtsk_delay_discounting	Delay Discounting Task			Titration procedure
 trm_5736095d91380	delayed intention task	229	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_4a57abb9499e3	delayed match to sample task	226	7	paradigm	exact	task	hedtsk_delayed_match_to_sample	Delayed Match-to-Sample Task			Primary match from hed_task_to_atlas.tsv
@@ -183,7 +183,7 @@ trm_4fba85a597ca9	delayed memory task	197	2	paradigm	none						Experimental para
 tsk_4a57abb9499f1	delayed nonmatch to sample task	234	3	paradigm	close	task	hedtsk_delayed_match_to_sample	Delayed Match-to-Sample Task			Non-match rule
 tsk_4a57abb9499ff	delayed recall test	154	4	paradigm	close	task	hedtsk_free_recall	Free Recall Task			Delayed recall
 trm_4dadbdd0b2b8c	delayed response task	28		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4e8dd3831f0cc	deterministic classification	173	7	paradigm	close	task	hedtsk_probabilistic_classification_learning	Probabilistic Classification Learning Task			Atlas definition describes feedback-driven classification learning in general. Atlas entry names Deterministic Version, recorded here as a manipulation of this task.
+trm_4e8dd3831f0cc	deterministic classification	173	7	paradigm	close	task	hedtsk_category_learning	Category Learning Task			Atlas definition describes feedback-driven classification learning in general. Atlas entry names Deterministic Version, recorded here as a manipulation of this task.
 trm_5519c2d8d7b1d	Deviance Detection	55	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4d559d2703bae	devil's task	443	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da87e9c79847	dichotic listening task	139	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -207,7 +207,7 @@ trm_4c898be57fcbc	drawing	64	2	paradigm	none						Generic drawing, not mirror tr
 trm_4fbd2e5614028	drawing from memory task	95		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4e5e7ac84c2e5	dual sensitization	196	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da634216ebbc	dual-task paradigm	45	3	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4ebc98cc77e7b	dual-task weather prediction	500	13	paradigm	close	task	hedtsk_probabilistic_classification_learning	Probabilistic Classification Learning Task			Dual-task weather prediction
+trm_4ebc98cc77e7b	dual-task weather prediction	500	13	paradigm	close	task	hedtsk_category_learning	Category Learning Task			Dual-task weather prediction
 trm_56a9166421494	duckworth's short grit scale	213	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_5298e7a465b41	Early Childhood Behavioral Questionnaire	363	11	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_5298ed1336e43	Early Development Interview (EDI)	250	4	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -531,7 +531,7 @@ trm_4c8991fadfe01	passive listening	221	2	paradigm	none						Experimental paradi
 trm_4c899211a965c	passive viewing	383	1	paradigm	related	task	hedtsk_affective_picture_viewing	Affective Picture Viewing Task			Generic passive viewing, not affective specifically
 tsk_Y0LwjRqYtJSQO	Patient health questionnaire (PHQ-9)	19		questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_4da86cb034ff6	pattern comparison task	382	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4c898acd1f28e	pavlovian conditioning task	450	5	paradigm	close	task	hedtsk_pavlovian_fear_conditioning	Pavlovian Fear Conditioning Task			Primary match from hed_task_to_atlas.tsv
+trm_4c898acd1f28e	pavlovian conditioning task	450	5	paradigm	exact	task	hedtsk_pavlovian_conditioning	Pavlovian Conditioning Task			Pavlovian conditioning in general, the scope of the renamed task
 trm_5262d903ae91d	PDD Behavior Inventory	653	8	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_5266bebe14d2e	Peabody Picture Vocabulary Test	128	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_osfnJ7DNe8DB0	Pearlin Mastery Scale	402	2	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
@@ -577,10 +577,10 @@ tsk_4a57abb949d17	Posner cueing task	309	5	paradigm	exact	task	hedtsk_posner_spa
 trm_553e6b8e33da4	predictive-inference helicopter task	722		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_5266bc6473fd8	Preschool Language Scale	190	2	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 tsk_KRl3zbyaJcKWM	prisoner's dilemma (PD)	1366		paradigm	exact	task	hedtsk_prisoners_dilemma	Prisoner's Dilemma Task			Primary match from hed_task_to_atlas.tsv
-trm_4cacf22a22d80	Probabilistic classification task	386	9	paradigm	exact	task	hedtsk_probabilistic_classification_learning	Probabilistic Classification Learning Task			Primary match from hed_task_to_atlas.tsv
+trm_4cacf22a22d80	Probabilistic classification task	386	9	paradigm	exact	task	hedtsk_category_learning	Category Learning Task			Primary match from hed_task_to_atlas.tsv
 trm_4d54b61a14a14	Probabilistic gambling task	454	1	paradigm	close	task	hedtsk_risky_choice	Risky Choice Task			Choice among gambles of stated probability
-trm_4da6318f7381b	probabilistic reversal learning task	142	1	paradigm	close	task	hedtsk_reversal_learning	Reversal Learning Task			Probabilistic variant
-trm_5667483dcc371	Probabilistic Selection Task	1316	1	paradigm	exact	task	hedtsk_probabilistic_selection	Probabilistic Selection Task			Primary match from hed_task_to_atlas.tsv
+trm_4da6318f7381b	probabilistic reversal learning task	142	1	paradigm	close	task	hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task			Probabilistic reversal: the reversal forms of the Probabilistic Reward Learning Task
+trm_5667483dcc371	Probabilistic Selection Task	1316	1	paradigm	exact	variant	hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task	hedvar_probabilistic_reward_learning__original_form	Symbol-Pair PST	The Symbol-Pair PST variation of the Probabilistic Reward Learning Task
 trm_4f241325579c6	problem solving task	57		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4f244860c702c	prospective memory task	187		paradigm	exact	task	hedtsk_prospective_memory	Prospective Memory Task			Primary match from hed_task_to_atlas.tsv
 tsk_VokAidevRX1Vs	prospective sequential decision making task	423		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -624,8 +624,8 @@ trm_4c8a834779883	rest eyes open	102		paradigm	exact	task	hedtsk_rest	Rest Task	
 trm_558c4d3105abf	retinotopic mapping task	187		imaging_protocol	none						Imaging protocol label, not an experimental paradigm
 trm_551b0fd03d7d8	retinotopic representation	4	1	imaging_protocol	none						Imaging protocol label, not an experimental paradigm
 trm_4da87f81bc2c8	retrieval-induced forgetting task	28		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-tsk_4a57abb949d4e	reversal learning task	337	2	paradigm	exact	task	hedtsk_reversal_learning	Reversal Learning Task			Primary match from hed_task_to_atlas.tsv
-trm_5181fb7bf350b	reversal weather prediction	545		paradigm	close	task	hedtsk_probabilistic_classification_learning	Probabilistic Classification Learning Task			Reversal weather prediction
+tsk_4a57abb949d4e	reversal learning task	337	2	paradigm	exact	variant	hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task	hedvar_probabilistic_reward_learning__two_stimulus_reversal	Two-Stimulus Reversal	The Two-Stimulus Reversal variation of the Probabilistic Reward Learning Task
+trm_5181fb7bf350b	reversal weather prediction	545		paradigm	close	task	hedtsk_category_learning	Category Learning Task			Reversal weather prediction
 trm_4da88ae0f2952	Rey Auditory Verbal Learning Task	591	1	paradigm	exact	variant	hedtsk_free_recall	Free Recall Task	hedvar_free_recall__ravlt	RAVLT	The RAVLT variation of the Free Recall Task
 trm_4da880396c76b	Rey-Ostereith Complex Figure Test	28		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4da8914987ee2	Reynell Developmental Language Scales	270	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
@@ -678,7 +678,7 @@ tsk_4a57abb949dbb	Simon task	264	7	paradigm	exact	task	hedtsk_simon	Simon Task		
 tsk_4a57abb949dc8	simple reaction time task	436	2	paradigm	related	task	hedtsk_serial_reaction_time	Serial Reaction Time Task			Simple RT is a component, not the SRT paradigm
 trm_551f0b9654d23	Simple span task	175	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_55c686e0824e8	Single item food choice task	1731	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-trm_4ebc728326a13	single-task weather prediction 	448	9	paradigm	close	task	hedtsk_probabilistic_classification_learning	Probabilistic Classification Learning Task			Single-task weather prediction
+trm_4ebc728326a13	single-task weather prediction 	448	9	paradigm	close	task	hedtsk_category_learning	Category Learning Task			Single-task weather prediction
 trm_4fbd2af083332	size match task	79		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_553e88a66b676	social bargaining fMRI task	592		imaging_protocol	none						Imaging protocol label, not an experimental paradigm
 trm_550b557e5f90e	social cognition (theory of mind) fMRI task paradigm	1111	7	imaging_protocol	none						Imaging protocol label, not an experimental paradigm
@@ -770,7 +770,7 @@ trm_4e6112759926e	tonic pain stimulation	236	1	physiological	none						Physiolog
 trm_4da87e7282f92	Tower of Hanoi	308	3	paradigm	exact	variant	hedtsk_tower	Tower Task	hedvar_tower__tower_of_hanoi	Tower of Hanoi	The Tower of Hanoi variation of the Tower Task
 trm_4da87e439c411	Tower of London	138	2	paradigm	exact	variant	hedtsk_tower	Tower Task	hedvar_tower__original_form	Tower of London	The Tower of London variation of the Tower Task
 trm_5696bcf1b5c64	Tower of London Imagine	149		paradigm	close	task	hedtsk_tower	Tower Task			Imagined-move variant
-trm_4a3fd79d0b3d7	trace conditioning	168	1	paradigm	close	task	hedtsk_pavlovian_fear_conditioning	Pavlovian Fear Conditioning Task			Atlas entry is trace conditioning in general, not fear-specific. Atlas entry names Trace Conditioning, recorded here as a manipulation of this task.
+trm_4a3fd79d0b3d7	trace conditioning	168	1	paradigm	close	task	hedtsk_pavlovian_conditioning	Pavlovian Conditioning Task			Atlas entry is trace conditioning in general, not fear-specific. Atlas entry names Trace Conditioning, recorded here as a manipulation of this task.
 tsk_4a57abb949ec0	Trail Making Test A and B	466	3	paradigm	exact	task	hedtsk_trail_making	Trail Making Task			Primary match from hed_task_to_atlas.tsv
 trm_551f1491a2fe8	Transitive inference task	323	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_56aa9833c4be2	treatment self-regulation questionnaire	517		questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task

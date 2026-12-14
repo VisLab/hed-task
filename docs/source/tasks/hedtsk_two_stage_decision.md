@@ -5,30 +5,26 @@
 
 **Also known as:** Two-Step Task, Daw Task, MB/MF Task
 
-Participants make two sequential choices per trial. The first-stage choice leads (with fixed transition probabilities - 70% common, 30% rare) to one of two second-stage states, each containing its own pair of options. Second-stage options yield rewards with slowly drifting probabilities. Daw et al. (2011) designed this task to dissociate model-based reinforcement learning (using knowledge of the transition structure to plan) from model-free reinforcement learning (repeating previously rewarded actions regardless of transition type). The diagnostic signature is the interaction between reward and transition type on subsequent first-stage choices: model-based agents show opposite stay/switch patterns after common vs. rare transitions, while model-free agents show the same pattern regardless of transition type.
+On each trial the participant makes two choices in a row. The first choice leads, with fixed probabilities that make one outcome common and the other rare, to one of two second-stage states, each with its own pair of options that pay out with slowly changing probabilities. Whether the first choice is repeated after a reward that followed a common or a rare transition shows whether choices rely on a model of the task's structure or only on what was rewarded before.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: First stage: choose between two options that lead probabilistically (70/30) to one of two second-stage choice sets. Second stage: choose between two options with drifting reward probabilities. This separates model-based from model-free learning. Optional: After learning, the reward in one second-stage state is declared worthless and first-stage choice is retested.
+- Does: First stage: choose between two options that lead probabilistically (for example 70/30) to one of two second-stage choice sets. Second stage: choose between two options whose reward probabilities change slowly. Whether the first choice is repeated after a reward, by type of transition, separates model-based from model-free learning. Optional: after learning, the reward in one second-stage state is declared worthless and the first-stage choice is retested.
+- Compares: Repeating a first-stage choice after a reward that followed a common transition against after a reward that followed a rare one.
 - Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
 - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-drifting">drifting</a>
-- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
+- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-stage">two stage</a>
 - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
 - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore vs exploit</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-- Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+- Sign: Depends on the variation
 - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-- What: <a href="vocabulary.html#motivator-what-money">money</a>
-- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- What: Depends on the variation
+- Real: Depends on the variation
 - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
-- Material: A pair of first-stage options leading by common (70%) or rare (30%) transitions to one of two second-stage pairs whose reward probabilities drift slowly.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -59,6 +55,16 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -67,28 +73,32 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-devaluation-manipulation"></span>Devaluation Manipulation
-  - After learning, the reward in one second-stage state is declared worthless and the first-stage choice is tested again.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+  - After learning, the reward in one second-stage state is declared worthless, and the participant chooses at the first stage again, showing whether choices follow the changed value of the outcome.
+  - - Compares: First-stage choices that lead to the devalued state against those that lead to the still valuable one.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-devaluation">devaluation</a>, <a href="vocabulary.html#phase-test">test</a>
     - Also engages: [Goal-directed behavior](../processes/associative_learning_and_reinforcement.md#hed-goal-directed-behavior)
-* - <span id="variation-shortened-simplified-versions"></span>Shortened/Simplified Versions
-  - Fewer trials, fewer options or a cover story (spaceships and planets) for children or patients; trial count is not a listed manipulation of this task.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-patients">patients</a>
-* - <span id="variation-two-stage-decision-task-original-form"></span>Two-Stage Decision Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+* - <span id="variation-drifting-reward-two-stage"></span>Drifting-Reward Two-Stage
+  - Each trial has two choices. A first choice between two options leads by a common (70%) or a rare (30%) transition to one of two second-stage pairs, and the second choice in that pair pays out with a probability that drifts slowly.
+  - - Compares: Repeating the first-stage choice after a rewarded common transition against after a rewarded rare transition.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-shortened-simplified-versions"></span>Shortened/Simplified Versions
+  - A shorter version for children or patients, with fewer trials or options or a cover story such as spaceships and planets, but with the same two chained choices.
+  - - Compares: Repeating the first-stage choice after a rewarded common transition against after a rewarded rare one, in the simplified version.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-patients">patients</a>
 * - <span id="variation-two-stage-with-instructed-knowledge"></span>Two-Stage with Instructed Knowledge
-  - The transition probabilities are taught before the task, while the second-stage reward probabilities are still learned by experience.
-  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+  - The transition probabilities are explained before the task, while the second-stage reward probabilities still have to be learned from experience.
+  - - Compares: Model-based choice when the transitions are told against when they must be learned.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 
 ## Studies compared with this task
 
-- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Two-world reward learning task (dataset label rew): new variant; 5 differences (draft model)
+- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Two-world reward learning task (dataset label rew): new variant; 6 differences (draft model)
 
 ## Key references
 

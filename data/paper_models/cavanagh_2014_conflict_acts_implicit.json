@@ -767,7 +767,7 @@
       "combined_with": [
         {
           "game_type": "choose_for_payoff",
-          "task": "hedtsk_probabilistic_selection",
+          "task": "hedtsk_probabilistic_reward_learning",
           "how": "inserted",
           "note": "After each training block, a testing phase of two-alternative choices between the four stimuli: pick the most rewarding one (48 trials, 3000 ms deadline). Feedback in this test is not stated."
         }
@@ -1112,7 +1112,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_simon",
         "hedvar_id": "",
-        "note": "The training phase meets the Simon inclusion test (color rule, irrelevant left or right side, spatially mapped buttons). It adds a stimulus-specific points schedule tied to congruency and a forced-choice value test after each block, which no Simon variant has; the test is the transfer phase of hedtsk_probabilistic_selection, recorded under combined_with. This is the original study of the task; Cavanagh et al. (2017) ran a faster, easier version with Parkinson's patients. The README of on003518 describes the dataset as this task."
+        "note": "The training phase meets the Simon inclusion test (color rule, irrelevant left or right side, spatially mapped buttons). It adds a stimulus-specific points schedule tied to congruency and a forced-choice value test after each block, which no Simon variant has; the test is the transfer phase of hedtsk_probabilistic_reward_learning, recorded under combined_with. This is the original study of the task; Cavanagh et al. (2017) ran a faster, easier version with Parkinson's patients. The README of on003518 describes the dataset as this task."
       },
       "processes": [
         {
