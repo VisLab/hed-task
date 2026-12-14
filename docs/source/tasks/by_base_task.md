@@ -9,7 +9,7 @@ explains the parts.
 
 ## Respond under a rule
 
-A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 40 tasks.
+A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 38 tasks.
 
 ### [AX Continuous Performance](hedtsk_ax_continuous_performance.md)
 
@@ -48,17 +48,6 @@ Base game `respond_to_rule`. Same base game as [Facial Expression Judgment Task]
 - <a href="hedtsk_biological_motion_perception.html#variation-gender-identity-discrimination">Gender/Identity Discrimination</a>
 - <a href="hedtsk_biological_motion_perception.html#variation-emotion-from-body-motion">Emotion from Body Motion</a>
 - <a href="hedtsk_biological_motion_perception.html#variation-partial-occluded-displays">Partial/Occluded Displays</a>
-
-### [Category Learning](hedtsk_category_learning.md)
-
-Base game `respond_to_rule[rule_source=learned_from_feedback]`. *Where does the rule come from?* The player works the rule out from right-or-wrong feedback.
-
-- <a href="hedtsk_category_learning.html#variation-weather-prediction">Weather Prediction</a>
-- <a href="hedtsk_category_learning.html#variation-information-integration-category-learning">Information-Integration Category Learning</a>
-- <a href="hedtsk_category_learning.html#variation-rule-based-category-learning-comparison">Rule-Based Category Learning (comparison)</a>
-- <a href="hedtsk_category_learning.html#variation-feedback-vs-observation-learning">Feedback vs. Observation Learning</a>
-- <a href="hedtsk_category_learning.html#variation-transfer-test-variants">Transfer Test Variants</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
-- <a href="hedtsk_category_learning.html#variation-cause-outcome-prediction">Cause-Outcome Prediction</a> - another game: combined with <a href="vocabulary.html#game-study-then-test">study then test</a> (inserted)
 
 ### [Contextual Cueing](hedtsk_contextual_cueing.md)
 
@@ -320,17 +309,6 @@ Base game `respond_to_rule`. Same base game as [Biological Motion Perception Tas
 - <a href="hedtsk_reading_the_mind_in_the_eyes.html#variation-reading-the-mind-in-the-eyes-task-original-form">Reading the Mind in the Eyes Task, original form</a>
 - <a href="hedtsk_reading_the_mind_in_the_eyes.html#variation-dynamic-eyes">Dynamic Eyes</a>
 - <a href="hedtsk_reading_the_mind_in_the_eyes.html#variation-full-face-vs-eyes-only">Full-Face vs. Eyes-Only</a>
-
-### [Rule Shifting](hedtsk_wisconsin_card_sorting.md)
-
-Base game `respond_to_rule[competitor=previous_rule,rule_source=learned_from_feedback,rule_stability=shifts_unsignalled]`. *What competes with the correct response?* The rule that was in force a moment ago still favours its own response. *Where does the rule come from?* The player works the rule out from right-or-wrong feedback. *Does the rule change during play?* The rule changes without warning and the player finds out from feedback.
-
-- <a href="hedtsk_wisconsin_card_sorting.html#variation-wisconsin-card-sorting-test">Wisconsin Card Sorting Test</a>
-- <a href="hedtsk_wisconsin_card_sorting.html#variation-modified-wcst-with-explicit-cues">Modified WCST with Explicit Cues</a> - another game: rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a> (base: shifts unsignalled)
-- <a href="hedtsk_wisconsin_card_sorting.html#variation-berg-card-sorting-test">Berg Card Sorting Test</a>
-- <a href="hedtsk_wisconsin_card_sorting.html#variation-intra-extra-dimensional-set-shifting-ied">Intra-/Extra-Dimensional Set Shifting (IED)</a>
-- <a href="hedtsk_wisconsin_card_sorting.html#variation-reversal-only-wcst">Reversal-Only WCST</a>
-- <a href="hedtsk_wisconsin_card_sorting.html#variation-probabilistic-wcst">Probabilistic WCST</a>
 
 ### [Sensory Masking](hedtsk_sensory_masking.md)
 
@@ -666,7 +644,18 @@ Base game `study_then_test[cycles=learn_to_criterion,studied_material=pairs]`. *
 
 ## Choose for a payoff
 
-The player picks an option, sees what it pays, and picks again. Game type <a href="vocabulary.html#game-choose-for-payoff">choose for payoff</a>; 9 tasks.
+The player picks an option, sees what it pays or whether it was right, and picks again. Game type <a href="vocabulary.html#game-choose-for-payoff">choose for payoff</a>; 11 tasks.
+
+### [Category Learning](hedtsk_category_learning.md)
+
+Base game `choose_for_payoff[option_set=stimulus_dependent,tradeoff=probability_learning]`. *What are the options?* Which option is right depends on the stimulus shown on the trial (the card's color, shape or number; the category of the stimulus). *What is traded against what?* Learning which option pays most often.
+
+- <a href="hedtsk_category_learning.html#variation-weather-prediction">Weather Prediction</a>
+- <a href="hedtsk_category_learning.html#variation-information-integration-category-learning">Information-Integration Category Learning</a> - another game: tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-rule-learning">rule learning</a> (base: probability learning)
+- <a href="hedtsk_category_learning.html#variation-rule-based-category-learning-comparison">Rule-Based Category Learning (comparison)</a> - another game: tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-rule-learning">rule learning</a> (base: probability learning)
+- <a href="hedtsk_category_learning.html#variation-feedback-vs-observation-learning">Feedback vs. Observation Learning</a>
+- <a href="hedtsk_category_learning.html#variation-transfer-test-variants">Transfer Test Variants</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
+- <a href="hedtsk_category_learning.html#variation-cause-outcome-prediction">Cause-Outcome Prediction</a> - another game: combined with <a href="vocabulary.html#game-study-then-test">study then test</a> (inserted)
 
 ### [Deck Gambling](hedtsk_iowa_gambling.md)
 
@@ -729,7 +718,7 @@ Base game `choose_for_payoff[option_set=stimulus_pairs,tradeoff=probability_lear
 - <a href="hedtsk_probabilistic_reward_learning.html#variation-symbol-pair-pst">Symbol-Pair PST</a>
 - <a href="hedtsk_probabilistic_reward_learning.html#variation-gain-only-and-loss-only-variants">Gain-Only and Loss-Only Variants</a>
 - <a href="hedtsk_probabilistic_reward_learning.html#variation-two-stimulus-reversal">Two-Stimulus Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed); no phases
-- <a href="hedtsk_probabilistic_reward_learning.html#variation-multi-dimensional-reversal">Multi-Dimensional Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed); no phases
+- <a href="hedtsk_probabilistic_reward_learning.html#variation-multi-dimensional-reversal">Multi-Dimensional Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed); tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-rule-learning">rule learning</a> (base: probability learning); no phases
 - <a href="hedtsk_probabilistic_reward_learning.html#variation-reward-vs-punishment-reversal">Reward vs. Punishment Reversal</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed); no phases
 - <a href="hedtsk_probabilistic_reward_learning.html#variation-pst-with-volatility">PST with Volatility</a> - another game: contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a> (base: fixed)
 
@@ -738,6 +727,17 @@ Base game `choose_for_payoff[option_set=stimulus_pairs,tradeoff=probability_lear
 Base game `choose_for_payoff[option_set=two_described,outcome_knowledge=described]`. *What are the options?* Two options whose payoffs are stated. *How does the player learn what pays?* The player is told what each option pays before choosing.
 
 - <a href="hedtsk_risky_choice.html#variation-probabilistic-discounting">Probabilistic Discounting</a>
+
+### [Rule Shifting](hedtsk_wisconsin_card_sorting.md)
+
+Base game `choose_for_payoff[contingency_stability=rule_shift,option_set=stimulus_dependent,tradeoff=rule_learning]`. *Does what pays change?* What decides which option is right moves to another feature of the stimulus, without warning. *What are the options?* Which option is right depends on the stimulus shown on the trial (the card's color, shape or number; the category of the stimulus). *What is traded against what?* Finding out from feedback which features of the stimulus decide which option is right.
+
+- <a href="hedtsk_wisconsin_card_sorting.html#variation-wisconsin-card-sorting-test">Wisconsin Card Sorting Test</a>
+- <a href="hedtsk_wisconsin_card_sorting.html#variation-modified-wcst-with-explicit-cues">Modified WCST with Explicit Cues</a> - another game: contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-change-signal">change signal</a> (base: none)
+- <a href="hedtsk_wisconsin_card_sorting.html#variation-berg-card-sorting-test">Berg Card Sorting Test</a>
+- <a href="hedtsk_wisconsin_card_sorting.html#variation-intra-extra-dimensional-set-shifting-ied">Intra-/Extra-Dimensional Set Shifting (IED)</a> - another game: option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a> (base: stimulus dependent)
+- <a href="hedtsk_wisconsin_card_sorting.html#variation-reversal-only-wcst">Reversal-Only WCST</a>
+- <a href="hedtsk_wisconsin_card_sorting.html#variation-probabilistic-wcst">Probabilistic WCST</a>
 
 ### [Sequential Risk-Taking](hedtsk_balloon_analog_risk.md)
 

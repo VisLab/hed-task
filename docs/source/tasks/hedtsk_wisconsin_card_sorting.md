@@ -14,14 +14,12 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: Cards or stimuli vary on several features, and the participant sorts or chooses by a rule that is not announced. Feedback after each response is the only way to find the rule; the rule then changes, with or without a signal, and the participant has to find the new one.
 - Compares: Responses after a rule change, which may keep the old rule, against responses under the rule that was just found.
-- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
-- Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-previous-rule">previous rule</a>
-- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
-- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-learned-from-feedback">learned from feedback</a>
-- Rule stability: Depends on the variation
-- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
-- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
+- Contingency cue: Depends on the variation
+- Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-rule-shift">rule shift</a>
+- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-dependent">stimulus dependent</a>
+- Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+- Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-rule-learning">rule learning</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>
 
@@ -73,35 +71,30 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-berg-card-sorting-test"></span>Berg Card Sorting Test
   - A simpler card-sorting test with fewer cards and sorting features that never overlap; the participant finds the rule from feedback and the rule changes without warning. It can be given on a computer.
   - - Compares: Sorts that keep the old rule after a silent rule change against sorts under the rule just found.
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-shifts-unsignalled">shifts unsignalled</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
 * - <span id="variation-intra-extra-dimensional-set-shifting-ied"></span>Intra-/Extra-Dimensional Set Shifting (IED)
   - On a touch screen the participant sees two shapes or lines and learns from feedback which one is correct. After each learned stage the rule changes without warning, first within the same feature (another shape) and then to a different feature (lines instead of shapes).
   - - Compares: Shifts to a different feature against shifts within the same feature.
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-shifts-unsignalled">shifts unsignalled</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
 * - <span id="variation-modified-wcst-with-explicit-cues"></span>Modified WCST with Explicit Cues
   - The participant sorts cards by a hidden rule found from feedback, as in the standard test, but is told when the rule changes, and sometimes which rules are possible, though not which rule now holds.
   - - Compares: Sorts after a signalled rule change against sorts under the rule just found.
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
+    - Contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-change-signal">change signal</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
 * - <span id="variation-probabilistic-wcst"></span>Probabilistic WCST
   - The feedback is wrong on some trials, so a 'wrong' may be noise rather than a change of rule, and the participant has to decide when the rule has really changed.
   - - Compares: Sorts after misleading feedback against sorts after correct feedback, and after real rule changes.
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-shifts-unsignalled">shifts unsignalled</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
 * - <span id="variation-reversal-only-wcst"></span>Reversal-Only WCST
   - Only two sorting rules are used, so that every silent rule change makes the participant go back to the other rule, instead of finding a new one among three.
   - - Compares: Sorts after a reversal to the other rule against sorts under the rule just found.
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-shifts-unsignalled">shifts unsignalled</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Also engages: [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
 * - <span id="variation-wisconsin-card-sorting-test"></span>Wisconsin Card Sorting Test
   - The participant sorts cards, which differ in the color, shape and number of their symbols, under one of four reference cards and is told only 'right' or 'wrong'. After a run of correct sorts the rule changes with no warning, and the participant must find the new one.
   - - Compares: Sorts that keep the old rule after a silent rule change against sorts under the rule just found.
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-shifts-unsignalled">shifts unsignalled</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
 ```
 

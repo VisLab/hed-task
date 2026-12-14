@@ -5,7 +5,7 @@
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-reference">Is something held in mind to compare against?</a> | `none` | `held_in_mind` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-response-demand">Must the player ever hold back?</a> | `always_respond` | `withhold_on_some`, `cancel_on_signal`, `covert_response`, `respond_opposite` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-asks">What does the rule ask about each stimulus?</a> | `classify` | `detect`, `compare`, `localize`, `generate`, `identify`, `count` |
-| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-source">Where does the rule come from?</a> | `instructed` | `hidden_regularity`, `learned_from_feedback` |
+| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-source">Where does the rule come from?</a> | `instructed` | `hidden_regularity` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-stability">Does the rule change during play?</a> | `fixed` | `changes_by_block`, `shifts_unsignalled`, `switches_on_cue` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-stream">How do the stimuli arrive?</a> | `discrete_trials` | `continuous`, `rapid_stream` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate">How often does the target stimulus, the stimulus that calls for the main response, occur?</a> | `frequent` | `balanced`, `rare` |
@@ -18,11 +18,11 @@
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-instruction">What is the player told to remember?</a> | `remember_all` | `remember_or_forget_by_cue` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-job">What does the player do while studying?</a> | `view` | `incidental_judgment`, `self_reference_judgment` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-test-form">What form does the test take?</a> | `cued_recall` | `forced_choice`, `free_recall`, `serial_recall`, `old_new`, `old_new_remember_know`, `same_changed`, `source_attribution` |
-| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-contingency-cue">Does a cue say which payoffs are in force?</a> | `none` | `per_trial_cue` |
-| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-contingency-stability">Does what pays change?</a> | `fixed` | `drifting`, `reversal` |
-| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-option-set">What are the options?</a> | `k_hidden_outcome` | `stimulus_pairs`, `two_described`, `one_option_with_stop`, `two_stage` |
+| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-contingency-cue">Does a cue say which payoffs are in force?</a> | `none` | `per_trial_cue`, `change_signal` |
+| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-contingency-stability">Does what pays change?</a> | `fixed` | `drifting`, `reversal`, `rule_shift` |
+| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-option-set">What are the options?</a> | `k_hidden_outcome` | `stimulus_pairs`, `two_described`, `one_option_with_stop`, `two_stage`, `stimulus_dependent` |
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-outcome-knowledge">How does the player learn what pays?</a> | `experienced` | `described` |
-| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-tradeoff">What is traded against what?</a> | `amount_vs_risk` | `amount_vs_effort`, `explore_vs_exploit`, `probability_learning`, `amount_vs_delay` |
+| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-tradeoff">What is traded against what?</a> | `amount_vs_risk` | `amount_vs_effort`, `explore_vs_exploit`, `probability_learning`, `amount_vs_delay`, `rule_learning` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-exit-option">Can a player opt out?</a> | `none` | `available` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-move-order">In what order?</a> | `sequential` | `simultaneous` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-partner">Who is the other player?</a> | `human` | `computer`, `group` |

@@ -22317,9 +22317,10 @@
       ],
       "comparison": "Learning of the link between cues and outcome from feedback, compared between category structures, feedback types and stages of learning."
     },
-    "game_type": "respond_to_rule",
+    "game_type": "choose_for_payoff",
     "rules": {
-      "rule_source": "learned_from_feedback"
+      "option_set": "stimulus_dependent",
+      "tradeoff": "probability_learning"
     },
     "motivators": {
       "incentive": [
@@ -22389,7 +22390,10 @@
         "material": "Shapes that vary continuously on two or more dimensions, with categories defined by combining them.",
         "candidates": [
           "cand_uncaptured__probabilistic_classification_learning_task__information_integration_category_learning"
-        ]
+        ],
+        "rules": {
+          "tradeoff": "rule_learning"
+        }
       },
       {
         "variant_id": "hedvar_category_learning__rule_based_category_learning_comparison",
@@ -22423,7 +22427,10 @@
         ],
         "candidates": [
           "cand_uncaptured__probabilistic_classification_learning_task__rule_based_category_learning_comparison"
-        ]
+        ],
+        "rules": {
+          "tradeoff": "rule_learning"
+        }
       },
       {
         "variant_id": "hedvar_category_learning__feedback_vs_observation_learning",
@@ -22961,7 +22968,8 @@
         "description": "Stimuli differ on several features, of which only one predicts reward. A reversal can switch the rewarded value within that feature or move reward to a different feature altogether.",
         "comparison": "Errors after a reversal within the rewarded feature against after a switch to another feature.",
         "rules": {
-          "contingency_stability": "reversal"
+          "contingency_stability": "reversal",
+          "tradeoff": "rule_learning"
         },
         "motivators": {
           "sign": "gain",
@@ -36192,10 +36200,11 @@
       ],
       "comparison": "Responses after a rule change, which may keep the old rule, against responses under the rule that was just found."
     },
-    "game_type": "respond_to_rule",
+    "game_type": "choose_for_payoff",
     "rules": {
-      "competitor": "previous_rule",
-      "rule_source": "learned_from_feedback"
+      "contingency_stability": "rule_shift",
+      "option_set": "stimulus_dependent",
+      "tradeoff": "rule_learning"
     },
     "motivators": {
       "incentive": [
@@ -36215,9 +36224,6 @@
         "name": "Wisconsin Card Sorting Test",
         "description": "The participant sorts cards, which differ in the color, shape and number of their symbols, under one of four reference cards and is told only 'right' or 'wrong'. After a run of correct sorts the rule changes with no warning, and the participant must find the new one.",
         "comparison": "Sorts that keep the old rule after a silent rule change against sorts under the rule just found.",
-        "rules": {
-          "rule_stability": "shifts_unsignalled"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -36242,9 +36248,6 @@
         "name": "Modified WCST with Explicit Cues",
         "description": "The participant sorts cards by a hidden rule found from feedback, as in the standard test, but is told when the rule changes, and sometimes which rules are possible, though not which rule now holds.",
         "comparison": "Sorts after a signalled rule change against sorts under the rule just found.",
-        "rules": {
-          "rule_stability": "switches_on_cue"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -36262,16 +36265,16 @@
             "young_adults"
           ]
         },
-        "material": "Cards that vary in the color, shape and number of their symbols, sorted against four reference cards, with a signal at each rule change."
+        "material": "Cards that vary in the color, shape and number of their symbols, sorted against four reference cards, with a signal at each rule change.",
+        "rules": {
+          "contingency_cue": "change_signal"
+        }
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__berg_card_sorting",
         "name": "Berg Card Sorting Test",
         "description": "A simpler card-sorting test with fewer cards and sorting features that never overlap; the participant finds the rule from feedback and the rule changes without warning. It can be given on a computer.",
         "comparison": "Sorts that keep the old rule after a silent rule change against sorts under the rule just found.",
-        "rules": {
-          "rule_stability": "shifts_unsignalled"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -36300,9 +36303,6 @@
         "name": "Intra-/Extra-Dimensional Set Shifting (IED)",
         "description": "On a touch screen the participant sees two shapes or lines and learns from feedback which one is correct. After each learned stage the rule changes without warning, first within the same feature (another shape) and then to a different feature (lines instead of shapes).",
         "comparison": "Shifts to a different feature against shifts within the same feature.",
-        "rules": {
-          "rule_stability": "shifts_unsignalled"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -36325,16 +36325,16 @@
             "young_adults"
           ]
         },
-        "material": "Pairs of shapes and lines on a touch screen, with a correct and an incorrect member."
+        "material": "Pairs of shapes and lines on a touch screen, with a correct and an incorrect member.",
+        "rules": {
+          "option_set": "stimulus_pairs"
+        }
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__reversal_only_wcst",
         "name": "Reversal-Only WCST",
         "description": "Only two sorting rules are used, so that every silent rule change makes the participant go back to the other rule, instead of finding a new one among three.",
         "comparison": "Sorts after a reversal to the other rule against sorts under the rule just found.",
-        "rules": {
-          "rule_stability": "shifts_unsignalled"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -36362,9 +36362,6 @@
         "name": "Probabilistic WCST",
         "description": "The feedback is wrong on some trials, so a 'wrong' may be noise rather than a change of rule, and the participant has to decide when the rule has really changed.",
         "comparison": "Sorts after misleading feedback against sorts after correct feedback, and after real rule changes.",
-        "rules": {
-          "rule_stability": "shifts_unsignalled"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
