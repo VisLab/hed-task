@@ -23952,12 +23952,7 @@
       "option_set": "stimulus_pairs",
       "tradeoff": "probability_learning"
     },
-    "motivators": {
-      "incentive": [
-        "outcome"
-      ],
-      "earned_by": "choice"
-    },
+    "motivators": {},
     "task_facets": {},
     "settings": [
       "feedback_reliability",
@@ -23971,9 +23966,8 @@
         "description": "The participant learns, from feedback saying 'correct' or 'incorrect', which symbol of each pair (AB, CD, EF) is more often right, and is then tested on new pairings of the symbols without feedback.",
         "comparison": "Choosing the most reliably correct symbol against avoiding the least reliably correct symbol in new pairings.",
         "motivators": {
-          "sign": "both",
-          "what": [
-            "signal_only"
+          "incentive": [
+            "instructions_only"
           ]
         },
         "phases": [
@@ -24014,6 +24008,10 @@
         "description": "Feedback is a win or nothing in some blocks and a loss or nothing in others, instead of 'correct' and 'incorrect'. The participant learns which symbols are best and is then tested on new pairings.",
         "comparison": "Learning from win-or-nothing feedback against learning from loss-or-nothing feedback.",
         "motivators": {
+          "incentive": [
+            "outcome"
+          ],
+          "earned_by": "choice",
           "sign": "both",
           "what": [
             "money"
@@ -37684,8 +37682,7 @@
           "sign": "gain",
           "what": [
             "points",
-            "money",
-            "signal_only"
+            "money"
           ],
           "real": [
             "paid"
@@ -37742,8 +37739,7 @@
           "sign": "gain",
           "what": [
             "points",
-            "money",
-            "signal_only"
+            "money"
           ],
           "real": [
             "paid"
@@ -37804,8 +37800,7 @@
           "sign": "both",
           "what": [
             "points",
-            "money",
-            "signal_only"
+            "money"
           ],
           "real": [
             "paid"
@@ -37859,12 +37854,7 @@
         },
         "motivators": {
           "incentive": [
-            "outcome"
-          ],
-          "earned_by": "choice",
-          "sign": "both",
-          "what": [
-            "signal_only"
+            "instructions_only"
           ]
         },
         "phases": [

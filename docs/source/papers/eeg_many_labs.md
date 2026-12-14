@@ -455,7 +455,7 @@ Frank, M. J., Woroch, B. S., & Curran, T. (2005). Error-related negativity predi
 - Game type: Choose for a payoff
 - Catalog: base form of [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md)
 - Rules: contingency cue: none; contingency stability: fixed; option set: stimulus pairs; outcome knowledge: experienced; tradeoff: probability learning
-- Motivators: incentive: outcome; sign: both; earned by: choice; what: signal only
+- Motivators: incentive: instructions only
 - Phases: acquisition, transfer
 - Facets: stimulus modality: visual; stimulus type: asian characters, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials; feedback: trial feedback
 

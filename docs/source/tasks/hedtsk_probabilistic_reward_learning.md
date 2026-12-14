@@ -19,9 +19,9 @@ What every variation of the task has. The terms of the game are defined in the
 - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
 - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
 - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Incentive: Depends on the variation
 - Sign: Depends on the variation
-- Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
+- Earned by: Depends on the variation
 - What: Depends on the variation
 - Real: Depends on the variation
 - Settings: <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>
@@ -57,7 +57,6 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
-- Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
@@ -74,6 +73,9 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-gain-only-and-loss-only-variants"></span>Gain-Only and Loss-Only Variants
   - Feedback is a win or nothing in some blocks and a loss or nothing in others, instead of 'correct' and 'incorrect'. The participant learns which symbols are best and is then tested on new pairings.
   - - Compares: Learning from win-or-nothing feedback against learning from loss-or-nothing feedback.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+    - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
     - What: <a href="vocabulary.html#motivator-what-money">money</a>
     - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
@@ -84,7 +86,7 @@ Every variation listed here also has, beyond the base form:
     Cognitive Atlas: [Probabilistic Selection Task](https://www.cognitiveatlas.org/task/id/trm_5667483dcc371)
   - The participant learns, from feedback saying 'correct' or 'incorrect', which symbol of each pair (AB, CD, EF) is more often right, and is then tested on new pairings of the symbols without feedback.
   - - Compares: Choosing the most reliably correct symbol against avoiding the least reliably correct symbol in new pairings.
-    - What: <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation), [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
@@ -92,9 +94,9 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Value of volition task: new variant; 6 differences (draft model)
+- [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Value of volition task: new variant; 8 differences (draft model)
 - [Cavanagh et al. (2019)](../papers/cavanagh_2019_multiple_dissociations_comorbid.md), Probabilistic learning task: base form; 2 differences (draft model)
-- [Combrisson et al. (2024)](../papers/combrisson_2024_neural_interactions_human.md), Probabilistic instrumental learning task (dataset label pblt): new variant; 6 differences (draft model)
+- [Combrisson et al. (2024)](../papers/combrisson_2024_neural_interactions_human.md), Probabilistic instrumental learning task (dataset label pblt): new variant; 9 differences (draft model)
 - [Frank et al. (2005)](../papers/frank_2005_error_related_negativity.md), Probabilistic selection task (probabilistic cognitive reinforcement learning task): base form; 2 differences (draft model)
 - [Pirrung et al. (2025)](../papers/pirrung_2024_hypoactivation_ventromedial_frontal.md), Probabilistic selection task (PST): base form; 2 differences (draft model)
 

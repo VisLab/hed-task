@@ -105,7 +105,7 @@ Every variation listed here also has, beyond the base form:
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
+    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
     - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -121,10 +121,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-pst-with-volatility"></span>PST with Volatility
   - The probabilities attached to the symbols change partway through training, so what was learned has to be revised.
   - - Compares: Choices before the probabilities change against choices after.
-    - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-    - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-    - What: <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
@@ -143,7 +140,7 @@ Every variation listed here also has, beyond the base form:
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
+    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
     - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -157,7 +154,7 @@ Every variation listed here also has, beyond the base form:
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
+    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
     - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>

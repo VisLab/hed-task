@@ -183,7 +183,7 @@
       "motivators": {
         "incentive": {
           "value": [
-            "outcome"
+            "instructions_only"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -194,48 +194,28 @@
               "quote": "Visual feedback is provided following each choice (a yellow smiley face for correct responses or a red crossout symbol for incorrect responses)."
             }
           ],
-          "reasoning": "In this game the feedback is the payoff of the choice: each character is followed by positive or negative feedback with a set probability. This follows the catalog record of the task. No money or points are mentioned."
+          "reasoning": "The feedback is a yellow smiley face or a red cross, with nothing behind it; the paper mentions no money or points. Being told whether a response was right is feedback, not an outcome to play for (instructions_only); that the player chooses for that feedback is said by the game type, Choose for a payoff."
         },
         "sign": {
-          "value": "both",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Introduction",
-              "quote": "A choice of stimulus A leads to visual positive feedback in 80% of AB trials, whereas a B choice leads to negative feedback in these trials (and vice versa for the remaining 20% of trials)."
-            }
-          ],
-          "reasoning": "A choice is followed by positive or by negative feedback."
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "earned_by": {
-          "value": "choice",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Introduction",
-              "quote": "A choice of stimulus A leads to visual positive feedback in 80% of AB trials, whereas a B choice leads to negative feedback in these trials (and vice versa for the remaining 20% of trials)."
-            }
-          ],
-          "reasoning": "The feedback depends on which character the participant chooses."
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "what": {
-          "value": [
-            "signal_only"
-          ],
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental Procedures, Task Procedures",
-              "quote": "Visual feedback is provided following each choice (a yellow smiley face for correct responses or a red crossout symbol for incorrect responses)."
-            }
-          ],
-          "reasoning": "A smiley face or a red cross, with nothing behind it."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "real": {
           "value": [],

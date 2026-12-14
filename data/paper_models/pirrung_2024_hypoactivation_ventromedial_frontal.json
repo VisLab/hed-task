@@ -263,7 +263,7 @@
       "motivators": {
         "incentive": {
           "value": [
-            "outcome"
+            "instructions_only"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -279,48 +279,28 @@
               "quote": "EEG and MEG signals were locked to these feedback presentations, which we refer to using operant learning terms of"
             }
           ],
-          "reasoning": "In this game the feedback is the payoff of the choice: each character is followed by Correct or Incorrect with a set probability, and the paper treats the two as reward and punishment. No money or points are mentioned for the task."
+          "reasoning": "The feedback is the word Correct or Incorrect, with nothing behind it; the paper mentions no money or points. Being told whether a response was right is feedback, not an outcome to play for (instructions_only); that the player chooses for that feedback is said by the game type, Choose for a payoff."
         },
         "sign": {
-          "value": "both",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
-            }
-          ],
-          "reasoning": "A choice is followed by Correct (reward) or Incorrect (punishment)."
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "earned_by": {
-          "value": "choice",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
-            }
-          ],
-          "reasoning": "The feedback depends on which character the participant chooses."
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "what": {
-          "value": [
-            "signal_only"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
-            }
-          ],
-          "reasoning": "The words Correct or Incorrect; the paper mentions no money or points behind them."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "real": {
           "value": [],

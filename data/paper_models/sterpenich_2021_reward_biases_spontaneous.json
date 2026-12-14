@@ -298,7 +298,7 @@
               "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
             }
           ],
-          "reasoning": "The reward studied is winning the game itself: a congratulation message after the last block. Nothing outside the game is won (the financial compensation is payment for taking part). The win is an outcome to play for; that nothing stands behind it is said by the answer to what, signal_only."
+          "reasoning": "The reward studied is winning the game itself: a congratulation message after the last block. Nothing outside the game is won (the financial compensation is payment for taking part). The win is an outcome to play for; that nothing stands behind it is said by the answer to what, win_or_loss."
         },
         "sign": {
           "value": "gain",
@@ -327,7 +327,7 @@
         },
         "what": {
           "value": [
-            "signal_only"
+            "win_or_loss"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -916,7 +916,7 @@
               "quote": "participants had to believe that they won one of the games thanks to their own ability, without suspecting that the games had been rigged (which actually was the case)."
             }
           ],
-          "reasoning": "The reward studied is winning the game itself: a congratulation message after the last block. Nothing outside the game is won (the financial compensation is payment for taking part). The win is an outcome to play for; that nothing stands behind it is said by the answer to what, signal_only."
+          "reasoning": "The reward studied is winning the game itself: a congratulation message after the last block. Nothing outside the game is won (the financial compensation is payment for taking part). The win is an outcome to play for; that nothing stands behind it is said by the answer to what, win_or_loss."
         },
         "sign": {
           "value": "gain",
@@ -945,7 +945,7 @@
         },
         "what": {
           "value": [
-            "signal_only"
+            "win_or_loss"
           ],
           "basis": "inferred",
           "fit": "exact",
