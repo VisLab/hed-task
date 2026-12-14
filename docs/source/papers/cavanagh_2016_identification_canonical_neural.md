@@ -135,7 +135,7 @@ Two doors appear and the participant picks one with the left or right trigger of
 
 ### Relation to the catalog
 
-**New task.** A doors guessing task: two doors, outcome random and independent of the choice, used to elicit reward and loss feedback EEG. The catalog has no such task. Nearest by game type is hedtsk_multi_armed_bandit (choose among options with hidden stochastic payoffs), but its inclusion test requires options with different payoff distributions to explore and exploit; here both doors pay the same. hedtsk_iowa_gambling and hedtsk_probabilistic_selection likewise need options that differ.
+**New task.** A doors guessing task: two doors, outcome random and independent of the choice, used to elicit reward and loss feedback EEG. The catalog has no such task. Nearest by game type is hedtsk_multi_armed_bandit (choose among options with hidden stochastic payoffs), but its inclusion test requires options with different payoff distributions to explore and exploit; here both doors pay the same. hedtsk_iowa_gambling and hedtsk_probabilistic_reward_learning likewise need options that differ.
 
 ### Game model
 
@@ -237,7 +237,7 @@ The participant flies a spaceship through a continuous 8-bit style space environ
 
 ### Relation to the catalog
 
-**New task.** The catalog has no video game or continuous goal-directed play task. hedtsk_virtual_morris_water_maze and hedtsk_virtual_radial_arm_maze are navigate tasks with a goal location; hedtsk_multiple_object_tracking tracks moving objects but is a memory test; hedtsk_continuous_performance and hedtsk_psychomotor_vigilance have discrete stimuli. The paper names the Space Fortress game as a predecessor; it is not in the catalog.
+**New task.** The catalog has no video game or continuous goal-directed play task. hedtsk_virtual_morris_water_maze and hedtsk_virtual_radial_arm_maze are navigate tasks with a goal location; hedtsk_multiple_object_tracking tracks moving objects but is a memory test; hedtsk_oddball and hedtsk_psychomotor_vigilance have discrete stimuli. The paper names the Space Fortress game as a predecessor; it is not in the catalog.
 
 ### Game model
 

@@ -133,8 +133,9 @@ withdrawn.
 ```{include} _generated/game_phases_table.md
 ```
 
-Most tasks name no phase. The Pavlovian Fear Conditioning Task names `acquisition` and
-`extinction`; the Probabilistic Selection Task names `acquisition` and `transfer`.
+Most tasks name no phase. The Pavlovian Conditioning Task names `acquisition` and
+`extinction`; the Probabilistic Selection forms of the Probabilistic Reward Learning Task
+name `acquisition` and `transfer`.
 The list of phases is short because it has been drawn from the traditional tasks alone.
 Modeling the tasks of individual papers, which have practice blocks and multi-part
 sessions, is expected to show whether more is needed.
@@ -237,7 +238,7 @@ test. The rules are in
 - **Settings:** `proportion_congruent`. **Material:** color words printed in ink of a
   matching or a different color.
 
-### Motivators and phases: the Pavlovian Fear Conditioning Task
+### Motivators and phases: the Pavlovian Conditioning Task
 
 - **Game type:** Experience passively. No judgment or choice about what is presented
   is asked and no answer is scored against a correct one; the measure is the reaction

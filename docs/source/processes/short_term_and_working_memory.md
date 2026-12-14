@@ -18,7 +18,7 @@ This category contains 9 processes.
 
 Holding information active over a delay without manipulation, through volitional, attention-demanding processes; a core subprocess of working memory.
 
-**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Change Detection Task](../tasks/hedtsk_change_detection.md), [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Digit Span Task](../tasks/hedtsk_digit_span.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md)
+**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Change Detection Task](../tasks/hedtsk_change_detection.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Memory Span Task](../tasks/hedtsk_memory_span.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md)
 
 **Fundamental references**
 
@@ -36,7 +36,7 @@ Holding information active over a delay without manipulation, through volitional
 
 Binding of multiple items into a single unit in memory to expand effective capacity.
 
-**Tasks that engage this process:** [Digit Span Task](../tasks/hedtsk_digit_span.md)
+**Tasks that engage this process:** [Memory Span Task](../tasks/hedtsk_memory_span.md)
 
 **Fundamental references**
 
@@ -53,7 +53,7 @@ Binding of multiple items into a single unit in memory to expand effective capac
 
 Transformation of information held in working memory (reordering, reversing, combining) beyond simple maintenance.
 
-**Tasks that engage this process:** [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md), [Digit Span Task](../tasks/hedtsk_digit_span.md)
+**Tasks that engage this process:** [Memory Span Task](../tasks/hedtsk_memory_span.md)
 
 **Fundamental references**
 
@@ -70,7 +70,7 @@ Transformation of information held in working memory (reordering, reversing, com
 
 Covert repetition of material to refresh its representation in short-term memory, especially for verbal material (articulatory rehearsal).
 
-**Tasks that engage this process:** [Digit Span Task](../tasks/hedtsk_digit_span.md), [Free Recall Task](../tasks/hedtsk_free_recall.md)
+**Tasks that engage this process:** [Free Recall Task](../tasks/hedtsk_free_recall.md), [Memory Span Task](../tasks/hedtsk_memory_span.md)
 
 **Fundamental references**
 
@@ -87,7 +87,7 @@ Covert repetition of material to refresh its representation in short-term memory
 
 Short-term storage of spatial locations and spatial relations.
 
-**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Corsi Block-Tapping Task](../tasks/hedtsk_corsi_block_tapping.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Digit Span Task](../tasks/hedtsk_digit_span.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md)
+**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Memory Span Task](../tasks/hedtsk_memory_span.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md)
 
 **Fundamental references**
 
@@ -106,7 +106,7 @@ Short-term storage of spatial locations and spatial relations.
 
 Short-term storage of phonological/verbal information, historically "phonological loop"; supports digit span, Sternberg with letters.
 
-**Tasks that engage this process:** [Digit Span Task](../tasks/hedtsk_digit_span.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md)
+**Tasks that engage this process:** [Memory Span Task](../tasks/hedtsk_memory_span.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [Operation Span Task](../tasks/hedtsk_operation_span.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md)
 
 **Fundamental references**
 
@@ -161,7 +161,7 @@ System for the short-term maintenance, updating, and manipulation of task-releva
 
 Replacement or revision of information currently held active in working memory with newly task-relevant content. One of three core executive functions in the Miyake et al. unity/diversity framework; decomposable into retrieval, transformation, and substitution subcomponents (Ecker et al.); implemented by a cortico-striatal gating mechanism that opens to admit new content and closes to protect maintenance. Distinct from long-term-memory reconsolidation (which occurs when retrieval triggers a prediction error and targets stored representations rather than the focus of attention). Indexed behaviorally by N-Back, running-span, and keep-track performance.
 
-**Tasks that engage this process:** [Digit Span Task](../tasks/hedtsk_digit_span.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Oddball Task](../tasks/hedtsk_oddball.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
+**Tasks that engage this process:** [Memory Span Task](../tasks/hedtsk_memory_span.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Oddball Task](../tasks/hedtsk_oddball.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
 
 **Fundamental references**
 

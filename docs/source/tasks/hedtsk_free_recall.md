@@ -3,18 +3,19 @@
 
 **Family:** [Recall and recognition memory tests](families/recall_and_recognition.md)
 
-**Also known as:** Recall Task
+**Also known as:** Recall Task, Rey Auditory Verbal Learning Task, Rey Auditory Verbal Learning Test, RAVLT, Rey Verbal Learning, Word List Learning
 
-Participants study a list of items (typically words) presented sequentially, then attempt to recall all items in any order during an extended recall period. Performance is analyzed via serial position curves showing primacy effects (enhanced recall of early items, attributed to long-term memory consolidation) and recency effects (enhanced recall of recent items, attributed to short-term memory). Clustering analyses examine whether semantically or contextually related items are recalled together, revealing the organization of memory search. The task engages prefrontal, parietal, and temporal memory networks.
+The participant studies a list of items, usually words, shown one at a time, and then recalls as many as they can, in any order. The order and grouping of the recalled items show how the list was stored and searched: items from the start and the end of the list are often recalled best, and items that belong together tend to be recalled together. Forms differ in what happens between the list and the recall. In list-learning forms, such as the Rey Auditory Verbal Learning Test, the same list is read and recalled over several rounds, and recall after an interfering list or a delay is set against the last round.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants study a list of items (words, pictures) presented one at a time, then recall as many as possible in any order after the last item. Optional: After many lists have each been studied and recalled, the participant is asked without warning to recall every word from every list. Optional: The same list is recalled several times in succession without being studied again.
+- Does: The participant studies a list of items shown one at a time. They then recall as many items as they can, in any order, with no cue. Optional: a task fills the time before recall, or the participant is asked unannounced to recall the items of every list at the end. Optional: the same list is recalled several times in succession without being studied again.
+- Compares: Recall of items from the start, middle and end of the list against one another, and recall straight after the list against recall after a filled or longer interval.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
-- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+- Cycles: Depends on the variation
 - Interval filler: Depends on the variation
 - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
 - Retention interval: Depends on the variation
@@ -23,13 +24,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-list-length">list length</a>, <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>
-- Material: A list of words (or pictures) presented one at a time, its semantic organization varied.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -41,11 +36,19 @@ one of the variables and records at least one of the measures below.
   - Encoding task (deep vs. shallow)
   - Retention interval (immediate vs. delayed)
   - Distractor interval (after every study item vs. before recall only)
+  - Number of learning trials
+  - Interference list
+  - Delay before delayed recall
+  - Recognition list composition
 - Measures:
   - Total items recalled
   - Serial position curve (primacy, recency)
   - Temporal clustering
   - Semantic clustering
+  - Total learning (sum of trials 1-5)
+  - Retroactive interference (trial 5 - post-interference recall)
+  - Delayed recall
+  - Recognition hits and false alarms
 
 ## Cognitive processes
 
@@ -55,12 +58,18 @@ Every variation of the task is designed to engage:
 - [Encoding](../processes/long_term_memory.md#hed-encoding)
 - [Retrieval](../processes/long_term_memory.md#hed-retrieval)
 - [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
-- [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing)
-- [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
+
+Each variation lists the further processes it engages.
 
 ## Variations
 
 The forms of the task that studies use, each described in full.
+
+Every variation listed here also has, beyond the base form:
+
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40
@@ -70,21 +79,79 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-delayed-free-recall-dfr"></span>Delayed Free Recall (DFR)
-  - A filled delay of 15 to 30 seconds of mental arithmetic is inserted between the end of the list and recall.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a>
+  - A list of words is shown one at a time. Before recall the participant does mental arithmetic for 15 to 30 seconds, and then says aloud as many words as they can, in any order.
+  - - Compares: Recall of the last words of the list after a filled delay against recall of them straight after the list.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+    - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
 * - <span id="variation-externalized-free-recall"></span>Externalized Free Recall
-  - The participant says every word that comes to mind, including ones they believe are wrong, and flags each one they reject.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+  - The participant tries to recall a list of words and says every word that comes to mind, including ones they believe are wrong, flagging each one they reject.
+  - - Compares: Words that came to mind and were rejected against words that were reported as recalled.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+    - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
 * - <span id="variation-final-free-recall"></span>Final Free Recall
-  - After many lists have each been studied and recalled, the participant is unexpectedly asked to recall every word from every list.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+  - Several lists are each studied and recalled in turn. At the end the participant is unexpectedly asked to say every word from every list.
+  - - Compares: Words recalled at the end of the session against the same words recalled straight after their own list.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>
-* - <span id="variation-free-recall-task-original-form"></span>Free Recall Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+    - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
+* - <span id="variation-immediate-free-recall"></span>Immediate Free Recall
+  - A list of words is shown one at a time. Straight after the last word the participant says aloud as many of the words as they can, in any order.
+  - - Compares: Recall of words from the start, middle and end of the list against one another.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+    - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
+* - <span id="variation-proactive-interference-paradigm"></span>Proactive Interference Paradigm
+  - An examiner reads an interfering list first and then the main word list, with free recall after each reading, so that the effect of the earlier list on learning the later one is measured.
+  - - Compares: Recall of the main list after an interfering list learned before it against recall without that earlier list.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
+* - <span id="variation-ravlt"></span>RAVLT
+
+    Cognitive Atlas: [Rey Auditory Verbal Learning Task](https://www.cognitiveatlas.org/task/id/trm_4da88ae0f2952)
+  - An examiner reads a list of 15 unrelated words aloud five times, and after each reading the participant says as many words as they can. A second list is read once and recalled, then the first list is recalled again, and once more after 20 to 30 minutes.
+  - - Compares: Recall of the first list after the second list and after the delay against recall on the fifth reading.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
+* - <span id="variation-recognition-trial"></span>Recognition Trial
+  - After the learning rounds and the delayed recall of a 15-word list, the examiner reads a list that mixes words from the first list, words from the interfering list and new words, and the participant says yes or no to each.
+  - - Compares: Words from the first list called old against words from the interfering list and new words.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference), [Recognition](../processes/long_term_memory.md#hed-recognition)
+* - <span id="variation-shortened-ravlt"></span>Shortened RAVLT
+  - An examiner reads a shorter word list, or reads it fewer times, with free recall after each reading, then an interfering list and a delayed recall.
+  - - Compares: Recall of the first list after the interfering list and after the delay against recall in the last learning round.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
 ```
 
 ## Studies compared with this task
@@ -109,6 +176,9 @@ The forms of the task that studies use, each described in full.
 - Polyn, S. M., Norman, K. A., & Kahana, M. J. (2009). A context maintenance and retrieval model of organizational processes in free recall. *Psychological Review*, 116(1), 129-156. ([DOI](https://doi.org/10.1037/a0014420), [PubMed](https://pubmed.ncbi.nlm.nih.gov/19159151/))
 - Lohnas, L. J., Polyn, S. M., & Kahana, M. J. (2015). Expanding the scope of memory search: Modeling intralist and interlist effects in free recall. *Psychological Review*, 122(2), 337-363. ([DOI](https://doi.org/10.1037/a0039036), [PubMed](https://pubmed.ncbi.nlm.nih.gov/25844876/))
 - Morton, N. W., Sherrill, K. R., & Preston, A. R. (2017). Memory integration constructs maps of space, time, and concepts. *Current Opinion in Behavioral Sciences*, 17, 161-168. ([DOI](https://doi.org/10.1016/j.cobeha.2017.08.007), [PubMed](https://pubmed.ncbi.nlm.nih.gov/28924579/))
+- Schoenberg, M. R., Dawson, K. A., Duff, K., Patton, D., Scott, J. G., & Adams, R. L. (2006). Test performance and classification statistics for the Rey Auditory Verbal Learning Test in selected clinical samples. *Archives of Clinical Neuropsychology*, 21(7), 693-703. ([DOI](https://doi.org/10.1016/j.acn.2006.06.010), [PubMed](https://pubmed.ncbi.nlm.nih.gov/16987634/))
+- Moradi, A. R., Doost, H. T. N., Taghavi, M. R., Yule, W., & Dalgleish, T. (1999). Everyday memory deficits in children and adolescents with PTSD: Performance on the Rivermead Behavioural Memory Test. *Journal of Child Psychology and Psychiatry*, 40(3), 357-361. ([DOI](https://doi.org/10.1111/1469-7610.00453), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10190337/))
+- Tierney, M. C., Nores, A., Snow, W. G., Fisher, R. H., Zorzitto, M. L., & Reid, D. W. (1994). Use of the Rey Auditory Verbal Learning Test in differentiating normal aging from Alzheimer's and Parkinson's dementia. *Psychological Assessment*, 6(2), 129-134. ([DOI](https://doi.org/10.1037/1040-3590.6.2.129))
 
 ## External links
 

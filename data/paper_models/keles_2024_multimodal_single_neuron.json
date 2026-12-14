@@ -772,7 +772,7 @@
       ],
       "catalog_match": {
         "relation": "base_form",
-        "hedtsk_id": "hedtsk_old_new_recognition_memory",
+        "hedtsk_id": "hedtsk_recognition_memory",
         "hedvar_id": "",
         "note": "The old/new test with a six-point confidence scale is the base form, but the studied material is one continuous 8-min movie and the test items are frames from it and from scenes cut from it, which no variant describes. The rules can say this only through the nearest value of studied_material."
       },

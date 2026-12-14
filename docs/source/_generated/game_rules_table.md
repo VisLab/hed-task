@@ -20,7 +20,7 @@
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-test-form">What form does the test take?</a> | `cued_recall` | `forced_choice`, `free_recall`, `serial_recall`, `old_new`, `old_new_remember_know`, `same_changed`, `source_attribution` |
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-contingency-cue">Does a cue say which payoffs are in force?</a> | `none` | `per_trial_cue` |
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-contingency-stability">Does what pays change?</a> | `fixed` | `drifting`, `reversal` |
-| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-option-set">What are the options?</a> | `k_hidden_outcome` | `stimulus_pairs`, `two_described`, `one_option_with_stop` |
+| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-option-set">What are the options?</a> | `k_hidden_outcome` | `stimulus_pairs`, `two_described`, `one_option_with_stop`, `two_stage` |
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-outcome-knowledge">How does the player learn what pays?</a> | `experienced` | `described` |
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-tradeoff">What is traded against what?</a> | `amount_vs_risk` | `amount_vs_effort`, `explore_vs_exploit`, `probability_learning`, `amount_vs_delay` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-exit-option">Can a player opt out?</a> | `none` | `available` |

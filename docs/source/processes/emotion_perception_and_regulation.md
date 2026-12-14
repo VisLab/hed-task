@@ -71,7 +71,7 @@ Identification of emotional states from cues such as facial expression or vocal 
 
 Processes by which individuals influence which emotions they have, when, and how they experience and express them.
 
-**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md), [Ultimatum Game Task](../tasks/hedtsk_ultimatum_game.md)
+**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md), [Ultimatum Game Task](../tasks/hedtsk_ultimatum_game.md)
 
 **Fundamental references**
 

@@ -29,9 +29,9 @@ Cavanagh, J. F., Rieger, R. E., Wilson, J. K., Gill, D., Fullerton, L., Brandt, 
 | Step | Part | Model | Note |
 |---|---|---|---|
 | 1 | Rivermead semi-structured injury interview (mTBI group only) | not modeled here | - |
-| 2 | Neuropsychological tests: TOMM, TOPF, WAIS-IV Digit Span | not modeled here; catalog task [Digit Span Task](../tasks/hedtsk_digit_span.md) | Digit Span is the only one with a catalog task; TOMM and TOPF have none. |
+| 2 | Neuropsychological tests: TOMM, TOPF, WAIS-IV Digit Span | not modeled here; catalog task [Memory Span Task](../tasks/hedtsk_memory_span.md) | Digit Span is the only one with a catalog task; TOMM and TOPF have none. |
 | 3 | WAIS-IV Coding | not modeled here; catalog task [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md) | - |
-| 4 | Hopkins Verbal Learning Test-Revised | not modeled here; catalog task [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | Nearest catalog task; the HVLT-R is a shorter list-learning test of the same kind. |
+| 4 | Hopkins Verbal Learning Test-Revised | not modeled here; catalog task [Free Recall Task](../tasks/hedtsk_free_recall.md) | Nearest catalog task; the HVLT-R is a shorter list-learning test of the same kind. |
 | 5 | Symptom questionnaires: NSI, BDI-II, FrSBe, Rivermead (mTBI group) | not modeled here; catalog task [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | - |
 | 6 | DPX task with EEG | modeled below: **DPX** | About 36 min with instructions. |
 | 7 | MRI (diffusion imaging) | not modeled here | Session 1 only. |

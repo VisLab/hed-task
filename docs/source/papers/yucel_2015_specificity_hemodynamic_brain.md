@@ -53,7 +53,7 @@ Electrodes on the left thumb deliver 5-second trains of 5 Hz electrical current,
 
 ### Relation to the catalog
 
-**New task.** The catalog has no task in which the participant only receives painful and non-painful somatic stimuli. The nearest in kind are other experience_passively tasks with other stimuli; hedtsk_pavlovian_fear_conditioning uses shocks but as an outcome to be learned.
+**New task.** The catalog has no task in which the participant only receives painful and non-painful somatic stimuli. The nearest in kind are other experience_passively tasks with other stimuli; hedtsk_pavlovian_conditioning uses shocks but as an outcome to be learned.
 
 ### Game model
 

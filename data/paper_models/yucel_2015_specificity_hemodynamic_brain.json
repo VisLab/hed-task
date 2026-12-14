@@ -610,7 +610,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no task in which the participant only receives painful and non-painful somatic stimuli. The nearest in kind are other experience_passively tasks with other stimuli; hedtsk_pavlovian_fear_conditioning uses shocks but as an outcome to be learned."
+        "note": "The catalog has no task in which the participant only receives painful and non-painful somatic stimuli. The nearest in kind are other experience_passively tasks with other stimuli; hedtsk_pavlovian_conditioning uses shocks but as an outcome to be learned."
       },
       "processes": [
         {

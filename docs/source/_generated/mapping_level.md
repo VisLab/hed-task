@@ -1,4 +1,4 @@
 | Mapped to | Atlas entries |
 |---|---|
-| A HED task | 289 |
-| A variant of a HED task | 26 |
+| A HED task | 286 |
+| A variant of a HED task | 35 |

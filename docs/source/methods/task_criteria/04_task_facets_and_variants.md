@@ -114,20 +114,19 @@ either; see 4.5.3.
 (task-criteria-4-4)=
 ## 4.4 When a form becomes a task of its own
 
-A form is promoted to a task of its own when it has its own name in the literature, its
-own procedure, and studies or mapping entries that cite it by that name rather than as
-a version of the parent. A promoted task gets a full record, with its own inclusion
-test, base form, variants and versions. Its parent no longer describes it, and its record
-does not tell its history.
+A form belongs to a task of its own only when it plays a different game from every form
+of its task, or its comparison has a different general form. A name of its own in the
+literature, a different stimulus set, modality, response device, population or emotional
+content does not make a task. A task built this way gets a full record, with its own
+inclusion test, base form and variations.
 
-Four forms were promoted on 2026-11-17: the
-[AX Continuous Performance Task](../../tasks/hedtsk_ax_continuous_performance.md) from
-the Continuous Performance Task, the
-Dual N-Back Task from the N-Back Task, the
-[Picture-Word Interference Task](../../tasks/hedtsk_picture_word_interference.md) from
-the Picture Naming Task, and the Tower of Hanoi Task
-from the Tower of London Task. Hybrid Search and the First-Person Shooter Task were
-considered and stayed on their parents as variants.
+The same rule works the other way: tasks whose forms play the same game, with comparisons
+of the same general form, are one task. On 2026-12-13 the Catalog was re-derived this way
+(Kay; provisional): for example, the Visual and Auditory Masking tasks became the Sensory
+Masking Task, the Tower of London and Tower of Hanoi tasks became the Tower Task, and the
+Continuous Performance Task became forms of the Oddball Task; the Wason 2-4-6 form, whose
+game differs from the Wason Selection Task's, became the Rule Discovery Task. The names of
+the former tasks are kept as aliases and as variation names.
 
 (task-criteria-4-5)=
 ## 4.5 Borderline cases
@@ -143,10 +142,11 @@ judges an emotion, is a variant when studies run it as a form of the task. It st
 the emotional aspect facet, and usually a different stimulus type and the processes it
 adds. Emotional Flanker is an example: "The central item and flankers are expressive
 faces or pictures and the participant classifies the central emotion." Emotional
-versions are not promoted to tasks of their own; this avoids a task for every pairing
-of a paradigm with emotional stimuli. The Emotional Stroop Task, the Emotion
-Regulation Task and the Facial Emotion Recognition Task are tasks because they were
-always separate entries, not because they were promoted.
+versions are not tasks of their own; this avoids a task for every pairing of a paradigm
+with emotional stimuli. Emotional Stroop, once a separate task, is a variation of the
+Stroop Task (2026-12-12). Whether a comparison that is itself a contrast of emotional
+content (emotional against neutral) can define a task is an open question (Kay,
+2026-12-13).
 
 (task-criteria-4-5-2)=
 ### 4.5.2 Proportion congruent
@@ -185,8 +185,8 @@ Field of View Task).
 A confidence rating or subjective report added to an otherwise unchanged task is not a
 variant and is not recorded. It adds a response, but by that logic any added scale
 would make a new form. The exception is a named paradigm whose construct of interest
-is the correspondence between confidence and accuracy itself. The one example is the Confidence-Accuracy Paradigm of the Heartbeat
-Detection Task, where Garfinkel et al. (2015) made that correspondence one of the
+is the correspondence between confidence and accuracy itself. The one example is the Confidence-Accuracy Paradigm of the Interoceptive
+Detection Task (formerly the Heartbeat Detection Task), where Garfinkel et al. (2015) made that correspondence one of the
 measured dimensions of interoception: "After each trial the participant also rates
 confidence in the answer."
 

@@ -5,14 +5,15 @@
 
 **Also known as:** Event-Based Prospective Memory, Time-Based Prospective Memory, PM Task, Einstein-McDaniel Paradigm, PMTASK
 
-Prospective memory (PM) is the ability to remember to carry out an intended action in the future. In the standard Einstein-McDaniel paradigm, participants perform a continuous ongoing task (e.g., pleasantness rating, lexical decision) while simultaneously holding the intention to execute a secondary action when a specific cue appears (event-based PM: e.g., press a key when an animal word appears) or after a fixed time interval (time-based PM: e.g., press a key every 2 minutes). The critical measure is whether the participant detects the PM cue and executes the intended action. PM is theoretically distinct from retrospective memory: the challenge is not remembering the content of the intention but spontaneously retrieving it at the right moment without an external prompt. The multiprocess framework (McDaniel & Einstein, 2000) proposes that PM retrieval can be supported by automatic, reflexive-associative processes or by resource-demanding strategic monitoring, depending on cue focality, ongoing-task absorption, and individual differences. PM failures are a leading cause of real-world memory complaints and are sensitive to aging, traumatic brain injury, ADHD, and schizophrenia.
+The participant works on an ongoing activity while also holding an intention to carry out a particular action later, when a certain cue appears or a certain time comes. What is measured is whether the action is carried out at the right moment without being prompted, and what holding the intention costs the ongoing activity. It shows how well people remember to do things in the future, as opposed to remembering what they have learned.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participant performs a continuous ongoing task while holding a delayed intention. On designated trials (event cue) or at designated times (time cue), the participant must interrupt the ongoing task to execute the prospective action.
+- Does: The participant carries on an ongoing activity while holding an intention to act later. When the cue occurs, or the intended time comes, the participant must remember on their own to carry out the intended action.
+- Compares: Cues on which the intended action is carried out against cues on which it is missed, and the ongoing activity with the intention held against without it.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
@@ -23,14 +24,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
-- Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (The ongoing task (lexical decision, pleasantness rating) in which the cues for the intended action are embedded)
-- Material: The items of an ongoing task (such as words to rate or to classify), among which a designated cue (such as an animal word) occasionally appears.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -61,6 +55,11 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -68,13 +67,20 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
+* - <span id="variation-laboratory-prospective-memory"></span>Laboratory Prospective Memory
+  - While rating or classifying a series of words, the participant must also make a different response whenever a particular cue word appears, or after a set time, without being reminded.
+  - - Compares: Cue trials on which the intended response is made against those on which it is missed, and ongoing-task performance with the intention held against without it.
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (The ongoing task (lexical decision, pleasantness rating) in which the cues for the intended action are embedded)
 * - <span id="variation-naturalistic-pm"></span>Naturalistic PM
-  - The intention is an everyday action done outside the laboratory or in a virtual town over hours or days, with daily life as the ongoing activity in place of the composed laboratory task.
-  - - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-hours-or-days">hours or days</a>
+  - The participant is asked to do something at a certain time or place in daily life, or in a virtual town, over hours or days, with their ordinary activity as the ongoing task.
+  - - Compares: Intended actions carried out against forgotten ones, in daily life or a virtual town.
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-hours-or-days">hours or days</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
     - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-real-world">real world</a>, <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
-* - <span id="variation-prospective-memory-task-original-form"></span>Prospective Memory Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
 ```
 
 ## Key references

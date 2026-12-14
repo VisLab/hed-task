@@ -506,6 +506,10 @@
             {
               "value": "one_option_with_stop",
               "definition": "One option to keep taking until the player chooses to stop (pumping a balloon)."
+            },
+            {
+              "value": "two_stage",
+              "definition": "A first choice leads, with fixed probabilities, to one of several second-stage choices, and only the second choice pays; the value of the first depends on where it usually leads."
             }
           ]
         },

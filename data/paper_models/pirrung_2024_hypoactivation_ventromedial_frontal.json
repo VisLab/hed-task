@@ -870,7 +870,7 @@
       ],
       "catalog_match": {
         "relation": "base_form",
-        "hedtsk_id": "hedtsk_probabilistic_selection",
+        "hedtsk_id": "hedtsk_probabilistic_reward_learning",
         "hedvar_id": "",
         "note": "The paper cites Frank, Seeberger and O'Reilly (2004), the catalog task's source, for the training and test phases. The computed differences (Hiragana characters as asian_characters and feedback words against the catalog's symbols) describe the material, not a change to the procedure."
       },

@@ -291,7 +291,7 @@ At the end of each session words are shown one at a time; the participant says '
 
 ### Relation to the catalog
 
-**New variant of [Old/New Recognition Memory Task](../tasks/hedtsk_old_new_recognition_memory.md).** Old/new recognition of words studied in the session's free recall lists, with a confidence rating after each response (a manipulation the catalog lists) and spoken yes or no responses.
+**New variant of [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md).** Old/new recognition of words studied in the session's free recall lists, with a confidence rating after each response (a manipulation the catalog lists) and spoken yes or no responses.
 
 The model differs from the base form on 8 answers; they are marked in the table below.
 
@@ -738,7 +738,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Final free recall of all lists of the session (PEERS Experiments 1-3): relation is 'variant' but the job differs (1 of the lines above)
 - Item recognition with confidence judgments (PEERS Experiments 1-3): 3 answers are still `assumed`
 - Item recognition with confidence judgments (PEERS Experiments 1-3): 2 answers have no value that fits
-- Item recognition with confidence judgments (PEERS Experiments 1-3): 8 differences from the base form of hedtsk_old_new_recognition_memory
+- Item recognition with confidence judgments (PEERS Experiments 1-3): 8 differences from the base form of hedtsk_recognition_memory
 - Item recognition with confidence judgments (PEERS Experiments 1-3):   rule interval_filler: 'interference_list', catalog 'nothing'
 - Item recognition with confidence judgments (PEERS Experiments 1-3):   motivator incentive: ['outcome'], catalog ['instructions_only']
 - Item recognition with confidence judgments (PEERS Experiments 1-3):   motivator sign: ['gain'], catalog []

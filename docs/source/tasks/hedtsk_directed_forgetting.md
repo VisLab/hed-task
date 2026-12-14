@@ -5,14 +5,15 @@
 
 **Also known as:** DF Task, Item-Method DF, List-Method DF
 
-Participants study items (typically words) under instructions that each item should either be remembered or forgotten. In the item method, a remember or forget cue follows each individual item. In the list method, a single cue midway through the study phase instructs participants to forget everything studied so far. On a subsequent memory test, recall and recognition of forget-cued items is impaired relative to remember-cued items. The paradigm provides the primary laboratory tool for studying intentional forgetting and memory control, with theoretical implications for understanding inhibitory control over memory, context change, and selective rehearsal.
+Participants study items, usually words, and are told for each item or each list whether to remember it or to forget it. A later memory test covers all the items, including those they were told to forget. Memory is usually worse for items cued to be forgotten than for items cued to be remembered, so the task shows how far people can intentionally control what they remember.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Items are presented one at a time or in lists. After each item (item method) or after a full list (list method), a cue instructs the participant to remember or forget it. A final test probes all items. Optional: The final test is old/new recognition among new words rather than free recall. Optional: At test the participant also says which cue each recognized word received or which list it came from.
+- Does: Items are studied, one at a time or in lists. A cue, after each item or after a whole list, tells the participant to remember or to forget what was just shown. A later memory test covers all the items, including those to be forgotten.
+- Compares: Memory for items cued to be forgotten against memory for items cued to be remembered.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
@@ -23,10 +24,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: Depends on the variation
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: Lists of words, each word (or the list) followed by a cue to remember or to forget it.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -36,7 +33,7 @@ one of the variables and records at least one of the measures below.
   - Item vs. list method
   - Retention interval
   - Item type (words, pictures, emotional content)
-  - Study task (performing the action vs. reading the phrase)
+  - Study task (for example performing an action vs. reading it)
 - Measures:
   - Recall/recognition accuracy for remember-cued vs. forget-cued items
   - Directed forgetting effect (remember advantage)
@@ -58,6 +55,12 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -66,40 +69,47 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-cumulative-directed-forgetting"></span>Cumulative Directed Forgetting
-  - Several lists are studied in a row, each followed by its own remember or forget cue, before one final test.
-  - - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
+  - Several lists are studied in turn, each followed by its own cue to remember or to forget it, and the participant recalls the words of every list in one final test.
+  - - Compares: Recall of lists cued to be forgotten against lists cued to be remembered, across the lists studied.
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 * - <span id="variation-directed-forgetting-of-actions-spt"></span>Directed Forgetting of Actions (SPT)
-  - The items are action phrases that the participant performs with real objects at study, before each is cued to be remembered or forgotten, instead of only reading them.
-  - - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
+  - Each item is a short action phrase, such as 'knock on the door'. The participant carries out the action with real objects, is cued to remember or to forget it, and later recalls the phrases.
+  - - Compares: Recall of performed actions cued to be forgotten against those cued to be remembered.
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-* - <span id="variation-directed-forgetting-task-original-form"></span>Directed Forgetting Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
 * - <span id="variation-directed-forgetting-with-source-memory"></span>Directed Forgetting with Source Memory
-  - At test the participant also says which cue each recognized word received or which list it came from, so the test is a source judgment rather than plain recall.
-  - - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-source-attribution">source attribution</a>
+  - Words are shown one at a time or in lists, each with a cue to remember or to forget it. At test the participant says which words were studied and also which cue each word received or which list it came from.
+  - - Compares: Memory for the cue or list a word came from against memory for the word itself, for words cued to be forgotten and words cued to be remembered.
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-source-attribution">source attribution</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
     - Also engages: [Source memory](../processes/long_term_memory.md#hed-source-memory)
 * - <span id="variation-emotional-directed-forgetting"></span>Emotional Directed Forgetting
-  - Emotional words or pictures are studied alongside neutral ones and the forgetting effect is compared across valence.
-  - - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
+  - Emotional words or pictures and neutral ones are shown, each with a cue to remember or to forget it, and the participant later recalls them.
+  - - Compares: The advantage of remember-cued over forget-cued items for emotional items against neutral items.
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+* - <span id="variation-item-method-directed-forgetting"></span>Item-Method Directed Forgetting
+  - Words are shown one at a time, and after each one a cue tells the participant to remember it or to forget it. At the end they recall as many of the words as they can, whatever the cue was.
+  - - Compares: Recall of words cued to be forgotten against words cued to be remembered.
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
 * - <span id="variation-list-method-directed-forgetting"></span>List-Method Directed Forgetting
-  - The cue comes once after a whole first list instead of after each item, a second list is studied, and the final test covers both lists.
-  - - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
+  - The participant studies a first list of words, and then a cue tells them to forget it or to keep remembering it. They then study a second list, and at the end they recall words from both lists.
+  - - Compares: Recall of the first list after a forget cue against after a remember cue, and recall of the second list in each case.
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 * - <span id="variation-recognition-vs-recall-test"></span>Recognition vs. Recall Test
-  - The final test is old/new recognition among new words rather than free recall.
-  - - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
+  - Words are shown one at a time, each followed by a cue to remember or to forget it. At the end the participant sees studied and new words and says which were studied, instead of recalling them.
+  - - Compares: Recognition of words cued to be forgotten against words cued to be remembered, set beside the same contrast in recall.
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
     - Also engages: [Recognition](../processes/long_term_memory.md#hed-recognition)

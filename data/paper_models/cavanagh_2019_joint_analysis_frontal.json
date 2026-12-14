@@ -115,7 +115,7 @@
         {
           "what": "Neuropsychological tests: TOMM, TOPF, WAIS-IV Digit Span",
           "task_label": "",
-          "catalog_task": "hedtsk_digit_span",
+          "catalog_task": "hedtsk_memory_span",
           "note": "Digit Span is the only one with a catalog task; TOMM and TOPF have none."
         },
         {
@@ -127,7 +127,7 @@
         {
           "what": "Hopkins Verbal Learning Test-Revised",
           "task_label": "",
-          "catalog_task": "hedtsk_rey_auditory_verbal_learning",
+          "catalog_task": "hedtsk_free_recall",
           "note": "Nearest catalog task; the HVLT-R is a shorter list-learning test of the same kind."
         },
         {

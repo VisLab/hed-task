@@ -5,14 +5,15 @@
 
 **Also known as:** Contingency Judgment Task, Contingency Learning Task, Causal Judgment Task, Causal Induction Task, Delta-P Task, Allergy Prediction Task
 
-Causal learning tasks measure how people acquire and represent causal relationships from observed co-occurrences. In the standard contingency judgment paradigm, participants observe a series of trials in which a candidate cause (e.g., a food, a medicine, a button press) is either present or absent and an outcome (e.g., an allergic reaction, a health improvement, a light turning on) either occurs or does not. After observing multiple trials, participants rate the causal strength of the relationship (typically -100 to +100 or 0 to 100). The normative benchmark is delta-P (P(outcome|cause) - P(outcome|no cause)), but human judgments systematically deviate: they are sensitive to outcome density, show cue competition effects (blocking, overshadowing), and are influenced by prior causal beliefs. Associative models (Rescorla-Wagner) and statistical models (causal power; Cheng, 1997) compete to explain these patterns. The paradigm bridges associative learning, causal reasoning, and Bayesian inference literatures. It is the human analogue of animal conditioning studies and is foundational for understanding how people learn cause-effect relationships in medicine, engineering, and everyday reasoning.
+Participants observe a series of cases in each of which a possible cause is present or absent and an outcome occurs or does not, such as a food and an allergic reaction. They then rate how strongly the cause produces the outcome, or predict the outcome case by case. The ratings are set against the real contingency between cause and outcome, which shows how people infer causal strength from co-occurrence.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants observe a series of trials presenting the presence/absence of candidate causes and occurrence/non-occurrence of outcomes, then judge the causal strength of cause-outcome relationships.
+- Does: Participants observe cases showing whether a candidate cause is present and whether an outcome follows. They judge how strongly the cause produces the outcome, or predict the outcome case by case.
+- Compares: Ratings for causes after which the outcome is more frequent than without them against causes after which it is as frequent or less frequent.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
@@ -23,12 +24,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
-- Material: Trials showing whether a candidate cause (a food, a medicine, a button press) is present and whether an outcome (an allergic reaction, a light turning on) follows.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -62,6 +58,14 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -70,19 +74,17 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-causal-direction-manipulation"></span>Causal Direction Manipulation
-  - The same trials are judged predictively (does the cause produce the effect) or diagnostically (given the effect, which cause).
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-causal-learning-task-original-form"></span>Causal Learning Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+  - The same cases are judged in two ways: predictively, asking whether the cause produces the effect, or diagnostically, asking which cause lies behind an observed effect.
+  - - Compares: Predictive judgments against diagnostic judgments on the same cases.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-contingency-judgment"></span>Contingency Judgment
+  - Cases appear one at a time, each showing whether the candidate cause (a food, a medicine, a button press) is present and whether the outcome (an allergic reaction, a light) occurs. After the series the participant rates how strongly the cause produces the outcome.
+  - - Compares: Ratings when the outcome follows the cause more often than it occurs without it against when it follows equally often or less often.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-summary-vs-sequential-presentation"></span>Summary vs. Sequential Presentation
-  - In the summary version the four cell counts are shown at once in a table and rated, so there is no stream of trials.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-* - <span id="variation-trial-by-trial-prediction"></span>Trial-by-Trial Prediction
-  - Before each outcome the participant predicts whether it will occur, adding a per-trial response with feedback to the stream.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-    - Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (The outcome is predicted on each trial before it is shown)
+  - The numbers of the four kinds of case (cause with outcome, cause without, no cause with, no cause without) are shown at once in a table, and the participant rates the causal strength. There is no series of trials.
+  - - Compares: Ratings from a summary table against ratings of the same cases seen one at a time.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 ```
 
 ## Key references

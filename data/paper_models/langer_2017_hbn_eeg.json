@@ -242,7 +242,7 @@
         {
           "what": "Digit Span forward and backward (WISC-R)",
           "task_label": "",
-          "catalog_task": "hedtsk_digit_span",
+          "catalog_task": "hedtsk_memory_span",
           "note": "Table 3: the examiner reads the sequences aloud; 'All participants completed this measure, regardless of age.'"
         },
         {
@@ -2762,9 +2762,9 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_corsi_block_tapping",
+        "hedtsk_id": "hedtsk_memory_span",
         "hedvar_id": "",
-        "note": "A computerized Corsi-like spatial sequence, but one supra-span sequence is shown a fixed five times with recall after each, and the learning across repetitions is the measure. Close to hedvar_corsi_block_tapping__supra_span_corsi, which repeats to criterion and scores attempts; here the number of repetitions is fixed and there is no feedback. Length does not grow until failure as in the base form."
+        "note": "A computerized Corsi-like spatial sequence, but one supra-span sequence is shown a fixed five times with recall after each, and the learning across repetitions is the measure. Close to hedvar_memory_span__supra_span_corsi, which repeats to criterion and scores attempts; here the number of repetitions is fixed and there is no feedback. Length does not grow until failure as in the base form."
       },
       "processes": [
         {

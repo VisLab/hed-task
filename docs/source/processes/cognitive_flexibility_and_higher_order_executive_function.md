@@ -37,7 +37,7 @@ Active holding of task goals, rules, or sub-goals in a form that biases ongoing 
 
 Flexible reconfiguration of the task set in response to a change in task demands; the primary experimental operationalization of cognitive flexibility, measured by task-switching paradigms and the WCST.
 
-**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Navon Task](../tasks/hedtsk_navon.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Reversal Learning Task](../tasks/hedtsk_reversal_learning.md), [Task Switching Task](../tasks/hedtsk_task_switching.md), [Trail Making Task](../tasks/hedtsk_trail_making.md), [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
+**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Navon Task](../tasks/hedtsk_navon.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md), [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Task Switching Task](../tasks/hedtsk_task_switching.md), [Trail Making Task](../tasks/hedtsk_trail_making.md), [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
 
 **Fundamental references**
 
@@ -56,7 +56,7 @@ Flexible reconfiguration of the task set in response to a change in task demands
 
 Selection and implementation of a cognitive procedure chosen to improve performance on a task.
 
-**Tasks that engage this process:** [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md), [Probabilistic Classification Learning Task](../tasks/hedtsk_probabilistic_classification_learning.md), [Tower Task](../tasks/hedtsk_tower.md), [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
+**Tasks that engage this process:** [Category Learning Task](../tasks/hedtsk_category_learning.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md), [Tower Task](../tasks/hedtsk_tower.md), [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
 
 **Fundamental references**
 

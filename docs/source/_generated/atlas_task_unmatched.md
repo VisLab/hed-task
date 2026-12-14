@@ -1,4 +1,4 @@
-### Experimental paradigms not in the Catalog (456)
+### Experimental paradigms not in the Catalog (450)
 
 | Atlas entry | Definition chars | Concepts |
 |---|---|---|
@@ -56,7 +56,6 @@
 | [center of mass approximation](https://www.cognitiveatlas.org/task/id/tsk_iSDZtD6pTyB2c) | 225 | - |
 | [chewing/swallowing](https://www.cognitiveatlas.org/task/id/trm_4c898a8fd3afb) | 198 | 1 |
 | [Chicken Game task](https://www.cognitiveatlas.org/task/id/tsk_l7ApDPhpQkcmT) | 980 | - |
-| [choice task between risky and non-risky options](https://www.cognitiveatlas.org/task/id/trm_4d55a2bbcfdff) | 152 | 1 |
 | [classification probe without feedback](https://www.cognitiveatlas.org/task/id/trm_4ebc9d2e397f2) | 181 | 5 |
 | [Clinical Evaluation of Language Fundamentals-3](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499a8) | 128 | 7 |
 | [clock drawing task](https://www.cognitiveatlas.org/task/id/trm_5798d2693915d) | 133 | 4 |
@@ -167,7 +166,6 @@
 | [Hidden State Decision Making Task](https://www.cognitiveatlas.org/task/id/trm_58335e885873f) | 638 | 1 |
 | [hierarchical rule task](https://www.cognitiveatlas.org/task/id/trm_5696bb7166121) | 156 | - |
 | [Hierarchical Task](https://www.cognitiveatlas.org/task/id/tsk_EaAMakeLSEYxm) | 717 | 1 |
-| [Holt and Laury Risk Titrator](https://www.cognitiveatlas.org/task/id/trm_56674f71483b0) | 457 | 1 |
 | [Hooper visual organization test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949aae) | 225 | 4 |
 | [Hungry Donkey Task](https://www.cognitiveatlas.org/task/id/trm_50b40bca8cf83) | 500 | 3 |
 | [ideational praxis task](https://www.cognitiveatlas.org/task/id/trm_5798d0fbe2bd1) | 592 | 2 |
@@ -231,7 +229,6 @@
 | [minimal feature match task](https://www.cognitiveatlas.org/task/id/trm_4fbd2d71adf87) | 155 | - |
 | [mirror reading task](https://www.cognitiveatlas.org/task/id/trm_5176cf2c19e89) | 114 | - |
 | [mixed event-related probe](https://www.cognitiveatlas.org/task/id/trm_4e8dd3dfd9fff) | 280 | - |
-| [mixed gambles task](https://www.cognitiveatlas.org/task/id/trm_4cacee4a1d875) | 457 | 10 |
 | [Montreal Cognitive Assessment](https://www.cognitiveatlas.org/task/id/trm_57964b8a66aed) | 523 | 7 |
 | [Moral Dilemma Task](https://www.cognitiveatlas.org/task/id/trm_57ebe6583f52d) | 223 | - |
 | [Motion processing](https://www.cognitiveatlas.org/task/id/trm_5536be03400e7) | 4 | 1 |
@@ -308,7 +305,6 @@
 | [Positive and Negative Affect Schedule (PANAS)- Child Version](https://www.cognitiveatlas.org/task/id/tsk_bc6vIpoShChdF) | 505 | 3 |
 | [Positive and Negative Images Task](https://www.cognitiveatlas.org/task/id/tsk_pl4uqVGM1uj3Z) | 148 | - |
 | [predictive-inference helicopter task](https://www.cognitiveatlas.org/task/id/trm_553e6b8e33da4) | 722 | - |
-| [Probabilistic gambling task](https://www.cognitiveatlas.org/task/id/trm_4d54b61a14a14) | 454 | 1 |
 | [problem solving task](https://www.cognitiveatlas.org/task/id/trm_4f241325579c6) | 57 | - |
 | [prospective sequential decision making task](https://www.cognitiveatlas.org/task/id/tsk_VokAidevRX1Vs) | 423 | - |
 | [prototype distortion task](https://www.cognitiveatlas.org/task/id/trm_4f24550fc5f38) | 184 | - |
@@ -336,10 +332,8 @@
 | [retrieval-induced forgetting task](https://www.cognitiveatlas.org/task/id/trm_4da87f81bc2c8) | 28 | - |
 | [Rey-Ostereith Complex Figure Test](https://www.cognitiveatlas.org/task/id/trm_4da880396c76b) | 28 | - |
 | [Reynell Developmental Language Scales](https://www.cognitiveatlas.org/task/id/trm_4da8914987ee2) | 270 | 2 |
-| [Risk Preferences Task](https://www.cognitiveatlas.org/task/id/tsk_22KTtBdDDjZrU) | 473 | 3 |
 | [risky decision-making under social influence](https://www.cognitiveatlas.org/task/id/tsk_d9vPgovlo7aJU) | 252 | - |
 | [risky gains task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d5b) | 585 | 1 |
-| [risky lotteries task](https://www.cognitiveatlas.org/task/id/tsk_wPIAFIkSlX3Tm) | 684 | - |
 | [Rivermead Behavioural Memory Test](https://www.cognitiveatlas.org/task/id/trm_4da8885b33375) | 162 | - |
 | [route learning](https://www.cognitiveatlas.org/task/id/trm_58ab8a6131c5a) | 1448 | - |
 | [Running Memory](https://www.cognitiveatlas.org/task/id/trm_551f0b18d7ca0) | 93 | 3 |

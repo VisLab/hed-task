@@ -1031,7 +1031,7 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
+        "hedtsk_id": "hedtsk_pavlovian_conditioning",
         "hedvar_id": "",
         "note": "A differential fear conditioning task in which the CS is a compound of a spoken word and a vibration, and only the combination predicts the noise: each word category and each hand is followed by the noise on half the test trials. A first phase presents only the non-reinforced combinations; there is no extinction phase. The variant Compound CS Conditioning has a compound CS but tests its elements afterwards and has a CS+ that is reinforced as a whole, so it is not this task."
       },

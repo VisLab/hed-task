@@ -1628,9 +1628,9 @@
       ],
       "catalog_match": {
         "relation": "new_task",
-        "hedtsk_id": "hedtsk_heartbeat_detection",
+        "hedtsk_id": "hedtsk_interoceptive_detection",
         "hedvar_id": "",
-        "note": "No catalog task asks for confidence in a choice someone else made. The catalog's only Report on yourself task with a confidence rating is the Confidence-Accuracy Paradigm variant of the Heartbeat Detection Task, named here only so that the differences are computed; the two share the game type and nothing of the procedure."
+        "note": "No catalog task asks for confidence in a choice someone else made. The catalog's only Report on yourself task with a confidence rating is the Confidence-Accuracy Paradigm variant of the Interoceptive Detection Task (formerly the Heartbeat Detection Task), named here only so that the differences are computed; the two share the game type and nothing of the procedure."
       },
       "processes": [
         {

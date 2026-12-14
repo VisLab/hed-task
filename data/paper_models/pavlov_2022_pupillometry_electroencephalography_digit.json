@@ -854,7 +854,7 @@
       ],
       "catalog_match": {
         "relation": "base_form",
-        "hedtsk_id": "hedtsk_digit_span",
+        "hedtsk_id": "hedtsk_memory_span",
         "hedvar_id": "",
         "note": "Spoken digits recalled aloud in order, as in the forward Digit Span; but the list lengths are fixed at 5, 9 and 13 and mixed at random rather than increased until recall fails, most lists are longer than span, the trial is run by a computer with a fixed recall window, and the memory trials are paired with passive-listening trials of the same digits."
       },
@@ -1436,7 +1436,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is listening to digit lists without a test. It is the control condition of the Digit Span task (hedtsk_digit_span) here, with the same material and timing, but with no study instruction and no recall it is a different game."
+        "note": "No catalog task is listening to digit lists without a test. It is the control condition of the Digit Span task (hedtsk_memory_span) here, with the same material and timing, but with no study instruction and no recall it is a different game."
       },
       "processes": [
         {

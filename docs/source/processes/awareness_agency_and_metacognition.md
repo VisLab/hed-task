@@ -50,7 +50,7 @@ The experience that a body or body-part belongs to the self, revealed by multise
 
 Judgment that information currently not retrievable would be recognized if presented.
 
-**Tasks that engage this process:** [Feeling-of-Knowing Task](../tasks/hedtsk_feeling_of_knowing.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md)
+**Tasks that engage this process:** [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md)
 
 (hed-interoceptive-awareness)=
 ## Interoceptive awareness
@@ -61,7 +61,7 @@ Judgment that information currently not retrievable would be recognized if prese
 
 Conscious perception of internal bodily signals such as heartbeat, respiration, and visceral state; indexed by heartbeat-detection accuracy, heartbeat-evoked potentials, and interoceptive sensibility measures.
 
-**Tasks that engage this process:** [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md), [Meditation Task](../tasks/hedtsk_meditation.md)
+**Tasks that engage this process:** [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Interoceptive Detection Task](../tasks/hedtsk_interoceptive_detection.md), [Meditation Task](../tasks/hedtsk_meditation.md)
 
 **Fundamental references**
 
@@ -80,7 +80,7 @@ Conscious perception of internal bodily signals such as heartbeat, respiration, 
 
 Prediction of future memory performance made during or after encoding.
 
-**Tasks that engage this process:** [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md)
+**Tasks that engage this process:** [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md)
 
 **Fundamental references**
 
@@ -107,7 +107,7 @@ Reduction in visibility or detectability of a target stimulus by a temporally or
 
 Regulation of cognition based on metacognitive monitoring - study-time allocation, strategy selection, answer withholding, and restart decisions - linking second-order evaluation to first-order behavior.
 
-**Tasks that engage this process:** [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md), [Meditation Task](../tasks/hedtsk_meditation.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
+**Tasks that engage this process:** [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Meditation Task](../tasks/hedtsk_meditation.md), [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 **Fundamental references**
 
@@ -126,7 +126,7 @@ Regulation of cognition based on metacognitive monitoring - study-time allocatio
 
 Second-order evaluation of ongoing first-order cognition - how confident one is in a perception, memory, or judgment - yielding reportable assessments that dissociate from first-order accuracy.
 
-**Tasks that engage this process:** [Feeling-of-Knowing Task](../tasks/hedtsk_feeling_of_knowing.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md), [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md), [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
+**Tasks that engage this process:** [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md), [Interoceptive Detection Task](../tasks/hedtsk_interoceptive_detection.md), [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 **Fundamental references**
 
@@ -165,7 +165,7 @@ Conscious access to perceptual content.
 
 Ongoing evaluation of one's own performance against task goals and expected outcomes.
 
-**Tasks that engage this process:** [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md), [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md), [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md), [Source Memory Task](../tasks/hedtsk_source_memory.md), [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md)
+**Tasks that engage this process:** [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md), [Interoceptive Detection Task](../tasks/hedtsk_interoceptive_detection.md), [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md), [Source Memory Task](../tasks/hedtsk_source_memory.md), [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md)
 
 **Fundamental references**
 
@@ -220,7 +220,7 @@ The experience of being the cause of one's own actions and their sensory consequ
 
 Thought that arises spontaneously rather than being directed by a task, whether during an ongoing task or when no task is set, as at rest.
 
-**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Continuous Performance Task](../tasks/hedtsk_continuous_performance.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Meditation Task](../tasks/hedtsk_meditation.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md), [Rest Task](../tasks/hedtsk_rest.md)
+**Tasks that engage this process:** [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Meditation Task](../tasks/hedtsk_meditation.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Oddball Task](../tasks/hedtsk_oddball.md), [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md), [Rest Task](../tasks/hedtsk_rest.md)
 
 **Fundamental references**
 

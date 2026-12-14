@@ -106,13 +106,13 @@
         {
           "what": "Rey Auditory Verbal Learning Test (scores in participants.tsv; not an EEG recording)",
           "task_label": "",
-          "catalog_task": "hedtsk_rey_auditory_verbal_learning",
+          "catalog_task": "hedtsk_free_recall",
           "note": "Given by a clinical psychologist at the first timepoint; when relative to the EEG is not stated."
         },
         {
           "what": "WAIS-IV Digit Span, forward, backward and sequencing (scores in participants.tsv)",
           "task_label": "",
-          "catalog_task": "hedtsk_digit_span",
+          "catalog_task": "hedtsk_memory_span",
           "note": "First timepoint; when relative to the EEG is not stated."
         },
         {

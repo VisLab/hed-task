@@ -452,7 +452,7 @@ Frank, M. J., Woroch, B. S., & Curran, T. (2005). Error-related negativity predi
 **Probabilistic selection task (probabilistic cognitive reinforcement learning task)**
 
 - Game type: Choose for a payoff
-- Catalog: base form of [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md)
+- Catalog: base form of [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md)
 - Rules: contingency cue: none; contingency stability: fixed; option set: stimulus pairs; outcome knowledge: experienced; tradeoff: probability learning
 - Motivators: incentive: outcome; sign: both; earned by: choice; what: signal only
 - Phases: acquisition, transfer
@@ -842,7 +842,7 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 **Differential classical conditioning with colored room lights and painful shock**
 
 - Game type: Experience passively
-- Catalog: base form of [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md)
+- Catalog: base form of [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md)
 - Rules: instruction: none; report after: rating
 - Motivators: incentive: outcome; sign: loss; earned by: nothing; what: aversive; real: paid
 - Phases: acquisition, extinction

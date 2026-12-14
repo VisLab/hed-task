@@ -5,22 +5,20 @@
 
 **Also known as:** Temporal Binding Task, Action-Effect Binding Task, Libet Clock Binding Task, Interval Estimation Agency Task
 
-The Intentional Binding Task (Haggard, Clark, & Kalogeras, 2002) measures the implicit sense of agency through perceived temporal shifts between voluntary actions and their sensory consequences. Participants watch a rotating clock hand (Libet clock) and make voluntary key presses that produce a tone after a fixed delay (typically 250 ms). In separate blocks, they report either the perceived time of their action (action binding: judged time shifts toward the tone) or the perceived time of the tone (effect binding: judged time shifts toward the action). The net temporal compression between action and effect - intentional binding - is taken as an implicit, pre-reflective marker of the sense of agency. Involuntary actions (e.g., TMS-induced movements) or externally triggered tones produce temporal repulsion rather than binding, establishing the specificity of the effect to voluntary agency. The paradigm has become the standard implicit measure of sense of agency, complementing explicit agency judgments. It is sensitive to disorders of agency including schizophrenia (reduced binding, especially in patients with passivity experiences), functional neurological disorder, and anarchic hand syndrome. Computational accounts link binding to motor prediction: the forward model predicts sensory consequences of voluntary actions, and the match between prediction and outcome generates the binding effect.
+The participant makes voluntary actions, usually key presses, that produce a sound after a short delay, and reports when the action or the sound happened, usually by reading a rotating clock hand, or estimates the time between them. A voluntary action and its effect are typically judged to be closer together in time than they were, and an involuntary action and its effect are not. This 'intentional binding' is used as an implicit measure of the sense of agency.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants make voluntary actions (key presses) that produce delayed sensory effects (tones) while monitoring a Libet clock. They report the perceived time of either the action or the effect in separate blocks.
+- Does: An action, usually a key press, produces a sensory effect, usually a tone, after a short delay. The participant reports the perceived time of the action or of the effect, or the interval between them.
+- Compares: The judged timing of an action and its effect when the action is the participant's own voluntary one against when it is involuntary, someone else's or does not cause the effect.
 - Game type: <a href="vocabulary.html#game-report-on-self">Report on yourself</a>
 - Incentive: Depends on the variation
 - Sign: Depends on the variation
 - Earned by: Depends on the variation
 - What: Depends on the variation
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Settings: <a href="vocabulary.html#setting-reward-probability">reward probability</a>
-- Material: A rotating clock hand (Libet clock) and a tone that follows the key press after a fixed delay.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -53,6 +51,10 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -60,30 +62,34 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-intentional-binding-task-original-form"></span>Intentional Binding Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 * - <span id="variation-interval-estimation-method"></span>Interval Estimation Method
-  - No clock is shown; after each key press and tone the participant estimates or reproduces the interval between them, instead of reporting a time point.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+  - No clock is shown. After each key press and tone, the participant estimates or reproduces the time between them.
+  - - Compares: The judged interval between a voluntary press and its tone against the interval actually used.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-involuntary-action-control-tms"></span>Involuntary Action Control (TMS)
-  - The finger movement is produced by a magnetic pulse to motor cortex rather than by the participant's decision, the action-type manipulation at its involuntary level, delivered with a brain stimulator.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+  - A magnetic pulse to motor cortex makes the participant's finger move, so the movement is not their decision, and a tone follows after a delay. They report the time of the movement or the tone.
+  - - Compares: The judged timing of an involuntary movement and its tone against a voluntary one.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-neuromodulation">neuromodulation</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+* - <span id="variation-libet-clock-intentional-binding"></span>Libet Clock Intentional Binding
+  - A clock hand rotates on a screen. The participant presses a key whenever they choose, and a tone follows after a fixed delay of about a quarter of a second. In separate blocks they report where the clock hand was when they pressed or when they heard the tone.
+  - - Compares: The judged time of the press and of the tone when the press caused the tone against when each occurs alone.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 * - <span id="variation-outcome-valence-manipulation"></span>Outcome Valence Manipulation
-  - The press produces a pleasant, unpleasant or neutral sound, or wins or loses money, and binding is compared across outcomes.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+  - The key press produces a pleasant, an unpleasant or a neutral sound, or wins or loses money, and the participant judges the time of the press and of its outcome.
+  - - Compares: The judged timing of the press and its outcome for pleasant, unpleasant and neutral outcomes.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-nothing">nothing</a>
     - What: <a href="vocabulary.html#motivator-what-money">money</a>
@@ -92,9 +98,11 @@ The forms of the task that studies use, each described in full.
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Settings: <a href="vocabulary.html#setting-reward-probability">reward probability</a>
 * - <span id="variation-social-intentional-binding"></span>Social Intentional Binding
-  - Another person presses the key and the participant judges the timing of that person's action and its tone, or two people act together, so the reported event is someone else's action rather than one's own.
-  - - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+  - Another person presses the key, or two people act together, and the participant judges the time of that person's action and of the tone that follows, so the action is someone else's and not their own.
+  - - Compares: The judged timing of an action and its tone when the participant's own action caused the tone against when another person's did.
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>

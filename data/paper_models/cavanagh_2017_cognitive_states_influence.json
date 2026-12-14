@@ -876,7 +876,7 @@
       "combined_with": [
         {
           "game_type": "choose_for_payoff",
-          "task": "hedtsk_probabilistic_selection",
+          "task": "hedtsk_probabilistic_reward_learning",
           "how": "inserted",
           "note": "After each training block, a test phase of two-alternative choices between the four stimuli: pick the most rewarding one (48 trials, 3000 ms deadline). Feedback in this test is not stated."
         }
@@ -1192,7 +1192,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_simon",
         "hedvar_id": "",
-        "note": "The training phase meets the Simon inclusion test (color rule, irrelevant left or right side, spatially mapped buttons). It adds a stimulus-specific points schedule tied to congruency and a forced-choice value test after each block, which no Simon variant has; the test is the transfer phase of hedtsk_probabilistic_selection, recorded under combined_with. The paper names its source as Cavanagh et al. (2014), Nature Communications, which is not a catalog task."
+        "note": "The training phase meets the Simon inclusion test (color rule, irrelevant left or right side, spatially mapped buttons). It adds a stimulus-specific points schedule tied to congruency and a forced-choice value test after each block, which no Simon variant has; the test is the transfer phase of hedtsk_probabilistic_reward_learning, recorded under combined_with. The paper names its source as Cavanagh et al. (2014), Nature Communications, which is not a catalog task."
       },
       "processes": [
         {
@@ -2077,7 +2077,7 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_probabilistic_selection",
+        "hedtsk_id": "hedtsk_probabilistic_reward_learning",
         "hedvar_id": "",
         "note": "Training on stimulus pairs with probabilistic feedback (90/10, 70/30), then a no-feedback test on all recombined pairs, as in the probabilistic selection task. It adds instructed no-choice (Match) trials yoked to the free choices, which no catalog variant has; training ends at a 60% criterion after three to five blocks. The paper names its source as Cockburn, Collins and Frank (2014), Neuron, which is not a catalog task."
       },

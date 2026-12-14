@@ -1,9 +1,9 @@
 (hedtsk_stroop)=
 # Stroop Task
 
-**Family:** [Conflict and interference tasks](families/conflict_and_interference.md)
+**Family:** [Conflict and interference tasks](families/conflict_and_interference.md) (also [Language comprehension and production tasks](families/language.md))
 
-**Also known as:** Stroop, Stroop Paradigm
+**Also known as:** Stroop, Stroop Paradigm, Picture-Word Interference Task, PWI, Picture-Word Interference (PWI)
 
 The participant responds to one feature of an item, such as its ink color, and ignores another part of it that is processed automatically, such as the meaning of the word. When the ignored part conflicts with the response, or carries emotional content, responses slow down; the slowing measures how well attention stays on the relevant feature. The slowing on conflicting trials is one of the most robust findings in cognitive psychology.
 
@@ -35,11 +35,15 @@ one of the variables and records at least one of the measures below.
   - Trial sequence (the ignored part becomes the next trial's answer)
   - Response modality (vocal, manual)
   - Task rule (name, count, localize, compare)
+  - Distractor relation to the picture name (related in meaning, similar in sound, unrelated)
+  - Distractor modality (written vs. spoken)
 - Measures:
   - Interference: slowing on trials whose ignored part is of the kind under study, against neutral trials
   - Facilitation (neutral - congruent)
   - Error rate
   - Conflict adaptation (Gratton effect)
+  - Naming latency
+  - Naming errors
 
 ## Cognitive processes
 
@@ -162,6 +166,17 @@ Every variation listed here also has, beyond the base form:
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
+* - <span id="variation-picture-word-interference"></span>Picture-Word Interference
+
+    Cognitive Atlas: [picture-word Stroop test](https://www.cognitiveatlas.org/task/id/trm_4dadbfd771a54) (close match)
+  - A picture of an object is shown with a written or spoken word, and the participant names the picture aloud and ignores the word.
+  - - Compares: Pictures with a distractor word related in meaning or similar in sound against pictures with an unrelated word.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+    - Also engages: [Naming](../processes/language_comprehension_and_production.md#hed-naming), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Language production](../processes/language_comprehension_and_production.md#hed-language-production), [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-priming-stroop"></span>Priming Stroop
   - Each color word is preceded by a prime that is neutral, matches it or conflicts with it; the participant names the ink color.
   - - Compares: Incongruent against congruent words, after each kind of prime.
@@ -213,6 +228,7 @@ Every variation listed here also has, beyond the base form:
 - Williams, J. M. G., Mathews, A., & MacLeod, C. (1996). The emotional Stroop task and psychopathology. *Psychological Bulletin*, 120(1), 3-24. ([DOI](https://doi.org/10.1037/0033-2909.120.1.3), [PubMed](https://pubmed.ncbi.nlm.nih.gov/8711015/))
 - Compton, R. J., Banich, M. T., Mohanty, A., et al. (2003). Paying attention to emotion: An fMRI investigation of cognitive and emotional Stroop tasks. *Cognitive, Affective, & Behavioral Neuroscience*, 3(2), 81-96. ([DOI](https://doi.org/10.3758/cabn.3.2.81), [PubMed](https://pubmed.ncbi.nlm.nih.gov/12943324/))
 - Etkin, A., Egner, T., Peraza, D. M., Kandel, E. R., & Hirsch, J. (2006). Resolving emotional conflict: A role for the rostral anterior cingulate cortex in modulating activity in the amygdala. *Neuron*, 51(6), 871-882. ([DOI](https://doi.org/10.1016/j.neuron.2006.07.029), [PubMed](https://pubmed.ncbi.nlm.nih.gov/16982430/))
+- Schriefers, H., Meyer, A. S., & Levelt, W. J. M. (1990). Exploring the time course of lexical access in language production: Picture-word interference studies. *Journal of Memory and Language*, 29(1), 86-102. ([DOI](https://doi.org/10.1016/0749-596x(90)90011-n))
 
 ## Further references
 
@@ -241,4 +257,6 @@ Datasets on [NEMAR](https://nemar.org) that run the task, from the task models o
 Datasets that may run the task, not yet checked:
 
 - iEEG on children during Stroop task: [10.82901/nemar.on004859](https://doi.org/10.82901/nemar.on004859)
+- Picture-Word Interference Dataset: [10.82901/nemar.on005279](https://doi.org/10.82901/nemar.on005279)
+- PWIe: [10.82901/nemar.on005932](https://doi.org/10.82901/nemar.on005932)
 

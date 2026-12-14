@@ -5,14 +5,15 @@
 
 **Also known as:** PAL, Paired Associate Learning, Paired Associates Learning
 
-Participants learn arbitrary associations between stimuli and their locations (or between word pairs). In a typical computerized version (CANTAB PAL), abstract patterns appear in boxes around the screen during the study phase, and during test, patterns are presented centrally and participants must identify the correct box location. Difficulty increases across stages from 1-2 to 6-8 pairs. Performance is measured by patterns correctly learned and errors made. The PAL task is particularly sensitive to hippocampal function and shows early sensitivity to amyloid-beta pathology in preclinical Alzheimer's disease.
+Participants study pairs of items, such as two words, a face and a name, or an object and a place. Later they are given one member of each pair and asked to give the other. The number of pairs recalled, or the number of rounds needed to learn them, shows how well arbitrary links between items are formed; the task is sensitive to hippocampal function.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants study pairs of items (word-word, face-name, object-location) and are later cued with one member to recall the other. Optional: The same pairs are studied and tested in alternation several times and accuracy per cycle gives a learning curve. Optional: A second list re-pairs the same cues with new responses, and memory for the first list after the second, or the second given the first, is tested.
+- Does: Participants study pairs of items (word-word, face-name, object-location). They are later cued with one member of each pair and give the other. Optional: the same pairs are studied and tested in alternation several times and accuracy per round gives a learning curve. Optional: a second list pairs the same cues with new responses, and memory for the first list after the second, or for the second given the first, is tested.
+- Compares: Recall of studied pairs under one condition (related, fewer pairs, later rounds) against another (unrelated, more pairs, earlier rounds).
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
 - Cycles: Depends on the variation
 - Interval filler: Depends on the variation
@@ -23,10 +24,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: Depends on the variation
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-list-length">list length</a>, <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
-- Material: Pairs of items - related or unrelated word pairs, face-name pairs, or (in CANTAB PAL) abstract patterns in boxes around the screen.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -59,6 +57,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -67,8 +70,9 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-cantab-pal"></span>CANTAB PAL
-  - A named touchscreen instrument of the object-location form with the number of patterns rising across stages.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - Abstract patterns are shown in boxes on a touchscreen. Later each pattern is shown in the middle and the participant touches the box it was in. The number of patterns rises across stages, from one or two to six or eight.
+  - - Compares: Patterns placed correctly in stages with more patterns against stages with fewer.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
@@ -76,8 +80,9 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
 * - <span id="variation-cross-modal-paired-associates"></span>Cross-Modal Paired Associates
-  - The two members of a pair arrive through different senses or formats, such as a sound with a picture.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - The two members of a pair reach the participant through different senses or formats, such as a sound and a picture. Later one member is given and the participant gives the other.
+  - - Compares: Recall of pairs whose members come through different senses against pairs whose members come through the same sense.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
@@ -86,8 +91,9 @@ The forms of the task that studies use, each described in full.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
     - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
 * - <span id="variation-face-name-paired-associates"></span>Face-Name Paired Associates
-  - Each pair is a face photograph and a name, with the face as cue and the name recalled (or chosen from a list).
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - Each pair is a face photograph and a name. Later the face is shown and the participant gives the name or picks it from a list.
+  - - Compares: Names recalled for faces under one condition against another, such as fewer against more pairs.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
@@ -99,8 +105,9 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-incidental-vs-intentional-encoding"></span>Incidental vs. Intentional Encoding
 
     Cognitive Atlas: [Incidental encoding task](https://www.cognitiveatlas.org/task/id/trm_50df0dd9d0b6f) (close match)
-  - In the incidental condition the participant performs a cover judgment on the pairs (rating fit) and the memory test is a surprise.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - In one condition the participant rates how well the two words of each pair fit together, not knowing that a memory test will follow. In the other they are told to learn the pairs. Later one word of each pair is given and the participant gives the other.
+  - - Compares: Recall after incidental encoding with a surprise test against recall after intentional learning.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
@@ -108,8 +115,9 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-multi-trial-learning-curves"></span>Multi-Trial Learning Curves
-  - The same pairs are studied and tested in alternation several times and accuracy per cycle gives a learning curve.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+  - The same word pairs are studied and tested several times in alternation, and the number recalled in each round gives a learning curve.
+  - - Compares: Pairs recalled in later rounds against earlier rounds.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
@@ -117,8 +125,9 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-object-location-pairs"></span>Object-Location Pairs
-  - Each pair is an object and a screen or scene location, with either member able to cue the other.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+  - Objects are shown at positions on the screen or in a scene. Later either member can be the cue: the participant is given an object and says where it was, or is given a position and says which object was there.
+  - - Compares: Recall of the position given the object against recall of the object given the position.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
@@ -126,18 +135,10 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Also engages: [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
-* - <span id="variation-paired-associates-learning-task-original-form"></span>Paired Associates Learning Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
-    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
-    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-retroactive-proactive-interference-variants"></span>Retroactive/Proactive Interference Variants
-  - A second list re-pairs the same cues with new responses, and memory for the first list after the second (or the second given the first) is tested.
-  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+  - After one list of word pairs is learned, a second list pairs the same cue words with new responses. Memory for the first list after the second, or for the second list given the first, is tested.
+  - - Compares: Recall of a list after another list has used the same cues against recall of a list without one.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
@@ -145,6 +146,16 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Also engages: [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
+* - <span id="variation-word-paired-associates"></span>Word Paired Associates
+  - Pairs of words, related or unrelated, are shown for study. Later one word of each pair is shown and the participant gives the word that went with it.
+  - - Compares: Related word pairs against unrelated word pairs, in how many are recalled.
+    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 
 ## Studies compared with this task

@@ -1,6 +1,6 @@
 | Match type | Atlas entries | Share |
 |---|---|---|
 | exact | 101 | 12% |
-| close | 191 | 22% |
+| close | 197 | 23% |
 | related | 23 | 3% |
-| none | 542 | 63% |
+| none | 536 | 63% |

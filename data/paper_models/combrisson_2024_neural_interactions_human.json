@@ -741,9 +741,9 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_probabilistic_selection",
+        "hedtsk_id": "hedtsk_probabilistic_reward_learning",
         "hedvar_id": "",
-        "note": "Learning of stimulus pairs from probabilistic outcomes (0.75/0.25), as in the training phase of the probabilistic selection task, and close to hedvar_probabilistic_selection__gain_only_and_loss_only_variants (win-or-nothing and lose-or-nothing pairs, real money). It differs from that variant in two ways: the gain and the loss pairs are mixed within a session rather than blocked, and there is no transfer test on recombined cues; each session brings four new pairs instead. The paper names its source as Pessiglione et al. (2006) and Palminteri et al. (2012), which are not catalog tasks. hedtsk_instrumental_conditioning (reinforcement schedules, rate of responding) and hedtsk_multi_armed_bandit (explore against exploit) fit less well."
+        "note": "Learning of stimulus pairs from probabilistic outcomes (0.75/0.25), as in the training phase of the probabilistic selection task, and close to hedvar_probabilistic_reward_learning__gain_only_and_loss_only_variants (win-or-nothing and lose-or-nothing pairs, real money). It differs from that variant in two ways: the gain and the loss pairs are mixed within a session rather than blocked, and there is no transfer test on recombined cues; each session brings four new pairs instead. The paper names its source as Pessiglione et al. (2006) and Palminteri et al. (2012), which are not catalog tasks. hedtsk_instrumental_conditioning (reinforcement schedules, rate of responding) and hedtsk_multi_armed_bandit (explore against exploit) fit less well."
       },
       "processes": [
         {

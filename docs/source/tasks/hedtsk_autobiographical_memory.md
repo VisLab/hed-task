@@ -5,19 +5,17 @@
 
 **Also known as:** Autobiographical Memory Interview, AMI, Cue-Word Autobiographical Memory Task, Galton-Crovitz Task, Autobiographical Memory Test
 
-Autobiographical memory tasks assess the ability to retrieve specific personal episodes from one's past. The Galton-Crovitz cue-word task presents generic words (e.g., 'garden,' 'river,' 'knife') and asks participants to retrieve a specific personal memory associated with each and date it. The Autobiographical Memory Interview (Kopelman, Wilson, & Baddeley, 1989) uses a structured interview format probing both personal semantic knowledge (names, addresses) and autobiographical incidents across life periods (childhood, early adulthood, recent). The Autobiographical Memory Test (Williams & Broadbent, 1986) presents positive and negative cue words and measures whether participants retrieve specific episodes (bounded in time and place) vs. overgeneral memories (categories or extended periods). Overgeneral autobiographical memory - the tendency to retrieve categorical summaries rather than specific episodes - is a robust marker of depression, PTSD, and suicidality. The temporal distribution of memories typically shows a reminiscence bump (disproportionate recall of events from ages 10-30), recency effect, and childhood amnesia gradient. The paradigm engages a distributed network including hippocampus, medial prefrontal cortex, posterior cingulate, and lateral temporal cortex.
+The participant is given a cue - a word, a sentence, a smell or an interview question - and describes a personal event, or a fact about their own life, that it brings to mind; in one form they imagine a future event instead. The descriptions are scored for how specific and detailed they are and for the period of life they come from. A tendency to give general summaries instead of particular episodes, called overgeneral memory, is a marker of depression and post-traumatic stress.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants retrieve specific personal memories in response to cue words, category prompts, or structured interview questions. Retrieved memories are scored for specificity, detail, emotional content, and temporal distribution.
+- Does: The participant is given a cue (a word, a sentence, a smell or an interview question). They describe a personal event, or a fact about their own life, that the cue brings to mind. Each description is scored for specificity, detail, emotional content and period of life.
+- Compares: Memories cued by one kind of cue or from one period of life (positive against negative words, recent against remote years) against those of another, in how specific and detailed they are.
 - Game type: <a href="vocabulary.html#game-report-on-self">Report on yourself</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: Cue words (such as garden, river, knife) of positive, negative or neutral valence, or structured interview questions.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -50,6 +48,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -58,36 +61,42 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-autobiographical-memory-interview-kopelman"></span>Autobiographical Memory Interview (Kopelman)
-  - A named clinical instrument: a structured spoken interview over three life periods, scored separately for personal facts and incidents.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+  - An examiner asks spoken questions about the participant's own life in three periods - childhood, early adulthood and recent years - about personal facts such as names and addresses and about particular incidents. Facts and incidents are scored separately.
+  - - Compares: Memory for personal facts against memory for incidents, in each of the three life periods.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
-* - <span id="variation-autobiographical-memory-task-original-form"></span>Autobiographical Memory Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
 * - <span id="variation-autobiographical-memory-test-williams-broadbent"></span>Autobiographical Memory Test (Williams & Broadbent)
-  - A named clinical instrument: positive and negative cue words, an instruction to describe an event from one particular day, and specific/general/non-memory scoring.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - Positive and negative emotion words are shown one at a time. For each word the participant describes an event from one particular day, within a time limit, and each answer is scored as a specific memory, a general one or no memory.
+  - - Compares: Specific events against general or missing ones, for positive against negative cue words.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+* - <span id="variation-cue-word-autobiographical-memory"></span>Cue-Word Autobiographical Memory
+  - Generic words such as garden, river or knife are shown one at a time. For each word the participant says aloud a personal memory it brings to mind and dates it.
+  - - Compares: Specific memories against general ones, and recent memories against remote ones.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
 * - <span id="variation-future-episodic-simulation"></span>Future Episodic Simulation
-  - Given the cue word, the participant imagines and describes a specific, plausible future event instead of recalling a past one.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - Given a cue word, the participant imagines and describes a specific, plausible event in their own future instead of recalling one from the past.
+  - - Compares: Imagined future events against remembered past events, in specificity and detail.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
 * - <span id="variation-odor-cued-autobiographical-memory"></span>Odor-Cued Autobiographical Memory
-  - The cue is a smell in a jar or on a strip rather than a word; the cue-then-retrieve structure is unchanged.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-olfactory">olfactory</a>
+  - A smell, in a jar or on a strip, is presented, and the participant describes the personal memory it brings to mind.
+  - - Compares: Memories cued by smells against memories cued by words.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-olfactory">olfactory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-odor">odor</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Olfactory perception](../processes/face_and_object_perception.md#hed-olfactory-perception)
 * - <span id="variation-sentence-cue-variant"></span>Sentence-Cue Variant
-  - A sentence stem such as "A time when I felt proud was..." replaces the single cue word, steering retrieval toward a kind of event.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - A sentence stem such as 'A time when I felt proud was...' is shown in place of a single word, and the participant completes it with a personal memory.
+  - - Compares: Memories cued by stems that name one kind of event against stems that name another, in specificity and detail.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
 ```

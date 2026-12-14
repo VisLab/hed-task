@@ -66,7 +66,7 @@ A colored shape appears on the left or right of the screen and the participant p
 
 ### Relation to the catalog
 
-**New variant of [Simon Task](../tasks/hedtsk_simon.md).** The training phase meets the Simon inclusion test (color rule, irrelevant left or right side, spatially mapped buttons). It adds a stimulus-specific points schedule tied to congruency and a forced-choice value test after each block, which no Simon variant has; the test is the transfer phase of hedtsk_probabilistic_selection, recorded under combined_with. The paper names its source as Cavanagh et al. (2014), Nature Communications, which is not a catalog task.
+**New variant of [Simon Task](../tasks/hedtsk_simon.md).** The training phase meets the Simon inclusion test (color rule, irrelevant left or right side, spatially mapped buttons). It adds a stimulus-specific points schedule tied to congruency and a forced-choice value test after each block, which no Simon variant has; the test is the transfer phase of hedtsk_probabilistic_reward_learning, recorded under combined_with. The paper names its source as Cavanagh et al. (2014), Nature Communications, which is not a catalog task.
 
 The model differs from the base form on 9 answers; they are marked in the table below.
 
@@ -115,7 +115,7 @@ and *no value fits* means the answer was left empty.
 
 ### Combined games
 
-- Probabilistic Selection Task, inserted. After each training block, a test phase of two-alternative choices between the four stimuli: pick the most rewarding one (48 trials, 3000 ms deadline). Feedback in this test is not stated.
+- Probabilistic Reward Learning Task, inserted. After each training block, a test phase of two-alternative choices between the four stimuli: pick the most rewarding one (48 trials, 3000 ms deadline). Feedback in this test is not stated.
 
 ### Procedure, manipulations and measurements
 
@@ -186,7 +186,7 @@ Each trial starts with the word Choose or Match. On Choose trials the participan
 
 ### Relation to the catalog
 
-**New variant of [Probabilistic Selection Task](../tasks/hedtsk_probabilistic_selection.md).** Training on stimulus pairs with probabilistic feedback (90/10, 70/30), then a no-feedback test on all recombined pairs, as in the probabilistic selection task. It adds instructed no-choice (Match) trials yoked to the free choices, which no catalog variant has; training ends at a 60% criterion after three to five blocks. The paper names its source as Cockburn, Collins and Frank (2014), Neuron, which is not a catalog task.
+**New variant of [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md).** Training on stimulus pairs with probabilistic feedback (90/10, 70/30), then a no-feedback test on all recombined pairs, as in the probabilistic selection task. It adds instructed no-choice (Match) trials yoked to the free choices, which no catalog variant has; training ends at a 60% criterion after three to five blocks. The paper names its source as Cockburn, Collins and Frank (2014), Neuron, which is not a catalog task.
 
 The model differs from the base form on 6 answers; they are marked in the table below.
 
@@ -301,8 +301,8 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Cost of conflict task:   facet stimulus_type: ['shapes', 'value_amounts'], catalog ['shapes']
 - Cost of conflict task:   facet task_io_device: ['computer_screen', 'handheld_controller'], catalog ['computer_screen', 'keys_or_buttons']
 - Cost of conflict task:   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Cost of conflict task:   combined_with: [('hedtsk_probabilistic_selection', 'inserted')], catalog []
-- Value of volition task: 6 differences from the base form of hedtsk_probabilistic_selection
+- Cost of conflict task:   combined_with: [('hedtsk_probabilistic_reward_learning', 'inserted')], catalog []
+- Value of volition task: 6 differences from the base form of hedtsk_probabilistic_reward_learning
 - Value of volition task:   motivator sign: ['gain'], catalog ['both']
 - Value of volition task:   motivator what: ['points'], catalog ['signal_only']
 - Value of volition task:   facet stimulus_type: ['shapes', 'value_amounts', 'words'], catalog ['symbols']

@@ -181,7 +181,7 @@ The same dot boxes flash for 60 ms, but the participant does not respond: the pi
 
 ### Relation to the catalog
 
-**New task; compared with [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md).** No catalog task asks for confidence in a choice someone else made. The catalog's only Report on yourself task with a confidence rating is the Confidence-Accuracy Paradigm variant of the Heartbeat Detection Task, named here only so that the differences are computed; the two share the game type and nothing of the procedure.
+**New task; compared with [Interoceptive Detection Task](../tasks/hedtsk_interoceptive_detection.md).** No catalog task asks for confidence in a choice someone else made. The catalog's only Report on yourself task with a confidence rating is the Confidence-Accuracy Paradigm variant of the Interoceptive Detection Task (formerly the Heartbeat Detection Task), named here only so that the differences are computed; the two share the game type and nothing of the procedure.
 
 The model differs from the base form on 2 answers; they are marked in the table below.
 
@@ -366,7 +366,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   facet trial_structure: ['adaptive_trials', 'blocked_trials', 'deadline_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
 - Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   combined_with: [('report_on_self', 'inserted')], catalog [('hedtsk_fixate', 'throughout')]
 - Observation condition: confidence rating for an observed decision (dataset task label main): 1 answers are still `assumed`
-- Observation condition: confidence rating for an observed decision (dataset task label main): 2 differences from the base form of hedtsk_heartbeat_detection
+- Observation condition: confidence rating for an observed decision (dataset task label main): 2 differences from the base form of hedtsk_interoceptive_detection
 - Observation condition: confidence rating for an observed decision (dataset task label main):   facet stimulus_modality: ['visual'], catalog ['somatic']
 - Observation condition: confidence rating for an observed decision (dataset task label main):   facet trial_structure: ['blocked_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
 - Simultaneous choice and confidence condition (follow-up experiment 1): 12 answers are still `assumed`
