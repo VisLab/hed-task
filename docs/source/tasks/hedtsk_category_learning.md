@@ -14,13 +14,11 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: Participants see cues or stimuli and predict an outcome or category on each trial, with feedback. The link between cues and outcome is probabilistic or too complex for a simple rule, so learning is gradual, over many trials. Optional: a later test uses new or reversed combinations, without feedback.
 - Compares: Learning of the link between cues and outcome from feedback, compared between category structures, feedback types and stages of learning.
-- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
-- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
-- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-learned-from-feedback">learned from feedback</a>
-- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
-- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
+- Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-dependent">stimulus dependent</a>
+- Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+- Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-set-size">set size</a>
 

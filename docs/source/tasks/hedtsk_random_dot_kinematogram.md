@@ -59,7 +59,7 @@ Every variation listed here also has, beyond the base form:
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-random-dots">random dots</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
+- Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played)
 
 ```{list-table}
 :widths: 20 40 40

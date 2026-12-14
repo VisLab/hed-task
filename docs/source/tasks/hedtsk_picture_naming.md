@@ -5,26 +5,24 @@
 
 **Also known as:** Object Naming, Confrontation Naming
 
-Participants view photographs or line drawings of common objects, animals, or scenes and name each item aloud as quickly and accurately as possible. Naming latency (RT from stimulus onset to vocal response onset) is the primary measure. The task engages multiple stages of language production: conceptual identification, lemma retrieval, phonological encoding, and articulation. fMRI reveals activation in left inferior frontal regions (Broca's area) and temporal cortex. The task is widely used in aphasia research and studies of language production.
+Participants see pictures of common objects, actions or people and name each one aloud as quickly and as accurately as they can. The time from the picture's appearance to the start of the spoken name is the main measure; it reflects the stages of producing a word: recognizing the concept, retrieving the word, finding its sounds and speaking. Times and errors are compared across pictures and contexts that make retrieval harder or easier, such as rare against common names, or related against unrelated pictures in one block. The task is widely used in aphasia research and in studies of language production.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Line drawings or photographs of objects are presented one at a time. Participants name each object as quickly as possible.
+- Does: Pictures are presented one at a time. Participants name each picture aloud as quickly as possible.
+- Compares: Pictures that are harder to name (rarer, less agreed names, more complex, or named among related items) against easier ones.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Cue: Depends on the variation
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
-- Rule stability: Depends on the variation
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-- Material: Line drawings or photographs of common objects and animals, varying in object frequency, name agreement and visual complexity.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -35,7 +33,6 @@ one of the variables and records at least one of the measures below.
   - Visual complexity
   - Phonological or semantic context (blocked naming)
   - Response release (delayed go signal vs. immediate naming)
-  - Naming language (cued per trial; switch vs. repeat)
   - Retrieval report (know, tip-of-the-tongue, do not know) with partial information
   - Hint after failed naming (first sound or meaning)
 - Measures:
@@ -60,6 +57,12 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -67,45 +70,32 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
-* - <span id="variation-bilingual-picture-naming"></span>Bilingual Picture Naming
-  - A cue on each trial tells a bilingual participant which language to name the picture in, and trials where the language switches are compared with repeats.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Population: <a href="vocabulary.html#facet-population-bilinguals">bilinguals</a>
-    - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
 * - <span id="variation-blocked-cyclic-naming"></span>Blocked-Cyclic Naming
-  - A small picture set is named repeatedly in cycles, in blocks that are all one category or mixed, so that related names compete across trials.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+  - A small set of pictures is named over and over in cycles, in blocks made of one category or of mixed categories, so that related names compete across trials.
+  - - Compares: Naming in blocks of related pictures against blocks of unrelated pictures.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-immediate-picture-naming"></span>Immediate Picture Naming
+  - Line drawings or photographs of common objects appear one at a time and the participant names each one aloud as fast as possible.
+  - - Compares: Naming of pictures that differ in object frequency, name agreement or visual complexity.
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-naming-with-phonological-semantic-cues"></span>Naming with Phonological/Semantic Cues
-  - When naming fails a hint is given (the first sound, or a description of the meaning), and whether the hint brings out the name is recorded.
-  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a>
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+  - When naming fails, a hint is given - the first sound of the name or a description of its meaning - and the participant tries again.
+  - - Compares: Names retrieved after a sound hint against after a meaning hint.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-object-action-naming"></span>Object + Action Naming
-  - Pictures of actions are added and the participant names the action with a verb or the object with a noun, in separate or mixed blocks.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+  - Pictures of actions are named with a verb and pictures of objects with a noun, in separate or mixed blocks.
+  - - Compares: Naming of actions against naming of objects.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-* - <span id="variation-picture-naming-task-original-form"></span>Picture Naming Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-tip-of-the-tongue-tot-paradigm"></span>Tip-of-the-Tongue (TOT) Paradigm
-  - Rarely named items and famous faces provoke states where the name is known but cannot be produced, and the participant reports know / tip-of-the-tongue / do not know plus any partial information, adding a report on their own retrieval state to the naming job.
-  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+  - Rarely named items and famous faces are shown; when the name cannot be produced the participant reports whether they know it, have it on the tip of the tongue, or do not know it, with any partial information.
+  - - Compares: Named items against items reported as on the tip of the tongue and items reported as not known.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-report-on-self">report on self</a> (When naming fails, the player reports their retrieval state and what they partly know)
     - Also engages: [Feeling of knowing](../processes/awareness_agency_and_metacognition.md#hed-feeling-of-knowing), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 ```

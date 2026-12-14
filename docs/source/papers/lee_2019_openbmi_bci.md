@@ -229,7 +229,7 @@ Four patches flicker at different rates at the top, bottom, left and right of th
 
 ### Relation to the catalog
 
-**New task.** The catalog has no steady-state evoked potential or frequency-tagging task. The nearest by procedure is the prosaccade control condition of the Anti-Saccade Task (look at a stimulus at a cued place), but there the eye movement is the measure, while here gaze is held for 4 s on a flickering patch and the measure is the brain's response at its frequency. hedtsk_fixate does not fit, as the gaze goes to a target chosen by the highlight.
+**New task.** The catalog has no steady-state evoked potential or frequency-tagging task. The nearest by procedure is the prosaccade control condition of the Anti-Saccade Task (look at a stimulus at a cued place), but there the eye movement is the measure, while here gaze is held for 4 s on a flickering patch and the measure is the brain's response at its frequency. hedtsk_rest does not fit, as the gaze goes to a target chosen by the highlight.
 
 ### Game model
 

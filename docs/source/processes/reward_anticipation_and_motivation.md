@@ -18,7 +18,7 @@ This category contains 6 processes.
 
 Tendency to engage with stimuli associated with positive outcomes.
 
-**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md)
+**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md), [Sequential Risk-Taking Task](../tasks/hedtsk_balloon_analog_risk.md)
 
 **Fundamental references**
 
@@ -35,7 +35,7 @@ Tendency to engage with stimuli associated with positive outcomes.
 
 Tendency to disengage from stimuli associated with negative outcomes.
 
-**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md)
+**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md), [Sequential Risk-Taking Task](../tasks/hedtsk_balloon_analog_risk.md)
 
 **Fundamental references**
 
@@ -82,7 +82,7 @@ Decision to expend physical or cognitive effort as a function of expected reward
 
 Affective and neural response to cues predicting upcoming reward.
 
-**Tasks that engage this process:** [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md)
+**Tasks that engage this process:** [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Sequential Risk-Taking Task](../tasks/hedtsk_balloon_analog_risk.md)
 
 **Fundamental references**
 

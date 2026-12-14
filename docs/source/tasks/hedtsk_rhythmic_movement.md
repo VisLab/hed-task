@@ -1,27 +1,25 @@
-(hedtsk_finger_tapping)=
-# Finger Tapping Task
+(hedtsk_rhythmic_movement)=
+# Rhythmic Movement Task
 
 **Family:** [Motor performance and speeded response tasks](families/motor_performance.md)
 
-**Also known as:** FTT, Tapping Task, Finger Tapping
+**Also known as:** FTT, Tapping Task, Finger Tapping, Finger Tapping Task
 
-Participants tap their fingers (typically index finger) in a repetitive manner at a self-paced or externally paced rate. Self-paced tapping is typically at 2-3 Hz; externally paced versions use an auditory or visual metronome. The task consists of tapping blocks (20-40 seconds) alternating with rest periods. Performance metrics include tapping frequency, inter-tap interval variability, and accuracy. It is the most commonly used simple motor paradigm for motor cortex mapping, clinical motor assessment, and studying motor control. Contralateral primary motor cortex and supplementary motor area are consistently activated.
+The participant repeats a movement, most often tapping a finger on a key, but also tapping a foot, clapping or moving the body to music, at their own rate, as fast as possible, or in time with a pacing signal such as a metronome. The movement runs in blocks of a few tens of seconds, usually alternating with rest. The rate and the steadiness of the intervals between movements measure motor speed and timing, and the brain activity during the movement is a standard way to map the motor system. The movement or rhythm is one the participant can already make; nothing is learned.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants tap a key or button with a single finger as rapidly as possible (maximum rate) or in synchrony with a metronome (paced tapping).
+- Does: The participant repeats a movement, such as tapping a finger or a foot, at their own rate or in time with a signal. Blocks of movement of 20 to 40 seconds alternate with rest periods.
+- Compares: Movement under one condition against movement under another, such as one hand against the other, self-paced against paced, or one pattern against another, or movement blocks against rest.
 - Game type: <a href="vocabulary.html#game-produce-movement">Make a movement</a>
 - Movement: Depends on the variation
 - Pacing: Depends on the variation
 - Selection: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>, <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>
-- Material: A metronome beat (a tone or a light) to tap in time with, in the paced form; the self-paced form presents nothing.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -41,7 +39,6 @@ one of the variables and records at least one of the measures below.
 
 Every variation of the task is designed to engage:
 
-- [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
 - [Motor timing](../processes/motor_preparation_timing_and_execution.md#hed-motor-timing)
 - [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
 - [Motor preparation](../processes/motor_preparation_timing_and_execution.md#hed-motor-preparation)
@@ -52,6 +49,11 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -60,53 +62,62 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-auditorily-paced-tapping"></span>Auditorily-Paced Tapping
-  - The participant taps in time with a metronome click, so pacing is external.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
+  - The participant taps one finger on a key in time with a series of clicks heard through headphones, trying to land each tap on a click.
+  - - Compares: Taps timed to the clicks against the clicks themselves (timing error and drift), at different rates.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
     - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 * - <span id="variation-complex-rhythmic-patterns"></span>Complex Rhythmic Patterns
-  - One finger reproduces a rhythm with unequal intervals (long-short-short) rather than tapping an even beat.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
+  - The participant listens to a rhythm made of unequal intervals, such as long-short-short, and taps it with one finger, instead of tapping an even beat.
+  - - Compares: Tapping an uneven rhythm against tapping an even beat.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
     - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 * - <span id="variation-continuation-paradigm"></span>Continuation Paradigm
-  - The participant taps along with a metronome, then keeps the same rate unaided after it stops.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
+  - The participant taps in time with a metronome and then, when it stops, keeps tapping at the same rate by themselves.
+  - - Compares: Tapping with the pacing signal against tapping without it after the signal has stopped.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
     - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-* - <span id="variation-finger-tapping-task-original-form"></span>Finger Tapping Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
+    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+* - <span id="variation-self-paced-finger-tapping"></span>Self-Paced Finger Tapping
+  - The participant taps one finger on a key over and over for a block of several tens of seconds, at a comfortable rate of about two to three taps a second, with nothing presented to pace them, and rests between blocks.
+  - - Compares: Tapping blocks against rest, or one hand against the other.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
     - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
 * - <span id="variation-sequential-multi-finger"></span>Sequential Multi-Finger
-  - A fixed order of fingers is tapped over and over instead of one finger repeating.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
+  - A fixed order of fingers, such as index, middle, ring, little, is tapped over and over on a row of keys, instead of one finger repeating.
+  - - Compares: Tapping a finger sequence against tapping with a single finger, or longer sequences against shorter ones.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
     - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Motor sequence learning](../processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning)
+    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Motor sequence learning](../processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning)
 * - <span id="variation-unimanual-vs-bimanual"></span>Unimanual vs. Bimanual
-  - Both hands tap at once, in unison or alternating, instead of one hand.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
+  - Both hands tap at once, in unison or alternating, instead of one hand tapping alone.
+  - - Compares: Tapping with both hands against tapping with one hand, in unison against alternating.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
     - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
 * - <span id="variation-visually-paced-tapping"></span>Visually-Paced Tapping
-  - The pacing signal is a flashing shape on a screen instead of a sound.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
+  - The participant taps one finger on a key in time with a shape that flashes on a screen, trying to land each tap on a flash.
+  - - Compares: Taps timed to the flashes against the flashes themselves (timing error and drift), at different rates.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
     - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 ```
 
 ## Studies compared with this task
@@ -128,9 +139,9 @@ The forms of the task that studies use, each described in full.
 
 ## External links
 
-- Cognitive Atlas: [finger tapping task](https://www.cognitiveatlas.org/task/id/trm_4c898f079d05e)
+- Cognitive Atlas: [finger tapping task](https://www.cognitiveatlas.org/task/id/trm_4c898f079d05e) (close match)
 
-- CogPO: [Finger Tapping Paradigm](http://www.wiki.cogpo.org/index.php?title=Finger_Tapping_Paradigm)
+- CogPO: [Finger Tapping Paradigm](http://www.wiki.cogpo.org/index.php?title=Finger_Tapping_Paradigm) (close match)
 
 ### Datasets
 

@@ -5,7 +5,7 @@
 
 **Also known as:** LDT, Lexical Decision
 
-Participants view letter strings and must rapidly determine whether each string is a valid word or a nonword by pressing designated response buttons. Stimuli include high- and low-frequency words and pronounceable nonwords. RT and accuracy to words versus nonwords indexes lexical access efficiency. The task is often combined with priming manipulations to examine semantic, phonological, or morphological processing. It is one of the most fundamental paradigms in psycholinguistics.
+Participants see or hear strings of letters or sounds, one at a time, and decide as quickly as they can whether each is a real word or a nonword. Stimuli include words of high and low frequency and pronounceable nonwords. Speed and accuracy for words against nonwords, and for words that differ in frequency or other properties, show how efficiently words are recognized and retrieved from memory. It is one of the most basic paradigms in psycholinguistics and the response task of many priming studies.
 
 ## Base form
 
@@ -13,16 +13,15 @@ What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: Letter strings, or spoken items, are presented one at a time. Participants classify each as a real word or a nonword as quickly and accurately as possible.
+- Compares: Real words against nonwords, and words that differ in a lexical property such as frequency.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
-- Response demand: Depends on the variation
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
 - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Material: Real words, varying in frequency, length and orthographic neighborhood, and nonwords that are pronounceable or random, usually printed as letter strings, sometimes spoken.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -35,7 +34,6 @@ one of the variables and records at least one of the measures below.
   - Priming (semantic, associative, morphological)
   - Language mix (words from two languages in one list)
   - Number of words per participant (megastudy)
-  - Response format (go/no-go vs. two-key decision)
 - Measures:
   - RT and accuracy
   - Frequency effect
@@ -58,6 +56,10 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -66,32 +68,33 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-auditory-ldt"></span>Auditory LDT
-  - The items are spoken through headphones instead of printed; the word/nonword decision is unchanged.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+  - The items are spoken through headphones instead of printed; the participant still presses a key for a word or a nonword.
+  - - Compares: Spoken words against spoken nonwords, and high-frequency against low-frequency words, in speed and accuracy.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
 * - <span id="variation-bilingual-ldt"></span>Bilingual LDT
-  - Words from two of the participant's languages are mixed in one list and the decision is "a word in either language" or "a word in the named language"; the classification structure is unchanged.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+  - Words from two of the participant's languages are mixed in one list and the participant decides whether each string is a word in either language, or in the named language.
+  - - Compares: Words of one language against words of the other, and against nonwords, in speed and accuracy.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Population: <a href="vocabulary.html#facet-population-bilinguals">bilinguals</a>
-* - <span id="variation-go-no-go-ldt"></span>Go/No-Go LDT
-  - The participant presses for one class (words) and withholds for the other, instead of having a key for each.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-    - Also engages: [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
 * - <span id="variation-ldt-with-different-nonword-types"></span>LDT with Different Nonword Types
-  - The nonwords are made more or less word-like (pseudohomophones, transposed-letter strings, consonant strings); the decision is unchanged and nonword type is the difficulty factor.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+  - The nonwords are made more or less word-like - pseudohomophones, transposed-letter strings or consonant strings - and the participant decides word or nonword as before.
+  - - Compares: Nonwords of one type against nonwords of another, in how often and how slowly they are rejected.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-* - <span id="variation-lexical-decision-task-original-form"></span>Lexical Decision Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+* - <span id="variation-visual-ldt"></span>Visual LDT
+  - Printed letter strings appear one at a time and the participant presses one key if the string is a real word and another if it is not, as quickly as possible.
+  - - Compares: Real words against nonwords, and high-frequency against low-frequency words, in speed and accuracy.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 

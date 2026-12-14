@@ -33,5 +33,5 @@ Imagined rotation of a 2D or 3D figure to compare with another figure; RT increa
 
 Memory for the arrangement and location of objects and environments.
 
-**Tasks that engage this process:** [Memory Span Task](../tasks/hedtsk_memory_span.md), [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Source Memory Task](../tasks/hedtsk_source_memory.md), [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md)
+**Tasks that engage this process:** [Memory Span Task](../tasks/hedtsk_memory_span.md), [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Source Memory Task](../tasks/hedtsk_source_memory.md)
 

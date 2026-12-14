@@ -5,20 +5,19 @@
 
 **Also known as:** Kinesthetic Motor Imagery, Imagined Movement, Motor Imagery Paradigm
 
-A cue, often an arrow or a word, tells the participant which movement to imagine, and the participant imagines making it for a few seconds while keeping still. The movement is most often grasping with a hand or opening and closing it; a foot, the tongue, or walking are also used. Periods of imagery alternate with rest. The instruction is usually to imagine the feeling of making the movement and not to picture it from outside, and muscle activity may be recorded to check that no movement is made. Nothing is produced, so the measure is the recording made during the imagery: the drop in mu and beta rhythm power over the sensorimotor cortex, the activity of motor areas in fMRI, or how well a classifier tells one imagined movement from another. The task is a common way of operating a brain-computer interface: a decoder turns the recording into the movement of a bar, a ball or a cursor that the participant watches. Imagining is not a motor action, so the task stays this one whatever the imagery moves on a screen. When the movement is really made, or attempted by someone who cannot make it, the task is no longer imagery.
+On a cue the participant imagines making a movement of a part of the body, such as grasping with a hand, moving a foot or the tongue, or walking, for a few seconds while keeping still, and periods of imagery alternate with rest. Nothing is produced, so the measure is the recording made during imagery: the drop in mu and beta power over sensorimotor cortex, the activity of motor areas in fMRI, or how well a classifier tells one imagined movement from another. The recording is often turned into the movement of a display or device in a brain-computer interface; imagining stays the task whatever the display moves, but when the movement is really made, or attempted, it is no longer imagery.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A cue tells the participant which movement to imagine, and the participant imagines making it for a few seconds without moving. No response is made; periods of imagery alternate with rest.
+- Does: A cue tells the participant which movement to imagine, or a block of imagery begins, and the participant imagines making the movement for a few seconds without moving. No response is made; periods of imagery alternate with rest.
+- Compares: Periods of imagining a movement against rest, or imagining one movement against imagining another.
 - Game type: <a href="vocabulary.html#game-imagine-action">Imagine performing an action</a>
 - Imagined action: <a href="vocabulary.html#rule-imagine-action-imagined-action-moving">moving</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Population: <a href="vocabulary.html#facet-population-adults">adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>
-- Material: A cue for each movement, such as an arrow pointing to the left or the right.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -46,6 +45,10 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Population: <a href="vocabulary.html#facet-population-adults">adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -54,42 +57,49 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-blocked-imagery"></span>Blocked Imagery
-  - The same movement is imagined over and over through a block of 20 s or more that alternates with rest blocks, instead of one cued movement per trial.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - The same movement is imagined over and over through a block of 20 seconds or more that alternates with rest blocks, instead of one cued movement per trial.
+  - - Compares: Imagery blocks against rest blocks.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 * - <span id="variation-cursor-control"></span>Cursor Control
-  - A decoder turns the recording into the movement of a cursor, and on each trial the participant uses the imagery to bring the cursor to a target, on one axis or two.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - A decoder turns the recording into the movement of a cursor, and on each trial the participant uses imagery to bring the cursor to a target on the screen, on one axis or two.
+  - - Compares: Imagery for one target against imagery for another, scored by whether the cursor reaches the target.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-brain-computer-interface">brain computer interface</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-continuous-feedback">continuous feedback</a>
     - Phases: <a href="vocabulary.html#phase-closed-loop-use">closed loop use</a>
 * - <span id="variation-imagined-walking-with-an-exoskeleton"></span>Imagined Walking with an Exoskeleton
-  - The participant imagines walking while an exoskeleton moves the legs through the steps, so the imagined movement is at the same time imposed on the limbs.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-proprioceptive">proprioceptive</a>
+  - The participant imagines walking while an exoskeleton moves their legs through the steps, so the imagined movement is at the same time imposed on the limbs.
+  - - Compares: Imagined walking with the legs moved by the exoskeleton against rest.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-proprioceptive">proprioceptive</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-imposed-movement">imposed movement</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-body-moving-device">body moving device</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-motor-imagery-task-original-form"></span>Motor Imagery Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+* - <span id="variation-left-right-hand-imagery"></span>Left-Right Hand Imagery
+  - A cue, such as an arrow pointing left or right, tells the participant which hand to imagine closing or grasping with; they imagine it for a few seconds without moving and then rest.
+  - - Compares: Imagery of one hand against imagery of the other hand, and against rest.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-other-body-parts"></span>Other Body Parts
   - The imagined movement is of the feet, the tongue or another part of the body instead of a hand, or several body parts are cued in one run.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - - Compares: Imagery of one body part against imagery of another, and against rest.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-visual-imagery-instruction"></span>Visual Imagery Instruction
   - The participant is told to picture the movement as it would look, instead of imagining the feeling of making it.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - - Compares: Imagery of the sight of the movement against imagery of its feel, and against rest.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-with-neurofeedback"></span>With Neurofeedback
-  - A bar, a ball or another display moves with the recording while the participant imagines, so the participant sees how well the imagery is being picked up.
-  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+  - A bar, a ball or another display moves with the recording while the participant imagines, so they can see how well the imagery is being picked up.
+  - - Compares: Imagery of one movement against imagery of another, with a display that responds to the recording.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-brain-computer-interface">brain computer interface</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>

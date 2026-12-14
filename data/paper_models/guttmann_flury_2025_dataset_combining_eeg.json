@@ -1311,7 +1311,7 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_finger_tapping",
+        "hedtsk_id": "hedtsk_rhythmic_movement",
         "hedvar_id": "",
         "note": "The catalog has no task of cued, executed hand movements for decoding; Finger Tapping is the nearest Make a movement task. Here the whole hand grasps three times in a 4-s window, the hand is chosen by a visual cue on each trial, and the measure is ERD/ERS, not tapping rate or timing. The task is the executed twin of the Motor Imagery base form (hedtsk_motor_imagery), which lists 'the same movement really made' as a comparison condition."
       },

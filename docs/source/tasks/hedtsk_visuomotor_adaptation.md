@@ -1,29 +1,25 @@
-(hedtsk_mirror_tracing)=
-# Mirror Tracing Task
+(hedtsk_visuomotor_adaptation)=
+# Visuomotor Adaptation Task
 
 **Family:** [Motor performance and speeded response tasks](families/motor_performance.md)
 
-**Also known as:** MTT, Mirror Drawing, Mirror Tracing
+**Also known as:** MTT, Mirror Drawing, Mirror Tracing, Mirror Tracing Task
 
-The Mirror Tracing Task measures procedural motor learning and sensorimotor adaptation. Participants trace a shape (typically a star outline) while viewing their hand only through a mirror, which reverses the visual feedback left-right. This creates a conflict between visual and proprioceptive information that must be resolved through practice. Performance improves across trials as participants learn to adapt their motor commands to the reversed visual input. Measures include tracing time, number of errors (deviations from the path), and the rate of improvement across trials. The task is a classic demonstration that procedural/implicit memory is preserved in amnesia (H.M. could learn this task despite profound declarative memory loss).
+The participant traces a path or reaches to targets with the hand while the visual feedback of the movement is altered, for example seen in a mirror, turned by a fixed angle or shifted sideways by prism goggles. The altered view conflicts with the felt movement, and over repeated trials the participant adapts. Tracing time, errors and the rate of improvement measure sensorimotor adaptation and procedural learning, which stays intact in amnesia.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants trace a path (star, maze) while viewing their hand only through a mirror, which reverses visual-motor mapping. They must stay within path boundaries. Optional: Tracing is practiced in one session and retested hours or days later with no practice between.
+- Does: The participant traces a path or reaches to targets with the hand while the visual feedback of the movement is altered, for example reversed in a mirror. They keep the movement accurate despite the conflict between what they see and what they feel, over repeated trials. Optional: tracing is practiced in one session and retested hours or days later with no practice between.
+- Compares: Movement with altered visual feedback against movement with normal feedback, and early trials against late trials as the participant adapts.
 - Game type: <a href="vocabulary.html#game-produce-movement">Make a movement</a>
 - Movement: Depends on the variation
 - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
 - Selection: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
-- Material: A path to trace, such as a star outline or a maze, with the hand seen only in a mirror.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -55,6 +51,13 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -63,24 +66,29 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-computerized-mirror-tracing"></span>Computerized Mirror Tracing
-  - The reversal is done in software with a mouse or stylus, with no physical mirror and no felt contact with the track edge.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
+  - The participant moves a mouse or stylus to trace a path shown on a screen while the cursor's movement is mirror-reversed by the software; there is no physical mirror and no feel of the track's edge.
+  - - Compares: Tracing with a reversed cursor against a normal cursor, and early against late trials.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stylus">stylus</a>
 * - <span id="variation-dual-hand-mirror-tracing"></span>Dual-Hand Mirror Tracing
-  - Both hands trace at once, each with mirror-reversed feedback.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
+  - Both hands trace paths at the same time, each seeing its movement mirror-reversed.
+  - - Compares: Tracing with both hands in the reversed view against tracing with one hand.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-* - <span id="variation-mirror-tracing-task-original-form"></span>Mirror Tracing Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
+* - <span id="variation-mirror-star-tracing"></span>Mirror Star Tracing
+  - The participant traces the outline of a star, or another path, with a pencil while seeing the paper and their hand only in a mirror that reverses the view, and tries to stay inside the lines across several trials.
+  - - Compares: Tracing with the mirror-reversed view against tracing with a direct view, and early against late trials.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 * - <span id="variation-prism-adaptation-analog"></span>Prism Adaptation Analog
-  - The participant wears prism goggles that shift the scene sideways and reaches to targets instead of tracing a shape. This is prism adaptation, which could stand as a task of its own.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-aimed-movement">aimed movement</a>
+  - The participant wears goggles with prisms that shift the scene sideways and reaches to visible targets instead of tracing a shape; the first reaches miss and then adapt.
+  - - Compares: Reaches with the shifted view against reaches without it, and early against late reaches.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-aimed-movement">aimed movement</a>
     - Also engages: [Reaching](../processes/motor_preparation_timing_and_execution.md#hed-reaching)
 * - <span id="variation-rotation-non-mirror-variants"></span>Rotation (Non-Mirror) Variants
-  - The cursor moves in a direction rotated by a fixed angle from the hand's movement instead of mirrored. This is the visuomotor rotation paradigm, which could stand as a task of its own.
-  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
+  - The cursor moves in a direction turned by a fixed angle from the hand's movement, instead of mirror-reversed, while the participant traces a path with a mouse or stylus.
+  - - Compares: Tracing with the rotated cursor against a normal cursor, and early against late trials.
+    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stylus">stylus</a>
 ```
 
@@ -102,7 +110,7 @@ The forms of the task that studies use, each described in full.
 
 ## External links
 
-- Cognitive Atlas: [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17)
+- Cognitive Atlas: [mirror tracing task](https://www.cognitiveatlas.org/task/id/trm_4f244a67d5b17) (close match)
 
 ### Datasets
 

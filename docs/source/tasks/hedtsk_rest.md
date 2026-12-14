@@ -1,22 +1,21 @@
 (hedtsk_rest)=
 # Rest Task
 
-**Family:** [Spontaneous thought tasks](families/spontaneous_thought.md)
+**Family:** [Spontaneous thought tasks](families/spontaneous_thought.md) (also [Response inhibition and stopping tasks](families/response_inhibition.md))
 
-**Also known as:** Resting State, Resting-State Recording, Rest Block, Baseline Rest
+**Also known as:** Resting State, Resting-State Recording, Rest Block, Baseline Rest, Fixate Task, Fixation Block, Fixation Baseline, Central Fixation
 
-The participant is asked to remain awake and relaxed, to keep still, and to do nothing in particular while the recording runs, typically for three to ten minutes. No stimulus is presented for processing and no response is required. Rest blocks appear at the start or end of a session as a baseline, between task blocks as a recovery period, or as the whole recording in resting-state studies of spontaneous brain activity and functional connectivity. Eye state is the standard manipulation: eyes closed removes visual input and raises occipital alpha; eyes open is often paired with a fixation cross to limit eye movement. When a cross is merely provided and the instruction is to rest, the block is a Rest Task; when the instruction is to hold gaze on the target and gaze is monitored or required, it is a Fixate Task. With no task to direct it, thought wanders: participants report thinking about themselves, their own past and their plans, and recent experience is replayed in a way that supports later memory. What the participant was thinking can be sampled afterwards by asking.
+The participant stays awake, relaxed and still, and does nothing in particular, for a block with no stimulus to process and no response to make, while brain or body activity is recorded. The eyes are closed, or open and kept on a fixation cross or dot. Rest serves as a baseline at the start or end of a session, as the block between task blocks (the fixation baseline of block-design fMRI and of many EEG designs), or as the whole recording in resting-state studies. With no task to direct it, thought wanders, and what the participant was thinking can be asked afterwards. Holding gaze on a target throughout the trials of another task, as in spatial cueing, is recorded in that task as a second game of holding a state, combined throughout.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participant remains awake, still and relaxed with no stimulus to process and no response to make, for a block typically lasting 3 to 10 minutes.
+- Does: The participant remains awake and still, with no stimulus to process and no response to make, for a block of seconds to minutes. The eyes are closed, or open and kept on a fixation target.
+- Compares: Rest blocks against task blocks, or one eye state against another (closed, open, on a fixation target).
 - Game type: <a href="vocabulary.html#game-hold-state">Hold a state</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
@@ -27,33 +26,55 @@ one of the variables and records at least one of the measures below.
   - Block duration
   - Position relative to task blocks (before, between, after)
   - Instruction to let the mind wander versus to stay alert
+  - Target form and size
+  - Background (blank, static scene)
+  - Whether gaze is monitored and fed back
 - Measures:
   - Spontaneous EEG or MEG spectra and microstates
   - Resting-state fMRI connectivity
   - Heart rate and respiration
   - Self-reported drowsiness or thought content after the block
+  - Baseline neural activity for contrast with task blocks
+  - Fixation stability (gaze dispersion, saccade and blink counts) when eye-tracked
+  - Fixation breaks during the other task's trials
 
 ## Cognitive processes
 
 Every variation of the task is designed to engage:
 
 - [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
-- [Self-referential processing](../processes/awareness_agency_and_metacognition.md#hed-self-referential-processing)
-- [Autobiographical memory](../processes/long_term_memory.md#hed-autobiographical-memory)
-- [Consolidation](../processes/long_term_memory.md#hed-consolidation)
+
+Each variation lists the further processes it engages.
 
 ## Variations
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
-:widths: 25 75
+:widths: 20 40 40
 :header-rows: 1
 
 * - Variation
   - Description
-* - <span id="variation-rest-task-original-form"></span>Rest Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - Variation differences
+* - <span id="variation-fixation-cross-block"></span>Fixation Cross Block
+
+    Cognitive Atlas: [fixation task](https://www.cognitiveatlas.org/task/id/trm_4c898f72228f3)
+  - A fixation cross or dot is shown at the center of a blank or static background for the whole block. The participant keeps looking at it and makes no response.
+  - - Compares: Looking at the fixation target during the block against the blocks of other tasks it serves as a baseline for.
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Also engages: [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention), [Goal maintenance](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-goal-maintenance), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
+* - <span id="variation-resting-state-recording"></span>Resting-State Recording
+  - The participant sits still and relaxed, awake, with eyes closed or open on a fixation cross, for three to ten minutes while spontaneous activity is recorded, with nothing to process and nothing to do.
+  - - Compares: Rest against task blocks, or eyes closed against eyes open.
+    - Also engages: [Self-referential processing](../processes/awareness_agency_and_metacognition.md#hed-self-referential-processing), [Autobiographical memory](../processes/long_term_memory.md#hed-autobiographical-memory), [Consolidation](../processes/long_term_memory.md#hed-consolidation)
 ```
 
 ## Studies compared with this task
@@ -62,7 +83,7 @@ The forms of the task that studies use, each described in full.
 - [Alonso-Valerdi et al. (2025)](../papers/alonso_valerdi_2025_eeg_data_museum.md), Baseline recording: base form; 0 differences (draft model)
 - [Amodio et al. (2008)](../papers/amodio_2008_neurocognitive_components_behavioral.md), Baseline EEG assessment (resting EEG, eyes open and closed): base form; 1 difference (draft model)
 - [Babayan (2019)](../papers/babayan_2019_mind_brain_body.md), Resting-state EEG with alternating eyes-closed and eyes-open blocks (dataset label resting): base form; 0 differences (draft model)
-- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 0 differences (draft model)
+- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 1 difference (draft model)
 - [Cavanagh et al. (2019)](../papers/cavanagh_2019_erps_predict_symptomatic.md), Rest recording (dataset label ThreeStimAuditoryOddball): unclear, compared with the base form; 0 differences (draft model)
 - [Cavanagh et al. (2019)](../papers/cavanagh_2019_multiple_dissociations_comorbid.md), Rest with eyes open and closed in one-minute spans (dataset label Rest): base form; 0 differences (draft model)
 - [Chen et al. (2022)](../papers/chen_2022_resource_assessing_dynamic.md), Resting state with a timed fixation cross (dataset label resting): base form; 1 difference (draft model)
@@ -104,6 +125,7 @@ The forms of the task that studies use, each described in full.
 - Mason, M. F., Norton, M. I., Van Horn, J. D., Wegner, D. M., Grafton, S. T., & Macrae, C. N. (2007). Wandering minds: The default network and stimulus-independent thought. *Science*, 315(5810), 393-395. ([DOI](https://doi.org/10.1126/science.1131295), [PubMed](https://pubmed.ncbi.nlm.nih.gov/17234951/))
 - Andrews-Hanna, J. R., Reidler, J. S., Huang, C., & Buckner, R. L. (2010). Evidence for the default network's role in spontaneous cognition. *Journal of Neurophysiology*, 104(1), 322-335. ([DOI](https://doi.org/10.1152/jn.00830.2009), [PubMed](https://pubmed.ncbi.nlm.nih.gov/20463201/))
 - Tambini, A., Ketz, N., & Davachi, L. (2010). Enhanced brain correlations during rest are related to memory for recent experiences. *Neuron*, 65(2), 280-290. ([DOI](https://doi.org/10.1016/j.neuron.2010.01.001), [PubMed](https://pubmed.ncbi.nlm.nih.gov/20152133/))
+- Stark, C. E. L., & Squire, L. R. (2001). When zero is not zero: The problem of ambiguous baseline conditions in fMRI. *Proceedings of the National Academy of Sciences*, 98(22), 12760-12766. ([DOI](https://doi.org/10.1073/pnas.221462998))
 
 ## External links
 

@@ -168,7 +168,15 @@
         ],
         "reasoning": "The participant is asked to sit quietly with the eyes closed or open for 3 minutes each, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold a state. The recording is instructed rest at a field site, not a ward recording without instruction, so it is not Be observed. No fixation mark is shown in the eyes-open part, so it is not Fixate either."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [

@@ -1,27 +1,22 @@
 (hedtsk_virtual_morris_water_maze)=
-# Virtual Morris Water Maze Task
+# Place Navigation Task
 
 **Family:** [Spatial cognition and navigation tasks](families/spatial_navigation.md)
 
-**Also known as:** vMWM, Morris Water Maze, Virtual Water Maze
+**Also known as:** Virtual Morris Water Maze Task, vMWM, Morris Water Maze, Virtual Water Maze
 
-In the Virtual Morris Water Maze, participants navigate a virtual environment to find a hidden goal location using environmental landmarks. During acquisition, participants start from different positions and learn the goal location across trials; performance is indexed by path length, latency, and heading error. Probe trials (goal removed) assess retention by measuring search distribution. The task engages hippocampal spatial mapping and is highly sensitive to hippocampal dysfunction. It dissociates place-based (allocentric) from response-based (egocentric) navigation strategies.
+Participants move through a virtual space to reach a goal location that is not marked, and must work out where it is from landmarks, boundaries or their own movement. In the usual setup they start from different positions in a circular arena and learn where a hidden platform is across trials; path length, latency and heading error index learning, and probe trials without the platform show where they search. The task engages hippocampal spatial mapping and separates place-based from response-based navigation.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants navigate a virtual circular arena to find a hidden platform using distal visual cues. Across trials, they learn the platform's fixed spatial location. Optional: After the location is learned the platform is moved, usually to the opposite side.
+- Does: Participants move through a virtual space to find, or return to, a location that is not marked. They locate it from the environment's landmarks or boundaries, or from their own movement, across trials.
+- Compares: Search near the goal location against search elsewhere, as learning proceeds, after the goal is removed, or when the cues are changed.
 - Game type: <a href="vocabulary.html#game-navigate">Find the way</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: A virtual circular arena with distal landmarks and a hidden (or visible) goal platform.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -54,6 +49,14 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -62,14 +65,14 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-boundary-based-vs-landmark-based-navigation"></span>Boundary-Based vs. Landmark-Based Navigation
-  - The environment provides the enclosure's shape, separate landmark objects, or both, and the two are moved independently at test to see which guides the participant.
-  - -
+  - The environment offers the shape of its enclosure, separate landmark objects, or both, and at test the two are moved independently to see which guides the participant to the goal.
+  - - Compares: Search guided by the enclosure's shape against search guided by the landmark objects.
+* - <span id="variation-hidden-platform-water-maze"></span>Hidden-Platform Water Maze
+  - Participants navigate a virtual circular arena from different starting positions to find a hidden platform, using distant landmarks, and over trials learn where it is. On probe trials the platform is removed and the search is recorded.
+  - - Compares: Time and path length to the hidden platform on later trials against earlier trials, and search near the platform's location against elsewhere when it is removed.
 * - <span id="variation-path-integration-tasks"></span>Path Integration Tasks
-  - After moving along a path the landmarks vanish or the scene goes dark, and the participant must return to or point to the start using self-motion alone, remembering the path just taken.
-  - -
-* - <span id="variation-virtual-morris-water-maze-task-original-form"></span>Virtual Morris Water Maze Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - -
+  - After moving along a path, the landmarks vanish or the scene goes dark, and the participant must return to, or point to, the start using only their own movement.
+  - - Compares: Return or pointing errors when only self-motion is available against when landmarks are available.
 ```
 
 ## Studies compared with this task

@@ -50,6 +50,7 @@ one of the variables and records at least one of the measures below.
   - Stimulus type (shapes, colors or oriented lines vs. digits)
   - Response rule (switching during the run vs. fixed)
   - Number of withhold items (multiple targets vs. one)
+  - Stimulus class as the no-go item (nonwords vs. words)
 - Measures:
   - Commission errors (false alarms to No-Go)
   - Omission errors
@@ -176,6 +177,17 @@ Every variation listed here also has, beyond the base form:
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring), [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
+* - <span id="variation-lexical-go-no-go"></span>Lexical Go/No-Go
+  - The participant presses a key for one class of string (words) and holds back for the other (nonwords), instead of having a key for each.
+  - - Compares: Responses to words (go) against withheld responses to nonwords (no-go).
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+    - Also engages: [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Reading](../processes/language_comprehension_and_production.md#hed-reading), [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
 * - <span id="variation-perceptual-sart"></span>Perceptual SART
   - Shapes, colors or oriented lines replace the digits, and one of them is the item to hold back for.
   - - Compares: The rare no-go item against the frequent go items.

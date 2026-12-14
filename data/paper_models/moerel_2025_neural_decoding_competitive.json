@@ -131,6 +131,19 @@
           ],
           "reasoning": "Both players respond in the same 2-s Response window and see the other's move only on the Feedback screen that follows, so neither sees the other's move before making their own."
         },
+        "other_player_move": {
+          "value": "same_choice",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "In each game, both players choose between Rock, Paper, or Scissors."
+            }
+          ],
+          "reasoning": "Both players make the same kind of move, a hand in Rock-Paper-Scissors."
+        },
         "partner": {
           "value": "human",
           "basis": "stated",

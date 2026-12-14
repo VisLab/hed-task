@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 99,
+  "total_tasks": 98,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -180,7 +180,7 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_category_learning",
@@ -193,10 +193,6 @@
         {
           "hedtsk_id": "hedtsk_contextual_cueing",
           "canonical_name": "Contextual Cueing Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_implicit_association",
@@ -217,6 +213,10 @@
         {
           "hedtsk_id": "hedtsk_stop_signal",
           "canonical_name": "Stop-Signal Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         }
       ],
       "task_count": 10,
@@ -818,7 +818,7 @@
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_multi_armed_bandit",
@@ -834,7 +834,7 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
-          "canonical_name": "Virtual Radial Arm Maze Task"
+          "canonical_name": "Radial Arm Maze Task"
         }
       ],
       "task_count": 7,
@@ -923,7 +923,7 @@
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
       "task_count": 4,
@@ -1008,7 +1008,7 @@
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_multi_armed_bandit",
@@ -1210,10 +1210,6 @@
           "canonical_name": "Contextual Cueing Task"
         },
         {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
-        },
-        {
           "hedtsk_id": "hedtsk_instrumental_conditioning",
           "canonical_name": "Instrumental Conditioning Task"
         },
@@ -1252,6 +1248,10 @@
         {
           "hedtsk_id": "hedtsk_psychomotor_vigilance",
           "canonical_name": "Psychomotor Vigilance Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
         },
         {
           "hedtsk_id": "hedtsk_sensory_masking",
@@ -2813,8 +2813,8 @@
           "canonical_name": "AX Continuous Performance Task"
         },
         {
-          "hedtsk_id": "hedtsk_fixate",
-          "canonical_name": "Fixate Task"
+          "hedtsk_id": "hedtsk_rest",
+          "canonical_name": "Rest Task"
         },
         {
           "hedtsk_id": "hedtsk_task_switching",
@@ -2926,10 +2926,6 @@
           "canonical_name": "Navon Task"
         },
         {
-          "hedtsk_id": "hedtsk_picture_naming",
-          "canonical_name": "Picture Naming Task"
-        },
-        {
           "hedtsk_id": "hedtsk_probabilistic_reward_learning",
           "canonical_name": "Probabilistic Reward Learning Task"
         },
@@ -2955,10 +2951,10 @@
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 13,
+      "task_count": 12,
       "references": [
         {
           "title": "Task switching",
@@ -3108,11 +3104,11 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
-          "canonical_name": "Virtual Morris Water Maze Task"
+          "canonical_name": "Place Navigation Task"
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
       "task_count": 7,
@@ -3351,7 +3347,7 @@
         },
         {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Emotion Recognition Task"
+          "canonical_name": "Facial Expression Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_go_no_go",
@@ -3370,10 +3366,6 @@
           "canonical_name": "Priming Task"
         },
         {
-          "hedtsk_id": "hedtsk_reading_the_mind_in_the_eyes",
-          "canonical_name": "Reading the Mind in the Eyes Task"
-        },
-        {
           "hedtsk_id": "hedtsk_simon",
           "canonical_name": "Simon Task"
         },
@@ -3382,7 +3374,7 @@
           "canonical_name": "Stroop Task"
         }
       ],
-      "task_count": 13,
+      "task_count": 12,
       "references": [
         {
           "title": null,
@@ -3436,7 +3428,7 @@
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_pavlovian_conditioning",
@@ -3799,7 +3791,7 @@
         },
         {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Emotion Recognition Task"
+          "canonical_name": "Facial Expression Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_paired_associates_learning",
@@ -3808,10 +3800,6 @@
         {
           "hedtsk_id": "hedtsk_priming",
           "canonical_name": "Priming Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_reading_the_mind_in_the_eyes",
-          "canonical_name": "Reading the Mind in the Eyes Task"
         },
         {
           "hedtsk_id": "hedtsk_recognition_memory",
@@ -3826,7 +3814,7 @@
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 10,
+      "task_count": 9,
       "references": [
         {
           "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception",
@@ -3954,6 +3942,10 @@
       "definition": "Detection and interpretation of moving stimuli; includes global motion and optic flow.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_animated_shapes",
+          "canonical_name": "Animated Shapes Task"
+        },
+        {
           "hedtsk_id": "hedtsk_biological_motion_perception",
           "canonical_name": "Biological Motion Perception Task"
         },
@@ -3962,7 +3954,7 @@
           "canonical_name": "Random Dot Kinematogram Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "A selective impairment of motion perception following lesions of the middle temporal visual area (MT)",
@@ -4126,7 +4118,7 @@
         },
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
-          "canonical_name": "Raven's Progressive Matrices Task"
+          "canonical_name": "Matrix Reasoning Task"
         }
       ],
       "task_count": 3,
@@ -4346,6 +4338,10 @@
           "canonical_name": "Stroop Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_visual_search",
           "canonical_name": "Visual Search Task"
         },
@@ -4354,7 +4350,7 @@
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": "How Does the Brain Solve Visual Object Recognition?",
@@ -4412,16 +4408,8 @@
           "canonical_name": "Biological Motion Perception Task"
         },
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
           "hedtsk_id": "hedtsk_face_processing",
           "canonical_name": "Face Processing Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
         },
         {
           "hedtsk_id": "hedtsk_interoceptive_detection",
@@ -4457,15 +4445,23 @@
         },
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
-          "canonical_name": "Raven's Progressive Matrices Task"
+          "canonical_name": "Matrix Reasoning Task"
         },
         {
           "hedtsk_id": "hedtsk_recognition_memory",
           "canonical_name": "Recognition Memory Task"
         },
         {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
+        },
+        {
           "hedtsk_id": "hedtsk_sensory_masking",
           "canonical_name": "Sensory Masking Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_useful_field_of_view",
@@ -4650,16 +4646,16 @@
           "canonical_name": "Category Learning Task"
         },
         {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
-        },
-        {
           "hedtsk_id": "hedtsk_motor_sequence_learning",
           "canonical_name": "Motor Sequence Learning Task"
         },
         {
           "hedtsk_id": "hedtsk_serial_reaction_time",
           "canonical_name": "Serial Reaction Time Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         }
       ],
       "task_count": 5,
@@ -4944,12 +4940,12 @@
           "canonical_name": "Language Comprehension Task"
         },
         {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
       "task_count": 3,
@@ -5508,7 +5504,7 @@
         },
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_delay_discounting",
@@ -5523,10 +5519,6 @@
           "canonical_name": "Eriksen Flanker Task"
         },
         {
-          "hedtsk_id": "hedtsk_fixate",
-          "canonical_name": "Fixate Task"
-        },
-        {
           "hedtsk_id": "hedtsk_go_no_go",
           "canonical_name": "Go/No-Go Task"
         },
@@ -5539,16 +5531,16 @@
           "canonical_name": "Implicit Association Task"
         },
         {
-          "hedtsk_id": "hedtsk_lexical_decision",
-          "canonical_name": "Lexical Decision Task"
-        },
-        {
           "hedtsk_id": "hedtsk_n_back",
           "canonical_name": "N-Back Task"
         },
         {
           "hedtsk_id": "hedtsk_oddball",
           "canonical_name": "Oddball Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rest",
+          "canonical_name": "Rest Task"
         },
         {
           "hedtsk_id": "hedtsk_simon",
@@ -5567,7 +5559,7 @@
           "canonical_name": "Think/No-Think Task"
         }
       ],
-      "task_count": 17,
+      "task_count": 16,
       "references": [
         {
           "title": "On the ability to inhibit thought and action: A theory of an act of control.",
@@ -5815,11 +5807,15 @@
           "canonical_name": "Stroop Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_verb_generation",
           "canonical_name": "Verb Generation Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 4,
       "references": [
         {
           "title": "The spatial and temporal signatures of word production components: a critical update",
@@ -5864,6 +5860,10 @@
       "definition": "Retrieval of word-level representations (form and meaning) from memory.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         },
@@ -5888,6 +5888,10 @@
           "canonical_name": "Stroop Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_verb_generation",
           "canonical_name": "Verb Generation Task"
         },
@@ -5896,7 +5900,7 @@
           "canonical_name": "Verbal Fluency Task"
         }
       ],
-      "task_count": 8,
+      "task_count": 10,
       "references": [
         {
           "title": "Interaction of information in word recognition.",
@@ -5952,9 +5956,13 @@
         {
           "hedtsk_id": "hedtsk_stroop",
           "canonical_name": "Stroop Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "Response Latencies in Naming Objects",
@@ -6181,6 +6189,10 @@
       "definition": "Visual processing of written text, integrating orthography, phonology, and meaning.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         },
@@ -6197,7 +6209,7 @@
           "canonical_name": "Stroop Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": "DRC: A dual route cascaded model of visual word recognition and reading aloud.",
@@ -6359,6 +6371,10 @@
           "canonical_name": "Free Recall Task"
         },
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         },
@@ -6383,11 +6399,15 @@
           "canonical_name": "Stroop Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_verb_generation",
           "canonical_name": "Verb Generation Task"
         }
       ],
-      "task_count": 8,
+      "task_count": 10,
       "references": [
         {
           "title": "Reading Senseless Sentences: Brain Potentials Reflect Semantic Incongruity",
@@ -6679,10 +6699,6 @@
       "definition": "Planning and articulation of spoken output; the motor component of articulation is covered under vocal-motor control in Motor Preparation, Timing, and Execution.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
           "hedtsk_id": "hedtsk_phonological_awareness",
           "canonical_name": "Phonological Awareness Task"
         },
@@ -6699,6 +6715,14 @@
           "canonical_name": "Stroop Task"
         },
         {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_trail_making",
           "canonical_name": "Trail Making Task"
         },
@@ -6707,7 +6731,7 @@
           "canonical_name": "Verb Generation Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": "A theory of lexical access in speech production",
@@ -6917,6 +6941,10 @@
       "definition": "Identification of a word as a lexical item from its perceptual input.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         },
@@ -6929,7 +6957,7 @@
           "canonical_name": "Priming Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 4,
       "references": [
         {
           "title": "Interaction of information in word recognition.",
@@ -7345,11 +7373,11 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
-          "canonical_name": "Virtual Morris Water Maze Task"
+          "canonical_name": "Place Navigation Task"
         },
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
-          "canonical_name": "Virtual Radial Arm Maze Task"
+          "canonical_name": "Radial Arm Maze Task"
         }
       ],
       "task_count": 10,
@@ -7940,12 +7968,12 @@
       "definition": "Retrieval of items without an external cue provided at test (free or cued recall).",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
           "hedtsk_id": "hedtsk_free_recall",
           "canonical_name": "Free Recall Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_think_no_think",
@@ -8270,11 +8298,11 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
-          "canonical_name": "Virtual Morris Water Maze Task"
+          "canonical_name": "Place Navigation Task"
         },
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
-          "canonical_name": "Virtual Radial Arm Maze Task"
+          "canonical_name": "Radial Arm Maze Task"
         }
       ],
       "task_count": 15,
@@ -8806,16 +8834,16 @@
       "definition": "Precise control of small-amplitude movements, typically of the hand and fingers.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
-        },
-        {
           "hedtsk_id": "hedtsk_motor_sequence_learning",
           "canonical_name": "Motor Sequence Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         }
       ],
       "task_count": 3,
@@ -8930,10 +8958,6 @@
           "canonical_name": "Intentional Binding Task"
         },
         {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
-        },
-        {
           "hedtsk_id": "hedtsk_motor_imagery",
           "canonical_name": "Motor Imagery Task"
         },
@@ -8944,6 +8968,10 @@
         {
           "hedtsk_id": "hedtsk_trail_making",
           "canonical_name": "Trail Making Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         }
       ],
       "task_count": 6,
@@ -9000,16 +9028,16 @@
           "canonical_name": "Anti-Saccade Task"
         },
         {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
-        },
-        {
           "hedtsk_id": "hedtsk_motor_imagery",
           "canonical_name": "Motor Imagery Task"
         },
         {
           "hedtsk_id": "hedtsk_psychological_refractory_period",
           "canonical_name": "Psychological Refractory Period Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
         },
         {
           "hedtsk_id": "hedtsk_serial_reaction_time",
@@ -9098,12 +9126,12 @@
       "definition": "Acquisition of a skilled sequence of movements through repetition.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
-        },
-        {
           "hedtsk_id": "hedtsk_motor_sequence_learning",
           "canonical_name": "Motor Sequence Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
         },
         {
           "hedtsk_id": "hedtsk_serial_reaction_time",
@@ -9183,8 +9211,8 @@
       "definition": "Production or estimation of temporal intervals in motor output.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
         }
       ],
       "task_count": 1,
@@ -9309,8 +9337,8 @@
       "definition": "Goal-directed arm movement toward a spatial target.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         }
       ],
       "task_count": 1,
@@ -9386,14 +9414,6 @@
       "definition": "Overt production of a selected response in accordance with task demands.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_finger_tapping",
-          "canonical_name": "Finger Tapping Task"
-        },
-        {
           "hedtsk_id": "hedtsk_incentive_delay",
           "canonical_name": "Incentive Delay Task"
         },
@@ -9406,12 +9426,20 @@
           "canonical_name": "Psychomotor Vigilance Task"
         },
         {
+          "hedtsk_id": "hedtsk_rhythmic_movement",
+          "canonical_name": "Rhythmic Movement Task"
+        },
+        {
           "hedtsk_id": "hedtsk_serial_reaction_time",
           "canonical_name": "Serial Reaction Time Task"
         },
         {
           "hedtsk_id": "hedtsk_stop_signal",
           "canonical_name": "Stop-Signal Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_trail_making",
@@ -9684,8 +9712,8 @@
       "definition": "Recalibration of movement in response to perturbations of the mapping between vision and action.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_mirror_tracing",
-          "canonical_name": "Mirror Tracing Task"
+          "hedtsk_id": "hedtsk_visuomotor_adaptation",
+          "canonical_name": "Visuomotor Adaptation Task"
         }
       ],
       "task_count": 1,
@@ -9872,7 +9900,7 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
-          "canonical_name": "Raven's Progressive Matrices Task"
+          "canonical_name": "Matrix Reasoning Task"
         }
       ],
       "task_count": 1,
@@ -9933,7 +9961,11 @@
         },
         {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Emotion Recognition Task"
+          "canonical_name": "Facial Expression Judgment Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
         },
         {
           "hedtsk_id": "hedtsk_implicit_association",
@@ -9957,10 +9989,10 @@
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 10,
+      "task_count": 11,
       "references": [
         {
           "title": "Natural categories",
@@ -10187,7 +10219,7 @@
         },
         {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
-          "canonical_name": "Wisconsin Card Sorting Task"
+          "canonical_name": "Rule Shifting Task"
         }
       ],
       "task_count": 4,
@@ -10236,7 +10268,7 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
-          "canonical_name": "Raven's Progressive Matrices Task"
+          "canonical_name": "Matrix Reasoning Task"
         },
         {
           "hedtsk_id": "hedtsk_rule_discovery",
@@ -10788,7 +10820,7 @@
         },
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_effort_based_decision_making",
@@ -10800,7 +10832,7 @@
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_probabilistic_reward_learning",
@@ -10885,7 +10917,7 @@
         },
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_go_no_go",
@@ -11112,7 +11144,7 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_effort_based_decision_making",
@@ -11983,10 +12015,6 @@
           "canonical_name": "Contextual Cueing Task"
         },
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
           "hedtsk_id": "hedtsk_dot_probe",
           "canonical_name": "Dot-Probe Task"
         },
@@ -12037,6 +12065,10 @@
         {
           "hedtsk_id": "hedtsk_stroop",
           "canonical_name": "Stroop Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_trail_making",
@@ -12263,10 +12295,6 @@
           "canonical_name": "AX Continuous Performance Task"
         },
         {
-          "hedtsk_id": "hedtsk_fixate",
-          "canonical_name": "Fixate Task"
-        },
-        {
           "hedtsk_id": "hedtsk_go_no_go",
           "canonical_name": "Go/No-Go Task"
         },
@@ -12293,6 +12321,10 @@
         {
           "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
           "canonical_name": "Rapid Serial Visual Presentation Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rest",
+          "canonical_name": "Rest Task"
         },
         {
           "hedtsk_id": "hedtsk_useful_field_of_view",
@@ -12895,11 +12927,11 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
-          "canonical_name": "Virtual Morris Water Maze Task"
+          "canonical_name": "Place Navigation Task"
         },
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
-          "canonical_name": "Virtual Radial Arm Maze Task"
+          "canonical_name": "Radial Arm Maze Task"
         }
       ],
       "task_count": 7,
@@ -13191,10 +13223,6 @@
       "definition": "System for the short-term maintenance, updating, and manipulation of task-relevant information over delays of seconds.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_digit_symbol_substitution",
-          "canonical_name": "Digit Symbol Substitution Task"
-        },
-        {
           "hedtsk_id": "hedtsk_effort_based_decision_making",
           "canonical_name": "Effort-Based Decision-Making Task"
         },
@@ -13212,11 +13240,15 @@
         },
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
-          "canonical_name": "Raven's Progressive Matrices Task"
+          "canonical_name": "Matrix Reasoning Task"
         },
         {
           "hedtsk_id": "hedtsk_sternberg_item_recognition",
           "canonical_name": "Sternberg Item Recognition Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_symbol_substitution",
+          "canonical_name": "Symbol Substitution Task"
         },
         {
           "hedtsk_id": "hedtsk_tower",
@@ -13815,8 +13847,16 @@
       "definition": "Representation of another's viewpoint, visual or cognitive.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_animated_shapes",
+          "canonical_name": "Animated Shapes Task"
+        },
+        {
           "hedtsk_id": "hedtsk_dictator_game",
           "canonical_name": "Dictator Game Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_facial_emotion_recognition",
+          "canonical_name": "Facial Expression Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_false_belief",
@@ -13831,15 +13871,11 @@
           "canonical_name": "Prisoner's Dilemma Task"
         },
         {
-          "hedtsk_id": "hedtsk_reading_the_mind_in_the_eyes",
-          "canonical_name": "Reading the Mind in the Eyes Task"
-        },
-        {
           "hedtsk_id": "hedtsk_trust_game",
           "canonical_name": "Trust Game Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": null,
@@ -14127,6 +14163,10 @@
       "definition": "Visual perception of socially relevant stimuli, including faces, bodies, and actions.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_animated_shapes",
+          "canonical_name": "Animated Shapes Task"
+        },
+        {
           "hedtsk_id": "hedtsk_biological_motion_perception",
           "canonical_name": "Biological Motion Perception Task"
         },
@@ -14136,7 +14176,7 @@
         },
         {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Emotion Recognition Task"
+          "canonical_name": "Facial Expression Judgment Task"
         },
         {
           "hedtsk_id": "hedtsk_false_belief",
@@ -14145,10 +14185,6 @@
         {
           "hedtsk_id": "hedtsk_incentive_delay",
           "canonical_name": "Incentive Delay Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_reading_the_mind_in_the_eyes",
-          "canonical_name": "Reading the Mind in the Eyes Task"
         },
         {
           "hedtsk_id": "hedtsk_wason_selection",
@@ -14379,11 +14415,11 @@
         },
         {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
-          "canonical_name": "Virtual Morris Water Maze Task"
+          "canonical_name": "Place Navigation Task"
         },
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
-          "canonical_name": "Virtual Radial Arm Maze Task"
+          "canonical_name": "Radial Arm Maze Task"
         }
       ],
       "task_count": 7,
@@ -14732,11 +14768,11 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_risky_choice",
@@ -14915,7 +14951,7 @@
       "tasks": [
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
-          "canonical_name": "Balloon Analog Risk Task"
+          "canonical_name": "Sequential Risk-Taking Task"
         },
         {
           "hedtsk_id": "hedtsk_delay_discounting",
@@ -14931,7 +14967,7 @@
         },
         {
           "hedtsk_id": "hedtsk_iowa_gambling",
-          "canonical_name": "Iowa Gambling Task"
+          "canonical_name": "Deck Gambling Task"
         },
         {
           "hedtsk_id": "hedtsk_multi_armed_bandit",

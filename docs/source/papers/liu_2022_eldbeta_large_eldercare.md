@@ -39,7 +39,7 @@ Nine squares with the digits 1 to 9 are shown in a 3 by 3 grid on a monitor. One
 
 ### Relation to the catalog
 
-**New task.** The catalog has no steady-state visual evoked potential task in which the participant looks at one of several flickering targets; the SSVEP tasks of Lee et al. (2019) and Guttmann-Flury et al. (2025) are modeled as new tasks too. The prosaccade condition of the Anti-Saccade Task also directs gaze to a cued place, but there the eye movement is the measure; hedtsk_fixate does not fit, as the place looked at changes with the cue.
+**New task.** The catalog has no steady-state visual evoked potential task in which the participant looks at one of several flickering targets; the SSVEP tasks of Lee et al. (2019) and Guttmann-Flury et al. (2025) are modeled as new tasks too. The prosaccade condition of the Anti-Saccade Task also directs gaze to a cued place, but there the eye movement is the measure; hedtsk_rest does not fit, as the place looked at changes with the cue.
 
 ### Game model
 

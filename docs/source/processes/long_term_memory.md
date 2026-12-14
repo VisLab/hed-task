@@ -92,7 +92,7 @@ Reduced memory for items that have been cued to be forgotten, relative to items 
 
 Processes by which perceptual input is transformed into a memory representation at acquisition.
 
-**Tasks that engage this process:** [Change Detection Task](../tasks/hedtsk_change_detection.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md)
+**Tasks that engage this process:** [Change Detection Task](../tasks/hedtsk_change_detection.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md)
 
 **Fundamental references**
 
@@ -217,7 +217,7 @@ Memory for intentions to act at a future time or on a future event.
 
 Retrieval of items without an external cue provided at test (free or cued recall).
 
-**Tasks that engage this process:** [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
+**Tasks that engage this process:** [Free Recall Task](../tasks/hedtsk_free_recall.md), [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 (hed-recognition)=
 ## Recognition
@@ -279,7 +279,7 @@ Destabilization and re-stabilization of a memory upon retrieval, creating a wind
 
 Reactivation of a stored memory representation; dissociable into cue-driven and strategic retrieval.
 
-**Tasks that engage this process:** [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Source Memory Task](../tasks/hedtsk_source_memory.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md), [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md)
+**Tasks that engage this process:** [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md), [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Source Memory Task](../tasks/hedtsk_source_memory.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 **Fundamental references**
 

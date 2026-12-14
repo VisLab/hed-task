@@ -74,6 +74,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | stated | Paradigm #1, Participant Instructions: "Fixate on the central cross. Open or close your eyes when you hear the request for it."<br>Nothing calls for a response. |
+| Rule: *What is the player told to do with their attention while holding the state?* | <a href="../tasks/vocabulary.html#rule-hold-state-attention-instruction-none">none</a> (default) | none | inferred | The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Methods, Data acquisition overview: "Participants were also offered snacks and juice during the breaks"<br>The paper is silent on reward for performance. It mentions only refreshments during the breaks, which are not tied to performance. |
 | Phases | none | none | inferred | One kind of block throughout; no learning, extinction or transfer phase. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | open (not compared) | stated | Paradigm #1, Stimuli &amp; Experimental Design: "Participants viewed a standard fixation cross in the center of the computer screen. The recorded voice of a female research assistant instructed them to ‘now open your eyes’ (rest with eyes open for 20 s) and ‘now close your eyes’ (rest with eyes closed for 40 s)" |
@@ -176,7 +177,7 @@ and *no value fits* means the answer was left empty.
 
 ### Combined games
 
-- Fixate Task, throughout. The only instruction is to keep fixation on the central spot.
+- hold state, throughout. The only instruction is to keep fixation on the central spot.
 
 ### Procedure, manipulations and measurements
 
@@ -345,7 +346,7 @@ and *no value fits* means the answer was left empty.
 
 ### Combined games
 
-- Fixate Task, throughout. Participant Instructions: 'Fixate on the central dot.'
+- hold state, throughout. Participant Instructions: 'Fixate on the central dot.'
 
 ### Procedure, manipulations and measurements
 
@@ -501,7 +502,7 @@ Each row on the screen has two target symbols and five search symbols. For each 
 
 ### Relation to the catalog
 
-**New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** The procedure is a visual search (is a target among the items, yes or no), with the targets shown beside each row and the score taken as rows done in a time limit. hedtsk_digit_symbol_substitution shares the purpose (processing speed) and the timed page format but its job is to write the symbol paired with a digit from a key (rule_asks generate), which does not happen here.
+**New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** The procedure is a visual search (is a target among the items, yes or no), with the targets shown beside each row and the score taken as rows done in a time limit. hedtsk_symbol_substitution shares the purpose (processing speed) and the timed page format but its job is to write the symbol paired with a digit from a key (rule_asks generate), which does not happen here.
 
 The model differs from the base form on 5 answers; they are marked in the table below.
 

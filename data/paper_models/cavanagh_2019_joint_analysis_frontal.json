@@ -121,7 +121,7 @@
         {
           "what": "WAIS-IV Coding",
           "task_label": "",
-          "catalog_task": "hedtsk_digit_symbol_substitution",
+          "catalog_task": "hedtsk_symbol_substitution",
           "note": ""
         },
         {

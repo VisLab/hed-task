@@ -1,24 +1,22 @@
 (hedtsk_ravens_progressive_matrices)=
-# Raven's Progressive Matrices Task
+# Matrix Reasoning Task
 
 **Family:** [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md)
 
-**Also known as:** Raven's Progressive Matrices Test, Raven's Progressive Matrices, RPM, Raven's, Progressive Matrices, Advanced Progressive Matrices, APM, WAIS Matrix Reasoning, Sandia Matrices
+**Also known as:** Raven's Progressive Matrices Task, Raven's Progressive Matrices Test, Raven's Progressive Matrices, RPM, Raven's, Progressive Matrices, Advanced Progressive Matrices, APM, WAIS Matrix Reasoning, Sandia Matrices, Shortened Raven's (15-Item)
 
-Participants view a matrix pattern with a missing element and select the correct completion from a set of alternatives. The patterns involve systematic variations in features such as shape, size, color, orientation, and number, governed by rules that increase in complexity across test items. Solving each item requires extracting the governing rules and applying them to predict the missing element. Raven's Progressive Matrices is the most widely used culture-reduced measure of fluid intelligence (Gf) and abstract relational reasoning, and is among the most extensively studied psychometric instruments in all of psychology. It has been central to debates about the neural basis of general intelligence, g-loading, and the structure of reasoning.
+The participant sees a grid of figures with one part missing and picks, from several alternatives, the piece that completes it. The figures change from cell to cell according to hidden rules, such as shape, size, color, orientation or number, and later items require more rules to be combined. Finding the rules and applying them to the missing cell takes abstract reasoning, and the number of items solved is a standard, culture-reduced measure of fluid intelligence.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants view a 3x3 matrix of geometric patterns with one cell missing and select the pattern that completes the matrix from a set of alternatives.
+- Does: A grid of figures is shown with one part missing, together with a set of alternatives. The participant finds the rules that govern the figures and picks the alternative that completes the grid.
+- Compares: Items that combine more or harder rules against items with fewer or easier rules (an ability test: the score is compared across people).
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
 - Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
-- Material: 3x3 matrices of geometric patterns that vary in shape, size, color, orientation and number, with one cell missing and a set of candidate completions.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -48,6 +46,11 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -56,23 +59,21 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-colored-progressive-matrices-cpm"></span>Colored Progressive Matrices (CPM)
-  - A named easier 36-item instrument with colored backgrounds for children, older adults and patients.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
+  - A shorter and easier set of 36 printed items with colored backgrounds, made for children, older adults and patients; the participant chooses the missing piece and marks it on paper.
+  - - Compares: Correct answers on harder items against easier items, across people.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
     - Population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-older-adults">older adults</a>, <a href="vocabulary.html#facet-population-patients">patients</a>
 * - <span id="variation-computerized-adaptive-version"></span>Computerized Adaptive Version
-  - The items are given on a computer and the next item is picked from the answers so far, so fewer items are needed.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+  - The items are shown on a computer and the next item is chosen from the answers so far, so that fewer items are needed to find the participant's level; the participant picks the answer with a key.
+  - - Compares: Correct answers on harder items against easier items, with item difficulty adapted to each person.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-* - <span id="variation-raven-s-progressive-matrices-task-original-form"></span>Raven's Progressive Matrices Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-* - <span id="variation-shortened-versions-15-item"></span>Shortened Versions (15-Item)
-  - A named 15-item selection used as a quick screen.
-  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
+* - <span id="variation-standard-progressive-matrices"></span>Standard Progressive Matrices
+  - Printed items of rising difficulty each show a 3x3 pattern with one cell missing. The participant chooses the piece that completes it from a set of alternatives and marks it on paper, with or without an overall time limit.
+  - - Compares: Correct answers on items that combine more rules against items with fewer, across people.
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```

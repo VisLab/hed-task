@@ -5,17 +5,19 @@
 
 **Also known as:** Prisoner's Dilemma, PD, Iterated Prisoner's Dilemma, Iterated PD
 
-The Prisoner's Dilemma is a canonical game theory paradigm for studying cooperation and defection under strategic interdependence. Two players simultaneously choose to cooperate or defect. Mutual cooperation yields moderate rewards for both; mutual defection yields low rewards for both; but if one defects while the other cooperates, the defector receives the highest reward and the cooperator receives nothing (or a penalty). The dominant strategy in single-shot play is to defect, yet human participants frequently cooperate, particularly in iterated versions. The task is central to research on trust, reciprocity, altruism, and the neural substrates of social decision-making.
+Players choose whether to cooperate or defect, or how much to cooperate, and what each earns depends on all the choices. Mutual cooperation pays more than mutual defection, but defecting against a cooperator pays the most and leaves the cooperator with the least. Defection is the best reply in single-shot play, yet people often cooperate, especially when the game is repeated. The task is central to research on trust, reciprocity and the neural basis of social decision-making.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Two players simultaneously choose to cooperate or defect. Payoffs depend on both choices according to a matrix where mutual cooperation beats mutual defection but defection is individually tempting.
+- Does: Players choose whether (or how much) to cooperate; the payoffs depend on all the choices. Mutual cooperation pays more than mutual defection, but defecting against a cooperator pays the most.
+- Compares: Cooperating against defecting, when the payoffs make defection individually tempting but mutual cooperation better for all.
 - Game type: <a href="vocabulary.html#game-interact-with-agent">Play against another player</a>
 - Exit option: Depends on the variation
 - Move order: Depends on the variation
+- Other player move: <a href="vocabulary.html#rule-interact-with-agent-other-player-move-same-choice">same choice</a>
 - Partner: Depends on the variation
 - Players acting: Depends on the variation
 - Repetition: Depends on the variation
@@ -23,16 +25,9 @@ What every variation of the task has. The terms of the game are defined in the
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
 - Sign: Depends on the variation
 - Earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
-- What: <a href="vocabulary.html#motivator-what-money">money</a>
-- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-- Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- What: Depends on the variation
+- Real: Depends on the variation
 - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
-- Material: A payoff matrix of money amounts for each combination of the two players' choices to cooperate or defect.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -67,6 +62,17 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+- Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -75,67 +81,76 @@ The forms of the task that studies use, each described in full.
   - Description
   - Variation differences
 * - <span id="variation-continuous-pd"></span>Continuous PD
-  - Each player chooses how much to cooperate on a scale, for example how much of an endowment to transfer to the partner, rather than making a yes-or-no choice.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
+  - Each player chooses how much to cooperate on a scale, for example how much of an endowment to give the partner, instead of making a yes-or-no choice.
+  - - Compares: Amounts given to the partner against amounts kept, on a scale.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-iterated-pd-repeated-games"></span>Iterated PD (Repeated Games)
-  - The same two players choose repeatedly and see each other's past choices after every round, so conditional strategies become possible.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
+  - The same two players choose repeatedly and see each other's past choices after every round, so strategies that depend on the partner's earlier choices become possible.
+  - - Compares: Cooperation after the partner cooperated against cooperation after the partner defected.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 * - <span id="variation-multiplayer-public-goods-version"></span>Multiplayer/Public Goods Version
-  - Several players each contribute an amount to a shared pool that is multiplied and divided equally among all, so there are many players and each chooses an amount rather than simply cooperating or defecting.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
+  - Several players each decide how much of their money to put into a shared pool, which is multiplied and divided equally among all; each chooses an amount, not simply cooperate or defect.
+  - - Compares: Amounts put into the shared pool against amounts kept.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
     - Transfer transformation: <a href="vocabulary.html#rule-interact-with-agent-transfer-transformation-multiplied">multiplied</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+* - <span id="variation-one-shot-prisoner-s-dilemma"></span>One-Shot Prisoner's Dilemma
+  - Two players choose at the same time, without knowing the other's choice, whether to cooperate or defect, once. Mutual cooperation pays moderately, mutual defection pays little, and defecting against a cooperator pays the most.
+  - - Compares: Cooperating against defecting, with a payoff matrix that makes defection individually tempting.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
+    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-optional-prisoner-s-dilemma"></span>Optional Prisoner's Dilemma
-  - Each player may opt out for a guaranteed small payoff, and those who play face the usual choice.
-  - - Exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a>
+  - Each player may opt out for a guaranteed small payoff, and those who play make the usual choice between cooperating and defecting.
+  - - Compares: Cooperation among players who chose to play against opting out for the small payoff.
+    - Exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a>
     - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-pd-against-computer-opponents"></span>PD against Computer Opponents
-  - The other player is a program following a fixed strategy such as always cooperate, always defect or tit-for-tat, and the participant may or may not be told.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
+  - The other player is a program that follows a fixed strategy, such as always cooperate, always defect or tit-for-tat, and the participant may or may not be told that it is a program.
+  - - Compares: Cooperation against programs that follow different strategies.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-computer">computer</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-pd-with-punishment-option"></span>PD with Punishment Option
   - After the choices are revealed, a player or an observing third party can pay from their own money to reduce a defector's earnings.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
+  - - Compares: Cooperation and costly punishment of defectors against play without a punishment option.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
 * - <span id="variation-pd-with-reputation-information"></span>PD with Reputation Information
   - Before choosing, the participant is shown how often the current partner cooperated in earlier games with other people.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
-* - <span id="variation-prisoner-s-dilemma-task-original-form"></span>Prisoner's Dilemma Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
+  - - Compares: Cooperation with partners who cooperated often against partners who cooperated rarely.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-sequential-pd"></span>Sequential PD
-  - One player chooses first and the second sees that choice before choosing.
-  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+  - One player chooses first, and the second player sees that choice before choosing to cooperate or defect.
+  - - Compares: Cooperation by the second player after the first cooperated against after the first defected.
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>

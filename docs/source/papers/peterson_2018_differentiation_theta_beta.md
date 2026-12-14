@@ -39,7 +39,7 @@ The participant stands heel-to-toe, or walks heel-to-toe on a treadmill at a slo
 
 ### Relation to the catalog
 
-**New task.** The catalog has no balance or posture task. The Make a movement tasks (hedtsk_finger_tapping, hedtsk_mirror_tracing, hedtsk_motor_sequence_learning) are hand movements to a pattern or a target; none is whole-body balance against perturbations. Proposed new task: perturbed balance (beam walking or standing with physical or sensory perturbations).
+**New task.** The catalog has no balance or posture task. The Make a movement tasks (hedtsk_rhythmic_movement, hedtsk_visuomotor_adaptation, hedtsk_motor_sequence_learning) are hand movements to a pattern or a target; none is whole-body balance against perturbations. Proposed new task: perturbed balance (beam walking or standing with physical or sensory perturbations).
 
 ### Game model
 

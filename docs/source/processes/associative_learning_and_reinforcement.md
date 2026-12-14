@@ -14,7 +14,7 @@ This category contains 13 processes.
 
 Learning of co-occurrence relations between stimuli or between stimuli and responses.
 
-**Tasks that engage this process:** [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md), [Category Learning Task](../tasks/hedtsk_category_learning.md), [Causal Learning Task](../tasks/hedtsk_causal_learning.md), [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md), [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md)
+**Tasks that engage this process:** [Category Learning Task](../tasks/hedtsk_category_learning.md), [Causal Learning Task](../tasks/hedtsk_causal_learning.md), [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md), [Sequential Risk-Taking Task](../tasks/hedtsk_balloon_analog_risk.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md)
 
 **Further references**
 
@@ -155,7 +155,7 @@ Direct learning of a mapping from states to actions without necessarily estimati
 
 Learning to select actions that maximize cumulative reward through experience with reward prediction errors.
 
-**Tasks that engage this process:** [Category Learning Task](../tasks/hedtsk_category_learning.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md), [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md), [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md)
+**Tasks that engage this process:** [Category Learning Task](../tasks/hedtsk_category_learning.md), [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md), [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md), [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md)
 
 **Fundamental references**
 
@@ -172,7 +172,7 @@ Learning to select actions that maximize cumulative reward through experience wi
 
 Relearning after contingencies between stimuli (or responses) and outcomes are switched.
 
-**Tasks that engage this process:** [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md), [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
+**Tasks that engage this process:** [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md), [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
 
 **Fundamental references**
 
@@ -186,7 +186,7 @@ Relearning after contingencies between stimuli (or responses) and outcomes are s
 
 Signed difference between received and expected reward, instantiated by phasic midbrain dopamine firing.
 
-**Tasks that engage this process:** [Causal Learning Task](../tasks/hedtsk_causal_learning.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md), [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md)
+**Tasks that engage this process:** [Causal Learning Task](../tasks/hedtsk_causal_learning.md), [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md), [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md)
 
 **Fundamental references**
 

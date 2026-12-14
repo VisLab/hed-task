@@ -1,6 +1,6 @@
 # Tasks
 
-The task catalog holds 99 traditional cognitive and behavioral neuroscience tasks, the
+The task catalog holds 98 traditional cognitive and behavioral neuroscience tasks, the
 starting point of the HED task models. They were drawn from the Cognitive Atlas, with gaps
 filled from the literature, and each is modeled as a game. Each task page gives the canonical
 name and aliases, a description, the game model of the base form of the task (its game
@@ -13,9 +13,9 @@ Tasks are filed under 20 **task families** by what the participant does,
 not by which process the task is thought to measure. The list of cognitive processes covers that
 other axis, and the two cross-link. Families are organizational, not a hierarchy. Every
 task has one **primary** family, where its page is filed, and may be cross-listed under
-others as a **secondary** member; 18 tasks are cross-listed at present. The
+others as a **secondary** member; 19 tasks are cross-listed at present. The
 assignments are curation decisions and are expected to change as the task catalog grows;
-20 memberships are marked `review`. The
+22 memberships are marked `review`. The
 [task family assignment rules](../methods/task_criteria/06_task_family_assignment.md)
 say how families are assigned.
 
@@ -42,9 +42,9 @@ Ways in:
 | Family | Tasks filed | Cross-listed |
 |---|---|---|
 | [Conflict and interference tasks](families/conflict_and_interference.md) | 7 | 2 |
-| [Response inhibition and stopping tasks](families/response_inhibition.md) | 4 | - |
-| [Attentional cueing and orienting tasks](families/attentional_cueing.md) | 3 | 1 |
-| [Visual search and tracking tasks](families/visual_search_and_tracking.md) | 4 | 2 |
+| [Response inhibition and stopping tasks](families/response_inhibition.md) | 3 | 1 |
+| [Attentional cueing and orienting tasks](families/attentional_cueing.md) | 3 | - |
+| [Visual search and tracking tasks](families/visual_search_and_tracking.md) | 4 | 1 |
 | [Oddball, vigilance and continuous performance tasks](families/oddball_and_vigilance.md) | 5 | 1 |
 | [Perceptual judgment and psychophysics tasks](families/perceptual_judgment.md) | 4 | 3 |
 | [Short-term and working memory tasks](families/working_memory_span.md) | 6 | 1 |
@@ -55,7 +55,7 @@ Ways in:
 | [Motor performance and speeded response tasks](families/motor_performance.md) | 6 | 2 |
 | [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md) | 9 | - |
 | [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md) | 6 | - |
-| [Social cognition and social choice tasks](families/social_cognition_and_games.md) | 6 | 1 |
+| [Social cognition and social choice tasks](families/social_cognition_and_games.md) | 6 | 2 |
 | [Emotion elicitation and regulation tasks](families/emotion.md) | 3 | 1 |
 | [Language comprehension and production tasks](families/language.md) | 7 | 2 |
 | [Spatial cognition and navigation tasks](families/spatial_navigation.md) | 3 | - |

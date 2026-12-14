@@ -3277,7 +3277,15 @@
         ],
         "reasoning": "The only instruction is to close the eyes and remain still, and nothing is presented or answered; keeping that state is the whole job, which is Hold a state."
       },
-      "rules": {},
+      "rules": {
+        "attention_instruction": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [

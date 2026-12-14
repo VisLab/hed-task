@@ -169,10 +169,6 @@
             {
               "value": "hidden_regularity",
               "definition": "A sequence or layout repeats and the player is not told."
-            },
-            {
-              "value": "learned_from_feedback",
-              "definition": "The player works the rule out from right-or-wrong feedback."
             }
           ]
         },
@@ -449,7 +445,7 @@
     {
       "game_type": "choose_for_payoff",
       "name": "Choose for a payoff",
-      "what_the_player_does": "The player picks an option, sees what it pays, and picks again.",
+      "what_the_player_does": "The player picks an option, sees what it pays or whether it was right, and picks again.",
       "boundary": "No option is correct by instruction; the options differ in what they pay.",
       "rules": [
         {
@@ -464,6 +460,10 @@
             {
               "value": "per_trial_cue",
               "definition": "A cue on each trial says which payoffs are in force."
+            },
+            {
+              "value": "change_signal",
+              "definition": "A signal says that what pays has just changed, but not what it changed to."
             }
           ]
         },
@@ -483,6 +483,10 @@
             {
               "value": "reversal",
               "definition": "What the options pay is swapped at some point, without warning."
+            },
+            {
+              "value": "rule_shift",
+              "definition": "What decides which option is right moves to another feature of the stimulus, without warning."
             }
           ]
         },
@@ -510,6 +514,10 @@
             {
               "value": "two_stage",
               "definition": "A first choice leads, with fixed probabilities, to one of several second-stage choices, and only the second choice pays; the value of the first depends on where it usually leads."
+            },
+            {
+              "value": "stimulus_dependent",
+              "definition": "Which option is right depends on the stimulus shown on the trial (the card's color, shape or number; the category of the stimulus)."
             }
           ]
         },
@@ -553,6 +561,10 @@
             {
               "value": "amount_vs_delay",
               "definition": "A bigger reward against a longer wait."
+            },
+            {
+              "value": "rule_learning",
+              "definition": "Finding out from feedback which features of the stimulus decide which option is right."
             }
           ]
         }
@@ -595,6 +607,25 @@
           ]
         },
         {
+          "rule": "other_player_move",
+          "question": "What does the other player decide?",
+          "default": "same_choice",
+          "values": [
+            {
+              "value": "same_choice",
+              "definition": "The other player makes the same kind of move as the first: cooperate or defect, an amount to give or to return, a hand in Rock-Paper-Scissors."
+            },
+            {
+              "value": "accept_or_reject",
+              "definition": "The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing."
+            },
+            {
+              "value": "none",
+              "definition": "The other player only receives and makes no move."
+            }
+          ]
+        },
+        {
           "rule": "partner",
           "question": "Who is the other player?",
           "default": "human",
@@ -620,11 +651,11 @@
           "values": [
             {
               "value": "both",
-              "definition": "Two players, each of whom makes a move."
+              "definition": "Two players."
             },
             {
               "value": "several",
-              "definition": "More than two players make a move."
+              "definition": "More than two players."
             }
           ]
         },
@@ -941,7 +972,23 @@
       "name": "Hold a state",
       "what_the_player_does": "The player keeps a bodily or mental state as instructed while the recording runs.",
       "boundary": "Nothing is presented that calls for a response and nothing is reported; holding the instructed state is the whole job (rest, fixation, meditation). A state that takes its own course with no instruction, such as sleep, is Be observed.",
-      "rules": []
+      "rules": [
+        {
+          "rule": "attention_instruction",
+          "question": "What is the player told to do with their attention while holding the state?",
+          "default": "none",
+          "values": [
+            {
+              "value": "none",
+              "definition": "No instruction about attention or thought: the player stays awake and still, the eyes closed or on a fixation target (rest)."
+            },
+            {
+              "value": "directed",
+              "definition": "Attention or thought is directed and kept in a set way: on an object such as the breath or a mantra, on a feeling to cultivate, or in open monitoring of whatever arises (meditation), or on a kind of thought, such as recalling past events (instructed mind wandering)."
+            }
+          ]
+        }
+      ]
     },
     {
       "game_type": "be_observed",

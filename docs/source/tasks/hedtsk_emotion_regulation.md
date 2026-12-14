@@ -5,23 +5,19 @@
 
 **Also known as:** Cognitive Reappraisal Task, ER Task
 
-Participants view emotionally evocative stimuli (typically IAPS images) and are instructed to either passively view them ("look" condition) or regulate their emotional response using cognitive reappraisal (e.g., reinterpreting a car accident as a movie scene). After each trial, participants rate their emotional experience. Reappraisal successfully reduces subjective negative affect and modulates neural activity: it increases dorsolateral and ventrolateral PFC activation while decreasing amygdala activation, demonstrating top-down prefrontal regulation of emotion generation systems.
+Participants view emotionally evocative pictures or film clips and either look as they normally would or are asked to change their emotional response, for example by reinterpreting the scene, hiding their reaction, or doing another task; in some forms no instruction is given and regulation is inferred. After each trial they usually rate how they feel, and skin conductance, facial muscle activity and brain activity may be recorded as well. Regulation lowers the reported feeling and changes neural activity: reappraisal raises dorsolateral and ventrolateral prefrontal activity and lowers amygdala activity, which shows top-down prefrontal control of emotion.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants view emotionally evocative images and are instructed to regulate their emotional response using a specified strategy (e.g., cognitive reappraisal, suppression, or distraction) or to simply attend.
+- Does: Participants view emotionally evocative pictures or clips. They are told to regulate their emotional response in a specified way, or to simply attend, or are given no instruction.
+- Compares: Emotional responses when the participant regulates their feelings, or is led to, against responses when they simply view.
 - Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
 - Instruction: Depends on the variation
 - Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- Material: Emotionally evocative photographs, typically from the IAPS, of negative or positive valence.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -54,6 +50,13 @@ Each variation lists the further processes it engages.
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -61,36 +64,42 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
+* - <span id="variation-cognitive-reappraisal"></span>Cognitive Reappraisal
+  - Emotionally evocative pictures, usually negative photographs, are shown. On some trials the participant just looks; on others they are told to reinterpret what they see so that it feels less emotional, for instance seeing a car accident as a scene in a film. After each picture they rate how they feel.
+  - - Compares: Pictures viewed with reappraisal against pictures just looked at, in rated feeling and in physiological and brain responses.
+    - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
 * - <span id="variation-distraction-attentional-deployment"></span>Distraction/Attentional Deployment
-  - A second task (mental arithmetic or letter memory) runs while the picture is on screen, so regulation works through the competing task rather than an instruction about the picture.
-  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
+  - While a picture is on the screen the participant does a second task, such as mental arithmetic or remembering letters, so that attention is drawn away from the picture; they then rate how they feel.
+  - - Compares: Pictures viewed during a distracting task against pictures viewed alone.
+    - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An arithmetic or letter task is done during viewing)
     - Also engages: [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
-* - <span id="variation-emotion-regulation-task-original-form"></span>Emotion Regulation Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
 * - <span id="variation-expressive-suppression"></span>Expressive Suppression
-  - The instruction is to keep face and body still while viewing a picture or film clip.
-  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
+  - The participant is told to keep their face and body still, hiding any sign of feeling, while they watch a picture or a film clip.
+  - - Compares: Viewing with the expression held back against viewing freely.
+    - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
 * - <span id="variation-implicit-emotion-regulation"></span>Implicit Emotion Regulation
-  - No regulation instruction is given; regulation is inferred from responses after a self-control prime or from spontaneous recovery.
-  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
+  - No instruction to regulate is given. Regulation is inferred from how the participant responds to emotional pictures after a task that primes self-control, or from how the feeling recovers on its own.
+  - - Compares: Responses to emotional pictures after a self-control prime, or as the feeling recovers, against responses without them.
+    - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
 * - <span id="variation-situation-selection-modification"></span>Situation Selection/Modification
-  - The participant chooses which picture or clip to be exposed to or ends a clip early, so regulation happens through choice over exposure rather than through a stance toward a stimulus already present.
-  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
+  - The participant chooses which picture or clip to be shown, or ends a clip early, so that they regulate by choosing how much they are exposed rather than by changing how they see what is on screen.
+  - - Compares: Chosen exposure against assigned exposure to emotional material, in how it is chosen and how it feels.
+    - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
 * - <span id="variation-up-regulation"></span>Up-Regulation
-  - The participant is told to make the feeling stronger rather than weaker.
-  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
+  - The participant is told to make their feeling stronger rather than weaker while they view the picture.
+  - - Compares: Viewing with the instruction to increase the feeling against just looking.
+    - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
 ```

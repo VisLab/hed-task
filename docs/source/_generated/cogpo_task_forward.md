@@ -1,32 +1,30 @@
 | Task | Match | CogPO paradigm class | Note |
 |---|---|---|---|
 | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | close | [Subjective Emotional Picture Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Subjective_Emotional_Picture_Discrimination_Paradigm) | Subjective Emotional Picture Discrimination is the rated-picture case; Passive Viewing Paradigm is the unrated one. |
+| [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md) | close | [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) | A theory-of-mind task: intentions are read from moving shapes. |
 | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | exact | [Anti-Saccades Paradigm](http://www.wiki.cogpo.org/index.php?title=Anti-Saccades_Paradigm) | Same paradigm. |
 | [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md) | none | - | No implicit-learning class in CogPO. |
 | [Attention Network Task](../tasks/hedtsk_attention_network.md) | related | [Flanker Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Flanker_Task_Paradigm) | ANT is a cued flanker task; CogPO has Flanker Task and Posner Task but not their combination. |
 | [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md) | close | [Episodic Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Episodic_Recall_Paradigm) | Episodic Recall names autobiographical recall as its typical case. |
 | [AX Continuous Performance Task](../tasks/hedtsk_ax_continuous_performance.md) | none | - | No CogPO class names this task. |
-| [Balloon Analog Risk Task](../tasks/hedtsk_balloon_analog_risk.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no risk-taking paradigm in CogPO. |
 | [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md) | related | [Action Observation Paradigm](http://www.wiki.cogpo.org/index.php?title=Action_Observation_Paradigm) | Point-light displays are viewed moving body parts; Action Observation is broader. |
 | [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md) | none | - | No body-representation class; Tactile Monitor/Discrimination is a stimulus class, not this paradigm. |
 | [Category Learning Task](../tasks/hedtsk_category_learning.md) | none | - | No category-learning class in CogPO. |
 | [Causal Learning Task](../tasks/hedtsk_causal_learning.md) | none | - | No contingency or causal-learning class in CogPO. |
 | [Change Detection Task](../tasks/hedtsk_change_detection.md) | related | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Visual Distractor/Visual Attention lists change detection among its examples. |
 | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | none | - | No implicit-learning or search class in CogPO. |
+| [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no gambling or risky-choice paradigm in CogPO. |
 | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | exact | [Delay Discounting Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Delay_Discounting_Task_Paradigm) | Same paradigm. |
 | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | exact | [Delayed Match To Sample Paradigm](http://www.wiki.cogpo.org/index.php?title=Delayed_Match_To_Sample_Paradigm) | On the CogPO wiki; the OWL has only Delayed Non Match To Sample, the Catalog's DNMS variation. |
 | [Dictator Game Task](../tasks/hedtsk_dictator_game.md) | none | - | No economic-game or social-decision class in CogPO. |
-| [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md) | none | - | No processing-speed class in CogPO. |
 | [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md) | none | - | No intentional-forgetting class; Encoding Paradigm is the nearest phase. |
 | [Dot-Probe Task](../tasks/hedtsk_dot_probe.md) | none | - | No attentional-bias class in CogPO. |
 | [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no effort paradigm in CogPO. |
 | [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md) | none | - | No emotion-regulation class in CogPO. |
 | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | exact | [Flanker Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Flanker_Task_Paradigm) | Same paradigm. |
 | [Face Processing Task](../tasks/hedtsk_face_processing.md) | close | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Passive face viewing is the first case of Face Monitor or Discrimination. |
-| [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md) | close | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Emotion discrimination is one case of Face Monitor or Discrimination. |
+| [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | close | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Emotion discrimination is one case of Face Monitor or Discrimination. |
 | [False Belief Task](../tasks/hedtsk_false_belief.md) | close | [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) | Theory of Mind Task Paradigm is the class; False Belief is its standard instance. |
-| [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md) | exact | [Finger Tapping Paradigm](http://www.wiki.cogpo.org/index.php?title=Finger_Tapping_Paradigm) | Same paradigm. |
-| [Fixate Task](../tasks/hedtsk_fixate.md) | exact | [Fixation Paradigm](http://www.wiki.cogpo.org/index.php?title=Fixation_Paradigm) | Same paradigm. |
 | [Free Recall Task](../tasks/hedtsk_free_recall.md) | exact | [Free Word List Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Free_Word_List_Recall_Paradigm) | Same paradigm. |
 | [Go/No-Go Task](../tasks/hedtsk_go_no_go.md) | exact | [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm) | Same paradigm. |
 | [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md) | related | [Action Observation Paradigm](http://www.wiki.cogpo.org/index.php?title=Action_Observation_Paradigm) | Observed finger movements as stimuli; Action Observation is passive viewing of actions. |
@@ -35,15 +33,14 @@
 | [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md) | none | - | CogPO's Classical Conditioning is Pavlovian; there is no instrumental class. |
 | [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md) | none | - | No agency or time-perception class in CogPO. |
 | [Interoceptive Detection Task](../tasks/hedtsk_interoceptive_detection.md) | none | - | CogPO has an Interoceptive Modality but no interoception paradigm. |
-| [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no gambling or risky-choice paradigm in CogPO. |
 | [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md) | close | [Syntactic Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Syntactic_Discrimination_Paradigm) | Syntactic Discrimination is grammaticality judgement, one procedure among the forms of this task. |
 | [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md) | close | [Semantic Monitor/Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Semantic_Monitor_or_Discrimination_Paradigm) | Word/pseudoword judgement is the first case of Semantic Monitor/Discrimination. |
+| [Matrix Reasoning Task](../tasks/hedtsk_ravens_progressive_matrices.md) | related | [Deductive Reasoning Paradigm](http://www.wiki.cogpo.org/index.php?title=Deductive_Reasoning_Paradigm) | Deductive Reasoning is defined loosely enough to admit matrix reasoning, which is inductive. |
 | [Meditation Task](../tasks/hedtsk_meditation.md) | none | - | CogPO has no meditation class. |
 | [Memory Span Task](../tasks/hedtsk_memory_span.md) | none | - | No span or spatial working-memory class in CogPO. |
 | [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md) | close | [Counting or Calculation Paradigm](http://www.wiki.cogpo.org/index.php?title=Counting_or_Calculation_Paradigm) | The CogPO class also covers counting, which this task does not. |
 | [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md) | exact | [Mental Rotation Paradigm](http://www.wiki.cogpo.org/index.php?title=Mental_Rotation_Paradigm) | Same paradigm. |
 | [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md) | none | - | No metacognition class in CogPO. |
-| [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md) | related | [Drawing Paradigm](http://www.wiki.cogpo.org/index.php?title=Drawing_Paradigm) | Drawing Paradigm is the motor act without the mirror-reversal manipulation. |
 | [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md) | close | Auditory Oddball Paradigm | A passive auditory oddball; CogPO has no MMN class and no passive-oddball distinction. |
 | [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md) | exact | [Imagined Movement Paradigm](http://www.wiki.cogpo.org/index.php?title=Imagined_Movement_Paradigm) | Same paradigm. |
 | [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md) | exact | [Sequence Recall/Learning Paradigm](http://www.wiki.cogpo.org/index.php?title=Sequence_Recall_or_Learning_Paradigm) | Same paradigm. |
@@ -57,6 +54,7 @@
 | [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md) | close | [Classical Conditioning Paradigm](http://www.wiki.cogpo.org/index.php?title=Classical_Conditioning_Paradigm) | Classical Conditioning Paradigm is the class; fear conditioning is one member. |
 | [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md) | exact | [Phonological Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Phonological_Discrimination_Paradigm) | Phonological Discrimination lists rhyming, syllable counting and homophones. |
 | [Picture Naming Task](../tasks/hedtsk_picture_naming.md) | exact | [Naming (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Naming_%28Overt%29_Paradigm) | Naming (Overt); CogPO also has a covert class the Catalog does not split off. |
+| [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md) | none | - | No spatial-navigation class in CogPO. |
 | [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md) | exact | [Posner Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Posner_Task_Paradigm) | Same paradigm. |
 | [Priming Task](../tasks/hedtsk_priming.md) | related | [Semantic Monitor/Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Semantic_Monitor_or_Discrimination_Paradigm) | Priming with a lexical or semantic judgement; CogPO has no priming class. |
 | [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md) | none | - | No economic-game class in CogPO. |
@@ -64,24 +62,27 @@
 | [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md) | none | - | No prospective-memory class in CogPO. |
 | [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md) | related | [Divided Auditory Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Divided_Auditory_Attention_Paradigm) | Divided Auditory Attention is CogPO's only dual-task class; PRP has a different structure. |
 | [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md) | related | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Press when a target appears is the first example of Visual Distractor/Visual Attention. |
+| [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md) | none | - | No spatial-navigation class in CogPO. |
 | [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md) | none | - | Random Dots is a CogPO stimulus, but there is no motion-discrimination paradigm. |
 | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | related | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Target detection in a rapid stream falls in Visual Distractor/Visual Attention. |
-| [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md) | related | [Deductive Reasoning Paradigm](http://www.wiki.cogpo.org/index.php?title=Deductive_Reasoning_Paradigm) | Deductive Reasoning is defined loosely enough to admit matrix reasoning, which is inductive. |
-| [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md) | close | [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) | A theory-of-mind task; False Belief is the class's primary Catalog match. |
 | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | exact | [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm) | Cued Explicit Recognition is old/new recognition of a studied list. |
 | [Remember/Know Task](../tasks/hedtsk_remember_know.md) | related | [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm) | A recognition test with a phenomenological judgement; Cued Explicit Recognition is the nearest class. |
 | [Remote Associates Task](../tasks/hedtsk_remote_associates.md) | none | - | No insight or creativity class in CogPO. |
 | [Rest Task](../tasks/hedtsk_rest.md) | exact | [Rest Paradigm](http://www.wiki.cogpo.org/index.php?title=Rest_Paradigm) | Same paradigm. |
+| [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md) | close | [Finger Tapping Paradigm](http://www.wiki.cogpo.org/index.php?title=Finger_Tapping_Paradigm) | Finger Tapping Paradigm is the finger forms of this task. |
 | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | none | - | CogPO has no risky-choice or gambling class. |
 | [Rule Discovery Task](../tasks/hedtsk_rule_discovery.md) | none | - | No CogPO class names this task. |
+| [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md) | exact | [Wisconsin Card Sorting Test Paradigm](http://www.wiki.cogpo.org/index.php?title=Wisconsin_Card_Sorting_Test_Paradigm) | Same paradigm. |
 | [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md) | related | [Encoding Paradigm](http://www.wiki.cogpo.org/index.php?title=Encoding_Paradigm) | An intentional encoding task with a self-reference manipulation; Encoding Paradigm is the phase, not a task. |
 | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | related | [Tone Monitor/Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Tone_Monitor_or_Discrimination_Paradigm) | Tone Monitor/Discrimination is the nearest class, for the auditory forms; masking thresholds are not a CogPO paradigm. |
+| [Sequential Risk-Taking Task](../tasks/hedtsk_balloon_analog_risk.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no risk-taking paradigm in CogPO. |
 | [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md) | close | [Sequence Recall/Learning Paradigm](http://www.wiki.cogpo.org/index.php?title=Sequence_Recall_or_Learning_Paradigm) | Implicit sequence learning by button press; Sequence Recall/Learning is the class. |
 | [Simon Task](../tasks/hedtsk_simon.md) | exact | [Simon Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Simon_Task_Paradigm) | Same paradigm. |
 | [Source Memory Task](../tasks/hedtsk_source_memory.md) | related | [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm) | A recognition test with a source judgement; Cued Explicit Recognition is the nearest class. |
 | [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md) | exact | [Sternberg Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Sternberg_Task_Paradigm) | Same paradigm. |
 | [Stop-Signal Task](../tasks/hedtsk_stop_signal.md) | close | [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm) | Response inhibition with a stop signal; CogPO has Go/No-Go only. |
 | [Stroop Task](../tasks/hedtsk_stroop.md) | exact | [Stroop Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Stroop_Task_Paradigm) | Same paradigm; CogPO folds in the emotional forms as well. |
+| [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md) | none | - | No processing-speed class in CogPO. |
 | [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | none | - | CogPO has no questionnaire class. |
 | [Task Switching Task](../tasks/hedtsk_task_switching.md) | exact | [Task Switching Paradigm](http://www.wiki.cogpo.org/index.php?title=Task_Switching_Paradigm) | Same paradigm. |
 | [Think/No-Think Task](../tasks/hedtsk_think_no_think.md) | none | - | No memory-suppression class in CogPO. |
@@ -93,9 +94,7 @@
 | [Useful Field of View Task](../tasks/hedtsk_useful_field_of_view.md) | related | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Peripheral target detection with distractors falls in Visual Distractor/Visual Attention. |
 | [Verb Generation Task](../tasks/hedtsk_verb_generation.md) | close | [Word Generation (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Word_Generation_%28Overt%29_Paradigm) | Semantic word generation; CogPO splits overt and covert, and its covert class maps to the Covert Verb Generation variation. |
 | [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md) | close | [Word Generation (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Word_Generation_%28Overt%29_Paradigm) | Letter and category fluency are the orthographic and semantic cases of Word Generation (Overt). |
-| [Virtual Morris Water Maze Task](../tasks/hedtsk_virtual_morris_water_maze.md) | none | - | No spatial-navigation class in CogPO. |
-| [Virtual Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md) | none | - | No spatial-navigation class in CogPO. |
 | [Visual Search Task](../tasks/hedtsk_visual_search.md) | close | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Visual Distractor/Visual Attention is CogPO's catch-all; visual search is its central case. |
+| [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md) | related | [Drawing Paradigm](http://www.wiki.cogpo.org/index.php?title=Drawing_Paradigm) | Drawing Paradigm is the motor act without the mirror-reversal manipulation. |
 | [Wason Selection Task](../tasks/hedtsk_wason_selection.md) | close | [Deductive Reasoning Paradigm](http://www.wiki.cogpo.org/index.php?title=Deductive_Reasoning_Paradigm) | A deductive reasoning task; Deductive Reasoning is the class. |
 | [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md) | none | - | No implicit-bias class in CogPO. |
-| [Wisconsin Card Sorting Task](../tasks/hedtsk_wisconsin_card_sorting.md) | exact | [Wisconsin Card Sorting Test Paradigm](http://www.wiki.cogpo.org/index.php?title=Wisconsin_Card_Sorting_Test_Paradigm) | Same paradigm. |

@@ -5,22 +5,18 @@
 
 **Also known as:** Remote Associates Test, RAT, Remote Associates
 
-The Remote Associates Test measures creative thinking through convergent semantic association. On each trial, participants are given three seemingly unrelated words (e.g., "cottage," "Swiss," "cake") and must find a single word that connects all three (answer: "cheese"). The task requires searching semantic memory broadly, suppressing dominant but incorrect associations, and recognizing the linking concept. RAT performance correlates with measures of creativity, insight problem-solving, and divergent thinking. The task has also been used to study the "Aha!" moment - the subjective experience of sudden insight - and its neural correlates in the right anterior superior temporal gyrus.
+On each trial the participant is given three words that seem unrelated and must find a fourth word that links all three, for example cottage, Swiss and cake with cheese. Solving takes a broad search of semantic memory, setting aside tempting but wrong associates, and noticing the link, sometimes with a sudden sense of insight. The number of items solved and the time taken measure convergent creative thinking.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Three seemingly unrelated words are presented (e.g., PINE, CRAB, SAUCE). Participants find a single word that forms a compound or common phrase with each (APPLE).
+- Does: Three seemingly unrelated words are presented (for example pine, crab, sauce). The participant finds a single word that forms a compound or common phrase with, or is related to, each of them (apple).
+- Compares: Items whose answer is weakly linked to the three words against items whose answer is strongly linked.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
-- Material: Sets of three words (such as cottage, Swiss, cake) that each form a compound or phrase with one solution word, of varying associative strength.
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -48,6 +44,13 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1
@@ -55,15 +58,18 @@ The forms of the task that studies use, each described in full.
 * - Variation
   - Description
   - Variation differences
+* - <span id="variation-classic-rat"></span>Classic RAT
+  - Three words appear and the participant has a limited time to type or say a fourth word that goes with all three; the link may be a compound, a phrase or a relation of meaning.
+  - - Compares: Items whose answer is weakly linked to the three words against items whose answer is strongly linked.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
 * - <span id="variation-compound-rat-crat"></span>Compound RAT (CRAT)
-  - Items are restricted to those whose answer forms a compound word or phrase with each cue, rather than being related by meaning alone.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-* - <span id="variation-remote-associates-task-original-form"></span>Remote Associates Task, original form
-  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+  - Three words appear and the participant has a limited time to find the fourth word; here the answer always forms a compound word or phrase with each of the three words (pine, crab and sauce go with apple), never a link of meaning alone.
+  - - Compares: Compound items whose answer is weakly linked to the three words against compound items whose answer is strongly linked.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
 * - <span id="variation-timed-vs-untimed-rat"></span>Timed vs. Untimed RAT
-  - Items are given with no time limit in one arm, sometimes with a break before unsolved items are retried, so the time-limit constraint is removed.
-  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+  - Three words appear with no time limit; the participant keeps working until they find the fourth word or give up, sometimes with a break before the unsolved items are tried again.
+  - - Compares: Items solved with no time limit against items solved under a time limit.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 ```
 
 ## Key references

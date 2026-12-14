@@ -32,7 +32,7 @@ On each trial two colored cards appear, one left and one right of fixation, and 
 
 ### Relation to the catalog
 
-**New variant of [Iowa Gambling Task](../tasks/hedtsk_iowa_gambling.md).** Four decks, two paying large and two paying small wins and losses, chosen for real money, as in the Iowa Gambling Task. It differs in that the decks have equal expected value (none is advantageous), only two of the four are offered on a trial, every draw is a win or a loss set pseudorandomly, and the unchosen card's outcome is shown; no catalog variant has these.
+**New variant of [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md).** Four decks, two paying large and two paying small wins and losses, chosen for real money, as in the Iowa Gambling Task. It differs in that the decks have equal expected value (none is advantageous), only two of the four are offered on a trial, every draw is a win or a loss set pseudorandomly, and the unchosen card's outcome is shown; no catalog variant has these.
 
 The model differs from the base form on 3 answers; they are marked in the table below.
 

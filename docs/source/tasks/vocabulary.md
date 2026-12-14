@@ -16,7 +16,7 @@ own anchor, which the task pages link to. The source files are
 |---|---|---|---|
 | <span id="game-respond-to-rule"></span>`respond_to_rule` | Respond under a rule | A stimulus appears; the player applies a rule they were given and responds. | The answer depends only on the stimulus in front of the player and the rule, not on material studied earlier. |
 | <span id="game-study-then-test"></span>`study_then_test` | Study, then be tested | The player takes material in, holds it over an interval, then shows what they kept. | There is material to keep and a later test of it, even when the interval is a second. |
-| <span id="game-choose-for-payoff"></span>`choose_for_payoff` | Choose for a payoff | The player picks an option, sees what it pays, and picks again. | No option is correct by instruction; the options differ in what they pay. |
+| <span id="game-choose-for-payoff"></span>`choose_for_payoff` | Choose for a payoff | The player picks an option, sees what it pays or whether it was right, and picks again. | No option is correct by instruction; the options differ in what they pay. |
 | <span id="game-interact-with-agent"></span>`interact_with_agent` | Play against another player | The player makes a move whose payoff depends on what another player does. | Another player, real or said to be real, has a stake in the outcome. |
 | <span id="game-solve-problem"></span>`solve_problem` | Solve a puzzle | The player works out an answer or a sequence of moves. | The answer has to be worked out; it cannot be read off the stimulus by a rule. |
 | <span id="game-produce-movement"></span>`produce_movement` | Make a movement | The player carries out or learns a movement pattern. | The movement is the point of the task, not a way to express a choice: the movement, or the brain activity that goes with it, is what is measured. |
@@ -31,7 +31,7 @@ own anchor, which the task pages link to. The source files are
 ## Game rules
 
 Each game type has its own rules. A rule a task does not state takes its default; a
-task states a rule only to give another answer. 5 game types have no rules: Solve a puzzle, Find the way, Report on yourself, Hold a state, Be observed.
+task states a rule only to give another answer. 4 game types have no rules: Solve a puzzle, Find the way, Report on yourself, Be observed.
 
 ### Respond under a rule
 
@@ -97,7 +97,6 @@ Rules of the game type `respond_to_rule`.
 |---|---|
 | <span id="rule-respond-to-rule-rule-source-instructed"></span>`instructed` | The player is told the rule. |
 | <span id="rule-respond-to-rule-rule-source-hidden-regularity"></span>`hidden_regularity` | A sequence or layout repeats and the player is not told. |
-| <span id="rule-respond-to-rule-rule-source-learned-from-feedback"></span>`learned_from_feedback` | The player works the rule out from right-or-wrong feedback. |
 
 <span id="rule-respond-to-rule-rule-stability"></span>**Does the rule change during play?** Rule `rule_stability`, default `fixed`.
 
@@ -216,6 +215,7 @@ Rules of the game type `choose_for_payoff`.
 |---|---|
 | <span id="rule-choose-for-payoff-contingency-cue-none"></span>`none` | No cue says which payoffs are in force. |
 | <span id="rule-choose-for-payoff-contingency-cue-per-trial-cue"></span>`per_trial_cue` | A cue on each trial says which payoffs are in force. |
+| <span id="rule-choose-for-payoff-contingency-cue-change-signal"></span>`change_signal` | A signal says that what pays has just changed, but not what it changed to. |
 
 <span id="rule-choose-for-payoff-contingency-stability"></span>**Does what pays change?** Rule `contingency_stability`, default `fixed`.
 
@@ -224,6 +224,7 @@ Rules of the game type `choose_for_payoff`.
 | <span id="rule-choose-for-payoff-contingency-stability-fixed"></span>`fixed` | What each option pays stays the same throughout. |
 | <span id="rule-choose-for-payoff-contingency-stability-drifting"></span>`drifting` | What each option pays changes gradually. |
 | <span id="rule-choose-for-payoff-contingency-stability-reversal"></span>`reversal` | What the options pay is swapped at some point, without warning. |
+| <span id="rule-choose-for-payoff-contingency-stability-rule-shift"></span>`rule_shift` | What decides which option is right moves to another feature of the stimulus, without warning. |
 
 <span id="rule-choose-for-payoff-option-set"></span>**What are the options?** Rule `option_set`, default `k_hidden_outcome`.
 
@@ -234,6 +235,7 @@ Rules of the game type `choose_for_payoff`.
 | <span id="rule-choose-for-payoff-option-set-two-described"></span>`two_described` | Two options whose payoffs are stated. |
 | <span id="rule-choose-for-payoff-option-set-one-option-with-stop"></span>`one_option_with_stop` | One option to keep taking until the player chooses to stop (pumping a balloon). |
 | <span id="rule-choose-for-payoff-option-set-two-stage"></span>`two_stage` | A first choice leads, with fixed probabilities, to one of several second-stage choices, and only the second choice pays; the value of the first depends on where it usually leads. |
+| <span id="rule-choose-for-payoff-option-set-stimulus-dependent"></span>`stimulus_dependent` | Which option is right depends on the stimulus shown on the trial (the card's color, shape or number; the category of the stimulus). |
 
 <span id="rule-choose-for-payoff-outcome-knowledge"></span>**How does the player learn what pays?** Rule `outcome_knowledge`, default `experienced`.
 
@@ -251,6 +253,7 @@ Rules of the game type `choose_for_payoff`.
 | <span id="rule-choose-for-payoff-tradeoff-explore-vs-exploit"></span>`explore_vs_exploit` | Trying other options against staying with the best known one, where values must be tracked. |
 | <span id="rule-choose-for-payoff-tradeoff-probability-learning"></span>`probability_learning` | Learning which option pays most often. |
 | <span id="rule-choose-for-payoff-tradeoff-amount-vs-delay"></span>`amount_vs_delay` | A bigger reward against a longer wait. |
+| <span id="rule-choose-for-payoff-tradeoff-rule-learning"></span>`rule_learning` | Finding out from feedback which features of the stimulus decide which option is right. |
 
 ### Play against another player
 
@@ -270,6 +273,14 @@ Rules of the game type `interact_with_agent`.
 | <span id="rule-interact-with-agent-move-order-sequential"></span>`sequential` | The players move in turn and the second sees the first move. |
 | <span id="rule-interact-with-agent-move-order-simultaneous"></span>`simultaneous` | The players move at the same time, without seeing the other's move. |
 
+<span id="rule-interact-with-agent-other-player-move"></span>**What does the other player decide?** Rule `other_player_move`, default `same_choice`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-interact-with-agent-other-player-move-same-choice"></span>`same_choice` | The other player makes the same kind of move as the first: cooperate or defect, an amount to give or to return, a hand in Rock-Paper-Scissors. |
+| <span id="rule-interact-with-agent-other-player-move-accept-or-reject"></span>`accept_or_reject` | The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing. |
+| <span id="rule-interact-with-agent-other-player-move-none"></span>`none` | The other player only receives and makes no move. |
+
 <span id="rule-interact-with-agent-partner"></span>**Who is the other player?** Rule `partner`, default `human`.
 
 | Value | Definition |
@@ -282,8 +293,8 @@ Rules of the game type `interact_with_agent`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-interact-with-agent-players-acting-both"></span>`both` | Two players, each of whom makes a move. |
-| <span id="rule-interact-with-agent-players-acting-several"></span>`several` | More than two players make a move. |
+| <span id="rule-interact-with-agent-players-acting-both"></span>`both` | Two players. |
+| <span id="rule-interact-with-agent-players-acting-several"></span>`several` | More than two players. |
 
 <span id="rule-interact-with-agent-repetition"></span>**Is the game played once or repeatedly?** Rule `repetition`, default `one_shot`.
 
@@ -398,6 +409,17 @@ Rules of the game type `keep_control`.
 | <span id="rule-keep-control-challenge-moving-target"></span>`moving_target` | The player follows something that moves, such as a lead vehicle kept at a fixed distance or a target tracked with a cursor. |
 | <span id="rule-keep-control-challenge-hazards-and-goals"></span>`hazards_and_goals` | The scene holds things to avoid and things to collect or hit, and the player deals with them as they come. |
 | <span id="rule-keep-control-challenge-reach-target"></span>`reach_target` | The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display. |
+
+### Hold a state
+
+Rules of the game type `hold_state`.
+
+<span id="rule-hold-state-attention-instruction"></span>**What is the player told to do with their attention while holding the state?** Rule `attention_instruction`, default `none`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-hold-state-attention-instruction-none"></span>`none` | No instruction about attention or thought: the player stays awake and still, the eyes closed or on a fixation target (rest). |
+| <span id="rule-hold-state-attention-instruction-directed"></span>`directed` | Attention or thought is directed and kept in a set way: on an object such as the breath or a mantra, on a feeling to cultivate, or in open monitoring of whatever arises (meditation), or on a kind of thought, such as recalling past events (instructed mind wandering). |
 
 ## Game motivators
 

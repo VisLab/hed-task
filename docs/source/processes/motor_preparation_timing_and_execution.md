@@ -54,7 +54,7 @@ Voluntary eye movement away from a peripheral stimulus, requiring inhibition of 
 
 Precise control of small-amplitude movements, typically of the hand and fingers.
 
-**Tasks that engage this process:** [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md), [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md), [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md)
+**Tasks that engage this process:** [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md), [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md)
 
 (hed-grasping)=
 ## Grasping
@@ -91,7 +91,7 @@ Long-term retention of motor skills and procedures.
 
 Specification of movement parameters before execution.
 
-**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md), [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md), [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md), [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Trail Making Task](../tasks/hedtsk_trail_making.md)
+**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md), [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md), [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Trail Making Task](../tasks/hedtsk_trail_making.md), [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md)
 
 **Fundamental references**
 
@@ -106,7 +106,7 @@ Specification of movement parameters before execution.
 
 Neural readiness state preceding movement, indexed by the readiness potential and LRP.
 
-**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md), [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md), [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md)
+**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md), [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md), [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md)
 
 **Fundamental references**
 
@@ -123,7 +123,7 @@ Neural readiness state preceding movement, indexed by the readiness potential an
 
 Acquisition of a skilled sequence of movements through repetition.
 
-**Tasks that engage this process:** [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md), [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md)
+**Tasks that engage this process:** [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md)
 
 **Fundamental references**
 
@@ -140,7 +140,7 @@ Acquisition of a skilled sequence of movements through repetition.
 
 Production or estimation of temporal intervals in motor output.
 
-**Tasks that engage this process:** [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md)
+**Tasks that engage this process:** [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md)
 
 **Fundamental references**
 
@@ -170,7 +170,7 @@ Perception of body position and movement from muscle, tendon, and joint receptor
 
 Goal-directed arm movement toward a spatial target.
 
-**Tasks that engage this process:** [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md)
+**Tasks that engage this process:** [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md)
 
 **Fundamental references**
 
@@ -189,7 +189,7 @@ Goal-directed arm movement toward a spatial target.
 
 Overt production of a selected response in accordance with task demands.
 
-**Tasks that engage this process:** [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md), [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md), [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md), [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Trail Making Task](../tasks/hedtsk_trail_making.md)
+**Tasks that engage this process:** [Incentive Delay Task](../tasks/hedtsk_incentive_delay.md), [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md), [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md), [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md), [Serial Reaction Time Task](../tasks/hedtsk_serial_reaction_time.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Symbol Substitution Task](../tasks/hedtsk_symbol_substitution.md), [Trail Making Task](../tasks/hedtsk_trail_making.md)
 
 **Fundamental references**
 
@@ -242,7 +242,7 @@ Rapid ballistic eye movement between points of fixation.
 
 Recalibration of movement in response to perturbations of the mapping between vision and action.
 
-**Tasks that engage this process:** [Mirror Tracing Task](../tasks/hedtsk_mirror_tracing.md)
+**Tasks that engage this process:** [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md)
 
 (hed-vocal-motor-control)=
 ## Vocal-motor control
