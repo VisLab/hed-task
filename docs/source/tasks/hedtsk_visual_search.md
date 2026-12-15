@@ -180,8 +180,6 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [visual search task](https://www.cognitiveatlas.org/task/id/trm_4f2447fe67fb9)
 
-- CogPO: [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) (close match)
-
 ### Datasets
 
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:

@@ -108,7 +108,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [mental arithmetic task](https://www.cognitiveatlas.org/task/id/trm_4f24179122380)
 
-- CogPO: [Counting or Calculation Paradigm](http://www.wiki.cogpo.org/index.php?title=Counting_or_Calculation_Paradigm) (close match)
+- BrainMap: [Counting/Calculation](https://www.brainmap.org/taxonomy/paradigms/Counting-Calculation.html) (close match, provisional); CogPO: [Counting or Calculation Paradigm](http://www.wiki.cogpo.org/index.php?title=Counting_or_Calculation_Paradigm)
 
 ### Datasets
 

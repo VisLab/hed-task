@@ -138,5 +138,5 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [rhyme verification task](https://www.cognitiveatlas.org/task/id/trm_4d949c5b0e380) (related match)
 
-- CogPO: [Phonological Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Phonological_Discrimination_Paradigm)
+- BrainMap: [Phonological Discrimination](https://www.brainmap.org/taxonomy/paradigms/Phonological_Discrimination.html) (provisional); CogPO: [Phonological Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Phonological_Discrimination_Paradigm)
 

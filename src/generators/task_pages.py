@@ -42,7 +42,6 @@ import re
 import sys
 from collections import Counter
 from pathlib import Path
-from urllib.parse import quote
 
 from generators.utils import (
     REVIEW_NOTE,
@@ -68,9 +67,6 @@ from generators.utils import (
 from paper_models import Vocabulary, catalog_games, game_key
 
 ATLAS_TASK_URL = "https://www.cognitiveatlas.org/task/id/"
-# A CogPO class is readable online only on the CogPO wiki, whose TLS certificate is
-# invalid, so the link is plain http.
-COGPO_WIKI_URL = "http://www.wiki.cogpo.org/index.php?title="
 
 
 def generate(
@@ -79,7 +75,7 @@ def generate(
     processes_by_id: dict[str, dict],
     families: list[dict],
     atlas_map: dict[str, dict] | None = None,
-    cogpo_map: dict[str, dict] | None = None,
+    brainmap_links: dict[str, list[str]] | None = None,
     atlas_variant_map: dict[str, list[dict]] | None = None,
     game_defs: dict | None = None,
     studies: dict[str, list[str]] | None = None,
@@ -94,8 +90,8 @@ def generate(
         processes_by_id: Process records keyed by process_id.
         families: Rows of data/task_family_defs.tsv, already sorted by `order`.
         atlas_map: Rows of data/mappings/hed_task_to_atlas.tsv keyed by hedtsk_id.
-        cogpo_map: Rows of data/mappings/hed_task_to_cogpo.tsv keyed by hedtsk_id, each
-            with a `cogpo_wiki_title` added for the link target.
+        brainmap_links: hedtsk_id -> the BrainMap lines of the task's "External links",
+            from `crossref_brainmap_pages.task_page_links`.
         atlas_variant_map: Rows of data/mappings/atlas_task_to_hed.tsv matched exact or
             close at the variant level, keyed by hed_variant_id.
         game_defs: data/task_game_defs.json, for the game type names and the questions
@@ -142,7 +138,7 @@ def generate(
             family_by_id,
             processes_by_id,
             atlas_map or {},
-            cogpo_map or {},
+            brainmap_links or {},
             atlas_variant_map or {},
             game_defs or {},
             task_names,
@@ -1005,7 +1001,7 @@ def _write_task_page(
     family_by_id: dict[str, dict],
     processes_by_id: dict[str, dict],
     atlas_map: dict[str, dict],
-    cogpo_map: dict[str, dict] | None = None,
+    brainmap_links: dict[str, list[str]] | None = None,
     atlas_variant_map: dict[str, list[dict]] | None = None,
     game_defs: dict | None = None,
     task_names: dict[str, str] | None = None,
@@ -1078,28 +1074,18 @@ def _write_task_page(
     _references(parts, "Key references", key_refs)
     _references(parts, "Further references", further_refs)
 
-    # The CogPO row is used only when it names a class: a `related` row points at a
-    # broad class the task merely falls under, which is a comparison-page fact, not a
-    # link a reader of the task page needs.
-    cogpo_row = (cogpo_map or {}).get(hedtsk_id) or {}
-    cogpo_id = cogpo_row.get("cogpo_id") or ""
-    cogpo_match = cogpo_row.get("match_type") or ""
-    cogpo_line = ""
-    if cogpo_id and cogpo_match in ("exact", "close"):
-        label = cogpo_row.get("cogpo_label") or "CogPO paradigm class"
-        title = cogpo_row.get("cogpo_wiki_title") or ""
-        target = f"[{label}]({COGPO_WIKI_URL}{quote(title, safe='')})" if title else label
-        qualifier = f" ({cogpo_match} match)" if cogpo_match != "exact" else ""
-        cogpo_line = f"- CogPO: {target}{qualifier}\n\n"
+    # The BrainMap lines name the classes matched exact or close to this task; related
+    # and undecided matches are comparison-page facts, left to the mapping pages.
+    brainmap_line = "".join(f"- BrainMap: {line}\n\n" for line in (brainmap_links or {}).get(hedtsk_id, []))
 
     dataset_part = _datasets_part(datasets or [], variations)
-    if atlas_id or cogpo_line or dataset_part:
+    if atlas_id or brainmap_line or dataset_part:
         parts.append("## External links\n\n")
     if atlas_id:
         label = atlas_name or "Cognitive Atlas entry"
         qualifier = f" ({atlas_match} match)" if atlas_match and atlas_match != "exact" else ""
         parts.append(f"- Cognitive Atlas: [{label}]({ATLAS_TASK_URL}{atlas_id}){qualifier}\n\n")
-    parts.append(cogpo_line)
+    parts.append(brainmap_line)
     parts.append(dataset_part)
 
     write_page(tasks_dir / f"{hedtsk_id}.md", "".join(parts))

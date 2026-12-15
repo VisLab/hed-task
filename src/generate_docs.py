@@ -5,6 +5,8 @@ Inputs, all under data/ and all edited in this repository by pull request:
     task_details.json        the tasks (top level is a bare array)
     process_details.json     the processes and their categories
     mappings/*.tsv           the curated correspondence with the Cognitive Atlas
+    brainmap_class_map.json  BrainMap and CogPO paradigm classes matched to the tasks
+    brainmap_summary.json    BrainMap's paradigm classes, from src/build_brainmap_data.py
     task_family_defs.tsv     the task families (membership is on each task record)
     task_facet_defs.json     the facet vocabulary
     task_game_defs.json      game types, rules, motivators, phases, settings, combinations
@@ -54,7 +56,7 @@ if str(_HERE) not in sys.path:
 
 from generators import (  # noqa: E402
     crossref_atlas_pages,
-    crossref_cogpo_pages,
+    crossref_brainmap_pages,
     crossref_page,
     eeg_many_labs_page,
     fragments,
@@ -546,6 +548,30 @@ def load_families(data_dir: Path, tasks: list[dict]) -> list[dict]:
     return defs
 
 
+def validate_brainmap(data_dir: Path, tasks: list[dict]) -> dict[str, list[str]]:
+    """Check data/brainmap_class_map.json and data/brainmap_summary.json; exit on any problem.
+
+    Both files are checked against their schemas, then the class map against the catalog,
+    the BrainMap summary and the CogPO summary (see crossref_brainmap_pages.validate).
+    Returns the BrainMap lines of each task page, keyed by hedtsk_id.
+
+    Parameters:
+        data_dir: The data/ directory.
+        tasks: Task records from data/task_details.json.
+    """
+    problems: list[str] = []
+    class_map = load_json(data_dir / "brainmap_class_map.json")
+    summary = load_json(data_dir / "brainmap_summary.json")
+    _schema_check(class_map, data_dir / "schemas" / "brainmap_class_map.schema.json", "brainmap_class_map.json", problems)
+    _schema_check(summary, data_dir / "schemas" / "brainmap_summary.schema.json", "brainmap_summary.json", problems)
+    cogpo_summary = load_json(data_dir / "cogpo_summary.json")
+    if not problems:
+        problems += crossref_brainmap_pages.validate(class_map, summary, cogpo_summary, tasks)
+    if problems:
+        sys.exit("BrainMap mapping is inconsistent; nothing written.\n  " + "\n  ".join(problems))
+    return crossref_brainmap_pages.task_page_links(class_map, summary, cogpo_summary, tasks)
+
+
 # ---------------------------------------------------------------------------
 # Generation
 # ---------------------------------------------------------------------------
@@ -634,16 +660,9 @@ def main() -> None:
         if row["match_level"] == "variant" and row["match_type"] in ("exact", "close"):
             atlas_variant_map[row["hed_variant_id"]].append(row)
 
-    # The CogPO mapping drives the CogPO link on each task page the same way. A class
-    # links to its page on the CogPO wiki, whose title the summary records; the two
-    # Oddball subclasses have no wiki page and get no link.
-    cogpo_summary = load_json(data_dir / "cogpo_summary.json")
-    wiki_titles = {p["id"]: p["wiki"]["title"] for p in cogpo_summary["paradigms"] if p.get("wiki")}
-    wiki_titles.update({p["title"]: p["title"] for p in cogpo_summary["paradigm_comparison"]["wiki_only"]})
-    cogpo_map = {}
-    for row in read_tsv(data_dir / "mappings" / "hed_task_to_cogpo.tsv"):
-        row["cogpo_wiki_title"] = wiki_titles.get(row["cogpo_id"], "")
-        cogpo_map[row["hedtsk_id"]] = row
+    # The BrainMap class map drives the BrainMap link on each task page, with the CogPO
+    # class each BrainMap class descends from.
+    brainmap_links = validate_brainmap(data_dir, tasks)
 
     datasets = _task_datasets(data_dir)
 
@@ -663,7 +682,7 @@ def main() -> None:
         processes_by_id,
         families,
         atlas_map,
-        cogpo_map,
+        brainmap_links,
         atlas_variant_map,
         game_defs,
         paper_pages.study_lines(paper_models),
@@ -697,7 +716,7 @@ def main() -> None:
 
     print("Generating docs/source/_generated/ fragments ...")
     total += crossref_atlas_pages.generate(docs_dir, data_dir)
-    total += crossref_cogpo_pages.generate(docs_dir, data_dir)
+    total += crossref_brainmap_pages.generate(docs_dir, data_dir, tasks)
     total += fragments.generate(docs_dir, data_dir, tasks, processes, categories, families)
 
     print(f"\nDone. {total} files written to {docs_dir}. Narrative pages were not touched.")

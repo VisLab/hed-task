@@ -121,5 +121,5 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [false belief task](https://www.cognitiveatlas.org/task/id/trm_4f2456027809f)
 
-- CogPO: [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) (close match)
+- BrainMap: [Theory of Mind](https://www.brainmap.org/taxonomy/paradigms/Theory_of_Mind.html) (close match, provisional); CogPO: [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm)
 

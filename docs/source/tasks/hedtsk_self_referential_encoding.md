@@ -110,3 +110,7 @@ Every variation listed here also has, beyond the base form:
 - Herbert, C., Pauli, P., & Herbert, B. M. (2011). Self-reference modulates the processing of emotional stimuli in the absence of explicit self-referential appraisal instructions. *Social Cognitive and Affective Neuroscience*, 6(5), 653-661. ([DOI](https://doi.org/10.1093/scan/nsq082))
 - Fossati, P. (2012). Neural correlates of self-referential processing in depression. *World Journal of Biological Psychiatry*, 13(5), 329-339. ([DOI](https://doi.org/10.1016/j.biopsycho.2013.08.003))
 
+## External links
+
+- BrainMap: [Self-Reflection](https://www.brainmap.org/taxonomy/paradigms/Self-Reflection.html) (close match, provisional)
+

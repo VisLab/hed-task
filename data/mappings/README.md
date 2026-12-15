@@ -21,7 +21,7 @@ A HED task often corresponds to several Atlas entries. The forward table holds t
 - `none` - nothing in the Atlas corresponds
 - empty - not yet reviewed
 
-`match_level` in `atlas_task_to_hed.tsv` and `cogpo_paradigm_to_hed.tsv` is `task` or `variant`. A `variant` row resolves to a variant of a HED task rather than the task itself, identified by `hed_variant_id` (for example `hedvar_stroop__counting_stroop`), with the variant's name in `hed_variant_name`. `src/build_atlas_maps.py` and `src/build_cogpo_maps.py` fail if that id is not a variant in `data/task_details.json` or if its parent task disagrees with `hedtsk_id`. A row whose form is now a manipulation or the standard form of a task, rather than a variant, is a `task` row and says so in `notes`.
+`match_level` in `atlas_task_to_hed.tsv` is `task` or `variant`. A `variant` row resolves to a variant of a HED task rather than the task itself, identified by `hed_variant_id` (for example `hedvar_stroop__counting_stroop`), with the variant's name in `hed_variant_name`. `src/build_atlas_maps.py` fails if that id is not a variant in `data/task_details.json` or if its parent task disagrees with `hedtsk_id`. A row whose form is now a manipulation or the standard form of a task, rather than a variant, is a `task` row and says so in `notes`.
 
 `scope_class` in `atlas_task_to_hed.tsv` is rule-derived from the entry name (`paradigm`, `questionnaire`, `battery`, `imaging_protocol`, `physiological`). It is a heuristic, not a hand-checked judgement.
 
@@ -46,29 +46,9 @@ The two reverse tables hold fewer distinct matches than their forward counterpar
 
 The TSVs are hand-editable and are the authoritative source for any generated view. `src/build_atlas_maps.py` never overwrites `match_type`, the mapped id, or `notes`. It refreshes the descriptive columns from the archive, re-deriving them from whichever id the curator chose, and reports entities added to or removed from the Atlas since the last run.
 
-## HED to CogPO mapping
+## BrainMap and CogPO
 
-Two more tables, built and refreshed by `src/build_cogpo_maps.py` from `data/cogpo_summary.json`, map the Catalog's tasks to CogPO, the Cognitive Paradigm Ontology (Turner and Laird, 2012). CogPO has one paradigm layer and no process layer, so there is one pair of tables.
-
-| File                        | Rows | Key         | Direction                  |
-| --------------------------- | ---- | ----------- | -------------------------- |
-| `hed_task_to_cogpo.tsv`     | 113  | `hedtsk_id` | HED task -> CogPO paradigm |
-| `cogpo_paradigm_to_hed.tsv` | 86   | `cogpo_id`  | CogPO paradigm -> HED task |
-
-The reverse table holds the 83 paradigm classes of the OWL release plus the three paradigms that exist only on the CogPO wiki (Delayed Match To Sample, Sleep, Tower of London); `cogpo_source` says which (`owl` or `wiki`), and a wiki-only row's id is its wiki title. `cogpo_id` is the last segment of the class IRI: `COGPO_00092` for most classes, a name such as `Naming_(Overt)_Paradigm` for the ten whose IRI is a name.
-
-`match_type` and `match_level` mean what they mean in the Atlas tables. `scope_class` describes the CogPO class itself and is curated, not rule-derived: `paradigm` (a specific task-shaped paradigm), `broad_class` (a class of tasks, such as Encoding or Reward Task), `physiological` (stimulation, consumption, breath holding, sleep), `motor_act` (grasping, pointing, writing) and `imaging_protocol` (the flashing checkerboard). A `paradigm` row with `match_type` `none` is a task the Catalog could add.
-
-### Curation state
-
-Both tables were hand-checked on 2026-09-22 against the CogPO definitions. Every row carries a `match_type` and a note.
-
-| Table                       | Rows | exact | close | related | none |
-| --------------------------- | ---- | ----- | ----- | ------- | ---- |
-| `hed_task_to_cogpo.tsv`     | 113  | 25    | 23    | 26      | 39   |
-| `cogpo_paradigm_to_hed.tsv` | 86   | 27    | 17    | 8       | 34   |
-
-Of the 34 unmatched CogPO classes, 13 are task-shaped paradigms the Catalog lacks (Braille reading, deception, film viewing, visual imagery, music, olfactory discrimination, overt reading, recitation, video games, word-stem completion, divided auditory attention), 11 are physiological procedures, 6 are motor acts, 3 are broad perceptual classes and 1 is an imaging protocol. Three reverse rows resolve to a Catalog variant rather than a task (Visual Oddball, Saccades, Word Generation (Covert)); Auditory Oddball and Delayed Non Match To Sample are task rows, because their forms are now the Oddball Task's standard form and a manipulation of Delayed Match-to-Sample.
+The correspondence with BrainMap's paradigm classes and with CogPO, the Cognitive Paradigm Ontology (Turner and Laird, 2012), is not a TSV here. It is `data/brainmap_class_map.json`, one entry per BrainMap class and per CogPO class that BrainMap no longer has, checked against `data/schemas/brainmap_class_map.schema.json` and the catalog by `src/generate_docs.py`. The two CogPO tables that held it until 2026-12-15, `hed_task_to_cogpo.tsv` and `cogpo_paradigm_to_hed.tsv`, were retired then; the methods page `docs/source/methods/cogpo_mapping_method.md` describes the JSON.
 
 ## NEMAR tasks to task models
 

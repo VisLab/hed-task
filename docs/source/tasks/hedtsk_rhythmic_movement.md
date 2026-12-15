@@ -141,8 +141,6 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [finger tapping task](https://www.cognitiveatlas.org/task/id/trm_4c898f079d05e) (close match)
 
-- CogPO: [Finger Tapping Paradigm](http://www.wiki.cogpo.org/index.php?title=Finger_Tapping_Paradigm) (close match)
-
 ### Datasets
 
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:

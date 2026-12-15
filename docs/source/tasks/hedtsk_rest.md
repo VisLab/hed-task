@@ -131,8 +131,6 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [rest eyes open](https://www.cognitiveatlas.org/task/id/trm_4c8a834779883) (close match)
 
-- CogPO: [Rest Paradigm](http://www.wiki.cogpo.org/index.php?title=Rest_Paradigm)
-
 ### Datasets
 
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:

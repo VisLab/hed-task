@@ -114,5 +114,5 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [verbal fluency task](https://www.cognitiveatlas.org/task/id/trm_4f240f1c740da)
 
-- CogPO: [Word Generation (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Word_Generation_%28Overt%29_Paradigm) (close match)
+- BrainMap: [Word Generation (Overt)](https://www.brainmap.org/taxonomy/paradigms/Word_Generation_(Overt).html) (close match, provisional); CogPO: [Word Generation (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Word_Generation_%28Overt%29_Paradigm)
 

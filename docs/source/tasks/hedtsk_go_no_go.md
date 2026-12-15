@@ -315,7 +315,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [go/no-go task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a93)
 
-- CogPO: [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm)
+- BrainMap: [Go/No-Go](https://www.brainmap.org/taxonomy/paradigms/Go-No-Go.html) (provisional); CogPO: [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm)
 
 ### Datasets
 

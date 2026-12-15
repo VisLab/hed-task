@@ -153,8 +153,9 @@ annotating experiment scripts with CogPO terms was not realized.
 pattern makes an experiment an instance. HED has none: it dropped its Paradigm hierarchy
 in the third generation and kept only the identifier slot, so a HED dataset says what
 happened but not which standard task it was. The Catalog exists to supply that layer for
-HED, and its [task mapping](task_mapping.md) to CogPO is where the two paradigm
-lists are compared.
+HED, and its mapping to BrainMap and CogPO
+([BrainMap and CogPO to Catalog](brainmap_to_catalog.md)) is where the paradigm lists
+are compared.
 
 **A few items and presentations.** HED 8.4.0 has no interoceptive presentation, no item
 for a digit or number, for food, an odor, a puff of air or speech as a stimulus, and no

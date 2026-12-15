@@ -244,7 +244,15 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [Stroop task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e27)
 
-- CogPO: [Stroop Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Stroop_Task_Paradigm)
+- BrainMap: [Stroop-Color](https://www.brainmap.org/taxonomy/paradigms/Stroop-Color.html) (provisional); CogPO: [Stroop Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Stroop_Task_Paradigm)
+
+- BrainMap: [Stroop-Counting](https://www.brainmap.org/taxonomy/paradigms/Stroop-Counting.html) (variation [Counting Stroop](#variation-counting-stroop), provisional); CogPO: [Stroop Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Stroop_Task_Paradigm)
+
+- BrainMap: [Stroop-Emotional](https://www.brainmap.org/taxonomy/paradigms/Stroop-Emotional.html) (variation [Emotional Stroop](#variation-emotional-stroop), provisional); CogPO: [Stroop Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Stroop_Task_Paradigm)
+
+- BrainMap: [Stroop-Spatial](https://www.brainmap.org/taxonomy/paradigms/Stroop-Spatial.html) (variation [Spatial Stroop](#variation-spatial-stroop), provisional); CogPO: [Stroop Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Stroop_Task_Paradigm)
+
+- BrainMap: [Stroop-Other](https://www.brainmap.org/taxonomy/paradigms/Stroop-Other.html) (close match, provisional); CogPO: [Stroop Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Stroop_Task_Paradigm)
 
 ### Datasets
 

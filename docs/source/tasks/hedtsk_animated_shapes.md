@@ -64,7 +64,3 @@ The variation also has, beyond the base form:
 - Heider, F., & Simmel, M. (1944). An experimental study of apparent behavior. *American Journal of Psychology*, 57(2), 243-259. ([DOI](https://doi.org/10.2307/1416950))
 - Abell, F., Happe, F., & Frith, U. (2000). Do triangles play tricks? Attribution of mental states to animated shapes in normal and abnormal development. *Cognitive Development*, 15(1), 1-16. ([DOI](https://doi.org/10.1016/S0885-2014(00)00014-9))
 
-## External links
-
-- CogPO: [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) (close match)
-

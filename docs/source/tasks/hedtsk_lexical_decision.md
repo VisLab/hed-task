@@ -116,7 +116,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [lexical decision task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949b38)
 
-- CogPO: [Semantic Monitor/Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Semantic_Monitor_or_Discrimination_Paradigm) (close match)
+- BrainMap: [Lexical Decision](https://www.brainmap.org/taxonomy/paradigms/Lexical_Decision.html) (provisional)
 
 ### Datasets
 

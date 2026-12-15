@@ -152,5 +152,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [antisaccade/prosaccade task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949869)
 
-- CogPO: [Anti-Saccades Paradigm](http://www.wiki.cogpo.org/index.php?title=Anti-Saccades_Paradigm)
+- BrainMap: [Anti-Saccades](https://www.brainmap.org/taxonomy/paradigms/Anti-Saccades.html) (provisional); CogPO: [Anti-Saccades Paradigm](http://www.wiki.cogpo.org/index.php?title=Anti-Saccades_Paradigm)
+
+- BrainMap: [Saccades](https://www.brainmap.org/taxonomy/paradigms/Saccades.html) (close match, variation [Prosaccade (Control Condition)](#variation-prosaccade-control-condition), provisional); CogPO: [Saccades Paradigm](http://www.wiki.cogpo.org/index.php?title=Saccades_Paradigm)
 

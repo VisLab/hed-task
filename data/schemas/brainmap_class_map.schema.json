@@ -1,0 +1,192 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BrainMap and CogPO paradigm classes matched to the Catalog",
+  "type": "object",
+  "required": [
+    "description",
+    "sources",
+    "entries"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "description": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Where the names and ids come from."
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "brainmap_class",
+          "group",
+          "cogpo",
+          "match_type",
+          "match_level",
+          "hedtsk_id",
+          "hed_variant_id",
+          "also",
+          "would_need",
+          "cogpo_row_disagrees",
+          "notes",
+          "review",
+          "question"
+        ],
+        "properties": {
+          "brainmap_class": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The class name as BrainMap publishes it; null for a CogPO class BrainMap no longer has."
+          },
+          "group": {
+            "enum": [
+              "paradigm",
+              "broad_class",
+              "single_act",
+              "stimulus_class",
+              "motor_act",
+              "physiological",
+              "imaging_protocol"
+            ],
+            "description": "What the class names: a paradigm, a family of paradigms (broad_class), a single act or viewing condition, a stimulus class, a motor act, a physiological procedure, stimulation or state, or an imaging protocol."
+          },
+          "cogpo": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "cogpo_id",
+                "cogpo_label",
+                "link"
+              ],
+              "properties": {
+                "cogpo_id": {
+                  "type": "string"
+                },
+                "cogpo_label": {
+                  "type": "string"
+                },
+                "link": {
+                  "enum": [
+                    "same_label",
+                    "renamed",
+                    "brainmap_definition",
+                    "guess",
+                    "cogpo_only"
+                  ]
+                }
+              }
+            },
+            "description": "The CogPO classes this class descends from: by the same label, renamed or split, by BrainMap's own definition, by a guess (review question), or the class itself for a CogPO-only entry."
+          },
+          "match_type": {
+            "enum": [
+              "exact",
+              "close",
+              "related",
+              "none"
+            ],
+            "description": "As in data/mappings/README.md: exact, close, related or none."
+          },
+          "match_level": {
+            "enum": [
+              "task",
+              "variant",
+              null
+            ],
+            "description": "task or variant; null when match_type is none."
+          },
+          "hedtsk_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^hedtsk_[a-z0-9_]+$"
+          },
+          "hed_variant_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^hedvar_[a-z0-9_]+__[a-z0-9_]+$"
+          },
+          "also": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^hed(tsk|var)_[a-z0-9_]+$"
+            },
+            "description": "Other catalog tasks or variants that fit or use the class."
+          },
+          "would_need": {
+            "enum": [
+              "new_task",
+              "new_variant",
+              "game_or_facet",
+              "out_of_scope",
+              null
+            ],
+            "description": "For related and none entries: what would cover the class. out_of_scope entries form their own section on the mapping pages."
+          },
+          "cogpo_row_disagrees": {
+            "type": "boolean",
+            "description": "True when the entry differs from the row for its CogPO class in the CogPO mapping of 2026-09-22."
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Why the entry is matched as it is."
+          },
+          "review": {
+            "enum": [
+              "draft",
+              "question",
+              "decided"
+            ],
+            "description": "draft: a first judgement, not yet reviewed (shown as provisional); question: an open question, given in question; decided: reviewed and settled."
+          },
+          "question": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "The open question in one sentence; required when review is question, null otherwise."
+          }
+        },
+        "if": {
+          "properties": {
+            "review": {
+              "const": "question"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "question": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "question": {
+              "type": "null"
+            }
+          }
+        }
+      }
+    }
+  },
+  "description": "One entry per BrainMap paradigm class (keyed by brainmap_class, its name in data/brainmap_summary.json) or per CogPO paradigm class with no BrainMap class (brainmap_class null). Checked against the catalog by src/generate_docs.py."
+}

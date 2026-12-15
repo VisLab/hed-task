@@ -1,0 +1,1506 @@
+{
+  "source": {
+    "url": "https://www.brainmap.org/taxonomy/paradigms/",
+    "page_base": "https://www.brainmap.org/taxonomy/paradigms/",
+    "retrieved_on": "2026-12-14",
+    "sha256": "4d671e8be042107ad205d1e9bbb76853b6172b88b6ec24302a78bc25ca57d172",
+    "licence": "The BrainMap coding scheme and its taxonomy of experimental design are available for use without restriction."
+  },
+  "paradigm_classes": [
+    {
+      "name": "Acupuncture",
+      "definition": "Stimulation with filamentous needles to elicit cognitive, behavioral, and/or physiological responses.",
+      "page": "Acupuncture.html",
+      "first": {
+        "text": "Han & Terenius, 1982",
+        "url": "https://doi.org/10.1146/annurev.pa.22.040182.001205"
+      },
+      "most": {
+        "text": "Hui, et al. 2000",
+        "url": "https://doi.org/10.1002/(SICI)1097-0193(2000)9:1<13::AID-HBM2>3.0.CO;2-F"
+      }
+    },
+    {
+      "name": "Affective Pictures",
+      "definition": "Stimuli utilize affective images to elicit a range of emotions.",
+      "page": "Affective_Pictures.html",
+      "first": {
+        "text": "Cattell, Glascock & Washburn, 1918",
+        "url": "https://doi.org/10.2307/1414125"
+      },
+      "most": {
+        "text": "Cahill, et al. 2004",
+        "url": "https://doi.org/10.1101%2Flm.70504"
+      }
+    },
+    {
+      "name": "Affective Words",
+      "definition": "Stimuli utilize words that are concerned with or arouse feelings or emotions.",
+      "page": "Affective_Words.html",
+      "first": {
+        "text": "Clore, Ortony & Foss, 1987",
+        "url": "https://doi.org/10.1037/0022-3514.53.4.751"
+      },
+      "most": {
+        "text": "Kensinger & Corkin, 2004",
+        "url": "https://doi.org/10.1073/pnas.0306408101"
+      }
+    },
+    {
+      "name": "Anti-Saccades",
+      "definition": "Make a saccade (directed rapid eye movement) away from target.",
+      "page": "Anti-Saccades.html",
+      "first": {
+        "text": "Hallett, 1978",
+        "url": "https://doi.org/10.1016/0042-6989(78)90218-3"
+      },
+      "most": {
+        "text": "Paus, et al. 1993",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/8410148"
+      }
+    },
+    {
+      "name": "Braille Reading",
+      "definition": "Read Braille words with their finger(s).",
+      "page": "Braille_Reading.html",
+      "first": {
+        "text": "Fertsch, 1946",
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/20982867"
+      },
+      "most": {
+        "text": "Sadato, et al. 1996",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/8606771"
+      }
+    },
+    {
+      "name": "Chewing/Swallowing",
+      "definition": "Chew edible or non-edible items, and may be asked to swallow the food/nonfood item.",
+      "page": "Chewing-Swallowing.html",
+      "first": {
+        "text": "Hollingworth, 1939",
+        "url": "https://doi.org/10.1126/science.90.2339.385"
+      },
+      "most": {
+        "text": "Fraser, et al. 2002",
+        "url": "https://doi.org/10.1016/S0896-6273(02)00705-5"
+      }
+    },
+    {
+      "name": "Classical Conditioning",
+      "definition": "Respond to a previously neutral stimulus that has been repeatedly paired with an unconditioned (positive/negative) stimulus that elicits the desired response.",
+      "page": "Classical_Conditioning.html",
+      "first": {
+        "text": "Pavlov, 1927",
+        "url": "https://doi.org/10.5214/ans.0972-7531.1017309"
+      },
+      "most": {
+        "text": "LaBar, et al. 1998",
+        "url": "https://doi.org/10.1016/S0896-6273(00)80475-4"
+      }
+    },
+    {
+      "name": "Competition/Cooperation",
+      "definition": "Work together with another participant to achieve a common goal, or strive to gain/win something by defeating another participant.",
+      "page": "Competition-Cooperation.html",
+      "first": {
+        "text": "Evans, 1965",
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/5827383"
+      },
+      "most": {
+        "text": "Rilling et al, 2002",
+        "url": "https://doi.org/10.1016/S0896-6273(02)00755-9"
+      }
+    },
+    {
+      "name": "Controlled Breathing",
+      "definition": "- a task in which the participant controls there own breathing or it is controlled mechanically; often used along with meditation, this task requires the subject manage the inhalation and exhalation of breath; can involve breathing through pursed lips, diaphragmatic breathing or deep breathing",
+      "page": "Controlled_Breathing.html",
+      "first": {
+        "text": "",
+        "url": ""
+      },
+      "most": {
+        "text": "",
+        "url": ""
+      }
+    },
+    {
+      "name": "Counting/Calculation",
+      "definition": "Count, add, subtract, multiply, or divide various stimuli (numbers, bars, dots, etc.) or solve numerical word problems.",
+      "page": "Counting-Calculation.html",
+      "first": {
+        "text": "Piaget, 1953",
+        "url": "https://doi.org/10.1080/00224545.1955.9919194"
+      },
+      "most": {
+        "text": "Dehaene, et al. 1999",
+        "url": "https://doi.org/10.1126/science.284.5416.970"
+      }
+    },
+    {
+      "name": "Cued Explicit Recognition/Recall",
+      "definition": "A list of items (words, objects, textures, patterns, pictures, sounds) is presented and participants are subsequently tested with cues to recall previously presented material.",
+      "page": "Cued_Explicit_Recognition-Recall.html",
+      "first": {
+        "text": "Tulving & Osler, 1968",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/5672271"
+      },
+      "most": {
+        "text": "Henson, et al. 1999",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/?term=10234026"
+      }
+    },
+    {
+      "name": "Deception",
+      "definition": "Perform a task and either lie or be truthful in his/her response.",
+      "page": "Deception.html",
+      "first": {
+        "text": "Yerkes & Berry, 1909",
+        "url": "https://doi.org/10.2307/1412891"
+      },
+      "most": {
+        "text": "Langleben, et al. 2001",
+        "url": "https://doi.org/10.1006/nimg.2001.1003"
+      }
+    },
+    {
+      "name": "Delay Discounting",
+      "definition": "Perform a reward task, and is asked to choose between a small immediate reward or large delayed reward.",
+      "page": "Delay_Discounting.html",
+      "first": {
+        "text": "Loewenstein, 1987",
+        "url": "https://doi.org/10.2307/2232929"
+      },
+      "most": {
+        "text": "McClure, et al. 2004",
+        "url": "https://doi.org/10.1126/science.1100907"
+      }
+    },
+    {
+      "name": "Delayed Match to Sample",
+      "definition": "A stimulus that is followed by a probe item after a brief delay; subject is then asked to recall if the probe item was presented before the delay.",
+      "page": "Delayed_Match_to_Sample.html",
+      "first": {
+        "text": "Sternberg, 1969",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/5360276"
+      },
+      "most": {
+        "text": "Smith, Jonides & Koeppe, 1996",
+        "url": "https://doi.org/10.1093/cercor/6.1.11"
+      }
+    },
+    {
+      "name": "Divided Auditory Attention",
+      "definition": "Respond to an auditory stimuli (tone or word) while performing an unrelated task. If the participants are presented with tones, then this is also often co-coded with Tone Monitor/Discrimination.",
+      "page": "Divided_Auditory_Attention.html",
+      "first": {
+        "text": "Cherry, 1953",
+        "url": "https://doi.org/10.1121/1.1907229"
+      },
+      "most": {
+        "text": "Anderson, et al. 2000",
+        "url": "https://doi.org/10.1162/089892900562598"
+      }
+    },
+    {
+      "name": "Drawing",
+      "definition": "Draw lines, circles or more complex figures using a pen or stylus.",
+      "page": "Drawing.html",
+      "first": {
+        "text": "Greenspoon & Foreman, 1956",
+        "url": "https://doi.org/10.1037/h0041992"
+      },
+      "most": {
+        "text": "van Mier, et al. 1998",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/9772270"
+      }
+    },
+    {
+      "name": "Driving",
+      "definition": "Control the operation and movement of a vehicle in a real or simulated driving environment.",
+      "page": "Driving.html",
+      "first": {
+        "text": "Gibson & Crooks, 1938",
+        "url": "https://doi.org/10.2307/1416145"
+      },
+      "most": {
+        "text": "Hsieh, et al. 2008",
+        "url": "https://doi.org/10.1016/j.brainres.2008.10.002"
+      }
+    },
+    {
+      "name": "Drug Challenge",
+      "definition": "- a task in which the sole point of the task is to look at the effects of a certain drug",
+      "page": "Drug_Challenge.html",
+      "first": {
+        "text": "",
+        "url": ""
+      },
+      "most": {
+        "text": "",
+        "url": ""
+      }
+    },
+    {
+      "name": "Emotion Induction",
+      "definition": "Stimuli with emotional valence (e.g., statements, films, music, pictures) to induce effect on mood.",
+      "page": "Emotion_Induction.html",
+      "first": {
+        "text": "Velten, 1968",
+        "url": "https://doi.org/10.1016/0005-7967(68)90028-4"
+      },
+      "most": {
+        "text": "Lieberman, et al. 2007",
+        "url": "https://doi.org/10.1111/j.1467-9280.2007.01916.x"
+      }
+    },
+    {
+      "name": "Emotional Body Language Perception",
+      "definition": "The recognition of emotions expressed by another’s body pose, posture or body movement. Tasks usually require participants to infer the emotional meaning of non-verbal stimuli by paying particular attention to head, hand and body cues in the judgment of emotionally valent criteria. Based on popular beliefs that certain body postures communicate things like deceit/lying, pain/discomfort and sexual interest and cognitive neuroscience models that the purport that the visual system analyzes human motion differently from object motion.",
+      "page": "Emotional_Body_Language_Perception.html",
+      "first": {
+        "text": "Mattick, 1967",
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/5592737"
+      },
+      "most": {
+        "text": "Grèzes, Pinchon, & de Gelder, 2006",
+        "url": "https://doi.org/10.1016/j.neuroimage.2006.11.030"
+      }
+    },
+    {
+      "name": "Encoding",
+      "definition": "Memorize stimuli such as words, pictures, letters, etc. Includes Incidental Encoding, which is a task in which the participant is creating new memories without purposely knowing that memorization is the task at hand. Participants’ memories are created through working in their environment and picking up information in the process.",
+      "page": "Encoding.html",
+      "first": {
+        "text": "Tulving & Pearstone, 1966",
+        "url": "https://doi.org/10.1016/S0022-5371(66)80048-8"
+      },
+      "most": {
+        "text": "Henson, et al. 1999",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/10234026"
+      }
+    },
+    {
+      "name": "Episodic Recall",
+      "definition": "Recall from episodic memory (autobiographical, long-term memories) in a guided/unguided manner. Episodic information can be personal experiences as well as the specific objects, people, and events experienced at a particular time and place and can involve, for example, items defined as constituting discrete story elements or personal memories such as those elicited from each participant during a pre-scanning interview and then recalled via recording/script in the scanner. Recall of memories to elicit emotions such as happiness or sadness, should be co-coded with Emotion Induction. Task does NOT probe semantic memory (memory of facts or concepts) in which participants are asked to recall stimuli that was memorized prior to scanning - those are coded as Cued Explicit Recognition/Recall. Recall of traumatic events are coded as Trauma Recall, not Episodic Recall.",
+      "page": "Episodic_Recall.html",
+      "first": {
+        "text": "Tulving, 1972",
+        "url": "http://psycnet.apa.org/psycinfo/1973-08477-007"
+      },
+      "most": {
+        "text": "Mayberg, et al. 1999",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/10327898"
+      }
+    },
+    {
+      "name": "Estimation",
+      "definition": "Calculate approximately the amount, extent, magnitude, position, or value of something.",
+      "page": "Estimation.html",
+      "first": {
+        "text": "Kaufman & Lord, 1949",
+        "url": "https://doi.org/10.2307/1418556"
+      },
+      "most": {
+        "text": "Herwig, et al. 2011",
+        "url": "https://doi.org/10.1016/j.brainres.2011.05.023"
+      }
+    },
+    {
+      "name": "Face Monitor/Discrimination",
+      "definition": "View face passively or discriminate human faces according to their order, gender, location, emotion, or appearance, etc. If the participants view the faces passively, then the experiment is co-coded with Passive Viewing.",
+      "page": "Face_Monitor-Discrimination.html",
+      "first": {
+        "text": "Langfeld, 1918",
+        "url": "https://doi.org/10.1037/h0075078"
+      },
+      "most": {
+        "text": "Whalen, et al. 1998",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/9412517"
+      }
+    },
+    {
+      "name": "Figurative Language",
+      "definition": "Respond to items/statements that convey non-literal/figurative language. Figurative language includes: similes, metaphors, personification, alliteration, onomatopoeia, hyperbole, idioms, proverbs, irony, sarcasm, metonymy, and cliché.",
+      "page": "Figurative_Language.html",
+      "first": {
+        "text": "Myers, 1940",
+        "url": "https://doi.org/10.1080/00335634009380558"
+      },
+      "most": {
+        "text": "Aziz-Zadeh, et al. 2006",
+        "url": "https://doi.org/10.1016/j.cub.2006.07.060"
+      }
+    },
+    {
+      "name": "Film Viewing",
+      "definition": "View movies or film clips.",
+      "page": "Film_Viewing.html",
+      "first": {
+        "text": "Emery, 1959",
+        "url": "https://doi.org/10.1177/001872675901200301"
+      },
+      "most": {
+        "text": "Buccino, et al. 2001",
+        "url": "https://doi.org/10.1111/j.1460-9568.2001.01385.x"
+      }
+    },
+    {
+      "name": "Finger Tapping/Button Press",
+      "definition": "Tap fingers or press a button in a cued/non-cued manner. Used for all experiments with a response type of Finger.",
+      "page": "Finger_Tapping-Button_Press.html",
+      "first": {
+        "text": "Shimoyama, Ninchoji & Uemura, 1990",
+        "url": "https://doi.org/10.1001/archneur.1990.00530060095025"
+      },
+      "most": {
+        "text": "Colebatch, et al. 1991",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/1875248"
+      }
+    },
+    {
+      "name": "Fixation",
+      "definition": "Direct attention or gaze toward a visual stimulus, often a cross.",
+      "page": "Fixation.html",
+      "first": {
+        "text": "Hackman & Guilford, 1936",
+        "url": "https://doi.org/10.1037/h0057053"
+      },
+      "most": {
+        "text": "Corbetta, et al. 1991",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/1869921"
+      }
+    },
+    {
+      "name": "Flanker",
+      "definition": "Respond to target stimulus that is surrounded by distracting or facilitating stimuli.",
+      "page": "Flanker.html",
+      "first": {
+        "text": "Eriksen & Spencer, 1969",
+        "url": "https://doi.org/10.1037/h0026873"
+      },
+      "most": {
+        "text": "Ullsperger & Cramon, 2001",
+        "url": "https://doi.org/10.1006/nimg.2001.0935"
+      }
+    },
+    {
+      "name": "Flashing Checkerboard",
+      "definition": "Flashing or reverse high contrast checkerboard.",
+      "page": "Flashing_Checkerboard.html",
+      "first": {
+        "text": "Spehlmann, 1965",
+        "url": "https://doi.org/10.1016/0013-4694(65)90241-5"
+      },
+      "most": {
+        "text": "Moradi, et al. 2003",
+        "url": "https://doi.org/10.1016/S1053-8119(02)00053-8"
+      }
+    },
+    {
+      "name": "Flexion/Extension",
+      "definition": "Move (flex and extend) hands, arms, legs, feet, lips, tongue, etc.",
+      "page": "Flexion-Extension.html",
+      "first": {
+        "text": "Dearborn, Spindler & Delabarre, 1897",
+        "url": "https://doi.org/10.1037/h0073161"
+      },
+      "most": {
+        "text": "Dapretto, et al. 2005",
+        "url": "https://doi.org/10.1038/nn1611"
+      }
+    },
+    {
+      "name": "Fluency Induction",
+      "definition": "Perform different fluency tasks in order to enhance the smoothness or flow with which sounds, syllables, words and phrases are joined together when speaking quickly. Tasks often including: verbal (semantic and/or phonological), perceptual (frequency, duration, font size, ease/difficulty to understand, and/or attractiveness), or speech production (masking, chorus reading, whispering, rhythmic stimulation, metronome pacing).",
+      "page": "Fluency_Induction.html",
+      "first": {
+        "text": "Fletcher, 1914",
+        "url": "https://doi.org/10.2307/1413413"
+      },
+      "most": {
+        "text": "Watkins, et al. 2007",
+        "url": "https://doi.org/10.1093/brain/awm241"
+      }
+    },
+    {
+      "name": "Free List Word Recall",
+      "definition": "Study a list of words presented in different order on successive trials; and then prompted to recall the items in any order.",
+      "page": "Free_List_Word_Recall.html",
+      "first": {
+        "text": "Waugh, 1961",
+        "url": "https://doi.org/10.1037/h0043891"
+      },
+      "most": {
+        "text": "Fize, et al. 1996",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/8551361"
+      }
+    },
+    {
+      "name": "Gambling",
+      "definition": "Make decisions about chance gambles.",
+      "page": "Gambling.html",
+      "first": {
+        "text": "Tversky & Kahneman, 1974",
+        "url": "https://doi.org/10.1126/science.185.4157.1124"
+      },
+      "most": {
+        "text": "Izuma, Saito & Sadato, 2008",
+        "url": "https://doi.org/10.1016/j.neuron.2008.03.020"
+      }
+    },
+    {
+      "name": "Go/No-Go",
+      "definition": "Perform a binary decision (go or no-go) on a continuous stream of stimuli.",
+      "page": "Go-No-Go.html",
+      "first": {
+        "text": "Drewe, 1975",
+        "url": "https://doi.org/10.1016/S0010-9452(75)80015-3"
+      },
+      "most": {
+        "text": "Konishi, et al. 1999",
+        "url": "https://doi.org/10.1093/brain/122.5.981"
+      }
+    },
+    {
+      "name": "Grasping",
+      "definition": "Grasp or grip a presented stimulus with their hand or mimic grasping one that is not physically present (i.e., imaginary or presented as a picture or video).",
+      "page": "Grasping.html",
+      "first": {
+        "text": "Jeannerod, 1981",
+        "url": "https://doi.org/10.1016/0010-0277(81)90036-6"
+      },
+      "most": {
+        "text": "Stephan, et al. 1995",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/7714579"
+      }
+    },
+    {
+      "name": "Hand-Eye Coordination",
+      "definition": "Coordinate eye movement with hand movement to process visual input and guide a behavioral response (i.e., spatial/orientation discrimination, motor planning, timing, monitoring, response selection, motor [sequence] learning).",
+      "page": "Hand-Eye_Coordination.html",
+      "first": {
+        "text": "Korins, 1934",
+        "url": "https://doi.org/10.1037/h0073763"
+      },
+      "most": {
+        "text": "Farrer, et al. 2004",
+        "url": "https://doi.org/10.1016/j.pscychresns.2004.02.004"
+      }
+    },
+    {
+      "name": "Hunger/Satiety",
+      "definition": "The desire to eat, or to satisfy one's appetite. Measures often include pre-post hunger and satiety state, and/or hedonic value (reward/punishment) of food or solution.",
+      "page": "Hunger-Satiety.html",
+      "first": {
+        "text": "Matsuda, et al. 1999",
+        "url": "https://doi.org/10.2337/diabetes.48.9.1801 "
+      },
+      "most": {
+        "text": "Small, et al. 2001",
+        "url": "https://doi.org/10.1093/brain/124.9.1720"
+      }
+    },
+    {
+      "name": "Hypercapnia/Air Hunger",
+      "definition": "The state of excessive carbon dioxide in the bloodstream, typically caused by inadequate respiration. Classically known as respiratory distress or air-hunger, it can be experimentally induced by having the subject perform a static apnea or breath-holding task; by training subjects to use a mechanical ventilator or using an experimenter-controlled air-supply device; or by having the subject inhale different mixtures of oxygen and carbon dioxide.",
+      "page": "Hypercapnia-Air_Hunger.html",
+      "first": {
+        "text": "Opie, Smith & Spalding, 1959",
+        "url": "http://ncbi.nlm.nih.gov/pmc/articles/PMC1363258/"
+      },
+      "most": {
+        "text": "Evans, et al. 2002",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/12205170"
+      }
+    },
+    {
+      "name": "Imagined Movement",
+      "definition": "Subjects imagine performing some motor task (e.g., walking, reaching).",
+      "page": "Imagined_Movement.html",
+      "first": {
+        "text": "Jacobson, 1932",
+        "url": "https://doi.org/10.2307/1414531"
+      },
+      "most": {
+        "text": "Grafton, et al. 1996",
+        "url": "https://doi.org/10.1007/BF00227183"
+      }
+    },
+    {
+      "name": "Imagined Objects/Scenes",
+      "definition": "Visualize patterns, objects, scenes, places, concepts, real/hypothetical events (not from personal memories), in a cued/non-cued manner.",
+      "page": "Imagined_Objects-Scenes.html",
+      "first": {
+        "text": "Overton & Jackson, 1973",
+        "url": "https://doi.org/10.1111/j.1467-8624.1973.tb02156.x"
+      },
+      "most": {
+        "text": "Ochsner, et al. 2002",
+        "url": "https://doi.org/10.1162/089892902760807212"
+      }
+    },
+    {
+      "name": "Induced Panic",
+      "definition": "Experimentally induced panic created by injection or inhalation of chemicals, usually done to create trigger symptoms in individuals that resemble those of panic attacks or anticipatory anxiety.",
+      "page": "Induced_Panic.html",
+      "first": {
+        "text": "Reiman, et al. 1986",
+        "url": "https://doi.org/10.1176/ajp.143.4.469"
+      },
+      "most": {
+        "text": "Eser, et al. 2009",
+        "url": "https://doi.org/10.1002/hbm.20522"
+      }
+    },
+    {
+      "name": "Isometric Force",
+      "definition": "Use hands or fingers to apply isometric force or complete a precision grip task.",
+      "page": "Isometric_Force.html",
+      "first": {
+        "text": "Hartree & Hill, 1921",
+        "url": "https://doi.org/10.1113/jphysiol.1921.sp001984"
+      },
+      "most": {
+        "text": "Ehrsson, Fagergren & Forssberg, 2001",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/11387405"
+      }
+    },
+    {
+      "name": "Lexical Decision",
+      "definition": "Discriminate between words and pseudowords (orthographically and phonologically legal nonwords).",
+      "page": "Lexical_Decision.html",
+      "first": {
+        "text": "Meyer & Schvaneveldt, 1971",
+        "url": "https://doi.org/10.1037/h0031564"
+      },
+      "most": {
+        "text": "Farrer, et al. 2004",
+        "url": "https://doi.org/10.1016/j.pscychresns.2004.02.004"
+      }
+    },
+    {
+      "name": "Lip Pursing/Tongue Movement",
+      "definition": "- a task which requires the participant to purse their lips or protrude their tongue or move their tongue side-to-side or up and down",
+      "page": "Lip_Pursing-Tongue_Movement.html",
+      "first": {
+        "text": "",
+        "url": ""
+      },
+      "most": {
+        "text": "",
+        "url": ""
+      }
+    },
+    {
+      "name": "Lower-body Negative Pressure (LBNP)",
+      "definition": "- Lower-body Negative Pressure (LBNP)- is a task in which the blood from the upper body is redistributed to the pelvis and legs, thus reducing central venous pressure and venous return; the subject is placed in an air-tight metal tank, which is then sealed, and sub-atmospheric pressure is produced using a vacuum pump",
+      "page": "Lower-body_Negative_Pressure_(LBNP).html",
+      "first": {
+        "text": "",
+        "url": ""
+      },
+      "most": {
+        "text": "",
+        "url": ""
+      }
+    },
+    {
+      "name": "Magnitude Comparison (Distance)",
+      "definition": "Perform a task in which the distance between stimuli is estimated.",
+      "page": "Magnitude_Comparison_(Distance).html",
+      "first": {
+        "text": "Gilinsky, 1951",
+        "url": "https://www.ncbi.nlm.nih.gov/pubmed/?term=14900306"
+      },
+      "most": {
+        "text": "Bartolo, et al, 2014",
+        "url": "http://dx.doi.org/10.1111/ejn.12742"
+      }
+    },
+    {
+      "name": "Magnitude Comparison (Luminance)",
+      "definition": "Perform a task in which the luminance or intensity of light between stimuli is estimated.",
+      "page": "Magnitude_Comparison_(Luminance).html",
+      "first": {
+        "text": "Herrick 1956",
+        "url": "https://www.ncbi.nlm.nih.gov/pubmed/?term=13376748"
+      },
+      "most": {
+        "text": "Pinel et al, 2014",
+        "url": "https://doi.org/10.1016/S0896-6273(04)00107-2"
+      }
+    },
+    {
+      "name": "Magnitude Comparison (Non-symbolic/Numerical)",
+      "definition": "Perform a task in which the differences between non-symbols or numbers is estimated (e.g., choose the more numerous array of dots).",
+      "page": "Magnitude_Comparison_(Non-symbolic-Numerical).html",
+      "first": {
+        "text": "Buckley & Gillman, 1974",
+        "url": "http://dx.doi.org/10.1037/h0037361"
+      },
+      "most": {
+        "text": "Venkatraman et al, 2006",
+        "url": "https://doi.org/10.1162/089892906775250030"
+      }
+    },
+    {
+      "name": "Magnitude Comparison (Physical Size)",
+      "definition": "Perform a task in which the physical size between stimuli is estimated.",
+      "page": "Magnitude_Comparison_(Physical_Size).html",
+      "first": {
+        "text": "Singer, 1952",
+        "url": "http://dx.doi.org/10.1037/h0056740"
+      },
+      "most": {
+        "text": "Lewis & Miall, 2003",
+        "url": "https://doi.org/10.1016/S0028-3932(03)00118-0"
+      }
+    },
+    {
+      "name": "Magnitude Comparison (Symbolic/Numerical)",
+      "definition": "Perform a task in which the differences between symbols or numbers is estimated (e.g., choose the larger Arabic numeral or number).",
+      "page": "Magnitude_Comparison_(Symbolic-Numerical).html",
+      "first": {
+        "text": "Moyer & Landaur, 1967",
+        "url": "https://doi.org/10.1038/2151519a0"
+      },
+      "most": {
+        "text": "Pesenti et al, 2000",
+        "url": "https://doi.org/10.1162/089892900562273"
+      }
+    },
+    {
+      "name": "Meditation",
+      "definition": "Conscious mental process that induces a relaxation response. Concominant measures often include cognitive, behavior, and or physiological activity.",
+      "page": "Meditation.html",
+      "first": {
+        "text": "Anand, Chhina & Singh, 1961",
+        "url": "https://doi.org/10.1016/0013-4694(61)90015-3"
+      },
+      "most": {
+        "text": "Lazar, et al. 2000",
+        "url": "https://doi.org/10.1097/00001756-200005150-00041"
+      }
+    },
+    {
+      "name": "Mental Rotation",
+      "definition": "Mentally rotate visually presented 2D and 3D figures.",
+      "page": "Mental_Rotation.html",
+      "first": {
+        "text": "Shepard & Metzler, 1971",
+        "url": "https://doi.org/10.1126/science.171.3972.701"
+      },
+      "most": {
+        "text": "Kosslyn, et al. 2003",
+        "url": "https://doi.org/10.1111/1469-8986.3520151"
+      }
+    },
+    {
+      "name": "Micturition",
+      "definition": "Think about voiding urine, or provide urine samples.",
+      "page": "Micturition.html",
+      "first": {
+        "text": "Tang & Ruck, 1956",
+        "url": "https://doi.org/10.1002/cne.901060108"
+      },
+      "most": {
+        "text": "Blok, Willemsen & Holstege, 1997",
+        "url": "https://doi.org/10.1093/brain/120.1.111"
+      }
+    },
+    {
+      "name": "Motor Learning",
+      "definition": "Repeatedly execute a motor task to improve performance.",
+      "page": "Motor_Learning.html",
+      "first": {
+        "text": "Sanderson, 1929",
+        "url": "https://doi.org/10.1037/h0072785"
+      },
+      "most": {
+        "text": "Anguera, et al. 2007",
+        "url": "https://doi.org/10.1016/j.brainres.2007.09.088"
+      }
+    },
+    {
+      "name": "Multi-Tasking",
+      "definition": "Perform simultaneous execution of one or more tasks that can be presented in different modalities.",
+      "page": "Multi-Tasking.html",
+      "first": {
+        "text": "Shallice & Burgess, 1991",
+        "url": "https://doi.org/10.1093/brain/114.2.727"
+      },
+      "most": {
+        "text": "Bowyer, 2009",
+        "url": "https://doi.org/10.1016/j.brainres.2008.10.001"
+      }
+    },
+    {
+      "name": "Music Comprehension",
+      "definition": "Listen to tones, melodies, chords, dissonant/consonant music, rhythms, spoken lyrics, musical excerpts/notes.",
+      "page": "Music_Comprehension.html",
+      "first": {
+        "text": "Brust, 1980",
+        "url": "https://doi.org/10.1093/brain/103.2.367"
+      },
+      "most": {
+        "text": "Halpern & Zatorre, 1999",
+        "url": "https://doi.org/10.1093/cercor/9.7.697"
+      }
+    },
+    {
+      "name": "Music Production",
+      "definition": "Produce music by singing (overly/covertly), or by playing an instrument.",
+      "page": "Music_Production.html",
+      "first": {
+        "text": "Sergent, et al. 1992",
+        "url": "https://doi.org/10.1126/science.1621084"
+      },
+      "most": {
+        "text": "Halpern & Zatorre, 1999",
+        "url": "https://doi.org/10.1093/cercor/9.7.697"
+      }
+    },
+    {
+      "name": "Naming (Covert)",
+      "definition": "View objects (pictures, line drawings, etc.) and name them silently.",
+      "page": "Naming_(Covert).html",
+      "first": {
+        "text": "Martin, et al. 1996",
+        "url": "https://doi.org/10.1038/379649a0"
+      },
+      "most": {
+        "text": "Same as First",
+        "url": ""
+      }
+    },
+    {
+      "name": "Naming (Overt)",
+      "definition": "View objects (pictures, line drawings, etc.) and name them aloud.",
+      "page": "Naming_(Overt).html",
+      "first": {
+        "text": "Ligon, 1932",
+        "url": "https://doi.org/10.2307/1414958"
+      },
+      "most": {
+        "text": "Martin, et al. 1996",
+        "url": "https://doi.org/10.1038/379649a0"
+      }
+    },
+    {
+      "name": "Object Manipulation/Discrimination",
+      "definition": "Physically interact with one or more objects, and/or discriminate between its physical (shape, color, texture) and/or semantic properties (use, previous experience, relationship to other objects).",
+      "page": "Object_Manipulation-Discrimination.html",
+      "first": {
+        "text": "Tatarsky, 1974",
+        "url": "https://doi.org/10.2307/1128118"
+      },
+      "most": {
+        "text": "Stephan, et al. 1995",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/7714579"
+      }
+    },
+    {
+      "name": "Oddball Discrimination",
+      "definition": "Detect the presence of an oddball (infrequent/distinct) stimulus from a continuous stream of stimuli. Examples include when participants listen to tones and indicate when they hear a target tone (oddball) or when participants view letters or objects and indicate when they see a target stimulus (oddball).",
+      "page": "Oddball_Discrimination.html",
+      "first": {
+        "text": "Sutton, et al. 1965",
+        "url": "https://doi.org/10.1126/science.150.3700.1187"
+      },
+      "most": {
+        "text": "Braver, et al. 2001",
+        "url": "https://doi.org/10.1093/cercor/11.9.825"
+      }
+    },
+    {
+      "name": "Olfactory Monitor/Discrimination",
+      "definition": "Smell odors passively and/or discriminate according to some feature (pleasant/unpleasant, strong/weak, same/different, etc.).",
+      "page": "Olfactory_Monitor-Discrimination.html",
+      "first": {
+        "text": "Adrian, 1950",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/15420398"
+      },
+      "most": {
+        "text": "Wicker, et al. 2003",
+        "url": "https://doi.org/10.1016/S0896-6273(03)00679-2"
+      }
+    },
+    {
+      "name": "Orthographic Discrimination",
+      "definition": "View letters and discriminate according to some written/printed feature (i.e., upper–case/lower–case, alphabetic order, same/different spelling of words, vowel/consonant, font type/size).",
+      "page": "Orthographic_Discrimination.html",
+      "first": {
+        "text": "Reicher, 1969",
+        "url": "https://doi.org/10.1037/h0027768"
+      },
+      "most": {
+        "text": "Oldrack, et al. 1999",
+        "url": "https://doi.org/10.1006/nimg.1999.0441"
+      }
+    },
+    {
+      "name": "Pain Monitor/Discrimination",
+      "definition": "Stimulation (i.e., thermal, electrical, tactile) at a painful threshold.",
+      "page": "Pain_Monitor-Discrimination.html",
+      "first": {
+        "text": "Hardy, Wolff & Goodell, 1947",
+        "url": "https://doi.org/10.1172%2FJCI101907"
+      },
+      "most": {
+        "text": "Singer, et al. 2004",
+        "url": "https://doi.org/10.1126/science.1093535"
+      }
+    },
+    {
+      "name": "Paired Associate Recall",
+      "definition": "Encode paired items, and subsequently asked to recall the associated pair.",
+      "page": "Paired_Associate_Recall.html",
+      "first": {
+        "text": "Feldman & Underwood, 1957",
+        "url": "https://doi.org/10.1037/h0048386"
+      },
+      "most": {
+        "text": "Paus, et al. 1993",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/8410148"
+      }
+    },
+    {
+      "name": "Passive Listening",
+      "definition": "Listen to auditory stimuli (speech, noise, tones, etc.) and make no response. If the participants are presented with tones, then this is also often co-coded with Tone Monitor/Discrimination. If the participants are presented with music, i.e., a melody not just tones, then code as Music Comprehension.",
+      "page": "Passive_Listening.html",
+      "first": {
+        "text": "Nichols, 1948",
+        "url": "https://doi.org/10.1080/03637754809374953"
+      },
+      "most": {
+        "text": "Mayberg, et al. 1999",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/10327898"
+      }
+    },
+    {
+      "name": "Passive Viewing",
+      "definition": "View visual stimuli (objects, faces, letter strings, etc.) and make no response. If the presented stimuli are faces, the experiments are co-coded with Face Monitor/Discrimination. If presented stimuli are words, the experiments are not coded as passive viewing but rather as Reading (Covert).",
+      "page": "Passive_Viewing.html",
+      "first": {
+        "text": "Alexander & Barrett, 1975",
+        "url": "https://doi.org/10.1037/h0076795"
+      },
+      "most": {
+        "text": "Corbetta, et al. 1993",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/8441008"
+      }
+    },
+    {
+      "name": "Phonological Discrimination",
+      "definition": "View or listen to phonemes, syllables, or words and discriminate according to some feature of their sounds (rhyming, number of syllables, homophones, pronounceable nonwords, etc.).",
+      "page": "Phonological_Discrimination.html",
+      "first": {
+        "text": "Liberman, et al. 1957",
+        "url": "https://doi.org/10.1037/h0044417"
+      },
+      "most": {
+        "text": "Demonet, et al. 1992",
+        "url": "https://doi.org/10.1093/brain/115.6.1753"
+      }
+    },
+    {
+      "name": "Pitch Monitor/Discrimination",
+      "definition": "Listen passively or discriminate stimuli (human speech and non-speech vocalizations, animal vocalization, mechanical noise, etc.) based on pitch (i.e., duration, familiarity, pleasantness, gender, frequency). If participants only listen passively, then also co-code with Passive Listening.",
+      "page": "Pitch_Monitor-Discrimination.html",
+      "first": {
+        "text": "Knudsen, 1923",
+        "url": "https://doi.org/10.1103/PhysRev.21.84"
+      },
+      "most": {
+        "text": "Royet, et al. 2000",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/11027238"
+      }
+    },
+    {
+      "name": "Pointing",
+      "definition": "Point at a target mentally or physically (e.g., point with finger, or imagine pointing with finger).",
+      "page": "Pointing.html",
+      "first": {
+        "text": "Peterson, 1965",
+        "url": "https://doi.org/10.1177/001872086500700305"
+      },
+      "most": {
+        "text": "Simon, et al. 2002",
+        "url": "https://doi.org/10.1016/S0896-6273(02)00575-5"
+      }
+    },
+    {
+      "name": "Pursuit Rotor/Manual Tracking",
+      "definition": "Follow/pursue a small disc on a rotating turntable. Co-coded with Motor Learning, if participants are given practice trials to improve performance and accuracy.",
+      "page": "Pursuit_Rotor-Manual_Tracking.html",
+      "first": {
+        "text": "Ammons, 1955",
+        "url": "https://doi.org/10.1037/h0040849"
+      },
+      "most": {
+        "text": "Grafton, et al. 1992",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/1613546"
+      }
+    },
+    {
+      "name": "Reading (Covert)",
+      "definition": "Silently read words, pseudo-words, characters, phrases, or sentences.",
+      "page": "Reading_(Covert).html",
+      "first": {
+        "text": "Locke, 1971",
+        "url": "https://doi.org/10.2466/pms.1971.32.3.905"
+      },
+      "most": {
+        "text": "Petersen, et al., 1988",
+        "url": "https://doi.org/10.1038/331585a0"
+      }
+    },
+    {
+      "name": "Reading (Overt)",
+      "definition": "Read aloud words, pseudo-words, logograms, phrases, or sentences",
+      "page": "Reading_(Overt).html",
+      "first": {
+        "text": "Haber & Haber, 1982",
+        "url": "https://doi.org/10.2307/1422133"
+      },
+      "most": {
+        "text": "Turkeltaub, 2002",
+        "url": "https://doi.org/10.1006/nimg.2002.1131"
+      }
+    },
+    {
+      "name": "Reasoning/Problem Solving",
+      "definition": "Make judgements, inferences, generalizations and/or conclusions through the use of logic. Tasks can include integration of different elements/information, probabilistic classification, text comprehension, falsification of a conditional rule, and word problems.",
+      "page": "Reasoning-Problem_Solving.html",
+      "first": {
+        "text": "Golding, 1981",
+        "url": "https://doi.org/10.1016/S0010-9452(81)80004-4"
+      },
+      "most": {
+        "text": "Aziz-Zadeh, et al. 2006",
+        "url": "https://doi.org/10.1016/j.cub.2006.07.060"
+      }
+    },
+    {
+      "name": "Recitation/Repetition (Covert)",
+      "definition": "Silently repeat or recite phonemes, words, or well-known text (nursery rhymes, Pledge of Allegiance, months of the year, etc.).",
+      "page": "Recitation-Repetition_(Covert).html",
+      "first": {
+        "text": "Gagné & Smith, 1962",
+        "url": "https://doi.org/10.1037/h0048703"
+      },
+      "most": {
+        "text": "Warburton, et al. 1996",
+        "url": "https://doi.org/10.1093/brain/119.1.159"
+      }
+    },
+    {
+      "name": "Recitation/Repetition (Overt)",
+      "definition": "Repeat or recite aloud phonemes, words, or well-known text (nursery rhymes, Pledge of Allegiance, months of the year, etc.).",
+      "page": "Recitation-Repetition_(Overt).html",
+      "first": {
+        "text": "Gagné & Smith, 1962",
+        "url": "https://doi.org/10.1037/h0048703"
+      },
+      "most": {
+        "text": "Petersen, et al., 1988",
+        "url": "https://doi.org/10.1038/331585a0"
+      }
+    },
+    {
+      "name": "Reward",
+      "definition": "A stimulus that serves the role of reinforcing a desired response. Participants perform a task in which correct performance is associated with reward, often monetary reward.",
+      "page": "Reward.html",
+      "first": {
+        "text": "Lorge, 1933",
+        "url": "https://doi.org/10.1037/h0072044"
+      },
+      "most": {
+        "text": "O'Doherty, et al. 2001",
+        "url": "https://doi.org/10.1038/82959"
+      }
+    },
+    {
+      "name": "Saccades",
+      "definition": "Perform a rapid eye movement or saccade to capture an object in the visual field.",
+      "page": "Saccades.html",
+      "first": {
+        "text": "Stark, Vossius & Young, 1962",
+        "url": "https://doi.org/10.1109%2FTHFE2.1962.4503342"
+      },
+      "most": {
+        "text": "Corbetta, et al. 1998",
+        "url": "https://doi.org/10.1016/S0896-6273(00)80593-0"
+      }
+    },
+    {
+      "name": "Self-Reflection",
+      "definition": "Meditate or think about one's character, actions, and motives. Co-code with the paradigm Meditation if this is part of a meditation task.",
+      "page": "Self-Reflection.html",
+      "first": {
+        "text": "Pollack, et al. 1962",
+        "url": "https://doi.org/10.1093/geronj/17.4.405"
+      },
+      "most": {
+        "text": "Modinos, Ormel & Aleman",
+        "url": "https://doi.org/10.1371/journal.pone.0004618"
+      }
+    },
+    {
+      "name": "Semantic Monitor/Discrimination",
+      "definition": "Discriminate between the meanings of individual lexical items or to indicate if target word is semantically related to the probe word. Stimuli in discrimination tasks can be words or pictures representing words.",
+      "page": "Semantic_Monitor-Discrimination.html",
+      "first": {
+        "text": "Xiang, et al. 2003",
+        "url": "https://doi.org/10.1002/hbm.10095"
+      },
+      "most": {
+        "text": "Demonet, et al. 1992",
+        "url": "https://doi.org/10.1093/brain/115.6.1753"
+      }
+    },
+    {
+      "name": "Sequence Recall/Learning",
+      "definition": "Learn and/or perform a complex sequence of finger tapping, button pressing, pointing/clicking, or various other motor responses.",
+      "page": "Sequence_Recall-Learning.html",
+      "first": {
+        "text": "Wilding & Mohindra, 1980",
+        "url": "https://doi.org/10.1111/j.2044-8295.1980.tb01742.x"
+      },
+      "most": {
+        "text": "Jenkins, et al. 1994",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/8207487"
+      }
+    },
+    {
+      "name": "Sexual Arousal/Gratification",
+      "definition": "Induction of sexual readiness with or without sexual climax.",
+      "page": "Sexual_Arousal-Gratification.html",
+      "first": {
+        "text": "Zuckerman, 1971",
+        "url": "https://doi.org/10.1037/h0030923"
+      },
+      "most": {
+        "text": "Seftel, 2010",
+        "url": "https://doi.org/10.1016/j.juro.2010.02.2414"
+      }
+    },
+    {
+      "name": "Sleep",
+      "definition": "Sleep with or without sleep stage monitoring.",
+      "page": "Sleep.html",
+      "first": {
+        "text": "Johnson, Swan & Weigand, 1926",
+        "url": "https://doi.org/10.1037/h0071951"
+      },
+      "most": {
+        "text": "Lerner, et al. 2007",
+        "url": "https://doi.org/10.1212/01.wnl.0000264417.18604.12"
+      }
+    },
+    {
+      "name": "Stroop-Color",
+      "definition": "Name the color of the ink for a list of words (color names) printed in congruent/incongruent colors, or determine if ink color and color name are congruent/incongruent. Color-congruent stimuli: ink color and color name are the same (e.g., the word GREEN printed in green ink). Color-incongruent stimuli: ink color and color name differ (e.g., the word GREEN printed in red ink).",
+      "page": "Stroop-Color.html",
+      "first": {
+        "text": "Stroop, 1935",
+        "url": "http://psycnet.apa.org/doi/10.1037/h0054651"
+      },
+      "most": {
+        "text": "MacDonald, et al. 2000",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/10846167"
+      }
+    },
+    {
+      "name": "Stroop-Counting",
+      "definition": "Report the number of words presented regardless of the word meaning. Congruent stimuli: semantic meaning and numerical value match (e.g., word TWO presented twice on the screen). Incongruent stimuli: semantic meaning and numerical value differ (e.g., word TWO presented four times). Neutral stimuli: semantic meaning and numerical value are unrelated (e.g., word DOG presented four times).",
+      "page": "Stroop-Counting.html",
+      "first": {
+        "text": "Reisberg, Baron & Kemier, 1980",
+        "url": "https://doi.org/10.1037/0096-1523.6.1.140"
+      },
+      "most": {
+        "text": "Bush, et al. 1999",
+        "url": "https://doi.org/10.1016/S0006-3223(99)00083-9"
+      }
+    },
+    {
+      "name": "Stroop-Emotional",
+      "definition": "Name the ink color of emotionally charged words (i.e., positively or negatively valenced words).",
+      "page": "Stroop-Emotional.html",
+      "first": {
+        "text": "Whalen, et al. 1998",
+        "url": "https://doi.org/10.1016/S0006-3223(98)00251-0"
+      },
+      "most": {
+        "text": "Watts, et al. 2011",
+        "url": "https://doi.org/10.1111/j.2044-8295.1986.tb01985.x"
+      }
+    },
+    {
+      "name": "Stroop-Other",
+      "definition": "Allocate attentional resources to process a specific stimulus feature in a context with competing (interfering), typically more prepotent, information.",
+      "page": "Stroop-Other.html",
+      "first": {
+        "text": "Shor, 1975",
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/1194907"
+      },
+      "most": {
+        "text": "Huang, et al. 2011",
+        "url": "https://doi.org/10.1016/j.neuropsychologia.2011.10.022"
+      }
+    },
+    {
+      "name": "Stroop-Spatial",
+      "definition": "The spatial Stroop effect demonstrates interference between the stimulus location with the location information in the stimuli. It is elicited when the direction of the arrow is incompatible with its spatial location. For example, subjects are presented with a word either to the right or left of a central fixation point. For congruent trials, subjects see either the word ‘right’ presented to the right of fixation, or the word ‘left’ presented to the left of fixation. For incongruent trials, subjects see either the word ‘right’ presented to the left of fixation or the word ‘left’ presented to the right of fixation.",
+      "page": "Stroop-Spatial.html",
+      "first": {
+        "text": "Shor, 1998",
+        "url": "https://doi.org/10.1016/0001-6918(70)90109-5"
+      },
+      "most": {
+        "text": "Schmitz, et al. 2005",
+        "url": "https://doi.org/10.1016/j.biopsych.2005.06.007"
+      }
+    },
+    {
+      "name": "Syntactic Discrimination",
+      "definition": "Discriminate between grammatically correct and incorrect sentences. This class also includes morphosyntactic tasks such as gender discrimination of words.",
+      "page": "Syntactic_Discrimination.html",
+      "first": {
+        "text": "Dennis & Kohn, 1985",
+        "url": "https://doi.org/10.1080/87565648509540304"
+      },
+      "most": {
+        "text": "Wartenburger, et al. 2003",
+        "url": "https://doi.org/10.1016/S0896-6273(02)01150-9"
+      }
+    },
+    {
+      "name": "Tactile Monitor/Discrimination",
+      "definition": "Manipulate, recognize and/or discriminate objects through touch (i.e., shape, texture, same-different).",
+      "page": "Tactile_Monitor-Discrimination.html",
+      "first": {
+        "text": "Lamb, 1983",
+        "url": "https://doi.org/10.1113/jphysiol.1983.sp014689"
+      },
+      "most": {
+        "text": "Paus, et al. 1993",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/8410148"
+      }
+    },
+    {
+      "name": "Task Switching",
+      "definition": "Switch from one task or goal to another.",
+      "page": "Task_Switching.html",
+      "first": {
+        "text": "Spector & Biederman, 1976",
+        "url": "https://doi.org/10.2307/1421465"
+      },
+      "most": {
+        "text": "Braver, Reynolds & Donaldson, 2003",
+        "url": "https://doi.org/10.1016/S0896-6273(03)00466-5"
+      }
+    },
+    {
+      "name": "Taste",
+      "definition": "Discriminate/rate flavor intensity, pleasantness, solution content (i.e., fat content) of an item, food, or solution with or without swallowing the item. Participants may be asked to evaluate the affective significance of other stimuli (i.e., pictures, words, objects) when paired with food.",
+      "page": "Taste.html",
+      "first": {
+        "text": "Gowers, 1882",
+        "url": "https://doi.org/10.1113/jphysiol.1882.sp000097"
+      },
+      "most": {
+        "text": "Hare, Camerer & Rangel, 2009",
+        "url": "https://doi.org/10.1126/science.1168450"
+      }
+    },
+    {
+      "name": "Theory of Mind",
+      "definition": "Understand another's personal beliefs and feelings or form hypotheses regarding the mental states of others.",
+      "page": "Theory_of_Mind.html",
+      "first": {
+        "text": "Gallagher & Frith, 2003",
+        "url": "https://doi.org/10.1016/S1364-6613(02)00025-6"
+      },
+      "most": {
+        "text": "Ochsner, et al. 2004",
+        "url": "https://doi.org/10.1162/0898929042947829"
+      }
+    },
+    {
+      "name": "Thirst Induction",
+      "definition": "Inducing a sensation of dryness in the mouth and throat associated with a desire for liquids; dehydration.",
+      "page": "Thirst_Induction.html",
+      "first": {
+        "text": "Giddan, 1966",
+        "url": "https://doi.org/10.2466/pms.1966.23.2.631"
+      },
+      "most": {
+        "text": "Egan, et al. 2003",
+        "url": "https://doi.org/10.1073/pnas.2136650100"
+      }
+    },
+    {
+      "name": "Tone Monitor/Discrimination",
+      "definition": "Listen to tones passively or discriminate according to a sound property (e.g., order, timing, pitch, frequency, amplitude), and/or detect presence/absence of a tone.",
+      "page": "Tone_Monitor-Discrimination.html",
+      "first": {
+        "text": "Strainer, et al. 1997",
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9127019"
+      },
+      "most": {
+        "text": "Critchley, et al. 2004",
+        "url": "https://doi.org/10.1038/nn1176"
+      }
+    },
+    {
+      "name": "Tower of London",
+      "definition": "Mentally or physically rearrange a set of three (or more) colored beads/discs arranged on pegs, in the fewest possible moves, to match a specified configuration. Also includes Tower of Hanoi tests for taxonomic parsimony.",
+      "page": "Tower_of_London.html",
+      "first": {
+        "text": "Shallice, 1982",
+        "url": "https://doi.org/10.1098/rstb.1982.0082"
+      },
+      "most": {
+        "text": "van den Heuvel, et al. 2005",
+        "url": "https://doi.org/10.1001/archpsyc.62.3.301"
+      }
+    },
+    {
+      "name": "Transcranial Magnetic Stimulation",
+      "definition": "Electromagnetic pulses are applied at the scalp to induce electrical currents in the brain (TMS).",
+      "page": "Transcranial_Magnetic_Stimulation.html",
+      "first": {
+        "text": "Barker, Jalinous & Freeston, 1985",
+        "url": "https://doi.org/10.1016/S0140-6736(85)92413-4"
+      },
+      "most": {
+        "text": "Fox, et al. 1997",
+        "url": "https://doi.org/10.1097/00001756-199708180-00027"
+      }
+    },
+    {
+      "name": "Trauma Recall",
+      "definition": "Cued recall/re-experience of a previous traumatic event. Often achieved using a patient-generated script or set of cues calling to mind the trauma.",
+      "page": "Trauma_Recall.html",
+      "first": {
+        "text": "Burgess & Holmstrom, 1979",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/484723"
+      },
+      "most": {
+        "text": "Bremner, et al. 2003",
+        "url": "https://doi.org/10.1176/appi.ajp.160.5.924"
+      }
+    },
+    {
+      "name": "Urine Witholding",
+      "definition": "- a task that usually requires that the subject withhold urine with a partially full or full bladder, while controlling voiding",
+      "page": "Urine_Witholding.html",
+      "first": {
+        "text": "",
+        "url": ""
+      },
+      "most": {
+        "text": "",
+        "url": ""
+      }
+    },
+    {
+      "name": "Vestibular Stimulation",
+      "definition": "Vestibular (labyrinthine) excitability under caloric, mechanic, or turning stimulation. Galvanic Vestibular Stimulation: uses direct current electricity stimulation to stimulate vestibular system. Also includes Caloric Vestibular Stimulation, a task in which cold and warm water to stimulate the vestibular system.",
+      "page": "Vestibular_Stimulation.html",
+      "first": {
+        "text": "Atkinson, 1939",
+        "url": "https://doi.org/10.1001/archotol.1939.00650060995005"
+      },
+      "most": {
+        "text": "Bottini, et al. 1994",
+        "url": "https://doi.org/10.1007/BF00241421"
+      }
+    },
+    {
+      "name": "Vibrotactile Monitor/Discrimination",
+      "definition": "Vibrotactile stimulation (perception of vibration through touch) to skin or joints.",
+      "page": "Vibrotactile_Monitor-Discrimination.html",
+      "first": {
+        "text": "Verrillo, 1963",
+        "url": "https://doi.org/10.1121/1.1918868"
+      },
+      "most": {
+        "text": "Coghill, et al. 1994",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/8027764"
+      }
+    },
+    {
+      "name": "Video Games",
+      "definition": "Play video games often to measure emotional changes (e.g., aggression), perceptual learning/transfer of skills, or skilled vs. unskilled players.",
+      "page": "Video_Games.html",
+      "first": {
+        "text": "Jones, Kennedy & Bittner, 1981",
+        "url": "https://doi.org/10.2307/1422349"
+      },
+      "most": {
+        "text": "Mathaik & Weber, 2006",
+        "url": "https://doi.org/10.1002/hbm.20234"
+      }
+    },
+    {
+      "name": "Visual Motion",
+      "definition": "Infer the speed and direction of elements in a scene based on visual input, or discriminate between coherent/incoherent biological motion.",
+      "page": "Visual_Motion.html",
+      "first": {
+        "text": "Ludvigh, 1949",
+        "url": "https://doi.org/10.1001/archopht.1949.00900050017002"
+      },
+      "most": {
+        "text": "Deutschländer, et al. 2002",
+        "url": "https://doi.org/10.1002/hbm.10030"
+      }
+    },
+    {
+      "name": "Visual Object Identification",
+      "definition": "Identify an object based on its visual attributes (e.g., shape, color, viewing angle), or detect/discriminate changes on the object's visual properties (e.g., size, illumination, position, relation between parts).",
+      "page": "Visual_Object_Identification.html",
+      "first": {
+        "text": "Beauvois, 1982",
+        "url": "https://doi.org/10.1098/rstb.1982.0070"
+      },
+      "most": {
+        "text": "Lu, et al. 2009",
+        "url": "https://doi.org/10.1016/j.cortex.2009.02.017"
+      }
+    },
+    {
+      "name": "Visual Pursuit/Tracking",
+      "definition": "Observe a moving target(s) and track its movement across the screen, or track visual changes on the moving target (e.g., velocity, trajectory, location in space).",
+      "page": "Visual_Pursuit-Tracking.html",
+      "first": {
+        "text": "Barten, Birns & Ronch, 1971",
+        "url": "https://doi.org/10.2307/1127085"
+      },
+      "most": {
+        "text": "Corbetta, et al. 1991",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/1869921"
+      }
+    },
+    {
+      "name": "Visuospatial Attention",
+      "definition": "Make cued/noncued shifts of visual attention to a particular spatial location in the visual field. Responses can be overt (with eye movement to target location) or covert (fixating on a central target while paying attention to spatial location changes of peripheral target). Also includes the Posner and Simon task.",
+      "page": "Visuospatial_Attention.html",
+      "first": {
+        "text": "Eriksen & Hoffman, 1972",
+        "url": "https://doi.org/10.3758/BF03212870"
+      },
+      "most": {
+        "text": "Paus, et al. 1993",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/8410148"
+      }
+    },
+    {
+      "name": "Wisconsin Card Sorting Test",
+      "definition": "Sort cards into groups based on some dimension (i.e., color, form, or number) that is changed intermittently, and requires participants to identify a new correct group dimension.",
+      "page": "Wisconsin_Card_Sorting_Test.html",
+      "first": {
+        "text": "Berg, 1947",
+        "url": "https://doi.org/10.1080/00221309.1948.9918159"
+      },
+      "most": {
+        "text": "Monchi, et al. 2001",
+        "url": "http://ncbi.nlm.nih.gov/pubmed/?term=11567063"
+      }
+    },
+    {
+      "name": "Word Generation (Covert)",
+      "definition": "Semantic: Listen to or view nouns and silently generate an associated verb, or view a category and silently generate as many exemplars as possible. Orthographic: Listen to or view a letter and silently generate as many words as possible that start with that letter. Phonologic: Listen to or view a word and silently generate words that rhyme.",
+      "page": "Word_Generation_(Covert).html",
+      "first": {
+        "text": "Friston, et al. 1995",
+        "url": "https://doi.org/10.1006/nimg.1995.1007"
+      },
+      "most": {
+        "text": "Same as First",
+        "url": ""
+      }
+    },
+    {
+      "name": "Word Generation (Overt)",
+      "definition": "Semantic: Listen to or view nouns and overtly generate an associated verb, or view a category and overtly generate as many exemplars as possible. Orthographic: Listen to or view a letter and overtly generate as many words as possible that start with that letter. Phonologic: Listen to or view a word and overtly generate words that rhyme.",
+      "page": "Word_Generation_(Overt).html",
+      "first": {
+        "text": "Petersen, et al., 1988",
+        "url": "https://doi.org/10.1038/331585a0"
+      },
+      "most": {
+        "text": "Same as First",
+        "url": ""
+      }
+    },
+    {
+      "name": "Word Imageability",
+      "definition": "Participants are presented with a task that reflects how easy or difficult it is to imagine a word.",
+      "page": "Word_Imageability.html",
+      "first": {
+        "text": "Paivio, Yuille & Madigan, 1968",
+        "url": "http://psycnet.apa.org/doi/10.1037/h0025327"
+      },
+      "most": {
+        "text": "Sabsevitz, et al. 2005",
+        "url": "https://doi.org/10.1016/j.neuroimage.2005.04.012"
+      }
+    },
+    {
+      "name": "Word Stem Completion (Covert)",
+      "definition": "Silently generate a word that completes the word stem.",
+      "page": "Word_Stem_Completion_(Covert).html",
+      "first": {
+        "text": "Graf, Mandler & Haden, 1982",
+        "url": "https://doi.org/10.1126/science.7146909"
+      },
+      "most": {
+        "text": "Buckner, et al. 2000",
+        "url": "https://doi.org/10.1093/brain/123.3.620"
+      }
+    },
+    {
+      "name": "Word Stem Completion (Overt)",
+      "definition": "Overtly generate a word that completes the word stem.",
+      "page": "Word_Stem_Completion_(Overt).html",
+      "first": {
+        "text": "Warrington & Weiskrantz, 1970",
+        "url": "https://doi.org/10.1038/228628a0"
+      },
+      "most": {
+        "text": "Heckers, et al. 1998",
+        "url": "https://doi.org/10.1038/1137"
+      }
+    },
+    {
+      "name": "Writing",
+      "definition": "Write letters or words with a pen, stylus, or their finger.",
+      "page": "Writing.html",
+      "first": {
+        "text": "Pennebaker, 1997",
+        "url": "https://doi.org/10.1111/j.1467-9280.1997.tb00403.x"
+      },
+      "most": {
+        "text": "Longcamp, et al. 2003",
+        "url": "https://doi.org/10.1016/S1053-8119(03)00088-0"
+      }
+    },
+    {
+      "name": "n-back",
+      "definition": "The state or process of overtly moving.",
+      "page": "n-back.html",
+      "first": {
+        "text": "",
+        "url": ""
+      },
+      "most": {
+        "text": "",
+        "url": ""
+      }
+    }
+  ]
+}

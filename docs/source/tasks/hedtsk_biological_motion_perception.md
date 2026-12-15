@@ -131,3 +131,5 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [biological motion task](https://www.cognitiveatlas.org/task/id/trm_4f245326e2eaf)
 
+- BrainMap: [Emotional Body Language Perception](https://www.brainmap.org/taxonomy/paradigms/Emotional_Body_Language_Perception.html) (close match, variation [Emotion from Body Motion](#variation-emotion-from-body-motion), provisional)
+

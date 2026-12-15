@@ -1,0 +1,1 @@
+Of the 86 CogPO paradigm classes, 64 have a BrainMap class of the same name, 8 were renamed or split, 4 are placed by a BrainMap definition, 5 are placed by a guess that awaits review, and 5 have no BrainMap class.

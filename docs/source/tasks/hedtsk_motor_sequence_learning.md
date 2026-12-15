@@ -118,5 +118,9 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [sequence recall/learning](https://www.cognitiveatlas.org/task/id/trm_4c8a83cac75f5) (close match)
 
-- CogPO: [Sequence Recall/Learning Paradigm](http://www.wiki.cogpo.org/index.php?title=Sequence_Recall_or_Learning_Paradigm)
+- BrainMap: [Sequence Recall/Learning](https://www.brainmap.org/taxonomy/paradigms/Sequence_Recall-Learning.html) (provisional); CogPO: [Sequence Recall/Learning Paradigm](http://www.wiki.cogpo.org/index.php?title=Sequence_Recall_or_Learning_Paradigm)
+
+- BrainMap: [Motor Learning](https://www.brainmap.org/taxonomy/paradigms/Motor_Learning.html) (close match, provisional)
+
+- BrainMap: [Pursuit Rotor/Manual Tracking](https://www.brainmap.org/taxonomy/paradigms/Pursuit_Rotor-Manual_Tracking.html) (close match, variation [Continuous Tracking + Sequence](#variation-continuous-tracking-sequence), provisional)
 

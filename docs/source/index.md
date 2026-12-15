@@ -108,5 +108,6 @@ Process mapping (Atlas) <atlas/process_mapping>
 cogpo/what_is_cogpo
 cogpo/the_catalog_vs_cogpo
 cogpo/hed_vs_cogpo
-Task mapping (CogPO) <cogpo/task_mapping>
+BrainMap and CogPO to Catalog <cogpo/brainmap_to_catalog>
+Catalog to BrainMap and CogPO <cogpo/catalog_to_brainmap>
 ```

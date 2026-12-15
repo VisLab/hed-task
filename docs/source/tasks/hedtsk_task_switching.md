@@ -180,5 +180,5 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [task-switching ](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e8a)
 
-- CogPO: [Task Switching Paradigm](http://www.wiki.cogpo.org/index.php?title=Task_Switching_Paradigm)
+- BrainMap: [Task Switching](https://www.brainmap.org/taxonomy/paradigms/Task_Switching.html) (provisional); CogPO: [Task Switching Paradigm](http://www.wiki.cogpo.org/index.php?title=Task_Switching_Paradigm)
 

@@ -128,7 +128,7 @@ by its title and its DOI.
 | Task of a paper model to a catalog task and variation | `catalog_match` of the paper model | Written with the model, checked against the catalog by a script |
 | Catalog task to cognitive processes | The task's base form | Written in the catalog |
 | Variation to further cognitive processes | The variation | Written in the catalog |
-| Catalog task to the Cognitive Atlas and CogPO | `data/mappings/` | See [Task mapping (Atlas)](atlas/task_mapping.md) and [Task mapping (CogPO)](cogpo/task_mapping.md) |
+| Catalog task to the Cognitive Atlas, BrainMap and CogPO | `data/mappings/` (Atlas); `data/brainmap_class_map.json` (BrainMap and CogPO) | See [Task mapping (Atlas)](atlas/task_mapping.md), [BrainMap and CogPO to Catalog](cogpo/brainmap_to_catalog.md) and [Catalog to BrainMap and CogPO](cogpo/catalog_to_brainmap.md) |
 
 No dataset is linked to a catalog task by hand: every link goes through the task of a
 paper model, or is a first reading marked as unchecked.

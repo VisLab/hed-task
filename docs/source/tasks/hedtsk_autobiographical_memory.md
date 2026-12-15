@@ -118,5 +118,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [autobiographical memory task](https://www.cognitiveatlas.org/task/id/trm_4f244d2a54e27)
 
-- CogPO: [Episodic Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Episodic_Recall_Paradigm) (close match)
+- BrainMap: [Episodic Recall](https://www.brainmap.org/taxonomy/paradigms/Episodic_Recall.html) (close match, provisional); CogPO: [Episodic Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Episodic_Recall_Paradigm)
+
+- BrainMap: [Trauma Recall](https://www.brainmap.org/taxonomy/paradigms/Trauma_Recall.html) (close match, provisional)
 

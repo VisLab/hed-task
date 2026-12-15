@@ -268,7 +268,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [oddball task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949bf6)
 
-- CogPO: [Oddball Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Oddball_Discrimination_Paradigm)
+- BrainMap: [Oddball Discrimination](https://www.brainmap.org/taxonomy/paradigms/Oddball_Discrimination.html) (provisional); CogPO: [Oddball Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Oddball_Discrimination_Paradigm), Auditory Oddball Paradigm, Visual Oddball Paradigm
 
 ### Datasets
 
