@@ -1,4 +1,5 @@
 hedtsk_id	hed_task_name	match_type	atlas_id	atlas_name	atlas_def_chars	atlas_concept_count	atlas_entry_count	notes
+hedtsk_acceptability_judgment	Acceptability Judgment Task	exact	tsk_4a57abb949e7c	syntactic acceptability judgement task	158	3	1	Atlas syntactic acceptability judgement task
 hedtsk_affective_picture_viewing	Affective Picture Viewing Task	close	tsk_4a57abb949aca	International Affective Picture System	51	1	2	Atlas entry is the IAPS stimulus database, not the viewing procedure
 hedtsk_animated_shapes	Animated Shapes Task	none						No Atlas entry names an animated-shapes task
 hedtsk_anti_saccade	Anti-Saccade Task	exact	tsk_4a57abb949869	antisaccade/prosaccade task	173	2	3	
@@ -86,6 +87,7 @@ hedtsk_trail_making	Trail Making Task	exact	tsk_4a57abb949ec0	Trail Making Test 
 hedtsk_trust_game	Trust Game Task	exact	tsk_uzol7erTzr9Ix	Trust game (TG)	1497		1	1497-char definition but zero concepts
 hedtsk_two_stage_decision	Two-Stage Decision Task	exact	trm_5667451917a34	2-stage decision task	778		2	Duplicated as Two-Stage Task tsk_Jdo0KE737b9N8
 hedtsk_ultimatum_game	Ultimatum Game Task	exact	trm_553e8882e3cb6	Ultimatum Game (UG)	185		1	Zero concepts
+hedtsk_unexpected_event	Unexpected Event Task	none						No Atlas entry names a violation-of-expectation task
 hedtsk_useful_field_of_view	Useful Field of View Task	none						No UFOV entry
 hedtsk_verb_generation	Verb Generation Task	exact	trm_4f24183fe80c6	verb generation task	82		2	Zero concepts
 hedtsk_verbal_fluency	Verbal Fluency Task	exact	trm_4f240f1c740da	verbal fluency task	48		6	Six fluency entries exist: verbal, semantic, phonemic, category, letter, word

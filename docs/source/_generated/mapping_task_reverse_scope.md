@@ -1,6 +1,6 @@
 | Why no counterpart | Atlas entries |
 |---|---|
-| Experimental paradigm not in the Catalog | 450 |
+| Experimental paradigm not in the Catalog | 449 |
 | Self-report instrument | 0 |
 | Standardized test battery | 41 |
 | Imaging protocol label | 26 |

@@ -1,5 +1,6 @@
 | Task | Match | CogPO paradigm class | Note |
 |---|---|---|---|
+| [Acceptability Judgment Task](../tasks/hedtsk_acceptability_judgment.md) | none | - | No CogPO class names this task. |
 | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | close | [Subjective Emotional Picture Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Subjective_Emotional_Picture_Discrimination_Paradigm) | Subjective Emotional Picture Discrimination is the rated-picture case; Passive Viewing Paradigm is the unrated one. |
 | [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md) | close | [Theory of Mind Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Theory_of_Mind_Task_Paradigm) | A theory-of-mind task: intentions are read from moving shapes. |
 | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | exact | [Anti-Saccades Paradigm](http://www.wiki.cogpo.org/index.php?title=Anti-Saccades_Paradigm) | Same paradigm. |
@@ -90,6 +91,7 @@
 | [Trust Game Task](../tasks/hedtsk_trust_game.md) | none | - | No economic-game class in CogPO. |
 | [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no model-based learning paradigm in CogPO. |
 | [Ultimatum Game Task](../tasks/hedtsk_ultimatum_game.md) | none | - | No economic-game class in CogPO. |
+| [Unexpected Event Task](../tasks/hedtsk_unexpected_event.md) | none | - | No CogPO class names this task. |
 | [Useful Field of View Task](../tasks/hedtsk_useful_field_of_view.md) | related | [Visual Distractor/Visual Attention Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Distractor_or_Visual_Attention_Paradigm) | Peripheral target detection with distractors falls in Visual Distractor/Visual Attention. |
 | [Verb Generation Task](../tasks/hedtsk_verb_generation.md) | close | [Word Generation (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Word_Generation_%28Overt%29_Paradigm) | Semantic word generation; CogPO splits overt and covert, and its covert class maps to the Covert Verb Generation variation. |
 | [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md) | close | [Word Generation (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Word_Generation_%28Overt%29_Paradigm) | Letter and category fluency are the orthographic and semantic cases of Word Generation (Overt). |

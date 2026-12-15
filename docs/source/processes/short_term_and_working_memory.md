@@ -124,7 +124,7 @@ Short-term storage of phonological/verbal information, historically "phonologica
 
 Short-term storage and manipulation of visual information; capacity limited to ~3-4 items.
 
-**Tasks that engage this process:** [Change Detection Task](../tasks/hedtsk_change_detection.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Multiple Object Tracking Task](../tasks/hedtsk_multiple_object_tracking.md), [N-Back Task](../tasks/hedtsk_n_back.md)
+**Tasks that engage this process:** [Change Detection Task](../tasks/hedtsk_change_detection.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Multiple Object Tracking Task](../tasks/hedtsk_multiple_object_tracking.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Unexpected Event Task](../tasks/hedtsk_unexpected_event.md)
 
 **Fundamental references**
 

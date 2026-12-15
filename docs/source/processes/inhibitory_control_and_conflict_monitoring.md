@@ -18,7 +18,7 @@ This category contains 9 processes.
 
 Detection of co-activation of incompatible response tendencies, proposed to recruit anterior cingulate cortex and trigger cognitive control.
 
-**Tasks that engage this process:** [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Attention Network Task](../tasks/hedtsk_attention_network.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md), [Simon Task](../tasks/hedtsk_simon.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Stroop Task](../tasks/hedtsk_stroop.md)
+**Tasks that engage this process:** [Acceptability Judgment Task](../tasks/hedtsk_acceptability_judgment.md), [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md), [Attention Network Task](../tasks/hedtsk_attention_network.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md), [Simon Task](../tasks/hedtsk_simon.md), [Stop-Signal Task](../tasks/hedtsk_stop_signal.md), [Stroop Task](../tasks/hedtsk_stroop.md)
 
 **Fundamental references**
 
@@ -53,7 +53,7 @@ Adjustment of behavior following an error, including post-error slowing and impr
 
 Recognition that a response was incorrect, indexed by the error-related negativity (ERN) and by error awareness.
 
-**Tasks that engage this process:** [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md), [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md), [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md)
+**Tasks that engage this process:** [Acceptability Judgment Task](../tasks/hedtsk_acceptability_judgment.md), [Language Comprehension Task](../tasks/hedtsk_language_comprehension.md), [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md), [Visuomotor Adaptation Task](../tasks/hedtsk_visuomotor_adaptation.md)
 
 **Fundamental references**
 

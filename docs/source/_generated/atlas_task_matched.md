@@ -1,5 +1,6 @@
 | Atlas entry | Match | Task | Variant | Notes |
 |---|---|---|---|---|
+| [syntactic acceptability judgement task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e7c) | `exact` | [Acceptability Judgment Task](../tasks/hedtsk_acceptability_judgment.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [International Affective Picture System](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949aca) | `close` | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [passive viewing](https://www.cognitiveatlas.org/task/id/trm_4c899211a965c) | `related` | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | - | Generic passive viewing, not affective specifically |
 | [antisaccade/prosaccade task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949869) | `exact` | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | - | Primary match from hed_task_to_atlas.tsv |

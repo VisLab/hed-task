@@ -9,13 +9,21 @@ explains the parts.
 
 ## Respond under a rule
 
-A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 37 tasks.
+A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 38 tasks.
 
 ### [AX Continuous Performance](hedtsk_ax_continuous_performance.md)
 
 Base game `respond_to_rule[reference=held_in_mind,rule_asks=detect]`. *Is something held in mind to compare against?* The stimulus is compared with something the player keeps in memory, such as the item n steps back. *What does the rule ask about each stimulus?* Say whether a target is there.
 
 - <a href="hedtsk_ax_continuous_performance.html#variation-letter-ax-cpt">Letter AX-CPT</a>
+
+### [Acceptability Judgment](hedtsk_acceptability_judgment.md)
+
+Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
+
+- <a href="hedtsk_acceptability_judgment.html#variation-acceptability-judgment">Acceptability Judgment</a>
+- <a href="hedtsk_acceptability_judgment.html#variation-speed-accuracy-tradeoff-sat-studies">Speed-Accuracy Tradeoff (SAT) Studies</a>
+- <a href="hedtsk_acceptability_judgment.html#variation-sentence-maze">Sentence Maze</a>
 
 ### [Anti-Saccade](hedtsk_anti_saccade.md)
 
@@ -40,7 +48,7 @@ Base game `respond_to_rule[competitor=neighbouring_items,cue=location_cue] + hol
 
 ### [Biological Motion Perception](hedtsk_biological_motion_perception.md)
 
-Base game `respond_to_rule`. Same base game as [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
+Base game `respond_to_rule`. Same base game as [Acceptability Judgment Task](hedtsk_acceptability_judgment.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_biological_motion_perception.html#variation-point-light-walker">Point-Light Walker</a>
 - <a href="hedtsk_biological_motion_perception.html#variation-action-recognition">Action Recognition</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> (base: classify)
@@ -122,7 +130,7 @@ Base game `respond_to_rule[response_demand=withhold_on_some]`. *Must the player 
 
 ### [Imitation-Inhibition](hedtsk_imitation_inhibition.md)
 
-Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
+Base game `respond_to_rule`. Same base game as [Acceptability Judgment Task](hedtsk_acceptability_judgment.md), [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_imitation_inhibition.html#variation-finger-lift-imitation-inhibition">Finger-Lift Imitation-Inhibition</a>
 - <a href="hedtsk_imitation_inhibition.html#variation-kinematic-paradigm-kilner">Kinematic Paradigm (Kilner)</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials); combined with <a href="vocabulary.html#game-produce-movement">produce movement</a> (throughout)
@@ -155,7 +163,7 @@ Base game `respond_to_rule[cue=incentive_cue,rule_asks=detect]`. *Does a cue com
 
 ### [Lexical Decision](hedtsk_lexical_decision.md)
 
-Base game `respond_to_rule`. Same base game as [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md). Every rule takes the default of the game type.
+Base game `respond_to_rule`. Same base game as [Acceptability Judgment Task](hedtsk_acceptability_judgment.md), [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_lexical_decision.html#variation-visual-ldt">Visual LDT</a>
 - <a href="hedtsk_lexical_decision.html#variation-auditory-ldt">Auditory LDT</a>
@@ -825,8 +833,6 @@ Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_be
 Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
 
 - <a href="hedtsk_false_belief.html#variation-unexpected-transfer-story">Unexpected-Transfer Story</a>
-- <a href="hedtsk_false_belief.html#variation-implicit-false-belief-looking-time">Implicit False Belief (Looking Time)</a>
-- <a href="hedtsk_false_belief.html#variation-anticipatory-looking">Anticipatory Looking</a>
 - <a href="hedtsk_false_belief.html#variation-cartoon-story-vignette-tasks">Cartoon/Story Vignette Tasks</a>
 - <a href="hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a>
 - <a href="hedtsk_false_belief.html#variation-competitive-false-belief-deception">Competitive False Belief (Deception)</a> - another game: combined with <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (chained)
@@ -943,7 +949,7 @@ Base game `imagine_action`. Every rule takes the default of the game type.
 
 ## Experience passively
 
-The player takes in what is presented without making a judgment or a choice about it; the measure is the reaction to it. Game type <a href="vocabulary.html#game-experience-passively">experience passively</a>; 6 tasks.
+The player takes in what is presented without making a judgment or a choice about it; the measure is the reaction to it. Game type <a href="vocabulary.html#game-experience-passively">experience passively</a>; 7 tasks.
 
 ### [Affective Picture Viewing](hedtsk_affective_picture_viewing.md)
 
@@ -981,10 +987,8 @@ Base game `experience_passively[report_after=comprehension_question]`. *Is anyth
 
 - <a href="hedtsk_language_comprehension.html#variation-garden-path-reading">Garden-Path Reading</a>
 - <a href="hedtsk_language_comprehension.html#variation-eye-tracking-reading">Eye-Tracking Reading</a>
-- <a href="hedtsk_language_comprehension.html#variation-speed-accuracy-tradeoff-sat-studies">Speed-Accuracy Tradeoff (SAT) Studies</a> - another game: report after: <a href="vocabulary.html#rule-experience-passively-report-after-judgment">judgment</a> (base: comprehension question)
 - <a href="hedtsk_language_comprehension.html#variation-self-paced-reading">Self-Paced Reading</a>
 - <a href="hedtsk_language_comprehension.html#variation-cumulative-self-paced-reading">Cumulative Self-Paced Reading</a>
-- <a href="hedtsk_language_comprehension.html#variation-sentence-maze">Sentence Maze</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout)
 - <a href="hedtsk_language_comprehension.html#variation-cross-modal-self-paced-listening">Cross-Modal Self-Paced Listening</a>
 
 ### [Mismatch Negativity](hedtsk_mismatch_negativity.md)
@@ -1011,6 +1015,14 @@ Base game `experience_passively[instruction=none]{acquisition,extinction}`. *Wha
 - <a href="hedtsk_pavlovian_conditioning.html#variation-generalization-gradient">Generalization Gradient</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-test">test</a>
 - <a href="hedtsk_pavlovian_conditioning.html#variation-instructed-vs-uninstructed">Instructed vs. Uninstructed</a>
 - <a href="hedtsk_pavlovian_conditioning.html#variation-compound-cs-conditioning">Compound CS Conditioning</a>
+
+### [Unexpected Event](hedtsk_unexpected_event.md)
+
+Base game `experience_passively[instruction=none,report_after=none]`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it. *Is anything asked afterwards?* Nothing is asked afterwards.
+
+- <a href="hedtsk_unexpected_event.html#variation-object-persistence">Object Persistence</a>
+- <a href="hedtsk_unexpected_event.html#variation-false-belief-looking-time">False Belief (Looking Time)</a>
+- <a href="hedtsk_unexpected_event.html#variation-anticipatory-looking">Anticipatory Looking</a>
 
 ## Find the way
 

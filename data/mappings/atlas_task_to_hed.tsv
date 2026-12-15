@@ -736,7 +736,7 @@ tsk_4a57abb949e44	symbol-digit substitution	491		paradigm	exact	task	hedtsk_symb
 tsk_4a57abb949e5b	Symptom Checklist-90-Revised 	274	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 trm_5873e2469dd0d	synatcting and semantic fMRI task paradigm	667		imaging_protocol	none						Imaging protocol label, not an experimental paradigm
 trm_4e31d031bc8c2	synchrony judgment task	183	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
-tsk_4a57abb949e7c	syntactic acceptability judgement task	158	3	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
+tsk_4a57abb949e7c	syntactic acceptability judgement task	158	3	paradigm	exact	task	hedtsk_acceptability_judgment	Acceptability Judgment Task			Primary match from hed_task_to_atlas.tsv
 trm_4c8a842512a33	syntactic discrimination	194	2	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4f244a453522b	syntactic task	63		paradigm	related	task	hedtsk_language_comprehension	Language Comprehension Task			Generic syntactic task
 trm_4c8a843d8d352	tactile monitor/discrimination	336	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog

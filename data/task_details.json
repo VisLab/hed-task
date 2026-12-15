@@ -8830,83 +8830,6 @@
         "material": "A story told, read or acted out with pictures or objects, in which a character believes an object is where it no longer is."
       },
       {
-        "variant_id": "hedvar_false_belief__implicit_false_belief_looking_time",
-        "name": "Implicit False Belief (Looking Time)",
-        "description": "Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.",
-        "comparison": "Looking time when the actor searches where the object really is against where the actor should believe it is.",
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual",
-            "auditory"
-          ],
-          "stimulus_type": [
-            "pictures",
-            "text",
-            "real_objects"
-          ],
-          "social_aspect": [
-            "explicit_social_task",
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "eye_tracker"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "infants"
-          ]
-        },
-        "material": "Short staged or filmed scenes in which an actor searches for an object that was moved without the actor's knowledge.",
-        "candidates": [
-          "cand_uncaptured__false_belief_task__implicit_false_belief_looking_time"
-        ]
-      },
-      {
-        "variant_id": "hedvar_false_belief__anticipatory_looking",
-        "name": "Anticipatory Looking",
-        "description": "The participant watches a video of a character whose object is moved while the character is away, and an eye tracker records where the participant looks just before the character acts, instead of a spoken answer.",
-        "comparison": "Looks to the place where the character believes the object is against looks to where it really is.",
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual",
-            "auditory"
-          ],
-          "stimulus_type": [
-            "video"
-          ],
-          "social_aspect": [
-            "explicit_social_task",
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "computer_screen",
-            "eye_tracker"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "children"
-          ]
-        },
-        "material": "A video in which a character reaches for an object that was moved without the character's knowledge.",
-        "candidates": [
-          "cand_solve_problem__answer_form__gaze_prediction"
-        ]
-      },
-      {
         "variant_id": "hedvar_false_belief__cartoon_story_vignette_tasks",
         "name": "Cartoon/Story Vignette Tasks",
         "description": "The false-belief story is given as text, speech or a cartoon strip, and the participant answers a question about what the character believes, instead of watching it acted out with props.",
@@ -9223,34 +9146,6 @@
         ]
       },
       {
-        "title": "Do 15-Month-Old Infants Understand False Beliefs?",
-        "authors": "Onishi, K. H., & Baillargeon, R.",
-        "year": 2005,
-        "journal": "Science",
-        "venue": "Science",
-        "venue_type": "journal",
-        "volume": "308",
-        "issue": "5719",
-        "pages": "255-258",
-        "ids": {
-          "doi": "10.1126/science.1107621",
-          "openalex_id": "W1974955132",
-          "pmid": "15821091",
-          "pmcid": null,
-          "s2_id": "284f1997864fbf90c6d1fabbd429e03ed1713125",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1126/science.1107621",
-        "oa_status": "closed",
-        "citation_string": "Onishi, K. H., & Baillargeon, R. (2005). Do 15-month-old infants understand false beliefs? *Science*, 308(5719), 255-258. [Updated: Baillargeon, R., Scott, R. M., & Bian, L. (2016). Psychological reasoning in infancy. *Annual Review of Psychology*, 67, 159-186.]",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
         "title": "Do humans have two systems to track beliefs and belief-like states?",
         "authors": "Apperly, I. A., & Butterfill, S. A.",
         "year": 2009,
@@ -9271,34 +9166,6 @@
         "url": "https://doi.org/10.1037/a0016923",
         "oa_status": "closed",
         "citation_string": "Apperly, I. A., & Butterfill, S. A. (2009). Do humans have two systems to track beliefs and belief-like states? *Psychological Review*, 116(4), 953-970.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Implicit Theory of Mind - An overview of current replications and non-replications",
-        "authors": "Kulke, L., & Rakoczy, H.",
-        "year": 2018,
-        "journal": "Data in Brief",
-        "venue": "Data in Brief",
-        "venue_type": "journal",
-        "volume": "16",
-        "issue": null,
-        "pages": "101-104",
-        "ids": {
-          "doi": "10.1016/j.dib.2017.11.016",
-          "openalex_id": "W2768085692",
-          "pmid": "29188228",
-          "pmcid": "PMC5694957",
-          "s2_id": "ad269ec1c107267c29d0d33bf4155c46abd1c41b",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1016/j.dib.2017.11.016",
-        "oa_status": "gold",
-        "citation_string": "Kulke, L., & Rakoczy, H. (2018). Implicit Theory of Mind: An overview of current replications and non-replications. *Data in Brief*, 16, 101-104.",
         "source": "crossref",
         "confidence": "high",
         "verified_on": "2026-04-20",
@@ -27879,18 +27746,17 @@
       "Self-Paced Reading"
     ],
     "short_definition": "Reading or listening to sentences, passages or stories; reading times, eye movements or brain responses show how language is understood as it comes in.",
-    "description": "The participant reads or listens to language - single sentences, passages or whole stories - shown all at once, a word or a phrase at a time at the participant's own pace, or heard as continuous speech. Usually no judgment is asked while it runs; a question about the content, or a judgment of acceptability at a signal, may follow. Reading times, eye movements or brain responses at places that are hard to understand, such as a temporarily ambiguous or an unexpected word, are compared with those at easier places, or are related to the language as it unfolds.",
+    "description": "The participant reads or listens to language - single sentences, passages or whole stories - shown all at once, a word or a phrase at a time at the participant's own pace, or heard as continuous speech. No judgment is asked while it runs; a question about the content follows. Reading times, eye movements or brain responses at places that are hard to understand, such as a temporarily ambiguous or an unexpected word, are compared with those at easier places, or are related to the language as it unfolds.",
     "inclusion_test": {
       "procedure": [
         "Sentences, passages or stories are read or heard.",
-        "No judgment is made while they run; a question about the content or a judgment of acceptability may follow."
+        "No judgment is made while they run; a question about the content follows."
       ],
       "manipulations": [
         "Ambiguity type (main verb/reduced relative, NP/S, etc.)",
         "Disambiguation point",
         "Plausibility",
         "Context sentences",
-        "Delay of a response signal after the sentence, where one is used",
         "Syntactic ambiguity at the critical region (reduced relative clause, garden-path)",
         "Semantic plausibility (plausible vs. implausible continuation)",
         "Discourse coherence (coherent vs. incoherent continuation)",
@@ -27913,6 +27779,9 @@
       "comparison": "Places in the language that are hard to understand (ambiguous, implausible or unpredictable) against easier places, or the response at each word against a property of that word."
     },
     "game_type": "experience_passively",
+    "rules": {
+      "report_after": "comprehension_question"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -27925,9 +27794,6 @@
         "name": "Garden-Path Reading",
         "description": "The participant reads sentences that contain a temporary syntactic ambiguity, such as 'The horse raced past the barn fell', at their own pace and answers a question about each one afterwards.",
         "comparison": "Reading at the disambiguating word of an ambiguous sentence against the same place in an unambiguous one.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -27960,9 +27826,6 @@
         "name": "Eye-Tracking Reading",
         "description": "The whole sentence is shown at once and the participant reads it freely while the eyes are tracked, so gaze time at each word and looks back to earlier words are recorded instead of key-press times.",
         "comparison": "Gaze time and looks back at the disambiguating word of an ambiguous sentence against an unambiguous one.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -27992,48 +27855,10 @@
         ]
       },
       {
-        "variant_id": "hedvar_language_comprehension__speed_accuracy_tradeoff_sat_studies",
-        "name": "Speed-Accuracy Tradeoff (SAT) Studies",
-        "description": "The participant reads a sentence and judges whether it is acceptable at a signal that comes at one of several delays after the sentence ends, so accuracy is traced as a function of time.",
-        "comparison": "Judgment accuracy at short against long delays after the sentence, for ambiguous against control sentences.",
-        "rules": {
-          "report_after": "judgment"
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "text"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Written sentences with a temporary syntactic ambiguity (garden-path sentences such as The horse raced past the barn fell), varying in ambiguity type, disambiguation point, plausibility and preceding context.",
-        "hed_process_ids": [
-          "hed_syntactic_parsing",
-          "hed_sentence_comprehension",
-          "hed_reading",
-          "hed_error_detection",
-          "hed_conflict_monitoring"
-        ]
-      },
-      {
         "variant_id": "hedvar_language_comprehension__self_paced_reading",
         "name": "Self-Paced Reading",
         "description": "A sentence or passage is revealed a word or a phrase at a time: each key press shows the next piece and hides the previous one, and the time between presses is the reading time. A question follows each item.",
         "comparison": "Reading time at the critical word or phrase against the same place in a control sentence.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -28065,9 +27890,6 @@
         "name": "Cumulative Self-Paced Reading",
         "description": "As in self-paced reading, each key press shows the next word or phrase, but the earlier words stay on screen so the reader can look back at them.",
         "comparison": "Reading time at the critical region against a control sentence, with the earlier words still visible.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -28098,54 +27920,10 @@
         ]
       },
       {
-        "variant_id": "hedvar_language_comprehension__maze",
-        "name": "Sentence Maze",
-        "description": "At every position two words are shown, one that continues the sentence correctly and one that does not, and the participant picks the correct one, so choice time replaces reading time.",
-        "comparison": "Choice time at a critical word against the same place in a control sentence.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "A two-alternative continuation choice at every word."
-          }
-        ],
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "text"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Sentences or passages revealed one word or phrase at a time, with a comprehension question after each.",
-        "hed_process_ids": [
-          "hed_discourse_processing",
-          "hed_semantic_processing",
-          "hed_lexical_access",
-          "hed_word_recognition"
-        ]
-      },
-      {
         "variant_id": "hedvar_language_comprehension__cross_modal_self_paced_listening",
         "name": "Cross-Modal Self-Paced Listening",
         "description": "The sentence is spoken in segments; each key press plays the next segment, and the time between presses is the listening time.",
         "comparison": "Listening time at the critical segment against the same place in a control sentence.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -28491,34 +28269,6 @@
         "url": "https://doi.org/10.1016/j.cognition.2013.02.013",
         "oa_status": "hybrid",
         "citation_string": "Smith, N. J., & Levy, R. (2013). The effect of word predictability on reading time is logarithmic. Cognition, 128(3), 302-319.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Maze Made Easy: Better and easier measurement of incremental processing difficulty",
-        "authors": "Boyce, V., Futrell, R., & Levy, R. P.",
-        "year": 2020,
-        "journal": "Journal of Memory and Language",
-        "venue": "Journal of Memory and Language",
-        "venue_type": "journal",
-        "volume": "111",
-        "issue": null,
-        "pages": "104082",
-        "ids": {
-          "doi": "10.1016/j.jml.2019.104082",
-          "openalex_id": "W2995543961",
-          "pmid": null,
-          "pmcid": null,
-          "s2_id": "d1fb137d3f90827dea58160166c6587ecde2cc56",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1016/j.jml.2019.104082",
-        "oa_status": "green",
-        "citation_string": "Boyce, V., Futrell, R., & Levy, R. P. (2020). Maze made easy: Better and easier measurement of incremental processing difficulty. Journal of Memory and Language, 111, 104082.",
         "source": "crossref",
         "confidence": "high",
         "verified_on": "2026-04-20",
@@ -45090,5 +44840,403 @@
       "hed_motor_preparation"
     ],
     "references": []
+  },
+  {
+    "hedtsk_id": "hedtsk_unexpected_event",
+    "canonical_name": "Unexpected Event Task",
+    "aliases": [
+      "Violation of Expectation Paradigm",
+      "Violation-of-Expectation Task",
+      "VOE"
+    ],
+    "short_definition": "Watching events, some of which break what the participant should expect from what they know about objects, number or other people, while looking or a brain response is recorded; no answer is asked.",
+    "description": "The participant, most often an infant, watches events acted out or on a screen. Some events keep what the participant should expect from what they already know, and others break it: a hidden object that seems to have vanished, a count that comes out wrong, or a person who searches where they could not know an object is. No question is asked and no answer is given; how long or where the participant looks, or a brain response, is the measure. It differs from the Mismatch Negativity Task in where the expectation comes from: there it is built within the task by repeating one event, and the deviant is rare; here it comes from what the participant already knows, and the unexpected event is shown about as often as the expected one.",
+    "inclusion_test": {
+      "procedure": [
+        "The participant watches events, acted out or on a screen; nothing is asked.",
+        "Some events break what the participant should expect, and others keep it.",
+        "Looking time, where the participant looks, or a brain response is recorded."
+      ],
+      "manipulations": [
+        "Expected against unexpected event",
+        "Domain of the expectation (objects, number, other people's beliefs or goals)",
+        "Whether the person in the scene saw what happened (true against false belief)",
+        "Looking after the event against looking before it (anticipatory looking)"
+      ],
+      "measurements": [
+        "Looking time at each event",
+        "Proportion of anticipatory looks to each place",
+        "Brain responses to expected and unexpected events"
+      ],
+      "comparison": "Events that break what the participant should expect against events that keep it."
+    },
+    "game_type": "experience_passively",
+    "rules": {
+      "instruction": "none",
+      "report_after": "none"
+    },
+    "motivators": {
+      "incentive": [
+        "nothing_asked"
+      ]
+    },
+    "task_facets": {},
+    "variants": [
+      {
+        "variant_id": "hedvar_unexpected_event__original_form",
+        "name": "Object Persistence",
+        "description": "An object is hidden behind a screen. The infant then sees an event that could happen only if the hidden object had stopped existing, such as a screen that rotates back through the space the object fills, or a matching event that respects the object, such as a screen that stops against it. How long the infant looks at each event is recorded.",
+        "comparison": "Looking time at the impossible event against the possible one.",
+        "note": "Added 2026-12-15 with the task; the classic study is Baillargeon, Spelke and Wasserman (1985, Cognition), not yet checked or added as a reference.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "real_objects"
+          ],
+          "task_io_device": [
+            "eye_tracker"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "infants"
+          ]
+        },
+        "material": "Live or filmed events with real objects and a moving screen.",
+        "hed_process_ids": [
+          "hed_visual_working_memory"
+        ]
+      },
+      {
+        "variant_id": "hedvar_unexpected_event__false_belief_looking_time",
+        "name": "False Belief (Looking Time)",
+        "description": "Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.",
+        "comparison": "Looking time when the actor searches where the object really is against where the actor should believe it is.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "real_objects"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "eye_tracker"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "infants"
+          ]
+        },
+        "material": "Short staged or filmed scenes in which an actor searches for an object that was moved without the actor's knowledge.",
+        "hed_process_ids": [
+          "hed_perspective_taking",
+          "hed_self_other_distinction",
+          "hed_social_perception"
+        ],
+        "candidates": [
+          "cand_uncaptured__false_belief_task__implicit_false_belief_looking_time"
+        ]
+      },
+      {
+        "variant_id": "hedvar_unexpected_event__anticipatory_looking",
+        "name": "Anticipatory Looking",
+        "description": "The participant watches a video of a character whose object is moved while the character is away, and an eye tracker records where the participant looks just before the character acts, instead of a spoken answer.",
+        "comparison": "Looks to the place where the character believes the object is against looks to where it really is.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "video"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "eye_tracker"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "children"
+          ]
+        },
+        "material": "A video in which a character reaches for an object that was moved without the character's knowledge.",
+        "candidates": [
+          "cand_solve_problem__answer_form__gaze_prediction"
+        ],
+        "hed_process_ids": [
+          "hed_perspective_taking",
+          "hed_self_other_distinction",
+          "hed_social_perception"
+        ],
+        "note": "Placed here 2026-12-15 as a guess: it measures where the participant looks before the event, not the reaction after it."
+      }
+    ],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "oddball_and_vigilance",
+        "role": "primary",
+        "confidence": "review",
+        "rationale": "Events that break an expectation against events that keep it"
+      },
+      {
+        "family_id": "social_cognition_and_games",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "The false-belief variations, moved from the False Belief Task on 2026-12-15"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_visual_perception"
+    ],
+    "references": [
+      {
+        "title": "Do 15-Month-Old Infants Understand False Beliefs?",
+        "authors": "Onishi, K. H., & Baillargeon, R.",
+        "year": 2005,
+        "journal": "Science",
+        "venue": "Science",
+        "venue_type": "journal",
+        "volume": "308",
+        "issue": "5719",
+        "pages": "255-258",
+        "ids": {
+          "doi": "10.1126/science.1107621",
+          "openalex_id": "W1974955132",
+          "pmid": "15821091",
+          "pmcid": null,
+          "s2_id": "284f1997864fbf90c6d1fabbd429e03ed1713125",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1126/science.1107621",
+        "oa_status": "closed",
+        "citation_string": "Onishi, K. H., & Baillargeon, R. (2005). Do 15-month-old infants understand false beliefs? *Science*, 308(5719), 255-258. [Updated: Baillargeon, R., Scott, R. M., & Bian, L. (2016). Psychological reasoning in infancy. *Annual Review of Psychology*, 67, 159-186.]",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Implicit Theory of Mind - An overview of current replications and non-replications",
+        "authors": "Kulke, L., & Rakoczy, H.",
+        "year": 2018,
+        "journal": "Data in Brief",
+        "venue": "Data in Brief",
+        "venue_type": "journal",
+        "volume": "16",
+        "issue": null,
+        "pages": "101-104",
+        "ids": {
+          "doi": "10.1016/j.dib.2017.11.016",
+          "openalex_id": "W2768085692",
+          "pmid": "29188228",
+          "pmcid": "PMC5694957",
+          "s2_id": "ad269ec1c107267c29d0d33bf4155c46abd1c41b",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.dib.2017.11.016",
+        "oa_status": "gold",
+        "citation_string": "Kulke, L., & Rakoczy, H. (2018). Implicit Theory of Mind: An overview of current replications and non-replications. *Data in Brief*, 16, 101-104.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "hedtsk_id": "hedtsk_acceptability_judgment",
+    "canonical_name": "Acceptability Judgment Task",
+    "aliases": [
+      "Grammaticality Judgment Task",
+      "Sentence Acceptability Judgment",
+      "Maze Task"
+    ],
+    "short_definition": "Judging whether each sentence, or each word that continues a sentence, is acceptable.",
+    "description": "The participant reads or hears sentences and judges whether each is acceptable - grammatical and sensible - or, at each position of a sentence, which of two words continues it. The judgment is scored, and its accuracy and speed are compared between sentences that are hard to accept (ill-formed, ambiguous or implausible) and control sentences. A response signal at a set delay can trace how accuracy grows with time.",
+    "inclusion_test": {
+      "procedure": [
+        "Sentences are read or heard, whole or a word at a time.",
+        "The participant judges whether each sentence, or each word that continues it, is acceptable."
+      ],
+      "manipulations": [
+        "Grammaticality (well-formed vs. ill-formed)",
+        "Plausibility",
+        "Syntactic ambiguity",
+        "Delay of a response signal after the sentence",
+        "Judgment of the whole sentence vs. a choice at every word"
+      ],
+      "measurements": [
+        "Judgment accuracy",
+        "Judgment time",
+        "Accuracy as a function of response-signal delay",
+        "Choice time at each word"
+      ],
+      "comparison": "Judgments of sentences or continuations that are hard to accept (ill-formed, ambiguous or implausible) against control sentences."
+    },
+    "game_type": "respond_to_rule",
+    "motivators": {
+      "incentive": [
+        "instructions_only"
+      ]
+    },
+    "task_facets": {},
+    "variants": [
+      {
+        "variant_id": "hedvar_acceptability_judgment__original_form",
+        "name": "Acceptability Judgment",
+        "description": "Each sentence is read or heard, and the participant presses one key if it is acceptable - grammatical and sensible - and another if it is not.",
+        "comparison": "Judgments of ill-formed or implausible sentences against well-formed control sentences, in accuracy and speed.",
+        "note": "Added 2026-12-15 with the task; no reference checked yet.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "text",
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Sentences, some of them ungrammatical or implausible.",
+        "hed_process_ids": [
+          "hed_syntactic_parsing",
+          "hed_sentence_comprehension"
+        ]
+      },
+      {
+        "variant_id": "hedvar_acceptability_judgment__speed_accuracy_tradeoff",
+        "name": "Speed-Accuracy Tradeoff (SAT) Studies",
+        "description": "The participant reads a sentence and judges whether it is acceptable at a signal that comes at one of several delays after the sentence ends, so accuracy is traced as a function of time.",
+        "comparison": "Judgment accuracy at short against long delays after the sentence, for ambiguous against control sentences.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "text"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Written sentences with a temporary syntactic ambiguity (garden-path sentences such as The horse raced past the barn fell), varying in ambiguity type, disambiguation point, plausibility and preceding context.",
+        "hed_process_ids": [
+          "hed_syntactic_parsing",
+          "hed_sentence_comprehension",
+          "hed_reading",
+          "hed_error_detection",
+          "hed_conflict_monitoring"
+        ]
+      },
+      {
+        "variant_id": "hedvar_acceptability_judgment__maze",
+        "name": "Sentence Maze",
+        "description": "At every position two words are shown, one that continues the sentence correctly and one that does not, and the participant picks the correct one, so choice time replaces reading time.",
+        "comparison": "Choice time at a critical word against the same place in a control sentence.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "text"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Sentences or passages revealed one word or phrase at a time, with a comprehension question after each.",
+        "hed_process_ids": [
+          "hed_discourse_processing",
+          "hed_semantic_processing",
+          "hed_lexical_access",
+          "hed_word_recognition"
+        ],
+        "note": "Moved 2026-12-15; rule_asks classify (picking the word that fits) is a guess, compare would also do."
+      }
+    ],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "language",
+        "role": "primary",
+        "confidence": "high",
+        "rationale": "Judge whether sentences are acceptable"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_language_comprehension"
+    ],
+    "references": [
+      {
+        "title": "Maze Made Easy: Better and easier measurement of incremental processing difficulty",
+        "authors": "Boyce, V., Futrell, R., & Levy, R. P.",
+        "year": 2020,
+        "journal": "Journal of Memory and Language",
+        "venue": "Journal of Memory and Language",
+        "venue_type": "journal",
+        "volume": "111",
+        "issue": null,
+        "pages": "104082",
+        "ids": {
+          "doi": "10.1016/j.jml.2019.104082",
+          "openalex_id": "W2995543961",
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": "d1fb137d3f90827dea58160166c6587ecde2cc56",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.jml.2019.104082",
+        "oa_status": "green",
+        "citation_string": "Boyce, V., Futrell, R., & Levy, R. P. (2020). Maze made easy: Better and easier measurement of incremental processing difficulty. Journal of Memory and Language, 111, 104082.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      }
+    ]
   }
 ]

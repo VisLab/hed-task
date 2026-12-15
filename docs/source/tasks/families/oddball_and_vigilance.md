@@ -3,7 +3,7 @@
 
 A long stream of stimuli contains rare targets or deviants; detection, false alarms, response variability or the evoked response to the rare event are the measures.
 
-This family contains 5 tasks and cross-lists 1 more.
+This family contains 6 tasks and cross-lists 1 more.
 
 ## [AX Continuous Performance](../hedtsk_ax_continuous_performance.md)
 
@@ -25,6 +25,10 @@ Responding as quickly as possible to a stimulus that appears at random intervals
 
 A rapid stream of items at one place with one or more targets; how well a second target is reported shortly after a first shows how attention is allocated in time. Engages <span class="pop" tabindex="0">7 processes<span class="pop-card"><span><a href="../../processes/selective_and_sustained_attention.html#hed-temporal-attention">Temporal attention</a></span><span><a href="../../processes/selective_and_sustained_attention.html#hed-selective-attention">Selective attention</a></span><span><a href="../../processes/selective_and_sustained_attention.html#hed-sustained-attention">Sustained attention</a></span><span><a href="../../processes/reasoning_and_problem_solving.html#hed-categorization">Categorization</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-attentional-awareness">Attentional awareness</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-perceptual-awareness">Perceptual awareness</a></span><span><a href="../../processes/short_term_and_working_memory.html#hed-working-memory-updating">Working memory updating</a></span></span></span>. <span class="pop" tabindex="0">7 aliases<span class="pop-card"><span>RSVP Task</span><span>Attentional Blink Task</span><span>AB Task</span><span>RSVP Attentional Blink</span><span>RSVP Target Detection</span><span>RSVP Stream Task</span><span>Dual-Target RSVP</span></span></span>, <span class="pop" tabindex="0">9 variants<span class="pop-card"><span><a href="../hedtsk_rapid_serial_visual_presentation.html#variation-dual-target-rsvp">Dual-Target RSVP</a></span><span><a href="../hedtsk_rapid_serial_visual_presentation.html#variation-emotion-induced-blindness">Emotion-Induced Blindness</a></span><span><a href="../hedtsk_rapid_serial_visual_presentation.html#variation-rapid-scene-categorization">Rapid Scene Categorization</a></span><span><a href="../hedtsk_rapid_serial_visual_presentation.html#variation-rsvp-image-triage-bci">RSVP Image Triage (BCI)</a></span><span><a href="../hedtsk_rapid_serial_visual_presentation.html#variation-whole-report-rsvp">Whole-Report RSVP</a></span><span><a href="../hedtsk_rapid_serial_visual_presentation.html#variation-rsvp-with-task-switch">RSVP with Task Switch</a></span><span><a href="../hedtsk_rapid_serial_visual_presentation.html#variation-detection-vs-identification">Detection vs. Identification</a></span><span><a href="../hedtsk_rapid_serial_visual_presentation.html#variation-cross-modal-attentional-blink">Cross-Modal Attentional Blink</a></span><span><a href="../hedtsk_rapid_serial_visual_presentation.html#variation-emotional-attentional-blink">Emotional Attentional Blink</a></span></span></span>, also filed under <span class="pop" tabindex="0">1 other family<span class="pop-card"><span><a href="../families/visual_search_and_tracking.html">Visual search and tracking tasks</a></span></span></span>.
 
+## [Unexpected Event](../hedtsk_unexpected_event.md)
+
+Watching events, some of which break what the participant should expect from what they know about objects, number or other people, while looking or a brain response is recorded; no answer is asked. Engages <span class="pop" tabindex="0">1 process<span class="pop-card"><span><a href="../../processes/face_and_object_perception.html#hed-visual-perception">Visual perception</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>Violation of Expectation Paradigm</span><span>Violation-of-Expectation Task</span><span>VOE</span></span></span>, <span class="pop" tabindex="0">3 variants<span class="pop-card"><span><a href="../hedtsk_unexpected_event.html#variation-object-persistence">Object Persistence</a></span><span><a href="../hedtsk_unexpected_event.html#variation-false-belief-looking-time">False Belief (Looking Time)</a></span><span><a href="../hedtsk_unexpected_event.html#variation-anticipatory-looking">Anticipatory Looking</a></span></span></span>, also filed under <span class="pop" tabindex="0">1 other family<span class="pop-card"><span><a href="../families/social_cognition_and_games.html">Social cognition and social choice tasks</a></span></span></span>.
+
 ## Also filed here
 
 These tasks are filed under another family and cross-listed here; the note says why.
@@ -43,6 +47,7 @@ the alternative or the doubt. Comments go to the
 
 | Task | Membership | Note |
 |---|---|---|
+| [Unexpected Event](../hedtsk_unexpected_event.md) | filed here | Events that break an expectation against events that keep it |
 | [Go/No-Go](../hedtsk_go_no_go.md) | cross-listed | From the Sustained Attention to Response Task, merged into this task on 2026-12-13 |
 
 ```{toctree}
@@ -54,4 +59,5 @@ Mismatch Negativity <../hedtsk_mismatch_negativity>
 Oddball <../hedtsk_oddball>
 Psychomotor Vigilance <../hedtsk_psychomotor_vigilance>
 Rapid Serial Visual Presentation <../hedtsk_rapid_serial_visual_presentation>
+Unexpected Event <../hedtsk_unexpected_event>
 ```

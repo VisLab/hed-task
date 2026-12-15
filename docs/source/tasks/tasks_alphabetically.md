@@ -1,6 +1,6 @@
 # Tasks and variants alphabetically
 
-All 97 tasks and 562 variants in name order, one sentence each. A
+All 99 tasks and 564 variants in name order, one sentence each. A
 variant links to its row on its task's page. [Tasks by base task](by_base_task.md) lists
 the same variants under their task, and [Tasks by family](tasks_by_family.md) groups the
 tasks by family.
@@ -14,6 +14,8 @@ tasks by family.
 
 - <a href="hedtsk_visual_search.html#variation-absent-trials-and-target-present-absent-ratio">Absent Trials and Target-Present/Absent Ratio</a>, variant of [Visual Search Task](hedtsk_visual_search.md): The participant searches arrays for a target and says whether it is there.
 - <a href="hedtsk_wason_selection.html#variation-abstract-selection">Abstract Selection</a>, variant of [Wason Selection Task](hedtsk_wason_selection.md): Four cards show A, B, 2 and 7 on their visible side and the rule says: if a card has an A on one side, it has a 2 on the other.
+- <a href="hedtsk_acceptability_judgment.html#variation-acceptability-judgment">Acceptability Judgment</a>, variant of [Acceptability Judgment Task](hedtsk_acceptability_judgment.md): Added 2026-12-15 with the task; no reference checked yet.
+- [Acceptability Judgment Task](hedtsk_acceptability_judgment.md): Judging whether each sentence, or each word that continues a sentence, is acceptable.
 - <a href="hedtsk_verbal_fluency.html#variation-action-verb-fluency">Action / Verb Fluency</a>, variant of [Verbal Fluency Task](hedtsk_verbal_fluency.md): The participant says as many verbs as they can, for things that people can do, in a fixed time.
 - <a href="hedtsk_biological_motion_perception.html#variation-action-recognition">Action Recognition</a>, variant of [Biological Motion Perception Task](hedtsk_biological_motion_perception.md): A point-light figure performs one of several actions, such as walking, running or dancing, and the participant names the action or chooses it from a list.
 - <a href="hedtsk_oddball.html#variation-active-counting-vs-button-press-response">Active Counting vs. Button-Press Response</a>, variant of [Oddball Task](hedtsk_oddball.md): The participant keeps a silent count of the rare tones and reports the total at the end, instead of pressing a key to each one.
@@ -39,7 +41,7 @@ tasks by family.
 - <a href="hedtsk_attention_network.html#variation-ant-with-emotional-stimuli">ANT with Emotional Stimuli</a>, variant of [Attention Network Task](hedtsk_attention_network.md): The participant reports the direction of a central arrow among flanking arrows, but emotional pictures or faces serve as the cues or replace the neutral items beside the target.
 - <a href="hedtsk_attention_network.html#variation-ant-i-callejas-et-al">ANT-I (Callejas et al.)</a>, variant of [Attention Network Task](hedtsk_attention_network.md): The participant reports the direction of a central arrow among flanking arrows.
 - [Anti-Saccade Task](hedtsk_anti_saccade.md): Looking away from a suddenly appearing peripheral stimulus, against looking toward it; errors toward the stimulus and their latencies measure voluntary control over reflexive eye movements.
-- <a href="hedtsk_false_belief.html#variation-anticipatory-looking">Anticipatory Looking</a>, variant of [False Belief Task](hedtsk_false_belief.md): The participant watches a video of a character whose object is moved while the character is away, and an eye tracker records where the participant looks just before the character acts, instead of a spoken answer.
+- <a href="hedtsk_unexpected_event.html#variation-anticipatory-looking">Anticipatory Looking</a>, variant of [Unexpected Event Task](hedtsk_unexpected_event.md): Placed here 2026-12-15 as a guess: it measures where the participant looks before the event, not the reaction after it.
 - <a href="hedtsk_effort_based_decision_making.html#variation-apple-gathering">Apple-Gathering</a>, variant of [Effort-Based Decision-Making Task](hedtsk_effort_based_decision_making.md): The participant presses to pick apples from a tree; each press yields fewer apples than the last, and at any time they may leave for a new tree at the cost of travel time.
 - <a href="hedtsk_mental_arithmetic.html#variation-arithmetic-under-time-pressure-and-evaluation">Arithmetic under Time Pressure and Evaluation</a>, variant of [Mental Arithmetic Task](hedtsk_mental_arithmetic.md): Problems are given under a tight time limit; the participant gets feedback on errors and is watched by an observer or shown how other people scored, in order to put them under stress.
 - <a href="hedtsk_serial_reaction_time.html#variation-arm-reaching-foot-stepping-srtt">Arm-Reaching/Foot-Stepping SRTT</a>, variant of [Serial Reaction Time Task](hedtsk_serial_reaction_time.md): The responses are reaches to targets or steps onto floor pads instead of finger presses, as the targets light up in a repeating sequence or a random order.
@@ -258,6 +260,7 @@ tasks by family.
 - <a href="hedtsk_paired_associates_learning.html#variation-face-name-paired-associates">Face-Name Paired Associates</a>, variant of [Paired Associates Learning Task](hedtsk_paired_associates_learning.md): Each pair is a face photograph and a name.
 - <a href="hedtsk_weapons_identification.html#variation-face-prime-weapons-identification">Face-Prime Weapons Identification</a>, variant of [Weapons Identification Task](hedtsk_weapons_identification.md): A Black or a White face is flashed briefly and replaced by a picture of a weapon or a tool.
 - <a href="hedtsk_stroop.html#variation-face-word-stroop">Face-Word Stroop</a>, variant of [Stroop Task](hedtsk_stroop.md): An emotion word is written across a face showing an expression; the participant names the expression by key press and ignores the word, or the reverse.
+- <a href="hedtsk_unexpected_event.html#variation-false-belief-looking-time">False Belief (Looking Time)</a>, variant of [Unexpected Event Task](hedtsk_unexpected_event.md): Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.
 - [False Belief Task](hedtsk_false_belief.md): Judging what a character believes or will do when the character's belief differs from reality; correct predictions index mentalizing.
 - <a href="hedtsk_face_processing.html#variation-familiar-vs-unfamiliar-faces">Familiar vs. Unfamiliar Faces</a>, variant of [Face Processing Task](hedtsk_face_processing.md): Some of the faces are of people the participant knows or of famous people, and the others are strangers.
 - <a href="hedtsk_visual_search.html#variation-feature-and-conjunction-search">Feature and Conjunction Search</a>, variant of [Visual Search Task](hedtsk_visual_search.md): An array of shapes or letters is shown.
@@ -317,7 +320,6 @@ tasks by family.
 - <a href="hedtsk_picture_naming.html#variation-immediate-picture-naming">Immediate Picture Naming</a>, variant of [Picture Naming Task](hedtsk_picture_naming.md): Line drawings or photographs of common objects appear one at a time and the participant names each one aloud as fast as possible.
 - [Implicit Association Task](hedtsk_implicit_association.md): Sorting items from two concepts and two attributes under pairings that fit or oppose the participant's associations; the difference in speed measures the strength of those associations.
 - <a href="hedtsk_emotion_regulation.html#variation-implicit-emotion-regulation">Implicit Emotion Regulation</a>, variant of [Emotion Regulation Task](hedtsk_emotion_regulation.md): No instruction to regulate is given.
-- <a href="hedtsk_false_belief.html#variation-implicit-false-belief-looking-time">Implicit False Belief (Looking Time)</a>, variant of [False Belief Task](hedtsk_false_belief.md): Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.
 - [Incentive Delay Task](hedtsk_incentive_delay.md): A cue says what can be won or lost on the trial, and a fast enough response to the target that follows earns it; responses and brain activity after cues that promise something, against neutral cues, show the anticipation of reward.
 - <a href="hedtsk_paired_associates_learning.html#variation-incidental-vs-intentional-encoding">Incidental vs. Intentional Encoding</a>, variant of [Paired Associates Learning Task](hedtsk_paired_associates_learning.md): In one condition the participant rates how well the two words of each pair fit together, not knowing that a memory test will follow.
 - <a href="hedtsk_self_referential_encoding.html#variation-incidental-vs-intentional-encoding">Incidental vs. Intentional Encoding</a>, variant of [Self-Referential Encoding Task](hedtsk_self_referential_encoding.md): The participant judges trait words for whether they describe themselves, and is told that a memory test will follow and to try to remember the words.
@@ -428,6 +430,7 @@ tasks by family.
 
 - <a href="hedtsk_picture_naming.html#variation-object-action-naming">Object + Action Naming</a>, variant of [Picture Naming Task](hedtsk_picture_naming.md): Pictures of actions are named with a verb and pictures of objects with a noun, in separate or mixed blocks.
 - <a href="hedtsk_recognition_memory.html#variation-object-mst">Object MST</a>, variant of [Recognition Memory Task](hedtsk_recognition_memory.md): Pictures of everyday objects are shown one at a time and the participant makes a quick judgment about each, not knowing that a memory test will follow.
+- <a href="hedtsk_unexpected_event.html#variation-object-persistence">Object Persistence</a>, variant of [Unexpected Event Task](hedtsk_unexpected_event.md): Added 2026-12-15 with the task; the classic study is Baillargeon, Spelke and Wasserman (1985, Cognition), not yet checked or added as a reference.
 - <a href="hedtsk_posner_spatial_cueing.html#variation-object-based-cueing">Object-Based Cueing</a>, variant of [Posner Spatial Cueing Task](hedtsk_posner_spatial_cueing.md): Two elongated bars are shown, and a cue flashes at one end of one bar.
 - <a href="hedtsk_paired_associates_learning.html#variation-object-location-pairs">Object-Location Pairs</a>, variant of [Paired Associates Learning Task](hedtsk_paired_associates_learning.md): Objects are shown at positions on the screen or in a scene.
 - [Oddball Task](hedtsk_oddball.md): A stream of standard items with rare deviants or targets; the larger brain response to the rare items shows attention and updating of expectations.
@@ -574,7 +577,7 @@ tasks by family.
 - <a href="hedtsk_priming.html#variation-semantic-priming">Semantic Priming</a>, variant of [Priming Task](hedtsk_priming.md): A prime word is shown and then a target word or nonword, and the participant decides whether the target is a real word.
 - [Sensory Masking Task](hedtsk_sensory_masking.md): Reporting a target, seen or heard, that is made hard to perceive by a mask, noise or suppression, or by being brief or faint; how often it is perceived shows what it takes for a stimulus to reach awareness.
 - <a href="hedtsk_priming.html#variation-sentence-context-priming">Sentence Context Priming</a>, variant of [Priming Task](hedtsk_priming.md): A sentence frame is shown in place of a prime word, and the participant decides whether the word or nonword that follows is a real word; the word either fits the sentence or does not.
-- <a href="hedtsk_language_comprehension.html#variation-sentence-maze">Sentence Maze</a>, variant of [Language Comprehension Task](hedtsk_language_comprehension.md): At every position two words are shown, one that continues the sentence correctly and one that does not, and the participant picks the correct one, so choice time replaces reading time.
+- <a href="hedtsk_acceptability_judgment.html#variation-sentence-maze">Sentence Maze</a>, variant of [Acceptability Judgment Task](hedtsk_acceptability_judgment.md): Moved 2026-12-15; rule_asks classify (picking the word that fits) is a guess, compare would also do.
 - <a href="hedtsk_autobiographical_memory.html#variation-sentence-cue-variant">Sentence-Cue Variant</a>, variant of [Autobiographical Memory Task](hedtsk_autobiographical_memory.md): A sentence stem such as 'A time when I felt proud was...' is shown in place of a single word, and the participant completes it with a personal memory.
 - <a href="hedtsk_artificial_grammar_learning.html#variation-sequential-agl">Sequential AGL</a>, variant of [Artificial Grammar Learning Task](hedtsk_artificial_grammar_learning.md): Each string arrives one letter at a time at a set pace, and the participant responds to each letter or predicts the next, so what is learned is which letter may follow which.
 - <a href="hedtsk_rhythmic_movement.html#variation-sequential-multi-finger">Sequential Multi-Finger</a>, variant of [Rhythmic Movement Task](hedtsk_rhythmic_movement.md): A fixed order of fingers, such as index, middle, ring, little, is tapped over and over on a row of keys, instead of one finger repeating.
@@ -612,7 +615,7 @@ tasks by family.
 - <a href="hedtsk_source_memory.html#variation-spatial-source-monitoring">Spatial Source Monitoring</a>, variant of [Source Memory Task](hedtsk_source_memory.md): Each item is studied at one of several positions on the screen, or in one of several places, and the participant later says where it was.
 - <a href="hedtsk_stroop.html#variation-spatial-stroop">Spatial Stroop</a>, variant of [Stroop Task](hedtsk_stroop.md): A direction word or arrow appears at a position on the screen; the participant reports the position by key press and ignores the meaning, or the reverse.
 - <a href="hedtsk_sensory_masking.html#variation-speech-in-noise">Speech-in-noise</a>, variant of [Sensory Masking Task](hedtsk_sensory_masking.md): The participant listens to spoken words or sentences played in noise and says or chooses what was said.
-- <a href="hedtsk_language_comprehension.html#variation-speed-accuracy-tradeoff-sat-studies">Speed-Accuracy Tradeoff (SAT) Studies</a>, variant of [Language Comprehension Task](hedtsk_language_comprehension.md): The participant reads a sentence and judges whether it is acceptable at a signal that comes at one of several delays after the sentence ends, so accuracy is traced as a function of time.
+- <a href="hedtsk_acceptability_judgment.html#variation-speed-accuracy-tradeoff-sat-studies">Speed-Accuracy Tradeoff (SAT) Studies</a>, variant of [Acceptability Judgment Task](hedtsk_acceptability_judgment.md): The participant reads a sentence and judges whether it is acceptable at a signal that comes at one of several delays after the sentence ends, so accuracy is traced as a function of time.
 - <a href="hedtsk_memory_span.html#variation-spoken-digit-span">Spoken Digit Span</a>, variant of [Memory Span Task](hedtsk_memory_span.md): The examiner reads out digits at about one a second and the participant says them back at once in the same order, or in the backward version in reverse.
 - <a href="hedtsk_mental_arithmetic.html#variation-spoken-problems">Spoken Problems</a>, variant of [Mental Arithmetic Task](hedtsk_mental_arithmetic.md): Each problem is read aloud to the participant, who works out the answer in their head and gives it, so the numbers have to be kept in mind while they are being calculated.
 - <a href="hedtsk_phonological_awareness.html#variation-spoonerisms">Spoonerisms</a>, variant of [Phonological Awareness Task](hedtsk_phonological_awareness.md): Two spoken words are heard and the participant swaps their first sounds and says the two new words.
@@ -685,6 +688,7 @@ tasks by family.
 
 - [Ultimatum Game Task](hedtsk_ultimatum_game.md): A proposer offers a division of a sum and a responder accepts or rejects it; rejection of unfair offers indexes inequity aversion and costly punishment.
 - <a href="hedtsk_ultimatum_game.html#variation-ultimatum-with-earned-vs-windfall-endowment">Ultimatum with Earned vs. Windfall Endowment</a>, variant of [Ultimatum Game Task](hedtsk_ultimatum_game.md): The proposer either earns the sum in a prior task or is simply given it, and then the same game is played.
+- [Unexpected Event Task](hedtsk_unexpected_event.md): Watching events, some of which break what the participant should expect from what they know about objects, number or other people, while looking or a brain response is recorded; no answer is asked.
 - <a href="hedtsk_false_belief.html#variation-unexpected-transfer-story">Unexpected-Transfer Story</a>, variant of [False Belief Task](hedtsk_false_belief.md): A child is told or shown a story, with pictures or objects, in which a character puts an object in one place and leaves; the object is moved while the character is away, and the child is asked where the character will look for it.
 - <a href="hedtsk_rhythmic_movement.html#variation-unimanual-vs-bimanual">Unimanual vs. Bimanual</a>, variant of [Rhythmic Movement Task](hedtsk_rhythmic_movement.md): Both hands tap at once, in unison or alternating, instead of one hand tapping alone.
 - <a href="hedtsk_task_switching.html#variation-univalent-vs-bivalent-stimuli">Univalent vs. Bivalent Stimuli</a>, variant of [Task Switching Task](hedtsk_task_switching.md): Some stimuli afford only one of the tasks (a letter alone, a digit alone) and others afford both (a letter and a digit together); a cue says which task to do.
@@ -738,6 +742,7 @@ tasks by family.
 :maxdepth: 1
 
 AX Continuous Performance <hedtsk_ax_continuous_performance>
+Acceptability Judgment <hedtsk_acceptability_judgment>
 Affective Picture Viewing <hedtsk_affective_picture_viewing>
 Animated Shapes <hedtsk_animated_shapes>
 Anti-Saccade <hedtsk_anti_saccade>
@@ -827,6 +832,7 @@ Trail Making <hedtsk_trail_making>
 Trust Game <hedtsk_trust_game>
 Two-Stage Decision <hedtsk_two_stage_decision>
 Ultimatum Game <hedtsk_ultimatum_game>
+Unexpected Event <hedtsk_unexpected_event>
 Useful Field of View <hedtsk_useful_field_of_view>
 Verb Generation <hedtsk_verb_generation>
 Verbal Fluency <hedtsk_verbal_fluency>
