@@ -133,7 +133,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [temporal discounting task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e98)
 
-- CogPO: [Delay Discounting Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Delay_Discounting_Task_Paradigm)
+- BrainMap: [Delay Discounting](https://www.brainmap.org/taxonomy/paradigms/Delay_Discounting.html) (provisional); CogPO: [Delay Discounting Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Delay_Discounting_Task_Paradigm)
 
 ### Datasets
 

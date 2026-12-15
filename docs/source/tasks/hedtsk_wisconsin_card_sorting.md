@@ -184,7 +184,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [Wisconsin card sorting test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949f21)
 
-- CogPO: [Wisconsin Card Sorting Test Paradigm](http://www.wiki.cogpo.org/index.php?title=Wisconsin_Card_Sorting_Test_Paradigm)
+- BrainMap: [Wisconsin Card Sorting Test](https://www.brainmap.org/taxonomy/paradigms/Wisconsin_Card_Sorting_Test.html) (provisional); CogPO: [Wisconsin Card Sorting Test Paradigm](http://www.wiki.cogpo.org/index.php?title=Wisconsin_Card_Sorting_Test_Paradigm)
 
 ### Datasets
 

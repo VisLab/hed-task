@@ -252,8 +252,6 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) (close match)
 
-- CogPO: [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) (close match)
-
 ### Datasets
 
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:

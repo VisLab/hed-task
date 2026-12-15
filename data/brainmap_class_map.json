@@ -1,0 +1,2449 @@
+{
+  "description": "BrainMap paradigm classes, and the CogPO paradigm classes BrainMap no longer has, matched to the tasks and variants of the Catalog. One entry per class. Edited by hand; both directions of the mapping pages are generated from this file.",
+  "sources": {
+    "brainmap": "data/brainmap_summary.json",
+    "cogpo": "data/cogpo_summary.json",
+    "catalog": "data/task_details.json",
+    "cogpo_mapping_2026_09_22": "data/mappings/cogpo_paradigm_to_hed.tsv, retired 2026-12-15; cogpo_row_disagrees compares with it"
+  },
+  "entries": [
+    {
+      "brainmap_class": "Acupuncture",
+      "group": "physiological",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00048",
+          "cogpo_label": "Acupuncture Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "Needle stimulation; an intervention, not a task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Affective Pictures",
+      "group": "stimulus_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00102",
+          "cogpo_label": "Subjective Emotional Picture Discrimination Paradigm",
+          "link": "guess"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_affective_picture_viewing",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_emotion_regulation"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "A stimulus class used in many tasks; Affective Picture Viewing is the task built on it.",
+      "review": "question",
+      "question": "Does CogPO's Subjective Emotional Picture Discrimination Paradigm belong under this class?"
+    },
+    {
+      "brainmap_class": "Affective Words",
+      "group": "stimulus_class",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [
+        "hedvar_stroop__emotional_stroop",
+        "hedvar_priming__affective_priming",
+        "hedvar_dot_probe__word_dot_probe"
+      ],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "A stimulus class (emotional words), not a task; the catalog has it as material in several variants.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Anti-Saccades",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00047",
+          "cogpo_label": "Anti-Saccades Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_anti_saccade",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Braille Reading",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00045",
+          "cogpo_label": "Braille Reading Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Reading words by touch. A word-reading task would hold it, with Reading (Overt).",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Chewing/Swallowing",
+      "group": "physiological",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00037",
+          "cogpo_label": "Chewing or Swallowing Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "An oral motor act.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Classical Conditioning",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00042",
+          "cogpo_label": "Classical Conditioning Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_pavlovian_conditioning",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "All classical conditioning; the catalog's task is built on fear conditioning, one member.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Competition/Cooperation",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_prisoners_dilemma",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_trust_game",
+        "hedtsk_ultimatum_game",
+        "hedvar_false_belief__competitive_false_belief_deception"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "A family of social games; the Prisoner's Dilemma covers both cooperating and competing.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Controlled Breathing",
+      "group": "physiological",
+      "cogpo": [],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_meditation",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "Paced or mechanical breathing; Focused-Attention Meditation attends to the breath but does not control it.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Counting/Calculation",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00036",
+          "cogpo_label": "Counting or Calculation Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_mental_arithmetic",
+      "hed_variant_id": null,
+      "also": [
+        "hedvar_oddball__active_counting_vs_button_press_response"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Mental Arithmetic covers calculation; counting appears only inside other tasks.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Cued Explicit Recognition/Recall",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00035",
+          "cogpo_label": "Cued Explicit Recognition Paradigm",
+          "link": "renamed"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_recognition_memory",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_paired_associates_learning"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": true,
+      "notes": "BrainMap's class adds cued recall to recognition, so it is broader than the task (CogPO's Cued Explicit Recognition was exact).",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Cued Explicit Recognition Paradigm exact to the Recognition Memory Task; keep the match close to the Recognition Memory Task?"
+    },
+    {
+      "brainmap_class": "Deception",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00039",
+          "cogpo_label": "Deception Task Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_false_belief",
+      "hed_variant_id": "hedvar_false_belief__competitive_false_belief_deception",
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": true,
+      "notes": "Instructed lying is not in the catalog; the competitive false-belief variant has the participant deceive an opponent.",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Deception Task Paradigm to nothing in the Catalog; keep the match related to the Competitive False Belief (Deception) variation of the False Belief Task?"
+    },
+    {
+      "brainmap_class": "Delay Discounting",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00046",
+          "cogpo_label": "Delay Discounting Task Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_delay_discounting",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Delayed Match to Sample",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "Delayed_Match_To_Sample_Paradigm",
+          "cogpo_label": "Delayed Match To Sample Paradigm",
+          "link": "same_label"
+        },
+        {
+          "cogpo_id": "COGPO_00050",
+          "cogpo_label": "Delayed Non Match To Sample Paradigm",
+          "link": "renamed"
+        },
+        {
+          "cogpo_id": "COGPO_00101",
+          "cogpo_label": "Sternberg Task Paradigm",
+          "link": "guess"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_delayed_match_to_sample",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_sternberg_item_recognition"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "BrainMap's wording ('recall if the probe item was presented before the delay') also fits the Sternberg task.",
+      "review": "question",
+      "question": "Does CogPO's Sternberg Task Paradigm belong under this class?"
+    },
+    {
+      "brainmap_class": "Divided Auditory Attention",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00043",
+          "cogpo_label": "Divided Auditory Attention Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_psychological_refractory_period",
+      "hed_variant_id": null,
+      "also": [
+        "hedvar_useful_field_of_view__subtest_2_divided_attention"
+      ],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": true,
+      "notes": "A dual task with an auditory side task; the PRP task is the catalog's dual task but asks for two speeded responses.",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Divided Auditory Attention Paradigm to nothing in the Catalog; keep the match related to the Psychological Refractory Period Task?"
+    },
+    {
+      "brainmap_class": "Drawing",
+      "group": "motor_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00040",
+          "cogpo_label": "Drawing Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_visuomotor_adaptation",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "Plain drawing is a motor act; Mirror Tracing is drawing under a visual distortion.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Driving",
+      "group": "paradigm",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Real or simulated driving; a keep_control game the catalog does not list.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Drug Challenge",
+      "group": "physiological",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A drug effect, not a task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Emotion Induction",
+      "group": "physiological",
+      "cogpo": [],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_affective_picture_viewing",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_emotion_regulation"
+      ],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "Mood induction is the facet value emotional_aspect=emotion_induction, not a task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Emotional Body Language Perception",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "close",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_biological_motion_perception",
+      "hed_variant_id": "hedvar_biological_motion_perception__emotion_from_body_motion",
+      "also": [
+        "hedtsk_face_processing"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "The variant names emotion from point-light movement; BrainMap's class also takes static body postures.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Encoding",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00052",
+          "cogpo_label": "Encoding Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_free_recall",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_recognition_memory",
+        "hedtsk_paired_associates_learning",
+        "hedtsk_self_referential_encoding"
+      ],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "A study phase that every study-then-test task contains, not a task of its own.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Episodic Recall",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00055",
+          "cogpo_label": "Episodic Recall Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_autobiographical_memory",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_free_recall"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "All episodic recall; autobiographical recall is its main use.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Estimation",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [
+        "hedvar_intentional_binding__interval_estimation_method"
+      ],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Estimating amount, extent or value; would sit with a magnitude task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Face Monitor/Discrimination",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00057",
+          "cogpo_label": "Face Monitor or Discrimination Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_face_processing",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": true,
+      "notes": "Face Processing was widened to viewing and judging faces by identity, expression or other features, which is BrainMap's definition (CogPO's row, made before, says close).",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Face Monitor or Discrimination Paradigm close to the Face Processing Task; keep the match exact to the Face Processing Task?"
+    },
+    {
+      "brainmap_class": "Figurative Language",
+      "group": "stimulus_class",
+      "cogpo": [],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_language_comprehension",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_variant",
+      "cogpo_row_disagrees": false,
+      "notes": "Metaphor, idiom and irony comprehension; would be a variant of Language Comprehension.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Film Viewing",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00060",
+          "cogpo_label": "Film Viewing Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_affective_picture_viewing"
+      ],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "Watching films; an experience_passively game with movie material.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Finger Tapping/Button Press",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00056",
+          "cogpo_label": "Finger Tapping Paradigm",
+          "link": "renamed"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_rhythmic_movement",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Finger tapping is this task; BrainMap also uses the class for every button-press response, which is a facet, not a task.",
+      "review": "question",
+      "question": "A motor act rather than a paradigm: keep it matched to the Rhythmic Movement Task, or treat it as a game type or facet?"
+    },
+    {
+      "brainmap_class": "Fixation",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00053",
+          "cogpo_label": "Fixation Paradigm",
+          "link": "same_label"
+        },
+        {
+          "cogpo_id": "COGPO_00086",
+          "cogpo_label": "Rest Paradigm",
+          "link": "guess"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_rest",
+      "hed_variant_id": "hedvar_rest__fixation_cross_block",
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "The Fixation Cross Block variant of the Rest Task.",
+      "review": "question",
+      "question": "Does CogPO's Rest Paradigm belong under this class?"
+    },
+    {
+      "brainmap_class": "Flanker",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00059",
+          "cogpo_label": "Flanker Task Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_eriksen_flanker",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Flashing Checkerboard",
+      "group": "imaging_protocol",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00051",
+          "cogpo_label": "Flashing Checkerboard Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A visual localizer stimulus with no task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Flexion/Extension",
+      "group": "motor_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00062",
+          "cogpo_label": "Flexion or Extension Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_rhythmic_movement",
+      "hed_variant_id": null,
+      "also": [
+        "hedvar_motor_imagery__other_body_parts"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": true,
+      "notes": "Blocks of repeated limb, lip or tongue movement alternating with rest, which is the task's procedure; the task's examples are finger and foot.",
+      "review": "question",
+      "question": "A motor act rather than a paradigm: keep it matched to the Rhythmic Movement Task, or treat it as a game type or facet? The CogPO mapping of 2026-09-22 matched Flexion or Extension Paradigm to nothing in the Catalog; keep the match close to the Rhythmic Movement Task?"
+    },
+    {
+      "brainmap_class": "Fluency Induction",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Procedures that make stuttered speech fluent (chorus reading, metronome); nothing in the catalog.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Free List Word Recall",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00061",
+          "cogpo_label": "Free Word List Recall Paradigm",
+          "link": "renamed"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_free_recall",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Gambling",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_risky_choice",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_iowa_gambling",
+        "hedtsk_balloon_analog_risk"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Choosing among gambles; BrainMap's class takes in all gambling tasks.",
+      "review": "question",
+      "question": "Main counterpart the Risky Choice Task, as BrainMap's definition reads, or the Deck Gambling (Iowa) Task, which may be its commoner use?"
+    },
+    {
+      "brainmap_class": "Go/No-Go",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00054",
+          "cogpo_label": "Go/No-Go Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_go_no_go",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Grasping",
+      "group": "motor_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00068",
+          "cogpo_label": "Grasping Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_motor_imagery",
+        "hedvar_effort_based_decision_making__grip_force_effort"
+      ],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "Real or mimed grasping; a motor act.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Hand-Eye Coordination",
+      "group": "motor_act",
+      "cogpo": [],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_visuomotor_adaptation",
+      "hed_variant_id": null,
+      "also": [
+        "hedvar_motor_sequence_learning__continuous_tracking_sequence"
+      ],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "Coordinating eye and hand; a demand of several motor tasks rather than one task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Hunger/Satiety",
+      "group": "physiological",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A bodily state; the catalog has no hunger facet value.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Hypercapnia/Air Hunger",
+      "group": "physiological",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00041",
+          "cogpo_label": "Breath-Holding Paradigm",
+          "link": "brainmap_definition"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A physiological challenge.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Imagined Movement",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00069",
+          "cogpo_label": "Imagined Movement Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_motor_imagery",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Imagined Objects/Scenes",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00076",
+          "cogpo_label": "Imagined Objects or Scenes Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_autobiographical_memory",
+      "hed_variant_id": "hedvar_autobiographical_memory__future_episodic_simulation",
+      "also": [
+        "hedvar_motor_imagery__visual_imagery_instruction"
+      ],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": true,
+      "notes": "Visual imagery of objects and scenes is not in the catalog; imagining a future event is the nearest.",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Imagined Objects or Scenes Paradigm to nothing in the Catalog; keep the match related to the Future Episodic Simulation variation of the Autobiographical Memory Task?"
+    },
+    {
+      "brainmap_class": "Induced Panic",
+      "group": "physiological",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "Chemically induced panic; an intervention.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Isometric Force",
+      "group": "motor_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00066",
+          "cogpo_label": "Isometric Force Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_effort_based_decision_making",
+      "hed_variant_id": "hedvar_effort_based_decision_making__grip_force_effort",
+      "also": [],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": true,
+      "notes": "Force or precision grip; in the catalog grip force is the effort cost of a choice.",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Isometric Force Paradigm to nothing in the Catalog; keep the match related to the Grip-Force Effort variation of the Effort-Based Decision-Making Task?"
+    },
+    {
+      "brainmap_class": "Lexical Decision",
+      "group": "paradigm",
+      "cogpo": [],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_lexical_decision",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm (no CogPO class).",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Lip Pursing/Tongue Movement",
+      "group": "motor_act",
+      "cogpo": [],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_rhythmic_movement",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Blocks of repeated lip or tongue movement; the task's examples are finger and foot.",
+      "review": "question",
+      "question": "A motor act rather than a paradigm: keep it matched to the Rhythmic Movement Task, or treat it as a game type or facet?"
+    },
+    {
+      "brainmap_class": "Lower-body Negative Pressure (LBNP)",
+      "group": "physiological",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A physiological challenge.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Magnitude Comparison (Distance)",
+      "group": "paradigm",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "One Magnitude Comparison task with a variant per dimension would hold all five classes.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Magnitude Comparison (Luminance)",
+      "group": "paradigm",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "As Magnitude Comparison (Distance).",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Magnitude Comparison (Non-symbolic/Numerical)",
+      "group": "paradigm",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "As Magnitude Comparison (Distance); dot-array numerosity comparison.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Magnitude Comparison (Physical Size)",
+      "group": "paradigm",
+      "cogpo": [],
+      "match_type": "related",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_stroop",
+      "hed_variant_id": "hedvar_stroop__numerical_stroop",
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "The Numerical Stroop compares physical size against numerical value; plain size comparison is not in the catalog.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Magnitude Comparison (Symbolic/Numerical)",
+      "group": "paradigm",
+      "cogpo": [],
+      "match_type": "related",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_stroop",
+      "hed_variant_id": "hedvar_stroop__numerical_stroop",
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "The Numerical Stroop asks which digit is numerically larger, with size as a distractor.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Meditation",
+      "group": "physiological",
+      "cogpo": [],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_meditation",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same practice; BrainMap's definition is the state it induces (no CogPO class).",
+      "review": "question",
+      "question": "BrainMap defines Meditation as the state it induces: keep it an exact match to the Meditation Task?"
+    },
+    {
+      "brainmap_class": "Mental Rotation",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00077",
+          "cogpo_label": "Mental Rotation Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_mental_rotation",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Micturition",
+      "group": "physiological",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00067",
+          "cogpo_label": "Micturition Task Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "Voiding; not a task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Motor Learning",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_motor_sequence_learning",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_visuomotor_adaptation",
+        "hedtsk_serial_reaction_time"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "All motor learning; sequence learning is one member.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Multi-Tasking",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_psychological_refractory_period",
+      "hed_variant_id": null,
+      "also": [
+        "hedvar_useful_field_of_view__subtest_2_divided_attention"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "All multitasking; the PRP task is the catalog's dual task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Music Comprehension",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00074",
+          "cogpo_label": "Music Comprehension or Production Paradigm",
+          "link": "renamed"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Listening to tones, melodies or rhythms; the catalog has no music task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Music Production",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00074",
+          "cogpo_label": "Music Comprehension or Production Paradigm",
+          "link": "renamed"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Singing or playing an instrument; the catalog has no music task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Naming (Covert)",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "Naming_(Covert)_Paradigm",
+          "cogpo_label": "Naming (Covert) Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_picture_naming",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Picture Naming without speaking; the task has no covert variant.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Naming (Overt)",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "Naming_(Overt)_Paradigm",
+          "cogpo_label": "Naming (Overt) Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_picture_naming",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "The task's standard form, Immediate Picture Naming.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Object Manipulation/Discrimination",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Handling objects or telling them apart by shape, texture or use; nothing in the catalog.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Oddball Discrimination",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00071",
+          "cogpo_label": "Oddball Discrimination Paradigm",
+          "link": "same_label"
+        },
+        {
+          "cogpo_id": "COGPO_00072",
+          "cogpo_label": "Auditory Oddball Paradigm",
+          "link": "renamed"
+        },
+        {
+          "cogpo_id": "COGPO_00064",
+          "cogpo_label": "Visual Oddball Paradigm",
+          "link": "renamed"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_oddball",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm; the auditory and visual forms are the task's standard form and its Visual Oddball variant.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Olfactory Monitor/Discrimination",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00073",
+          "cogpo_label": "Olfactory Monitor/Discrimination Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [
+        "hedvar_autobiographical_memory__odor_cued_autobiographical_memory"
+      ],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Smelling or judging odors; the catalog has no olfactory task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Orthographic Discrimination",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00063",
+          "cogpo_label": "Orthographic Discrimination Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_lexical_decision",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Judgements on letter case, spelling or alphabetic order; Lexical Decision judges words, not their written form.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Pain Monitor/Discrimination",
+      "group": "physiological",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00065",
+          "cogpo_label": "Pain Monitor/Discrimination Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "Painful stimulation; a stimulation procedure.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Paired Associate Recall",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00078",
+          "cogpo_label": "Paired Associate Recall Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_paired_associates_learning",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Passive Listening",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00085",
+          "cogpo_label": "Passive Listening Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_mismatch_negativity",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "Listening with no response; an experience_passively game. Mismatch Negativity is passive listening with an oddball structure.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Passive Viewing",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00084",
+          "cogpo_label": "Passive Viewing Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_affective_picture_viewing",
+      "hed_variant_id": null,
+      "also": [
+        "hedvar_rest__fixation_cross_block"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Viewing with no response, any material; Affective Picture Viewing is the affective case.",
+      "review": "question",
+      "question": "Keep it a close match to the Affective Picture Viewing Task, as the CogPO mapping had it, or treat it as a game type (viewing with nothing asked)?"
+    },
+    {
+      "brainmap_class": "Phonological Discrimination",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00080",
+          "cogpo_label": "Phonological Discrimination Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_phonological_awareness",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Rhyme, syllable and homophone judgements.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Pitch Monitor/Discrimination",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00082",
+          "cogpo_label": "Pitch Monitor/Discrimination Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_oddball",
+        "hedtsk_mismatch_negativity"
+      ],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Judging sounds by pitch; an auditory discrimination task would hold it with Tone Monitor/Discrimination.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Pointing",
+      "group": "motor_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00079",
+          "cogpo_label": "Pointing Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "Real or imagined pointing; a motor act.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Pursuit Rotor/Manual Tracking",
+      "group": "paradigm",
+      "cogpo": [],
+      "match_type": "close",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_motor_sequence_learning",
+      "hed_variant_id": "hedvar_motor_sequence_learning__continuous_tracking_sequence",
+      "also": [
+        "hedtsk_visuomotor_adaptation"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Following a moving target by hand; the variant adds a hidden repeating segment.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Reading (Covert)",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "Reading_(Covert)_Paradigm",
+          "cogpo_label": "Reading (Covert) Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_language_comprehension",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Silent reading; Language Comprehension reads sentences and passages, BrainMap's class also single words.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Reading (Overt)",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "Reading_(Overt)_Paradigm",
+          "cogpo_label": "Reading (Overt) Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_priming",
+      "hed_variant_id": "hedvar_priming__pronunciation_naming",
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": true,
+      "notes": "Reading aloud; the catalog reads words aloud only as the response of a priming variant. A word-reading task would hold it.",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Reading (Overt) Paradigm to nothing in the Catalog; keep the match related to the Pronunciation/Naming variation of the Priming Task?"
+    },
+    {
+      "brainmap_class": "Reasoning/Problem Solving",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00038",
+          "cogpo_label": "Deductive Reasoning Paradigm",
+          "link": "brainmap_definition"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_wason_selection",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_ravens_progressive_matrices",
+        "hedtsk_category_learning",
+        "hedtsk_rule_discovery"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "A family of reasoning tasks; Wason Selection is the deductive member.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Recitation/Repetition (Covert)",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "Repetition_(Covert)_Paradigm",
+          "cogpo_label": "Recitation/Repetition (Covert) Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Silent recitation of well-known text or repetition of words.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Recitation/Repetition (Overt)",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "Repetition_(Overt)_Paradigm",
+          "cogpo_label": "Recitation/Repetition (Overt) Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Recitation aloud or word repetition.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Reward",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00081",
+          "cogpo_label": "Reward Task Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_incentive_delay",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_probabilistic_reward_learning",
+        "hedtsk_multi_armed_bandit"
+      ],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "Reward for performance is a motivator of many tasks, not a task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Saccades",
+      "group": "single_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00087",
+          "cogpo_label": "Saccades Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_anti_saccade",
+      "hed_variant_id": "hedvar_anti_saccade__prosaccade_control_condition",
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "The prosaccade is the control condition of the Anti-Saccade Task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Self-Reflection",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_self_referential_encoding",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Judging whether traits describe oneself; BrainMap's class also covers unguided reflection (no CogPO class).",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Semantic Monitor/Discrimination",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00088",
+          "cogpo_label": "Semantic Monitor/Discrimination Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_priming",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_lexical_decision"
+      ],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": true,
+      "notes": "Judging meaning or relatedness; Priming varies relatedness without asking for a judgement of it. BrainMap codes Lexical Decision as its own class, so CogPO's close match to Lexical Decision no longer fits.",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Semantic Monitor/Discrimination Paradigm close to the Lexical Decision Task; keep the match related to the Priming Task?"
+    },
+    {
+      "brainmap_class": "Sequence Recall/Learning",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00106",
+          "cogpo_label": "Sequence Recall/Learning Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_motor_sequence_learning",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_serial_reaction_time"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Sexual Arousal/Gratification",
+      "group": "physiological",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A bodily state.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Sleep",
+      "group": "physiological",
+      "cogpo": [
+        {
+          "cogpo_id": "Sleep_Paradigm",
+          "cogpo_label": "Sleep Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "The facet value participant_state=asleep.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Stroop-Color",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00092",
+          "cogpo_label": "Stroop Task Paradigm",
+          "link": "renamed"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_stroop",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "The task's standard form, Color-Word Stroop.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Stroop-Counting",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00092",
+          "cogpo_label": "Stroop Task Paradigm",
+          "link": "renamed"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_stroop",
+      "hed_variant_id": "hedvar_stroop__counting_stroop",
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same variant.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Stroop-Emotional",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00092",
+          "cogpo_label": "Stroop Task Paradigm",
+          "link": "renamed"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_stroop",
+      "hed_variant_id": "hedvar_stroop__emotional_stroop",
+      "also": [
+        "hedvar_stroop__pictorial_emotional_stroop"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same variant.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Stroop-Other",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00092",
+          "cogpo_label": "Stroop Task Paradigm",
+          "link": "renamed"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_stroop",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_eriksen_flanker",
+        "hedtsk_simon"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Any Stroop-like interference task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Stroop-Spatial",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00092",
+          "cogpo_label": "Stroop Task Paradigm",
+          "link": "renamed"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_stroop",
+      "hed_variant_id": "hedvar_stroop__spatial_stroop",
+      "also": [
+        "hedtsk_simon"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Arrow direction against arrow position; same variant.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Syntactic Discrimination",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00105",
+          "cogpo_label": "Syntactic Discrimination Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_acceptability_judgment",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": true,
+      "notes": "Grammaticality judgement is the Acceptability Judgment Task, added after CogPO's row was made (which says close to Language Comprehension).",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Syntactic Discrimination Paradigm close to the Language Comprehension Task; keep the match exact to the Acceptability Judgment Task?"
+    },
+    {
+      "brainmap_class": "Tactile Monitor/Discrimination",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00096",
+          "cogpo_label": "Tactile Monitor/Discrimination Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Recognising objects by touch; the catalog has no somatosensory discrimination task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Task Switching",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00107",
+          "cogpo_label": "Task Switching Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_task_switching",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Taste",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Rating or discriminating tastes; the catalog has no gustatory task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Theory of Mind",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00104",
+          "cogpo_label": "Theory of Mind Task Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_false_belief",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_animated_shapes",
+        "hedvar_face_processing__eye_region_photographs"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "All theory-of-mind tasks; False Belief is the main one.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Thirst Induction",
+      "group": "physiological",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A bodily state.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Tone Monitor/Discrimination",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00090",
+          "cogpo_label": "Tone Monitor/Discrimination Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_sensory_masking",
+      "hed_variant_id": null,
+      "also": [
+        "hedvar_sensory_masking__masked_tone_detection",
+        "hedtsk_oddball",
+        "hedtsk_mismatch_negativity"
+      ],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Detecting tones or judging their order, pitch or timing; tones appear in several tasks but no tone-discrimination task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Tower of London",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "Tower_of_London_Paradigm",
+          "cogpo_label": "Tower of London Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_tower",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": true,
+      "notes": "BrainMap's class includes the Tower of Hanoi, as the catalog task does, so the match is to the task, not to its Tower of London form (CogPO's row).",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Tower of London Paradigm exact to the Tower of London variation of the Tower Task; keep the match exact to the Tower Task?"
+    },
+    {
+      "brainmap_class": "Transcranial Magnetic Stimulation",
+      "group": "physiological",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00091",
+          "cogpo_label": "Transcranial Magnetic Stimulation Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "Brain stimulation; an intervention.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Trauma Recall",
+      "group": "paradigm",
+      "cogpo": [],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_autobiographical_memory",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Script-driven recall of one traumatic memory.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Urine Witholding",
+      "group": "physiological",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A bodily procedure.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Vestibular Stimulation",
+      "group": "physiological",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A stimulation procedure.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Vibrotactile Monitor/Discrimination",
+      "group": "physiological",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00089",
+          "cogpo_label": "Vibrotactile Monitor/Discrimination Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A stimulation procedure.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Video Games",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00094",
+          "cogpo_label": "Video Games Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Commercial or research video games; nothing in the catalog.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Visual Motion",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_random_dot_kinematogram",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_biological_motion_perception"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Judging motion direction or speed; BrainMap's class also takes biological motion.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Visual Object Identification",
+      "group": "broad_class",
+      "cogpo": [],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_change_detection",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_picture_naming"
+      ],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Identifying objects by visual attributes; Change Detection asks about changes in visual properties, not identity.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Visual Pursuit/Tracking",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00095",
+          "cogpo_label": "Visual Pursuit/Tracking Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_multiple_object_tracking",
+      "hed_variant_id": null,
+      "also": [
+        "hedvar_motor_sequence_learning__continuous_tracking_sequence"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Attentive tracking; BrainMap's class also covers smooth-pursuit eye movement.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Visuospatial Attention",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00083",
+          "cogpo_label": "Posner Task Paradigm",
+          "link": "brainmap_definition"
+        },
+        {
+          "cogpo_id": "COGPO_00097",
+          "cogpo_label": "Simon Task Paradigm",
+          "link": "brainmap_definition"
+        },
+        {
+          "cogpo_id": "COGPO_00108",
+          "cogpo_label": "Spatial/Location Discrimination Paradigm",
+          "link": "guess"
+        },
+        {
+          "cogpo_id": "COGPO_00099",
+          "cogpo_label": "Visual Distractor/Visual Attention Paradigm",
+          "link": "guess"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_posner_spatial_cueing",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_simon",
+        "hedtsk_attention_network",
+        "hedtsk_visual_search",
+        "hedtsk_useful_field_of_view"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "A family; BrainMap's definition names the Posner and Simon tasks.",
+      "review": "question",
+      "question": "Does CogPO's Spatial/Location Discrimination Paradigm belong under this class? Does CogPO's Visual Distractor/Visual Attention Paradigm belong under this class?"
+    },
+    {
+      "brainmap_class": "Wisconsin Card Sorting Test",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00098",
+          "cogpo_label": "Wisconsin Card Sorting Test Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "The task's standard form.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Word Generation (Covert)",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "Word_Generation_(Covert)_Paradigm",
+          "cogpo_label": "Word Generation (Covert) Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "variant",
+      "hedtsk_id": "hedtsk_verb_generation",
+      "hed_variant_id": "hedvar_verb_generation__covert_verb_generation",
+      "also": [
+        "hedtsk_verbal_fluency"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Silent verb, category or letter generation; the variant is the silent verb case.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Word Generation (Overt)",
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "Word_Generation_(Overt)_Paradigm",
+          "cogpo_label": "Word Generation (Overt) Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "close",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_verbal_fluency",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_verb_generation"
+      ],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Aloud verb, category or letter generation.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Word Imageability",
+      "group": "stimulus_class",
+      "cogpo": [],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "A word property used as a manipulation, not a task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "Word Stem Completion (Covert)",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "Word_Stem_Completion_(Covert)_Paradigm",
+          "cogpo_label": "Word Stem Completion (Covert) Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_priming",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_variant",
+      "cogpo_row_disagrees": true,
+      "notes": "Stem completion measures repetition priming; Priming has no stem-completion variant.",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Word Stem Completion (Covert) Paradigm to nothing in the Catalog; keep the match related to the Priming Task?"
+    },
+    {
+      "brainmap_class": "Word Stem Completion (Overt)",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "Word_Stem_Completion_(Overt)_Paradigm",
+          "cogpo_label": "Word Stem Completion (Overt) Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_priming",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "new_variant",
+      "cogpo_row_disagrees": true,
+      "notes": "As the covert form.",
+      "review": "question",
+      "question": "The CogPO mapping of 2026-09-22 matched Word Stem Completion (Overt) Paradigm to nothing in the Catalog; keep the match related to the Priming Task?"
+    },
+    {
+      "brainmap_class": "Writing",
+      "group": "motor_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00100",
+          "cogpo_label": "Writing Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "Handwriting; a motor act.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": "n-back",
+      "group": "paradigm",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00093",
+          "cogpo_label": "n-back Paradigm",
+          "link": "same_label"
+        }
+      ],
+      "match_type": "exact",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_n_back",
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": null,
+      "cogpo_row_disagrees": false,
+      "notes": "Same paradigm. BrainMap's definition on the page is wrong ('The state or process of overtly moving.'); matched on the name.",
+      "review": "question",
+      "question": "BrainMap's published definition of the class is wrong: accept the match on the class name alone?"
+    },
+    {
+      "brainmap_class": null,
+      "group": "broad_class",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00044",
+          "cogpo_label": "Action Observation Paradigm",
+          "link": "cogpo_only"
+        }
+      ],
+      "match_type": "related",
+      "match_level": "task",
+      "hedtsk_id": "hedtsk_biological_motion_perception",
+      "hed_variant_id": null,
+      "also": [
+        "hedtsk_imitation_inhibition"
+      ],
+      "would_need": "new_task",
+      "cogpo_row_disagrees": false,
+      "notes": "Watching body movements; no general action-observation task.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": null,
+      "group": "physiological",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00058",
+          "cogpo_label": "Eating or Drinking Paradigm",
+          "link": "cogpo_only"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "Consumption.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": null,
+      "group": "physiological",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00070",
+          "cogpo_label": "Non-Painful Electrical Stimulation Paradigm",
+          "link": "cogpo_only"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A stimulation procedure.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": null,
+      "group": "physiological",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00075",
+          "cogpo_label": "Non-Painful Thermal Stimulation Paradigm",
+          "link": "cogpo_only"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "out_of_scope",
+      "cogpo_row_disagrees": false,
+      "notes": "A stimulation procedure.",
+      "review": "draft",
+      "question": null
+    },
+    {
+      "brainmap_class": null,
+      "group": "motor_act",
+      "cogpo": [
+        {
+          "cogpo_id": "COGPO_00103",
+          "cogpo_label": "Whistling Paradigm",
+          "link": "cogpo_only"
+        }
+      ],
+      "match_type": "none",
+      "match_level": null,
+      "hedtsk_id": null,
+      "hed_variant_id": null,
+      "also": [],
+      "would_need": "game_or_facet",
+      "cogpo_row_disagrees": false,
+      "notes": "A motor act.",
+      "review": "draft",
+      "question": null
+    }
+  ]
+}

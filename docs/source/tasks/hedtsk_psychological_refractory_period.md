@@ -108,3 +108,5 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [psychological refractory period (PRP) paradigm](https://www.cognitiveatlas.org/task/id/trm_51c453f64d2a6)
 
+- BrainMap: [Multi-Tasking](https://www.brainmap.org/taxonomy/paradigms/Multi-Tasking.html) (close match, provisional)
+

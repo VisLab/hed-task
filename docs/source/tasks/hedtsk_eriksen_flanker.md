@@ -161,7 +161,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [Eriksen flanker task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a4f)
 
-- CogPO: [Flanker Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Flanker_Task_Paradigm)
+- BrainMap: [Flanker](https://www.brainmap.org/taxonomy/paradigms/Flanker.html) (provisional); CogPO: [Flanker Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Flanker_Task_Paradigm)
 
 ### Datasets
 

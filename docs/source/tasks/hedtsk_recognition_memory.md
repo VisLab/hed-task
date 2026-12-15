@@ -274,8 +274,6 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [recognition memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d40)
 
-- CogPO: [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm)
-
 ### Datasets
 
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:

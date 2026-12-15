@@ -127,7 +127,9 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [picture naming task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949cfb)
 
-- CogPO: [Naming (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Naming_%28Overt%29_Paradigm)
+- BrainMap: [Naming (Overt)](https://www.brainmap.org/taxonomy/paradigms/Naming_(Overt).html) (provisional); CogPO: [Naming (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Naming_%28Overt%29_Paradigm)
+
+- BrainMap: [Naming (Covert)](https://www.brainmap.org/taxonomy/paradigms/Naming_(Covert).html) (close match, provisional); CogPO: [Naming (Covert) Paradigm](http://www.wiki.cogpo.org/index.php?title=Naming_%28Covert%29_Paradigm)
 
 ### Datasets
 

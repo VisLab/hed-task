@@ -121,5 +121,5 @@ Every variation listed here also has, beyond the base form:
 
 ## External links
 
-- CogPO: [Syntactic Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Syntactic_Discrimination_Paradigm) (close match)
+- BrainMap: [Reading (Covert)](https://www.brainmap.org/taxonomy/paradigms/Reading_(Covert).html) (close match, provisional); CogPO: [Reading (Covert) Paradigm](http://www.wiki.cogpo.org/index.php?title=Reading_%28Covert%29_Paradigm)
 

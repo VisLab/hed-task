@@ -132,5 +132,5 @@ Every variation listed here also has, beyond the base form:
 
 ## External links
 
-- CogPO: [Visual Pursuit/Tracking Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Pursuit_or_Tracking_Paradigm) (close match)
+- BrainMap: [Visual Pursuit/Tracking](https://www.brainmap.org/taxonomy/paradigms/Visual_Pursuit-Tracking.html) (close match, provisional); CogPO: [Visual Pursuit/Tracking Paradigm](http://www.wiki.cogpo.org/index.php?title=Visual_Pursuit_or_Tracking_Paradigm)
 

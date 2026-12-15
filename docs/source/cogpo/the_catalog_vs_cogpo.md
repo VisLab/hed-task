@@ -12,9 +12,10 @@ observable components, the stimuli, responses and instructions. The CogPO paradi
 with a granularity finer than that defined by the Catalog. Each has what the other lacks.
 
 [What is CogPO?](what_is_cogpo.md) provides an overview of CogPO. The
-[task mapping](task_mapping.md) page gives the correspondence between the two
-paradigm lists row by row, and the [CogPO mapping method](../methods/cogpo_mapping_method.md) page
-explains how each row was decided. This page says what it adds up to.
+[BrainMap and CogPO to Catalog](brainmap_to_catalog.md) and
+[Catalog to BrainMap and CogPO](catalog_to_brainmap.md) pages give the correspondence
+row by row, and the [CogPO mapping method](../methods/cogpo_mapping_method.md) page
+explains how each entry was decided. This page says what it adds up to.
 
 ## Two resources doing different jobs
 
@@ -38,7 +39,7 @@ are curated lists rather than open contributions.
 
 |  | The Catalog | CogPO |
 |---|---|---|
-| Experimental paradigms | 113 tasks | 83 classes (84 on the wiki) |
+| Experimental paradigms | {{ n_tasks }} tasks | 83 classes (84 on the wiki) |
 | Cognitive processes | 172 | not modelled |
 | Variants | {{ n_variants }} | not modelled |
 | Stimulus, response and instruction vocabularies | facets, anchored on HED tags | 6 vocabularies, about 100 values |
@@ -47,37 +48,30 @@ are curated lists rather than open contributions.
 
 ## How much overlaps
 
-```{include} ../_generated/cogpo_matched_line.md
+CogPO's paradigm list was taken from BrainMap's taxonomy, which has grown since then, so
+the correspondence follows BrainMap's list of paradigm classes and records, for each, the
+CogPO class it descends from.
+
+```{include} ../_generated/brainmap_cogpo_line.md
 ```
 
-Tasks in the Catalog, by the match type of their primary CogPO class:
-
-```{include} ../_generated/mapping_cogpo_forward.md
+```{include} ../_generated/brainmap_sections_line.md
 ```
 
-CogPO paradigm classes, by the match type of their counterpart in the Catalog:
+The classes by what they are and by the match type of their counterpart in the Catalog:
 
-```{include} ../_generated/mapping_cogpo_reverse.md
+```{include} ../_generated/brainmap_match_by_group.md
 ```
 
-The `none` rows on the CogPO side divide into kinds, and the kind is a hand-checked
-judgement here (unlike the rule-derived grouping on the Atlas pages, since 86 classes
-can be read one by one):
-
-```{include} ../_generated/mapping_cogpo_reverse_scope.md
-```
-
-Where CogPO registers a specific case as a class of its own, the Catalog often records
-it as a variant: Visual Oddball, the prosaccade, covert verb generation.
-
-```{include} ../_generated/mapping_cogpo_level.md
-```
+Where CogPO or BrainMap registers a specific case as a class of its own, the Catalog often
+records it as a variation: Visual Oddball, the prosaccade, covert verb generation, the
+counting and emotional Stroop.
 
 ## Where they agree
 
 Both put procedure first. A CogPO paradigm class is defined by what the participant sees
 and does, never by the construct it is claimed to tap, and the Catalog's inclusion tests
-do the same. The 27 exact matches are the paradigms that any list of standard cognitive
+do the same. The exact matches are the paradigms that any list of standard cognitive
 tasks converges on, and their definitions in the two resources describe the same
 procedure in different words.
 
@@ -94,27 +88,26 @@ have no counterpart, and nothing in CogPO says that the Stroop task engages sele
 attention and interference control. This is the largest difference and it is by design:
 CogPO left "what is measured" to BrainMap's separate behavioral-domain taxonomy.
 
-**Scope.** 34 CogPO classes have no counterpart in the Catalog. Thirteen are paradigms the
-Catalog could list and does not: Braille reading, deception,
-divided auditory attention, film viewing, visual imagery, music
-comprehension or production, olfactory discrimination, overt reading, covert and overt
-recitation, video games, and covert and overt word stem completion. Eleven are
-physiological procedures or interventions (acupuncture, breath holding, chewing, eating,
-micturition, sleep, TMS, electrical, thermal, painful and vibrotactile stimulation), six
-are motor acts (grasping, pointing, drawing, writing, whistling, flexion or extension),
-three are broad perceptual classes and one is the flashing checkerboard. The Catalog's
-task criteria exclude the last four groups deliberately.
+**Scope.** Many CogPO and BrainMap classes have no counterpart in the Catalog. Some are
+paradigms the Catalog could list and does not: Braille reading, deception, divided
+auditory attention, film viewing, visual imagery, music comprehension and production,
+olfactory discrimination, overt reading, recitation, video games, word stem completion,
+and the magnitude comparisons BrainMap added after CogPO. The rest are physiological
+procedures or interventions (acupuncture, breath holding, chewing, micturition, sleep,
+TMS, painful and vibrotactile stimulation), motor acts (grasping, pointing, drawing,
+writing, whistling), broad perceptual classes and the flashing checkerboard, which the
+Catalog's task criteria exclude deliberately.
 
-In the other direction, 39 of the Catalog's 113 tasks have no CogPO class at all and 26
-more fall only under a broad class such as Reward Task or Visual Attention. CogPO has no
+In the other direction, many of the Catalog's tasks have no CogPO class at all, and others
+fall only under a broad class such as Reward Task or Visual Attention. CogPO has no
 economic games, no metacognition, no priming, no spatial navigation, no implicit
 learning, no complex span, no stop-signal and no questionnaire.
 
 **Broad classes.** Ten CogPO classes are families rather than paradigms: Encoding,
 Episodic Recall, Reward Task, Semantic Discrimination, Visual Distractor/Visual
 Attention (CogPO's own word for it is "catch-all"), Face Monitor or Discrimination and
-their kin. Nine Catalog reward tasks fall under Reward Task Paradigm alone. Where the
-Catalog has a specific task inside such a class, the row is `close`; where it has only
+their kin. The Catalog's reward tasks all fall under Reward Task Paradigm alone. Where the
+Catalog has a specific task inside such a class, the entry is `close`; where it has only
 neighbours, `related`.
 
 **Variants, inclusion tests, references.** CogPO has none of the three.
@@ -136,12 +129,12 @@ vocabularies meet value by value, and what each has that the other lacks.
 
 ## What the comparison changes
 
-For the Catalog, CogPO is a source of vocabulary more than of paradigms. The fourteen
+For the Catalog, CogPO is a source of vocabulary more than of paradigms. The
 task-shaped classes the Catalog lacks are candidates for the issue tracker, not
 omissions: most describe imaging-era block designs (film viewing, overt reading,
 recitation) whose event structure is thin.
 
 For a reader of CogPO, the Catalog supplies what CogPO left out: a process layer,
-variants, inclusion tests and references for the 50 classes the two share, and, for
+variants, inclusion tests and references for the classes the two share, and, for
 the classes CogPO never populated, the paradigm-to-dimension assignments that its design
 called for and its curation never reached.

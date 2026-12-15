@@ -106,5 +106,3 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [Tower of London](https://www.cognitiveatlas.org/task/id/trm_4da87e439c411) (close match)
 
-- CogPO: [Tower of London Paradigm](http://www.wiki.cogpo.org/index.php?title=Tower_of_London_Paradigm) (close match)
-

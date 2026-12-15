@@ -106,6 +106,8 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [dot motion task](https://www.cognitiveatlas.org/task/id/trm_4f244ad7dcde7)
 
+- BrainMap: [Visual Motion](https://www.brainmap.org/taxonomy/paradigms/Visual_Motion.html) (close match, provisional)
+
 ### Datasets
 
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:

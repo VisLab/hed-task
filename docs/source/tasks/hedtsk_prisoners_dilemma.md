@@ -173,3 +173,5 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [prisoner's dilemma (PD)](https://www.cognitiveatlas.org/task/id/tsk_KRl3zbyaJcKWM)
 
+- BrainMap: [Competition/Cooperation](https://www.brainmap.org/taxonomy/paradigms/Competition-Cooperation.html) (close match, provisional)
+

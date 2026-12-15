@@ -163,7 +163,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [pavlovian conditioning task](https://www.cognitiveatlas.org/task/id/trm_4c898acd1f28e)
 
-- CogPO: [Classical Conditioning Paradigm](http://www.wiki.cogpo.org/index.php?title=Classical_Conditioning_Paradigm) (close match)
+- BrainMap: [Classical Conditioning](https://www.brainmap.org/taxonomy/paradigms/Classical_Conditioning.html) (close match, provisional); CogPO: [Classical Conditioning Paradigm](http://www.wiki.cogpo.org/index.php?title=Classical_Conditioning_Paradigm)
 
 ### Datasets
 

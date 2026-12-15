@@ -179,7 +179,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [paired associate learning](https://www.cognitiveatlas.org/task/id/trm_4da88a2a63d97)
 
-- CogPO: [Paired Associate Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Paired_Associate_Recall_Paradigm)
+- BrainMap: [Paired Associate Recall](https://www.brainmap.org/taxonomy/paradigms/Paired_Associate_Recall.html) (provisional); CogPO: [Paired Associate Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Paired_Associate_Recall_Paradigm)
 
 ### Datasets
 

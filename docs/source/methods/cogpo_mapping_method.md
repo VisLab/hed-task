@@ -5,12 +5,14 @@
 (cogpo-method)=
 # CogPO mapping method
 
-This page describes how the correspondence between the Catalog and
+This page describes how the correspondence between the Catalog and the paradigm classes
+of [BrainMap](https://www.brainmap.org/taxonomy/paradigms/) and
 [CogPO](http://www.cogpo.org/), the Cognitive Paradigm Ontology, was established. It
-follows the [Atlas mapping method](atlas_mapping_method.md), and the match types, the
-two matching levels and the refresh contract are the same; this page records only what
-differs. The row-by-row results are on the [task mapping](../cogpo/task_mapping.md)
-page, and [The Catalog vs CogPO](../cogpo/the_catalog_vs_cogpo.md) says what they add up to.
+follows the [Atlas mapping method](atlas_mapping_method.md), and the match types and the
+two matching levels are the same; this page records only what differs. The entries are on
+the [BrainMap and CogPO to Catalog](../cogpo/brainmap_to_catalog.md) and
+[Catalog to BrainMap and CogPO](../cogpo/catalog_to_brainmap.md) pages, and
+[The Catalog vs CogPO](../cogpo/the_catalog_vs_cogpo.md) says what they add up to.
 
 (cogpo-method-1)=
 ## Source data
@@ -32,54 +34,70 @@ what they add to the summary (three paradigm names, the four stimulus roles, cur
 dates) is small and visible in the committed file. Links to CogPO classes on this site are
 plain http for the same reason.
 
+BrainMap's paradigm classes come from its taxonomy page, saved byte for byte on
+2026-12-14 into `.cog_data/brainmap/`. `src/build_brainmap_data.py` refuses a copy whose
+SHA-256 differs from the pinned one and writes `data/brainmap_summary.json`: each class
+with its definition exactly as published, its page on BrainMap, and the papers that first
+and most used it. BrainMap states that its coding scheme and taxonomy "are available for
+use without restriction"; the database of coded experiments is not, and nothing from it
+is copied.
+
 (cogpo-method-2)=
 ## What is mapped
 
-CogPO has one paradigm layer and no process layer, so there is one pair of tables
-rather than the Atlas's two: `hed_task_to_cogpo.tsv`, one row per task with its primary
-CogPO class, and `cogpo_paradigm_to_hed.tsv`, one row per CogPO paradigm class. The
-reverse table covers the 83 classes of the OWL release and the three paradigms found
-only on the wiki (Delayed Match To Sample, Sleep, Tower of London), with a `cogpo_source`
-column saying which. A class is identified by the last segment of its IRI: `COGPO_00092`
-for most, a name such as `Naming_(Overt)_Paradigm` for the ten whose IRI is a name, and
-the wiki title for a wiki-only paradigm.
+CogPO's paradigm layer was built from BrainMap's paradigm classes and frozen in 2010;
+BrainMap has kept coding experiments and its list has grown from CogPO's 86 classes to
+115. The mapping therefore follows BrainMap's list. `data/brainmap_class_map.json` has one
+entry per BrainMap class, and one per CogPO class that BrainMap no longer has (Action
+Observation, Eating or Drinking, Non-Painful Electrical and Thermal Stimulation,
+Whistling), so every class of both lists appears. BrainMap publishes no identifiers, so an
+entry is keyed by the class name. Each entry records:
 
-Match types mean what they mean for the Atlas: `exact`, `close`, `related`, `none`.
-Because so many CogPO classes are families rather than paradigms, `related` carries a
-particular sense here: the task falls under the class (a reward task under Reward Task
-Paradigm) without the class being its counterpart. Task pages link to CogPO only for
-`exact` and `close` rows.
+- `cogpo`: the CogPO classes the BrainMap class descends from, and how that is known: the
+  same label, a rename or split (Finger Tapping became Finger Tapping/Button Press; Stroop
+  became five classes), BrainMap's own definition (Visuospatial Attention "also includes
+  the Posner and Simon task"), or a guess, which stays an open question until reviewed.
+- `group`: what the class names. BrainMap codes each experiment with every class that
+  applies, so its list holds motor acts, stimulations and stimulus types beside paradigms:
+  `paradigm`, `broad_class` (a family of paradigms), `single_act` (one act or viewing
+  condition), `stimulus_class`, `motor_act`, `physiological` and `imaging_protocol`.
+- `match_type`, `match_level`, `hedtsk_id` and `hed_variant_id`, as for the Atlas: one
+  primary counterpart, a task or one of its variations. Other tasks or variations that fit
+  are listed in `also`.
+- `would_need`, for a `related` or `none` entry: what would cover the class. That is
+  `new_task`, `new_variant`, `game_or_facet` (the class names an act, a stimulus or a
+  state, which the Catalog holds in a game type or facet rather than as a task) or
+  `out_of_scope`.
+- `review` and `question`: whether the entry is `draft` (a first judgement, shown as
+  provisional), `question` (an open question, given in one sentence) or `decided`
+  (reviewed and settled).
+
+Both mapping pages are generated from the one file, so the two directions cannot
+disagree, and each puts its entries in three sections: provisional and decided,
+undecided (an open question), and out of scope. An open question wins over out of scope.
+Task pages show only provisional or decided `exact` and `close` matches.
 
 (cogpo-method-3)=
-## Scope classes are curated
+## How the entries were decided
 
-With 86 classes, every unmatched class was read against its definition and given a
-kind by hand, unlike the rule-derived `scope_class` on the Atlas tables. The kinds are
-`paradigm` (a task-shaped paradigm the Catalog does not list), `broad_class` (a family
-of tasks), `physiological` (stimulation, consumption, breath holding, sleep),
-`motor_act` (grasping, pointing, writing and the like) and `imaging_protocol` (the
-flashing checkerboard). The Catalog's [task criteria](task_criteria/index.md) exclude the physiological,
-motor and imaging-protocol groups deliberately; the `paradigm` group is the list of
-candidates for addition.
-
-(cogpo-method-4)=
-## How the tables were built
-
-Candidate rows came from the same normalized name and alias matching as the Atlas
-tables, run against the CogPO labels, with a task-name match taking precedence over a
-variant-name match. On this data the automated pass found 26 of the 72 forward
-matches and 30 of the 50 reverse ones, and missed classes as plain as Anti-Saccades
-(plural) and Sternberg Task (no alias hit). Every row of both tables was then decided by
-hand against the CogPO definition, and every row carries a note saying why.
+Candidates for each class came from three places: the CogPO mapping of 2026-09-22 (two
+TSVs, now retired, which matched CogPO's 86 classes to the Catalog), a first reading of
+each BrainMap definition, and the catalog tasks and variations sharing words with the
+class name or definition. Each entry was then decided by hand against the BrainMap
+definition, the task's inclusion test and the variation's description, and carries a note
+saying why. Where the decision differs from the 2026-09-22 row for the same CogPO class,
+`cogpo_row_disagrees` is set and the entry is an open question.
 
 (cogpo-method-6)=
-## Reproducing the tables
+## Reproducing the data
 
-    python src/fetch_cogpo_data.py      # refresh the archive in .cog_data/cogpo/
+    python src/fetch_cogpo_data.py      # refresh the CogPO archive in .cog_data/cogpo/
     python src/build_cogpo_data.py      # recompute data/cogpo_summary.json
-    python src/build_cogpo_maps.py      # refresh the mapping tables
+    python src/build_brainmap_data.py   # recompute data/brainmap_summary.json
 
-The third command is non-destructive in the same way as its Atlas counterpart: it
-refreshes the descriptive columns from the summary, never overwrites a match type, a
-scope class, a mapped id or a note, fails on an id it cannot resolve, and reports classes
-that appeared or disappeared. Running it twice leaves the tables byte-identical.
+The BrainMap page is saved by hand (see `.cog_data/brainmap/README.md`). The mapping
+itself, `data/brainmap_class_map.json`, is edited by hand. `src/generate_docs.py` checks
+it against its schema, the catalog and both summaries before any page is written: every
+task and variation must exist, a variation must belong to its task, every BrainMap and
+CogPO class must appear, and `would_need` must be set exactly for `related` and `none`
+entries.

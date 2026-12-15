@@ -184,7 +184,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [recall test](https://www.cognitiveatlas.org/task/id/trm_4f2411c91ae5e) (close match)
 
-- CogPO: [Free Word List Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Free_Word_List_Recall_Paradigm)
+- BrainMap: [Free List Word Recall](https://www.brainmap.org/taxonomy/paradigms/Free_List_Word_Recall.html) (provisional); CogPO: [Free Word List Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Free_Word_List_Recall_Paradigm)
 
 ### Datasets
 

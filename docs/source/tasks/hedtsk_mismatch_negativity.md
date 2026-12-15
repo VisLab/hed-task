@@ -135,8 +135,6 @@ Every variation listed here also has, beyond the base form:
 
 ## External links
 
-- CogPO: Auditory Oddball Paradigm (close match)
-
 ### Datasets
 
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:

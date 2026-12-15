@@ -124,7 +124,7 @@ Every variation listed here also has, beyond the base form:
 
 - Cognitive Atlas: [imagined movement](https://www.cognitiveatlas.org/task/id/trm_4c899005b11d5)
 
-- CogPO: [Imagined Movement Paradigm](http://www.wiki.cogpo.org/index.php?title=Imagined_Movement_Paradigm)
+- BrainMap: [Imagined Movement](https://www.brainmap.org/taxonomy/paradigms/Imagined_Movement.html) (provisional); CogPO: [Imagined Movement Paradigm](http://www.wiki.cogpo.org/index.php?title=Imagined_Movement_Paradigm)
 
 ### Datasets
 
