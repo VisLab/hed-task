@@ -419,6 +419,7 @@ Rules of the game type `experience_passively`.
 | <span id="rule-experience-passively-report-after-comprehension-question"></span>`comprehension_question` | A question about what was read or heard. |
 | <span id="rule-experience-passively-report-after-none"></span>`none` | Nothing is asked afterwards. |
 | <span id="rule-experience-passively-report-after-judgment"></span>`judgment` | A judgment about the content, such as how strongly one thing causes another. |
+| <span id="rule-experience-passively-report-after-free-description"></span>`free_description` | The player describes in their own words what they saw, heard or felt, and the description is scored (how the movements of animated shapes are described). |
 
 ### Keep control
 

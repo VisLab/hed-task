@@ -9207,10 +9207,9 @@
       ],
       "comparison": "Animations whose movements suggest intentions or mental states against animations whose shapes move at random, in how the movements are described."
     },
-    "game_type": "solve_problem",
+    "game_type": "experience_passively",
     "rules": {
-      "answer_form": "free_description",
-      "what_is_worked_out": "mental_state"
+      "report_after": "free_description"
     },
     "motivators": {
       "incentive": [

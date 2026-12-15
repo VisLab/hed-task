@@ -3346,13 +3346,13 @@
       "candidate_id": "cand_uncaptured__false_belief_task__animated_triangles_heider_simmel",
       "kind": "uncaptured_difference",
       "definition": "A different task: open-ended narration of an animation, scored for how much it attributes mental states, with no problem to solve; it fits experience_passively with a report_after better than solve_problem, and shares only the mentalizing process label with the standard form.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "The participant watches shapes move as if with intentions and describes what happened, scored for mental-state language; there is no false belief and no correct answer.",
+      "discussion": "Promoted on 2026-12-15: the Animated Shapes Task now plays experience_passively with report_after: free_description, a value added that day. Before that: The participant watches shapes move as if with intentions and describes what happened, scored for mental-state language; there is no false belief and no correct answer.",
       "seen_in": [
         "False Belief Task :: Animated Triangles (Heider-Simmel)"
       ],
-      "promote_when": "The same difference is found in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_uncaptured__false_belief_task__diverse_beliefs_task",

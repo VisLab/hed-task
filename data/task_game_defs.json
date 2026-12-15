@@ -967,6 +967,10 @@
             {
               "value": "judgment",
               "definition": "A judgment about the content, such as how strongly one thing causes another."
+            },
+            {
+              "value": "free_description",
+              "definition": "The player describes in their own words what they saw, heard or felt, and the description is scored (how the movements of animated shapes are described)."
             }
           ]
         }

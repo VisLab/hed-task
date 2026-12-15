@@ -39,7 +39,7 @@
 | Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-selection">What decides which movement or target?</a> | `fixed` | `cued`, `free_choice`, `demonstrated` |
 | Imagine performing an action | <a href="tasks/vocabulary.html#rule-imagine-action-imagined-action">What kind of action does the player imagine?</a> | `moving` | `speaking`, `thinking` |
 | Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-instruction">What is the player told to do while it runs?</a> | `attend` | `attend_one_source`, `none`, `regulate` |
-| Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-report-after">Is anything asked afterwards?</a> | `rating` | `comprehension_question`, `none`, `judgment` |
+| Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-report-after">Is anything asked afterwards?</a> | `rating` | `comprehension_question`, `none`, `judgment`, `free_description` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-thing">What does the player keep under control?</a> | `vehicle` | `own_body`, `cursor`, `game_character` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-dimensions">How many things, or quantities of one thing, does the player control at once?</a> | `one` | `several` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-challenge">What makes keeping control hard?</a> | `hold_steady` | `disturbances`, `sustained_disturbance`, `moving_target`, `hazards_and_goals`, `reach_target` |

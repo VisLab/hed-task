@@ -820,13 +820,7 @@ Base game `interact_with_agent[other_player_move=accept_or_reject]`. *What does 
 
 ## Solve a puzzle
 
-The player works out an answer or a sequence of moves. Game type <a href="vocabulary.html#game-solve-problem">solve problem</a>; 9 tasks.
-
-### [Animated Shapes](hedtsk_animated_shapes.md)
-
-Base game `solve_problem[answer_form=free_description,what_is_worked_out=mental_state]`. *What does the player produce?* The player describes in their own words what they saw or worked out, and the description is scored. *What must the player find?* What someone believes, wants or intends.
-
-- <a href="hedtsk_animated_shapes.html#variation-animated-triangles-heider-simmel">Animated Triangles (Heider-Simmel)</a>
+The player works out an answer or a sequence of moves. Game type <a href="vocabulary.html#game-solve-problem">solve problem</a>; 8 tasks.
 
 ### [False Belief](hedtsk_false_belief.md)
 
@@ -949,7 +943,7 @@ Base game `imagine_action`. Every rule takes the default of the game type.
 
 ## Experience passively
 
-The player takes in what is presented without making a judgment or a choice about it; the measure is the reaction to it. Game type <a href="vocabulary.html#game-experience-passively">experience passively</a>; 7 tasks.
+The player takes in what is presented without making a judgment or a choice about it; the measure is the reaction to it. Game type <a href="vocabulary.html#game-experience-passively">experience passively</a>; 8 tasks.
 
 ### [Affective Picture Viewing](hedtsk_affective_picture_viewing.md)
 
@@ -957,6 +951,12 @@ Base game `experience_passively`. Every rule takes the default of the game type.
 
 - <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a>
 - <a href="hedtsk_affective_picture_viewing.html#variation-category-specific-selection">Category-Specific Selection</a>
+
+### [Animated Shapes](hedtsk_animated_shapes.md)
+
+Base game `experience_passively[report_after=free_description]`. *Is anything asked afterwards?* The player describes in their own words what they saw, heard or felt, and the description is scored (how the movements of animated shapes are described).
+
+- <a href="hedtsk_animated_shapes.html#variation-animated-triangles-heider-simmel">Animated Triangles (Heider-Simmel)</a>
 
 ### [Body Ownership Illusion](hedtsk_body_ownership_illusion.md)
 

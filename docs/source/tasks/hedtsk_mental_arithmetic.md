@@ -128,6 +128,6 @@ Every variation listed here also has, beyond the base form:
 
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
 
-- EEG During Mental Arithmetic Tasks: [10.82901/nemar.nm000109](https://doi.org/10.82901/nemar.nm000109)
+- EEG During Mental Arithmetic Tasks: [10.82901/nemar.nm000109](https://doi.org/10.82901/nemar.nm000109) (variation [Serial Subtraction](#variation-serial-subtraction))
 - FACED - Finer-grained Affective Computing EEG Dataset: [10.82901/nemar.nm000112](https://doi.org/10.82901/nemar.nm000112)
 
