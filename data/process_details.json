@@ -2930,10 +2930,6 @@
           "canonical_name": "Implicit Association Task"
         },
         {
-          "hedtsk_id": "hedtsk_navon",
-          "canonical_name": "Navon Task"
-        },
-        {
           "hedtsk_id": "hedtsk_prospective_memory",
           "canonical_name": "Prospective Memory Task"
         },
@@ -2958,7 +2954,7 @@
           "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 11,
+      "task_count": 10,
       "references": [
         {
           "title": "Task switching",
@@ -4464,6 +4460,10 @@
           "canonical_name": "Symbol Substitution Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_unexpected_event",
           "canonical_name": "Unexpected Event Task"
         },
@@ -4480,7 +4480,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 20,
+      "task_count": 21,
       "references": [
         {
           "title": "Receptive fields, binocular interaction and functional architecture in the cat's visual cortex",
@@ -5430,11 +5430,15 @@
           "canonical_name": "Stroop Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_weapons_identification",
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": "On the control of automatic processes: A parallel distributed processing account of the Stroop effect.",
@@ -12123,6 +12127,10 @@
           "canonical_name": "Symbol Substitution Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_trail_making",
           "canonical_name": "Trail Making Task"
         },
@@ -12135,7 +12143,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 22,
+      "task_count": 23,
       "references": [
         {
           "title": "Strategies and models of selective attention.",

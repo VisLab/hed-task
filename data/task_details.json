@@ -17181,7 +17181,6 @@
         "Congruency (same vs. different letter at two levels)",
         "Exposure duration",
         "Visual field",
-        "Level cue (cued per trial vs. fixed per block)",
         "Stimulus type (letters, geometric shapes, emotional faces)",
         "Preceding Navon task and its carry-over to a following task"
       ],
@@ -17232,39 +17231,6 @@
           ]
         },
         "material": "Large letters made of small letters (such as an H made of S's), the same or a different letter at the two levels."
-      },
-      {
-        "variant_id": "hedvar_navon__mixed_cued_navon",
-        "name": "Mixed/Cued Navon",
-        "description": "A cue before each figure says whether to report the large letter or the small letters, so the level to report changes from trial to trial.",
-        "comparison": "Trials on which the level to report changes against trials on which it repeats.",
-        "rules": {
-          "cue": "rule_cue",
-          "rule_stability": "switches_on_cue"
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "letters"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials",
-            "interleaved_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Large letters made of small letters, each preceded by a cue naming the level to report.",
-        "hed_process_ids": [
-          "hed_set_shifting"
-        ]
       },
       {
         "variant_id": "hedvar_navon__divided_attention_navon",
@@ -30901,7 +30867,7 @@
         "Response-stimulus interval",
         "Stimulus type (univalent vs. bivalent)",
         "Added conflict from an irrelevant stimulus dimension",
-        "Rule switched (language of naming vs. task on the stimulus)"
+        "Rule switched (task on the stimulus, level of a hierarchical figure, or language of naming)"
       ],
       "measurements": [
         "Switch cost (switch - repeat RT and accuracy)",
@@ -31191,6 +31157,42 @@
           "hed_visual_object_recognition",
           "hed_semantic_processing",
           "hed_speech_production"
+        ]
+      },
+      {
+        "variant_id": "hedvar_task_switching__global_local_switching_navon_figures",
+        "name": "Global-Local Switching (Navon Figures)",
+        "description": "A cue before each figure says whether to report the large letter or the small letters, so the level to report changes from trial to trial.",
+        "comparison": "Trials on which the level to report changes against trials on which it repeats.",
+        "rules": {
+          "competitor": "irrelevant_dimension",
+          "cue": "rule_cue"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Large letters made of small letters, each preceded by a cue naming the level to report.",
+        "hed_process_ids": [
+          "hed_selective_attention",
+          "hed_visual_perception",
+          "hed_interference_control",
+          "hed_response_conflict"
         ]
       }
     ],

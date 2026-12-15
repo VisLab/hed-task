@@ -200,7 +200,6 @@ Base game `respond_to_rule[reference=held_in_mind,response_demand=withhold_on_so
 Base game `respond_to_rule[competitor=irrelevant_dimension,rule_stability=changes_by_block]`. *What competes with the correct response?* Another feature of the same item, which the player must ignore, calls for a different response (the word in Stroop). *Does the rule change during play?* The rule is the same within a block and changes between blocks; an instruction before the block says which rule applies.
 
 - <a href="hedtsk_navon.html#variation-letter-navon">Letter Navon</a>
-- <a href="hedtsk_navon.html#variation-mixed-cued-navon">Mixed/Cued Navon</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a> (base: none); rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a> (base: changes by block)
 - <a href="hedtsk_navon.html#variation-divided-attention-navon">Divided Attention Navon</a> - another game: rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (base: changes by block); combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout)
 - <a href="hedtsk_navon.html#variation-sparse-vs-dense-local-elements">Sparse vs. Dense Local Elements</a>
 - <a href="hedtsk_navon.html#variation-emotional-navon">Emotional Navon</a>
@@ -404,6 +403,7 @@ Base game `respond_to_rule[competitor=previous_rule,cue=rule_cue,rule_stability=
 - <a href="hedtsk_task_switching.html#variation-predictable-vs-random-task-sequences">Predictable vs. Random Task Sequences</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a> (base: rule cue)
 - <a href="hedtsk_task_switching.html#variation-task-switching-with-conflict">Task Switching with Conflict</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a> (base: previous rule)
 - <a href="hedtsk_task_switching.html#variation-language-switching-picture-naming">Language Switching (Picture Naming)</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (base: previous rule); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a> (base: classify)
+- <a href="hedtsk_task_switching.html#variation-global-local-switching-navon-figures">Global-Local Switching (Navon Figures)</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a> (base: previous rule)
 
 ### [Trail Making](hedtsk_trail_making.md)
 

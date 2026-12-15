@@ -131,7 +131,7 @@ Transient, stimulus-triggered engagement of control after interference or confli
 
 Competing activation of two or more response representations on a single trial, typically engaging cognitive control.
 
-**Tasks that engage this process:** [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Navon Task](../tasks/hedtsk_navon.md), [Priming Task](../tasks/hedtsk_priming.md), [Simon Task](../tasks/hedtsk_simon.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
+**Tasks that engage this process:** [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Navon Task](../tasks/hedtsk_navon.md), [Priming Task](../tasks/hedtsk_priming.md), [Simon Task](../tasks/hedtsk_simon.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Task Switching Task](../tasks/hedtsk_task_switching.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
 
 **Fundamental references**
 
