@@ -15,6 +15,10 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: Four cards show one side each, and a conditional rule (if P then Q) is stated. The participant selects which cards must be turned over to find out whether the rule is true.
 - Compares: Choices of cards that could show the rule false against choices of cards that could only confirm it.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a>
+- Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
+- Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
+- What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-test-of-rule">test of rule</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
 

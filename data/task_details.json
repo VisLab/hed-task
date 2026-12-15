@@ -8786,6 +8786,9 @@
       "comparison": "Trials on which the character's belief differs from reality (false belief) against trials on which it matches reality (true belief)."
     },
     "game_type": "solve_problem",
+    "rules": {
+      "what_is_worked_out": "mental_state"
+    },
     "motivators": {},
     "task_facets": {},
     "candidates": [
@@ -8873,6 +8876,9 @@
           "incentive": [
             "instructions_only"
           ]
+        },
+        "rules": {
+          "answer_form": "choose_among_options"
         },
         "task_facets": {
           "stimulus_modality": [
@@ -9202,6 +9208,10 @@
       "comparison": "Animations whose movements suggest intentions or mental states against animations whose shapes move at random, in how the movements are described."
     },
     "game_type": "solve_problem",
+    "rules": {
+      "answer_form": "free_description",
+      "what_is_worked_out": "mental_state"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -25835,6 +25845,9 @@
       "comparison": "Items that combine more or harder rules against items with fewer or easier rules (an ability test: the score is compared across people)."
     },
     "game_type": "solve_problem",
+    "rules": {
+      "answer_form": "choose_among_options"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -26462,6 +26475,9 @@
       "comparison": "Items whose answer is weakly linked to the three words against items whose answer is strongly linked."
     },
     "game_type": "solve_problem",
+    "rules": {
+      "what_is_worked_out": "linking_item"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -31810,6 +31826,10 @@
       "comparison": "Problems that need more moves against problems that need fewer."
     },
     "game_type": "solve_problem",
+    "rules": {
+      "answer_form": "move_sequence",
+      "what_is_worked_out": "plan_to_goal"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -36398,6 +36418,10 @@
       "comparison": "Choices of cards that could show the rule false against choices of cards that could only confirm it."
     },
     "game_type": "solve_problem",
+    "rules": {
+      "answer_form": "choose_among_options",
+      "what_is_worked_out": "test_of_rule"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -36683,6 +36707,9 @@
       "comparison": "Items the participant expects to fit against items expected not to fit, and their relation to finding the rule."
     },
     "game_type": "solve_problem",
+    "rules": {
+      "attempts": "try_and_feedback"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -37852,6 +37879,10 @@
       "comparison": "Items produced under one kind of constraint against items produced under another."
     },
     "game_type": "solve_problem",
+    "rules": {
+      "answer_form": "many_answers",
+      "what_is_worked_out": "items_meeting_constraint"
+    },
     "motivators": {
       "incentive": [
         "instructed_emphasis"
@@ -44221,6 +44252,9 @@
       "comparison": "Larger or harder problems against smaller or easier problems."
     },
     "game_type": "solve_problem",
+    "rules": {
+      "what_is_worked_out": "result_of_operations"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -44260,6 +44294,9 @@
         "name": "Serial Subtraction",
         "description": "The participant is given a starting number and a step, for example 1,022 and 7, and counts down aloud by that step, as fast and as accurately as they can, for a block of time while an examiner notes the errors. Only the starting number is presented.",
         "comparison": "Counting down in hard steps (such as 7) against easy steps (such as 1 or 2).",
+        "rules": {
+          "problem_in_view": "held_in_mind"
+        },
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -44284,6 +44321,9 @@
         "name": "Answer Verification",
         "description": "A problem is shown together with an answer, such as 47 + 38 = 85, and the participant says whether the shown answer is right or wrong instead of producing it.",
         "comparison": "Problems shown with a true answer against problems shown with a false answer.",
+        "rules": {
+          "answer_form": "choose_among_options"
+        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -44342,6 +44382,9 @@
         "name": "Spoken Problems",
         "description": "Each problem is read aloud to the participant, who works out the answer in their head and gives it, so the numbers have to be kept in mind while they are being calculated.",
         "comparison": "Larger or harder problems against smaller or easier ones, heard instead of seen.",
+        "rules": {
+          "problem_in_view": "held_in_mind"
+        },
         "task_facets": {
           "stimulus_modality": [
             "auditory"

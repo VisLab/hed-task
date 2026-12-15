@@ -824,22 +824,22 @@ The player works out an answer or a sequence of moves. Game type <a href="vocabu
 
 ### [Animated Shapes](hedtsk_animated_shapes.md)
 
-Base game `solve_problem`. Same base game as [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem[answer_form=free_description,what_is_worked_out=mental_state]`. *What does the player produce?* The player describes in their own words what they saw or worked out, and the description is scored. *What must the player find?* What someone believes, wants or intends.
 
 - <a href="hedtsk_animated_shapes.html#variation-animated-triangles-heider-simmel">Animated Triangles (Heider-Simmel)</a>
 
 ### [False Belief](hedtsk_false_belief.md)
 
-Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem[what_is_worked_out=mental_state]`. *What must the player find?* What someone believes, wants or intends.
 
 - <a href="hedtsk_false_belief.html#variation-unexpected-transfer-story">Unexpected-Transfer Story</a>
 - <a href="hedtsk_false_belief.html#variation-cartoon-story-vignette-tasks">Cartoon/Story Vignette Tasks</a>
-- <a href="hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a>
+- <a href="hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a> - another game: answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a> (base: single answer)
 - <a href="hedtsk_false_belief.html#variation-competitive-false-belief-deception">Competitive False Belief (Deception)</a> - another game: combined with <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (chained)
 
 ### [Matrix Reasoning](hedtsk_ravens_progressive_matrices.md)
 
-Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem[answer_form=choose_among_options]`. *What does the player produce?* The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer).
 
 - <a href="hedtsk_ravens_progressive_matrices.html#variation-standard-progressive-matrices">Standard Progressive Matrices</a>
 - <a href="hedtsk_ravens_progressive_matrices.html#variation-colored-progressive-matrices-cpm">Colored Progressive Matrices (CPM)</a>
@@ -847,17 +847,17 @@ Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_anima
 
 ### [Mental Arithmetic](hedtsk_mental_arithmetic.md)
 
-Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem[what_is_worked_out=result_of_operations]`. *What must the player find?* The result of operations the player already knows, such as arithmetic.
 
 - <a href="hedtsk_mental_arithmetic.html#variation-visual-mental-arithmetic">Visual Mental Arithmetic</a>
-- <a href="hedtsk_mental_arithmetic.html#variation-serial-subtraction">Serial Subtraction</a>
-- <a href="hedtsk_mental_arithmetic.html#variation-answer-verification">Answer Verification</a>
+- <a href="hedtsk_mental_arithmetic.html#variation-serial-subtraction">Serial Subtraction</a> - another game: problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-held-in-mind">held in mind</a> (base: stays in view)
+- <a href="hedtsk_mental_arithmetic.html#variation-answer-verification">Answer Verification</a> - another game: answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a> (base: single answer)
 - <a href="hedtsk_mental_arithmetic.html#variation-arithmetic-under-time-pressure-and-evaluation">Arithmetic under Time Pressure and Evaluation</a>
-- <a href="hedtsk_mental_arithmetic.html#variation-spoken-problems">Spoken Problems</a>
+- <a href="hedtsk_mental_arithmetic.html#variation-spoken-problems">Spoken Problems</a> - another game: problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-held-in-mind">held in mind</a> (base: stays in view)
 
 ### [Remote Associates](hedtsk_remote_associates.md)
 
-Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem[what_is_worked_out=linking_item]`. *What must the player find?* One item that connects the items given (a word that goes with three others).
 
 - <a href="hedtsk_remote_associates.html#variation-classic-rat">Classic RAT</a>
 - <a href="hedtsk_remote_associates.html#variation-compound-rat-crat">Compound RAT (CRAT)</a>
@@ -865,13 +865,13 @@ Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_anima
 
 ### [Rule Discovery](hedtsk_rule_discovery.md)
 
-Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem[attempts=try_and_feedback]`. *Does the player get feedback on tries before the final answer?* The player proposes an answer or a test, is told whether it fits, and tries again (proposing number triples for a hidden rule).
 
 - <a href="hedtsk_rule_discovery.html#variation-wason-2-4-6">Wason 2-4-6</a>
 
 ### [Tower](hedtsk_tower.md)
 
-Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem[answer_form=move_sequence,what_is_worked_out=plan_to_goal]`. *What does the player produce?* A series of moves that changes the state of the problem toward a goal (moving discs between pegs). *What must the player find?* A path from a start state to a goal state under constraints on the moves, usually in as few moves as possible.
 
 - <a href="hedtsk_tower.html#variation-tower-of-london">Tower of London</a>
 - <a href="hedtsk_tower.html#variation-tower-of-london-freiburg-tol-f">Tower of London - Freiburg (TOL-F)</a>
@@ -881,7 +881,7 @@ Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_anima
 
 ### [Verbal Fluency](hedtsk_verbal_fluency.md)
 
-Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Wason Selection Task](hedtsk_wason_selection.md).
+Base game `solve_problem[answer_form=many_answers,what_is_worked_out=items_meeting_constraint]`. *What does the player produce?* As many different answers as possible within a limit (all the words that start with a letter). *What must the player find?* Items that fit a given constraint (words that start with a letter, members of a category, designs on a grid).
 
 - <a href="hedtsk_verbal_fluency.html#variation-letter-fluency">Letter Fluency</a>
 - <a href="hedtsk_verbal_fluency.html#variation-semantic-category-fluency">Semantic / Category Fluency</a>
@@ -891,7 +891,7 @@ Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_anima
 
 ### [Wason Selection](hedtsk_wason_selection.md)
 
-Base game `solve_problem`. Same base game as [Animated Shapes Task](hedtsk_animated_shapes.md), [False Belief Task](hedtsk_false_belief.md), [Matrix Reasoning Task](hedtsk_ravens_progressive_matrices.md), [Mental Arithmetic Task](hedtsk_mental_arithmetic.md), [Remote Associates Task](hedtsk_remote_associates.md), [Rule Discovery Task](hedtsk_rule_discovery.md), [Tower Task](hedtsk_tower.md), [Verbal Fluency Task](hedtsk_verbal_fluency.md).
+Base game `solve_problem[answer_form=choose_among_options,what_is_worked_out=test_of_rule]`. *What does the player produce?* The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer). *What must the player find?* Which evidence would show a stated rule true or false (which cards must be turned over).
 
 - <a href="hedtsk_wason_selection.html#variation-abstract-selection">Abstract Selection</a>
 - <a href="hedtsk_wason_selection.html#variation-social-contract-versions">Social Contract Versions</a>

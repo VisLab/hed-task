@@ -716,7 +716,54 @@
         ],
         "reasoning": "The participant completes arithmetic problems and accuracy is recorded, so an answer is worked out and checked. What the problems were and how the answer was given are not stated."
       },
-      "rules": {},
+      "rules": {
+        "answer_form": {
+          "value": "single_answer",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say how an answer was given; answering each problem is taken to be giving its result, the default."
+        },
+        "attempts": {
+          "value": "single_attempt",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
+            }
+          ],
+          "reasoning": "No feedback on tries is mentioned; a problem not finished in 4 s is skipped, not tried again."
+        },
+        "problem_in_view": {
+          "value": "stays_in_view",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
+            }
+          ],
+          "reasoning": "The problems are presented one after another and nothing says they were spoken, so each is taken to stay on the screen until it is answered or skipped."
+        },
+        "what_is_worked_out": {
+          "value": "result_of_operations",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
+            }
+          ],
+          "reasoning": "Arithmetic problems: the result of operations the participant already knows."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [

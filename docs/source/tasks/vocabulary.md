@@ -31,7 +31,7 @@ own anchor, which the task pages link to. The source files are
 ## Game rules
 
 Each game type has its own rules. A rule a task does not state takes its default; a
-task states a rule only to give another answer. 4 game types have no rules: Solve a puzzle, Find the way, Report on yourself, Be observed.
+task states a rule only to give another answer. 3 game types have no rules: Find the way, Report on yourself, Be observed.
 
 ### Respond under a rule
 
@@ -309,6 +309,47 @@ Rules of the game type `interact_with_agent`.
 |---|---|
 | <span id="rule-interact-with-agent-transfer-transformation-none"></span>`none` | What one player sends is what the other receives. |
 | <span id="rule-interact-with-agent-transfer-transformation-multiplied"></span>`multiplied` | What one player sends is multiplied before the other receives it. |
+
+### Solve a puzzle
+
+Rules of the game type `solve_problem`.
+
+<span id="rule-solve-problem-answer-form"></span>**What does the player produce?** Rule `answer_form`, default `single_answer`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-solve-problem-answer-form-single-answer"></span>`single_answer` | One answer per problem, given by the player (the word that links three words, the result of a sum, where a character will look). |
+| <span id="rule-solve-problem-answer-form-choose-among-options"></span>`choose_among_options` | The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer). |
+| <span id="rule-solve-problem-answer-form-move-sequence"></span>`move_sequence` | A series of moves that changes the state of the problem toward a goal (moving discs between pegs). |
+| <span id="rule-solve-problem-answer-form-many-answers"></span>`many_answers` | As many different answers as possible within a limit (all the words that start with a letter). |
+| <span id="rule-solve-problem-answer-form-free-description"></span>`free_description` | The player describes in their own words what they saw or worked out, and the description is scored. |
+
+<span id="rule-solve-problem-attempts"></span>**Does the player get feedback on tries before the final answer?** Rule `attempts`, default `single_attempt`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-solve-problem-attempts-single-attempt"></span>`single_attempt` | The player works the problem out and answers. |
+| <span id="rule-solve-problem-attempts-try-and-feedback"></span>`try_and_feedback` | The player proposes an answer or a test, is told whether it fits, and tries again (proposing number triples for a hidden rule). |
+
+<span id="rule-solve-problem-problem-in-view"></span>**Does the problem stay in front of the player?** Rule `problem_in_view`, default `stays_in_view`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-solve-problem-problem-in-view-stays-in-view"></span>`stays_in_view` | The problem can be looked at while it is worked on. |
+| <span id="rule-solve-problem-problem-in-view-held-in-mind"></span>`held_in_mind` | The problem, or part of it, is given once and must be kept in mind while it is worked on (a sum read aloud, a running total, clues that are no longer shown). |
+
+<span id="rule-solve-problem-what-is-worked-out"></span>**What must the player find?** Rule `what_is_worked_out`, default `hidden_rule`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-solve-problem-what-is-worked-out-hidden-rule"></span>`hidden_rule` | A rule that lies behind examples (the rules that change a pattern from cell to cell). |
+| <span id="rule-solve-problem-what-is-worked-out-test-of-rule"></span>`test_of_rule` | Which evidence would show a stated rule true or false (which cards must be turned over). |
+| <span id="rule-solve-problem-what-is-worked-out-plan-to-goal"></span>`plan_to_goal` | A path from a start state to a goal state under constraints on the moves, usually in as few moves as possible. |
+| <span id="rule-solve-problem-what-is-worked-out-result-of-operations"></span>`result_of_operations` | The result of operations the player already knows, such as arithmetic. |
+| <span id="rule-solve-problem-what-is-worked-out-linking-item"></span>`linking_item` | One item that connects the items given (a word that goes with three others). |
+| <span id="rule-solve-problem-what-is-worked-out-items-meeting-constraint"></span>`items_meeting_constraint` | Items that fit a given constraint (words that start with a letter, members of a category, designs on a grid). |
+| <span id="rule-solve-problem-what-is-worked-out-mental-state"></span>`mental_state` | What someone believes, wants or intends. |
+| <span id="rule-solve-problem-what-is-worked-out-hidden-item"></span>`hidden_item` | One item among candidates, found by ruling candidates out with clues (Guess Who, Mastermind, twenty questions). |
 
 ### Make a movement
 

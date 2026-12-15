@@ -583,7 +583,54 @@
         ],
         "reasoning": "The paper names the task only as Raven's progressive matrices. In that task the answer to each item has to be worked out by finding the rules of the pattern, which is Solve a puzzle, the game type of the catalog task. The paper does not describe the items or the answer format."
       },
-      "rules": {},
+      "rules": {
+        "answer_form": {
+          "value": "choose_among_options",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+            }
+          ],
+          "reasoning": "The paper names only Raven's progressive matrices, whose items ask the participant to pick the missing piece from alternatives; the answer format itself is not described."
+        },
+        "attempts": {
+          "value": "single_attempt",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No feedback is mentioned; Raven's items are answered once."
+        },
+        "problem_in_view": {
+          "value": "stays_in_view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+            }
+          ],
+          "reasoning": "In Raven's matrices the pattern stays in front of the participant while the item is worked on."
+        },
+        "what_is_worked_out": {
+          "value": "hidden_rule",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+            }
+          ],
+          "reasoning": "Each Raven's item is solved by finding the rules that change the pattern from cell to cell."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [

@@ -30,6 +30,10 @@
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-players-acting">Who makes a move?</a> | `both` | `several` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-repetition">Is the game played once or repeatedly?</a> | `one_shot` | `iterated` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-transfer-transformation">Is what is sent changed on the way?</a> | `none` | `multiplied` |
+| Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-answer-form">What does the player produce?</a> | `single_answer` | `choose_among_options`, `move_sequence`, `many_answers`, `free_description` |
+| Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-attempts">Does the player get feedback on tries before the final answer?</a> | `single_attempt` | `try_and_feedback` |
+| Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-problem-in-view">Does the problem stay in front of the player?</a> | `stays_in_view` | `held_in_mind` |
+| Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-what-is-worked-out">What must the player find?</a> | `hidden_rule` | `test_of_rule`, `plan_to_goal`, `result_of_operations`, `linking_item`, `items_meeting_constraint`, `mental_state`, `hidden_item` |
 | Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-movement">What movement is made?</a> | `repeated_movement` | `aimed_movement`, `gesture_or_posture`, `sequence`, `traced_path`, `speech`, `locomotion`, `sustained_force` |
 | Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-pacing">What sets the timing of the movement?</a> | `self_paced` | `cued_start`, `externally_paced`, `fastest_possible` |
 | Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-selection">What decides which movement or target?</a> | `fixed` | `cued`, `free_choice`, `demonstrated` |

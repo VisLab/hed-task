@@ -69,8 +69,8 @@ exactly what makes it distinctive.
 ```{include} _generated/game_rules_table.md
 ```
 
-Five game types (Solve a puzzle, Find the way, Report on yourself, Hold a state and
-Be observed) have no rule questions yet. Few tasks in the catalog are of those types,
+Three game types (Find the way, Report on yourself and Be observed) have no rule
+questions yet. Few tasks in the catalog are of those types,
 and a rule question is added only when it separates tasks that are actually there. As
 more tasks are modeled those types are expected to gain rules.
 

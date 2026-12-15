@@ -133,7 +133,60 @@
         ],
         "reasoning": "Each result has to be worked out by calculation, and the final result is reported and scored against the correct value, so the job is to solve a problem. The counting is silent while it runs, but because the answer is reported and scored this is not Imagine performing an action, whose boundary sends reported and scored answers to Solve a puzzle."
       },
-      "rules": {},
+      "rules": {
+        "answer_form": {
+          "value": "single_answer",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.3, Good/Bad Counters Selection",
+              "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
+            }
+          ],
+          "reasoning": "At the end the participant reports the one number reached."
+        },
+        "attempts": {
+          "value": "single_attempt",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.3, Good/Bad Counters Selection",
+              "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
+            }
+          ],
+          "reasoning": "No feedback is given during the 4 minutes; the result is reported once at the end."
+        },
+        "problem_in_view": {
+          "value": "held_in_mind",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."
+            }
+          ],
+          "reasoning": "The two numbers are said once, and the running result is kept in mind while subtracting; nothing is shown."
+        },
+        "what_is_worked_out": {
+          "value": "result_of_operations",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Arithmetic tasks in this study involved the serial subtraction of two numbers."
+            }
+          ],
+          "reasoning": "Repeated subtraction: the result of operations the participant already knows."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -527,10 +580,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "base_form",
+        "relation": "variant",
         "hedtsk_id": "hedtsk_mental_arithmetic",
-        "hedvar_id": "",
-        "note": "Serial subtraction is a version of the Mental Arithmetic Task, which was added to the catalog on 2026-12-04 after this paper was modeled: a starting number and a step are given once and the participant keeps subtracting for a block of time. Run as in the catalog version \"Serial Subtraction\" (hedvar_mental_arithmetic__serial_subtraction)."
+        "hedvar_id": "hedvar_mental_arithmetic__serial_subtraction",
+        "note": "Serial subtraction is a version of the Mental Arithmetic Task, which was added to the catalog on 2026-12-04 after this paper was modeled: a starting number and a step are given once and the participant keeps subtracting for a block of time, holding the running result in mind (problem_in_view: held_in_mind), as in the catalog version \"Serial Subtraction\". Here the counting is silent and only the final number is reported, where the catalog version counts aloud; that is a difference of response, not of the game."
       },
       "processes": [
         {

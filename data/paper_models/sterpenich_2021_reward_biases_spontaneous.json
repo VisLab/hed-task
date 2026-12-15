@@ -278,7 +278,65 @@
         ],
         "reasoning": "The participant must work out which face is the target from clues that each describe one feature, so the answer cannot be read off a stimulus by a rule. It is not navigate (the faces do not form a space to move through; the torch only reveals them) and not respond_to_rule (there is one answer per block, worked out across blocks)."
       },
-      "rules": {},
+      "rules": {
+        "answer_form": {
+          "value": "choose_among_options",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
+            }
+          ],
+          "reasoning": "The answer is a click on one of the 18 faces."
+        },
+        "attempts": {
+          "value": "try_and_feedback",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "Participants had 15 s to do so before a feedback message was shown during 5 s"
+            }
+          ],
+          "reasoning": "In each of the 8 blocks the participant clicks on a face and a message says whether it is the right one, then a new clue comes and they try again."
+        },
+        "problem_in_view": {
+          "value": "held_in_mind",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "The game was split into 8 blocks (60 s each), each starting with a different clue, with both the presenter and the current clue remaining visible throughout the block."
+            }
+          ],
+          "reasoning": "Only the current clue stays on the screen; the earlier clues, which are needed to rule faces out, must be kept in mind. The faces themselves are on the screen, hidden until the torch reveals them."
+        },
+        "what_is_worked_out": {
+          "value": "hidden_item",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Face game",
+              "quote": "In the face game, participants had to find one target face based on clues given, one by one, by a female presenter"
+            }
+          ],
+          "reasoning": "One face among the 18 candidates, found by ruling faces out with clues that each describe a feature."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [

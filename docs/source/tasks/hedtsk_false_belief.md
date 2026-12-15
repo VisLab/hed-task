@@ -15,6 +15,10 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: Participants watch, read or hear about a character who holds a belief that conflicts with reality. They say or show what the character believes or will do.
 - Compares: Trials on which the character's belief differs from reality (false belief) against trials on which it matches reality (true belief).
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Answer form: Depends on the variation
+- Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
+- Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
+- What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-mental-state">mental state</a>
 - Incentive: Depends on the variation
 - Sign: Depends on the variation
 - Earned by: Depends on the variation
@@ -65,6 +69,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-adult-false-belief-with-reaction-time"></span>Adult False Belief with Reaction Time
   - Adults read or watch many short scenarios and answer each by pressing one of several keys, so response time as well as accuracy is measured.
   - - Compares: Accuracy and response time for false-belief scenarios against true-belief scenarios.
+    - Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a>
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -74,6 +79,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-cartoon-story-vignette-tasks"></span>Cartoon/Story Vignette Tasks
   - The false-belief story is given as text, speech or a cartoon strip, and the participant answers a question about what the character believes, instead of watching it acted out with props.
   - - Compares: Answers about the character's belief when it is false against when it is true.
+    - Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-single-answer">single answer</a>
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -83,6 +89,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-competitive-false-belief-deception"></span>Competitive False Belief (Deception)
   - The participant plays against a real opponent and wins by planting a false belief in the opponent, for example by pointing to the wrong hiding place, so the answer is a move in a game and not a report.
   - - Compares: Moves that plant a false belief in the opponent against moves that do not.
+    - Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-single-answer">single answer</a>
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
@@ -96,6 +103,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-unexpected-transfer-story"></span>Unexpected-Transfer Story
   - A child is told or shown a story, with pictures or objects, in which a character puts an object in one place and leaves; the object is moved while the character is away, and the child is asked where the character will look for it.
   - - Compares: Answers about where the character will look when the character's belief is false against when it is true.
+    - Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-single-answer">single answer</a>
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>

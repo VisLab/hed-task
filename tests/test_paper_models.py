@@ -165,7 +165,7 @@ class TestGames(PaperModelTestCase):
         )
 
     def test_key_of_a_game_type_with_no_rules_is_the_game_type(self):
-        self.assertEqual(self.key_of("hedtsk_tower"), "solve_problem")
+        self.assertEqual(self.key_of("hedtsk_virtual_morris_water_maze"), "navigate")
 
     def test_an_entry_from_a_catalog_task_plays_its_base_game(self):
         found = paper_models.compare_game(self.vocab, self.entry_from("hedtsk_eriksen_flanker"))

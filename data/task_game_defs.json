@@ -696,7 +696,104 @@
       "name": "Solve a puzzle",
       "what_the_player_does": "The player works out an answer or a sequence of moves.",
       "boundary": "The answer has to be worked out; it cannot be read off the stimulus by a rule.",
-      "rules": []
+      "rules": [
+        {
+          "rule": "answer_form",
+          "question": "What does the player produce?",
+          "default": "single_answer",
+          "values": [
+            {
+              "value": "single_answer",
+              "definition": "One answer per problem, given by the player (the word that links three words, the result of a sum, where a character will look)."
+            },
+            {
+              "value": "choose_among_options",
+              "definition": "The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer)."
+            },
+            {
+              "value": "move_sequence",
+              "definition": "A series of moves that changes the state of the problem toward a goal (moving discs between pegs)."
+            },
+            {
+              "value": "many_answers",
+              "definition": "As many different answers as possible within a limit (all the words that start with a letter)."
+            },
+            {
+              "value": "free_description",
+              "definition": "The player describes in their own words what they saw or worked out, and the description is scored."
+            }
+          ]
+        },
+        {
+          "rule": "attempts",
+          "question": "Does the player get feedback on tries before the final answer?",
+          "default": "single_attempt",
+          "values": [
+            {
+              "value": "single_attempt",
+              "definition": "The player works the problem out and answers."
+            },
+            {
+              "value": "try_and_feedback",
+              "definition": "The player proposes an answer or a test, is told whether it fits, and tries again (proposing number triples for a hidden rule)."
+            }
+          ]
+        },
+        {
+          "rule": "problem_in_view",
+          "question": "Does the problem stay in front of the player?",
+          "default": "stays_in_view",
+          "values": [
+            {
+              "value": "stays_in_view",
+              "definition": "The problem can be looked at while it is worked on."
+            },
+            {
+              "value": "held_in_mind",
+              "definition": "The problem, or part of it, is given once and must be kept in mind while it is worked on (a sum read aloud, a running total, clues that are no longer shown)."
+            }
+          ]
+        },
+        {
+          "rule": "what_is_worked_out",
+          "question": "What must the player find?",
+          "default": "hidden_rule",
+          "values": [
+            {
+              "value": "hidden_rule",
+              "definition": "A rule that lies behind examples (the rules that change a pattern from cell to cell)."
+            },
+            {
+              "value": "test_of_rule",
+              "definition": "Which evidence would show a stated rule true or false (which cards must be turned over)."
+            },
+            {
+              "value": "plan_to_goal",
+              "definition": "A path from a start state to a goal state under constraints on the moves, usually in as few moves as possible."
+            },
+            {
+              "value": "result_of_operations",
+              "definition": "The result of operations the player already knows, such as arithmetic."
+            },
+            {
+              "value": "linking_item",
+              "definition": "One item that connects the items given (a word that goes with three others)."
+            },
+            {
+              "value": "items_meeting_constraint",
+              "definition": "Items that fit a given constraint (words that start with a letter, members of a category, designs on a grid)."
+            },
+            {
+              "value": "mental_state",
+              "definition": "What someone believes, wants or intends."
+            },
+            {
+              "value": "hidden_item",
+              "definition": "One item among candidates, found by ruling candidates out with clues (Guess Who, Mastermind, twenty questions)."
+            }
+          ]
+        }
+      ]
     },
     {
       "game_type": "produce_movement",

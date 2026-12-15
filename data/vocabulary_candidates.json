@@ -2056,15 +2056,15 @@
       "candidate_id": "cand_solve_problem__answer_form__choose_option",
       "kind": "rule_value",
       "definition": "Pick from alternatives.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: choose_among_options`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out.",
       "seen_in": [
         "False Belief Task :: Adult False Belief with Reaction Time",
         "False Belief Task :: Competitive False Belief (Deception)",
         "Raven's Progressive Matrices Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__answer_form__connect_sequence",
@@ -2094,135 +2094,135 @@
       "candidate_id": "cand_solve_problem__answer_form__move_sequence",
       "kind": "rule_value",
       "definition": "Plan and make a sequence of moves.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: move_sequence`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out.",
       "seen_in": [
         "Tower of London Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__answer_form__produce_many",
       "kind": "rule_value",
       "definition": "Produce as many answers as possible.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: many_answers`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out.",
       "seen_in": [
         "Verbal Fluency Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__answer_form__produce_word",
       "kind": "rule_value",
       "definition": "Produce one word.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: single_answer`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. That the answer is a word is material (stimulus_type), not the form of the answer.",
       "seen_in": [
         "Remote Associates Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__answer_form__propose_and_test",
       "kind": "rule_value",
       "definition": "Propose and test. For Wason Selection Task / Wason 2-4-6 Task (Related).",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `attempts: try_and_feedback`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out.",
       "seen_in": [
         "Wason Selection Task :: Wason 2-4-6 Task (Related)"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__answer_form__select_cards",
       "kind": "rule_value",
       "definition": "Choose which cards to turn over.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: choose_among_options`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. Choosing cards is choosing among the options given.",
       "seen_in": [
         "Wason Selection Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__answer_form__verbal_answer",
       "kind": "rule_value",
       "definition": "Answer aloud.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: answering aloud is the response device (task_io_device microphone), not the form of the answer; solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day.",
       "seen_in": [
         "False Belief Task",
         "Trail Making Task :: Oral Trail Making Test"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__constraint__category_rule_and_time_limit",
       "kind": "rule_value",
       "definition": "Category rule and time limit.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: the category or letter rule is what_is_worked_out: items_meeting_constraint, and the time limit is the trial_structure facet value deadline_trials.",
       "seen_in": [
         "Verbal Fluency Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__constraint__minimum_moves",
       "kind": "rule_value",
       "definition": "Solve in as few moves as possible.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: reaching the goal in as few moves as possible is part of what_is_worked_out: plan_to_goal.",
       "seen_in": [
         "Tower of London Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__constraint__minimum_moves_and_time_limit",
       "kind": "rule_value",
       "definition": "Minimum moves and time limit. For Tower of London Task / Tower with Time Pressure.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: the fewest-moves goal is part of what_is_worked_out: plan_to_goal, and the time limit is the trial_structure facet value deadline_trials.",
       "seen_in": [
         "Tower of London Task :: Tower with Time Pressure"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__constraint__time_limit",
       "kind": "rule_value",
       "definition": "A time limit.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: a time limit is the trial_structure facet value deadline_trials, not a game rule.",
       "seen_in": [
         "Raven's Progressive Matrices Task :: Time-Limited vs. Untimed Administration",
         "Remote Associates Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__players_acting__both",
       "kind": "rule_value",
       "definition": "Two players each make a move (a rule of 'Play against another player' used on a puzzle task).",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: the second player is recorded by combined_with, game type interact_with_agent, as on Competitive False Belief (Deception).",
       "seen_in": [
         "False Belief Task :: Competitive False Belief (Deception)"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__players_acting__move_order",
@@ -2252,87 +2252,87 @@
       "candidate_id": "cand_solve_problem__representation__cards",
       "kind": "rule_value",
       "definition": "Cards.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: what the problem is made of is material, recorded by the stimulus_type facet, and never separates tasks; solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day.",
       "seen_in": [
         "Wason Selection Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__representation__dot_grid",
       "kind": "rule_value",
       "definition": "Dot grid. For Verbal Fluency Task / Design Fluency.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: what the problem is made of is material, recorded by the stimulus_type facet, and never separates tasks; solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day.",
       "seen_in": [
         "Verbal Fluency Task :: Design Fluency"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__representation__figural_matrix",
       "kind": "rule_value",
       "definition": "A matrix of figures with one missing.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: what the problem is made of is material, recorded by the stimulus_type facet, and never separates tasks; solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day.",
       "seen_in": [
         "Raven's Progressive Matrices Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__representation__narrative",
       "kind": "rule_value",
       "definition": "A story.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: what the problem is made of is material, recorded by the stimulus_type facet, and never separates tasks; solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day.",
       "seen_in": [
         "False Belief Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__representation__numbers_and_letters",
       "kind": "rule_value",
       "definition": "Numbers and letters.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: what the problem is made of is material, recorded by the stimulus_type facet, and never separates tasks; solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day.",
       "seen_in": [
         "Trail Making Task",
         "Wason Selection Task :: Wason 2-4-6 Task (Related)"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__representation__physical_objects",
       "kind": "rule_value",
       "definition": "Objects to move, such as balls on pegs.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: what the problem is made of is material, recorded by the stimulus_type facet, and never separates tasks; solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day.",
       "seen_in": [
         "Tower of London Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_solve_problem__representation__words",
       "kind": "rule_value",
       "definition": "Words.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Rejected on 2026-12-15: what the problem is made of is material, recorded by the stimulus_type facet, and never separates tasks; solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day.",
       "seen_in": [
         "Remote Associates Task",
         "Verbal Fluency Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_study_then_test__cycles__repeated_tests",

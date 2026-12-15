@@ -15,6 +15,10 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: An arithmetic problem is shown or spoken, or a starting number and a step size are given. The participant works out the answer in the head, with no paper, fingers or calculator, and gives the result or says whether a shown result is right.
 - Compares: Larger or harder problems against smaller or easier problems.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Answer form: Depends on the variation
+- Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
+- Problem in view: Depends on the variation
+- What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-result-of-operations">result of operations</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
 
@@ -61,6 +65,8 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-answer-verification"></span>Answer Verification
   - A problem is shown together with an answer, such as 47 + 38 = 85, and the participant says whether the shown answer is right or wrong instead of producing it.
   - - Compares: Problems shown with a true answer against problems shown with a false answer.
+    - Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a>
+    - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -68,6 +74,8 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-arithmetic-under-time-pressure-and-evaluation"></span>Arithmetic under Time Pressure and Evaluation
   - Problems are given under a tight time limit; the participant gets feedback on errors and is watched by an observer or shown how other people scored, in order to put them under stress.
   - - Compares: Arithmetic under time pressure and evaluation against the same arithmetic without them.
+    - Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-single-answer">single answer</a>
+    - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
@@ -77,6 +85,8 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-serial-subtraction"></span>Serial Subtraction
   - The participant is given a starting number and a step, for example 1,022 and 7, and counts down aloud by that step, as fast and as accurately as they can, for a block of time while an examiner notes the errors. Only the starting number is presented.
   - - Compares: Counting down in hard steps (such as 7) against easy steps (such as 1 or 2).
+    - Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-single-answer">single answer</a>
+    - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-held-in-mind">held in mind</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -84,12 +94,16 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-spoken-problems"></span>Spoken Problems
   - Each problem is read aloud to the participant, who works out the answer in their head and gives it, so the numbers have to be kept in mind while they are being calculated.
   - - Compares: Larger or harder problems against smaller or easier ones, heard instead of seen.
+    - Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-single-answer">single answer</a>
+    - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-held-in-mind">held in mind</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-visual-mental-arithmetic"></span>Visual Mental Arithmetic
   - Arithmetic problems such as 47 + 38 appear one at a time. The participant works out each answer in their head and gives it, at their own pace.
   - - Compares: Larger or harder problems against smaller or easier problems.
+    - Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-single-answer">single answer</a>
+    - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
@@ -98,7 +112,7 @@ Every variation listed here also has, beyond the base form:
 ## Studies compared with this task
 
 - [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Inter-block arithmetic problems: base form; 1 difference (draft model)
-- [Zyma et al. (2019)](../papers/zyma_2019_electroencephalograms_mental_arithmetic.md), Mental serial subtraction (dataset label mentalArithmetic): base form; 3 differences (draft model)
+- [Zyma et al. (2019)](../papers/zyma_2019_electroencephalograms_mental_arithmetic.md), Mental serial subtraction (dataset label mentalArithmetic): the variant "Serial Subtraction"; 0 differences (draft model)
 
 ## Further references
 
