@@ -1,5 +1,6 @@
 | Atlas entry | Match | Task | Variant | Notes |
 |---|---|---|---|---|
+| [syntactic acceptability judgement task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e7c) | `exact` | [Acceptability Judgment Task](../tasks/hedtsk_acceptability_judgment.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [International Affective Picture System](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949aca) | `close` | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [passive viewing](https://www.cognitiveatlas.org/task/id/trm_4c899211a965c) | `related` | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | - | Generic passive viewing, not affective specifically |
 | [antisaccade/prosaccade task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949869) | `exact` | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | - | Primary match from hed_task_to_atlas.tsv |
@@ -41,9 +42,9 @@
 | [reappraisal task](https://www.cognitiveatlas.org/task/id/trm_4f2420b042165) | `exact` | [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md) | - | Atlas entry names Reinterpretation/Reappraisal, recorded here as the standard form. |
 | [Eriksen flanker task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a4f) | `exact` | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [multi-source interference task](https://www.cognitiveatlas.org/task/id/trm_5696b61ff253e) | `related` | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | - | MSIT combines flanker, Simon and Stroop conflict; not a listed flanker variation |
-| [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | `close` | [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Primary match from hed_task_to_atlas.tsv |
-| [facial expression of emotion](https://www.cognitiveatlas.org/task/id/tsk_4HuWbAQzF0tgZ) | `close` | [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Facial expression of emotion |
-| [Penn Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_56a2a6ce24586) | `close` | [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | - | Penn implementation |
+| [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | `close` | [Face Processing Task](../tasks/hedtsk_face_processing.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [facial expression of emotion](https://www.cognitiveatlas.org/task/id/tsk_4HuWbAQzF0tgZ) | `close` | [Face Processing Task](../tasks/hedtsk_face_processing.md) | - | Facial expression of emotion |
+| [Penn Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_56a2a6ce24586) | `close` | [Face Processing Task](../tasks/hedtsk_face_processing.md) | - | Penn implementation |
 | [false belief task](https://www.cognitiveatlas.org/task/id/trm_4f2456027809f) | `exact` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [False Belief task](https://www.cognitiveatlas.org/task/id/trm_5845a809e30d5) | `exact` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Duplicate of trm_4f2456027809f |
 | [theory of mind task](https://www.cognitiveatlas.org/task/id/trm_4c8a8467304e2) | `close` | [False Belief Task](../tasks/hedtsk_false_belief.md) | - | Generic theory-of-mind entry |
@@ -123,8 +124,6 @@
 | [semantic task](https://www.cognitiveatlas.org/task/id/trm_4f241b50caaf7) | `related` | [Priming Task](../tasks/hedtsk_priming.md) | - | Generic semantic task |
 | [prisoner's dilemma (PD)](https://www.cognitiveatlas.org/task/id/tsk_KRl3zbyaJcKWM) | `exact` | [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Probabilistic Selection Task](https://www.cognitiveatlas.org/task/id/trm_5667483dcc371) | `exact` | [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md) | Symbol-Pair PST | The Symbol-Pair PST variation of the Probabilistic Reward Learning Task |
-| [reversal learning task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d4e) | `exact` | [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md) | Two-Stimulus Reversal | The Two-Stimulus Reversal variation of the Probabilistic Reward Learning Task |
-| [probabilistic reversal learning task](https://www.cognitiveatlas.org/task/id/trm_4da6318f7381b) | `close` | [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md) | - | Probabilistic reversal: the reversal forms of the Probabilistic Reward Learning Task |
 | [prospective memory task](https://www.cognitiveatlas.org/task/id/trm_4f244860c702c) | `exact` | [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [psychological refractory period (PRP) paradigm](https://www.cognitiveatlas.org/task/id/trm_51c453f64d2a6) | `exact` | [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [PEBL Perceptual Vigilance Task](https://www.cognitiveatlas.org/task/id/trm_50b55d8a6da00) | `close` | [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md) | - | Primary match from hed_task_to_atlas.tsv |
@@ -155,7 +154,9 @@
 | [Probabilistic gambling task](https://www.cognitiveatlas.org/task/id/trm_4d54b61a14a14) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Choice among gambles of stated probability |
 | [Risk Preferences Task](https://www.cognitiveatlas.org/task/id/tsk_22KTtBdDDjZrU) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Risk-preference elicitation by choice among gambles |
 | [risky lotteries task](https://www.cognitiveatlas.org/task/id/tsk_wPIAFIkSlX3Tm) | `close` | [Risky Choice Task](../tasks/hedtsk_risky_choice.md) | - | Choice among lotteries, a form of risky choice |
+| [reversal learning task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d4e) | `exact` | [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md) | Two-Stimulus Reversal | The Two-Stimulus Reversal variation of the Rule Shifting Task |
 | [Wisconsin card sorting test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949f21) | `exact` | [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [probabilistic reversal learning task](https://www.cognitiveatlas.org/task/id/trm_4da6318f7381b) | `close` | [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md) | - | Probabilistic reversal: the reversal forms of the Rule Shifting Task |
 | [backward masking](https://www.cognitiveatlas.org/task/id/trm_4a3fd79d09b6d) | `exact` | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [auditory masking task](https://www.cognitiveatlas.org/task/id/trm_551b1b6f6a262) | `close` | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | - | The auditory forms of the Sensory Masking Task |
 | [Tone Detection (JND)](https://www.cognitiveatlas.org/task/id/trm_5519c5f2ad56f) | `related` | [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md) | - | Tone detection threshold |

@@ -461,7 +461,7 @@ Why the player tries. Every task answers the first question; the others are answ
 | <span id="motivator-what-social"></span>`social` | Approval, disapproval or another social outcome. |
 | <span id="motivator-what-aversive"></span>`aversive` | An unpleasant stimulus, such as a shock or a loud noise. |
 | <span id="motivator-what-effort-cost"></span>`effort_cost` | Effort the player must spend. |
-| <span id="motivator-what-signal-only"></span>`signal_only` | A signal of right or wrong, or of win or loss, with nothing behind it. |
+| <span id="motivator-what-win-or-loss"></span>`win_or_loss` | Winning or losing the game itself, with nothing else gained or lost: the game announces who won, and no money, points or other reward goes with it. Being told whether a single response was right is not a win or loss (see `instructions_only`). |
 
 <span id="motivator-real"></span>**Is the outcome real?** Key `real`.
 

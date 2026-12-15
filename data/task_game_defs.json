@@ -1094,8 +1094,8 @@
           "definition": "Effort the player must spend."
         },
         {
-          "value": "signal_only",
-          "definition": "A signal of right or wrong, or of win or loss, with nothing behind it."
+          "value": "win_or_loss",
+          "definition": "Winning or losing the game itself, with nothing else gained or lost: the game announces who won, and no money, points or other reward goes with it. Being told whether a single response was right is not a win or loss (see `instructions_only`)."
         }
       ]
     },

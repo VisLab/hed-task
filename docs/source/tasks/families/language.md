@@ -3,11 +3,15 @@
 
 Words, sentences or pictures are read, heard, named or generated; reading time, naming latency, lexical decision speed and fluency counts are the measures.
 
-This family contains 7 tasks and cross-lists 2 more.
+This family contains 8 tasks and cross-lists 2 more.
+
+## [Acceptability Judgment](../hedtsk_acceptability_judgment.md)
+
+Judging whether each sentence, or each word that continues a sentence, is acceptable. Engages <span class="pop" tabindex="0">1 process<span class="pop-card"><span><a href="../../processes/language_comprehension_and_production.html#hed-language-comprehension">Language comprehension</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>Grammaticality Judgment Task</span><span>Sentence Acceptability Judgment</span><span>Maze Task</span></span></span>, <span class="pop" tabindex="0">3 variants<span class="pop-card"><span><a href="../hedtsk_acceptability_judgment.html#variation-acceptability-judgment">Acceptability Judgment</a></span><span><a href="../hedtsk_acceptability_judgment.html#variation-speed-accuracy-tradeoff-sat-studies">Speed-Accuracy Tradeoff (SAT) Studies</a></span><span><a href="../hedtsk_acceptability_judgment.html#variation-sentence-maze">Sentence Maze</a></span></span></span>.
 
 ## [Language Comprehension](../hedtsk_language_comprehension.md)
 
-Reading or listening to sentences, passages or stories; reading times, eye movements or brain responses show how language is understood as it comes in. Engages <span class="pop" tabindex="0">1 process<span class="pop-card"><span><a href="../../processes/language_comprehension_and_production.html#hed-language-comprehension">Language comprehension</a></span></span></span>. <span class="pop" tabindex="0">10 aliases<span class="pop-card"><span>Garden-Path Reading</span><span>Syntactic Ambiguity Task</span><span>Self-Paced Reading Task</span><span>Moving-Window Reading Task</span><span>Word-by-Word Reading Task</span><span>Non-Cumulative Self-Paced Reading</span><span>Cumulative Self-Paced Reading</span><span>Phrase-by-Phrase Reading Task</span><span>Sentence Comprehension</span><span>Self-Paced Reading</span></span></span>, <span class="pop" tabindex="0">7 variants<span class="pop-card"><span><a href="../hedtsk_language_comprehension.html#variation-garden-path-reading">Garden-Path Reading</a></span><span><a href="../hedtsk_language_comprehension.html#variation-eye-tracking-reading">Eye-Tracking Reading</a></span><span><a href="../hedtsk_language_comprehension.html#variation-speed-accuracy-tradeoff-sat-studies">Speed-Accuracy Tradeoff (SAT) Studies</a></span><span><a href="../hedtsk_language_comprehension.html#variation-self-paced-reading">Self-Paced Reading</a></span><span><a href="../hedtsk_language_comprehension.html#variation-cumulative-self-paced-reading">Cumulative Self-Paced Reading</a></span><span><a href="../hedtsk_language_comprehension.html#variation-sentence-maze">Sentence Maze</a></span><span><a href="../hedtsk_language_comprehension.html#variation-cross-modal-self-paced-listening">Cross-Modal Self-Paced Listening</a></span></span></span>.
+Reading or listening to sentences, passages or stories; reading times, eye movements or brain responses show how language is understood as it comes in. Engages <span class="pop" tabindex="0">1 process<span class="pop-card"><span><a href="../../processes/language_comprehension_and_production.html#hed-language-comprehension">Language comprehension</a></span></span></span>. <span class="pop" tabindex="0">10 aliases<span class="pop-card"><span>Garden-Path Reading</span><span>Syntactic Ambiguity Task</span><span>Self-Paced Reading Task</span><span>Moving-Window Reading Task</span><span>Word-by-Word Reading Task</span><span>Non-Cumulative Self-Paced Reading</span><span>Cumulative Self-Paced Reading</span><span>Phrase-by-Phrase Reading Task</span><span>Sentence Comprehension</span><span>Self-Paced Reading</span></span></span>, <span class="pop" tabindex="0">5 variants<span class="pop-card"><span><a href="../hedtsk_language_comprehension.html#variation-garden-path-reading">Garden-Path Reading</a></span><span><a href="../hedtsk_language_comprehension.html#variation-eye-tracking-reading">Eye-Tracking Reading</a></span><span><a href="../hedtsk_language_comprehension.html#variation-self-paced-reading">Self-Paced Reading</a></span><span><a href="../hedtsk_language_comprehension.html#variation-cumulative-self-paced-reading">Cumulative Self-Paced Reading</a></span><span><a href="../hedtsk_language_comprehension.html#variation-cross-modal-self-paced-listening">Cross-Modal Self-Paced Listening</a></span></span></span>.
 
 ## [Lexical Decision](../hedtsk_lexical_decision.md)
 
@@ -59,6 +63,7 @@ the alternative or the doubt. Comments go to the
 :hidden:
 :maxdepth: 1
 
+Acceptability Judgment <../hedtsk_acceptability_judgment>
 Language Comprehension <../hedtsk_language_comprehension>
 Lexical Decision <../hedtsk_lexical_decision>
 Phonological Awareness <../hedtsk_phonological_awareness>

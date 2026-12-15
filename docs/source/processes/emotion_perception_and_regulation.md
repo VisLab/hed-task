@@ -58,7 +58,7 @@ Reinterpretation of an emotional stimulus to change its affective impact.
 
 Identification of emotional states from cues such as facial expression or vocal prosody.
 
-**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md), [Dot-Probe Task](../tasks/hedtsk_dot_probe.md), [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Navon Task](../tasks/hedtsk_navon.md), [Priming Task](../tasks/hedtsk_priming.md), [Simon Task](../tasks/hedtsk_simon.md), [Stroop Task](../tasks/hedtsk_stroop.md)
+**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md), [Dot-Probe Task](../tasks/hedtsk_dot_probe.md), [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Navon Task](../tasks/hedtsk_navon.md), [Priming Task](../tasks/hedtsk_priming.md), [Simon Task](../tasks/hedtsk_simon.md), [Stroop Task](../tasks/hedtsk_stroop.md)
 
 **Fundamental references**
 

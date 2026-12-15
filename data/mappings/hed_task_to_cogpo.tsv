@@ -1,4 +1,5 @@
 hedtsk_id	hed_task_name	match_type	cogpo_id	cogpo_label	cogpo_source	cogpo_def_chars	cogpo_entry_count	notes
+hedtsk_acceptability_judgment	Acceptability Judgment Task	none						No CogPO class names this task.
 hedtsk_affective_picture_viewing	Affective Picture Viewing Task	close	COGPO_00102	Subjective Emotional Picture Discrimination Paradigm	owl	269	2	Subjective Emotional Picture Discrimination is the rated-picture case; Passive Viewing Paradigm is the unrated one.
 hedtsk_animated_shapes	Animated Shapes Task	close	COGPO_00104	Theory of Mind Task Paradigm	owl	248		A theory-of-mind task: intentions are read from moving shapes.
 hedtsk_anti_saccade	Anti-Saccade Task	exact	COGPO_00047	Anti-Saccades Paradigm	owl	193	2	Same paradigm.
@@ -22,7 +23,6 @@ hedtsk_effort_based_decision_making	Effort-Based Decision-Making Task	related	CO
 hedtsk_emotion_regulation	Emotion Regulation Task	none						No emotion-regulation class in CogPO.
 hedtsk_eriksen_flanker	Eriksen Flanker Task	exact	COGPO_00059	Flanker Task Paradigm	owl	287	1	Same paradigm.
 hedtsk_face_processing	Face Processing Task	close	COGPO_00057	Face Monitor or Discrimination Paradigm	owl	345	1	Passive face viewing is the first case of Face Monitor or Discrimination.
-hedtsk_facial_emotion_recognition	Facial Expression Judgment Task	close	COGPO_00057	Face Monitor or Discrimination Paradigm	owl	345		Emotion discrimination is one case of Face Monitor or Discrimination.
 hedtsk_false_belief	False Belief Task	close	COGPO_00104	Theory of Mind Task Paradigm	owl	248	1	Theory of Mind Task Paradigm is the class; False Belief is its standard instance.
 hedtsk_free_recall	Free Recall Task	exact	COGPO_00061	Free Word List Recall Paradigm	owl	175	2	Same paradigm.
 hedtsk_go_no_go	Go/No-Go Task	exact	COGPO_00054	Go/No-Go Paradigm	owl	295	1	Same paradigm.
@@ -87,6 +87,7 @@ hedtsk_trail_making	Trail Making Task	none						No visuomotor-sequencing class i
 hedtsk_trust_game	Trust Game Task	none						No economic-game class in CogPO.
 hedtsk_two_stage_decision	Two-Stage Decision Task	related	COGPO_00081	Reward Task Paradigm	owl	182		Falls in the Reward Task class; no model-based learning paradigm in CogPO.
 hedtsk_ultimatum_game	Ultimatum Game Task	none						No economic-game class in CogPO.
+hedtsk_unexpected_event	Unexpected Event Task	none						No CogPO class names this task.
 hedtsk_useful_field_of_view	Useful Field of View Task	related	COGPO_00099	Visual Distractor/Visual Attention Paradigm	owl	396		Peripheral target detection with distractors falls in Visual Distractor/Visual Attention.
 hedtsk_verb_generation	Verb Generation Task	close	Word_Generation_(Overt)_Paradigm	Word Generation (Overt) Paradigm	owl	374	1	Semantic word generation; CogPO splits overt and covert, and its covert class maps to the Covert Verb Generation variation.
 hedtsk_verbal_fluency	Verbal Fluency Task	close	Word_Generation_(Overt)_Paradigm	Word Generation (Overt) Paradigm	owl	374	1	Letter and category fluency are the orthographic and semantic cases of Word Generation (Overt).

@@ -749,7 +749,7 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_facial_emotion_recognition",
+        "hedtsk_id": "hedtsk_face_processing",
         "hedvar_id": "",
         "note": "The faces of six basic emotions from the Ekman and Friesen set are classified, but only as emotional or neutral, with one emotion per block against neutral faces and two irrelevant lines in every display. None of the catalog variants (dynamic, in context, matching, ratings) is this binary emotional-versus-neutral detection."
       },

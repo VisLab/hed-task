@@ -51,7 +51,7 @@ A photograph of a famous face, an unfamiliar face, or a scrambled face appears f
 
 **New variant of [Face Processing Task](../tasks/hedtsk_face_processing.md).** Modeled as the catalog codes Face Processing: passive viewing with a cover job, because the paper says the judgment is there 'To ensure attention to each stimulus', is subjective, and yields 'no behavioral data of interest'. Other defensible readings for a reviewer: (1) respond_to_rule with rule_asks classify (more or less symmetric), competitor none, target_stimulus_rate frequent, instructed, fixed, discrete_trials, with image type and repetition as manipulations - this is what the participant literally does on every trial, and the experience_passively boundary ('No judgment or choice about what is presented is asked while it runs') is broken by a judgment about each image; (2) the first half of a memory game (implicit repetition effects, immediate vs delayed), which the paper's repeat design supports but which has no explicit test: the later rating asks about knowing the face before the experiment, not about seeing it in the session. Relation new_variant rather than variant: the design is event-related, not blocked, and combines two existing variants - hedvar_face_processing__familiar_vs_unfamiliar_faces (famous vs unfamiliar) and hedvar_face_processing__identity_adaptation (repeats interleaved trial by trial) - with a symmetry judgment where the catalog has repetition detection.
 
-The model differs from the base form on 3 answers; they are marked in the table below.
+The model differs from the base form on 1 answer; they are marked in the table below.
 
 ### Game model
 
@@ -62,9 +62,9 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | Experience passively | inferred | Methods, Experimental design: "To ensure attention to each stimulus, participants were asked to press one of two keys with either their"<br>Methods, Experimental design: "The reason for using this task was because it can be performed equally well on face and non-face stimuli."<br>Methods, Experimental design: "Because this symmetry judgment is somewhat subjective however, there were no behavioral data of interest"<br>The measure is the brain's response to the face types and repeats; the judgment is there only to keep attention and has no right answer. Against: the game-type boundary says no judgment about what is presented is asked while it runs, and here one is asked on every image. See catalog_match.note. |
-| Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | attend | inferred | Methods, Experimental design: "Participants were told to fixate centrally throughout the experiment"<br>Methods, Experimental design: "To ensure attention to each stimulus, participants were asked to press one of two keys with either their left or right index finger"<br>Attention is what the fixation instruction and the cover job are said to secure. |
-| Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-none">none</a> | none | inferred | Nothing is asked after each image or run. The familiarity rating after the session is modeled as its own task, FaceRecognition. |
+| Game type | **<a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a>** | Respond under a rule (differs) | inferred | Methods, Experimental design: "To ensure attention to each stimulus, participants were asked to press one of two keys with either their"<br>Methods, Experimental design: "The reason for using this task was because it can be performed equally well on face and non-face stimuli."<br>Methods, Experimental design: "Because this symmetry judgment is somewhat subjective however, there were no behavioral data of interest"<br>The measure is the brain's response to the face types and repeats; the judgment is there only to keep attention and has no right answer. Against: the game-type boundary says no judgment about what is presented is asked while it runs, and here one is asked on every image. See catalog_match.note. |
+| Rule: *What is the player told to do while it runs?* | **<a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default)** | none (differs) | inferred | Methods, Experimental design: "Participants were told to fixate centrally throughout the experiment"<br>Methods, Experimental design: "To ensure attention to each stimulus, participants were asked to press one of two keys with either their left or right index finger"<br>Attention is what the fixation instruction and the cover job are said to secure. |
+| Rule: *Is anything asked afterwards?* | **<a href="../tasks/vocabulary.html#rule-experience-passively-report-after-none">none</a>** | none (differs) | inferred | Nothing is asked after each image or run. The familiarity rating after the session is modeled as its own task, FaceRecognition. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | The full text is silent on payment, reward and feedback. |
 | Phases | none | none | inferred | Practice, then six runs of the same task; no learning or test phase. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Methods, Experimental design: "Stimuli were projected onto a screen approximately 1.3 m in front of the participant, subtending horizontal and vertical" |
@@ -234,10 +234,8 @@ The sketch modeled this as study_then_test with a surprise retention interval. T
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - FacePerception: 2 answers are still `assumed`
-- FacePerception: 3 differences from the base form of hedtsk_face_processing
-- FacePerception:   facet stimulus_type: ['abstract_patterns', 'faces'], catalog ['faces', 'pictures']
-- FacePerception:   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['blocked_trials', 'fixed_time_trials']
-- FacePerception:   combined_with: [('hold_state', 'throughout'), ('respond_to_rule', 'throughout')], catalog [('respond_to_rule', 'throughout')]
+- FacePerception: 1 differences from the base form of hedtsk_face_processing
+- FacePerception:   game_type: 'experience_passively', catalog 'respond_to_rule'
 - FaceRecognition: 3 answers are still `assumed`
 - FaceRecognition: 1 differences from the base form of hedtsk_take_questionnaire
 - FaceRecognition:   facet stimulus_type: ['faces', 'pictures'], catalog ['text']

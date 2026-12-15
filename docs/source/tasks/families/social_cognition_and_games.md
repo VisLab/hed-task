@@ -3,7 +3,7 @@
 
 Another agent's mental state must be inferred, or money must be allocated between the participant and another player; inference accuracy and allocation patterns are the measures.
 
-This family contains 6 tasks and cross-lists 2 more.
+This family contains 6 tasks and cross-lists 3 more.
 
 ## [Animated Shapes](../hedtsk_animated_shapes.md)
 
@@ -15,7 +15,7 @@ A player divides a sum of money between self and one or more others who cannot r
 
 ## [False Belief](../hedtsk_false_belief.md)
 
-Judging what a character believes or will do when the character's belief differs from reality; correct predictions index mentalizing. Engages <span class="pop" tabindex="0">4 processes<span class="pop-card"><span><a href="../../processes/social_cognition_and_strategic_social_choice.html#hed-perspective-taking">Perspective taking</a></span><span><a href="../../processes/social_cognition_and_strategic_social_choice.html#hed-self-other-distinction">Self-other distinction</a></span><span><a href="../../processes/social_cognition_and_strategic_social_choice.html#hed-social-perception">Social perception</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-language-comprehension">Language comprehension</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>Sally-Anne Task</span><span>Theory of Mind Task</span><span>ToM Task</span></span></span>, <span class="pop" tabindex="0">6 variants<span class="pop-card"><span><a href="../hedtsk_false_belief.html#variation-unexpected-transfer-story">Unexpected-Transfer Story</a></span><span><a href="../hedtsk_false_belief.html#variation-implicit-false-belief-looking-time">Implicit False Belief (Looking Time)</a></span><span><a href="../hedtsk_false_belief.html#variation-anticipatory-looking">Anticipatory Looking</a></span><span><a href="../hedtsk_false_belief.html#variation-cartoon-story-vignette-tasks">Cartoon/Story Vignette Tasks</a></span><span><a href="../hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a></span><span><a href="../hedtsk_false_belief.html#variation-competitive-false-belief-deception">Competitive False Belief (Deception)</a></span></span></span>.
+Judging what a character believes or will do when the character's belief differs from reality; correct predictions index mentalizing. Engages <span class="pop" tabindex="0">4 processes<span class="pop-card"><span><a href="../../processes/social_cognition_and_strategic_social_choice.html#hed-perspective-taking">Perspective taking</a></span><span><a href="../../processes/social_cognition_and_strategic_social_choice.html#hed-self-other-distinction">Self-other distinction</a></span><span><a href="../../processes/social_cognition_and_strategic_social_choice.html#hed-social-perception">Social perception</a></span><span><a href="../../processes/language_comprehension_and_production.html#hed-language-comprehension">Language comprehension</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>Sally-Anne Task</span><span>Theory of Mind Task</span><span>ToM Task</span></span></span>, <span class="pop" tabindex="0">4 variants<span class="pop-card"><span><a href="../hedtsk_false_belief.html#variation-unexpected-transfer-story">Unexpected-Transfer Story</a></span><span><a href="../hedtsk_false_belief.html#variation-cartoon-story-vignette-tasks">Cartoon/Story Vignette Tasks</a></span><span><a href="../hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a></span><span><a href="../hedtsk_false_belief.html#variation-competitive-false-belief-deception">Competitive False Belief (Deception)</a></span></span></span>.
 
 ## [Prisoner's Dilemma](../hedtsk_prisoners_dilemma.md)
 
@@ -35,7 +35,8 @@ These tasks are filed under another family and cross-listed here; the note says 
 
 | Task | Filed under | Note |
 |---|---|---|
-| [Facial Expression Judgment](../hedtsk_facial_emotion_recognition.md) | [Emotion elicitation and regulation tasks](emotion.md) | From the Reading the Mind in the Eyes Task, merged into this task on 2026-12-13 |
+| [Face Processing](../hedtsk_face_processing.md) | [Perceptual judgment and psychophysics tasks](perceptual_judgment.md) | From the Facial Expression Judgment Task, merged into this task on 2026-12-14 |
+| [Unexpected Event](../hedtsk_unexpected_event.md) | [Oddball, vigilance and continuous performance tasks](oddball_and_vigilance.md) | The false-belief variations, moved from the False Belief Task on 2026-12-15 |
 | [Weapons Identification](../hedtsk_weapons_identification.md) | [Conflict and interference tasks](conflict_and_interference.md) | Race prime creates a congruence effect on categorization; could be filed under social cognition |
 
 ## Marked for review
@@ -48,7 +49,8 @@ the alternative or the doubt. Comments go to the
 
 | Task | Membership | Note |
 |---|---|---|
-| [Facial Expression Judgment](../hedtsk_facial_emotion_recognition.md) | cross-listed | From the Reading the Mind in the Eyes Task, merged into this task on 2026-12-13 |
+| [Face Processing](../hedtsk_face_processing.md) | cross-listed | From the Facial Expression Judgment Task, merged into this task on 2026-12-14 |
+| [Unexpected Event](../hedtsk_unexpected_event.md) | cross-listed | The false-belief variations, moved from the False Belief Task on 2026-12-15 |
 | [Weapons Identification](../hedtsk_weapons_identification.md) | cross-listed | Race prime creates a congruence effect on categorization; could be filed under social cognition |
 
 ```{toctree}

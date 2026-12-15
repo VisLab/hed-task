@@ -1,5 +1,6 @@
 | Task | Match | Atlas entry | Notes |
 |---|---|---|---|
+| [Acceptability Judgment Task](../tasks/hedtsk_acceptability_judgment.md) | `exact` | [syntactic acceptability judgement task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e7c) | Atlas syntactic acceptability judgement task |
 | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | `close` | [International Affective Picture System](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949aca) | Atlas entry is the IAPS stimulus database, not the viewing procedure |
 | [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md) | `none` | - | No Atlas entry names an animated-shapes task |
 | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | `exact` | [antisaccade/prosaccade task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949869) | - |
@@ -22,8 +23,7 @@
 | [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md) | `none` | - | No effort-based entry; value-based decision making is a different construct |
 | [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md) | `exact` | [Emotion Regulation Task](https://www.cognitiveatlas.org/task/id/trm_56bbea82c12bb) | 510-char definition but zero concepts |
 | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | `exact` | [Eriksen flanker task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a4f) | - |
-| [Face Processing Task](../tasks/hedtsk_face_processing.md) | `none` | - | Atlas has generic fMRI localizer entries but no face or FFA localizer |
-| [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md) | `close` | [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | Atlas Emotion Recognition Task is not Ekman-faces specific |
+| [Face Processing Task](../tasks/hedtsk_face_processing.md) | `close` | [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | Atlas Emotion Recognition Task matches the expression forms; Atlas has no face or FFA localizer |
 | [False Belief Task](../tasks/hedtsk_false_belief.md) | `exact` | [false belief task](https://www.cognitiveatlas.org/task/id/trm_4f2456027809f) | Duplicated in the Atlas as trm_5845a809e30d5 |
 | [Free Recall Task](../tasks/hedtsk_free_recall.md) | `close` | [recall test](https://www.cognitiveatlas.org/task/id/trm_4f2411c91ae5e) | Atlas recall test is generic; the Rey Auditory Verbal Learning Task is a variation |
 | [Go/No-Go Task](../tasks/hedtsk_go_no_go.md) | `exact` | [go/no-go task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a93) | - |
@@ -58,7 +58,7 @@
 | [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md) | `exact` | [Posner cueing task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d17) | - |
 | [Priming Task](../tasks/hedtsk_priming.md) | `close` | [contextual semantic priming task](https://www.cognitiveatlas.org/task/id/trm_553e73e29cf7d) | Atlas entry is contextual semantic priming, a narrower paradigm |
 | [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md) | `exact` | [prisoner's dilemma (PD)](https://www.cognitiveatlas.org/task/id/tsk_KRl3zbyaJcKWM) | 1366-char definition but zero concepts |
-| [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md) | `close` | [Probabilistic Selection Task](https://www.cognitiveatlas.org/task/id/trm_5667483dcc371) | No Atlas entry for the general task; the Atlas Probabilistic Selection Task and reversal learning task are variations of it |
+| [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md) | `close` | [Probabilistic Selection Task](https://www.cognitiveatlas.org/task/id/trm_5667483dcc371) | No Atlas entry for the general task; the Atlas Probabilistic Selection Task is a variation of it |
 | [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md) | `exact` | [prospective memory task](https://www.cognitiveatlas.org/task/id/trm_4f244860c702c) | Zero concepts |
 | [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md) | `exact` | [psychological refractory period (PRP) paradigm](https://www.cognitiveatlas.org/task/id/trm_51c453f64d2a6) | - |
 | [Psychomotor Vigilance Task](../tasks/hedtsk_psychomotor_vigilance.md) | `close` | [PEBL Perceptual Vigilance Task](https://www.cognitiveatlas.org/task/id/trm_50b55d8a6da00) | Atlas entry is the PEBL software implementation, not the generic PVT |
@@ -91,6 +91,7 @@
 | [Trust Game Task](../tasks/hedtsk_trust_game.md) | `exact` | [Trust game (TG)](https://www.cognitiveatlas.org/task/id/tsk_uzol7erTzr9Ix) | 1497-char definition but zero concepts |
 | [Two-Stage Decision Task](../tasks/hedtsk_two_stage_decision.md) | `exact` | [2-stage decision task](https://www.cognitiveatlas.org/task/id/trm_5667451917a34) | Duplicated as Two-Stage Task tsk_Jdo0KE737b9N8 |
 | [Ultimatum Game Task](../tasks/hedtsk_ultimatum_game.md) | `exact` | [Ultimatum Game (UG)](https://www.cognitiveatlas.org/task/id/trm_553e8882e3cb6) | Zero concepts |
+| [Unexpected Event Task](../tasks/hedtsk_unexpected_event.md) | `none` | - | No Atlas entry names a violation-of-expectation task |
 | [Useful Field of View Task](../tasks/hedtsk_useful_field_of_view.md) | `none` | - | No UFOV entry |
 | [Verb Generation Task](../tasks/hedtsk_verb_generation.md) | `exact` | [verb generation task](https://www.cognitiveatlas.org/task/id/trm_4f24183fe80c6) | Zero concepts |
 | [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md) | `exact` | [verbal fluency task](https://www.cognitiveatlas.org/task/id/trm_4f240f1c740da) | Six fluency entries exist: verbal, semantic, phonemic, category, letter, word |

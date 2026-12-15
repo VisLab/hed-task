@@ -31,7 +31,7 @@ Mapping of relational structure from a source domain to a target domain.
 
 Assignment of instances to categories according to their features.
 
-**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Category Learning Task](../tasks/hedtsk_category_learning.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Priming Task](../tasks/hedtsk_priming.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
+**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Category Learning Task](../tasks/hedtsk_category_learning.md), [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Go/No-Go Task](../tasks/hedtsk_go_no_go.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Priming Task](../tasks/hedtsk_priming.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Rule Shifting Task](../tasks/hedtsk_wisconsin_card_sorting.md)
 
 **Fundamental references**
 

@@ -7657,41 +7657,59 @@
     "canonical_name": "Face Processing Task",
     "aliases": [
       "FFA Localizer",
-      "Face Localizer"
+      "Face Localizer",
+      "Facial Expression Judgment Task",
+      "Facial Emotion Recognition Task",
+      "Ekman Faces Task",
+      "Facial Emotion Recognition",
+      "Reading the Mind in the Eyes Task",
+      "RMET",
+      "Eyes Test",
+      "Baron-Cohen Eyes Task",
+      "Reading the Mind in the Eyes Test",
+      "RMET Short Form",
+      "RMET Child Version"
     ],
-    "short_definition": "Viewing faces and other images while brain activity is recorded, to find and describe the regions that respond most to faces.",
-    "description": "The participant looks at faces and at other kinds of images while their brain activity is recorded, usually in blocks of one kind at a time, and the brain's response to faces is compared with its response to the other images, or to one kind of face with another. The task finds the regions of the brain that respond most to faces and shows what they respond to.",
+    "short_definition": "Seeing faces and judging something about them (who the person is, what they feel or think, or another characteristic such as sex, age or where they are looking), or simply viewing them, so that judgments and brain responses show how faces are perceived and recognized.",
+    "description": "The participant sees faces as photographs, as short videos, or as the eye region alone. Depending on the form, the participant judges the person's identity (the same person or another, known or a stranger), their expression (which emotion or mental state), or another characteristic (sex, age, gaze direction, trustworthiness). The judgment can be made by naming, matching or rating. In some forms the participant only watches, with a simple job such as pressing a key when an image repeats, while brain activity is recorded. Faces are compared with other kinds of images, or faces that differ in one characteristic are compared with each other.",
     "inclusion_test": {
       "procedure": [
-        "Faces and other kinds of images (houses, objects, scrambled images) are shown while brain activity is recorded.",
-        "While viewing, the participant does a simple repetition-detection job.",
-        "Brain responses to the different kinds of image are compared."
+        "Faces, and in some forms other kinds of images, are shown one at a time or in pairs.",
+        "The participant judges a characteristic of each face (identity, expression or another feature) by naming, matching or rating it, or watches with a simple cover job.",
+        "Judgments or brain responses are compared across kinds of image or across kinds of face."
       ],
       "manipulations": [
-        "Stimulus category (faces, objects, scrambled, scenes, inverted faces, face parts)",
-        "Block duration",
-        "Task (1-back, passive viewing)",
-        "Stimulus format (dynamic video vs. still photograph)",
-        "Identity repetition between faces (adaptation)",
-        "Face familiarity (known or famous vs. unknown)"
+        "Stimulus category (faces, objects, scrambled images, scenes, inverted faces, face parts)",
+        "Characteristic judged (identity, expression or mental state, sex, age, gaze, trustworthiness)",
+        "Emotion category and expression intensity",
+        "Face familiarity (known or famous against unknown)",
+        "Identity repetition (adaptation)",
+        "Whole face against eye region alone",
+        "Stimulus format (video against still photograph)",
+        "Response format (naming, matching, rating, or a cover job)",
+        "Presentation duration"
       ],
       "measurements": [
         "fMRI contrast (faces > objects) identifying FFA, OFA, STS",
         "Extent and magnitude of face-selective activation",
-        "Lateralization index"
+        "Lateralization index",
+        "Accuracy per emotion",
+        "Confusion matrices",
+        "Unbiased hit rate",
+        "RT",
+        "Total correct",
+        "Comparison to normative data",
+        "Errors by emotion category"
       ],
-      "comparison": "Brain responses to faces against responses to other images, or to one kind of face against another."
+      "comparison": "Faces against other kinds of images, or faces that differ in one characteristic (identity, familiarity, expression or mental state, or another feature) against each other, in the accuracy and speed of judgments or in brain responses."
     },
-    "game_type": "experience_passively",
+    "game_type": "respond_to_rule",
     "motivators": {
       "incentive": [
         "instructions_only"
       ]
     },
     "task_facets": {},
-    "settings": [
-      "block_duration"
-    ],
     "variants": [
       {
         "variant_id": "hedvar_face_processing__original_form",
@@ -7699,15 +7717,10 @@
         "description": "Blocks of face photographs alternate with blocks of other things, such as houses, cars or scrambled images. The participant watches and presses a key when an image repeats.",
         "comparison": "Blocks of faces against blocks of non-face objects or scrambled images.",
         "rules": {
-          "report_after": "none"
+          "rule_asks": "detect",
+          "reference": "held_in_mind",
+          "target_stimulus_rate": "rare"
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "A repetition-detection job is done on the items while they are viewed."
-          }
-        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -7731,7 +7744,14 @@
             "young_adults"
           ]
         },
-        "material": "Blocks of face photographs alternating with blocks of non-face objects such as houses, cars or scrambled images."
+        "settings": [
+          "block_duration"
+        ],
+        "material": "Blocks of face photographs alternating with blocks of non-face objects such as houses, cars or scrambled images.",
+        "hed_process_ids": [
+          "hed_visual_object_recognition",
+          "hed_visual_perception"
+        ]
       },
       {
         "variant_id": "hedvar_face_processing__dynamic_face_localizer",
@@ -7739,15 +7759,10 @@
         "description": "Blocks of short video clips of moving faces alternate with blocks of clips of moving objects. The participant watches and presses a key when a clip repeats.",
         "comparison": "Blocks of moving faces against blocks of moving objects.",
         "rules": {
-          "report_after": "none"
+          "rule_asks": "detect",
+          "reference": "held_in_mind",
+          "target_stimulus_rate": "rare"
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "A repetition-detection job is done on the items while they are viewed."
-          }
-        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -7771,7 +7786,14 @@
             "young_adults"
           ]
         },
-        "material": "Short video clips of moving faces and of moving objects."
+        "settings": [
+          "block_duration"
+        ],
+        "material": "Short video clips of moving faces and of moving objects.",
+        "hed_process_ids": [
+          "hed_visual_object_recognition",
+          "hed_visual_perception"
+        ]
       },
       {
         "variant_id": "hedvar_face_processing__identity_adaptation",
@@ -7779,15 +7801,10 @@
         "description": "Faces are shown in pairs or short runs in which the person stays the same or changes from one face to the next. The participant views them and does a simple repetition-detection job.",
         "comparison": "A face of the same person as the one before against a face of a new person, in the size of the response.",
         "rules": {
-          "report_after": "none"
+          "rule_asks": "detect",
+          "reference": "held_in_mind",
+          "target_stimulus_rate": "rare"
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "A repetition-detection job is done on the items while they are viewed."
-          }
-        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -7811,8 +7828,13 @@
             "young_adults"
           ]
         },
+        "settings": [
+          "block_duration"
+        ],
         "material": "Pairs or runs of face photographs in which identity repeats or changes.",
         "hed_process_ids": [
+          "hed_visual_object_recognition",
+          "hed_visual_perception",
           "hed_face_identity_recognition"
         ]
       },
@@ -7822,15 +7844,10 @@
         "description": "Some of the faces are of people the participant knows or of famous people, and the others are strangers. The participant views them and does a simple repetition-detection job.",
         "comparison": "Faces of known or famous people against faces of unknown people.",
         "rules": {
-          "report_after": "none"
+          "rule_asks": "detect",
+          "reference": "held_in_mind",
+          "target_stimulus_rate": "rare"
         },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "A repetition-detection job is done on the items while they are viewed."
-          }
-        ],
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -7854,17 +7871,356 @@
             "young_adults"
           ]
         },
+        "settings": [
+          "block_duration"
+        ],
         "material": "Blocks of face photographs of known or famous people and of unknown people.",
         "hed_process_ids": [
+          "hed_visual_object_recognition",
+          "hed_visual_perception",
           "hed_face_identity_recognition"
         ],
         "candidates": [
           "cand_uncaptured__face_processing_task__familiar_vs_unfamiliar_faces"
         ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__emotion_labeling",
+        "name": "Emotion Labeling",
+        "description": "Photographs of faces, each showing one of six basic emotions or a neutral expression, appear one at a time and the participant picks the emotion shown from a fixed list.",
+        "comparison": "Faces of one emotion against faces of other emotions, in accuracy and response time for naming the emotion.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_intensity"
+        ],
+        "material": "Photographs of faces of varying race and gender showing one of six basic emotions or a neutral expression, from validated sets such as Ekman and Friesen's.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_categorization"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__dynamic_expressions",
+        "name": "Dynamic Expressions",
+        "description": "The face is a short video that changes from a neutral face to the full expression, instead of a still photograph, and the participant names the emotion shown.",
+        "comparison": "Moving faces of one emotion against moving faces of other emotions, in accuracy and speed of naming.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces",
+            "video"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_intensity"
+        ],
+        "material": "Short videos of faces changing from a neutral to a full expression of one of six basic emotions.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_categorization"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__expression_matching",
+        "name": "Expression Matching",
+        "description": "Two faces are shown and the participant says whether they show the same expression, or picks the face that matches a target face, instead of naming a category.",
+        "comparison": "Pairs of faces with the same expression against pairs with different expressions.",
+        "rules": {
+          "rule_asks": "compare"
+        },
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_intensity"
+        ],
+        "material": "Pairs or sets of faces showing basic emotions, one of which may match a target face.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_categorization"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__dimensional_ratings",
+        "name": "Dimensional Ratings",
+        "description": "The participant places each face on continuous scales, such as how pleasant it looks and how aroused, instead of choosing an emotion category.",
+        "comparison": "Faces showing one emotion against another, in their pleasantness and arousal ratings.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "stimulus_intensity"
+        ],
+        "material": "Photographs of faces showing basic emotions, with continuous rating scales.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_categorization"
+        ],
+        "candidates": [
+          "cand_respond_to_rule__rule_asks__rate"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__eye_region_photographs",
+        "name": "Eye-Region Photographs",
+        "description": "Photographs show only the eye region of an actor, each with four mental-state words; the participant chooses the word that best describes what the person is thinking or feeling. The revised test has 36 items.",
+        "comparison": "The word that fits the eyes against the other three words offered.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "explicit_social_task",
+            "social_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words",
+            "faces"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_alternatives",
+          "number_of_trials",
+          "stimulus_intensity"
+        ],
+        "material": "Photographs of the eye region of actors' faces, each with four mental-state words ranging from basic emotions to complex states.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_perspective_taking"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__dynamic_eyes",
+        "name": "Dynamic Eyes",
+        "description": "Short video clips of the eye region in motion replace the still photographs, and the participant chooses among four mental-state words as before.",
+        "comparison": "The word that fits the moving eyes against the other three words offered.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "explicit_social_task",
+            "social_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces",
+            "video",
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_alternatives",
+          "number_of_trials",
+          "stimulus_intensity"
+        ],
+        "material": "Short video clips of the eye region of actors, each with four mental-state words.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_perspective_taking"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__full_face_vs_eyes_only",
+        "name": "Full-Face vs. Eyes-Only",
+        "description": "The participant chooses among the same kind of words for whole faces in one condition and for the eye region alone in another.",
+        "comparison": "Choices for whole faces against choices for the eye region alone.",
+        "task_facets": {
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "explicit_social_task",
+            "social_stimuli"
+          ],
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words",
+            "faces"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "number_of_alternatives",
+          "number_of_trials",
+          "stimulus_intensity"
+        ],
+        "material": "Photographs of whole faces and of their eye region alone, each with four mental-state words.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_perspective_taking"
+        ],
+        "candidates": [
+          "cand_uncaptured__reading_the_mind_in_the_eyes_task__full_face_vs_eyes_only"
+        ]
+      },
+      {
+        "variant_id": "hedvar_face_processing__emotional_expressions",
+        "name": "Emotional Expressions",
+        "description": "Faces showing fear, anger, happiness or another emotion are shown among neutral faces, while brain activity is recorded. The participant makes a simple judgment that is not about the emotion, such as whether the face is male or female.",
+        "comparison": "Brain responses to faces showing an emotion against responses to neutral faces.",
+        "note": "Added 2026-12-14 with the widening of the task; no reference checked yet.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "faces"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ]
+        },
+        "material": "Photographs of faces with emotional and neutral expressions.",
+        "hed_process_ids": [
+          "hed_emotion_recognition"
+        ]
       }
     ],
     "source_task_numbers": [
-      49
+      49,
+      40,
+      38
     ],
     "status": "complete",
     "families": [
@@ -7873,12 +8229,22 @@
         "role": "primary",
         "confidence": "high",
         "rationale": "Passive presentation of faces versus objects to isolate a perceptual response"
+      },
+      {
+        "family_id": "emotion",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "From the Facial Expression Judgment Task, merged into this task on 2026-12-14"
+      },
+      {
+        "family_id": "social_cognition_and_games",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "From the Facial Expression Judgment Task, merged into this task on 2026-12-14"
       }
     ],
     "hed_process_ids": [
-      "hed_face_perception",
-      "hed_visual_object_recognition",
-      "hed_visual_perception"
+      "hed_face_perception"
     ],
     "references": [
       {
@@ -8048,341 +8414,7 @@
         "roles": [
           "unknown"
         ]
-      }
-    ]
-  },
-  {
-    "hedtsk_id": "hedtsk_facial_emotion_recognition",
-    "canonical_name": "Facial Expression Judgment Task",
-    "aliases": [
-      "Facial Emotion Recognition Task",
-      "Ekman Faces Task",
-      "Facial Emotion Recognition",
-      "Reading the Mind in the Eyes Task",
-      "RMET",
-      "Eyes Test",
-      "Baron-Cohen Eyes Task",
-      "Reading the Mind in the Eyes Test",
-      "RMET Short Form",
-      "RMET Child Version"
-    ],
-    "short_definition": "Judging what a face or the eyes express, a basic emotion or a more complex mental state, by choosing a word for it, matching it or rating it; accuracy, response time or ratings index how expressions are read.",
-    "description": "Participants see a face, or only the region around the eyes, in a photograph or a short video, and judge what it expresses. They choose a word for it from a fixed set, say whether two faces show the same expression, or rate the face on scales such as pleasantness and arousal. The states range from the six basic emotions (anger, disgust, fear, happiness, sadness, surprise) and a neutral face, as in Ekman and Friesen's Pictures of Facial Affect, to complex states such as \"sarcastic\" or \"despondent\", as in Baron-Cohen's Reading the Mind in the Eyes Test, where 36 photographs of the eye region each come with four words. Accuracy, response time or ratings are compared across states, expression intensities and the part of the face shown. The task is widely used in clinical research on autism, schizophrenia and mood disorders.",
-    "inclusion_test": {
-      "procedure": [
-        "Participants see a face, or the region around the eyes, showing an emotion or another mental state.",
-        "They judge what it expresses: they choose a word for it from a fixed set, say whether two faces match, or rate the face on a scale."
-      ],
-      "manipulations": [
-        "Emotion category",
-        "Expression intensity (morphed continua)",
-        "Presentation duration",
-        "Face race/gender",
-        "Stimulus format (dynamic video vs. still photograph)",
-        "Context cue (congruent or conflicting body posture or scene)",
-        "Number of items (typically 36)",
-        "Response options",
-        "Basic vs. complex mental states"
-      ],
-      "measurements": [
-        "Accuracy per emotion",
-        "Confusion matrices",
-        "Unbiased hit rate",
-        "RT",
-        "Total correct",
-        "Comparison to normative data",
-        "Errors by emotion category"
-      ],
-      "comparison": "Faces or eyes showing one emotion or mental state against faces or eyes showing another, in how accurately and quickly the state is judged."
-    },
-    "game_type": "respond_to_rule",
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
-    "task_facets": {
-      "emotional_aspect": [
-        "explicit_emotion_task",
-        "emotional_stimuli"
-      ]
-    },
-    "settings": [
-      "stimulus_intensity"
-    ],
-    "variants": [
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__original_form",
-        "name": "Emotion Labeling",
-        "description": "Photographs of faces, each showing one of six basic emotions or a neutral expression, appear one at a time and the participant picks the emotion shown from a fixed list.",
-        "comparison": "Faces of one emotion against faces of other emotions, in accuracy and response time for naming the emotion.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "faces"
-          ],
-          "social_aspect": [
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Photographs of faces of varying race and gender showing one of six basic emotions or a neutral expression, from validated sets such as Ekman and Friesen's.",
-        "hed_process_ids": [
-          "hed_categorization"
-        ]
       },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__dynamic_expressions",
-        "name": "Dynamic Expressions",
-        "description": "The face is a short video that changes from a neutral face to the full expression, instead of a still photograph, and the participant names the emotion shown.",
-        "comparison": "Moving faces of one emotion against moving faces of other emotions, in accuracy and speed of naming.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "faces",
-            "video"
-          ],
-          "social_aspect": [
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Short videos of faces changing from a neutral to a full expression of one of six basic emotions.",
-        "hed_process_ids": [
-          "hed_categorization"
-        ]
-      },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__expression_matching",
-        "name": "Expression Matching",
-        "description": "Two faces are shown and the participant says whether they show the same expression, or picks the face that matches a target face, instead of naming a category.",
-        "comparison": "Pairs of faces with the same expression against pairs with different expressions.",
-        "rules": {
-          "rule_asks": "compare"
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "faces"
-          ],
-          "social_aspect": [
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Pairs or sets of faces showing basic emotions, one of which may match a target face.",
-        "hed_process_ids": [
-          "hed_categorization"
-        ]
-      },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__dimensional_ratings",
-        "name": "Dimensional Ratings",
-        "description": "The participant places each face on continuous scales, such as how pleasant it looks and how aroused, instead of choosing an emotion category.",
-        "comparison": "Faces showing one emotion against another, in their pleasantness and arousal ratings.",
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "faces"
-          ],
-          "social_aspect": [
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Photographs of faces showing basic emotions, with continuous rating scales.",
-        "hed_process_ids": [
-          "hed_categorization"
-        ],
-        "candidates": [
-          "cand_respond_to_rule__rule_asks__rate"
-        ]
-      },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__eye_region_photographs",
-        "name": "Eye-Region Photographs",
-        "description": "Photographs show only the eye region of an actor, each with four mental-state words; the participant chooses the word that best describes what the person is thinking or feeling. The revised test has 36 items.",
-        "comparison": "The word that fits the eyes against the other three words offered.",
-        "task_facets": {
-          "social_aspect": [
-            "explicit_social_task",
-            "social_stimuli"
-          ],
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "words",
-            "faces"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "number_of_alternatives",
-          "number_of_trials"
-        ],
-        "material": "Photographs of the eye region of actors' faces, each with four mental-state words ranging from basic emotions to complex states.",
-        "hed_process_ids": [
-          "hed_perspective_taking"
-        ]
-      },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__dynamic_eyes",
-        "name": "Dynamic Eyes",
-        "description": "Short video clips of the eye region in motion replace the still photographs, and the participant chooses among four mental-state words as before.",
-        "comparison": "The word that fits the moving eyes against the other three words offered.",
-        "task_facets": {
-          "social_aspect": [
-            "explicit_social_task",
-            "social_stimuli"
-          ],
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "faces",
-            "video",
-            "words"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "number_of_alternatives",
-          "number_of_trials"
-        ],
-        "material": "Short video clips of the eye region of actors, each with four mental-state words.",
-        "hed_process_ids": [
-          "hed_perspective_taking"
-        ]
-      },
-      {
-        "variant_id": "hedvar_facial_emotion_recognition__full_face_vs_eyes_only",
-        "name": "Full-Face vs. Eyes-Only",
-        "description": "The participant chooses among the same kind of words for whole faces in one condition and for the eye region alone in another.",
-        "comparison": "Choices for whole faces against choices for the eye region alone.",
-        "task_facets": {
-          "social_aspect": [
-            "explicit_social_task",
-            "social_stimuli"
-          ],
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "words",
-            "faces"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "number_of_alternatives",
-          "number_of_trials"
-        ],
-        "material": "Photographs of whole faces and of their eye region alone, each with four mental-state words.",
-        "hed_process_ids": [
-          "hed_perspective_taking"
-        ],
-        "candidates": [
-          "cand_uncaptured__reading_the_mind_in_the_eyes_task__full_face_vs_eyes_only"
-        ]
-      }
-    ],
-    "source_task_numbers": [
-      40,
-      38
-    ],
-    "status": "complete",
-    "families": [
-      {
-        "family_id": "emotion",
-        "role": "primary",
-        "confidence": "high",
-        "rationale": "Identify the emotion category of a face"
-      },
-      {
-        "family_id": "social_cognition_and_games",
-        "role": "secondary",
-        "confidence": "review",
-        "rationale": "From the Reading the Mind in the Eyes Task, merged into this task on 2026-12-13"
-      }
-    ],
-    "hed_process_ids": [
-      "hed_emotion_recognition",
-      "hed_face_perception",
-      "hed_social_perception"
-    ],
-    "references": [
       {
         "title": null,
         "authors": "Ekman, P., & Friesen, W. V.",
@@ -8798,83 +8830,6 @@
         "material": "A story told, read or acted out with pictures or objects, in which a character believes an object is where it no longer is."
       },
       {
-        "variant_id": "hedvar_false_belief__implicit_false_belief_looking_time",
-        "name": "Implicit False Belief (Looking Time)",
-        "description": "Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.",
-        "comparison": "Looking time when the actor searches where the object really is against where the actor should believe it is.",
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual",
-            "auditory"
-          ],
-          "stimulus_type": [
-            "pictures",
-            "text",
-            "real_objects"
-          ],
-          "social_aspect": [
-            "explicit_social_task",
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "eye_tracker"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "infants"
-          ]
-        },
-        "material": "Short staged or filmed scenes in which an actor searches for an object that was moved without the actor's knowledge.",
-        "candidates": [
-          "cand_uncaptured__false_belief_task__implicit_false_belief_looking_time"
-        ]
-      },
-      {
-        "variant_id": "hedvar_false_belief__anticipatory_looking",
-        "name": "Anticipatory Looking",
-        "description": "The participant watches a video of a character whose object is moved while the character is away, and an eye tracker records where the participant looks just before the character acts, instead of a spoken answer.",
-        "comparison": "Looks to the place where the character believes the object is against looks to where it really is.",
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual",
-            "auditory"
-          ],
-          "stimulus_type": [
-            "video"
-          ],
-          "social_aspect": [
-            "explicit_social_task",
-            "social_stimuli"
-          ],
-          "task_io_device": [
-            "computer_screen",
-            "eye_tracker"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "children"
-          ]
-        },
-        "material": "A video in which a character reaches for an object that was moved without the character's knowledge.",
-        "candidates": [
-          "cand_solve_problem__answer_form__gaze_prediction"
-        ]
-      },
-      {
         "variant_id": "hedvar_false_belief__cartoon_story_vignette_tasks",
         "name": "Cartoon/Story Vignette Tasks",
         "description": "The false-belief story is given as text, speech or a cartoon strip, and the participant answers a question about what the character believes, instead of watching it acted out with props.",
@@ -9191,34 +9146,6 @@
         ]
       },
       {
-        "title": "Do 15-Month-Old Infants Understand False Beliefs?",
-        "authors": "Onishi, K. H., & Baillargeon, R.",
-        "year": 2005,
-        "journal": "Science",
-        "venue": "Science",
-        "venue_type": "journal",
-        "volume": "308",
-        "issue": "5719",
-        "pages": "255-258",
-        "ids": {
-          "doi": "10.1126/science.1107621",
-          "openalex_id": "W1974955132",
-          "pmid": "15821091",
-          "pmcid": null,
-          "s2_id": "284f1997864fbf90c6d1fabbd429e03ed1713125",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1126/science.1107621",
-        "oa_status": "closed",
-        "citation_string": "Onishi, K. H., & Baillargeon, R. (2005). Do 15-month-old infants understand false beliefs? *Science*, 308(5719), 255-258. [Updated: Baillargeon, R., Scott, R. M., & Bian, L. (2016). Psychological reasoning in infancy. *Annual Review of Psychology*, 67, 159-186.]",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
         "title": "Do humans have two systems to track beliefs and belief-like states?",
         "authors": "Apperly, I. A., & Butterfill, S. A.",
         "year": 2009,
@@ -9239,34 +9166,6 @@
         "url": "https://doi.org/10.1037/a0016923",
         "oa_status": "closed",
         "citation_string": "Apperly, I. A., & Butterfill, S. A. (2009). Do humans have two systems to track beliefs and belief-like states? *Psychological Review*, 116(4), 953-970.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Implicit Theory of Mind - An overview of current replications and non-replications",
-        "authors": "Kulke, L., & Rakoczy, H.",
-        "year": 2018,
-        "journal": "Data in Brief",
-        "venue": "Data in Brief",
-        "venue_type": "journal",
-        "volume": "16",
-        "issue": null,
-        "pages": "101-104",
-        "ids": {
-          "doi": "10.1016/j.dib.2017.11.016",
-          "openalex_id": "W2768085692",
-          "pmid": "29188228",
-          "pmcid": "PMC5694957",
-          "s2_id": "ad269ec1c107267c29d0d33bf4155c46abd1c41b",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1016/j.dib.2017.11.016",
-        "oa_status": "gold",
-        "citation_string": "Kulke, L., & Rakoczy, H. (2018). Implicit Theory of Mind: An overview of current replications and non-replications. *Data in Brief*, 16, 101-104.",
         "source": "crossref",
         "confidence": "high",
         "verified_on": "2026-04-20",
@@ -17282,7 +17181,6 @@
         "Congruency (same vs. different letter at two levels)",
         "Exposure duration",
         "Visual field",
-        "Level cue (cued per trial vs. fixed per block)",
         "Stimulus type (letters, geometric shapes, emotional faces)",
         "Preceding Navon task and its carry-over to a following task"
       ],
@@ -17333,39 +17231,6 @@
           ]
         },
         "material": "Large letters made of small letters (such as an H made of S's), the same or a different letter at the two levels."
-      },
-      {
-        "variant_id": "hedvar_navon__mixed_cued_navon",
-        "name": "Mixed/Cued Navon",
-        "description": "A cue before each figure says whether to report the large letter or the small letters, so the level to report changes from trial to trial.",
-        "comparison": "Trials on which the level to report changes against trials on which it repeats.",
-        "rules": {
-          "cue": "rule_cue",
-          "rule_stability": "switches_on_cue"
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "letters"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials",
-            "interleaved_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Large letters made of small letters, each preceded by a cue naming the level to report.",
-        "hed_process_ids": [
-          "hed_set_shifting"
-        ]
       },
       {
         "variant_id": "hedvar_navon__divided_attention_navon",
@@ -23889,13 +23754,10 @@
       "PSS",
       "Frank Task",
       "Probabilistic Selection",
-      "Reversal Learning Task",
-      "PRL",
-      "Probabilistic Reversal Learning",
       "Probabilistic Selection Task"
     ],
-    "short_definition": "Stimuli are learned from probabilistic reward feedback; choices show how values are learned from gains and losses and updated when the contingencies change.",
-    "description": "Participants choose repeatedly between stimuli, usually in pairs, each rewarded with a fixed probability, and learn from feedback which is better. In some forms the stimuli are then recombined in a test without feedback, which separates learning from positive and from negative outcomes. In others the contingencies reverse or change during the session, and the errors after the change, especially choices of the stimulus that used to be rewarded, show how flexibly the learned values are updated.",
+    "short_definition": "Stimuli are learned from probabilistic reward feedback; choices show how values are learned from gains and from losses.",
+    "description": "Participants choose repeatedly between stimuli, usually in pairs, each rewarded with a fixed probability, and learn from feedback which is better. In some forms the stimuli are then recombined in a test without feedback, which separates learning from positive and from negative outcomes.",
     "inclusion_test": {
       "procedure": [
         "Participants choose between stimuli, usually in pairs, and receive probabilistic feedback.",
@@ -23909,34 +23771,21 @@
         "Dopaminergic manipulation (medication status in Parkinson's)",
         "Amount of training (extended or to criterion)",
         "Feedback type (win-only vs. loss-only vs. correct/incorrect)",
-        "Probability stability (volatile vs. stable)",
-        "Number of reversals",
-        "Deterministic vs. probabilistic feedback",
-        "Stimulus discriminability",
-        "Serial vs. spatial reversals",
-        "Feedback type (reward vs. punishment reversal)"
+        "Stimulus discriminability"
       ],
       "measurements": [
         "Training accuracy",
         "Transfer test accuracy (choose-A vs. avoid-B dissociation)",
-        "Fit to actor-critic or opponent-actor learning models",
-        "Errors to criterion on initial discrimination and on reversals",
-        "Perseverative errors (continuing to choose previously correct stimulus)",
-        "Reversal cost"
+        "Fit to actor-critic or opponent-actor learning models"
       ],
-      "comparison": "Choices of stimuli learned from probabilistic feedback, compared between stimuli of high and low reward probability, between learning from gains and from losses, or before against after the contingencies change."
+      "comparison": "Choices of stimuli learned from probabilistic feedback, compared between stimuli of high and low reward probability, or between learning from gains and from losses."
     },
     "game_type": "choose_for_payoff",
     "rules": {
       "option_set": "stimulus_pairs",
       "tradeoff": "probability_learning"
     },
-    "motivators": {
-      "incentive": [
-        "outcome"
-      ],
-      "earned_by": "choice"
-    },
+    "motivators": {},
     "task_facets": {},
     "settings": [
       "feedback_reliability",
@@ -23950,9 +23799,8 @@
         "description": "The participant learns, from feedback saying 'correct' or 'incorrect', which symbol of each pair (AB, CD, EF) is more often right, and is then tested on new pairings of the symbols without feedback.",
         "comparison": "Choosing the most reliably correct symbol against avoiding the least reliably correct symbol in new pairings.",
         "motivators": {
-          "sign": "both",
-          "what": [
-            "signal_only"
+          "incentive": [
+            "instructions_only"
           ]
         },
         "phases": [
@@ -23993,6 +23841,10 @@
         "description": "Feedback is a win or nothing in some blocks and a loss or nothing in others, instead of 'correct' and 'incorrect'. The participant learns which symbols are best and is then tested on new pairings.",
         "comparison": "Learning from win-or-nothing feedback against learning from loss-or-nothing feedback.",
         "motivators": {
+          "incentive": [
+            "outcome"
+          ],
+          "earned_by": "choice",
           "sign": "both",
           "what": [
             "money"
@@ -24030,210 +23882,6 @@
         },
         "material": "Pairs of symbols, each linked with a fixed probability to a win or nothing, or to a loss or nothing.",
         "hed_process_ids": [
-          "hed_approach_motivation",
-          "hed_avoidance_motivation",
-          "hed_value_learning"
-        ]
-      },
-      {
-        "variant_id": "hedvar_probabilistic_reward_learning__two_stimulus_reversal",
-        "name": "Two-Stimulus Reversal",
-        "description": "The participant learns by feedback which of two stimuli is rewarded. Once they reach a criterion the assignment is swapped without warning, and they must find the newly rewarded stimulus.",
-        "comparison": "Errors after the reversal, including choices of the stimulus that used to be rewarded, against errors before it.",
-        "rules": {
-          "contingency_stability": "reversal"
-        },
-        "motivators": {
-          "sign": "gain",
-          "what": [
-            "points",
-            "money",
-            "signal_only"
-          ],
-          "real": [
-            "paid"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "shapes"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "feedback": [
-            "trial_feedback"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "stimulus_similarity"
-        ],
-        "material": "Two stimuli, one rewarded and one not, whose assignment reverses once the participant reaches criterion.",
-        "hed_process_ids": [
-          "hed_reversal_learning",
-          "hed_set_shifting"
-        ]
-      },
-      {
-        "variant_id": "hedvar_probabilistic_reward_learning__multi_dimensional_reversal",
-        "name": "Multi-Dimensional Reversal",
-        "description": "Stimuli differ on several features, of which only one predicts reward. A reversal can switch the rewarded value within that feature or move reward to a different feature altogether.",
-        "comparison": "Errors after a reversal within the rewarded feature against after a switch to another feature.",
-        "rules": {
-          "contingency_stability": "reversal",
-          "tradeoff": "rule_learning"
-        },
-        "motivators": {
-          "sign": "gain",
-          "what": [
-            "points",
-            "money",
-            "signal_only"
-          ],
-          "real": [
-            "paid"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "shapes"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "feedback": [
-            "trial_feedback"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "stimulus_similarity"
-        ],
-        "material": "Stimuli that differ on several features, one of which predicts reward, with reversals within or between features.",
-        "hed_process_ids": [
-          "hed_reversal_learning",
-          "hed_set_shifting"
-        ],
-        "candidates": [
-          "cand_uncaptured__reversal_learning_task__multi_dimensional_reversal"
-        ]
-      },
-      {
-        "variant_id": "hedvar_probabilistic_reward_learning__reward_vs_punishment_reversal",
-        "name": "Reward vs. Punishment Reversal",
-        "description": "Feedback is a win or no win in some blocks and a loss or no loss in others, and the better stimulus reverses during the session.",
-        "comparison": "Reversal errors in blocks with win feedback against blocks with loss feedback.",
-        "rules": {
-          "contingency_stability": "reversal"
-        },
-        "motivators": {
-          "sign": "both",
-          "what": [
-            "points",
-            "money",
-            "signal_only"
-          ],
-          "real": [
-            "paid"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "shapes",
-            "value_amounts"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials",
-            "blocked_trials"
-          ],
-          "feedback": [
-            "trial_feedback"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "stimulus_similarity"
-        ],
-        "material": "Two stimuli, one better than the other, with win-or-nothing feedback in some blocks and loss-or-nothing in others.",
-        "hed_process_ids": [
-          "hed_reversal_learning",
-          "hed_set_shifting"
-        ]
-      },
-      {
-        "variant_id": "hedvar_probabilistic_reward_learning__pst_with_volatility",
-        "name": "PST with Volatility",
-        "description": "The probabilities attached to the symbols change partway through training, so what was learned has to be revised.",
-        "comparison": "Choices before the probabilities change against choices after.",
-        "rules": {
-          "contingency_stability": "reversal"
-        },
-        "motivators": {
-          "sign": "both",
-          "what": [
-            "signal_only"
-          ]
-        },
-        "phases": [
-          "acquisition",
-          "transfer"
-        ],
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "symbols"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "feedback": [
-            "trial_feedback"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "settings": [
-          "stimulus_similarity"
-        ],
-        "material": "Pairs of symbols whose reward probabilities change partway through training.",
-        "hed_process_ids": [
-          "hed_reversal_learning",
-          "hed_set_shifting",
           "hed_approach_motivation",
           "hed_avoidance_motivation",
           "hed_value_learning"
@@ -28064,18 +27712,17 @@
       "Self-Paced Reading"
     ],
     "short_definition": "Reading or listening to sentences, passages or stories; reading times, eye movements or brain responses show how language is understood as it comes in.",
-    "description": "The participant reads or listens to language - single sentences, passages or whole stories - shown all at once, a word or a phrase at a time at the participant's own pace, or heard as continuous speech. Usually no judgment is asked while it runs; a question about the content, or a judgment of acceptability at a signal, may follow. Reading times, eye movements or brain responses at places that are hard to understand, such as a temporarily ambiguous or an unexpected word, are compared with those at easier places, or are related to the language as it unfolds.",
+    "description": "The participant reads or listens to language - single sentences, passages or whole stories - shown all at once, a word or a phrase at a time at the participant's own pace, or heard as continuous speech. No judgment is asked while it runs; a question about the content follows. Reading times, eye movements or brain responses at places that are hard to understand, such as a temporarily ambiguous or an unexpected word, are compared with those at easier places, or are related to the language as it unfolds.",
     "inclusion_test": {
       "procedure": [
         "Sentences, passages or stories are read or heard.",
-        "No judgment is made while they run; a question about the content or a judgment of acceptability may follow."
+        "No judgment is made while they run; a question about the content follows."
       ],
       "manipulations": [
         "Ambiguity type (main verb/reduced relative, NP/S, etc.)",
         "Disambiguation point",
         "Plausibility",
         "Context sentences",
-        "Delay of a response signal after the sentence, where one is used",
         "Syntactic ambiguity at the critical region (reduced relative clause, garden-path)",
         "Semantic plausibility (plausible vs. implausible continuation)",
         "Discourse coherence (coherent vs. incoherent continuation)",
@@ -28098,6 +27745,9 @@
       "comparison": "Places in the language that are hard to understand (ambiguous, implausible or unpredictable) against easier places, or the response at each word against a property of that word."
     },
     "game_type": "experience_passively",
+    "rules": {
+      "report_after": "comprehension_question"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -28110,9 +27760,6 @@
         "name": "Garden-Path Reading",
         "description": "The participant reads sentences that contain a temporary syntactic ambiguity, such as 'The horse raced past the barn fell', at their own pace and answers a question about each one afterwards.",
         "comparison": "Reading at the disambiguating word of an ambiguous sentence against the same place in an unambiguous one.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -28145,9 +27792,6 @@
         "name": "Eye-Tracking Reading",
         "description": "The whole sentence is shown at once and the participant reads it freely while the eyes are tracked, so gaze time at each word and looks back to earlier words are recorded instead of key-press times.",
         "comparison": "Gaze time and looks back at the disambiguating word of an ambiguous sentence against an unambiguous one.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -28177,48 +27821,10 @@
         ]
       },
       {
-        "variant_id": "hedvar_language_comprehension__speed_accuracy_tradeoff_sat_studies",
-        "name": "Speed-Accuracy Tradeoff (SAT) Studies",
-        "description": "The participant reads a sentence and judges whether it is acceptable at a signal that comes at one of several delays after the sentence ends, so accuracy is traced as a function of time.",
-        "comparison": "Judgment accuracy at short against long delays after the sentence, for ambiguous against control sentences.",
-        "rules": {
-          "report_after": "judgment"
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "text"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Written sentences with a temporary syntactic ambiguity (garden-path sentences such as The horse raced past the barn fell), varying in ambiguity type, disambiguation point, plausibility and preceding context.",
-        "hed_process_ids": [
-          "hed_syntactic_parsing",
-          "hed_sentence_comprehension",
-          "hed_reading",
-          "hed_error_detection",
-          "hed_conflict_monitoring"
-        ]
-      },
-      {
         "variant_id": "hedvar_language_comprehension__self_paced_reading",
         "name": "Self-Paced Reading",
         "description": "A sentence or passage is revealed a word or a phrase at a time: each key press shows the next piece and hides the previous one, and the time between presses is the reading time. A question follows each item.",
         "comparison": "Reading time at the critical word or phrase against the same place in a control sentence.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -28250,9 +27856,6 @@
         "name": "Cumulative Self-Paced Reading",
         "description": "As in self-paced reading, each key press shows the next word or phrase, but the earlier words stay on screen so the reader can look back at them.",
         "comparison": "Reading time at the critical region against a control sentence, with the earlier words still visible.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
         "task_facets": {
           "stimulus_modality": [
             "visual"
@@ -28283,54 +27886,10 @@
         ]
       },
       {
-        "variant_id": "hedvar_language_comprehension__maze",
-        "name": "Sentence Maze",
-        "description": "At every position two words are shown, one that continues the sentence correctly and one that does not, and the participant picks the correct one, so choice time replaces reading time.",
-        "comparison": "Choice time at a critical word against the same place in a control sentence.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
-        "combined_with": [
-          {
-            "game_type": "respond_to_rule",
-            "how": "throughout",
-            "note": "A two-alternative continuation choice at every word."
-          }
-        ],
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "text"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ],
-          "population": [
-            "young_adults"
-          ]
-        },
-        "material": "Sentences or passages revealed one word or phrase at a time, with a comprehension question after each.",
-        "hed_process_ids": [
-          "hed_discourse_processing",
-          "hed_semantic_processing",
-          "hed_lexical_access",
-          "hed_word_recognition"
-        ]
-      },
-      {
         "variant_id": "hedvar_language_comprehension__cross_modal_self_paced_listening",
         "name": "Cross-Modal Self-Paced Listening",
         "description": "The sentence is spoken in segments; each key press plays the next segment, and the time between presses is the listening time.",
         "comparison": "Listening time at the critical segment against the same place in a control sentence.",
-        "rules": {
-          "report_after": "comprehension_question"
-        },
         "task_facets": {
           "stimulus_modality": [
             "auditory"
@@ -28676,34 +28235,6 @@
         "url": "https://doi.org/10.1016/j.cognition.2013.02.013",
         "oa_status": "hybrid",
         "citation_string": "Smith, N. J., & Levy, R. (2013). The effect of word predictability on reading time is logarithmic. Cognition, 128(3), 302-319.",
-        "source": "crossref",
-        "confidence": "high",
-        "verified_on": "2026-04-20",
-        "roles": [
-          "unknown"
-        ]
-      },
-      {
-        "title": "Maze Made Easy: Better and easier measurement of incremental processing difficulty",
-        "authors": "Boyce, V., Futrell, R., & Levy, R. P.",
-        "year": 2020,
-        "journal": "Journal of Memory and Language",
-        "venue": "Journal of Memory and Language",
-        "venue_type": "journal",
-        "volume": "111",
-        "issue": null,
-        "pages": "104082",
-        "ids": {
-          "doi": "10.1016/j.jml.2019.104082",
-          "openalex_id": "W2995543961",
-          "pmid": null,
-          "pmcid": null,
-          "s2_id": "d1fb137d3f90827dea58160166c6587ecde2cc56",
-          "arxiv_id": null
-        },
-        "url": "https://doi.org/10.1016/j.jml.2019.104082",
-        "oa_status": "green",
-        "citation_string": "Boyce, V., Futrell, R., & Levy, R. P. (2020). Maze made easy: Better and easier measurement of incremental processing difficulty. Journal of Memory and Language, 111, 104082.",
         "source": "crossref",
         "confidence": "high",
         "verified_on": "2026-04-20",
@@ -31336,7 +30867,7 @@
         "Response-stimulus interval",
         "Stimulus type (univalent vs. bivalent)",
         "Added conflict from an irrelevant stimulus dimension",
-        "Rule switched (language of naming vs. task on the stimulus)"
+        "Rule switched (task on the stimulus, level of a hierarchical figure, or language of naming)"
       ],
       "measurements": [
         "Switch cost (switch - repeat RT and accuracy)",
@@ -31626,6 +31157,42 @@
           "hed_visual_object_recognition",
           "hed_semantic_processing",
           "hed_speech_production"
+        ]
+      },
+      {
+        "variant_id": "hedvar_task_switching__global_local_switching_navon_figures",
+        "name": "Global-Local Switching (Navon Figures)",
+        "description": "A cue before each figure says whether to report the large letter or the small letters, so the level to report changes from trial to trial.",
+        "comparison": "Trials on which the level to report changes against trials on which it repeats.",
+        "rules": {
+          "competitor": "irrelevant_dimension",
+          "cue": "rule_cue"
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Large letters made of small letters, each preceded by a cue naming the level to report.",
+        "hed_process_ids": [
+          "hed_selective_attention",
+          "hed_visual_perception",
+          "hed_interference_control",
+          "hed_response_conflict"
         ]
       }
     ],
@@ -37569,29 +37136,41 @@
       "Wisconsin Card Sorting Test",
       "WCST",
       "Card Sorting Task",
-      "Short Form WCST"
+      "Short Form WCST",
+      "Reversal Learning Task",
+      "PRL",
+      "Probabilistic Reversal Learning"
     ],
-    "short_definition": "Sorting items by a hidden rule found from feedback while the rule changes; perseverative errors index set-shifting.",
-    "description": "The participant sorts cards, one at a time, by a rule that is not announced - for example color, shape or number - and learns the rule only from right-or-wrong feedback. After a run of correct sorts the rule changes, with or without a signal, and the participant must notice the change and find the new rule. Perseverative errors (sorting by the old rule), the number of rules found and the trials needed to find each measure cognitive flexibility and set-shifting.",
+    "short_definition": "Finding out from feedback which choice is right, and finding it again when that changes without warning: the rewarded item swaps (a reversal) or the deciding feature moves (a shift); errors that keep to the old answer measure flexibility.",
+    "description": "On each trial the participant chooses or sorts and is told whether the choice was right, or wins or loses points, and so learns what makes a choice right: one stimulus of a pair, or a feature such as color, shape or number. Once it is learned it changes, usually without warning. In a reversal the other stimulus, or another value of the same feature, becomes the right one; in a shift a different feature decides. Errors that keep to the old answer (perseverative errors), the trials needed to learn each new answer and the number of changes completed measure cognitive flexibility. The feedback may be reliable or probabilistic, and the change may be signalled.",
     "inclusion_test": {
       "procedure": [
-        "Cards or stimuli vary on several features, and the participant sorts or chooses by a rule that is not announced.",
-        "Feedback after each response is the only way to find the rule; the rule then changes, with or without a signal, and the participant has to find the new one."
+        "On each trial the participant chooses an item or sorts a card and receives feedback (right or wrong, or points).",
+        "Once the right answer is learned, it changes: another item or value becomes right, or another feature decides.",
+        "Responses after each change are compared with responses under the answer just learned."
       ],
       "manipulations": [
         "Number of sorting categories",
         "Number of consecutive correct before shift",
         "Ambiguous cards",
         "Computerized vs. manual administration",
-        "Rule-change signaling (explicit cue vs. silent change)"
+        "Rule-change signaling (explicit cue vs. silent change)",
+        "Kind of change (reversal within a feature, shift to another feature)",
+        "Number of reversals",
+        "Serial vs. spatial reversals",
+        "Deterministic vs. probabilistic feedback",
+        "Feedback type (reward vs. punishment)",
+        "Probability stability (volatile vs. stable)"
       ],
       "measurements": [
         "Categories completed",
         "Perseverative errors (continuing to sort by old rule)",
         "Total errors",
-        "Trials to first category"
+        "Trials to first category",
+        "Errors to criterion on initial discrimination and on reversals",
+        "Reversal cost"
       ],
-      "comparison": "Responses after a rule change, which may keep the old rule, against responses under the rule that was just found."
+      "comparison": "Responses after what decides the right choice changes (a reversal within a feature or a shift to another feature), which may keep the old answer, against responses under the answer just learned."
     },
     "game_type": "choose_for_payoff",
     "rules": {
@@ -37599,11 +37178,7 @@
       "option_set": "stimulus_dependent",
       "tradeoff": "rule_learning"
     },
-    "motivators": {
-      "incentive": [
-        "instructions_only"
-      ]
-    },
+    "motivators": {},
     "task_facets": {},
     "settings": [
       "number_of_alternatives"
@@ -37634,7 +37209,18 @@
             "young_adults"
           ]
         },
-        "material": "Cards that vary in the color, shape and number of their symbols, some ambiguous, sorted against four reference cards."
+        "material": "Cards that vary in the color, shape and number of their symbols, some ambiguous, sorted against four reference cards.",
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use"
+        ]
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__modified_wcst_with_explicit_cues",
@@ -37661,7 +37247,18 @@
         "material": "Cards that vary in the color, shape and number of their symbols, sorted against four reference cards, with a signal at each rule change.",
         "rules": {
           "contingency_cue": "change_signal"
-        }
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use"
+        ]
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__berg_card_sorting",
@@ -37689,7 +37286,18 @@
             "young_adults"
           ]
         },
-        "material": "A smaller set of cards whose color, shape and number are clearly separated, sorted against reference cards."
+        "material": "A smaller set of cards whose color, shape and number are clearly separated, sorted against reference cards.",
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use"
+        ]
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__intra_extra_dimensional_set_shifting_ied",
@@ -37721,7 +37329,18 @@
         "material": "Pairs of shapes and lines on a touch screen, with a correct and an incorrect member.",
         "rules": {
           "option_set": "stimulus_pairs"
-        }
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use"
+        ]
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__reversal_only_wcst",
@@ -37747,8 +37366,17 @@
         },
         "material": "Cards that vary in the color, shape and number of their symbols, sorted by one of two rules.",
         "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use",
           "hed_reversal_learning"
-        ]
+        ],
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        }
       },
       {
         "variant_id": "hedvar_wisconsin_card_sorting__probabilistic_wcst",
@@ -37775,6 +37403,251 @@
         "material": "Cards that vary in the color, shape and number of their symbols, sorted against reference cards, with the feedback wrong on a proportion of trials.",
         "candidates": [
           "cand_uncaptured__wisconsin_card_sorting_task__probabilistic_wcst"
+        ],
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "hed_process_ids": [
+          "hed_hypothesis_testing",
+          "hed_error_detection",
+          "hed_categorization",
+          "hed_strategy_use"
+        ]
+      },
+      {
+        "variant_id": "hedvar_wisconsin_card_sorting__two_stimulus_reversal",
+        "name": "Two-Stimulus Reversal",
+        "description": "The participant learns by feedback which of two stimuli is rewarded. Once they reach a criterion the assignment is swapped without warning, and they must find the newly rewarded stimulus.",
+        "comparison": "Errors after the reversal, including choices of the stimulus that used to be rewarded, against errors before it.",
+        "rules": {
+          "contingency_stability": "reversal",
+          "option_set": "stimulus_pairs",
+          "tradeoff": "probability_learning"
+        },
+        "motivators": {
+          "incentive": [
+            "outcome"
+          ],
+          "earned_by": "choice",
+          "sign": "gain",
+          "what": [
+            "points",
+            "money"
+          ],
+          "real": [
+            "paid"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "feedback_reliability",
+          "number_of_trials",
+          "set_size",
+          "stimulus_similarity"
+        ],
+        "material": "Two stimuli, one rewarded and one not, whose assignment reverses once the participant reaches criterion.",
+        "hed_process_ids": [
+          "hed_reinforcement_learning",
+          "hed_reversal_learning",
+          "hed_reward_prediction_error"
+        ]
+      },
+      {
+        "variant_id": "hedvar_wisconsin_card_sorting__multi_dimensional_reversal",
+        "name": "Multi-Dimensional Reversal",
+        "description": "Stimuli differ on several features, of which only one predicts reward. A reversal can switch the rewarded value within that feature or move reward to a different feature altogether.",
+        "comparison": "Errors after a reversal within the rewarded feature against after a switch to another feature.",
+        "rules": {
+          "contingency_stability": "reversal",
+          "option_set": "stimulus_pairs"
+        },
+        "motivators": {
+          "incentive": [
+            "outcome"
+          ],
+          "earned_by": "choice",
+          "sign": "gain",
+          "what": [
+            "points",
+            "money"
+          ],
+          "real": [
+            "paid"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "feedback_reliability",
+          "number_of_trials",
+          "set_size",
+          "stimulus_similarity"
+        ],
+        "material": "Stimuli that differ on several features, one of which predicts reward, with reversals within or between features.",
+        "hed_process_ids": [
+          "hed_reinforcement_learning",
+          "hed_reversal_learning",
+          "hed_reward_prediction_error"
+        ],
+        "candidates": [
+          "cand_uncaptured__reversal_learning_task__multi_dimensional_reversal"
+        ]
+      },
+      {
+        "variant_id": "hedvar_wisconsin_card_sorting__reward_vs_punishment_reversal",
+        "name": "Reward vs. Punishment Reversal",
+        "description": "Feedback is a win or no win in some blocks and a loss or no loss in others, and the better stimulus reverses during the session.",
+        "comparison": "Reversal errors in blocks with win feedback against blocks with loss feedback.",
+        "rules": {
+          "contingency_stability": "reversal",
+          "option_set": "stimulus_pairs",
+          "tradeoff": "probability_learning"
+        },
+        "motivators": {
+          "incentive": [
+            "outcome"
+          ],
+          "earned_by": "choice",
+          "sign": "both",
+          "what": [
+            "points",
+            "money"
+          ],
+          "real": [
+            "paid"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "shapes",
+            "value_amounts"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "feedback_reliability",
+          "number_of_trials",
+          "set_size",
+          "stimulus_similarity"
+        ],
+        "material": "Two stimuli, one better than the other, with win-or-nothing feedback in some blocks and loss-or-nothing in others.",
+        "hed_process_ids": [
+          "hed_reinforcement_learning",
+          "hed_reversal_learning",
+          "hed_reward_prediction_error"
+        ]
+      },
+      {
+        "variant_id": "hedvar_wisconsin_card_sorting__pst_with_volatility",
+        "name": "PST with Volatility",
+        "description": "The probabilities attached to the symbols change partway through training, so what was learned has to be revised.",
+        "comparison": "Choices before the probabilities change against choices after.",
+        "rules": {
+          "contingency_stability": "reversal",
+          "option_set": "stimulus_pairs",
+          "tradeoff": "probability_learning"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "phases": [
+          "acquisition",
+          "transfer"
+        ],
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "symbols"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "feedback": [
+            "trial_feedback"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "settings": [
+          "feedback_reliability",
+          "number_of_trials",
+          "set_size",
+          "stimulus_similarity"
+        ],
+        "material": "Pairs of symbols whose reward probabilities change partway through training.",
+        "hed_process_ids": [
+          "hed_approach_motivation",
+          "hed_avoidance_motivation",
+          "hed_reinforcement_learning",
+          "hed_reversal_learning",
+          "hed_reward_prediction_error",
+          "hed_value_learning"
         ]
       }
     ],
@@ -37788,14 +37661,16 @@
         "role": "primary",
         "confidence": "high",
         "rationale": "Discover and switch a hidden sorting rule"
+      },
+      {
+        "family_id": "conditioning_and_reinforcement",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "The reversal forms of the Probabilistic Reward Learning Task moved here on 2026-12-14"
       }
     ],
     "hed_process_ids": [
-      "hed_set_shifting",
-      "hed_hypothesis_testing",
-      "hed_error_detection",
-      "hed_categorization",
-      "hed_strategy_use"
+      "hed_set_shifting"
     ],
     "references": [
       {
@@ -44967,5 +44842,403 @@
       "hed_motor_preparation"
     ],
     "references": []
+  },
+  {
+    "hedtsk_id": "hedtsk_unexpected_event",
+    "canonical_name": "Unexpected Event Task",
+    "aliases": [
+      "Violation of Expectation Paradigm",
+      "Violation-of-Expectation Task",
+      "VOE"
+    ],
+    "short_definition": "Watching events, some of which break what the participant should expect from what they know about objects, number or other people, while looking or a brain response is recorded; no answer is asked.",
+    "description": "The participant, most often an infant, watches events acted out or on a screen. Some events keep what the participant should expect from what they already know, and others break it: a hidden object that seems to have vanished, a count that comes out wrong, or a person who searches where they could not know an object is. No question is asked and no answer is given; how long or where the participant looks, or a brain response, is the measure. It differs from the Mismatch Negativity Task in where the expectation comes from: there it is built within the task by repeating one event, and the deviant is rare; here it comes from what the participant already knows, and the unexpected event is shown about as often as the expected one.",
+    "inclusion_test": {
+      "procedure": [
+        "The participant watches events, acted out or on a screen; nothing is asked.",
+        "Some events break what the participant should expect, and others keep it.",
+        "Looking time, where the participant looks, or a brain response is recorded."
+      ],
+      "manipulations": [
+        "Expected against unexpected event",
+        "Domain of the expectation (objects, number, other people's beliefs or goals)",
+        "Whether the person in the scene saw what happened (true against false belief)",
+        "Looking after the event against looking before it (anticipatory looking)"
+      ],
+      "measurements": [
+        "Looking time at each event",
+        "Proportion of anticipatory looks to each place",
+        "Brain responses to expected and unexpected events"
+      ],
+      "comparison": "Events that break what the participant should expect against events that keep it."
+    },
+    "game_type": "experience_passively",
+    "rules": {
+      "instruction": "none",
+      "report_after": "none"
+    },
+    "motivators": {
+      "incentive": [
+        "nothing_asked"
+      ]
+    },
+    "task_facets": {},
+    "variants": [
+      {
+        "variant_id": "hedvar_unexpected_event__original_form",
+        "name": "Object Persistence",
+        "description": "An object is hidden behind a screen. The infant then sees an event that could happen only if the hidden object had stopped existing, such as a screen that rotates back through the space the object fills, or a matching event that respects the object, such as a screen that stops against it. How long the infant looks at each event is recorded.",
+        "comparison": "Looking time at the impossible event against the possible one.",
+        "note": "Added 2026-12-15 with the task; the classic study is Baillargeon, Spelke and Wasserman (1985, Cognition), not yet checked or added as a reference.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "real_objects"
+          ],
+          "task_io_device": [
+            "eye_tracker"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "infants"
+          ]
+        },
+        "material": "Live or filmed events with real objects and a moving screen.",
+        "hed_process_ids": [
+          "hed_visual_working_memory"
+        ]
+      },
+      {
+        "variant_id": "hedvar_unexpected_event__false_belief_looking_time",
+        "name": "False Belief (Looking Time)",
+        "description": "Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.",
+        "comparison": "Looking time when the actor searches where the object really is against where the actor should believe it is.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "real_objects"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "eye_tracker"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "infants"
+          ]
+        },
+        "material": "Short staged or filmed scenes in which an actor searches for an object that was moved without the actor's knowledge.",
+        "hed_process_ids": [
+          "hed_perspective_taking",
+          "hed_self_other_distinction",
+          "hed_social_perception"
+        ],
+        "candidates": [
+          "cand_uncaptured__false_belief_task__implicit_false_belief_looking_time"
+        ]
+      },
+      {
+        "variant_id": "hedvar_unexpected_event__anticipatory_looking",
+        "name": "Anticipatory Looking",
+        "description": "The participant watches a video of a character whose object is moved while the character is away, and an eye tracker records where the participant looks just before the character acts, instead of a spoken answer.",
+        "comparison": "Looks to the place where the character believes the object is against looks to where it really is.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "video"
+          ],
+          "social_aspect": [
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "eye_tracker"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "children"
+          ]
+        },
+        "material": "A video in which a character reaches for an object that was moved without the character's knowledge.",
+        "candidates": [
+          "cand_solve_problem__answer_form__gaze_prediction"
+        ],
+        "hed_process_ids": [
+          "hed_perspective_taking",
+          "hed_self_other_distinction",
+          "hed_social_perception"
+        ],
+        "note": "Placed here 2026-12-15 as a guess: it measures where the participant looks before the event, not the reaction after it."
+      }
+    ],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "oddball_and_vigilance",
+        "role": "primary",
+        "confidence": "review",
+        "rationale": "Events that break an expectation against events that keep it"
+      },
+      {
+        "family_id": "social_cognition_and_games",
+        "role": "secondary",
+        "confidence": "review",
+        "rationale": "The false-belief variations, moved from the False Belief Task on 2026-12-15"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_visual_perception"
+    ],
+    "references": [
+      {
+        "title": "Do 15-Month-Old Infants Understand False Beliefs?",
+        "authors": "Onishi, K. H., & Baillargeon, R.",
+        "year": 2005,
+        "journal": "Science",
+        "venue": "Science",
+        "venue_type": "journal",
+        "volume": "308",
+        "issue": "5719",
+        "pages": "255-258",
+        "ids": {
+          "doi": "10.1126/science.1107621",
+          "openalex_id": "W1974955132",
+          "pmid": "15821091",
+          "pmcid": null,
+          "s2_id": "284f1997864fbf90c6d1fabbd429e03ed1713125",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1126/science.1107621",
+        "oa_status": "closed",
+        "citation_string": "Onishi, K. H., & Baillargeon, R. (2005). Do 15-month-old infants understand false beliefs? *Science*, 308(5719), 255-258. [Updated: Baillargeon, R., Scott, R. M., & Bian, L. (2016). Psychological reasoning in infancy. *Annual Review of Psychology*, 67, 159-186.]",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      },
+      {
+        "title": "Implicit Theory of Mind - An overview of current replications and non-replications",
+        "authors": "Kulke, L., & Rakoczy, H.",
+        "year": 2018,
+        "journal": "Data in Brief",
+        "venue": "Data in Brief",
+        "venue_type": "journal",
+        "volume": "16",
+        "issue": null,
+        "pages": "101-104",
+        "ids": {
+          "doi": "10.1016/j.dib.2017.11.016",
+          "openalex_id": "W2768085692",
+          "pmid": "29188228",
+          "pmcid": "PMC5694957",
+          "s2_id": "ad269ec1c107267c29d0d33bf4155c46abd1c41b",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.dib.2017.11.016",
+        "oa_status": "gold",
+        "citation_string": "Kulke, L., & Rakoczy, H. (2018). Implicit Theory of Mind: An overview of current replications and non-replications. *Data in Brief*, 16, 101-104.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "hedtsk_id": "hedtsk_acceptability_judgment",
+    "canonical_name": "Acceptability Judgment Task",
+    "aliases": [
+      "Grammaticality Judgment Task",
+      "Sentence Acceptability Judgment",
+      "Maze Task"
+    ],
+    "short_definition": "Judging whether each sentence, or each word that continues a sentence, is acceptable.",
+    "description": "The participant reads or hears sentences and judges whether each is acceptable - grammatical and sensible - or, at each position of a sentence, which of two words continues it. The judgment is scored, and its accuracy and speed are compared between sentences that are hard to accept (ill-formed, ambiguous or implausible) and control sentences. A response signal at a set delay can trace how accuracy grows with time.",
+    "inclusion_test": {
+      "procedure": [
+        "Sentences are read or heard, whole or a word at a time.",
+        "The participant judges whether each sentence, or each word that continues it, is acceptable."
+      ],
+      "manipulations": [
+        "Grammaticality (well-formed vs. ill-formed)",
+        "Plausibility",
+        "Syntactic ambiguity",
+        "Delay of a response signal after the sentence",
+        "Judgment of the whole sentence vs. a choice at every word"
+      ],
+      "measurements": [
+        "Judgment accuracy",
+        "Judgment time",
+        "Accuracy as a function of response-signal delay",
+        "Choice time at each word"
+      ],
+      "comparison": "Judgments of sentences or continuations that are hard to accept (ill-formed, ambiguous or implausible) against control sentences."
+    },
+    "game_type": "respond_to_rule",
+    "motivators": {
+      "incentive": [
+        "instructions_only"
+      ]
+    },
+    "task_facets": {},
+    "variants": [
+      {
+        "variant_id": "hedvar_acceptability_judgment__original_form",
+        "name": "Acceptability Judgment",
+        "description": "Each sentence is read or heard, and the participant presses one key if it is acceptable - grammatical and sensible - and another if it is not.",
+        "comparison": "Judgments of ill-formed or implausible sentences against well-formed control sentences, in accuracy and speed.",
+        "note": "Added 2026-12-15 with the task; no reference checked yet.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "text",
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Sentences, some of them ungrammatical or implausible.",
+        "hed_process_ids": [
+          "hed_syntactic_parsing",
+          "hed_sentence_comprehension"
+        ]
+      },
+      {
+        "variant_id": "hedvar_acceptability_judgment__speed_accuracy_tradeoff",
+        "name": "Speed-Accuracy Tradeoff (SAT) Studies",
+        "description": "The participant reads a sentence and judges whether it is acceptable at a signal that comes at one of several delays after the sentence ends, so accuracy is traced as a function of time.",
+        "comparison": "Judgment accuracy at short against long delays after the sentence, for ambiguous against control sentences.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "text"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Written sentences with a temporary syntactic ambiguity (garden-path sentences such as The horse raced past the barn fell), varying in ambiguity type, disambiguation point, plausibility and preceding context.",
+        "hed_process_ids": [
+          "hed_syntactic_parsing",
+          "hed_sentence_comprehension",
+          "hed_reading",
+          "hed_error_detection",
+          "hed_conflict_monitoring"
+        ]
+      },
+      {
+        "variant_id": "hedvar_acceptability_judgment__maze",
+        "name": "Sentence Maze",
+        "description": "At every position two words are shown, one that continues the sentence correctly and one that does not, and the participant picks the correct one, so choice time replaces reading time.",
+        "comparison": "Choice time at a critical word against the same place in a control sentence.",
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "text"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "population": [
+            "young_adults"
+          ]
+        },
+        "material": "Sentences or passages revealed one word or phrase at a time, with a comprehension question after each.",
+        "hed_process_ids": [
+          "hed_discourse_processing",
+          "hed_semantic_processing",
+          "hed_lexical_access",
+          "hed_word_recognition"
+        ],
+        "note": "Moved 2026-12-15; rule_asks classify (picking the word that fits) is a guess, compare would also do."
+      }
+    ],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "language",
+        "role": "primary",
+        "confidence": "high",
+        "rationale": "Judge whether sentences are acceptable"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_language_comprehension"
+    ],
+    "references": [
+      {
+        "title": "Maze Made Easy: Better and easier measurement of incremental processing difficulty",
+        "authors": "Boyce, V., Futrell, R., & Levy, R. P.",
+        "year": 2020,
+        "journal": "Journal of Memory and Language",
+        "venue": "Journal of Memory and Language",
+        "venue_type": "journal",
+        "volume": "111",
+        "issue": null,
+        "pages": "104082",
+        "ids": {
+          "doi": "10.1016/j.jml.2019.104082",
+          "openalex_id": "W2995543961",
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": "d1fb137d3f90827dea58160166c6587ecde2cc56",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.jml.2019.104082",
+        "oa_status": "green",
+        "citation_string": "Boyce, V., Futrell, R., & Levy, R. P. (2020). Maze made easy: Better and easier measurement of incremental processing difficulty. Journal of Memory and Language, 111, 104082.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      }
+    ]
   }
 ]

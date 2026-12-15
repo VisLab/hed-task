@@ -39,7 +39,7 @@ one of the variables and records at least one of the measures below.
   - Response-stimulus interval
   - Stimulus type (univalent vs. bivalent)
   - Added conflict from an irrelevant stimulus dimension
-  - Rule switched (language of naming vs. task on the stimulus)
+  - Rule switched (task on the stimulus, level of a hierarchical figure, or language of naming)
 - Measures:
   - Switch cost (switch - repeat RT and accuracy)
   - Mixing cost (mixed block - pure block)
@@ -92,6 +92,17 @@ Every variation listed here also has, beyond the base form:
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
     - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-global-local-switching-navon-figures"></span>Global-Local Switching (Navon Figures)
+  - A cue before each figure says whether to report the large letter or the small letters, so the level to report changes from trial to trial.
+  - - Compares: Trials on which the level to report changes against trials on which it repeats.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+    - Also engages: [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception), [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control), [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict)
 * - <span id="variation-language-switching-picture-naming"></span>Language Switching (Picture Naming)
   - A cue on each trial tells a bilingual participant which language to name the picture in.
   - - Compares: Trials on which the naming language switches against trials on which it repeats.

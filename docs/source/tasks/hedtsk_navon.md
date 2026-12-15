@@ -16,7 +16,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Compares: Reports of the whole against reports of the parts, and trials on which the other level conflicts with the response against trials on which it agrees.
 - Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
 - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
-- Cue: Depends on the variation
 - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
@@ -33,7 +32,6 @@ one of the variables and records at least one of the measures below.
   - Congruency (same vs. different letter at two levels)
   - Exposure duration
   - Visual field
-  - Level cue (cued per trial vs. fixed per block)
   - Stimulus type (letters, geometric shapes, emotional faces)
   - Preceding Navon task and its carry-over to a following task
 - Measures:
@@ -106,16 +104,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-* - <span id="variation-mixed-cued-navon"></span>Mixed/Cued Navon
-  - A cue before each figure says whether to report the large letter or the small letters, so the level to report changes from trial to trial.
-  - - Compares: Trials on which the level to report changes against trials on which it repeats.
-    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-    - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
 * - <span id="variation-navon-figures-with-shapes"></span>Navon Figures with Shapes
   - A large shape made of small shapes is shown, and the participant reports the large shape or the small ones, so that reading plays no part.
   - - Compares: Trials on which the shapes at the two levels differ against trials on which they are the same.

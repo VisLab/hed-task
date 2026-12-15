@@ -1,4 +1,5 @@
 hedtsk_id	hed_task_name	match_type	atlas_id	atlas_name	atlas_def_chars	atlas_concept_count	atlas_entry_count	notes
+hedtsk_acceptability_judgment	Acceptability Judgment Task	exact	tsk_4a57abb949e7c	syntactic acceptability judgement task	158	3	1	Atlas syntactic acceptability judgement task
 hedtsk_affective_picture_viewing	Affective Picture Viewing Task	close	tsk_4a57abb949aca	International Affective Picture System	51	1	2	Atlas entry is the IAPS stimulus database, not the viewing procedure
 hedtsk_animated_shapes	Animated Shapes Task	none						No Atlas entry names an animated-shapes task
 hedtsk_anti_saccade	Anti-Saccade Task	exact	tsk_4a57abb949869	antisaccade/prosaccade task	173	2	3	
@@ -21,8 +22,7 @@ hedtsk_dot_probe	Dot-Probe Task	close	trm_50df0d8dc717b	attention bias	217		1	At
 hedtsk_effort_based_decision_making	Effort-Based Decision-Making Task	none						No effort-based entry; value-based decision making is a different construct
 hedtsk_emotion_regulation	Emotion Regulation Task	exact	trm_56bbea82c12bb	Emotion Regulation Task	510		2	510-char definition but zero concepts
 hedtsk_eriksen_flanker	Eriksen Flanker Task	exact	tsk_4a57abb949a4f	Eriksen flanker task	536	7	2	
-hedtsk_face_processing	Face Processing Task	none						Atlas has generic fMRI localizer entries but no face or FFA localizer
-hedtsk_facial_emotion_recognition	Facial Expression Judgment Task	close	trm_50f734f86b11a	Emotion Recognition Task	867	2	3	Atlas Emotion Recognition Task is not Ekman-faces specific
+hedtsk_face_processing	Face Processing Task	close	trm_50f734f86b11a	Emotion Recognition Task	867	2	3	Atlas Emotion Recognition Task matches the expression forms; Atlas has no face or FFA localizer
 hedtsk_false_belief	False Belief Task	exact	trm_4f2456027809f	false belief task	625	1	3	Duplicated in the Atlas as trm_5845a809e30d5
 hedtsk_free_recall	Free Recall Task	close	trm_4f2411c91ae5e	recall test	83	1	7	Atlas recall test is generic; the Rey Auditory Verbal Learning Task is a variation
 hedtsk_go_no_go	Go/No-Go Task	exact	tsk_4a57abb949a93	go/no-go task	389	3	4	
@@ -56,7 +56,7 @@ hedtsk_picture_naming	Picture Naming Task	exact	tsk_4a57abb949cfb	picture naming
 hedtsk_posner_spatial_cueing	Posner Spatial Cueing Task	exact	tsk_4a57abb949d17	Posner cueing task	309	5	1	
 hedtsk_priming	Priming Task	close	trm_553e73e29cf7d	contextual semantic priming task	1040	1	3	Atlas entry is contextual semantic priming, a narrower paradigm
 hedtsk_prisoners_dilemma	Prisoner's Dilemma Task	exact	tsk_KRl3zbyaJcKWM	prisoner's dilemma (PD)	1366		1	1366-char definition but zero concepts
-hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task	close	trm_5667483dcc371	Probabilistic Selection Task	1316	1	3	No Atlas entry for the general task; the Atlas Probabilistic Selection Task and reversal learning task are variations of it
+hedtsk_probabilistic_reward_learning	Probabilistic Reward Learning Task	close	trm_5667483dcc371	Probabilistic Selection Task	1316	1	1	No Atlas entry for the general task; the Atlas Probabilistic Selection Task is a variation of it
 hedtsk_prospective_memory	Prospective Memory Task	exact	trm_4f244860c702c	prospective memory task	187		1	Zero concepts
 hedtsk_psychological_refractory_period	Psychological Refractory Period Task	exact	trm_51c453f64d2a6	psychological refractory period (PRP) paradigm	235	3	1	
 hedtsk_psychomotor_vigilance	Psychomotor Vigilance Task	close	trm_50b55d8a6da00	PEBL Perceptual Vigilance Task	340	1	2	Atlas entry is the PEBL software implementation, not the generic PVT
@@ -87,6 +87,7 @@ hedtsk_trail_making	Trail Making Task	exact	tsk_4a57abb949ec0	Trail Making Test 
 hedtsk_trust_game	Trust Game Task	exact	tsk_uzol7erTzr9Ix	Trust game (TG)	1497		1	1497-char definition but zero concepts
 hedtsk_two_stage_decision	Two-Stage Decision Task	exact	trm_5667451917a34	2-stage decision task	778		2	Duplicated as Two-Stage Task tsk_Jdo0KE737b9N8
 hedtsk_ultimatum_game	Ultimatum Game Task	exact	trm_553e8882e3cb6	Ultimatum Game (UG)	185		1	Zero concepts
+hedtsk_unexpected_event	Unexpected Event Task	none						No Atlas entry names a violation-of-expectation task
 hedtsk_useful_field_of_view	Useful Field of View Task	none						No UFOV entry
 hedtsk_verb_generation	Verb Generation Task	exact	trm_4f24183fe80c6	verb generation task	82		2	Zero concepts
 hedtsk_verbal_fluency	Verbal Fluency Task	exact	trm_4f240f1c740da	verbal fluency task	48		6	Six fluency entries exist: verbal, semantic, phonemic, category, letter, word
@@ -96,4 +97,4 @@ hedtsk_visual_search	Visual Search Task	exact	trm_4f2447fe67fb9	visual search ta
 hedtsk_visuomotor_adaptation	Visuomotor Adaptation Task	close	trm_4f244a67d5b17	mirror tracing task	99		1	Atlas mirror tracing task is the mirror forms of this task
 hedtsk_wason_selection	Wason Selection Task	exact	trm_4f2449bdcb0b1	Wason card selection task	99	2	1	
 hedtsk_weapons_identification	Weapons Identification Task	none						No weapons identification or shooter bias entry
-hedtsk_wisconsin_card_sorting	Rule Shifting Task	exact	tsk_4a57abb949f21	Wisconsin card sorting test	516	5	1	
+hedtsk_wisconsin_card_sorting	Rule Shifting Task	exact	tsk_4a57abb949f21	Wisconsin card sorting test	516	5	3	

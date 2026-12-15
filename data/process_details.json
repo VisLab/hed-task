@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 98,
+  "total_tasks": 99,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -835,9 +835,13 @@
         {
           "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
           "canonical_name": "Radial Arm Maze Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": "A Neural Substrate of Prediction and Reward",
@@ -918,15 +922,11 @@
           "canonical_name": "Multi-Armed Bandit Task"
         },
         {
-          "hedtsk_id": "hedtsk_probabilistic_reward_learning",
-          "canonical_name": "Probabilistic Reward Learning Task"
-        },
-        {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
           "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 3,
       "references": [
         {
           "title": "Perseverative interference in monkeys following selective lesions of the inferior prefrontal convexity",
@@ -1021,9 +1021,13 @@
         {
           "hedtsk_id": "hedtsk_two_stage_decision",
           "canonical_name": "Two-Stage Decision Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": "A Neural Substrate of Prediction and Reward",
@@ -1102,9 +1106,13 @@
         {
           "hedtsk_id": "hedtsk_probabilistic_reward_learning",
           "canonical_name": "Probabilistic Reward Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "A framework for studying the neurobiology of value-based decision making",
@@ -2922,14 +2930,6 @@
           "canonical_name": "Implicit Association Task"
         },
         {
-          "hedtsk_id": "hedtsk_navon",
-          "canonical_name": "Navon Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_probabilistic_reward_learning",
-          "canonical_name": "Probabilistic Reward Learning Task"
-        },
-        {
           "hedtsk_id": "hedtsk_prospective_memory",
           "canonical_name": "Prospective Memory Task"
         },
@@ -2954,7 +2954,7 @@
           "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 12,
+      "task_count": 10,
       "references": [
         {
           "title": "Task switching",
@@ -3346,8 +3346,8 @@
           "canonical_name": "Eriksen Flanker Task"
         },
         {
-          "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Expression Judgment Task"
+          "hedtsk_id": "hedtsk_face_processing",
+          "canonical_name": "Face Processing Task"
         },
         {
           "hedtsk_id": "hedtsk_go_no_go",
@@ -3790,10 +3790,6 @@
           "canonical_name": "Face Processing Task"
         },
         {
-          "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Expression Judgment Task"
-        },
-        {
           "hedtsk_id": "hedtsk_paired_associates_learning",
           "canonical_name": "Paired Associates Learning Task"
         },
@@ -3814,7 +3810,7 @@
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 9,
+      "task_count": 8,
       "references": [
         {
           "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception",
@@ -4464,6 +4460,14 @@
           "canonical_name": "Symbol Substitution Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_unexpected_event",
+          "canonical_name": "Unexpected Event Task"
+        },
+        {
           "hedtsk_id": "hedtsk_useful_field_of_view",
           "canonical_name": "Useful Field of View Task"
         },
@@ -4476,7 +4480,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 19,
+      "task_count": 21,
       "references": [
         {
           "title": "Receptive fields, binocular interaction and functional architecture in the cat's visual cortex",
@@ -4731,6 +4735,10 @@
       "definition": "Detection of co-activation of incompatible response tendencies, proposed to recruit anterior cingulate cortex and trigger cognitive control.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_acceptability_judgment",
+          "canonical_name": "Acceptability Judgment Task"
+        },
+        {
           "hedtsk_id": "hedtsk_anti_saccade",
           "canonical_name": "Anti-Saccade Task"
         },
@@ -4763,7 +4771,7 @@
           "canonical_name": "Stroop Task"
         }
       ],
-      "task_count": 8,
+      "task_count": 9,
       "references": [
         {
           "title": "Conflict monitoring and cognitive control.",
@@ -4936,6 +4944,10 @@
       "definition": "Recognition that a response was incorrect, indexed by the error-related negativity (ERN) and by error awareness.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_acceptability_judgment",
+          "canonical_name": "Acceptability Judgment Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         },
@@ -4948,7 +4960,7 @@
           "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 4,
       "references": [
         {
           "title": "Effects of crossmodal divided attention on late ERP components. II. Error processing in choice reaction tasks",
@@ -5418,11 +5430,15 @@
           "canonical_name": "Stroop Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_weapons_identification",
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": "On the control of automatic processes: A parallel distributed processing account of the Stroop effect.",
@@ -5641,11 +5657,15 @@
       "definition": "Integration of sentences into coherent representations of extended text or conversation.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_acceptability_judgment",
+          "canonical_name": "Acceptability Judgment Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "The role of knowledge in discourse comprehension: A construction-integration model.",
@@ -5718,6 +5738,10 @@
       "definition": "Extraction of meaning from linguistic input (spoken, written, or signed).",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_acceptability_judgment",
+          "canonical_name": "Acceptability Judgment Task"
+        },
+        {
           "hedtsk_id": "hedtsk_false_belief",
           "canonical_name": "False Belief Task"
         },
@@ -5726,7 +5750,7 @@
           "canonical_name": "Language Comprehension Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "The role of knowledge in discourse comprehension: A construction-integration model.",
@@ -5860,6 +5884,10 @@
       "definition": "Retrieval of word-level representations (form and meaning) from memory.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_acceptability_judgment",
+          "canonical_name": "Acceptability Judgment Task"
+        },
+        {
           "hedtsk_id": "hedtsk_go_no_go",
           "canonical_name": "Go/No-Go Task"
         },
@@ -5900,7 +5928,7 @@
           "canonical_name": "Verbal Fluency Task"
         }
       ],
-      "task_count": 10,
+      "task_count": 11,
       "references": [
         {
           "title": "Interaction of information in word recognition.",
@@ -6189,6 +6217,10 @@
       "definition": "Visual processing of written text, integrating orthography, phonology, and meaning.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_acceptability_judgment",
+          "canonical_name": "Acceptability Judgment Task"
+        },
+        {
           "hedtsk_id": "hedtsk_go_no_go",
           "canonical_name": "Go/No-Go Task"
         },
@@ -6209,7 +6241,7 @@
           "canonical_name": "Stroop Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 6,
       "references": [
         {
           "title": "DRC: A dual route cascaded model of visual word recognition and reading aloud.",
@@ -6367,6 +6399,10 @@
       "definition": "Access and integration of word and phrase meaning, indexed by the N400.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_acceptability_judgment",
+          "canonical_name": "Acceptability Judgment Task"
+        },
+        {
           "hedtsk_id": "hedtsk_free_recall",
           "canonical_name": "Free Recall Task"
         },
@@ -6407,7 +6443,7 @@
           "canonical_name": "Verb Generation Task"
         }
       ],
-      "task_count": 10,
+      "task_count": 11,
       "references": [
         {
           "title": "Reading Senseless Sentences: Brain Potentials Reflect Semantic Incongruity",
@@ -6480,6 +6516,10 @@
       "definition": "Integration of lexical, syntactic, and semantic information to derive sentence meaning.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_acceptability_judgment",
+          "canonical_name": "Acceptability Judgment Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         },
@@ -6492,7 +6532,7 @@
           "canonical_name": "Take Questionnaire Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 4,
       "references": [
         {
           "title": "The active use of grammar in speech perception",
@@ -6804,11 +6844,15 @@
       "definition": "Assignment of hierarchical grammatical structure to a linguistic input.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_acceptability_judgment",
+          "canonical_name": "Acceptability Judgment Task"
+        },
+        {
           "hedtsk_id": "hedtsk_language_comprehension",
           "canonical_name": "Language Comprehension Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "Making and correcting errors during sentence comprehension: Eye movements in the analysis of structurally ambiguous sentences",
@@ -6941,6 +6985,10 @@
       "definition": "Identification of a word as a lexical item from its perceptual input.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_acceptability_judgment",
+          "canonical_name": "Acceptability Judgment Task"
+        },
+        {
           "hedtsk_id": "hedtsk_go_no_go",
           "canonical_name": "Go/No-Go Task"
         },
@@ -6957,7 +7005,7 @@
           "canonical_name": "Priming Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": "Interaction of information in word recognition.",
@@ -9960,8 +10008,8 @@
           "canonical_name": "Eriksen Flanker Task"
         },
         {
-          "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Expression Judgment Task"
+          "hedtsk_id": "hedtsk_face_processing",
+          "canonical_name": "Face Processing Task"
         },
         {
           "hedtsk_id": "hedtsk_go_no_go",
@@ -10837,9 +10885,13 @@
         {
           "hedtsk_id": "hedtsk_probabilistic_reward_learning",
           "canonical_name": "Probabilistic Reward Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": null,
@@ -10934,9 +10986,13 @@
         {
           "hedtsk_id": "hedtsk_probabilistic_reward_learning",
           "canonical_name": "Probabilistic Reward Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+          "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": null,
@@ -12071,6 +12127,10 @@
           "canonical_name": "Symbol Substitution Task"
         },
         {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
+        },
+        {
           "hedtsk_id": "hedtsk_trail_making",
           "canonical_name": "Trail Making Task"
         },
@@ -12083,7 +12143,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 22,
+      "task_count": 23,
       "references": [
         {
           "title": "Strategies and models of selective attention.",
@@ -13148,9 +13208,13 @@
         {
           "hedtsk_id": "hedtsk_n_back",
           "canonical_name": "N-Back Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_unexpected_event",
+          "canonical_name": "Unexpected Event Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": "The capacity of visual working memory for features and conjunctions",
@@ -13855,8 +13919,8 @@
           "canonical_name": "Dictator Game Task"
         },
         {
-          "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Expression Judgment Task"
+          "hedtsk_id": "hedtsk_face_processing",
+          "canonical_name": "Face Processing Task"
         },
         {
           "hedtsk_id": "hedtsk_false_belief",
@@ -13873,9 +13937,13 @@
         {
           "hedtsk_id": "hedtsk_trust_game",
           "canonical_name": "Trust Game Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_unexpected_event",
+          "canonical_name": "Unexpected Event Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": null,
@@ -13995,9 +14063,13 @@
         {
           "hedtsk_id": "hedtsk_simon",
           "canonical_name": "Simon Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_unexpected_event",
+          "canonical_name": "Unexpected Event Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": "Philosophical conceptions of the self: implications for cognitive science",
@@ -14175,8 +14247,8 @@
           "canonical_name": "Eriksen Flanker Task"
         },
         {
-          "hedtsk_id": "hedtsk_facial_emotion_recognition",
-          "canonical_name": "Facial Expression Judgment Task"
+          "hedtsk_id": "hedtsk_face_processing",
+          "canonical_name": "Face Processing Task"
         },
         {
           "hedtsk_id": "hedtsk_false_belief",
@@ -14187,11 +14259,15 @@
           "canonical_name": "Incentive Delay Task"
         },
         {
+          "hedtsk_id": "hedtsk_unexpected_event",
+          "canonical_name": "Unexpected Event Task"
+        },
+        {
           "hedtsk_id": "hedtsk_wason_selection",
           "canonical_name": "Wason Selection Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": "Social perception from visual cues: role of the STS region",

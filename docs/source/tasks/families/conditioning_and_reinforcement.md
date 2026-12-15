@@ -3,7 +3,7 @@
 
 Contingencies between stimuli, actions and outcomes are learned from experience, with or without explicit instruction; learning curves, choice probabilities and perseveration are the measures.
 
-This family contains 9 tasks and cross-lists 1 more.
+This family contains 9 tasks and cross-lists 2 more.
 
 ## [Artificial Grammar Learning](../hedtsk_artificial_grammar_learning.md)
 
@@ -31,7 +31,7 @@ A neutral cue is paired with an unpleasant event; the response to it against a c
 
 ## [Probabilistic Reward Learning](../hedtsk_probabilistic_reward_learning.md)
 
-Stimuli are learned from probabilistic reward feedback; choices show how values are learned from gains and losses and updated when the contingencies change. Engages <span class="pop" tabindex="0">2 processes<span class="pop-card"><span><a href="../../processes/associative_learning_and_reinforcement.html#hed-reinforcement-learning">Reinforcement learning</a></span><span><a href="../../processes/associative_learning_and_reinforcement.html#hed-reward-prediction-error">Reward prediction error</a></span></span></span>. <span class="pop" tabindex="0">9 aliases<span class="pop-card"><span>PST</span><span>Probabilistic Stimulus Selection Task</span><span>PSS</span><span>Frank Task</span><span>Probabilistic Selection</span><span>Reversal Learning Task</span><span>PRL</span><span>Probabilistic Reversal Learning</span><span>Probabilistic Selection Task</span></span></span>, <span class="pop" tabindex="0">6 variants<span class="pop-card"><span><a href="../hedtsk_probabilistic_reward_learning.html#variation-symbol-pair-pst">Symbol-Pair PST</a></span><span><a href="../hedtsk_probabilistic_reward_learning.html#variation-gain-only-and-loss-only-variants">Gain-Only and Loss-Only Variants</a></span><span><a href="../hedtsk_probabilistic_reward_learning.html#variation-two-stimulus-reversal">Two-Stimulus Reversal</a></span><span><a href="../hedtsk_probabilistic_reward_learning.html#variation-multi-dimensional-reversal">Multi-Dimensional Reversal</a></span><span><a href="../hedtsk_probabilistic_reward_learning.html#variation-reward-vs-punishment-reversal">Reward vs. Punishment Reversal</a></span><span><a href="../hedtsk_probabilistic_reward_learning.html#variation-pst-with-volatility">PST with Volatility</a></span></span></span>.
+Stimuli are learned from probabilistic reward feedback; choices show how values are learned from gains and from losses. Engages <span class="pop" tabindex="0">2 processes<span class="pop-card"><span><a href="../../processes/associative_learning_and_reinforcement.html#hed-reinforcement-learning">Reinforcement learning</a></span><span><a href="../../processes/associative_learning_and_reinforcement.html#hed-reward-prediction-error">Reward prediction error</a></span></span></span>. <span class="pop" tabindex="0">6 aliases<span class="pop-card"><span>PST</span><span>Probabilistic Stimulus Selection Task</span><span>PSS</span><span>Frank Task</span><span>Probabilistic Selection</span><span>Probabilistic Selection Task</span></span></span>, <span class="pop" tabindex="0">2 variants<span class="pop-card"><span><a href="../hedtsk_probabilistic_reward_learning.html#variation-symbol-pair-pst">Symbol-Pair PST</a></span><span><a href="../hedtsk_probabilistic_reward_learning.html#variation-gain-only-and-loss-only-variants">Gain-Only and Loss-Only Variants</a></span></span></span>.
 
 ## [Serial Reaction Time](../hedtsk_serial_reaction_time.md)
 
@@ -48,6 +48,7 @@ These tasks are filed under another family and cross-listed here; the note says 
 | Task | Filed under | Note |
 |---|---|---|
 | [Contextual Cueing](../hedtsk_contextual_cueing.md) | [Visual search and tracking tasks](visual_search_and_tracking.md) | Visual search with repeated layouts; the learning could argue for conditioning and implicit learning |
+| [Rule Shifting](../hedtsk_wisconsin_card_sorting.md) | [Rule use, planning and reasoning tasks](executive_and_reasoning.md) | The reversal forms of the Probabilistic Reward Learning Task moved here on 2026-12-14 |
 
 ## Marked for review
 
@@ -60,6 +61,7 @@ the alternative or the doubt. Comments go to the
 | Task | Membership | Note |
 |---|---|---|
 | [Contextual Cueing](../hedtsk_contextual_cueing.md) | cross-listed | Visual search with repeated layouts; the learning could argue for conditioning and implicit learning |
+| [Rule Shifting](../hedtsk_wisconsin_card_sorting.md) | cross-listed | The reversal forms of the Probabilistic Reward Learning Task moved here on 2026-12-14 |
 
 ```{toctree}
 :hidden:

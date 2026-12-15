@@ -252,7 +252,7 @@
       "motivators": {
         "incentive": {
           "value": [
-            "outcome"
+            "instructions_only"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -268,48 +268,28 @@
               "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
             }
           ],
-          "reasoning": "In this game the feedback is the payoff of the choice: each character is followed by correct or incorrect feedback with a set probability, and the participant tries to maximize accuracy. No money or points are mentioned for the task; the paid interview is not part of it."
+          "reasoning": "The feedback is the word correct or incorrect, with nothing behind it; the paper mentions no money or points. Being told whether a response was right is feedback, not an outcome to play for (instructions_only); that the player chooses for that feedback is said by the game type, Choose for a payoff."
         },
         "sign": {
-          "value": "both",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
-            }
-          ],
-          "reasoning": "A choice is followed by correct (positive) or incorrect (negative) feedback; the paper treats them as reward and punishment."
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "earned_by": {
-          "value": "choice",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "During the training phase, the participants were presented with three stimulus pairs, where each stimulus was a Japanese Hiragana character associated with a different probabilistic chance of receiving “correct” or “incorrect” feedback."
-            }
-          ],
-          "reasoning": "The feedback depends on which character the participant chooses."
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "what": {
-          "value": [
-            "signal_only"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "Following a button press, either “correct” or “incorrect” feedback was presented for 500 ms (jittered between 50 and 100 ms postresponse)."
-            }
-          ],
-          "reasoning": "The words correct or incorrect; the paper mentions no money or points for the task."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "real": {
           "value": [],

@@ -3,9 +3,9 @@
 
 **Family:** [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md)
 
-**Also known as:** PST, Probabilistic Stimulus Selection Task, PSS, Frank Task, Probabilistic Selection, Reversal Learning Task, PRL, Probabilistic Reversal Learning, Probabilistic Selection Task
+**Also known as:** PST, Probabilistic Stimulus Selection Task, PSS, Frank Task, Probabilistic Selection, Probabilistic Selection Task
 
-Participants choose repeatedly between stimuli, usually in pairs, each rewarded with a fixed probability, and learn from feedback which is better. In some forms the stimuli are then recombined in a test without feedback, which separates learning from positive and from negative outcomes. In others the contingencies reverse or change during the session, and the errors after the change, especially choices of the stimulus that used to be rewarded, show how flexibly the learned values are updated.
+Participants choose repeatedly between stimuli, usually in pairs, each rewarded with a fixed probability, and learn from feedback which is better. In some forms the stimuli are then recombined in a test without feedback, which separates learning from positive and from negative outcomes.
 
 ## Base form
 
@@ -13,15 +13,15 @@ What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: Participants choose between stimuli, usually in pairs, and receive probabilistic feedback. Optional: the stimuli are recombined in a test without feedback. Optional: the contingencies reverse or change during the session.
-- Compares: Choices of stimuli learned from probabilistic feedback, compared between stimuli of high and low reward probability, between learning from gains and from losses, or before against after the contingencies change.
+- Compares: Choices of stimuli learned from probabilistic feedback, compared between stimuli of high and low reward probability, or between learning from gains and from losses.
 - Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
-- Contingency stability: Depends on the variation
+- Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
 - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
 - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
 - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Incentive: Depends on the variation
 - Sign: Depends on the variation
-- Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
+- Earned by: Depends on the variation
 - What: Depends on the variation
 - Real: Depends on the variation
 - Settings: <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>
@@ -36,19 +36,11 @@ one of the variables and records at least one of the measures below.
   - Dopaminergic manipulation (medication status in Parkinson's)
   - Amount of training (extended or to criterion)
   - Feedback type (win-only vs. loss-only vs. correct/incorrect)
-  - Probability stability (volatile vs. stable)
-  - Number of reversals
-  - Deterministic vs. probabilistic feedback
   - Stimulus discriminability
-  - Serial vs. spatial reversals
-  - Feedback type (reward vs. punishment reversal)
 - Measures:
   - Training accuracy
   - Transfer test accuracy (choose-A vs. avoid-B dissociation)
   - Fit to actor-critic or opponent-actor learning models
-  - Errors to criterion on initial discrimination and on reversals
-  - Perseverative errors (continuing to choose previously correct stimulus)
-  - Reversal cost
 
 ## Cognitive processes
 
@@ -69,6 +61,7 @@ Every variation listed here also has, beyond the base form:
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
 
 ```{list-table}
 :widths: 20 40 40
@@ -80,75 +73,30 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-gain-only-and-loss-only-variants"></span>Gain-Only and Loss-Only Variants
   - Feedback is a win or nothing in some blocks and a loss or nothing in others, instead of 'correct' and 'incorrect'. The participant learns which symbols are best and is then tested on new pairings.
   - - Compares: Learning from win-or-nothing feedback against learning from loss-or-nothing feedback.
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+    - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
     - What: <a href="vocabulary.html#motivator-what-money">money</a>
     - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
     - Also engages: [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation), [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
-* - <span id="variation-multi-dimensional-reversal"></span>Multi-Dimensional Reversal
-  - Stimuli differ on several features, of which only one predicts reward. A reversal can switch the rewarded value within that feature or move reward to a different feature altogether.
-  - - Compares: Errors after a reversal within the rewarded feature against after a switch to another feature.
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
-    - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning), [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-* - <span id="variation-pst-with-volatility"></span>PST with Volatility
-  - The probabilities attached to the symbols change partway through training, so what was learned has to be revised.
-  - - Compares: Choices before the probabilities change against choices after.
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-    - What: <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
-    - Also engages: [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning), [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting), [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation), [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
-* - <span id="variation-reward-vs-punishment-reversal"></span>Reward vs. Punishment Reversal
-  - Feedback is a win or no win in some blocks and a loss or no loss in others, and the better stimulus reverses during the session.
-  - - Compares: Reversal errors in blocks with win feedback against blocks with loss feedback.
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
-    - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-    - Also engages: [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning), [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
 * - <span id="variation-symbol-pair-pst"></span>Symbol-Pair PST
 
     Cognitive Atlas: [Probabilistic Selection Task](https://www.cognitiveatlas.org/task/id/trm_5667483dcc371)
   - The participant learns, from feedback saying 'correct' or 'incorrect', which symbol of each pair (AB, CD, EF) is more often right, and is then tested on new pairings of the symbols without feedback.
   - - Compares: Choosing the most reliably correct symbol against avoiding the least reliably correct symbol in new pairings.
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-    - What: <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
     - Also engages: [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation), [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
-* - <span id="variation-two-stimulus-reversal"></span>Two-Stimulus Reversal
-
-    Cognitive Atlas: [reversal learning task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d4e)
-  - The participant learns by feedback which of two stimuli is rewarded. Once they reach a criterion the assignment is swapped without warning, and they must find the newly rewarded stimulus.
-  - - Compares: Errors after the reversal, including choices of the stimulus that used to be rewarded, against errors before it.
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
-    - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning), [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
 ```
 
 ## Studies compared with this task
 
-- [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Value of volition task: new variant; 6 differences (draft model)
+- [Cavanagh et al. (2017)](../papers/cavanagh_2017_cognitive_states_influence.md), Value of volition task: new variant; 8 differences (draft model)
 - [Cavanagh et al. (2019)](../papers/cavanagh_2019_multiple_dissociations_comorbid.md), Probabilistic learning task: base form; 2 differences (draft model)
-- [Combrisson et al. (2024)](../papers/combrisson_2024_neural_interactions_human.md), Probabilistic instrumental learning task (dataset label pblt): new variant; 6 differences (draft model)
+- [Combrisson et al. (2024)](../papers/combrisson_2024_neural_interactions_human.md), Probabilistic instrumental learning task (dataset label pblt): new variant; 9 differences (draft model)
 - [Frank et al. (2005)](../papers/frank_2005_error_related_negativity.md), Probabilistic selection task (probabilistic cognitive reinforcement learning task): base form; 2 differences (draft model)
 - [Pirrung et al. (2025)](../papers/pirrung_2024_hypoactivation_ventromedial_frontal.md), Probabilistic selection task (PST): base form; 2 differences (draft model)
 
@@ -188,7 +136,6 @@ Datasets that may run the task, not yet checked:
 
 - EEG: Probabilistic Learning with Affective Feedback: Exp #2: [10.82901/nemar.on003753](https://doi.org/10.82901/nemar.on003753)
 - EEG: Probabilistic Learning with Affective Feedback: Exp #1: [10.82901/nemar.on003822](https://doi.org/10.82901/nemar.on003822)
-- Reward gain and punishment avoidance reversal learning: [10.82901/nemar.on004295](https://doi.org/10.82901/nemar.on004295)
 - Mood Manipulation and PST, Experiment 1: [10.82901/nemar.on004315](https://doi.org/10.82901/nemar.on004315)
 - Mood Manipulation and PST, Experiment 2: [10.82901/nemar.on004317](https://doi.org/10.82901/nemar.on004317)
 - EEG: Alcohol imagery reinforcement learning task with light and heavy drinker participants: [10.82901/nemar.on004515](https://doi.org/10.82901/nemar.on004515)

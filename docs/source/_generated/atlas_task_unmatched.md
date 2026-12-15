@@ -1,4 +1,4 @@
-### Experimental paradigms not in the Catalog (450)
+### Experimental paradigms not in the Catalog (449)
 
 | Atlas entry | Definition chars | Concepts |
 |---|---|---|
@@ -388,7 +388,6 @@
 | [Surface properties of object paradigms](https://www.cognitiveatlas.org/task/id/trm_552184243d7ab) | 183 | 1 |
 | [Symbol Counter Task](https://www.cognitiveatlas.org/task/id/trm_50b66c50ca2ac) | 825 | - |
 | [synchrony judgment task](https://www.cognitiveatlas.org/task/id/trm_4e31d031bc8c2) | 183 | 1 |
-| [syntactic acceptability judgement task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e7c) | 158 | 3 |
 | [syntactic discrimination](https://www.cognitiveatlas.org/task/id/trm_4c8a842512a33) | 194 | 2 |
 | [tactile monitor/discrimination](https://www.cognitiveatlas.org/task/id/trm_4c8a843d8d352) | 336 | 1 |
 | [task-set learning](https://www.cognitiveatlas.org/task/id/tsk_n4koOyLJMyobG) | 205 | - |

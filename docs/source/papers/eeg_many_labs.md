@@ -455,7 +455,7 @@ Frank, M. J., Woroch, B. S., & Curran, T. (2005). Error-related negativity predi
 - Game type: Choose for a payoff
 - Catalog: base form of [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md)
 - Rules: contingency cue: none; contingency stability: fixed; option set: stimulus pairs; outcome knowledge: experienced; tradeoff: probability learning
-- Motivators: incentive: outcome; sign: both; earned by: choice; what: signal only
+- Motivators: incentive: instructions only
 - Phases: acquisition, transfer
 - Facets: stimulus modality: visual; stimulus type: asian characters, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials; feedback: trial feedback
 
@@ -608,7 +608,7 @@ Eimer, M., Holmes, A., & McGlone, F. P. (2003). The role of spatial attention in
 **Emotion task**
 
 - Game type: Respond under a rule
-- Catalog: new variant of [Facial Expression Judgment Task](../tasks/hedtsk_facial_emotion_recognition.md)
+- Catalog: new variant of [Face Processing Task](../tasks/hedtsk_face_processing.md)
 - Rules: competitor: none; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: faces, shapes; emotional aspect: emotional stimuli, explicit emotion task; social aspect: social stimuli; task io device: keys or buttons, computer screen; trial structure: fixed time trials, blocked trials, interleaved trials
