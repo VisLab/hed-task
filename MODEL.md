@@ -11,7 +11,7 @@ This page states what the HED task model is today. Every statement is tagged dec
 ## The game model
 
 - **decided** - Every task is modeled as a game: a game type, rules, motivators, phases and facets, plus settings, material and combined games.
-- **decided** - The game type is chosen by what the player does and what is measured, not by the construct the task is meant to study.
+- **decided** - The game type is chosen by what the player does and what is measured, not by the construct the task is meant to study. Where the two point to different game types, what the player does wins: a judgment asked on each item makes the game `respond_to_rule`, even when the judgment is only there to hold attention and the study analyses something else.
 - **decided** - The game type and the motivator `earned_by` are answered as the task is presented to the player. A rigged game is still a choice game; the rigging is the facet `deception`.
 - **decided** - Being told whether a response was right is feedback, not an outcome: the incentive is `instructions_only`.
 - **decided** - A vocabulary value names a class, not one paper's name for a thing.

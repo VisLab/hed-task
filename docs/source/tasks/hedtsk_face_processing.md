@@ -223,7 +223,7 @@ Every variation listed here also has, beyond the base form:
 - [Eimer et al. (2003)](../papers/eimer_2003_role_spatial_attention.md), Emotion task: new variant; 5 differences (draft model)
 - [Jacques et al. (2026)](../papers/jacques_2026_concurrent_category_selective.md), Fast periodic visual stimulation with faces every fifth image (dataset label fpvsfaces): new variant; 1 difference (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N170: new variant; 5 differences (draft model)
-- [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FacePerception: new variant; 1 difference (draft model)
+- [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FacePerception: new variant; 5 differences (draft model)
 
 ## Key references
 
