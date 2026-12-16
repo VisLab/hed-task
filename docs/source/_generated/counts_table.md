@@ -2,7 +2,7 @@
 |---|---|---|
 | Tasks | 99 | [Tasks](tasks/index.md) |
 | Task families the tasks are filed under | 20 | [Tasks](tasks/index.md) |
-| Task variants | 564 | on each task page |
+| Task variants | 565 | on each task page |
 | Game types | 13 | [Game vocabulary](tasks/vocabulary.md) |
 | Game rules, over the game types that have them | 44 | [Game vocabulary](tasks/vocabulary.md) |
 | Game facets, and their values | 12, 118 | [Game vocabulary](tasks/vocabulary.md) |

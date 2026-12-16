@@ -159,6 +159,18 @@ Every variation listed here also has, beyond the base form:
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
     - Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
     - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
+* - <span id="variation-eye-region-photographs-for-children"></span>Eye-Region Photographs for Children
+  - Photographs show only the eye region of a face, each with four words; the child chooses the word that best describes what the person is thinking or feeling. The words are simpler than in the adult form and there are fewer items. Also known as the RMET Child Version.
+  - - Compares: The word that fits the eyes against the other three words offered.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
+    - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
 * - <span id="variation-face-localizer"></span>Face Localizer
   - Blocks of face photographs alternate with blocks of other things, such as houses, cars or scrambled images. The participant watches and presses a key when an image repeats.
   - - Compares: Blocks of faces against blocks of non-face objects or scrambled images.

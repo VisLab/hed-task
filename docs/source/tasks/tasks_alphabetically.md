@@ -1,6 +1,6 @@
 # Tasks and variants alphabetically
 
-All 99 tasks and 564 variants in name order, one sentence each. A
+All 99 tasks and 565 variants in name order, one sentence each. A
 variant links to its row on its task's page. [Tasks by base task](by_base_task.md) lists
 the same variants under their task, and [Tasks by family](tasks_by_family.md) groups the
 tasks by family.
@@ -249,6 +249,7 @@ tasks by family.
 - <a href="hedtsk_free_recall.html#variation-externalized-free-recall">Externalized Free Recall</a>, variant of [Free Recall Task](hedtsk_free_recall.md): The participant tries to recall a list of words and says every word that comes to mind, including ones they believe are wrong, flagging each one they reject.
 - <a href="hedtsk_pavlovian_conditioning.html#variation-extinction-recall">Extinction Recall</a>, variant of [Pavlovian Conditioning Task](hedtsk_pavlovian_conditioning.md): A day or more after extinction, the extinguished cue is shown again without the shock, to see how much of the extinction is remembered.
 - <a href="hedtsk_face_processing.html#variation-eye-region-photographs">Eye-Region Photographs</a>, variant of [Face Processing Task](hedtsk_face_processing.md): Photographs show only the eye region of an actor, each with four mental-state words; the participant chooses the word that best describes what the person is thinking or feeling.
+- <a href="hedtsk_face_processing.html#variation-eye-region-photographs-for-children">Eye-Region Photographs for Children</a>, variant of [Face Processing Task](hedtsk_face_processing.md): Photographs show only the eye region of a face, each with four words; the child chooses the word that best describes what the person is thinking or feeling.
 - <a href="hedtsk_language_comprehension.html#variation-eye-tracking-reading">Eye-Tracking Reading</a>, variant of [Language Comprehension Task](hedtsk_language_comprehension.md): The whole sentence is shown at once and the participant reads it freely while the eyes are tracked, so gaze time at each word and looks back to earlier words are recorded instead of key-press times.
 
 ## F

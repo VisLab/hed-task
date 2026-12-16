@@ -9292,6 +9292,66 @@
         ]
       },
       {
+        "variant_id": "hedvar_face_processing__eye_region_photographs_for_children",
+        "name": "Eye-Region Photographs for Children",
+        "description": "Photographs show only the eye region of a face, each with four words; the child chooses the word that best describes what the person is thinking or feeling. The words are simpler than in the adult form and there are fewer items. Also known as the RMET Child Version.",
+        "comparison": "The word that fits the eyes against the other three words offered.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "classify",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words",
+            "faces"
+          ],
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "social_aspect": [
+            "explicit_social_task",
+            "social_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ],
+          "designed_for": [
+            "children"
+          ]
+        },
+        "settings": [
+          "number_of_alternatives",
+          "number_of_trials",
+          "stimulus_intensity"
+        ],
+        "material": "Photographs of the eye region of faces, each with four mental-state words that children know.",
+        "hed_process_ids": [
+          "hed_emotion_recognition",
+          "hed_social_perception",
+          "hed_perspective_taking"
+        ]
+      },
+      {
         "variant_id": "hedvar_face_processing__dynamic_eyes",
         "name": "Dynamic Eyes",
         "description": "Short video clips of the eye region in motion replace the still photographs, and the participant chooses among four mental-state words as before.",
