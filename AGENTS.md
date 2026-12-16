@@ -23,6 +23,7 @@ Local development uses `pip`; GitHub Actions uses `uv`. Do not use `uv` locally 
 - `docs/source/` - Sphinx sources, built into `docs/_build/`. Two kinds of page: **narrative pages** (`index.md`, `introduction.md`, `task_model.md`, `process_model.md`, `modeling_process.md`, `tasks_papers_and_datasets.md`, `how_to_use_the_catalog.md`, `atlas/what_is_the_cognitive_atlas.md`, `atlas/the_catalog_vs_the_atlas.md`, `atlas/task_mapping.md`, `atlas/process_mapping.md`, everything under `cogpo/` and `methods/`) are hand-written Markdown, edited directly, each marked by a comment at the top; **catalog pages** (`tasks/`, `processes/`, `task_process_links.md`, `_generated/`) are generated - edit the generator or the data, not these files. `generate_docs.py` lists the generated paths in `GENERATED_PATHS` and touches nothing else.
 - `data/` - the Catalog: `task_details.json`, `process_details.json`, `schemas/`, `mappings/`, `atlas_summary.json`, `cogpo_summary.json`, `brainmap_summary.json`, `brainmap_class_map.json` (the BrainMap and CogPO correspondence), the game vocabulary (`task_game_defs.json`, `task_facet_defs.json`), the task-family definitions, and `paper_models/` (the template and the task models of papers; checked by `python src/paper_models.py check data/paper_models/`, not by `generate_docs.py`). Edited here by pull request; `generate_docs.py` validates all of it except `paper_models/` before writing. See `data/README.md`.
 - `tests/` - unit tests.
+- `MODEL.md` - the model as it stands: every modeling statement tagged decided, provisional or open. Read it before any modeling work, and name it in every agent brief. It is rewritten, not appended to, when the model changes.
 - `.status/` - working notes. Gitignored; local to each machine.
 
 ## Conventions that differ from defaults
@@ -45,7 +46,7 @@ Local development uses `pip`; GitHub Actions uses `uv`. Do not use `uv` locally 
 `.status/` is gitignored - local to this machine, absent from clones and worktrees.
 
 - `.status/README.md` - the index. Read this first; it lists what is active.
-- `.status/decisions.md` - why things are the way they are. Read before proposing structural changes. Append entries; never rewrite one.
+- `.status/decisions.md` - the history of how things came to be. It does not say what holds now: `MODEL.md` at the repository root does, and an old entry may have been replaced since. Read an entry only when Kay names it or when you need the reason behind a statement. Append entries; never rewrite one.
 - `.status/plans/*.md` - active plans. Check the `Status:` header and the `[ ]` markers before starting work.
 - File names in `.status/plans/` and `.status/prompts/` start with the date the file is created, as notes do: `YYYY-MM-DD_slug.md` (`2026-12-11_paper_batch_10_models.md`). The name keeps that date when the file is later edited.
 - IMPORTANT: do not read `.status/archive/` or `.status/notes/` unless I name a file. Do not delete or rewrite anything under `.status/` without asking.
