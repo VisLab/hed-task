@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Mąka, S., Chrustowicz, M., Michałowski, J., & Okruszek, Ł. (2026). Discrepancy between self-report and neurophysiological markers of socio-affective responses in lonely individuals. Cerebral Cortex, 36(1), bhaf340.",
     "doi": "10.1093/cercor/bhaf340",
@@ -436,6 +436,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

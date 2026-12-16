@@ -10,7 +10,7 @@ Garro, F., Fenoglio, E., Ceroni, I., Forsiuk, I., Canepa, M., Mozzon, M., Brusch
 
 **Datasets:** NEMAR [nm000322](https://nemar.org/dataexplorer/detail?dataset_id=nm000322); Figshare [10.6084/m9.figshare.27301629](https://doi.org/10.6084/m9.figshare.27301629)
 
-**Model file:** `data/paper_models/garro_2025_eeg_emg_dataset.json` (template version 0.6)
+**Model file:** `data/paper_models/garro_2025_eeg_emg_dataset.json` (template version 0.7)
 
 **Sources:**
 

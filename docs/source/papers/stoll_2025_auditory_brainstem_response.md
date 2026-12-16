@@ -10,7 +10,7 @@ Stoll, T. J., Vandjelovic, N. D., Polonenko, M. J., Li, N. R. S., Lee, A. K. C.,
 
 **Datasets:** NEMAR [on006434](https://nemar.org/dataexplorer/detail?dataset_id=on006434); OpenNeuro [ds006434](https://openneuro.org/datasets/ds006434)
 
-**Model file:** `data/paper_models/stoll_2025_auditory_brainstem_response.json` (template version 0.6)
+**Model file:** `data/paper_models/stoll_2025_auditory_brainstem_response.json` (template version 0.7)
 
 **Sources:**
 

@@ -76,24 +76,21 @@ Every variation listed here also has, beyond the base form:
   - After learning, the reward in one second-stage state is declared worthless, and the participant chooses at the first stage again, showing whether choices follow the changed value of the outcome.
   - - Compares: First-stage choices that lead to the devalued state against those that lead to the still valuable one.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-devaluation">devaluation</a>, <a href="vocabulary.html#phase-test">test</a>
     - Also engages: [Goal-directed behavior](../processes/associative_learning_and_reinforcement.md#hed-goal-directed-behavior)
 * - <span id="variation-drifting-reward-two-stage"></span>Drifting-Reward Two-Stage
   - Each trial has two choices. A first choice between two options leads by a common (70%) or a rare (30%) transition to one of two second-stage pairs, and the second choice in that pair pays out with a probability that drifts slowly.
   - - Compares: Repeating the first-stage choice after a rewarded common transition against after a rewarded rare transition.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-shortened-simplified-versions"></span>Shortened/Simplified Versions
   - A shorter version for children or patients, with fewer trials or options or a cover story such as spaceships and planets, but with the same two chained choices.
   - - Compares: Repeating the first-stage choice after a rewarded common transition against after a rewarded rare one, in the simplified version.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-patients">patients</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>, <a href="vocabulary.html#facet-designed-for-patients">patients</a>
 * - <span id="variation-two-stage-with-instructed-knowledge"></span>Two-Stage with Instructed Knowledge
   - The transition probabilities are explained before the task, while the second-stage reward probabilities still have to be learned from experience.
   - - Compares: Model-based choice when the transitions are told against when they must be learned.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 
 ## Studies compared with this task

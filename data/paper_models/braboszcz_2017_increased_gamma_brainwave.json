@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Braboszcz, C., Cahn, B. R., Levy, J., Fernandez, M., & Delorme, A. (2017). Increased gamma brainwave amplitude compared to control in three different meditation traditions. PLoS ONE, 12(1), e0170647.",
     "doi": "10.1371/journal.pone.0170647",
@@ -380,6 +380,13 @@
           "reasoning": "A soundproof laboratory room at the Meditation Research Institute; the ordinary laboratory setting takes no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -932,6 +939,13 @@
           "reasoning": "A soundproof laboratory room at the Meditation Research Institute; the ordinary laboratory setting takes no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

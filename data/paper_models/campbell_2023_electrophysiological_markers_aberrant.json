@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen, J., & Cavanagh, J. F. (2023). Electrophysiological Markers of Aberrant Cue-Specific Exploration in Hazardous Drinkers. Computational Psychiatry, 7(1), 47-59.",
     "doi": "10.5334/cpsy.96",
@@ -433,6 +433,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1087,6 +1094,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

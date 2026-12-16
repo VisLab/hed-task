@@ -10,7 +10,7 @@ Chenot, Q., Hamery, C., Truninger, M., Langer, N., De boissezon, X., &amp; Scann
 
 **Datasets:** NEMAR [on005305](https://nemar.org/dataexplorer/detail?dataset_id=on005305); OpenNeuro [ds005305](https://openneuro.org/datasets/ds005305)
 
-**Model file:** `data/paper_models/chenot_2024_investigating_relationship_resting.json` (template version 0.6)
+**Model file:** `data/paper_models/chenot_2024_investigating_relationship_resting.json` (template version 0.7)
 
 **Sources:**
 
@@ -81,7 +81,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | open (not compared) | stated | 2.3.1 Resting-state: "An auditory cue was used to announce the switching between eyes open and eyes closed."<br>The only thing presented is the auditory cue that announces each switch between eyes open and eyes closed. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-tones">tones</a> | open (not compared) | assumed | 2.3.1 Resting-state: "An auditory cue was used to announce the switching between eyes open and eyes closed."<br>The cue says when to switch eye state, so it is listed. The paper calls it only an auditory cue; whether it was a tone or a spoken word is not said. A tone is assumed; if it was a recorded voice the value would be words. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>** | continuous recording (differs) | stated | 2.3.1 Resting-state: "The task alternated between 30 sec of eyes open and 30 sec of eyes closed, ﬁve times each."<br>2.4 Neurophysiological measures: "The sampling rate was 512 Hz and the total duration of the RS acquisition lasted 5 min."<br>One continuous 5-min recording made of alternating 30-s blocks of eyes open and eyes closed. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | 2.1.2 Inclusion criteria and exclusion criteria: "Inclusion criteria were: age (18e35 years)"<br>2.1.4 Final sample: "Therefore, the ﬁnal sample is constituted of 140 participants (66 women), including"<br>2.1.2 Inclusion criteria and exclusion criteria: "Exclusion criteria were: addiction (alcohol, drugs); major hearing loss; major visual deﬁcit; including hemianopsia and color blindness; neurological or psychiatric pathology"<br>Healthy adults aged 18 to 35 (mean 24.72); neurological or psychiatric pathology was an exclusion criterion, so no group is defined by a diagnosis. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | not a catalog facet | stated | 2.1.2 Inclusion criteria and exclusion criteria: "Inclusion criteria were: age (18e35 years)"<br>2.1.4 Final sample: "Therefore, the ﬁnal sample is constituted of 140 participants (66 women), including"<br>2.1.2 Inclusion criteria and exclusion criteria: "Exclusion criteria were: addiction (alcohol, drugs); major hearing loss; major visual deﬁcit; including hemianopsia and color blindness; neurological or psychiatric pathology"<br>Healthy adults aged 18 to 35 (mean 24.72); neurological or psychiatric pathology was an exclusion criterion, so no group is defined by a diagnosis. |
 
 ### Settings and material
 

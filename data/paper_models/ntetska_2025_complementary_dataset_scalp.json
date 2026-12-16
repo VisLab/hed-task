@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Ntetska, A., Miltiadous, A., Tsipouras, M. G., Tzimourta, K. D., Afrantou, T., Ioannidis, P., Tsalikakis, D. G., Sakkas, K., Oikonomou, E. D., Grigoriadis, N., Angelidis, P., Giannakeas, N., & Tzallas, A. T. (2025). A Complementary Dataset of Scalp EEG Recordings Featuring Participants with Alzheimer’s Disease, Frontotemporal Dementia, and Healthy Controls, Obtained from Photostimulation EEG. Data, 10, 64.",
     "doi": "10.3390/data10050064",
@@ -371,6 +371,13 @@
             }
           ],
           "reasoning": "The participants are awake with the eyes open; the paper mentions fluctuations of alertness but no sleep."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

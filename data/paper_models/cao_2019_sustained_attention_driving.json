@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Cao, Z., Chuang, C.-H., King, J.-K., & Lin, C.-T. (2019). Multi-channel EEG recordings during a sustained-attention driving task. Scientific Data, 6, 19.",
     "doi": "10.1038/s41597-019-0027-4",
@@ -400,6 +400,13 @@
           "reasoning": "Projection screens all around, not a headset."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

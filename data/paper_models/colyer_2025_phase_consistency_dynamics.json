@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Colyer, R. A., & Kahana, M. J. (2025). Phase consistency dynamics of memory encoding. The Journal of Neuroscience, 45(35), e2077242025.",
     "doi": "10.1523/JNEUROSCI.2077-24.2025",
@@ -475,6 +475,13 @@
           "reasoning": "The patients were tested in hospital during intracranial monitoring, and sessions could stop for medical treatment, so the task was run at the bedside."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1169,6 +1176,13 @@
           "reasoning": "The patients were tested in hospital during intracranial monitoring, and sessions could stop for medical treatment, so the task was run at the bedside."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

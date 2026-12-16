@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Schalk, G., McFarland, D. J., Hinterberger, T., Birbaumer, N., & Wolpaw, J. R. (2004). BCI2000: A general-purpose brain-computer interface (BCI) system. IEEE Transactions on Biomedical Engineering, 51(6), 1034-1043.",
     "doi": "10.1109/TBME.2004.827072",
@@ -380,6 +380,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The participants are awake."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -894,6 +901,13 @@
           "evidence": [],
           "reasoning": "The participants are awake."
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -1338,6 +1352,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The participants are awake."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

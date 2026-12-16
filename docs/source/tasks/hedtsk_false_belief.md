@@ -75,7 +75,6 @@ Every variation listed here also has, beyond the base form:
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-cartoon-story-vignette-tasks"></span>Cartoon/Story Vignette Tasks
   - The false-belief story is given as text, speech or a cartoon strip, and the participant answers a question about what the character believes, instead of watching it acted out with props.
   - - Compares: Answers about the character's belief when it is false against when it is true.
@@ -85,7 +84,7 @@ Every variation listed here also has, beyond the base form:
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
 * - <span id="variation-competitive-false-belief-deception"></span>Competitive False Belief (Deception)
   - The participant plays against a real opponent and wins by planting a false belief in the opponent, for example by pointing to the wrong hiding place, so the answer is a move in a game and not a report.
   - - Compares: Moves that plant a false belief in the opponent against moves that do not.
@@ -97,7 +96,7 @@ Every variation listed here also has, beyond the base form:
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
     - Combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (The belief worked out decides the move against an opponent)
     - Also engages: [Competition](../processes/social_cognition_and_strategic_social_choice.md#hed-competition)
 * - <span id="variation-unexpected-transfer-story"></span>Unexpected-Transfer Story
@@ -109,7 +108,7 @@ Every variation listed here also has, beyond the base form:
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
 ```
 
 ## Key references

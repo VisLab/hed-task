@@ -20,7 +20,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: Depends on the variation
-- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
@@ -78,7 +78,7 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
 * - <span id="variation-gender-science-iat"></span>Gender-Science IAT
   - Male and female names or faces and science and liberal-arts words appear one at a time. The participant presses one key for male items together with science words and the other for female items together with them, in separate blocks.
   - - Compares: Pairing male with science and female with liberal arts against the reverse pairing.
@@ -87,7 +87,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-go-no-go-association-gnat"></span>Go/No-Go Association (GNAT)
   - Items appear one at a time. The participant presses a key for items that belong to a target pairing, for example a category together with pleasant words, and makes no response to all other items.
   - - Compares: Hits and false alarms when a target category is paired with pleasant words against when it is paired with unpleasant words.
@@ -97,7 +96,6 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
 * - <span id="variation-race-iat"></span>Race IAT
   - Black and White faces and pleasant and unpleasant words appear one at a time. The participant presses one key for Black faces and pleasant words together and the other key for White faces and unpleasant words, and in other blocks the pairing is reversed.
@@ -108,7 +106,6 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-recoding-free-iat-iat-rf"></span>Recoding-Free IAT (IAT-RF)
   - Four keys are used, one for each category. A prompt on every trial says which keys apply, so the pairing of target and attribute changes from trial to trial instead of from block to block.
   - - Compares: Responses under one pairing of a target category with an attribute against the other pairing, changing trial by trial.
@@ -119,7 +116,6 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
 * - <span id="variation-self-esteem-iat"></span>Self-Esteem IAT
   - Words for the self (such as I, me) and for others (such as they, them) appear with pleasant and unpleasant words. The participant sorts them with self sharing a key with pleasant words in some blocks and with unpleasant words in others.
@@ -129,7 +125,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Self-referential processing](../processes/awareness_agency_and_metacognition.md#hed-self-referential-processing)
 ```
 

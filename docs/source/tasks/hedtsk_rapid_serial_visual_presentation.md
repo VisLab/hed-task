@@ -20,7 +20,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Rule asks: Depends on the variation
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: Depends on the variation
-- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-rapid-stream">rapid stream</a>
+- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-rapid-stream">rapid stream</a>
 - Target stimulus rate: Depends on the variation
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
@@ -67,7 +67,6 @@ The forms of the task that studies use, each described in full.
 Every variation listed here also has, beyond the base form:
 
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40

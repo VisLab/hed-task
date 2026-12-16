@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Eimer, M. (1993). Effects of attention and stimulus probability on ERPs in a Go/Nogo task. Biological Psychology, 35(2), 123-138.",
     "doi": "10.1016/0301-0511(93)90009-W",
@@ -252,7 +252,7 @@
           ],
           "reasoning": "After the twelfth of 24 blocks the go letter becomes the nogo letter and the nogo letter the go letter, which changes which response goes with which class. The paper does not say how subjects learned of the swap; an instruction between blocks is inferred, because the change falls at a block boundary and the order was balanced across subjects."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -455,6 +455,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1143,7 +1150,7 @@
           ],
           "reasoning": "After the twelfth of 24 blocks the go letter becomes the nogo letter and the nogo letter the go letter, which changes which response goes with which class. The paper does not say how subjects learned of the swap; an instruction between blocks is inferred, because the change falls at a block boundary and the order was balanced across subjects."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -1341,6 +1348,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

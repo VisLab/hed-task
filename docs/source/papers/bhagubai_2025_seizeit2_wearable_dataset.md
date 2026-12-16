@@ -10,7 +10,7 @@ Bhagubai, M., Chatzichristos, C., Swinnen, L., Macea, J., Zhang, J., Lagae, L., 
 
 **Datasets:** NEMAR [on005873](https://nemar.org/dataexplorer/detail?dataset_id=on005873); OpenNeuro [ds005873](https://openneuro.org/datasets/ds005873)
 
-**Model file:** `data/paper_models/bhagubai_2025_seizeit2_wearable_dataset.json` (template version 0.6)
+**Model file:** `data/paper_models/bhagubai_2025_seizeit2_wearable_dataset.json` (template version 0.7)
 
 **Sources:**
 

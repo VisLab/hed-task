@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Vianney, J.-M., Swaminathan, S., Newson, J. J., Parameshwaran, D., Subramaniyam, N. P., Roy, S. S., Machunda, R., Sapuli, A., Pramanik, S., Kumar, J. V. A., Tiwari, P., Mathuram, G. N. M., Bembeleza, L. B., Laiser, J. P., Luhwago, W. J., Maduka, T. P., Mollel, J. O., Mollel, N. G., Mugizi, A. A., Mwamakula, I. L., Rweyemamu, R. E., Samweli, U. F., Simpito, J. I., Shirima, K. E., Anbalagan, A., Arumugam, S. K., Dhanapal, V., Gunasekaran, K., Kashyap, N., Kumar, D., Pandey, D., Pandey, P., Panneerselvam, A., Rai, S., Rajendran, P., Sekar, S., Sivalingam, O., Soni, P., Soni, P., & Thiagarajan, T. C. (2025). EEG Data Quality in Large-Scale Field Studies in India and Tanzania. eNeuro, 12(7), ENEURO.0006-25.2025.",
     "doi": "10.1523/ENEURO.0006-25.2025",
@@ -315,6 +315,13 @@
           "reasoning": "Recordings were made by mobile field teams wherever the participants were: offices, schools and open-air locations, rural and urban, never in a laboratory. outdoors fits the open-air recordings; the indoor field recordings (offices, schools) have no value, and the lab default is not true either, so the fit is nearest and a value for a field site is proposed under not_in_vocabulary."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -785,6 +792,13 @@
           "reasoning": "Recordings were made by mobile field teams wherever the participants were: offices, schools and open-air locations, rural and urban, never in a laboratory. outdoors fits the open-air recordings; the indoor field recordings (offices, schools) have no value, and the lab default is not true either, so the fit is nearest and a value for a field site is proposed under not_in_vocabulary."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -50,7 +50,6 @@ Every variation listed here also has, beyond the base form:
 
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40

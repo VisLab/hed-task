@@ -10,7 +10,7 @@ Kaifosh, P., Reardon, T. R., &amp; CTRL-labs at Reality Labs. (2025). A generic 
 
 **Datasets:** NEMAR [nm000105](https://nemar.org/dataexplorer/detail?dataset_id=nm000105); NEMAR [nm000106](https://nemar.org/dataexplorer/detail?dataset_id=nm000106); NEMAR [nm000107](https://nemar.org/dataexplorer/detail?dataset_id=nm000107)
 
-**Model file:** `data/paper_models/kaifosh_2025_generic_non_invasive.json` (template version 0.6)
+**Model file:** `data/paper_models/kaifosh_2025_generic_non_invasive.json` (template version 0.7)
 
 **Sources:**
 

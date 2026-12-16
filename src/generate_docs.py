@@ -66,7 +66,7 @@ from generators import (  # noqa: E402
     vocabulary_pages,
 )
 from generators.utils import load_json, primary_category, primary_family, read_tsv  # noqa: E402
-from paper_models import Vocabulary  # noqa: E402
+from paper_models import PAPER_ONLY_FACETS, Vocabulary  # noqa: E402
 
 # Everything the generator owns, relative to docs/source/. Nothing outside this list is
 # ever deleted or written.
@@ -231,10 +231,26 @@ def load_vocabularies(data_dir: Path, problems: list[str]) -> dict:
     return vocab
 
 
+def _as_set(answer) -> set:
+    """Return an answer (one value or a list of values) as a set."""
+    return set(answer if isinstance(answer, list) else [answer])
+
+
 def _check_game_layer(
-    label: str, rec: dict, game_type: str | None, vocab: dict, ctx: dict, problems: list[str], base: dict | None = None
+    label: str,
+    rec: dict,
+    game_type: str | None,
+    vocab: dict,
+    ctx: dict,
+    problems: list[str],
+    base: dict | None = None,
+    notes: list[str] | None = None,
 ) -> None:
     """Check the game-model keys that a task and a variant share.
+
+    Two tiers. A name the vocabulary does not have is a problem: nothing is written until
+    it is fixed. A departure from a modeling convention is a note: it is printed and the
+    run goes on, because the conventions are working choices, not settled rules.
 
     Parameters:
         label: The record's name in messages (task id, or task id and variant id).
@@ -244,29 +260,36 @@ def _check_game_layer(
         vocab: The tables from `load_vocabularies`.
         ctx: `task_ids` and `process_ids`, the known identifiers.
         problems: The list to append messages to.
-        base: For a variant, the base form (the task record). A task may not state a
-            rule with its default; a variant may (to undo a base-form answer), but may
-            not repeat the base form's answer. A variant may not repeat the base
-            form's list for a facet or its answer to a motivator question, and may give an
-            empty facet list only for a facet the base form carries (the facet does not
-            apply to this form).
+        base: For a variant, the base form (the task record). A base form states only
+            the answers that define the task. A variant stores every answer of its own:
+            an answer to every rule of the game type, and the motivator answers and facet
+            lists that hold for it. Two notes follow from that: a variant that leaves a
+            rule unanswered, and a variant whose answer differs from one its base form
+            states.
+        notes: The list to append notes to; None when notes are not wanted.
     """
+    notes = notes if notes is not None else []
     std_facets = (base or {}).get("task_facets") or {}
     std_motivators = (base or {}).get("motivators") or {}
     for facet, values in (rec.get("task_facets") or {}).items():
         if facet not in vocab["facets"]:
             problems.append(f"{label}: task_facets names unknown facet {facet!r}")
             continue
+        if facet in PAPER_ONLY_FACETS:
+            problems.append(
+                f"{label}: task_facets {facet} says who was tested, which only a paper's task model records; "
+                "a form designed for a group states designed_for"
+            )
+            continue
         for v in values:
             if v not in vocab["facets"][facet]:
                 problems.append(f"{label}: task_facets {facet} has unknown value {v!r}")
-        if base is not None:
-            if not values and facet not in std_facets:
-                problems.append(
-                    f"{label}: task_facets {facet} is empty, but the base form does not carry the facet; leave it out"
-                )
-            elif values and facet in std_facets and set(values) == set(std_facets[facet]):
-                problems.append(f"{label}: task_facets {facet} repeats the base form's list {values}; leave it out")
+        if base is not None and std_facets.get(facet) and set(values) != set(std_facets[facet]):
+            notes.append(f"{label}: task_facets {facet} is {values}, but the base form states {std_facets[facet]}")
+    if base is not None:
+        for facet in std_facets:
+            if std_facets[facet] and facet not in (rec.get("task_facets") or {}):
+                notes.append(f"{label}: task_facets {facet} is left out, but the base form states {std_facets[facet]}")
 
     std_rules = (base or {}).get("rules") or {}
     rules = rec.get("rules") or {}
@@ -279,13 +302,14 @@ def _check_game_layer(
                 if rule not in known_rules:
                     problems.append(f"{label}: rule {rule!r} does not belong to game type {game_type!r}")
                     continue
-                default, values = known_rules[rule]
-                if value not in values:
+                if value not in known_rules[rule][1]:
                     problems.append(f"{label}: rule {rule} has unknown value {value!r}")
-                elif base is None and value == default:
-                    problems.append(f"{label}: rule {rule} is stated with its default {value!r}; leave it out")
-                elif base is not None and value == std_rules.get(rule, default):
-                    problems.append(f"{label}: rule {rule} repeats the base form's answer {value!r}; leave it out")
+                elif base is not None and rule in std_rules and value != std_rules[rule]:
+                    notes.append(f"{label}: rule {rule} is {value!r}, but the base form states {std_rules[rule]!r}")
+    if base is not None and game_type is not None:
+        for rule in vocab["game_types"][game_type]:
+            if rule not in rules:
+                notes.append(f"{label}: rule {rule} is not answered; a variation stores an answer to every rule")
 
     for question, answer in (rec.get("motivators") or {}).items():
         if question not in vocab["motivators"]:
@@ -294,10 +318,16 @@ def _check_game_layer(
         for v in answer if isinstance(answer, list) else [answer]:
             if v not in vocab["motivators"][question]:
                 problems.append(f"{label}: motivators {question} has unknown value {v!r}")
-        if question in std_motivators and set(answer if isinstance(answer, list) else [answer]) == set(
-            std_motivators[question] if isinstance(std_motivators[question], list) else [std_motivators[question]]
-        ):
-            problems.append(f"{label}: motivators {question} repeats the base form's answer {answer!r}; leave it out")
+        if question in std_motivators and _as_set(answer) != _as_set(std_motivators[question]):
+            notes.append(
+                f"{label}: motivators {question} is {answer!r}, but the base form states {std_motivators[question]!r}"
+            )
+    if base is not None:
+        for question in std_motivators:
+            if question not in (rec.get("motivators") or {}):
+                notes.append(
+                    f"{label}: motivators {question} is left out, but the base form states {std_motivators[question]!r}"
+                )
 
     for phase in rec.get("phases") or []:
         if phase not in vocab["phases"]:
@@ -317,7 +347,9 @@ def _check_game_layer(
             problems.append(f"{label}: candidate {cand!r} is not in vocabulary_candidates.json")
 
 
-def check_game_records(tasks: list[dict], vocab: dict, process_ids: set[str], problems: list[str]) -> dict[str, list[str]]:
+def check_game_records(
+    tasks: list[dict], vocab: dict, process_ids: set[str], problems: list[str], notes: list[str] | None = None
+) -> dict[str, list[str]]:
     """Check the game-model keys of every task and of its variants.
 
     Every task must state `game_type`, `motivators` (with every required question) and
@@ -329,6 +361,8 @@ def check_game_records(tasks: list[dict], vocab: dict, process_ids: set[str], pr
         vocab: The tables from `load_vocabularies`.
         process_ids: The known process ids.
         problems: The list to append messages to.
+        notes: The list to append notes to (departures from a modeling convention, which
+            do not stop the run); None when notes are not wanted.
 
     Returns:
         Candidate id -> the tasks (base form or a variant) that cite it, for every
@@ -371,7 +405,7 @@ def check_game_records(tasks: list[dict], vocab: dict, process_ids: set[str], pr
             if vid in seen_variant_ids:
                 problems.append(f"{label}: duplicate variant_id")
             seen_variant_ids.add(vid)
-            _check_game_layer(label, v, game_type, vocab, ctx, problems, base=t)
+            _check_game_layer(label, v, game_type, vocab, ctx, problems, base=t, notes=notes)
             for pid in v.get("hed_process_ids") or []:
                 if pid not in process_ids:
                     problems.append(f"{label}: hed_process_ids names unknown process {pid!r}")
@@ -495,9 +529,12 @@ def validate_catalog(data_dir: Path, tasks: list[dict], proc_data: dict) -> None
     # games, candidates and variants, against the three vocabulary files. Variant ids are
     # stored; check_game_records checks their form and that they are unique.
     vocab = load_vocabularies(data_dir, problems)
-    shared = check_game_records(tasks, vocab, process_ids, problems)
+    notes: list[str] = []
+    shared = check_game_records(tasks, vocab, process_ids, problems, notes)
     for cand, task_list in shared.items():
         print(f"  note: candidate {cand} is cited by {len(task_list)} tasks ({', '.join(task_list)}); consider promoting it")
+    for note in notes:
+        print(f"  note: {note}")
 
     # ASCII only, apart from letters in author names and published titles. Of the TSV
     # tables only mappings/nemar_datasets.tsv has such a field (the dataset titles); the

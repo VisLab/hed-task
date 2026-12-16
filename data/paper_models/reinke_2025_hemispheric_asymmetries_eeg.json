@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Reinke, P., Deneke, L., & Ocklenburg, S. (2026). Hemispheric asymmetries in the EEG: Is there an association between N1 lateralization and alpha asymmetry? Laterality: Asymmetries of Brain, Behaviour, and Cognition, 31(1), 40-89. Published online 27 November 2025.",
     "doi": "10.1080/1357650X.2025.2591660",
@@ -362,6 +362,13 @@
           "reasoning": "A darkened, closed EEG cabin in the laboratory; the laboratory is the default and gets no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -739,7 +746,7 @@
           ],
           "reasoning": "What is a target stays the same throughout. Only the hand that presses changes after 80 stimuli; the response to each class (press or no press) is unchanged, so this is not a rule change and is recorded under manipulations."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -939,6 +946,13 @@
           "reasoning": "A dark, electrically shielded room in the laboratory; the laboratory is the default and gets no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1427,7 +1441,7 @@
           ],
           "reasoning": "What is a target stays the same throughout. Only the hand that presses changes after 80 stimuli; the response to each class (press or no press) is unchanged, so this is not a rule change and is recorded under manipulations."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -1635,6 +1649,13 @@
           "reasoning": "A dark, electrically shielded room in the laboratory; the laboratory is the default and gets no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2151,7 +2172,7 @@
           ],
           "reasoning": "What is a target stays the same throughout. Only the hand that presses changes after 80 stimuli; the response to each class (press or no press) is unchanged, so this is not a rule change and is recorded under manipulations."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -2372,6 +2393,13 @@
           "reasoning": "A dark, electrically shielded room in the laboratory; the laboratory is the default and gets no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2894,7 +2922,7 @@
           ],
           "reasoning": "What is a target stays the same throughout. Only the hand that presses changes after 80 stimuli; the response to each class (press or no press) is unchanged, so this is not a rule change and is recorded under manipulations."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -3094,6 +3122,13 @@
           "reasoning": "A dark, electrically shielded room in the laboratory; the laboratory is the default and gets no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

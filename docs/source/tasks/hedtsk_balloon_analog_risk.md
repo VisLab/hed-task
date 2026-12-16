@@ -79,30 +79,26 @@ Every variation listed here also has, beyond the base form:
   - Each balloon starts full of money and every pump removes some of it while raising the chance of a larger loss, so the same pump-or-stop decision is framed as accepting loss rather than chasing gain.
   - - Compares: Pumping on against stopping when each pump costs money instead of earning it.
     - Sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
 * - <span id="variation-bart-y-youth-version"></span>BART-Y (Youth Version)
   - A version for children and adolescents with a simpler display and a progress meter, in which the points earned count toward a prize. The participant pumps a balloon or collects the points, as in other versions of the task.
   - - Compares: Pumping on against collecting the points, balloon after balloon, in children and adolescents.
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-adolescents">adolescents</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>, <a href="vocabulary.html#facet-designed-for-adolescents">adolescents</a>
 * - <span id="variation-social-context-bart"></span>Social Context BART
   - The participant pumps balloons while being watched, or after seeing how many pumps other people took, instead of playing alone.
   - - Compares: Pumps taken when observed or shown what others did against pumps taken when playing alone.
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-being-observed">being observed</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-standard-bart"></span>Standard BART
   - A balloon appears with a pump button. Each pump adds money to a temporary bank and may burst the balloon, which loses the money of that balloon; the participant can collect the money at any time, and a new balloon follows. The bursting points are random and differ between balloons.
   - - Compares: Pumping on against collecting the money, balloon after balloon.
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-variable-explosion-probability"></span>Variable Explosion Probability
   - The color of the balloon tells which hidden bursting schedule applies, so that over the session the participant learns which colors are risky and which are safe.
   - - Compares: Pumps taken on balloons of colors with a low risk of bursting against colors with a high risk.
     - Contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a>
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
 ```
 

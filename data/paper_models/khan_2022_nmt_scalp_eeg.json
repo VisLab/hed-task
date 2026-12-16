@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Khan, H. A., Ul Ain, R., Kamboh, A. M., Butt, H. T., Shafait, S., Alamgir, W., Stricker, D., & Shafait, F. (2022). The NMT scalp EEG dataset: An open-source annotated dataset of healthy and pathological EEG recordings for predictive modeling. Frontiers in Neuroscience, 15, 755817.",
     "doi": "10.3389/fnins.2021.755817",
@@ -349,6 +349,13 @@
             }
           ],
           "reasoning": "Only children aged 2 years or less were recorded asleep, and adults were asked to get a full night's sleep beforehand, which suggests the aim was an awake recording. Whether some patients became drowsy or fell asleep is not stated."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -814,6 +821,13 @@
             }
           ],
           "reasoning": "The child is asleep throughout, as far as the paper says. Sleep stages were not scored or reported, so no stage is given."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

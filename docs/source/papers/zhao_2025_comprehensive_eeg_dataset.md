@@ -10,7 +10,7 @@ Zhao, X., Zhou, J., Zhang, L., Zhuang, Y., Duan, H., Wei, S., Yao, S., Lu, X., B
 
 **Datasets:** NEMAR [on005280](https://nemar.org/dataexplorer/detail?dataset_id=on005280); OpenNeuro [ds005280](https://openneuro.org/datasets/ds005280); NEMAR [on005284](https://nemar.org/dataexplorer/detail?dataset_id=on005284); OpenNeuro [ds005284](https://openneuro.org/datasets/ds005284); NEMAR [on005285](https://nemar.org/dataexplorer/detail?dataset_id=on005285); OpenNeuro [ds005285](https://openneuro.org/datasets/ds005285); NEMAR [on005286](https://nemar.org/dataexplorer/detail?dataset_id=on005286); OpenNeuro [ds005286](https://openneuro.org/datasets/ds005286); NEMAR [on005289](https://nemar.org/dataexplorer/detail?dataset_id=on005289); OpenNeuro [ds005289](https://openneuro.org/datasets/ds005289); NEMAR [on005291](https://nemar.org/dataexplorer/detail?dataset_id=on005291); OpenNeuro [ds005291](https://openneuro.org/datasets/ds005291); NEMAR [on005292](https://nemar.org/dataexplorer/detail?dataset_id=on005292); OpenNeuro [ds005292](https://openneuro.org/datasets/ds005292); NEMAR [on005293](https://nemar.org/dataexplorer/detail?dataset_id=on005293); OpenNeuro [ds005293](https://openneuro.org/datasets/ds005293); NEMAR [on005473](https://nemar.org/dataexplorer/detail?dataset_id=on005473); OpenNeuro [ds005473](https://openneuro.org/datasets/ds005473)
 
-**Model file:** `data/paper_models/zhao_2025_comprehensive_eeg_dataset.json` (template version 0.6)
+**Model file:** `data/paper_models/zhao_2025_comprehensive_eeg_dataset.json` (template version 0.7)
 
 **Sources:**
 

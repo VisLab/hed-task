@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Yang, H.-D., Van De Ville, D., & Schwartz, S. (2021). Reward biases spontaneous neural reactivation during sleep. Nature Communications, 12, 4162.",
     "doi": "10.1038/s41467-021-24357-5",
@@ -563,6 +563,13 @@
           "reasoning": "An MRI scanner; no value applies."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1182,6 +1189,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults"
@@ -1773,6 +1787,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults"
@@ -2204,6 +2225,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults"
@@ -2597,6 +2625,13 @@
             }
           ],
           "reasoning": "The session was scored for wake and the stages N1, N2 and N3; thirteen participants reached N3 and nobody reached REM, so REM is not listed."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

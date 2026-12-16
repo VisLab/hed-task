@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Mathewson, K. E., Gratton, G., Fabiani, M., Beck, D. M., & Ro, T. (2009). To see or not to see: Prestimulus alpha phase predicts visual awareness. The Journal of Neuroscience, 29(9), 2725-2732.",
     "doi": "10.1523/JNEUROSCI.3963-08.2009",
@@ -202,7 +202,7 @@
           ],
           "reasoning": "The same report is asked on every trial of every block."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -418,6 +418,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

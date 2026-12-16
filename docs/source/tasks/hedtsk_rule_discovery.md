@@ -51,7 +51,6 @@ The variation also has, beyond the base form:
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 25 75

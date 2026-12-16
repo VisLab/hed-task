@@ -10,7 +10,7 @@ Kuroda, N., Uda, H., Inoue, K., Kitazawa, Y., Osawa, S.-I., Nemoto, H., Ishida, 
 
 **Datasets:** NEMAR [on006107](https://nemar.org/dataexplorer/detail?dataset_id=on006107); OpenNeuro [ds006107](https://openneuro.org/datasets/ds006107)
 
-**Model file:** `data/paper_models/kuroda_2025_localization_epileptogenic_zone.json` (template version 0.6)
+**Model file:** `data/paper_models/kuroda_2025_localization_epileptogenic_zone.json` (template version 0.7)
 
 **Sources:**
 

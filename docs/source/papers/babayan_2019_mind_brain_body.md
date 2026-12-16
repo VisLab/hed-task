@@ -10,7 +10,7 @@ Babayan, A., Erbey, M., Kumral, D., Reinelt, J. D., Reiter, A. M. F., Röbbig, J
 
 **Datasets:** NEMAR [nm000179](https://nemar.org/dataexplorer/detail?dataset_id=nm000179)
 
-**Model file:** `data/paper_models/babayan_2019_mind_brain_body.json` (template version 0.6)
+**Model file:** `data/paper_models/babayan_2019_mind_brain_body.json` (template version 0.7)
 
 **Sources:**
 
@@ -80,7 +80,7 @@ and *no value fits* means the answer was left empty.
 | Phases | none | none | inferred | Methods, EEG, Resting-state EEG: "The EEG session comprised a total of 16 blocks, each 60 s long, 8 with eyes-closed (EC) and 8 with eyes-open (EO) (EO and EC segments being interleaved), where the recording started with eyes-closed condition."<br>Each block is one minute of one eye state with no parts within it; the alternation of eye states is a manipulation, not a phase of a trial. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | open (not compared) | stated | Methods, EEG, Resting-state EEG: "Participants were seated in front of a computer screen and asked to stay awake while ﬁxating eyes on a black cross presented on a white background (during the eyes-open sessions)."<br>A computer screen shows the cross of the eyes-open blocks. No response device is used; the EEG cap is the recording, not the task's equipment. The dataset README speaks of an LED instead; the paper is followed (see notes). |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Methods, EEG, Resting-state EEG: "A 16-min rs-EEG was recorded"<br>One continuous 16-minute recording with no trials; the eye-state blocks are conditions of a continuous recording. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | young adults (not compared) | stated | Methods, Participants: "The young age group was between 20–35 years old (N = 153, 45 females, median age = 24 years, mean age = 25.1 years, standard deviation (SD) = 3.1) and the older age group was between 59–77 years old (N = 74, 37 females, median age = 67 years, mean age = 67.6 years, SD = 4.7)."<br>Two healthy age groups, 20-35 and 59-77 years, with no one of middle age; the few aged 31-35 or 59 lie at the edges of the young-adult and older-adult ranges, which are approximate, so adults is not listed. The participants were screened to be free of psychiatric and neurological disease, so patients does not apply. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | not a catalog facet | stated | Methods, Participants: "The young age group was between 20–35 years old (N = 153, 45 females, median age = 24 years, mean age = 25.1 years, standard deviation (SD) = 3.1) and the older age group was between 59–77 years old (N = 74, 37 females, median age = 67 years, mean age = 67.6 years, SD = 4.7)."<br>Two healthy age groups, 20-35 and 59-77 years, with no one of middle age; the few aged 31-35 or 59 lie at the edges of the young-adult and older-adult ranges, which are approximate, so adults is not listed. The participants were screened to be free of psychiatric and neurological disease, so patients does not apply. |
 
 ### Settings and material
 

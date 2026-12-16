@@ -8,7 +8,7 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., &amp; Taub, E. (1999). Cohe
 
 **Paper:** DOI [10.1038/17126](https://doi.org/10.1038/17126); [full text read](https://doi.org/10.1038/17126)
 
-**Model file:** `data/paper_models/miltner_1999_coherence_gamma_band.json` (template version 0.6)
+**Model file:** `data/paper_models/miltner_1999_coherence_gamma_band.json` (template version 0.7)
 
 **Sources:**
 
@@ -148,7 +148,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Emotional aspect | <a href="../tasks/vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a> | emotion induction | inferred | Methods, Training: "Intracutaneous electrical stimuli22 (10-ms duration) were used as painful UCS."<br>Methods, Preference for colours of CS+ and CS-: "CS+ was perceived as most aversive during training, whereas during extinction the difference in preference for CS+ over CS- had almost disappeared."<br>The painful shock makes the CS+ a threat cue; the paper reports that the CS+ colour was perceived as most aversive during training. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-light-source">light source</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-stimulator">stimulator</a>** | computer screen, stimulator (differs) | inferred | Main text, paragraph 3 (design): "a room-illuminating light of 3-s duration and of one colour (CS+), either red or green"<br>Methods, Training: "Intracutaneous electrical stimuli22 (10-ms duration) were used as painful UCS."<br>The CS is a coloured light that illuminates the room (light_source), and the shock is applied through electrodes on the finger (stimulator). How the questionnaire was answered is not stated. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>** | fixed time trials (differs) | stated | Main text, paragraph 3 (design): "These trials were interspersed randomly with 60 trials in which a light of the alternate colour was presented for 3 s without noxious stimulation (CS-)."<br>Main text, paragraph 3 (design): "The intertrial interval was 4 s."<br>Main text, paragraph 3 (design): "After the 120 acquisition trials, an extinction series of 80 trials was given in which 40 CS+ stimuli without electric shock and 40 CS- stimuli were given in random order."<br>Each trial is a 3-s light with a fixed 4-s interval and no response; CS+ and CS- trials are mixed in random order within each phase. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Main text, paragraph 3 (design): "The subjects were 16 (9 female) healthy, right-handed (Edinburgh test of handedness13) student volunteers, aged between 22 and 36 years."<br>Ages 22 to 36 span the young-adult and adult ranges. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | not a catalog facet | stated | Main text, paragraph 3 (design): "The subjects were 16 (9 female) healthy, right-handed (Edinburgh test of handedness13) student volunteers, aged between 22 and 36 years."<br>Ages 22 to 36 span the young-adult and adult ranges. |
 
 ### Settings and material
 

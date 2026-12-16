@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Ortiz, M., de la Ossa, L., Juan, J., Iáñez, E., Torricelli, D., Tornero, J., & Azorín, J. M. (2023). An EEG database for the cognitive assessment of motor imagery during walking with a lower-limb exoskeleton. Scientific Data, 10, 343.",
     "doi": "10.1038/s41597-023-02243-7",
@@ -424,6 +424,13 @@
           "reasoning": "Overground walking indoors in a hospital testing facility; none of virtual_world, augmented_reality, real_world or outdoors applies."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1013,6 +1020,13 @@
           "reasoning": "Overground walking indoors in a hospital testing facility; none of the values applies."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Hajcak, G., McDonald, N., & Simons, R. F. (2003). Anxiety and error-related brain activity. Biological Psychology, 64(1-2), 77-90.",
     "doi": "10.1016/S0301-0511(03)00103-0",
@@ -209,7 +209,7 @@
           ],
           "reasoning": "The color-to-button mapping is reversed for half of the subjects, which is counterbalancing between subjects, not a change during play. The paper does not describe any change of mapping within a subject's session."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -413,6 +413,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

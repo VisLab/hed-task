@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Busch, N. A., & VanRullen, R. (2010). Spontaneous EEG oscillations reveal periodic sampling of visual attention. Proceedings of the National Academy of Sciences of the United States of America, 107(37), 16048-16053.",
     "doi": "10.1073/pnas.1004801107",
@@ -183,7 +183,7 @@
           ],
           "reasoning": "The response rule (press for any light, at either side) never changes. The side to attend changes from run to run, which is a change of where attention goes, not of what is done with the stimuli."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -393,6 +393,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

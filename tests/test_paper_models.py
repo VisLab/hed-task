@@ -125,6 +125,19 @@ class TestRelation(PaperModelTestCase):
         _problems, notes = self.check(self.model)
         self.assertTrue(any("no coded part of the job differs" in n for n in notes))
 
+    def test_a_form_designed_for_a_group_is_a_new_variation(self):
+        # provisional (2026-12-16): designed_for decides the relation along with the job
+        self.answer("task_facets", "designed_for", ["children"])
+        lines = paper_models.catalog_differences(self.vocab, self.entry)
+        deciding = [line for line in lines if paper_models.decides_relation(line)]
+        self.assertEqual(deciding, ["facet designed_for: ['children'], catalog []"])
+        _problems, notes = self.check(self.model)
+        self.assertTrue(any("designed for a different group" in n for n in notes))
+        self.entry["catalog_match"]["relation"] = "new_variant"
+        problems, notes = self.check(self.model)
+        self.assertEqual(problems, [])
+        self.assertFalse(any("relation is" in n for n in notes))
+
     def test_base_form_with_a_job_difference_is_noted(self):
         rule = "target_stimulus_rate"
         self.assertIn(rule, self.entry["rules"])

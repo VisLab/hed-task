@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Touryan, J., Apker, G., Lance, B. J., Kerick, S. E., Ries, A. J., & McDowell, K. (2014). Estimating endogenous changes in task performance from EEG. Frontiers in Neuroscience, 8, 155.",
     "doi": "10.3389/fnins.2014.00155",
@@ -450,6 +450,13 @@
           "reasoning": "A simulated highway shown on a screen, which the participant is driven along and steers on."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1006,6 +1013,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -1435,7 +1449,7 @@
           ],
           "reasoning": "Within a block the target class stays the same. It changes between blocks with an instruction before each block; that change is recorded as a manipulation, not as switching on cue during play."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "rapid_stream",
           "basis": "stated",
           "fit": "exact",
@@ -1624,6 +1638,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

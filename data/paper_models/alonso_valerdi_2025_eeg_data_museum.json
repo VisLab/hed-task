@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Alonso-Valerdi, L. M., Rosado-Aíza, J. P., Domínguez-Morales, F. J., Pech-Canul, T. Y., Vázquez-Rodríguez, P. G., Navas-Reascos, G., & Ibarra-Zárate, D. I. (2025). EEG data of museum visitors experiencing visual and audiovisual simulations of Edzná, an archaeological site in Mexico. Data in Brief, 61, 111855.",
     "doi": "10.1016/j.dib.2025.111855",
@@ -270,6 +270,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -671,6 +678,13 @@
           "reasoning": "The material is a simulation of the site seen through a VR headset, which is what virtual_world says is shown. But virtual_world is defined as a world the participant moves through or acts in, and here a video carries the participant along a set path; the participant can at most look around. The paper does not say whether the simulation is computer-generated or filmed. The gap is named in not_in_vocabulary."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

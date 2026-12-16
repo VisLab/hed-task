@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Isbell, E., Rodas De León, N. E., & Richardson, D. M. (2024). Childhood family socioeconomic status is linked to adult brain electrophysiology. PLoS ONE, 19(8), e0307406.",
     "doi": "10.1371/journal.pone.0307406",
@@ -413,6 +413,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -883,7 +890,7 @@
           ],
           "reasoning": "The rule is the same throughout; which letter is the target changes from block to block, which is a change of target under the same rule and is recorded under manipulations."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -1096,6 +1103,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1559,7 +1573,7 @@
           ],
           "reasoning": "The rule is the same throughout; the target color is given per block, which is a change of target under the same rule and is recorded under manipulations."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -1782,6 +1796,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2269,7 +2290,7 @@
           "evidence": [],
           "reasoning": "No change of rule is described."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -2495,6 +2516,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

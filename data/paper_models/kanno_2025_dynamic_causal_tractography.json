@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Kanno, A., Kochi, R., Sakakura, K., Kitazawa, Y., Uda, H., Ueda, R., Sonoda, M., Lee, M.-H., Jeong, J.-W., Rothermel, R., Luat, A. F., & Asano, E. (2025). Dynamic Causal Tractography Analysis of Auditory Descriptive Naming: An Intracranial Study of 106 Patients. NeuroImage, 317, 121319.",
     "doi": "10.1016/j.neuroimage.2025.121319",
@@ -222,7 +222,7 @@
           ],
           "reasoning": "The same job, answer the question with a word, holds for every trial."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -437,6 +437,13 @@
           "reasoning": "The task was done on a bed in the patient's private room in the epilepsy monitoring unit, while the patient was under care with implanted electrodes."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -825,7 +832,7 @@
           ],
           "reasoning": "The job is the same on every trial."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -1046,6 +1053,13 @@
           "reasoning": "Mapping was part of routine presurgical evaluation, at the bedside."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

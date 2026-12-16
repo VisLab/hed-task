@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Liebherr, M., Corcoran, A. W., Alday, P. M., Coussens, S., Bellan, V., Howlett, C. A., Immink, M. A., Kohler, M., Schlesewsky, M., & Bornkessel-Schlesewsky, I. (2021). EEG and behavioral correlates of attentional processing while walking and navigating naturalistic environments. Scientific Reports, 11(1), 22325.",
     "doi": "10.1038/s41598-021-01772-8",
@@ -259,7 +259,7 @@
           ],
           "reasoning": "Within this entry the rule is always to count the deviants. The change to ignoring the tones comes between the two halves of the session and is modeled as a separate entry."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -469,6 +469,13 @@
           "reasoning": "The environment is the manipulated factor. Lab is the ordinary lab setting, which has no value. Field is outdoors, on a grass sports field. Campus is a route through the working university campus, outdoors and indoors, with stairs, doors and other people: daily life under realistic conditions, which real_world says."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1213,6 +1220,13 @@
           "reasoning": "The environment is the manipulated factor. Lab is the ordinary lab setting, which has no value. Field is outdoors, on a grass sports field. Campus is a route through the working university campus, outdoors and indoors, with stairs, doors and other people: daily life under realistic conditions, which real_world says."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

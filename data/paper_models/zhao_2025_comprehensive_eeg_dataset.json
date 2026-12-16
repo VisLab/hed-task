@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Zhao, X., Zhou, J., Zhang, L., Zhuang, Y., Duan, H., Wei, S., Yao, S., Lu, X., Bi, Y., & Hu, L. (2025). A comprehensive EEG dataset of laser-evoked potentials for pain research. Scientific Data, 12, 1536.",
     "doi": "10.1038/s41597-025-05900-1",
@@ -568,6 +568,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

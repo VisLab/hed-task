@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Guttmann-Flury, E., Sheng, X., & Zhu, X. (2025). Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms. Scientific Data, 12, 587.",
     "doi": "10.1038/s41597-025-04861-9",
@@ -393,6 +393,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The participants are awake."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -1000,6 +1007,13 @@
           "evidence": [],
           "reasoning": "The participants are awake."
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -1485,7 +1499,7 @@
           ],
           "reasoning": "The rule is the same on every trial; only the cued checkerboard changes."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -1706,6 +1720,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The participants are awake."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -2149,7 +2170,7 @@
           ],
           "reasoning": "The target letter changes from trial to trial, but the rule (count the highlights of the current target) stays the same."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "rapid_stream",
           "basis": "inferred",
           "fit": "exact",
@@ -2388,6 +2409,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The participants are awake."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

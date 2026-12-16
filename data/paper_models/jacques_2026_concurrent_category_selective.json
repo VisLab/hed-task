@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Jacques, C., Jonas, J., Colnat-Coulbois, S., & Rossion, B. (2026). Concurrent category-selective neural activity across the ventral occipitotemporal cortex supports a nonhierarchical view of human visual recognition. eLife, 15, RP109640 (Reviewed Preprint v1).",
     "doi": "10.7554/eLife.109640.1",
@@ -306,6 +306,13 @@
           "reasoning": "The participants are patients implanted with depth electrodes during presurgical evaluation, whose seizures are being monitored, so the recordings were made on the hospital ward where they are under care. The paper does not name the room."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

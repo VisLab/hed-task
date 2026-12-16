@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Pavlov, Y. G., Menger, N. S., Keil, A., & Kotchoubey, B. (2026). Contingency awareness shapes neural responses in fear conditioning. Neuroscience of Consciousness, 2026(1), niaf065.",
     "doi": "10.1093/nc/niaf065",
@@ -518,6 +518,13 @@
           "reasoning": "A soundproof EEG chamber is the ordinary lab setting."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

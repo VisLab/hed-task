@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Diesburg, D. A., Greenlee, J. D. W., & Wessel, J. R. (2021). Cortico-subcortical β burst dynamics underlying movement cancellation in humans. eLife, 10, e70270.",
     "doi": "10.7554/eLife.70270",
@@ -208,7 +208,7 @@
           "evidence": [],
           "reasoning": "One mapping of side to button is described for the whole task."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -453,6 +453,13 @@
           "reasoning": "The task was done in the operating room during awake surgery to implant stimulation leads."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -910,7 +917,7 @@
           "evidence": [],
           "reasoning": "Identical to the main task."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -1072,6 +1079,13 @@
           "reasoning": "Done in the operating room during the same surgery as the stop-signal task."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

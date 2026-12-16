@@ -10,7 +10,7 @@ Yoder, K. J., &amp; Decety, J. (2022). Moral conviction and metacognitive abilit
 
 **Datasets:** NEMAR [on004067](https://nemar.org/dataexplorer/detail?dataset_id=on004067); OpenNeuro [ds004067](https://openneuro.org/datasets/ds004067)
 
-**Model file:** `data/paper_models/yoder_2022_moral_conviction_metacognitive.json` (template version 0.6)
+**Model file:** `data/paper_models/yoder_2022_moral_conviction_metacognitive.json` (template version 0.7)
 
 **Sources:**
 

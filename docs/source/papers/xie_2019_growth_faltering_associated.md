@@ -10,7 +10,7 @@ Xie, W., Jensen, S. K. G., Wade, M., Kumar, S., Westerlund, A., Kakon, S. H., Ha
 
 **Datasets:** NEMAR [on002181](https://nemar.org/dataexplorer/detail?dataset_id=on002181); OpenNeuro [ds002181](https://openneuro.org/datasets/ds002181)
 
-**Model file:** `data/paper_models/xie_2019_growth_faltering_associated.json` (template version 0.6)
+**Model file:** `data/paper_models/xie_2019_growth_faltering_associated.json` (template version 0.7)
 
 **Sources:**
 

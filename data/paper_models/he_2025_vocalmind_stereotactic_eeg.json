@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., & Li, H. (2025). VocalMind: A Stereotactic EEG Dataset for Vocalized, Mimed, and Imagined Speech in Tonal Language. Scientific Data, 12, 657.",
     "doi": "10.1038/s41597-025-04741-2",
@@ -359,6 +359,13 @@
           "reasoning": "The paper does not say where the recordings were made. The participant was a neurosurgical patient with depth electrodes implanted for epilepsy treatment, recorded under the supervision of medical staff, so a hospital setting is inferred."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -958,6 +965,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -1511,6 +1525,13 @@
           "reasoning": "The paper does not say where the recordings were made. The participant was a neurosurgical patient with depth electrodes implanted for epilepsy treatment, recorded under the supervision of medical staff, so a hospital setting is inferred."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

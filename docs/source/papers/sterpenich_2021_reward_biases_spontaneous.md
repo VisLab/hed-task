@@ -10,7 +10,7 @@ Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Y
 
 **Datasets:** NEMAR [on003574](https://nemar.org/dataexplorer/detail?dataset_id=on003574); OpenNeuro [ds003574](https://openneuro.org/datasets/ds003574/versions/1.0.2)
 
-**Model file:** `data/paper_models/sterpenich_2021_reward_biases_spontaneous.json` (template version 0.6)
+**Model file:** `data/paper_models/sterpenich_2021_reward_biases_spontaneous.json` (template version 0.7)
 
 **Sources:**
 
@@ -198,7 +198,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>** | self paced trials (differs) | stated | Methods, Maze game: "On each block, participants played during 55 s and then a feedback message was shown during 5 s"<br>Each block is one trial of 55 s of play and 5 s of feedback, starting from the same point. |
 | Facet: Feedback | <a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a> | open (not compared) | stated | Methods, Maze game: "On each block, participants played during 55 s and then a feedback message was shown during 5 s"<br>A message after each block says whether the exit was reached. |
 | Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a> | virtual world | inferred | Methods, Maze game: "Participants used the MRI-compatible trackball to navigate the virtual maze during blocks of 60 s."<br>Methods, MRI data acquisition: "Visual stimuli were presented on a back projection screen inside the scanner bore using an LCD projector (CP-SX1350, Hitachi, Japan), which the participant could comfortably see through a mirror mounted on the head coil."<br>A computer-generated maze moved through with a first-person game engine, on a projection screen. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Methods, Population: "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."<br>Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | not a catalog facet | stated | Methods, Population: "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."<br>Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation. |
 
 ### Settings and material
 
@@ -298,7 +298,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Social aspect | <a href="../tasks/vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a> | open (not compared) | inferred | Methods, Delayed memory tests: "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."<br>The items are faces; the job is about their places, not the people. |
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>** | headphones, keys or buttons, computer screen (differs) | inferred | Methods, Delayed memory tests: "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."<br>Faces are dragged on a screen; the pointing device is not named (it may be a mouse or the trackball of the games). |
 | Facet: Trial structure | **none** | fixed time trials (differs) | inferred | The pacing of the placements is not stated. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Methods, Population: "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."<br>Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | not a catalog facet | stated | Methods, Population: "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."<br>Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation. |
 
 ### Settings and material
 
@@ -387,7 +387,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Task I/O device | **<a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>** | joystick, keys or buttons, computer screen (differs) | assumed | Methods, Delayed memory tests: "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."<br>The maze must be shown on a display; the display and the steering device at the third visit are not named. |
 | Facet: Trial structure | **none** | self paced trials (differs) | inferred | The number of trials is not stated; performance is measured once, after 30 s. |
 | Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a> | virtual world | inferred | Methods, Delayed memory tests: "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."<br>The virtual maze of the game; the display is not named. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | young adults (not compared) | stated | Methods, Population: "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."<br>Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a> | not a catalog facet | stated | Methods, Population: "Twenty-six right-handed healthy participants (18 women, 8 men, mean age ... 22.0 ... 2.3 years) participated in this study."<br>Mean age 22.0 years; the dataset participants.tsv gives ages 18 to 26 for the 18 analysed participants. No clinical adaptation. |
 
 ### Settings and material
 

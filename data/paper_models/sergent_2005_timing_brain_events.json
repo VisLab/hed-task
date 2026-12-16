@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events underlying access to consciousness during the attentional blink. Nature Neuroscience, 8(10), 1391-1400.",
     "doi": "10.1038/nn1549",
@@ -211,7 +211,7 @@
           ],
           "reasoning": "Within a block the same question(s) are asked on every trial; single-task and dual-task trials are run in different blocks and are modeled as two entries. The two questions of a dual-task trial are always asked in the same order about the same two items, so the rule does not switch during play; the catalog's RSVP with Task Switch variant codes a similar design as switches_on_cue."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "rapid_stream",
           "basis": "stated",
           "fit": "exact",
@@ -443,6 +443,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1195,6 +1202,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

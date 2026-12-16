@@ -49,7 +49,7 @@ The variation also has, beyond the base form:
 - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Population: <a href="vocabulary.html#facet-population-children">children</a>
+- Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
 
 ```{list-table}
 :widths: 25 75

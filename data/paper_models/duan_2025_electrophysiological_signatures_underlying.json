@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Duan, W., Xu, Z., Chen, D., Wang, J., Liu, J., Tan, Z., Xiao, X., Lv, P., Wang, M., Paller, K. A., Axmacher, N., & Wang, L. (2025). Electrophysiological signatures underlying variability in human memory consolidation. Nature Communications, 16, 2472.",
     "doi": "10.1038/s41467-025-57766-x",
@@ -561,6 +561,13 @@
             }
           ],
           "reasoning": "The participant is asleep while the cue sounds are played, and awake in the preview, the learning rounds and both tests. Cueing starts at the first NREM stage 2 or 3, and offline staging is used to check that most cues fell in NREM sleep, so the two stages are listed. The per-subject counts by stage (Table S3, copied into the dataset's participants.tsv) include some cues in N1 and in wake."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

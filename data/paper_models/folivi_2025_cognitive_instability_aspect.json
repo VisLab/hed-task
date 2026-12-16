@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Folivi, F., Denaro, C. M., Hartley, A. A., Bukach, C. M., Couperus, J. W., & Reed, C. L. (2025). The cognitive instability aspect of impulsivity predicts the ERN: An ERP study. International Journal of Psychophysiology, 214, 113206.",
     "doi": "10.1016/j.ijpsycho.2025.113206",
@@ -227,7 +227,7 @@
           "evidence": [],
           "reasoning": "No change of rule is described; the paper is silent and the usual form is taken."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -448,6 +448,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Luck, S. J., Vogel, E. K., & Shapiro, K. L. (1996). Word meanings can be accessed but not reported during the attentional blink. Nature, 383(6601), 616-618.",
     "doi": "10.1038/383616a0",
@@ -190,7 +190,7 @@
           ],
           "reasoning": "Within this condition the same instruction holds in every block. The other condition, with a different instruction, is modeled as its own entry. The catalog's RSVP with Task Switch variant codes two targets with different judgments as switches_on_cue; that is not used here because the two rules do not change during play: each kind of target always carries the same question."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "rapid_stream",
           "basis": "stated",
           "fit": "exact",
@@ -416,6 +416,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1080,7 +1087,7 @@
           ],
           "reasoning": "Within this condition the same instruction holds in every block. The other condition, with a different instruction, is modeled as its own entry."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "rapid_stream",
           "basis": "stated",
           "fit": "exact",
@@ -1306,6 +1313,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

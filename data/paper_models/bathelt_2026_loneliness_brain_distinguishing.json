@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Bathelt, J., Dijk, C., & Otten, M. (2026). Loneliness in the Brain: Distinguishing Between Hypersensitivity and Hyperalertness. Preprint, Center for Open Science.",
     "doi": "10.31219/osf.io/j5v9b_v3",
@@ -264,7 +264,7 @@
           ],
           "reasoning": "One rule is described for all four blocks."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -518,6 +518,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

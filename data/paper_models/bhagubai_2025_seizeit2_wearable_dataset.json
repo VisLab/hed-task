@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Bhagubai, M., Chatzichristos, C., Swinnen, L., Macea, J., Zhang, J., Lagae, L., Jansen, K., Schulze-Bonhage, A., Sales, F., Mahler, B., Weber, Y., Van Paesschen, W., & De Vos, M. (2025). SeizeIT2: Wearable dataset of patients with focal epilepsy. Scientific Data, 12, 1228.",
     "doi": "10.1038/s41597-025-05580-x",
@@ -305,6 +305,13 @@
             }
           ],
           "reasoning": "Recordings come from 24-hour sessions, so part of each recording is sleep, and each seizure is annotated with the patient's vigilance state. The paper does not say how much was sleep or whether sleep stages were scored, so no stage is given."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

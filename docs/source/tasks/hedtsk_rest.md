@@ -53,7 +53,6 @@ The forms of the task that studies use, each described in full.
 Every variation listed here also has, beyond the base form:
 
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40

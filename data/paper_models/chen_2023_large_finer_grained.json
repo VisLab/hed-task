@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Chen, J., Wang, X., Huang, C., Hu, X., Shen, X., & Zhang, D. (2023). A large finer-grained affective computing EEG dataset. Scientific Data, 10, 740.",
     "doi": "10.1038/s41597-023-02650-w",
@@ -362,6 +362,13 @@
           "reasoning": "The participant sits at a monitor in an ordinary office room rather than a shielded lab; for the task this is the ordinary setting, which gets no value. real_world is meant for tasks carried out in daily life."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -912,6 +919,13 @@
           "reasoning": "An ordinary office room; no value applies."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

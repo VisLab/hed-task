@@ -61,10 +61,10 @@ tested.
 ### Game rules
 
 Each game type asks its own questions about how the game is played. Every question has
-a **default answer**, the usual way that game is played, and a list of other answers. A
-model states a rule only when its answer differs from the default, so a model that
-states no rules plays its game in the default way, and the rules a model does state are
-exactly what makes it distinctive.
+a **default answer**, the usual way that game is played, and a list of other answers.
+Every variation of a catalog task stores its answer to every question. A page leaves the
+default answers unsaid, so the rules a page shows for a model are what makes it
+distinctive, and a model with no rules shown plays its game in the default way.
 
 ```{include} _generated/game_rules_table.md
 ```
@@ -234,8 +234,7 @@ test. The rules are in
 - **Game motivators:** `incentive` is `instructions_only`.
 - **Game phases:** none.
 - **Game facets:** stimulus modality `visual`; stimulus type `words`; task I/O device
-  `computer_screen` and `microphone`; trial structure `fixed_time_trials`; population
-  `young_adults`.
+  `computer_screen` and `microphone`; trial structure `fixed_time_trials`.
 - **Settings:** `proportion_congruent`. **Material:** color words printed in ink of a
   matching or a different color.
 
@@ -251,7 +250,7 @@ test. The rules are in
 - **Game phases:** `acquisition`, then `extinction`.
 - **Game facets:** stimulus modality `visual` and `somatic`; stimulus type `shapes` and
   `electrical`; emotional aspect `emotion_induction`; task I/O device `computer_screen`;
-  trial structure `fixed_time_trials`; population `young_adults`.
+  trial structure `fixed_time_trials`.
 
 ### A game about winning: the Iowa Gambling Task
 
@@ -266,7 +265,7 @@ test. The rules are in
 - **Game phases:** none.
 - **Game facets:** stimulus modality `visual`; stimulus type `value_amounts` and
   `game_objects`; task I/O device `keys_or_buttons` and `computer_screen`; trial structure
-  `self_paced_trials`; feedback `trial_feedback`; population `young_adults`.
+  `self_paced_trials`; feedback `trial_feedback`.
 
 ### A second game: the Operation Span Task
 

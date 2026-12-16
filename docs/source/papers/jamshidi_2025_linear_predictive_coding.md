@@ -10,7 +10,7 @@ Jamshidi, S., Espinoza, A. I., Heinzman, J. T., May, P., Uc, E. Y., Narayanan, N
 
 **Datasets:** NEMAR [on007020](https://nemar.org/dataexplorer/detail?dataset_id=on007020); OpenNeuro [ds007020](https://openneuro.org/datasets/ds007020)
 
-**Model file:** `data/paper_models/jamshidi_2025_linear_predictive_coding.json` (template version 0.6)
+**Model file:** `data/paper_models/jamshidi_2025_linear_predictive_coding.json` (template version 0.7)
 
 **Sources:**
 
@@ -57,7 +57,7 @@ and *no value fits* means the answer was left empty.
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during a rest recording; neither the paper nor the README mentions a reward. |
 | Phases | none | none | inferred | Abstract, Methods: "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."<br>Each patient gives one unbroken rest recording with no parts within it. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Abstract, Methods: "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."<br>2.2. Study design: "Truncation analysis was used to evaluate the robustness of the classifier under three levels of data length shortening (90 %, 66 %, or 50 %) at the end of the two minute data segments."<br>Each patient gives one continuous recording, of which a two-minute segment was analysed; there are no trials. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | young adults (not compared) | stated | 2.1. Participants: "We recruited 94 PD patients from the University of Iowa Movement Disorders Clinic between 2017 and 2021."<br>3.1. Patient characteristics: "On average, the deceased group was older (median [range]: 72 [64–82] vs. 68 [57–82] years, p = 0.004)"<br>Table 1: "Clinical and demographic comparisons between Living (n = 72) and Deceased (n = 22) PD patients in this study."<br>All participants have Parkinson's disease, so patients applies. Ages range from 57 to 82 (medians 68 and 72), so adults and older adults were tested. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | not a catalog facet | stated | 2.1. Participants: "We recruited 94 PD patients from the University of Iowa Movement Disorders Clinic between 2017 and 2021."<br>3.1. Patient characteristics: "On average, the deceased group was older (median [range]: 72 [64–82] vs. 68 [57–82] years, p = 0.004)"<br>Table 1: "Clinical and demographic comparisons between Living (n = 72) and Deceased (n = 22) PD patients in this study."<br>All participants have Parkinson's disease, so patients applies. Ages range from 57 to 82 (medians 68 and 72), so adults and older adults were tested. |
 
 ### Settings and material
 

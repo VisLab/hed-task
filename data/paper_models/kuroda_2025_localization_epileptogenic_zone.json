@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Kuroda, N., Uda, H., Inoue, K., Kitazawa, Y., Osawa, S.-I., Nemoto, H., Ishida, M., Ukishiro, K., Luat, A. F., Endo, H., Nakasato, N., & Asano, E. (2025). Localization of the Epileptogenic Zone Using Neural Spatial Volatility in Epilepsy Surgery. Neurology, 105(4), e213906.",
     "doi": "10.1212/WNL.0000000000213906",
@@ -291,6 +291,13 @@
             }
           ],
           "reasoning": "Only a slow-wave sleep segment is analysed, which is stage N3 by the definition of that value. EOG and EMG were recorded to monitor sleep stages; the paper does not give the staging criteria here and refers to earlier work for them."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

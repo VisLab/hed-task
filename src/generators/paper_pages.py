@@ -41,7 +41,7 @@ from generators.utils import (
     vocab_link,
     write_page,
 )
-from paper_models import NOT_COMPARED_FACETS, Vocabulary, catalog_differences, check_file
+from paper_models import ALWAYS_COMPARED_FACETS, NOT_COMPARED_FACETS, Vocabulary, catalog_differences, check_file
 
 _VOCAB = "../tasks/"  # from papers/ to the directory of tasks/vocabulary.md
 _RELATIONS = {
@@ -555,12 +555,21 @@ def _game_table(entry: dict, form: dict | None, games: dict, sources: dict[str, 
         if not _as_list(answer["value"]) and not theirs and answer["fit"] != "none":
             continue
         ours = _links(answer["value"], lambda v, f=facet: vocab_anchor("facet", f, v))
-        # population is not compared, nor a facet the catalog form leaves open
-        compared = form is not None and facet not in NOT_COMPARED_FACETS and bool(theirs)
+        # population (who was tested) is no facet of a catalog form; a facet the catalog
+        # form leaves open is not compared either, except designed_for, where no value
+        # means an ordinary form
+        always = facet in ALWAYS_COMPARED_FACETS
+        compared = form is not None and facet not in NOT_COMPARED_FACETS and (bool(theirs) or always)
+        if facet in NOT_COMPARED_FACETS:
+            catalog = "not a catalog facet"
+        elif always and not theirs:
+            catalog = "ordinary form"
+        else:
+            catalog = (_plain(theirs) if theirs else "open") + (" (not compared)" if form is not None and not compared else "")
         add(
             f"Facet: {facet_label(facet)}",
             ours,
-            (_plain(theirs) if theirs else "open") + (" (not compared)" if form is not None and not compared else ""),
+            catalog,
             answer,
             compared and set(theirs) != set(_as_list(answer["value"])),
         )

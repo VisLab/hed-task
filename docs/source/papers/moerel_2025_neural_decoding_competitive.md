@@ -10,7 +10,7 @@ Moerel, D., Grootswagers, T., Chin, J. L. L., Ciardo, F., Nijhuis, P., Quek, G. 
 
 **Datasets:** NEMAR [on006761](https://nemar.org/dataexplorer/detail?dataset_id=on006761); OpenNeuro [ds006761](https://openneuro.org/datasets/ds006761)
 
-**Model file:** `data/paper_models/moerel_2025_neural_decoding_competitive.json` (template version 0.6)
+**Model file:** `data/paper_models/moerel_2025_neural_decoding_competitive.json` (template version 0.7)
 
 **Sources:**
 

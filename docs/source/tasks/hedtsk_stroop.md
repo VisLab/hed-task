@@ -21,7 +21,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Rule asks: Depends on the variation
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 
@@ -77,7 +77,6 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
     - Also engages: [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring), [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
 * - <span id="variation-color-word-stroop"></span>Color-Word Stroop
@@ -89,7 +88,6 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
     - Also engages: [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring), [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Reading](../processes/language_comprehension_and_production.md#hed-reading)
 * - <span id="variation-counting-stroop"></span>Counting Stroop
@@ -101,7 +99,6 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
     - Also engages: [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring), [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Reading](../processes/language_comprehension_and_production.md#hed-reading)
 * - <span id="variation-disorder-specific-emotional-stroop"></span>Disorder-Specific Emotional Stroop
@@ -112,7 +109,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-    - Population: <a href="vocabulary.html#facet-population-patients">patients</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-patients">patients</a>
     - Also engages: [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
 * - <span id="variation-emotional-stroop"></span>Emotional Stroop
   - A word printed in color; the participant names the ink color and ignores the word's meaning, which is threat-related, emotional or neutral. Also known as the Affective Stroop.
@@ -122,7 +119,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
 * - <span id="variation-face-word-stroop"></span>Face-Word Stroop
   - An emotion word is written across a face showing an expression; the participant names the expression by key press and ignores the word, or the reverse.
@@ -133,7 +129,6 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
     - Also engages: [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring), [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Reading](../processes/language_comprehension_and_production.md#hed-reading), [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
 * - <span id="variation-manual-button-press-stroop"></span>Manual (Button-Press) Stroop
@@ -143,7 +138,6 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
     - Also engages: [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring), [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Reading](../processes/language_comprehension_and_production.md#hed-reading)
 * - <span id="variation-numerical-stroop"></span>Numerical Stroop
@@ -153,7 +147,6 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
     - Also engages: [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring), [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
 * - <span id="variation-pictorial-emotional-stroop"></span>Pictorial Emotional Stroop
@@ -164,7 +157,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
 * - <span id="variation-picture-word-interference"></span>Picture-Word Interference
 
@@ -175,7 +167,6 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Naming](../processes/language_comprehension_and_production.md#hed-naming), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Language production](../processes/language_comprehension_and_production.md#hed-language-production), [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-priming-stroop"></span>Priming Stroop
   - Each color word is preceded by a prime that is neutral, matches it or conflicts with it; the participant names the ink color.
@@ -185,7 +176,6 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
     - Also engages: [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring), [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Reading](../processes/language_comprehension_and_production.md#hed-reading)
 * - <span id="variation-spatial-stroop"></span>Spatial Stroop
@@ -195,7 +185,6 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
     - Also engages: [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring), [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Reading](../processes/language_comprehension_and_production.md#hed-reading), [Spatial attention](../processes/selective_and_sustained_attention.md#hed-spatial-attention)
 * - <span id="variation-subliminal-emotional-stroop"></span>Subliminal Emotional Stroop
@@ -206,7 +195,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
 ```
 

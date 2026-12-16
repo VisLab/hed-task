@@ -10,7 +10,7 @@ Thapa, B. R., Boggess, J., &amp; Bae, J. (2025). A large electroencephalogram da
 
 **Datasets:** NEMAR [nm000324](https://nemar.org/dataexplorer/detail?dataset_id=nm000324); Figshare [10.6084/m9.figshare.28632599](https://doi.org/10.6084/m9.figshare.28632599)
 
-**Model file:** `data/paper_models/thapa_2025_large_electroencephalogram_database.json` (template version 0.6)
+**Model file:** `data/paper_models/thapa_2025_large_electroencephalogram_database.json` (template version 0.7)
 
 **Sources:**
 

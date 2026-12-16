@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Amodio, D. M., Jost, J. T., Master, S. L., & Yee, C. M. (2007). Neurocognitive correlates of liberalism and conservatism. Nature Neuroscience, 10(10), 1246-1247.",
     "doi": "10.1038/nn1979",
@@ -184,7 +184,7 @@
           ],
           "reasoning": "Each participant has one assignment of go and no-go letters for the whole task; the swap is between participants, not within the task."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -420,6 +420,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The participant is awake."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

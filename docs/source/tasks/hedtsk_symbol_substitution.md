@@ -19,7 +19,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Stream: Depends on the variation
+- Temporal structure: Depends on the variation
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
 - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
@@ -56,7 +56,6 @@ Every variation listed here also has, beyond the base form:
 
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40
@@ -68,26 +67,26 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-computerized-dsst-sdmt"></span>Computerized DSST/SDMT
   - A key stays on the screen and one item appears at a time; the participant presses a key or taps to give its partner, and the next item appears at once, so every answer is timed.
   - - Compares: Correct substitutions in the time limit, with the time of each answer, across people or conditions.
-    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 * - <span id="variation-digit-to-symbol-substitution"></span>Digit-to-Symbol Substitution
   - A printed key pairs the digits 1 to 9 with symbols. Under each digit in a long row the participant writes the symbol that goes with it, one after another, for a fixed time of 90 to 120 seconds.
   - - Compares: Correct substitutions in the time limit, across people or conditions.
-    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
+    - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-continuous">continuous</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
 * - <span id="variation-oral-sdmt"></span>Oral SDMT
   - The participant looks at the rows of symbols and says aloud the digit that goes with each, while an examiner writes down the answers, so no writing is needed.
   - - Compares: Correct spoken digits in the time limit, across people or conditions.
-    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
+    - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-continuous">continuous</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-paired-associate-variant"></span>Paired-Associate Variant
   - After the timed substitution the key is taken away, and without warning the participant is asked which symbol went with each digit.
   - - Compares: Pairs recalled after the substitution against pairs not recalled, alongside the substitution score.
-    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
+    - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-continuous">continuous</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
     - Combined with: <a href="vocabulary.html#how-chained">chained</a>, [Paired Associates Learning Task](hedtsk_paired_associates_learning.md) (The digit-symbol pairs used in the substitution are then tested by surprise cued recall)
@@ -95,7 +94,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-sdmt-symbol-to-digit-smith"></span>SDMT (Symbol-to-Digit; Smith)
   - The rows show symbols, and under each the participant writes the digit that the key pairs with it, instead of writing a symbol for each digit.
   - - Compares: Correct digit-for-symbol substitutions in the time limit, across people or conditions.
-    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
+    - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-continuous">continuous</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
 ```

@@ -2017,7 +2017,7 @@
       "promote_when": "Used in a second task."
     },
     {
-      "candidate_id": "cand_respond_to_rule__stream__random_onsets",
+      "candidate_id": "cand_respond_to_rule__temporal_structure__random_onsets",
       "kind": "rule_value",
       "definition": "At unpredictable moments.",
       "status": "candidate",
@@ -2029,12 +2029,12 @@
       "promote_when": "Used in a second task."
     },
     {
-      "candidate_id": "cand_respond_to_rule__stream__rapid_stream",
+      "candidate_id": "cand_respond_to_rule__temporal_structure__rapid_stream",
       "kind": "rule_value",
       "definition": "A fast stream at one place.",
       "status": "promoted",
       "issue": "single use",
-      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Rapid serial presentation; a standard method, and the NEMAR data has many. Now `respond_to_rule.stream: rapid_stream` in task_game_defs.json.",
+      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Rapid serial presentation; a standard method, and the NEMAR data has many. Now `respond_to_rule.temporal_structure: rapid_stream` in task_game_defs.json.",
       "seen_in": [
         "Rapid Serial Visual Presentation Task"
       ],

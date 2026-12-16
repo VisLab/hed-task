@@ -10,7 +10,7 @@ Phalen, H., Coffman, B. A., Ghuman, A., Sejdić, E., &amp; Salisbury, D. F. (202
 
 **Datasets:** NEMAR [on003944](https://nemar.org/dataexplorer/detail?dataset_id=on003944); OpenNeuro [ds003944](https://openneuro.org/datasets/ds003944)
 
-**Model file:** `data/paper_models/phalen_2020_non_negative_matrix.json` (template version 0.6)
+**Model file:** `data/paper_models/phalen_2020_non_negative_matrix.json` (template version 0.7)
 
 **Sources:**
 
@@ -57,7 +57,7 @@ and *no value fits* means the answer was left empty.
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Methods and Materials: "All subjects provided informed consent and were paid for participation."<br>Nothing is won or lost during the recording; the participant rests because instructed to. Payment for taking part is not a motivator. |
 | Phases | none | none | inferred | Methods and Materials: "Five minutes of eyes open resting MEG data were collected in a magnetically shielded room."<br>One unbroken block of rest; there are no phases. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | stated | Methods and Materials: "Five minutes of eyes open resting MEG data were collected in a magnetically shielded room."<br>Methods and Materials: "phase-locking between rest-state signals that lack event-initiated epochs."<br>Five minutes of continuous data with no trials or stimulus events; the analysis cuts it into 600-ms windows afterwards. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | young adults (not compared) | inferred | Methods and Materials: "Participants were 31 first episode schizophrenia subjects (FESz) and 22 healthy controls (HC), group matched for age, gender, and estimated premorbid IQ."<br>Table 1 (demographic and clinical data): "FESz 31 (20/11) 21.7 (5.0)"<br>Table 1 (demographic and clinical data): "22 (13/9) 0.69"<br>Table 1 gives a mean age of 21.7 years in both groups (SD 5.0 and 3.7) and one group is defined by a diagnosis of first-episode schizophrenia-spectrum psychosis, so patients is listed. The paper gives no age range; the dataset's participants.tsv, which holds more subjects than the paper, has ages from 12.8 to 35.9 years. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | not a catalog facet | inferred | Methods and Materials: "Participants were 31 first episode schizophrenia subjects (FESz) and 22 healthy controls (HC), group matched for age, gender, and estimated premorbid IQ."<br>Table 1 (demographic and clinical data): "FESz 31 (20/11) 21.7 (5.0)"<br>Table 1 (demographic and clinical data): "22 (13/9) 0.69"<br>Table 1 gives a mean age of 21.7 years in both groups (SD 5.0 and 3.7) and one group is defined by a diagnosis of first-episode schizophrenia-spectrum psychosis, so patients is listed. The paper gives no age range; the dataset's participants.tsv, which holds more subjects than the paper, has ages from 12.8 to 35.9 years. |
 
 ### Settings and material
 

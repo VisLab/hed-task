@@ -63,7 +63,6 @@ Every variation listed here also has, beyond the base form:
 - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
 - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40

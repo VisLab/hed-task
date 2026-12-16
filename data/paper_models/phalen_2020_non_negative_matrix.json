@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Phalen, H., Coffman, B. A., Ghuman, A., Sejdić, E., & Salisbury, D. F. (2020). Non-Negative Matrix Factorization Reveals Resting-State Cortical Alpha Network Abnormalities in the First Episode Schizophrenia-Spectrum. Biological Psychiatry: Cognitive Neuroscience and Neuroimaging, 5(10), 961-970.",
     "doi": "10.1016/j.bpsc.2019.06.010",
@@ -315,6 +315,13 @@
             }
           ],
           "reasoning": "The participant is awake with eyes open, fixating; awake takes no value. The paper does not say whether drowsiness was checked."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

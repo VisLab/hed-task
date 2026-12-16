@@ -10,7 +10,7 @@ Vered, D., Katzir, Z., Grosbard, I. D., Thaler, A., &amp; Maidan, I. (2026). Ele
 
 **Datasets:** NEMAR [on007526](https://nemar.org/dataset/on007526); OpenNeuro [ds007526](https://doi.org/10.18112/openneuro.ds007526.v1.0.0)
 
-**Model file:** `data/paper_models/vered_2026_electroencephalographybased_clustering_reveals.json` (template version 0.6)
+**Model file:** `data/paper_models/vered_2026_electroencephalographybased_clustering_reveals.json` (template version 0.7)
 
 **Sources:**
 
@@ -63,7 +63,7 @@ and *no value fits* means the answer was left empty.
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost; the paper mentions no reward or payment. |
 | Phases | none | none | inferred | A single 4-minute recording with no parts. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | young adults (not compared) | stated | Methods, Participants: "We enrolled 116 PD patients and 30 healthy controls (HC)"<br>Methods, Participants: "(1) aged between 40 and 90 years; (2) a Hoehn and Yahr stage of 2 or less"<br>Methods, Participants: "Healthy controls were required to be aged between 40 and 90 years of age, community-dwelling, and functionally independent."<br>Table 1<br>Participants were 40 to 90 years old (Table 1 gives mean ages of about 61 for the controls and 66 for the patients), so both adults and older adults were tested; 116 of them were patients with Parkinson's disease, tested in their ON medication state. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | not a catalog facet | stated | Methods, Participants: "We enrolled 116 PD patients and 30 healthy controls (HC)"<br>Methods, Participants: "(1) aged between 40 and 90 years; (2) a Hoehn and Yahr stage of 2 or less"<br>Methods, Participants: "Healthy controls were required to be aged between 40 and 90 years of age, community-dwelling, and functionally independent."<br>Table 1<br>Participants were 40 to 90 years old (Table 1 gives mean ages of about 61 for the controls and 66 for the patients), so both adults and older adults were tested; 116 of them were patients with Parkinson's disease, tested in their ON medication state. |
 
 ### Settings and material
 

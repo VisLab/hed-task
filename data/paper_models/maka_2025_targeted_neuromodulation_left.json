@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Mąka, S., Chrustowicz, M., & Okruszek, Ł. (2026). Targeted neuromodulation of the left dorsolateral prefrontal cortex alleviates altered affective response evaluation in lonely individuals. Biological Psychology, 203, 109175.",
     "doi": "10.1016/j.biopsycho.2025.109175",
@@ -444,6 +444,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

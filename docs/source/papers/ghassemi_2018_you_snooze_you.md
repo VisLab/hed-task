@@ -10,7 +10,7 @@ Ghassemi, M. M., Moody, B. E., Lehman, L. H., Song, C., Li, Q., Sun, H., Mark, R
 
 **Datasets:** NEMAR [nm000225](https://nemar.org/dataexplorer/detail?dataset_id=nm000225); PhysioNet [challenge-2018](https://physionet.org/content/challenge-2018/1.0.0/)
 
-**Model file:** `data/paper_models/ghassemi_2018_you_snooze_you.json` (template version 0.6)
+**Model file:** `data/paper_models/ghassemi_2018_you_snooze_you.json` (template version 0.7)
 
 **Sources:**
 

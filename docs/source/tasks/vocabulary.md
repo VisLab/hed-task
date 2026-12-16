@@ -107,13 +107,13 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-rule-stability-shifts-unsignalled"></span>`shifts_unsignalled` | The rule changes without warning and the player finds out from feedback. |
 | <span id="rule-respond-to-rule-rule-stability-switches-on-cue"></span>`switches_on_cue` | The rule changes and a cue says which rule applies. |
 
-<span id="rule-respond-to-rule-stream"></span>**How do the stimuli arrive?** Rule `stream`, default `discrete_trials`.
+<span id="rule-respond-to-rule-temporal-structure"></span>**How is play laid out in time?** Rule `temporal_structure`, default `discrete_trials`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-respond-to-rule-stream-discrete-trials"></span>`discrete_trials` | One trial at a time, each with its own start and end, whether or not there is a pause between them. |
-| <span id="rule-respond-to-rule-stream-continuous"></span>`continuous` | The stimulus runs continuously with no trial boundaries (tracking, drawing through a display). |
-| <span id="rule-respond-to-rule-stream-rapid-stream"></span>`rapid_stream` | Items follow one another rapidly, at one place or several, faster than one response per item. |
+| <span id="rule-respond-to-rule-temporal-structure-discrete-trials"></span>`discrete_trials` | One trial at a time, each with its own start and end, whether or not there is a pause between them. |
+| <span id="rule-respond-to-rule-temporal-structure-continuous"></span>`continuous` | The stimulus runs continuously with no trial boundaries (tracking, drawing through a display). |
+| <span id="rule-respond-to-rule-temporal-structure-rapid-stream"></span>`rapid_stream` | Items follow one another rapidly, at one place or several, faster than one response per item. |
 
 <span id="rule-respond-to-rule-target-stimulus-rate"></span>**How often does the target stimulus, the stimulus that calls for the main response, occur?** Rule `target_stimulus_rate`, default `frequent`.
 
@@ -530,7 +530,7 @@ reports separately. A task with no such part names no phase.
 ## Game facets
 
 How the game is delivered: what the participant sees, uses and is, recorded as values
-that are present (there are no 'none' values). There are 11 facets. The HED
+that are present (there are no 'none' values). There are 12 facets. The HED
 tags column gives the tags a value corresponds to.
 
 ### Stimulus modality
@@ -727,22 +727,37 @@ The participant's state of consciousness while the task runs. Awake is the defau
 | <span id="facet-participant-state-sleep-stage-n3"></span>`sleep_stage_n3` | The participant is in stage N3 of sleep, the deep non-REM stage (slow-wave sleep), while the task, or a part of it, runs. | `Sleep-stage-N3` Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema. |
 | <span id="facet-participant-state-sleep-stage-rem"></span>`sleep_stage_rem` | The participant is in REM (rapid eye movement) sleep, while the task, or a part of it, runs. | `Sleep-stage-REM` Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema. |
 
-### Population
+### Designed for
 
-<span id="facet-population"></span>**Who is there a version for?** Facet `population`.
+<span id="facet-designed-for"></span>**Which group is the form designed for?** Facet `designed_for`.
 
-Who the task has a version for. This facet records that such a version exists, not who was tested in any dataset. The standard young-adult form is stated in the positive, so every task carries at least one value. Age ranges are approximate because papers draw the lines differently.
+The group a form of the task is designed for, when it is designed for one: a form simplified for children, or a form that only makes sense for people who use two languages. An ordinary form carries no value. Who was tested in a study or a dataset is not recorded here. Age ranges are approximate because papers draw the lines differently.
 
 | Value | Definition | HED tags |
 |---|---|---|
-| <span id="facet-population-infants"></span>`infants` | A version for infants, under about 2 years, usually measured by looking time. | No standard tag; catalog only. |
-| <span id="facet-population-children"></span>`children` | A version for children, about 2 to 12 years: simpler instructions, fewer trials, child-friendly stimuli. | No standard tag; catalog only. |
-| <span id="facet-population-adolescents"></span>`adolescents` | A version for adolescents, about 13 to 17 years. | No standard tag; catalog only. |
-| <span id="facet-population-young-adults"></span>`young_adults` | The base form, about 18 to 30 years, typically college-age participants. | No standard tag; catalog only. |
-| <span id="facet-population-adults"></span>`adults` | A version for adults of about 31 to 59 years. | No standard tag; catalog only. |
-| <span id="facet-population-older-adults"></span>`older_adults` | A version for older adults, about 60 years and over. | No standard tag; catalog only. |
-| <span id="facet-population-patients"></span>`patients` | A version adapted for a clinical group of any age, such as shortened or simplified for patients. | No standard tag; catalog only (Sick is a state, not an adaptation). |
-| <span id="facet-population-bilinguals"></span>`bilinguals` | A version for people who use two languages. | No standard tag; catalog only. |
+| <span id="facet-designed-for-infants"></span>`infants` | A form for infants, under about 2 years, usually measured by looking time. | No standard tag; catalog only. |
+| <span id="facet-designed-for-children"></span>`children` | A form for children, about 2 to 12 years: simpler instructions, fewer trials, child-friendly stimuli. | No standard tag; catalog only. |
+| <span id="facet-designed-for-adolescents"></span>`adolescents` | A form for adolescents, about 13 to 17 years. | No standard tag; catalog only. |
+| <span id="facet-designed-for-older-adults"></span>`older_adults` | A form for older adults, about 60 years and over. | No standard tag; catalog only. |
+| <span id="facet-designed-for-patients"></span>`patients` | A form adapted for a clinical group of any age, such as shortened or simplified for patients. | No standard tag; catalog only. |
+| <span id="facet-designed-for-bilinguals"></span>`bilinguals` | A form for people who use two languages. | No standard tag; catalog only. |
+
+### Population
+
+<span id="facet-population"></span>**Who was tested?** Facet `population`.
+
+Who was tested in the study that a paper's task model describes. Only the task models of papers carry this facet; no catalog task or variation does. A form designed for a group is recorded under `designed_for`. Age ranges are approximate because papers draw the lines differently.
+
+| Value | Definition | HED tags |
+|---|---|---|
+| <span id="facet-population-infants"></span>`infants` | Infants, under about 2 years. | No standard tag. |
+| <span id="facet-population-children"></span>`children` | Children, about 2 to 12 years. | No standard tag. |
+| <span id="facet-population-adolescents"></span>`adolescents` | Adolescents, about 13 to 17 years. | No standard tag. |
+| <span id="facet-population-young-adults"></span>`young_adults` | Young adults, about 18 to 30 years, typically college-age participants. | No standard tag. |
+| <span id="facet-population-adults"></span>`adults` | Adults of about 31 to 59 years. | No standard tag. |
+| <span id="facet-population-older-adults"></span>`older_adults` | Older adults, about 60 years and over. | No standard tag. |
+| <span id="facet-population-patients"></span>`patients` | A clinical group of any age. | No standard tag. |
+| <span id="facet-population-bilinguals"></span>`bilinguals` | People who use two languages. | No standard tag. |
 
 ## Settings
 

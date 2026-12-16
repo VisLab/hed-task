@@ -54,7 +54,7 @@ if str(_HERE) not in sys.path:
 from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = _HERE.parent / "data"
-TEMPLATE_VERSION = "0.6"
+TEMPLATE_VERSION = "0.7"
 BASES = ("stated", "inferred", "assumed")
 FITS = ("exact", "nearest", "none")
 # Source kinds whose quotations `check --texts` looks up, with the suffix of the text file.
@@ -63,15 +63,23 @@ STATEMENT_LISTS = ("procedure", "manipulations", "measurements")
 RELATIONS = ("base_form", "variant", "new_variant", "new_task", "unclear")
 # Relations that name a catalog task and are compared with it.
 COMPARED_RELATIONS = ("base_form", "variant", "new_variant")
-# The parts of a difference line (from `_differences`) that are the participant's job; they
-# decide the relation. Motivator and facet differences are listed but do not.
+# The parts of a difference line (from `_differences`) that are the participant's job.
+# Motivator and facet differences are listed but are not part of the job.
 JOB_PARTS = ("game_type", "rule ", "phases", "combined_with")
+# The parts that decide the relation: the job and - provisional since 2026-12-16 - the group
+# a form is designed for, since the catalog keeps such a form as a variation of its own.
+RELATION_PARTS = (*JOB_PARTS, "facet designed_for")
+# Facets compared also when the catalog form states no value: none means an ordinary form.
+ALWAYS_COMPARED_FACETS = frozenset({"designed_for"})
 PROCESS_SOURCES = ("authors", "catalog", "coder")
 # Motivator questions whose answer is a single value; the others take a list.
 SINGLE_MOTIVATORS = ("sign", "earned_by")
-# Facets left out of the comparison with the catalog. In a paper model `population` says who
-# was tested; in the catalog it says which versions of the task exist.
-NOT_COMPARED_FACETS = frozenset({"population"})
+# `population` says who was tested: a fact about a study, carried by the task models of
+# papers and by no catalog record. (`designed_for`, the group a form of a task is designed
+# for, is a facet of catalog records and of the task models of papers alike.)
+PAPER_ONLY_FACETS = frozenset({"population"})
+# Facets left out of the comparison with the catalog.
+NOT_COMPARED_FACETS = PAPER_ONLY_FACETS
 # A rule answer left empty (no vocabulary value fits) in a game; it matches any value.
 UNKNOWN = "?"
 
@@ -103,37 +111,41 @@ class Vocabulary:
     def catalog_form(self, hedtsk_id: str, hedvar_id: str = "") -> dict:
         """Return the full game model of a catalog task, or of one of its variants.
 
-        Rules the record does not state are filled with their defaults, and a variant's
-        answers replace those of the base form, so the result can be compared with
-        a paper's model answer by answer.
+        A variant stores every answer of its own, and they are returned as stored; nothing
+        is taken from the base form or from a default. A rule a variant leaves unanswered
+        is returned empty, which `game_of` reads as UNKNOWN. A base form stores only the
+        answers that define the task; the rules it does not state are filled with their
+        defaults, so that the result can be compared with a paper's model answer by answer.
 
         Parameters:
             hedtsk_id: The catalog task.
             hedvar_id: One of its records, or "" for the base form. The task record holds
-                only what all its forms share, so the base form's game is the game of its
+                only what defines the task, so the base form's game is the game of its
                 original-form record (`hedvar_<task>__original_form`) when it has one.
         """
         task = self.tasks[hedtsk_id]
         if not hedvar_id:
             hedvar_id = "hedvar_" + hedtsk_id.removeprefix("hedtsk_") + "__original_form"
-        variant = next((v for v in task.get("variants", []) if v["variant_id"] == hedvar_id), {})
+        variant = next((v for v in task.get("variants", []) if v["variant_id"] == hedvar_id), None)
         game_type = task["game_type"]
-        rules = {rule: default for rule, (default, _) in self.rules[game_type].items()}
-        rules.update(task.get("rules") or {})
-        rules.update(variant.get("rules") or {})
-        motivators = dict(task.get("motivators") or {})
-        motivators.update(variant.get("motivators") or {})
-        facets = dict(task.get("task_facets") or {})
-        facets.update(variant.get("task_facets") or {})
+        if variant is None:
+            record = task
+            rules = {rule: default for rule, (default, _) in self.rules[game_type].items()}
+            rules.update(task.get("rules") or {})
+        else:
+            record = variant
+            stated = variant.get("rules") or {}
+            rules = {rule: stated.get(rule, "") for rule in self.rules[game_type]}
+            rules.update({rule: value for rule, value in stated.items() if rule not in rules})
         return {
             "game_type": game_type,
             "rules": rules,
-            "motivators": motivators,
-            "phases": variant.get("phases") or task.get("phases") or [],
-            "task_facets": {f: v for f, v in facets.items() if v},
+            "motivators": dict(record.get("motivators") or {}),
+            "phases": record.get("phases") or [],
+            "task_facets": {f: v for f, v in (record.get("task_facets") or {}).items() if v},
             "settings": task.get("settings") or [],
             "material": task.get("material") or "",
-            "combined_with": variant.get("combined_with") or task.get("combined_with") or [],
+            "combined_with": record.get("combined_with") or [],
         }
 
 
@@ -311,9 +323,10 @@ def _differences(entry: dict, form: dict) -> list[str]:
     """Return the parts on which a paper's task differs from a catalog form.
 
     Not compared: the facets in `NOT_COMPARED_FACETS`, a facet the catalog form leaves
-    unset (it may be anything), and a rule left empty with fit `none` (no value fits, and
-    the gap is named under not_in_vocabulary). Each line starts with its part; the lines
-    for which `is_job_difference` is true decide the relation.
+    unset (it may be anything; not so for `ALWAYS_COMPARED_FACETS`), and a rule left empty
+    with fit `none` (no value fits, and the gap is named under not_in_vocabulary). Each
+    line starts with its part; the lines for which `decides_relation` is true decide the
+    relation.
 
     Parameters:
         entry: One task entry of a paper model.
@@ -337,7 +350,7 @@ def _differences(entry: dict, form: dict) -> list[str]:
         if facet in NOT_COMPARED_FACETS:
             continue
         ours, theirs = _as_set(answer["value"]), _as_set(form["task_facets"].get(facet))
-        if theirs and ours != theirs:
+        if (theirs or facet in ALWAYS_COMPARED_FACETS) and ours != theirs:
             out.append(f"facet {facet}: {sorted(ours)}, catalog {sorted(theirs)}")
     ours = {(c.get("task") or c.get("game_type"), c.get("how")) for c in entry["combined_with"] if any(c.values())}
     theirs = {(c.get("task") or c.get("game_type"), c.get("how")) for c in form["combined_with"]}
@@ -349,6 +362,11 @@ def _differences(entry: dict, form: dict) -> list[str]:
 def is_job_difference(line: str) -> bool:
     """Return whether a line of `_differences` is a difference in the participant's job."""
     return line.startswith(JOB_PARTS)
+
+
+def decides_relation(line: str) -> bool:
+    """Return whether a line of `_differences` is one that decides the relation."""
+    return line.startswith(RELATION_PARTS)
 
 
 def _record(task: dict, record_id: str) -> dict | None:
@@ -387,7 +405,7 @@ def game_of(vocab: Vocabulary, game_type: str, rules: dict, phases: list, combin
     Parameters:
         vocab: The vocabulary.
         game_type: A game type of data/task_game_defs.json.
-        rules: Rule answers, as bare values; a catalog record states only non-defaults.
+        rules: Rule answers, as bare values.
         phases: Phase names, in order.
         combined_with: Combined games, each with `task` or `game_type` and `how`.
     """
@@ -710,7 +728,13 @@ def _check_match_ids(label, entry, task, vocab, game_type, problems, notes) -> N
     job = [d for d in diffs if is_job_difference(d)]
     if job and relation in ("base_form", "variant"):
         notes.append(f"{label}: relation is {relation!r} but the job differs ({len(job)} of the lines above)")
-    if not job and relation == "new_variant":
+    group = [d for d in diffs if decides_relation(d) and not is_job_difference(d)]
+    if group and not job and relation in ("base_form", "variant"):
+        notes.append(
+            f"{label}: relation is {relation!r} but the form is designed for a different group; a form "
+            "designed for a group is a variation of its own (provisional)"
+        )
+    if not job and not group and relation == "new_variant":
         notes.append(
             f"{label}: relation is `new_variant` but no coded part of the job differs; keep it only for a "
             "change of job the vocabulary cannot code, said in the note"

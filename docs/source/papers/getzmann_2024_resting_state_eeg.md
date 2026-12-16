@@ -10,7 +10,7 @@ Getzmann, S., Gajewski, P. D., Schneider, D., &amp; Wascher, E. (2024). Resting-
 
 **Datasets:** NEMAR [on005385](https://nemar.org/dataexplorer/detail?dataset_id=on005385); OpenNeuro [ds005385](https://openneuro.org/datasets/ds005385)
 
-**Model file:** `data/paper_models/getzmann_2024_resting_state_eeg.json` (template version 0.6)
+**Model file:** `data/paper_models/getzmann_2024_resting_state_eeg.json` (template version 0.7)
 
 **Sources:**
 
@@ -63,7 +63,7 @@ and *no value fits* means the answer was left empty.
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during rest; the paper mentions no reward. |
 | Phases | none | none | inferred | Methods, Task and procedure: "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."<br>Each recording is one unbroken 3-minute block in one eye state, with no parts within it. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Methods, Task and procedure: "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."<br>Each eye state is one 3-minute recording with no trials. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | young adults (not compared) | stated | Methods, Participants: "rs-EEG data from a total of 608 participants (age range 20–70 years, mean 44.1 years, SD 14.5;"<br>Methods, Participants: "The participants reported to be healthy and free of medication that might affect their attention during the experimental sessions."<br>Healthy participants aged 20 to 70 years with a fairly even age distribution, so young adults, adults and older adults were tested. No group is defined by a diagnosis. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | not a catalog facet | stated | Methods, Participants: "rs-EEG data from a total of 608 participants (age range 20–70 years, mean 44.1 years, SD 14.5;"<br>Methods, Participants: "The participants reported to be healthy and free of medication that might affect their attention during the experimental sessions."<br>Healthy participants aged 20 to 70 years with a fairly even age distribution, so young adults, adults and older adults were tested. No group is defined by a diagnosis. |
 
 ### Settings and material
 

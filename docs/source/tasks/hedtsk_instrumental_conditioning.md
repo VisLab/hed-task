@@ -60,7 +60,6 @@ Every variation listed here also has, beyond the base form:
 
 - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40

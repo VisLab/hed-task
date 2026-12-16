@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Couperus, J. W., Lydic, K. O., Hollis, J. E., Roy, J. L., Lowe, A. R., Bukach, C. M., & Reed, C. L. (2021). Individual differences in working memory and the N2pc. Frontiers in Human Neuroscience, 15, 620413.",
     "doi": "10.3389/fnhum.2021.620413",
@@ -242,7 +242,7 @@
           ],
           "reasoning": "The rule is the same throughout: report the gap of the square of the target color, with the same mapping. The target color changes once, at the half; that is a change of the target under the same rule, recorded under manipulations."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -436,6 +436,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

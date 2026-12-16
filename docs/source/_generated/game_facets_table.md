@@ -10,4 +10,5 @@
 | <a href="tasks/vocabulary.html#facet-feedback">Feedback</a> | Does the participant learn how they did, and when? | 3 | 0 |
 | <a href="tasks/vocabulary.html#facet-experimental-environment">Experimental environment</a> | Where is the participant while doing the task? | 5 | 2 |
 | <a href="tasks/vocabulary.html#facet-participant-state">Participant state</a> | What state is the participant in while doing the task? | 5 | 0 |
-| <a href="tasks/vocabulary.html#facet-population">Population</a> | Who is there a version for? | 8 | 0 |
+| <a href="tasks/vocabulary.html#facet-designed-for">Designed for</a> | Which group is the form designed for? | 6 | 0 |
+| <a href="tasks/vocabulary.html#facet-population">Population</a> | Who was tested? | 8 | 0 |

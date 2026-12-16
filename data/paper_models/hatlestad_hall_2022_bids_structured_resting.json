@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Hatlestad-Hall, C., Rygvold, T. W., & Andersson, S. (2022). BIDS-structured resting-state electroencephalography (EEG) data extracted from an experimental paradigm. Data in Brief, 45, 108647.",
     "doi": "10.1016/j.dib.2022.108647",
@@ -393,6 +393,13 @@
             }
           ],
           "reasoning": "The participant is awake and told to remain seated with eyes closed; sleep is not part of the task. Whether drowsiness was checked is not said."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

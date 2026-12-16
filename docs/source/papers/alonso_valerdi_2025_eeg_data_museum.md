@@ -10,7 +10,7 @@ Alonso-Valerdi, L. M., Rosado-Aíza, J. P., Domínguez-Morales, F. J., Pech-Canu
 
 **Datasets:** NEMAR [on005628](https://nemar.org/dataexplorer/detail?dataset_id=on005628); OpenNeuro [ds005628](https://openneuro.org/datasets/ds005628)
 
-**Model file:** `data/paper_models/alonso_valerdi_2025_eeg_data_museum.json` (template version 0.6)
+**Model file:** `data/paper_models/alonso_valerdi_2025_eeg_data_museum.json` (template version 0.7)
 
 **Sources:**
 
@@ -62,7 +62,7 @@ and *no value fits* means the answer was left empty.
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | No reward is mentioned; the participant rests because asked to, which the paper implies but does not state. |
 | Phases | none | none | inferred | A single one-minute recording with no phases. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | 4.7 Experimental procedure: "Then, a one-minute baseline EEG recording"<br>One unbroken one-minute recording with no trials. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adolescents">adolescents</a>, <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | young adults (not compared) | stated | 4.1 Sample: "A convenience sample of 51 participants (30 females and 21 males) was recruited for this study. All participants were of Mexican nationality and ranged in age from 15 to 81 years."<br>Ages 15 to 81 span adolescents, young adults, adults and older adults; the paper gives no age distribution. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adolescents">adolescents</a>, <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | not a catalog facet | stated | 4.1 Sample: "A convenience sample of 51 participants (30 females and 21 males) was recruited for this study. All participants were of Mexican nationality and ranged in age from 15 to 81 years."<br>Ages 15 to 81 span adolescents, young adults, adults and older adults; the paper gives no age distribution. |
 
 ### Settings and material
 

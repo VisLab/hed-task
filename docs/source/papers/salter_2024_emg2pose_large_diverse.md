@@ -10,7 +10,7 @@ Salter, S., Warren, R., Schlager, C., Spurr, A., Han, S., Bhasin, R., Cai, Y., W
 
 **Datasets:** NEMAR [nm000281](https://nemar.org/dataexplorer/detail?dataset_id=nm000281)
 
-**Model file:** `data/paper_models/salter_2024_emg2pose_large_diverse.json` (template version 0.6)
+**Model file:** `data/paper_models/salter_2024_emg2pose_large_diverse.json` (template version 0.7)
 
 **Sources:**
 

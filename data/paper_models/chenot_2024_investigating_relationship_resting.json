@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Chenot, Q., Hamery, C., Truninger, M., Langer, N., De boissezon, X., & Scannella, S. (2024). Investigating the relationship between resting-state EEG microstates and executive functions: A null finding. Cortex, 178, 1-17.",
     "doi": "10.1016/j.cortex.2024.05.019",
@@ -418,6 +418,13 @@
           "reasoning": "A windowless laboratory room at stable temperature; the laboratory is the default and gets no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

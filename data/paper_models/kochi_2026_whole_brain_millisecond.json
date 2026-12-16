@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Kochi, R., Kanno, A., Uda, H., Hatano, K., Sonoda, M., Endo, H., Cools, M., Rothermel, R., Luat, A. F., & Asano, E. (2026). Whole-brain millisecond-scale effective connectivity of auditory and visual naming. NeuroImage, 340, 122236.",
     "doi": "10.1016/j.neuroimage.2026.122236",
@@ -249,7 +249,7 @@
           ],
           "reasoning": "The same job, answer the question with a noun, holds for every trial."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -436,6 +436,13 @@
           "reasoning": "The task was done during extraoperative intracranial monitoring of patients at a hospital, with video-iEEG running, which is a clinical setting."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -834,7 +841,7 @@
           ],
           "reasoning": "The same job, name the picture, holds for every trial."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -1049,6 +1056,13 @@
           "reasoning": "The task was done during extraoperative intracranial monitoring of patients at a hospital, with video-iEEG running, which is a clinical setting."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

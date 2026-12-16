@@ -124,7 +124,7 @@ Base game `respond_to_rule[response_demand=withhold_on_some]`. *Must the player 
 - <a href="hedtsk_go_no_go.html#variation-perceptual-sart">Perceptual SART</a>
 - <a href="hedtsk_go_no_go.html#variation-sustained-attention-with-response-switching">Sustained Attention with Response Switching</a> - another game: rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a> (base: fixed)
 - <a href="hedtsk_go_no_go.html#variation-child-adapted-sart">Child-Adapted SART</a>
-- <a href="hedtsk_go_no_go.html#variation-gradual-onset-cpt-gradcpt">Gradual-Onset CPT (gradCPT)</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials)
+- <a href="hedtsk_go_no_go.html#variation-gradual-onset-cpt-gradcpt">Gradual-Onset CPT (gradCPT)</a> - another game: temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-continuous">continuous</a> (base: discrete trials)
 - <a href="hedtsk_go_no_go.html#variation-conners-cpt-3">Conners&#x27; CPT-3</a>
 - <a href="hedtsk_go_no_go.html#variation-lexical-go-no-go">Lexical Go/No-Go</a>
 
@@ -133,7 +133,7 @@ Base game `respond_to_rule[response_demand=withhold_on_some]`. *Must the player 
 Base game `respond_to_rule`. Same base game as [Acceptability Judgment Task](hedtsk_acceptability_judgment.md), [Biological Motion Perception Task](hedtsk_biological_motion_perception.md), [Lexical Decision Task](hedtsk_lexical_decision.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_imitation_inhibition.html#variation-finger-lift-imitation-inhibition">Finger-Lift Imitation-Inhibition</a>
-- <a href="hedtsk_imitation_inhibition.html#variation-kinematic-paradigm-kilner">Kinematic Paradigm (Kilner)</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials); combined with <a href="vocabulary.html#game-produce-movement">produce movement</a> (throughout)
+- <a href="hedtsk_imitation_inhibition.html#variation-kinematic-paradigm-kilner">Kinematic Paradigm (Kilner)</a> - another game: temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-continuous">continuous</a> (base: discrete trials); combined with <a href="vocabulary.html#game-produce-movement">produce movement</a> (throughout)
 - <a href="hedtsk_imitation_inhibition.html#variation-vocal-stimulus-response-compatibility">Vocal Stimulus-Response Compatibility</a>
 - <a href="hedtsk_imitation_inhibition.html#variation-controlled-imitation-reverse">Controlled Imitation (Reverse)</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a> (base: none); rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a> (base: fixed)
 
@@ -222,7 +222,7 @@ Base game `respond_to_rule[response_demand=withhold_on_some,rule_asks=detect,tar
 - <a href="hedtsk_oddball.html#variation-auditory-cpt">Auditory CPT</a>
 - <a href="hedtsk_oddball.html#variation-tova-test-of-variables-of-attention">TOVA (Test of Variables of Attention)</a>
 - <a href="hedtsk_oddball.html#variation-cpt-with-emotional-distractors">CPT with Emotional Distractors</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-distractor">distractor</a> (base: none)
-- <a href="hedtsk_oddball.html#variation-mackworth-clock">Mackworth Clock</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a> (base: discrete trials)
+- <a href="hedtsk_oddball.html#variation-mackworth-clock">Mackworth Clock</a> - another game: temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-continuous">continuous</a> (base: discrete trials)
 
 ### [Phonological Awareness](hedtsk_phonological_awareness.md)
 
@@ -304,7 +304,7 @@ Base game `respond_to_rule[competitor=noise_or_mask] + hold_state(throughout)`. 
 
 ### [Rapid Serial Visual Presentation](hedtsk_rapid_serial_visual_presentation.md)
 
-Base game `respond_to_rule[competitor=neighbouring_items,rule_asks=identify,stream=rapid_stream,target_stimulus_rate=rare]`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *What does the rule ask about each stimulus?* Say which one the stimulus is, by name. *How do the stimuli arrive?* Items follow one another rapidly, at one place or several, faster than one response per item. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
+Base game `respond_to_rule[competitor=neighbouring_items,rule_asks=identify,target_stimulus_rate=rare,temporal_structure=rapid_stream]`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *What does the rule ask about each stimulus?* Say which one the stimulus is, by name. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance). *How is play laid out in time?* Items follow one another rapidly, at one place or several, faster than one response per item.
 
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-dual-target-rsvp">Dual-Target RSVP</a>
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-emotion-induced-blindness">Emotion-Induced Blindness</a>
@@ -383,12 +383,12 @@ Base game `respond_to_rule[competitor=irrelevant_dimension]`. Same base game as 
 
 ### [Symbol Substitution](hedtsk_symbol_substitution.md)
 
-Base game `respond_to_rule[rule_asks=generate,stream=continuous]`. *What does the rule ask about each stimulus?* Produce an associated item, such as a verb for a noun. *How do the stimuli arrive?* The stimulus runs continuously with no trial boundaries (tracking, drawing through a display).
+Base game `respond_to_rule[rule_asks=generate,temporal_structure=continuous]`. *What does the rule ask about each stimulus?* Produce an associated item, such as a verb for a noun. *How is play laid out in time?* The stimulus runs continuously with no trial boundaries (tracking, drawing through a display).
 
 - <a href="hedtsk_symbol_substitution.html#variation-digit-to-symbol-substitution">Digit-to-Symbol Substitution</a>
 - <a href="hedtsk_symbol_substitution.html#variation-sdmt-symbol-to-digit-smith">SDMT (Symbol-to-Digit; Smith)</a>
 - <a href="hedtsk_symbol_substitution.html#variation-oral-sdmt">Oral SDMT</a>
-- <a href="hedtsk_symbol_substitution.html#variation-computerized-dsst-sdmt">Computerized DSST/SDMT</a> - another game: stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a> (base: continuous)
+- <a href="hedtsk_symbol_substitution.html#variation-computerized-dsst-sdmt">Computerized DSST/SDMT</a> - another game: temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a> (base: continuous)
 - <a href="hedtsk_symbol_substitution.html#variation-paired-associate-variant">Paired-Associate Variant</a> - another game: combined with [Paired Associates Learning Task](hedtsk_paired_associates_learning.md) (chained)
 
 ### [Task Switching](hedtsk_task_switching.md)
@@ -407,7 +407,7 @@ Base game `respond_to_rule[competitor=previous_rule,cue=rule_cue,rule_stability=
 
 ### [Trail Making](hedtsk_trail_making.md)
 
-Base game `respond_to_rule[reference=held_in_mind,rule_asks=localize,stream=continuous]`. *Is something held in mind to compare against?* The stimulus is compared with something the player keeps in memory, such as the item n steps back. *What does the rule ask about each stimulus?* Say where the stimulus is. *How do the stimuli arrive?* The stimulus runs continuously with no trial boundaries (tracking, drawing through a display).
+Base game `respond_to_rule[reference=held_in_mind,rule_asks=localize,temporal_structure=continuous]`. *Is something held in mind to compare against?* The stimulus is compared with something the player keeps in memory, such as the item n steps back. *What does the rule ask about each stimulus?* Say where the stimulus is. *How is play laid out in time?* The stimulus runs continuously with no trial boundaries (tracking, drawing through a display).
 
 - <a href="hedtsk_trail_making.html#variation-trail-making-test-parts-a-and-b">Trail Making Test (Parts A and B)</a>
 - <a href="hedtsk_trail_making.html#variation-oral-trail-making-test">Oral Trail Making Test</a>

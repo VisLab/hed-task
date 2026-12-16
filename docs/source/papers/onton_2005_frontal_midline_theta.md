@@ -10,7 +10,7 @@ Onton, J., Delorme, A., &amp; Makeig, S. (2005). Frontal midline EEG dynamics du
 
 **Datasets:** NEMAR [on004117](https://nemar.org/dataexplorer/detail?dataset_id=on004117); OpenNeuro [ds004117](https://openneuro.org/datasets/ds004117)
 
-**Model file:** `data/paper_models/onton_2005_frontal_midline_theta.json` (template version 0.6)
+**Model file:** `data/paper_models/onton_2005_frontal_midline_theta.json` (template version 0.7)
 
 **Sources:**
 
@@ -68,7 +68,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | inferred | Methods, Subjects and task: "pressing one of two buttons (with the thumb or index finger of their dominant hand)"<br>The screen is inferred from the visual letters. The device that played the feedback sound is not stated. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>** | fixed time trials (differs) | stated | Methods, Subjects and task: "After a self-selected, variable delay, the subject initiated the next trial by pressing either response button, triggering the reappearance of the fixation cross."<br>Methods, Subjects and task: "Long and short letter presentation tasks were performed on the same day in alternating blocks of 25 trials for a total of 75 trials per experimental condition (total of 150 trials)."<br>Methods, Subjects and task: "(In a separate short-stimulus control condition, letter duration was 0.15 s.)"<br>The fixed letter SOA is a setting, not trial pacing. |
 | Facet: Feedback | <a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a> | open (not compared) | stated | Methods, Subjects and task: "An auditory feedback signal (a confirmatory beep or cautionary buzz), presented 400 ms after the button press, informed the subject whether his/her answer was correct or incorrect." |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Subjects and task: "Twenty-three subjects (10 male, 13 female; 21 right-handed; ages 20-40 years)" |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | not a catalog facet | stated | Methods, Subjects and task: "Twenty-three subjects (10 male, 13 female; 21 right-handed; ages 20-40 years)" |
 
 ### Settings and material
 

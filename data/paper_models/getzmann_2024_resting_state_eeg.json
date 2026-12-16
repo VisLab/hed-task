@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Getzmann, S., Gajewski, P. D., Schneider, D., & Wascher, E. (2024). Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up. Scientific Data, 11, 988.",
     "doi": "10.1038/s41597-024-03797-w",
@@ -325,6 +325,13 @@
           "reasoning": "The README places the recording in a quiet laboratory room with the participant seated; the laboratory is the default and gets no value. The paper itself does not describe the room."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

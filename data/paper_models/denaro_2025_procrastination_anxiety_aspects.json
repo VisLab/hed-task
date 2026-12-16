@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Denaro, C. M., Hartley, A. A., Couperus, J. W., Bukach, C. M., & Reed, C. L. (2025). Procrastination and anxiety aspects of self-control predict individual differences in the mismatch negativity (MMN). International Journal of Psychophysiology, 214, 113202.",
     "doi": "10.1016/j.ijpsycho.2025.113202",
@@ -375,6 +375,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

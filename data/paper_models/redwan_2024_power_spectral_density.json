@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Redwan, S. M., Uddin, M. P., Ulhaq, A., Sharif, M. I., & Krishnamoorthy, G. (2024). Power spectral density-based resting-state EEG classification of first-episode psychosis. Scientific Reports, 14, 15154.",
     "doi": "10.1038/s41598-024-66110-0",
@@ -337,6 +337,13 @@
             }
           ],
           "reasoning": "This paper does not give the eye state; Phalen 2020, which describes the same recording, gives eyes open on a central cross. Awake takes no value; drowsiness checks are not reported."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Verwoert, M., Ottenhoff, M. C., Goulis, S., Colon, A. J., Wagner, L., Tousseyn, S., van Dijk, J. P., Kubben, P. L., & Herff, C. (2022). Dataset of Speech Production in intracranial Electroencephalography. Scientific Data, 9(1), 434.",
     "doi": "10.1038/s41597-022-01542-9",
@@ -319,6 +319,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The participants were awake and reading aloud."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

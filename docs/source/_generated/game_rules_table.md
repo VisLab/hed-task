@@ -7,7 +7,7 @@
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-asks">What does the rule ask about each stimulus?</a> | `classify` | `detect`, `compare`, `localize`, `generate`, `identify`, `count` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-source">Where does the rule come from?</a> | `instructed` | `hidden_regularity` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-stability">Does the rule change during play?</a> | `fixed` | `changes_by_block`, `shifts_unsignalled`, `switches_on_cue` |
-| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-stream">How do the stimuli arrive?</a> | `discrete_trials` | `continuous`, `rapid_stream` |
+| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-temporal-structure">How is play laid out in time?</a> | `discrete_trials` | `continuous`, `rapid_stream` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate">How often does the target stimulus, the stimulus that calls for the main response, occur?</a> | `frequent` | `balanced`, `rare` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-cycles">How many study-test rounds?</a> | `one` | `learn_to_criterion`, `repeated_lists` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-inserted-judgment">Is a judgment about one's own memory added?</a> | `none` | `after_failed_recall`, `at_study` |

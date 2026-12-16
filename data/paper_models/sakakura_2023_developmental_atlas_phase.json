@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Sakakura, K., Kuroda, N., Sonoda, M., Mitsuhashi, T., Firestone, E., Luat, A. F., Marupudi, N. I., Sood, S., & Asano, E. (2023). Developmental atlas of phase-amplitude coupling between physiologic high-frequency oscillations and slow waves. Nature Communications, 14, 6435.",
     "doi": "10.1038/s41467-023-42091-y",
@@ -292,6 +292,13 @@
             }
           ],
           "reasoning": "Only slow-wave sleep is analysed, which is stage N3 by the definition of that value; the paper's check (activity below 2 Hz for at least 20% of each 30-second epoch) is the usual criterion for N3. The paper does not name a scoring standard and the recording is not otherwise staged."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

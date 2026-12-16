@@ -51,10 +51,6 @@ Every variation of the task is designed to engage:
 
 The forms of the task that studies use, each described in full.
 
-Every variation listed here also has, beyond the base form:
-
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-
 ```{list-table}
 :widths: 20 40 40
 :header-rows: 1

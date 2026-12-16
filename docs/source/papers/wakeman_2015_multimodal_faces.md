@@ -10,7 +10,7 @@ Wakeman, D. G., &amp; Henson, R. N. (2015). A multi-subject, multi-modal human n
 
 **Datasets:** NEMAR [on003645](https://nemar.org/dataexplorer/detail?dataset_id=on003645); OpenNeuro [ds003645](https://openneuro.org/datasets/ds003645)
 
-**Model file:** `data/paper_models/wakeman_2015_multimodal_faces.json` (template version 0.6)
+**Model file:** `data/paper_models/wakeman_2015_multimodal_faces.json` (template version 0.7)
 
 **Sources:**
 
@@ -72,7 +72,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Social aspect | <a href="../tasks/vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a> | social stimuli | stated | Methods, Stimuli: "The face stimuli comprised two sets of 300 greyscale photographs, half from famous people and half from nonfamous people (unknown to participants)" |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | stated | Methods, Experimental design: "press one of two keys with either their left or right index finger"<br>task-FacePerception_events.json, HED: "(Press, Keyboard-key)" (source: dataset sidecar)<br>Methods, Experimental design: "Stimuli were projected onto a screen approximately 1.3 m in front of the participant"<br>The paper does not name the device, only keys, which keys_or_buttons covers; the HED of the dataset sidecar says a keyboard key. The display is a projector and screen, which computer_screen covers. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>** | fixed time trials, blocked trials (differs) | inferred | Methods, Experimental design: "The interstimulus interval comprised a central white circle for 1,700 ms."<br>Methods, Experimental design: "or after 5–15 intervening stimuli (Delayed Repeats)"<br>Methods, Experimental design: "the critical stimulus (face or scrambled face) was superimposed for a random duration between 800 and 1,000 ms."<br>Fixed timing follows from the fixed interstimulus interval. Interleaved: immediate and delayed repeats of famous, unfamiliar and scrambled images are mixed in each run; the paper read does not describe the sequence beyond that. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Participants: "19 people completed both MEG and MRI visits, of which 8 were female, and 11 were male, with an age range 23–37 years." |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | not a catalog facet | stated | Methods, Participants: "19 people completed both MEG and MRI visits, of which 8 were female, and 11 were male, with an age range 23–37 years." |
 
 ### Settings and material
 
@@ -178,7 +178,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Social aspect | <a href="../tasks/vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a> | open (not compared) | stated | Methods, Stimuli: "The face stimuli comprised two sets of 300 greyscale photographs, half from famous people and half from nonfamous people (unknown to participants)" |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | assumed | Methods, M/EEG acquisition: "used three buttons"<br>The paper says only that three buttons were used, which keys_or_buttons covers. Where the faces were shown for the rating is not stated. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a> | self paced trials | assumed | The paper is silent on the timing of the rating. The dataset sidecar has a response_time column, which does not settle whether the next face waited for the answer. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods, Participants: "with an age range 23–37 years." |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | not a catalog facet | stated | Methods, Participants: "with an age range 23–37 years." |
 
 ### Settings and material
 
