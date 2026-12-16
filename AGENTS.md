@@ -57,3 +57,20 @@ Local development uses `pip`; GitHub Actions uses `uv`. Do not use `uv` locally 
 - Give the file name and the line number when reporting a finding or a change.
 - Temporary scripts, experiments, and one-off test files go in `.status/scratch/` - never the repository root.
 - Say so explicitly when you are guessing about an external API or data format.
+
+## Choice questions and answer words
+
+Provisional since 2026-12-16: these words are being tried.
+
+- Ask Kay a choice in the chat as lettered text, never in a selection dialog: one line per option saying what will be done, then your pick and its reason. End with: "Answer with a letter and decided, provisional or once - or open, explain, rethink." A general rule gets its own option; never fold a rule into an option about one case.
+- Kay answers with a letter and one word:
+  - `decided` - final. It may be written as a rule, enforced by the validator as an error and stated on the site. Changing it needs a new question to Kay.
+  - `provisional` - the working choice. Do it now and apply it to cases of the same kind without asking again. Write "provisional" wherever you record it or pass it on, ask in any brief for the cases where it gives a bad result, and do not enforce it as an error or state it on the site as a rule.
+  - `once` - this item only. No rule follows; do not apply it to other cases or cite it as a precedent.
+- Or with one word alone:
+  - `open` - no choice. Leave things as they are, record the question as open, and do not ask again without new evidence.
+  - `explain` - restate the question and the options in plain words, with one concrete example of what changes under each, then ask again.
+  - `rethink` - none of the options is right; come back with different ones.
+- A bare letter, "yes", "okay", "go ahead", "for now" and "let's try this" mean provisional. Nothing is decided without the word "decided".
+- The word covers what the option says will be done. A rule that rides inside an option is provisional at most.
+- Record the answer with Kay's exact words. A `.status/decisions.md` heading starts with `[decided]`, `[provisional]` or `[once]`.
