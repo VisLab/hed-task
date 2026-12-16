@@ -200,7 +200,7 @@
           "rule": "temporal_structure",
           "question": "How is play laid out in time?",
           "default": "discrete_trials",
-          "note": "`continuous` means there are no trial boundaries (tracking, drawing through a display). A run of trials with no pause between them, as in N-Back, is `discrete_trials`. Timing values, such as the setting `presentation_rate`, are settings, not answers to this rule.",
+          "note": "`continuous` means there are no trial boundaries (tracking, drawing through a display). A run of trials with no pause between them, as in N-Back, is `discrete_trials`. How fast the items come is the setting `presentation_rate`, not an answer to this rule.",
           "values": [
             {
               "value": "discrete_trials",

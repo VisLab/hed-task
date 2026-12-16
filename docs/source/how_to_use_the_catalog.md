@@ -13,13 +13,13 @@ change. [The task model](task_model.md) explains the terms used here.
 Four routes lead to a task page.
 
 - **By name or alias.** The search box in the sidebar indexes canonical names, aliases,
-  definitions and variant names, so "CWIT", "Stroop" and "color-word interference"
-  all reach the Stroop Color-Word Task.
+  definitions and variation names, so "CWIT", "Stroop" and "color-word interference"
+  all reach the Stroop Task.
 - **By the kind of game.** [Tasks by base task](tasks/by_base_task.md) lists the
   {{ n_tasks }} tasks under the thirteen game types, each with its base game described
-  and its variants linked, and
+  and its variations linked, and
   [tasks by facet](tasks/by_facet.md) lists, for each facet value, the tasks and
-  variants that carry it.
+  variations that carry it.
 - **By family.** The [task index](tasks/index.md) groups the tasks into task families
   such as conflict and interference tasks, span tasks and economic games. Each family
   has a scope sentence and a table of its tasks.
@@ -27,63 +27,65 @@ Four routes lead to a task page.
   tasks linked to the process, and the [task-process links](task_process_links.md) page
   gives the whole matrix.
 
-The [alphabetical list](tasks/tasks_alphabetically.md) of every task and variant is the
+The [alphabetical list](tasks/tasks_alphabetically.md) of every task and variation is the
 fallback when you know the name but not the family.
 
 ## Reading a task page
 
-Take the [Stroop Color-Word Task](tasks/hedtsk_stroop.md) as the example.
+Take the [Stroop Task](tasks/hedtsk_stroop.md) as the example.
 
-**Identifier and aliases.** The identifier `hedtsk_stroop` is the value to
-record when tagging. The aliases are the other names the literature uses for the same
-procedure.
+**Name, family and other names.** The page opens with the task's name, the family or
+families it is filed under, the other names the literature uses for it, and a short
+description of the task.
 
-**Game model.** The base form of the task as a game, in the five parts of
-[the task model](task_model.md): the game type, the game rules it states, the game
-motivators, the game phases and the game facets, followed by the settings studies vary,
-the material, and any combined game. Each value links to its definition on the
-[game vocabulary](tasks/vocabulary.md) page. A rule the block does not list takes the
-default of the game type.
+**Base form.** What every variation of the task has.
 
-**Inclusion test.** The three lists decide whether a particular experiment is an
-instance of this task:
+- *Does* and *Compares* say in plain words what the participant does and what is
+  compared.
+- The game follows: the game type, an answer to each rule of that type, and the
+  motivators, in the terms of [the task model](task_model.md). Each value links to its
+  definition on the [game vocabulary](tasks/vocabulary.md) page. Where the variations
+  answer a rule differently, the base form says "Depends on the variation". For the
+  Stroop Task, what competes with the response, whether a cue comes first and what the
+  rule asks depend on the variation; that the player responds on every trial and that
+  the rule is instructed and fixed hold for all of them.
+- *Varies* lists the variables that studies manipulate, one per item, and *Measures*
+  the measures they record.
 
-- *Procedure*, as ordered steps: color words (RED, BLUE) are printed in incongruent ink
-  colors; participants name the ink color while ignoring the word.
-- *Manipulations*, one variable per item: congruency (congruent, incongruent, neutral);
-  proportion congruent; response modality (vocal, manual); stimulus type (classic,
-  spatial, numerical).
-- *Measurements*, one measure per item: Stroop interference effect (incongruent minus
-  congruent RT); facilitation (neutral minus congruent); error rate; conflict adaptation
-  (Gratton effect).
+An experiment is an instance of the task when it has the base form, varies at least one
+of the listed variables and records at least one of the listed measures. If it does not
+have the base form, it is a different task even if the construct is the same.
 
-An experiment is an instance when its procedure matches, it manipulates at least one of
-the listed variables, and it records at least one of the listed measures. If the
-procedure does not match, it is a different task even if the construct is the same. If
-the procedure matches but the experiment differs in a way listed under *Variants*, it
-is an instance of that variant.
+**Cognitive processes.** The processes that every variation of the task is designed to
+engage, each linked to its definition. These are the process tags a dataset using this
+task would carry. A variation lists the further processes it engages.
 
-**Variants and versions.** Each row names another form of the task that studies use,
-says what differs from the base form in the terms of the game model, lists the processes it
-adds, and describes it in a note. Variants have identifiers of the form
-`hedvar_<task>__<variant>`, so a dataset can be tagged with a variant when the
-distinction matters. Things that are deliberately *not* variants, such as adding a
-recording modality or testing a different population, are listed in the
+**Variations.** The forms of the task that studies use, each described in full; the
+form in which the task was first published is one of them. Above the table is what all
+the listed variations have beyond the base form (for the Stroop Task, a visual stimulus
+and fixed-time trials). Each row names a variation, describes it, and lists how it
+differs: what it compares, its rule answers, the facets of its delivery, its settings
+and the processes it adds. Things that are deliberately *not* variations, such as
+adding a recording modality or testing a different group of people with an unchanged
+task, are listed in the
 [task criteria](methods/task_criteria/04_task_facets_and_variants.md).
 
-**Cognitive processes.** The processes the task is hypothesized to engage, each linked
-to its definition. These are the process tags a dataset using this task would carry.
+**Studies compared with this task.** The tasks of papers that have been modeled and
+matched to this task, each with a link to the paper's model and the number of
+differences found.
 
-**References.** *Key references* established the paradigm; *recent references* are
-reviews or influential recent papers. Citations are reproduced as the source supplies
+**References.** *Key references* established the paradigm; *further references* are
+reviews or influential later papers. Citations are reproduced as the source supplies
 them.
 
 **External links.** The corresponding Cognitive Atlas entry, with a qualifier when the
-match is close rather than exact.
+match is close rather than exact, the corresponding BrainMap and CogPO entries, and the
+datasets on NEMAR that run the task.
 
 ## Comparing two tasks
 
-Open the two task pages and read their game models side by side, part by part. Start
+Open the two task pages and read their base forms and variations side by side, part by
+part. Start
 with the game type: tasks of different types are different kinds of game, and the rest
 of the comparison is between their motivators and facets. For tasks of the same type,
 the game rules each one states are what separates them.
@@ -100,16 +102,16 @@ linked tasks says so; it is kept because a task that engages it may be added.
 
 ## Tagging a dataset
 
-The identifiers are stable enough to record now, even though how they will be expressed
-in HED annotations and dataset metadata is still being decided. For a dataset:
+How tasks will be named in HED annotations and dataset metadata is still being decided.
+The task and variation identifiers (`hedtsk_...`, `hedvar_...`) are provisional: they
+may change, and the task pages do not show them. For a dataset, for now:
 
-1. Identify the task with the inclusion test, and the variant if one applies.
-2. Record the task identifier (`hedtsk_...`) and, if applicable, the variant
-   identifier (`hedvar_...`).
+1. Identify the task from its base form, and the variation that was run.
+2. Record the name of the task and of the variation.
 3. Record the process identifiers (`hed_...`) listed on the task page. Add processes
    the task page does not list only if the experiment's own design targets them; the
    task page lists what the paradigm is designed to probe, not everything it touches.
-4. If the experiment is a task the catalog does not have, or a variant a task page
+4. If the experiment is a task the catalog does not have, or a variation a task page
    does not list, model it (next section) and propose it rather than forcing a fit.
 
 Resting runs, fixation blocks and questionnaire blocks are tagged the same way:
@@ -137,12 +139,12 @@ needed; anything else goes in a blank issue.
 
 - **A new task.** Give the canonical name and aliases, the procedure as ordered steps,
   the manipulations and the measurements in the form the inclusion tests use, the
-  processes it engages, and one or two references. Say why it is not a variant of an
+  processes it engages, and one or two references. Say why it is not a variation of an
   existing task. A filled-in paper template is the most useful form.
-- **A new variant.** Name the parent task, say how it differs from the base form
-  (which game rule, motivator, phase or facet), and say why that is not one of the
-  excluded kinds of change (measurement modality, analysis, population, stimulus swap,
-  and so on).
+- **A new variation.** Name the parent task, say how the form differs from the
+  variations already listed (which game rule, motivator, phase or facet), and say why
+  that is not one of the excluded kinds of change (measurement modality, analysis, who
+  was tested, stimulus swap, and so on).
 - **A new process.** Say when in a trial it happens, what elicits it, how it is
   measured, and which category it belongs in. Say why it is not an alias of an existing
   process.

@@ -14,7 +14,7 @@ Sections are numbered so that they can be cited; a citation such as "task criter
 - 1 [Task selection criteria](01_task_selection_criteria.md)
 - 2 [Task naming rules](02_task_naming_rules.md)
 - 3 [The task inclusion test](03_the_task_inclusion_test.md)
-- 4 [Task facets and variants](04_task_facets_and_variants.md)
+- 4 [Task facets and variations](04_task_facets_and_variants.md)
 - 6 [Task family assignment](06_task_family_assignment.md)
 
 There is no section 5: the borderline case policy that was section 5 is now part of

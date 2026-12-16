@@ -3,121 +3,120 @@
 % src/generate_docs.py; edit the data, not the fragment.
 
 (task-criteria-4)=
-# 4. Task facets and variants
+# 4. Task facets and variations
 
-The model of a task in the catalog describes one **base form** of the task, the job
-the [inclusion test](03_the_task_inclusion_test.md) defines, and then lists the other
-forms that whole studies run: its **variants**, which change the participant's job, and
-its **versions**, which run the same job another way. Each states only how it differs
-from the base form. Everything else about how studies vary a task goes
-into the inclusion test as a manipulation or as an optional procedure step. This page
-gives the rules for each, the rule for when a form becomes a task of its own, and the
-policies for the borderline cases. The task catalog has {{ n_variants }} variants over
-{{ n_tasks }} tasks. Every value named below is defined on the generated
-[game vocabulary](../../tasks/vocabulary.md) page, and each task page shows its
-base form under "Game model".
+The model of a task in the catalog has a **base form**, which says what every form of
+the task has, and a list of **variations**, the forms that whole studies run. Each
+variation is recorded in full, as a complete game. Everything else about how studies
+vary a task goes into the [inclusion test](03_the_task_inclusion_test.md) as a
+manipulation or as an optional procedure step. This page says what a variation is, what
+is not one, when a form becomes a task of its own, and how the borderline cases are
+handled. Some of this is still being tried on the catalog and is described here as the
+present practice, not as a settled rule. The task catalog has {{ n_variants }}
+variations over {{ n_tasks }} tasks. Every value named below is defined on the generated
+[game vocabulary](../../tasks/vocabulary.md) page, and each task page shows the task's
+base form and its variations.
 
 (task-criteria-4-1)=
 ## 4.1 What a task record says about how the task is run
 
-The base form is described as a game, in five parts: the game type, the game rules,
+A form of a task is described as a game, in five parts: the game type, the game rules,
 the game motivators, the game phases and the game facets. The record also names the
 settings studies choose, describes the material in a sentence, and lists any game the
-task is combined with. [The task model](../../task_model.md) defines each part and
-works through examples; this section used to hold that account.
+form is combined with. [The task model](../../task_model.md) defines each part and
+works through examples.
 
-The [Stroop Color-Word Task](../../tasks/hedtsk_stroop.md) is a game of
-responding under a rule. It states one rule, that an irrelevant dimension competes with
-the correct response; its motivator is instructions only; it names no phase; its facets
-are a visual stimulus made of words, on a computer screen with a microphone, in
-fixed-time trials, for young adults; its setting is the proportion congruent; and its
-material is "Color words (RED, BLUE) printed in ink of a matching or a different color."
+The base form gives these parts as far as every variation shares them. Every variation
+of the [Stroop Task](../../tasks/hedtsk_stroop.md) is a game of responding under a
+rule in which the player responds on every trial, the rule is instructed and does not
+change, and the motivator is instructions only. What competes with the correct response
+and what the rule asks differ between the variations, so the base form leaves them
+open. The variation Color-Word Stroop then gives every part: an irrelevant dimension
+competes with the correct response; it names no phase; its facets are a visual stimulus
+made of words, on a computer screen with a microphone, in fixed-time trials; and its
+setting is the proportion congruent.
 
 (task-criteria-4-2)=
-## 4.2 What a variant and a version are
+## 4.2 What a variation is
 
-A **variant** or a **version** is an attested form of a task that a whole study uses,
-and that differs from the base form in something the record can state. The record can
-state a different facet value, a different
-rule answer, a different motivator, a phase, a combined game, or a cognitive process the
-form engages in addition to the base form's. Each record says which it is in its
-`kind`:
+A **variation** is an attested form of a task that a whole study uses. Its record is
+complete: an answer to every rule of the task's game type, its motivators, its facets,
+its phases and combined games if it has any, its settings, and the cognitive processes
+it engages beyond those of the base form. Nothing is taken over from the base form or
+from another variation, so a variation can be read on its own. The task page shows the
+rule answers that differ from the default and what the variation has beyond the base
+form.
 
-- a **variant** changes the participant's job: a rule answer, a motivator, the phases,
-  a combined game, or a change of job the vocabulary cannot yet code, said in the note;
-- a **version** keeps the job and changes only the delivery (the facets). A version
-  states no rule, motivator, phase or combined game.
+The variations of a task stand side by side. The form in which the task was first
+published is one of them, under a name of its own (Color-Word Stroop, Letter Go/No-Go),
+and has no special standing. Two variations of one task may play the same game and
+differ only in how it is delivered, or they may play different games. Earlier the
+catalog told these apart as "versions" and "variants"; it no longer does.
 
 The base form leaves a facet open when the same job is standard in more than one
-sense or with more than one kind of material, as the oddball, n-back, continuous
-performance, lexical decision, Sternberg and Simon tasks are in sense and material
-and the Eriksen flanker in material; their versions then name the sense or material.
+sense or with more than one kind of material, as the oddball, n-back, lexical decision,
+Sternberg and Simon tasks are in sense and material and the Eriksen flanker in
+material; their variations then name the sense or material.
 
-A variant or version states only what differs and inherits the rest. A facet it names
-replaces the base form's values for that facet; an empty facet means the facet does not apply to
-that form. A record never restates the base form: a value, a rule answer or a
-motivator equal to the base form's is left out. A variant may state a rule's
-default to undo a rule the base form states. Each record has a name, a stored
-identifier of the form `hedvar_<task>__<variant>` (versions keep the same prefix), a
-`kind`, and a one-paragraph note in plain language.
+Each record has a name, a stored identifier of the form `hedvar_<task>__<variation>`,
+and a description in plain language of what the participant sees and does.
 
-Three forms of the Stroop task, as the record states them:
+Three variations of the Stroop Task, as the record states them:
 
-- **Manual (Button-Press) Stroop**, a version, changes the task I/O device to a
-  computer screen and keys: "The ink color is reported by key press, one key per color, instead of
-  aloud."
-- **Counting Stroop**, a variant, changes one rule, so that the rule asks the participant to count:
-  "A number word is printed one to four times and the participant reports how many
-  words there are while ignoring the number named."
-- **Face-Word Stroop**, a version, changes four facets and adds two processes, emotion recognition
-  and face perception: "An emotion word is written across an expressive face and the
-  participant names the expression while ignoring the word."
+- **Color-Word Stroop** is the form first published: "Color words (RED, BLUE) are
+  printed in a matching or a different ink color; the participant names the ink color
+  aloud and ignores the word."
+- **Manual (Button-Press) Stroop** plays the same game with another device, a computer
+  screen and keys: "Color words are printed in a matching or a different ink color; the
+  participant reports the ink color by pressing one key per color."
+- **Counting Stroop** answers one rule differently, so that the rule asks the
+  participant to count: "A number word is printed one to four times; the participant
+  reports by key press how many words there are and ignores the number the word names."
 
-The [Anti-Saccade Task](../../tasks/hedtsk_anti_saccade.md) shows a variant undoing a
-rule. Its base form states that the participant responds away from the stimulus;
-its variant Prosaccade (Control Condition) states the default answer, that the
-participant responds on every trial in the ordinary way: "The same display but the
-participant looks toward the cue, so the opposite-response demand is dropped."
+The [Anti-Saccade Task](../../tasks/hedtsk_anti_saccade.md) has variations that answer
+a rule in opposite ways. In Dot Anti-Saccade the participant responds away from the
+stimulus: "The participant looks to the mirror-opposite side." In Prosaccade (Control
+Condition) the participant responds in the ordinary way: "The same display as the
+anti-saccade task, but the participant looks toward the dot."
 
-A named edition of a task, a published package that differs from the base form only in
-its items, length or norms, such as the Short Form WCST (64 Cards), is not a form. Its
+A named edition of a task, a published package that differs from a listed variation only
+in its items, length or norms, such as the Short Form WCST, is not a variation. Its
 name is one of the task's aliases.
 
 (task-criteria-4-3)=
-## 4.3 What is not a variant
+## 4.3 What is not a variation
 
-Three kinds of difference look like variants and are recorded elsewhere, or not at
+Three kinds of difference look like variations and are recorded elsewhere, or not at
 all.
 
 - **A factor varied within a study is a manipulation.** When one study compares levels
   of something (congruent and incongruent trials, short and long delays, load and no
   load), the factor goes into the task's inclusion test as one manipulation, one
-  independent variable per item. Stroop's manipulations include "Congruency
-  (congruent, incongruent, neutral)" and "Response modality (vocal, manual)". A form
-  that some studies run throughout, such as the manual Stroop, can be a variant and
-  also appear as one level of a manipulation.
+  independent variable per item. Stroop's manipulations include "Proportion of
+  conflicting trials" and "Response modality (vocal, manual)". A form that some studies
+  run throughout, such as the manual Stroop, can be a variation and also appear as one
+  level of a manipulation.
 - **A part that some studies add is an optional procedure step.** An extinction phase,
   a probe block or a transfer test that does not change the rest of the task goes into
   the inclusion test's procedure as a step that begins "Optional:".
-- **A restatement of the base form is nothing.** A "standard" or "classic" form, or
-  a form that differs only in what the base form already says, is not recorded.
-  The vocal-response Stroop was removed for this reason: naming the ink color aloud is
-  the base form.
+- **A second record of a listed variation is nothing.** A "standard" or "classic"
+  form that differs from a variation already listed in nothing the record can state is
+  not recorded again; its name becomes an alias.
 
 Things that never change the task are not recorded either: the recording equipment
 (fMRI, EEG, eye tracking as a measure), the analysis or scoring method, a drug given
 during the task, use of the task as a training intervention or an individual-differences
 measure, and a stimulus set swapped for an equivalent one (IAPS for OASIS, a translated
-word list). Testing a different population with an unchanged task is not a variant
-either; see 4.5.3.
+word list). Testing a different group of people with an unchanged task is not a
+variation either; see 4.5.3.
 
 (task-criteria-4-4)=
 ## 4.4 When a form becomes a task of its own
 
 A form belongs to a task of its own only when it plays a different game from every form
-of its task, or its comparison has a different general form. A name of its own in the
-literature, a different stimulus set, modality, response device, population or emotional
-content does not make a task. A task built this way gets a full record, with its own
+of its task, or its comparison has a different general form. In present practice a name
+of its own in the literature, a different stimulus set, modality, response device, group
+of participants or emotional content does not make a task. A task built this way gets a full record, with its own
 inclusion test, base form and variations.
 
 The same rule works the other way: tasks whose forms play the same game, with comparisons
@@ -135,14 +134,15 @@ Six kinds of form needed an explicit policy. Each is stated below in terms of th
 record; the old open questions are answered where the record now answers them.
 
 (task-criteria-4-5-1)=
-### 4.5.1 Emotional versions
+### 4.5.1 Emotional forms
 
-An emotional version of a task, in which the stimuli carry emotion or the participant
-judges an emotion, is a variant when studies run it as a form of the task. It states
+An emotional form of a task, in which the stimuli carry emotion or the participant
+judges an emotion, is a variation when studies run it as a form of the task. It states
 the emotional aspect facet, and usually a different stimulus type and the processes it
-adds. Emotional Flanker is an example: "The central item and flankers are expressive
-faces or pictures and the participant classifies the central emotion." Emotional
-versions are not tasks of their own; this avoids a task for every pairing of a paradigm
+adds. Emotional Flanker is an example: "A central expressive face or picture is shown
+between flanking faces or pictures. The participant classifies the emotion of the
+central one while the flankers show the same emotion or a different one." Emotional
+forms are not tasks of their own; this avoids a task for every pairing of a paradigm
 with emotional stimuli. Emotional Stroop, once a separate task, is a variation of the
 Stroop Task (2026-12-12). Whether a comparison that is itself a contrast of emotional
 content (emotional against neutral) can define a task is an open question (Kay,
@@ -153,52 +153,60 @@ content (emotional against neutral) can define a task is an open question (Kay,
 
 The proportion of congruent trials is a setting, listed on six tasks (Attention
 Network, Eriksen Flanker, Posner Spatial Cueing, Semantic Priming, Simon, and Stroop),
-and a manipulation where studies compare levels of it. It is not a variant. The old
+and a manipulation where studies compare levels of it. It is not a variation. The old
 question, whether it is a design choice, is answered: it is a quantity a study
 chooses, which is what a setting records.
 
 (task-criteria-4-5-3)=
-### 4.5.3 Child and developmental versions
+### 4.5.3 Forms designed for a group
 
-A version for children is a variant when its procedure or its stimuli change. It
-states the population facet together with whatever else changes. Child ANT is an
-example: "Cartoon fish replace the arrows, trials are slower, feedback is given and the
-task is framed as feeding the fish." A named edition for children, such as the RMET
-Child Version, is an alias of the task. Testing children with an unchanged
-task is not a variant, and a stimulus set swapped only for age-appropriateness, with
-the procedure unchanged, is not one either.
+A form designed for children is a variation. A form is designed for children when the
+task was built for them, or when its procedure, stimuli, instructions or length were
+changed to suit them. The variation names the group in the facet `designed_for`,
+together with whatever else changes. Child ANT is an example: "A row of cartoon fish is
+shown and the child presses a key for the direction the central fish faces, as if
+feeding it, while the fish beside it face the same way or the other way. Trials are
+slower and the child gets feedback after each one."
+
+Testing children with a form that was not changed for them is not a variation. Who is
+tested is a fact about a study, and the catalog does not record it.
+
+The same holds for forms designed for other groups: infants, adolescents, older adults,
+patients, and people who use two languages. This is present practice and is still being
+tried on the catalog.
 
 (task-criteria-4-5-4)=
 ### 4.5.4 Dual-task add-ons
 
 A concurrent secondary task that studies add as a factor (load against no load,
-articulatory suppression) is a manipulation of the main task, not a variant, however
+articulatory suppression) is a manipulation of the main task, not a variation, however
 common the pairing. The Serial Reaction Time Task's manipulation "Secondary task
 (dual-task interference)" is an example. Where a second game is part of what defines a
 form, the record states it as a combined game, on the base form (the Psychological
-Refractory Period Task) or on a variant (Subtest 2: Divided Attention of the Useful
+Refractory Period Task) or on a variation (Subtest 2: Divided Attention of the Useful
 Field of View Task).
 
 (task-criteria-4-5-5)=
 ### 4.5.5 Confidence ratings and subjective reports
 
 A confidence rating or subjective report added to an otherwise unchanged task is not a
-variant and is not recorded. It adds a response, but by that logic any added scale
+variation and is not recorded. It adds a response, but by that logic any added scale
 would make a new form. The exception is a named paradigm whose construct of interest
 is the correspondence between confidence and accuracy itself. The one example is the Confidence-Accuracy Paradigm of the Interoceptive
 Detection Task (formerly the Heartbeat Detection Task), where Garfinkel et al. (2015) made that correspondence one of the
-measured dimensions of interoception: "After each trial the participant also rates
-confidence in the answer."
+measured dimensions of interoception: "On each trial the participant counts their
+heartbeats over a timed interval, says how many they counted and rates how confident
+they are in the count."
 
 (task-criteria-4-5-6)=
-### 4.5.6 Computerized and manual versions
+### 4.5.6 Computerized and manual forms
 
-A computerized version is a variant only when it changes the equipment the participant
+A computerized form is a variation only when it changes the equipment the participant
 uses or the movement they make, which the task I/O device facet states: physical blocks
 replaced by squares touched on a screen (Computerized (eCorsi)), handwriting replaced by
 key presses (Computerized DSST/SDMT). A stylus on a tablet in place of a pencil on paper
-is the same movement and not a variant. Software that only administers or scores the
-task is never a variant. A computerized form can be a variant for another reason: the
-Computerized Adaptive Version of Raven's Progressive Matrices chooses each item from
+is the same movement and not a variation. Software that only administers or scores the
+task is never a variation. A computerized form can be a variation for another reason:
+the Computerized Adaptive Version of the Matrix Reasoning Task chooses each item from
 the answers so far, and the Prisoner's Dilemma played against a computer program
 changes who the other player is.

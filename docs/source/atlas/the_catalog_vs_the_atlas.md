@@ -36,7 +36,7 @@ The difference in scale follows from the difference in purpose.
 | Variants | {{ n_variants }} | not modelled |
 
 The Catalog links each paradigm to 4.8 processes on average against the
-Atlas's 1.66, and it models the variants of each paradigm, which the Atlas does not
+Atlas's 1.66, and it models the variations of each paradigm, which the Atlas does not
 model at all: it registers each implementation as
 a separate top-level entry instead.
 
@@ -66,8 +66,8 @@ the Catalog deliberately excludes, and are not paradigms at all:
 ```
 
 The Atlas often registers a specific implementation as an entry of its own, where the
-Catalog records it as a variant of a task. Such entries are matched at the
-variant level:
+Catalog records it as a variation of a task. Such entries are matched at the
+variation level:
 
 ```{include} ../_generated/mapping_variant_line.md
 ```
@@ -100,8 +100,8 @@ Against that, every task in the Catalog carries:
 
 - an inclusion test stating procedure, manipulation and measurement, so that membership
   is decidable rather than a matter of name
-- a curated list of variants, each stating how it differs from the task's standard
-  form
+- a curated list of variations, the forms of the task that studies run, each
+  described in full
 - verified references
 - links to 172 defined processes in 19 categories, at
   4.7 per task
@@ -109,7 +109,7 @@ Against that, every task in the Catalog carries:
 The Atlas carries citations on 470 of its 857 task entries
 (54.8%), so references are not absent, but they are contributed rather than
 curated: the remaining 387 entries have none, and nothing records how any of
-them was checked. Inclusion tests and variants have no Atlas equivalent at all.
+them was checked. Inclusion tests and variations have no Atlas equivalent at all.
 
 ## What the Atlas has that the Catalog does not
 
