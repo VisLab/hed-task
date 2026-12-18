@@ -91,7 +91,7 @@
       "dataset_tasks": [],
       "summary": "Brief electrical pulses of rising and then falling strength are given to the skin, and after each one the participant says how painful it was on a scale from 1 (not painful at all) to 12 (unbearably painful). The current rated 5 is taken as the participant's pain threshold.",
       "game_type": {
-        "value": "report_on_self",
+        "value": "assess_own_state",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -106,7 +106,7 @@
             "quote": "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities."
           }
         ],
-        "reasoning": "The participant reports how painful each stimulus felt; no answer can be checked against a correct one. The paper calls it a threshold determination, but the participant's job is the rating."
+        "reasoning": "The participant is given a brief electrical pulse and says how painful it was, on a scale from 1 to 12. How painful the pulse feels now is the participant's own state here and now, which the provisional ruling of 2026-12-17 gives to Assess your own state. The pulse is delivered by the experimenter and each pulse is rated as a trial, so Respond under a rule with rule_asks estimate (a judgment of how much) was weighed; it was set aside because the answer is how the participant feels and no rating can be checked against a true intensity. The paper calls the procedure a threshold determination, but the participant's job is the rating. The earlier choice, report_on_self, is being removed."
       },
       "rules": {},
       "motivators": {
@@ -436,7 +436,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no task for rating graded painful stimuli to set a threshold; the nearest kind is hedtsk_take_questionnaire (report_on_self), which rates printed items, not stimuli. Here it serves only to set the shock intensity for the conditioning."
+        "note": "The catalog has no task for rating graded painful stimuli to set a threshold; the nearest kind is hedtsk_take_questionnaire (answer_questionnaire), which rates printed items, not stimuli. Here it serves only to set the shock intensity for the conditioning. Recoded 2026-12-17 from report_on_self to assess_own_state; the relation is still new_task."
       },
       "processes": [
         {
@@ -483,7 +483,7 @@
       "dataset_tasks": [],
       "summary": "The participant sits in a reclining chair, eyes open, while the room is lit for 3 s at a time in red or green. In acquisition one colour (CS+) ends with a brief painful shock to the tip of the middle finger and the other colour (CS-) never does; in extinction both colours come without shock. Now and then the participant fills in a questionnaire on how much they like each colour.",
       "game_type": {
-        "value": "experience_passively",
+        "value": "undergo_conditioning",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -494,48 +494,48 @@
           },
           {
             "source": "paper",
+            "where": "Main text, paragraph 3 (design)",
+            "quote": "These trials were interspersed randomly with 60 trials in which a light of the alternate colour was presented for 3 s without noxious stimulation (CS-)."
+          },
+          {
+            "source": "paper",
             "where": "Methods",
             "quote": "The subjects sat in a reclining chair and were asked to keep their arms relaxed on arm rests and their eyes open."
           }
         ],
-        "reasoning": "The participant receives the lights and the shocks and is asked for no judgment or choice while they run; the measures are the EEG reactions. The colour-preference questionnaire is a report between parts of the run."
+        "reasoning": "A room light of one colour (CS+) ends with a painful shock and a light of the other colour (CS-) never does; the participant sits with the eyes open and does nothing to get or avoid the shock, and the reaction measured is the EEG. A cue paired with an unpleasant event whatever the participant does is Undergo conditioning (provisional ruling of 2026-12-17), and the catalog already codes Pavlovian Conditioning so. The colour-preference questionnaire is an extra answer and does not change the game. The earlier choice, experience_passively, is the game for a reaction measured with nothing paired to an event that matters in itself."
       },
       "rules": {
-        "instruction": {
-          "value": "none",
+        "what_is_paired": {
+          "value": "cue_against_control",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 3 (design)",
+              "quote": "In the associative-learning phase of the experiment, there were 60 trials in which a room-illuminating light of 3-s duration and of one colour (CS+), either red or green, was accompanied at its termination by an electric shock (an unconditioned stimulus (UCS)) delivered to either the dominant (8 subjects) or the nondominant (8 subjects) mid-volar tip of the third digit."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 3 (design)",
+              "quote": "These trials were interspersed randomly with 60 trials in which a light of the alternate colour was presented for 3 s without noxious stimulation (CS-)."
+            }
+          ],
+          "reasoning": "One colour is followed by the shock and the other colour never is."
+        },
+        "link_told": {
+          "value": "not_told",
           "basis": "assumed",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods",
-              "quote": "The subjects sat in a reclining chair and were asked to keep their arms relaxed on arm rests and their eyes open."
-            },
-            {
-              "source": "paper",
-              "where": "Main text, paragraph 3 (design)",
               "quote": "Before participation, subjects were informed about all aspects of the experiment in accordance with the Helsinki Convention on human experimentation, and all signed an informed consent."
             }
           ],
-          "reasoning": "The only instruction reported is to keep the arms relaxed and the eyes open; nothing is said about attending to the lights. The paper says subjects were informed about all aspects of the experiment, but not whether they were told which colour would be followed by shock. The catalog value none is kept."
-        },
-        "report_after": {
-          "value": "rating",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Preference for colours of CS+ and CS-",
-              "quote": "Data on colour preference were obtained by questionnaire for the two colours (red and green) assigned randomly to CS+ and CS- before, during, and at the end of acquisition and during and at the end of extinction."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Preference for colours of CS+ and CS-",
-              "quote": "CS+ was perceived as most aversive during training, whereas during extinction the difference in preference for CS+ over CS- had almost disappeared."
-            }
-          ],
-          "reasoning": "A colour-preference questionnaire for the two colours is given before, during and at the end of acquisition and during and at the end of extinction; the paper reads it as how aversive each colour is. Preference is a rating of pleasantness. It is also given within the phases, not only after."
+          "reasoning": "The paper says only that the subjects were informed about all aspects of the experiment; it does not say that they were told which colour goes with the shock. The default, not told, was taken."
         }
       },
       "motivators": {
@@ -1240,7 +1240,7 @@
         }
       ],
       "game_model_limits": "The model does not say how the colour-preference questionnaire is answered or when it is given within a phase.",
-      "notes": "One experiment; all subjects did both phases. Not stated: what the subjects were told about the colours and the shock (they were informed about all aspects of the experiment, which may include the contingency), the luminance of the lights, whether the 4-s intertrial interval runs from light offset, how and when within a phase the 'during' questionnaires were given, how the questionnaire was answered and what its items were, and whether there was practice or habituation. The colour-preference analysis reports F(1, 18) and F(4, 72), error degrees of freedom that imply 19 subjects, and the gamma-abundance test reports F(5, 55), which implies 12, against the 16 stated (the CNV tests, F(1, 15), fit 16). The shock hand is a between-subjects factor (8 per group), so each coherence map rests on 8 subjects. Timing: stimulus duration 3 s (each colored light, CS+ and CS-); stimulus duration 10 ms (the shock); onset to onset 3000 ms (light onset to shock onset); between trials 4 s."
+      "notes": "One experiment; all subjects did both phases. Not stated: what the subjects were told about the colours and the shock (they were informed about all aspects of the experiment, which may include the contingency), the luminance of the lights, whether the 4-s intertrial interval runs from light offset, how and when within a phase the 'during' questionnaires were given, how the questionnaire was answered and what its items were, and whether there was practice or habituation. The colour-preference analysis reports F(1, 18) and F(4, 72), error degrees of freedom that imply 19 subjects, and the gamma-abundance test reports F(5, 55), which implies 12, against the 16 stated (the CNV tests, F(1, 15), fit 16). The shock hand is a between-subjects factor (8 per group), so each coherence map rests on 8 subjects. Timing: stimulus duration 3 s (each colored light, CS+ and CS-); stimulus duration 10 ms (the shock); onset to onset 3000 ms (light onset to shock onset); between trials 4 s. Answers asked besides the conditioning: a colour-preference questionnaire for the two colours (red and green) was filled in before, during and at the end of acquisition and during and at the end of extinction (the former report_after answer, rating)."
     }
   ]
 }

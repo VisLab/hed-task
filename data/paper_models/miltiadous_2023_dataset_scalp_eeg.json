@@ -118,15 +118,7 @@
         ],
         "reasoning": "The participant sits at rest with the eyes closed throughout the recording, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold a state. The README says the recording followed the clinical protocol with the participant seated and eyes closed, which implies an instruction to close the eyes and rest, so this is instructed rest and not Be observed, even though it was recorded in a hospital. No fixation mark is involved, so it is not Fixate."
       },
-      "rules": {
-        "attention_instruction": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [

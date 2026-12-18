@@ -838,8 +838,8 @@
       ],
       "match_type": "related",
       "match_level": "variant",
-      "hedtsk_id": "hedtsk_autobiographical_memory",
-      "hed_variant_id": "hedvar_autobiographical_memory__future_episodic_simulation",
+      "hedtsk_id": "hedtsk_episodic_future_thinking",
+      "hed_variant_id": "hedvar_episodic_future_thinking__cue_word_future_event",
       "also": [
         "hedvar_motor_imagery__visual_imagery_instruction"
       ],
@@ -847,7 +847,7 @@
       "cogpo_row_disagrees": true,
       "notes": "Visual imagery of objects and scenes is not in the catalog; imagining a future event is the nearest.",
       "review": "question",
-      "question": "The CogPO mapping of 2026-09-22 matched Imagined Objects or Scenes Paradigm to nothing in the Catalog; keep the match related to the Future Episodic Simulation variation of the Autobiographical Memory Task?"
+      "question": "The CogPO mapping of 2026-09-22 matched Imagined Objects or Scenes Paradigm to nothing in the Catalog; keep the match related to the Cue-Word Future Event variation of the Episodic Future Thinking Task?"
     },
     {
       "brainmap_class": "Induced Panic",

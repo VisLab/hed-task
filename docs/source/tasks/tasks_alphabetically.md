@@ -1,6 +1,6 @@
 # Tasks and variants alphabetically
 
-All 99 tasks and 565 variants in name order, one sentence each. A
+All 100 tasks and 565 variants in name order, one sentence each. A
 variant links to its row on its task's page. [Tasks by base task](by_base_task.md) lists
 the same variants under their task, and [Tasks by family](tasks_by_family.md) groups the
 tasks by family.
@@ -163,6 +163,7 @@ tasks by family.
 - <a href="hedtsk_serial_reaction_time.html#variation-cross-modal-srtt">Cross-Modal SRTT</a>, variant of [Serial Reaction Time Task](hedtsk_serial_reaction_time.md): The cues are tones of different pitches, each mapped to a key, instead of visual positions, or the sense used for the cues switches between learning and test.
 - <a href="hedtsk_sternberg_item_recognition.html#variation-cross-modal-sternberg">Cross-Modal Sternberg</a>, variant of [Sternberg Item Recognition Task](hedtsk_sternberg_item_recognition.md): The set is shown in one sense and the probe is given in the other, for example seen digits and a spoken probe, so the match has to be made on identity and not on how the item looks or sounds.
 - <a href="hedtsk_autobiographical_memory.html#variation-cue-word-autobiographical-memory">Cue-Word Autobiographical Memory</a>, variant of [Autobiographical Memory Task](hedtsk_autobiographical_memory.md): Generic words such as garden, river or knife are shown one at a time.
+- <a href="hedtsk_episodic_future_thinking.html#variation-cue-word-future-event">Cue-Word Future Event</a>, variant of [Episodic Future Thinking Task](hedtsk_episodic_future_thinking.md): A cue word is presented, and the participant imagines and describes a specific, plausible event in their own future.
 - <a href="hedtsk_go_no_go.html#variation-cued-go-no-go">Cued Go/No-Go</a>, variant of [Go/No-Go Task](hedtsk_go_no_go.md): Before each letter a cue says whether a go or a no-go item is likely; the participant then presses for go items and holds back for no-go items.
 - <a href="hedtsk_task_switching.html#variation-cued-letter-digit-switching">Cued Letter-Digit Switching</a>, variant of [Task Switching Task](hedtsk_task_switching.md): Each trial shows a letter-digit pair such as G3 and a cue that says whether to judge the letter (vowel or consonant) or the digit (odd or even).
 - <a href="hedtsk_directed_forgetting.html#variation-cumulative-directed-forgetting">Cumulative Directed Forgetting</a>, variant of [Directed Forgetting Task](hedtsk_directed_forgetting.md): Several lists are studied in turn, each followed by its own cue to remember or to forget it, and the participant recalls the words of every list in one final test.
@@ -223,7 +224,7 @@ tasks by family.
 - <a href="hedtsk_mental_rotation.html#variation-embodied-motor-assisted-rotation">Embodied/Motor-Assisted Rotation</a>, variant of [Mental Rotation Task](hedtsk_mental_rotation.md): While judging, the participant turns a handle or rotates a hand in the same or the opposite direction as the imagined rotation.
 - <a href="hedtsk_biological_motion_perception.html#variation-emotion-from-body-motion">Emotion from Body Motion</a>, variant of [Biological Motion Perception Task](hedtsk_biological_motion_perception.md): A point-light figure moves in an emotional style, such as happy, sad or angry, and the participant names the emotion from the movement alone.
 - <a href="hedtsk_face_processing.html#variation-emotion-labeling">Emotion Labeling</a>, variant of [Face Processing Task](hedtsk_face_processing.md): Photographs of faces, each showing one of six basic emotions or a neutral expression, appear one at a time and the participant picks the emotion shown from a fixed list.
-- [Emotion Regulation Task](hedtsk_emotion_regulation.md): Viewing of affective material under instructions to regulate the emotional response, or none; self-reported affect, physiological responses and neural activity index emotion regulation.
+- [Emotion Regulation Task](hedtsk_emotion_regulation.md): Viewing of affective material under instructions to regulate the emotional response; self-reported affect, physiological responses and neural activity index emotion regulation.
 - <a href="hedtsk_eriksen_flanker.html#variation-emotion-in-context">Emotion-in-Context</a>, variant of [Eriksen Flanker Task](hedtsk_eriksen_flanker.md): A face showing an emotion is shown together with a body posture or a scene that shows the same emotion or a different one.
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-emotion-induced-blindness">Emotion-Induced Blindness</a>, variant of [Rapid Serial Visual Presentation Task](hedtsk_rapid_serial_visual_presentation.md): A stream of pictures is shown rapidly, with one target picture.
 - <a href="hedtsk_anti_saccade.html#variation-emotional-anti-saccade">Emotional Anti-Saccade</a>, variant of [Anti-Saccade Task](hedtsk_anti_saccade.md): The stimulus that appears in the periphery is an emotional face or picture instead of a dot, and the participant looks to the mirror-opposite side.
@@ -240,6 +241,7 @@ tasks by family.
 - <a href="hedtsk_think_no_think.html#variation-emotional-tnt">Emotional TNT</a>, variant of [Think/No-Think Task](hedtsk_think_no_think.md): Participants learn pairs of unpleasant or neutral words, or of faces and disturbing scenes, and then try to recall or to suppress the partners when shown the cues.
 - <a href="hedtsk_source_memory.html#variation-encoding-task-source-monitoring">Encoding Task Source Monitoring</a>, variant of [Source Memory Task](hedtsk_source_memory.md): Each item is studied under one of two judgments, such as pleasantness or letter count, and the participant later says which judgment was made on it.
 - <a href="hedtsk_body_ownership_illusion.html#variation-enfacement-illusion">Enfacement Illusion</a>, variant of [Body Ownership Illusion Task](hedtsk_body_ownership_illusion.md): The participant's face is stroked while they watch a video of another person's face being stroked in time or out of time.
+- [Episodic Future Thinking Task](hedtsk_episodic_future_thinking.md): Given a cue, the participant imagines a specific event that could happen in their own future, and describes or rates the event.
 - <a href="hedtsk_operation_span.html#variation-equation-letter-span">Equation-Letter Span</a>, variant of [Operation Span Task](hedtsk_operation_span.md): The participant sees a simple equation such as (2 x 3) + 1 = 8 and clicks whether it is true or false, and then sees a letter to remember.
 - [Eriksen Flanker Task](hedtsk_eriksen_flanker.md): Responding to a central target while ignoring flanking items that agree with it, conflict with it or are neutral; the cost of conflicting flankers measures selective attention.
 - <a href="hedtsk_dictator_game.html#variation-exit-option">Exit Option</a>, variant of [Dictator Game Task](hedtsk_dictator_game.md): Before dividing the sum, the participant may decline to play and keep a slightly smaller fixed amount, in which case the recipient never learns that a game existed; otherwise the participant divides the sum as usual.
@@ -283,7 +285,6 @@ tasks by family.
 - [Free Recall Task](hedtsk_free_recall.md): Studying a list of items and then recalling them in any order, without cues; the pattern of what is recalled shows how memory is organized and searched.
 - <a href="hedtsk_body_ownership_illusion.html#variation-full-body-illusion-body-swap">Full Body Illusion (Body Swap)</a>, variant of [Body Ownership Illusion Task](hedtsk_body_ownership_illusion.md): Cameras on a mannequin feed a head-mounted display, so the participant sees a mannequin's body where their own should be.
 - <a href="hedtsk_face_processing.html#variation-full-face-vs-eyes-only">Full-Face vs. Eyes-Only</a>, variant of [Face Processing Task](hedtsk_face_processing.md): The participant chooses among the same kind of words for whole faces in one condition and for the eye region alone in another.
-- <a href="hedtsk_autobiographical_memory.html#variation-future-episodic-simulation">Future Episodic Simulation</a>, variant of [Autobiographical Memory Task](hedtsk_autobiographical_memory.md): Given a cue word, the participant imagines and describes a specific, plausible event in their own future instead of recalling one from the past.
 
 ## G
 
@@ -321,7 +322,6 @@ tasks by family.
 - <a href="hedtsk_free_recall.html#variation-immediate-free-recall">Immediate Free Recall</a>, variant of [Free Recall Task](hedtsk_free_recall.md): A list of words is shown one at a time.
 - <a href="hedtsk_picture_naming.html#variation-immediate-picture-naming">Immediate Picture Naming</a>, variant of [Picture Naming Task](hedtsk_picture_naming.md): Line drawings or photographs of common objects appear one at a time and the participant names each one aloud as fast as possible.
 - [Implicit Association Task](hedtsk_implicit_association.md): Sorting items from two concepts and two attributes under pairings that fit or oppose the participant's associations; the difference in speed measures the strength of those associations.
-- <a href="hedtsk_emotion_regulation.html#variation-implicit-emotion-regulation">Implicit Emotion Regulation</a>, variant of [Emotion Regulation Task](hedtsk_emotion_regulation.md): No instruction to regulate is given.
 - [Incentive Delay Task](hedtsk_incentive_delay.md): A cue says what can be won or lost on the trial, and a fast enough response to the target that follows earns it; responses and brain activity after cues that promise something, against neutral cues, show the anticipation of reward.
 - <a href="hedtsk_paired_associates_learning.html#variation-incidental-vs-intentional-encoding">Incidental vs. Intentional Encoding</a>, variant of [Paired Associates Learning Task](hedtsk_paired_associates_learning.md): In one condition the participant rates how well the two words of each pair fit together, not knowing that a memory test will follow.
 - <a href="hedtsk_self_referential_encoding.html#variation-incidental-vs-intentional-encoding">Incidental vs. Intentional Encoding</a>, variant of [Self-Referential Encoding Task](hedtsk_self_referential_encoding.md): The participant judges trait words for whether they describe themselves, and is told that a memory test will follow and to try to remember the words.
@@ -482,6 +482,7 @@ tasks by family.
 - <a href="hedtsk_stroop.html#variation-pictorial-emotional-stroop">Pictorial Emotional Stroop</a>, variant of [Stroop Task](hedtsk_stroop.md): An emotional or neutral picture carries a colored border or tint; the participant names the color and ignores the picture.
 - <a href="hedtsk_delayed_match_to_sample.html#variation-picture-dmts">Picture DMTS</a>, variant of [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md): A picture or pattern is shown and then removed.
 - [Picture Naming Task](hedtsk_picture_naming.md): Naming of pictured items; RT and errors index lexical retrieval and are sensitive to name agreement, frequency and age of acquisition.
+- <a href="hedtsk_affective_picture_viewing.html#variation-picture-viewing-after-a-self-control-prime">Picture Viewing after a Self-Control Prime</a>, variant of [Affective Picture Viewing Task](hedtsk_affective_picture_viewing.md): The participant looks at emotional pictures and rates how they feel, with no instruction to change the feeling.
 - <a href="hedtsk_stroop.html#variation-picture-word-interference">Picture-Word Interference</a>, variant of [Stroop Task](hedtsk_stroop.md): A picture of an object is shown with a written or spoken word, and the participant names the picture aloud and ignores the word.
 - <a href="hedtsk_priming.html#variation-picture-word-priming">Picture-Word Priming</a>, variant of [Priming Task](hedtsk_priming.md): A picture is shown and then a word or nonword, or the reverse, and the participant decides whether the word is real; picture and word are related in meaning or unrelated.
 - [Place Navigation Task](hedtsk_virtual_morris_water_maze.md): Moving through a virtual space to a goal that has to be located from spatial cues; path, latency and search pattern index spatial learning and navigation.
@@ -764,6 +765,7 @@ Directed Forgetting <hedtsk_directed_forgetting>
 Dot-Probe <hedtsk_dot_probe>
 Effort-Based Decision-Making <hedtsk_effort_based_decision_making>
 Emotion Regulation <hedtsk_emotion_regulation>
+Episodic Future Thinking <hedtsk_episodic_future_thinking>
 Eriksen Flanker <hedtsk_eriksen_flanker>
 Face Processing <hedtsk_face_processing>
 False Belief <hedtsk_false_belief>

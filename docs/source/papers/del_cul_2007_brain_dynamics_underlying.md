@@ -36,7 +36,7 @@ A digit (1, 4, 6 or 9) flashes for 16 ms at one of four places around a fixation
 
 **New variant of [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md).** A backward masking task (an alias of the catalog Sensory Masking Task, whose references include this paper) with the target-mask SOA varied in six small steps, but the objective response is a classification of the masked digit against 5 rather than detection, every trial adds a visibility rating, and mask-only trials are mixed in. No variant has the comparison or the rating; Pattern Masking at Threshold has a mask over the target's own place, which this mask does not cover.
 
-The model differs from the base form on 4 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -76,10 +76,6 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 592: 64 at each of SOA 16, 33, 83 and 100 ms, 128 at each of SOA 50 and 66 ms, 80 mask-only | trials | stated | Materials and Methods, Design and procedure: "the subject performed 592 randomly presented trials belonging to six different SOA conditions (64 trials for 16, 33, 83, and 100 ms; 128 for intermediate SOAs 50 and 66 ms, where pilot work led us to anticipate mixed seen and not-seen responses), and one ‘‘mask only’’ condition with no target (80 trials)." |
 | <a href="../tasks/vocabulary.html#setting-number-of-distinct-items">number of distinct items</a> | 4 (the digits 1, 4, 6 and 9) | digits | stated | Materials and Methods, Design and procedure: "The stimuli (the numerals 1, 4, 6, or 9)" |
 | <a href="../tasks/vocabulary.html#setting-number-of-alternatives">number of alternatives</a> | 2 (comparison with 5); 21 cursor positions on the visibility scale | response options | inferred | Materials and Methods, Design and procedure: "The cursor, a vertical rectangle (1.28 3 28), could take 21 contiguous positions on the scale"<br>Fig. 2 caption: "forced-choice comparison of the target numeral with the numeral 5"<br>The 21 positions are stated; two alternatives for the comparison (smaller or larger) follow from the digits used, none of which is 5. |
-
-### Combined games
-
-- report on self, inserted. After the comparison on every trial, including mask-only trials, the participant rates how visible the digit was on a horizontal bar labeled 'not seen' at left and 'maximal visibility' at right, moving a cursor that starts at a random place over 21 positions with two keys and confirming with a third, without time pressure. The rating has no correct answer; ratings above 25% of the scale are counted as seen, and the proportion of seen trials by SOA gives the subjective threshold.
 
 ### Procedure, manipulations and measurements
 
@@ -128,19 +124,18 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an inserted Report on yourself, and that game type has no rule answers, so the model does not say that the rating is graded in 21 steps or that it is also given on trials with no digit; both are only in the note of the combined game and the procedure.
+The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an extra answer of the main game, and the rules cannot say it, so the model does not say that the rating is graded in 21 steps or that it is also given on trials with no digit; both are only in the notes and the procedure.
 
 ### Notes
 
-Not stated in the paper: which keys gave the comparison answer and whether a prompt asked for it; any deadline for the comparison; what participants were told to do for the comparison when no digit was seen or there was none; feedback; the time from the converging dots to the digit and between trials; viewing distance and the sizes of the digits and mask letters; blocks and breaks; the length of the training; payment; whether the participants were told that some trials had no digit. The Methods call the target 'prime' twice ('between the onset of the prime and the onset of the target', 'rate the visibility of the prime'), apparently carried over from earlier work; the model reads both as the target digit. The Methods say four moving dots converge to the fixation cross, while the Fig. 2 caption says the gray dots in the figure were not presented; the model takes the dots to be an animation that ends at the cross. The sizes of the scale and cursor are garbled in the extracted text. Timing: stimulus duration 16 ms (target digit; a blank screen of the same duration on mask-only trials); stimulus duration 250 ms (mask); onset to onset 16, 33, 50, 66, 83 or 100 ms (target to mask); response held back 800 ms (before the comparison response).
+Not stated in the paper: which keys gave the comparison answer and whether a prompt asked for it; any deadline for the comparison; what participants were told to do for the comparison when no digit was seen or there was none; feedback; the time from the converging dots to the digit and between trials; viewing distance and the sizes of the digits and mask letters; blocks and breaks; the length of the training; payment; whether the participants were told that some trials had no digit. The Methods call the target 'prime' twice ('between the onset of the prime and the onset of the target', 'rate the visibility of the prime'), apparently carried over from earlier work; the model reads both as the target digit. The Methods say four moving dots converge to the fixation cross, while the Fig. 2 caption says the gray dots in the figure were not presented; the model takes the dots to be an animation that ends at the cross. The sizes of the scale and cursor are garbled in the extracted text. Timing: stimulus duration 16 ms (target digit; a blank screen of the same duration on mask-only trials); stimulus duration 250 ms (mask); onset to onset 16, 33, 50, 66, 83 or 100 ms (target to mask); response held back 800 ms (before the comparison response). Extra answer (clarity_of_own_perception): After the comparison on every trial, including mask-only trials, the participant rates how visible the digit was on a horizontal bar labeled 'not seen' at left and 'maximal visibility' at right, moving a cursor that starts at a random place over 21 positions with two keys and confirming with a third, without time pressure. The rating has no correct answer; ratings above 25% of the scale are counted as seen, and the proportion of seen trials by SOA gives the subjective threshold.
 
 ## Checker notes
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Masked digit: comparison with 5, then subjective visibility rating: 2 answers are still `assumed`
-- Masked digit: comparison with 5, then subjective visibility rating: 4 differences from the base form of hedtsk_sensory_masking
+- Masked digit: comparison with 5, then subjective visibility rating: 3 differences from the base form of hedtsk_sensory_masking
 - Masked digit: comparison with 5, then subjective visibility rating:   rule rule_asks: 'classify', catalog 'detect'
 - Masked digit: comparison with 5, then subjective visibility rating:   facet stimulus_type: ['letters', 'numbers'], catalog ['shapes']
 - Masked digit: comparison with 5, then subjective visibility rating:   facet trial_structure: ['interleaved_trials', 'self_paced_trials'], catalog ['fixed_time_trials']
-- Masked digit: comparison with 5, then subjective visibility rating:   combined_with: [('report_on_self', 'inserted')], catalog []

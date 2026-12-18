@@ -95,7 +95,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Named items against items reported as on the tip of the tongue and items reported as not known.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-report-on-self">report on self</a> (When naming fails, the player reports their retrieval state and what they partly know)
+    - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-assess-own-state">assess own state</a> (When naming fails, the player reports their retrieval state and what they partly know)
     - Also engages: [Feeling of knowing](../processes/awareness_agency_and_metacognition.md#hed-feeling-of-knowing), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 ```
 

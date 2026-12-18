@@ -395,15 +395,7 @@
         ],
         "reasoning": "The participant keeps an instructed eye state and gaze while the recording runs; the voice prompts say only which state to hold and call for no response, which is Hold a state. An eyes-open block with a fixation cross is rest, not a separate fixation game."
       },
-      "rules": {
-        "attention_instruction": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [

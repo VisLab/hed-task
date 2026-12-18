@@ -21,6 +21,7 @@ hedtsk_directed_forgetting	Directed Forgetting Task	exact	trm_4da87f383435b	dire
 hedtsk_dot_probe	Dot-Probe Task	close	trm_50df0d8dc717b	attention bias	217		1	Atlas names the construct (attention bias) with dot-probe as an alias
 hedtsk_effort_based_decision_making	Effort-Based Decision-Making Task	none						No effort-based entry; value-based decision making is a different construct
 hedtsk_emotion_regulation	Emotion Regulation Task	exact	trm_56bbea82c12bb	Emotion Regulation Task	510		2	510-char definition but zero concepts
+hedtsk_episodic_future_thinking	Episodic Future Thinking Task	none						No Atlas match claimed; Future Events Structured Interview (tsk_5UPYiqtoX3yUf) not checked
 hedtsk_eriksen_flanker	Eriksen Flanker Task	exact	tsk_4a57abb949a4f	Eriksen flanker task	536	7	2	
 hedtsk_face_processing	Face Processing Task	close	trm_50f734f86b11a	Emotion Recognition Task	867	2	3	Atlas Emotion Recognition Task matches the expression forms; Atlas has no face or FFA localizer
 hedtsk_false_belief	False Belief Task	exact	trm_4f2456027809f	false belief task	625	1	3	Duplicated in the Atlas as trm_5845a809e30d5

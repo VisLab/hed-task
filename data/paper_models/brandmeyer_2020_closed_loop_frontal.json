@@ -262,7 +262,7 @@
       "dataset_tasks": [],
       "summary": "The participant sits in front of a screen showing a square and keeps attention on the breath, using one of three taught strategies (sensations at the nostrils, the rise and fall of the abdomen, or silent counting of breaths to 10), and brings attention back to the breath when the mind wanders. The square turns a deeper blue as frontal theta at Fz rises and darker toward black as it falls; the participant tries to keep it saturated blue for as long as possible.",
       "game_type": {
-        "value": "hold_state",
+        "value": "monitor_self",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -275,22 +275,41 @@
             "source": "paper",
             "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
             "quote": "Subjects were also instructed to bring their attention back to their breath (implementing their preferred strategy) in a non-judgmental manner if and when they noticed their mind-wandering, and to use whichever strategy felt most effective in the moment."
-          },
-          {
-            "source": "paper",
-            "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
-            "quote": "Visual feedback of their ongoing EEG FMθ activity was given by means of a colored square (Figure 2)."
           }
         ],
-        "reasoning": "The participant's job is focused-attention meditation on the breath for each 5-min block: one instructed mental state kept for the whole block, with no stimulus calling for a response and nothing reported during it. That is the boundary of hold_state, and the catalog Meditation Task is hold_state. The square is the recorded theta shown back to the participant; it calls for no discrete response, so the feedback is coded under the feedback facet, the closed_loop_use phase and the brain_computer_interface device rather than as a different game. keep_control is not taken: nothing outward (body, vehicle, cursor, game character) is steered, and the square is not moved to a place. imagine_action is not taken: there are no cues for separate imagined acts, and its boundary assigns one state kept through the recording to hold_state."
+        "reasoning": "The participant is told to keep attention on the breath for each 5-minute block and to bring attention back whenever the mind wanders. Attention kept on a signal of the participant's own body, with no answer asked, is Monitor yourself (provisional ruling of 2026-12-17); hold_state with a directed attention instruction is being removed. The square that shows the theta feedback is not a second job: it calls for no discrete response and stays coded under the feedback facet, the closed_loop_use phase and the brain_computer_interface device, as before. If the feedback were coded as a combined game, the entry would have a second game; that is not done here (reported in the recoding note)."
       },
       "rules": {
-        "attention_instruction": {
-          "value": "directed",
+        "attention_on": {
+          "value": "bodily_signal",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "Prior to the initial neurofeedback session, all participants reviewed a set of instructions which included specific strategies for how to engage with and modulate the neurofeedback with the central strategic element centering on breath focus."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "attention on the physical sensations that occur with inhalation and exhalation of air moving in the nostrils, (2) focus their attention on the physical sensations associated with of the rising (inhalation) and falling (exhalation) movement of the abdomen, or (3) they could silently count each breath cycle (inhalation + exhalation = 1) up to 10 and repeat."
+            }
+          ],
+          "reasoning": "The central strategy is focus on the breath: the air at the nostrils, the rise and fall of the abdomen, or silent counting of breaths. All three are attention on a signal of the participant's own body."
+        },
+        "answer_asked": {
+          "value": "none",
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "Focused-attention meditation: attention is kept on the breath."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Neurofeedback Training and Its Implementation",
+              "quote": "Subjects were also instructed to bring their attention back to their breath (implementing their preferred strategy) in a non-judgmental manner if and when they noticed their mind-wandering, and to use whichever strategy felt most effective in the moment."
+            }
+          ],
+          "reasoning": "No answer about the breath is asked during or after a block; the silent counting of breaths is one of the strategies for keeping attention and is not reported."
         }
       },
       "motivators": {

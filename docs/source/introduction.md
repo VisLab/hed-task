@@ -47,7 +47,7 @@ A game is described by five things.
 | Game phases | Does the game have parts beyond its own structure? | None |
 | Game facets | How is the game delivered? | Visual words on a computer screen, answered aloud into a microphone, in fixed-time trials |
 
-There are thirteen game types. Each game type has its own rule questions, and every rule
+There are eighteen game types. Each game type has its own rule questions, and every rule
 has a default answer, the usual way that game is played; a page shows only the answers
 that differ from it. The motivators,
 phases and facets are the same questions for every game type. Every answer comes from

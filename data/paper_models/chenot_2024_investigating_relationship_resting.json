@@ -244,15 +244,7 @@
         ],
         "reasoning": "The participant is told to relax, keep still and stay awake while spontaneous activity is recorded; nothing is presented to be judged and no response is scored. Keeping that state is the whole job, which is Hold a state. The sound that announces each switch of eye state tells the participant what state to hold next, not something to answer. No fixation mark is mentioned, so it is not Fixate."
       },
-      "rules": {
-        "attention_instruction": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [

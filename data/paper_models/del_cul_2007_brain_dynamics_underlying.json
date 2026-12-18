@@ -484,14 +484,6 @@
         }
       ],
       "material": "Single digits (1, 4, 6, 9) flashed for 16 ms at one of four parafoveal places, each followed by a mask of four letters (two M's and two E's) placed around the digit's place, on a black background on a 60-Hz screen; a horizontal visibility scale with a cursor for the rating.",
-      "combined_with": [
-        {
-          "game_type": "report_on_self",
-          "task": "",
-          "how": "inserted",
-          "note": "After the comparison on every trial, including mask-only trials, the participant rates how visible the digit was on a horizontal bar labeled 'not seen' at left and 'maximal visibility' at right, moving a cursor that starts at a random place over 21 positions with two keys and confirming with a third, without time pressure. The rating has no correct answer; ratings above 25% of the scale are counted as seen, and the proportion of seen trials by SOA gives the subjective threshold."
-        }
-      ],
       "procedure": [
         {
           "text": "Four dots move in from the edges of the screen and converge on a central cross, which the participant keeps the eyes on for the whole trial.",
@@ -785,8 +777,9 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an inserted Report on yourself, and that game type has no rule answers, so the model does not say that the rating is graded in 21 steps or that it is also given on trials with no digit; both are only in the note of the combined game and the procedure.",
-      "notes": "Not stated in the paper: which keys gave the comparison answer and whether a prompt asked for it; any deadline for the comparison; what participants were told to do for the comparison when no digit was seen or there was none; feedback; the time from the converging dots to the digit and between trials; viewing distance and the sizes of the digits and mask letters; blocks and breaks; the length of the training; payment; whether the participants were told that some trials had no digit. The Methods call the target 'prime' twice ('between the onset of the prime and the onset of the target', 'rate the visibility of the prime'), apparently carried over from earlier work; the model reads both as the target digit. The Methods say four moving dots converge to the fixation cross, while the Fig. 2 caption says the gray dots in the figure were not presented; the model takes the dots to be an animation that ends at the cross. The sizes of the scale and cursor are garbled in the extracted text. Timing: stimulus duration 16 ms (target digit; a blank screen of the same duration on mask-only trials); stimulus duration 250 ms (mask); onset to onset 16, 33, 50, 66, 83 or 100 ms (target to mask); response held back 800 ms (before the comparison response)."
+      "game_model_limits": "The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an extra answer of the main game, and the rules cannot say it, so the model does not say that the rating is graded in 21 steps or that it is also given on trials with no digit; both are only in the notes and the procedure.",
+      "notes": "Not stated in the paper: which keys gave the comparison answer and whether a prompt asked for it; any deadline for the comparison; what participants were told to do for the comparison when no digit was seen or there was none; feedback; the time from the converging dots to the digit and between trials; viewing distance and the sizes of the digits and mask letters; blocks and breaks; the length of the training; payment; whether the participants were told that some trials had no digit. The Methods call the target 'prime' twice ('between the onset of the prime and the onset of the target', 'rate the visibility of the prime'), apparently carried over from earlier work; the model reads both as the target digit. The Methods say four moving dots converge to the fixation cross, while the Fig. 2 caption says the gray dots in the figure were not presented; the model takes the dots to be an animation that ends at the cross. The sizes of the scale and cursor are garbled in the extracted text. Timing: stimulus duration 16 ms (target digit; a blank screen of the same duration on mask-only trials); stimulus duration 250 ms (mask); onset to onset 16, 33, 50, 66, 83 or 100 ms (target to mask); response held back 800 ms (before the comparison response). Extra answer (clarity_of_own_perception): After the comparison on every trial, including mask-only trials, the participant rates how visible the digit was on a horizontal bar labeled 'not seen' at left and 'maximal visibility' at right, moving a cursor that starts at a random place over 21 positions with two keys and confirming with a third, without time pressure. The rating has no correct answer; ratings above 25% of the scale are counted as seen, and the proportion of seen trials by SOA gives the subjective threshold.",
+      "combined_with": []
     }
   ]
 }

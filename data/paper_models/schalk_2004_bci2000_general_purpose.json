@@ -1196,15 +1196,7 @@
         ],
         "reasoning": "Each baseline run has a set eye state and no target or task, so the participant holds an instructed state while the recording runs. The instruction itself is not given; that eyes were to be open in one run and closed in the other implies one was given."
       },
-      "rules": {
-        "attention_instruction": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [

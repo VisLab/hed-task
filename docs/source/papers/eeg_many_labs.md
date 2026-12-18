@@ -88,7 +88,6 @@ Amodio, D. M., Master, S. L., Yee, C. M., & Taylor, S. E. (2008). Neurocognitive
 
 - Game type: Hold a state
 - Catalog: base form of [Rest Task](../tasks/hedtsk_rest.md)
-- Rules: attention instruction: none
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: auditory; stimulus type: text; task io device: loudspeaker; trial structure: continuous recording, blocked trials
 - Game model limits: The whole task is Hold a state, which has no rule answers, so the model does not say that the eyes are open for four 1-minute intervals and closed for four, in a counterbalanced order, on the experimenter's instruction over the intercom; that is only in the procedure and the settings.
@@ -691,8 +690,7 @@ Del Cul, A., Baillet, S., & Dehaene, S. (2007). Brain dynamics underlying the no
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: numbers, letters; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials
-- Combined with: Report on yourself (inserted)
-- Game model limits: The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an inserted Report on yourself, and that game type has no rule answers, so the model does not say that the rating is graded in 21 steps or that it is also given on trials with no digit; both are only in the note of the combined game and the procedure.
+- Game model limits: The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an extra answer of the main game, and the rules cannot say it, so the model does not say that the rating is graded in 21 steps or that it is also given on trials with no digit; both are only in the notes and the procedure.
 
 ### Luck, Vogel and Shapiro (1996)
 
@@ -747,16 +745,14 @@ Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events under
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: rapid stream; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: words, letters, shapes; task io device: keys or buttons, computer screen; trial structure: self paced trials, blocked trials, interleaved trials
-- Combined with: Report on yourself (inserted)
-- Game model limits: The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an inserted Report on yourself, and that game type has no rule answers, so the model does not say that the rating is graded in 21 steps or that the second target is absent on some trials; both are only in the procedure and the settings.
+- Game model limits: The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an extra answer of the main game, and the rules cannot say it, so the model does not say that the rating is graded in 21 steps or that the second target is absent on some trials; both are only in the notes, the procedure and the settings.
 
 **Attentional blink with subjective visibility rating, single task (rate T2 only)**
 
-- Game type: Report on yourself
+- Game type: Respond under a rule
 - Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
-- Motivators: incentive: instructions only
-- Facets: stimulus modality: visual; stimulus type: words, letters, shapes; task io device: keys or buttons, computer screen; trial structure: self paced trials, blocked trials, interleaved trials
-- Game model limits: The whole task is Report on yourself, which has no rule answers, so the model does not say that the item rated is the second target of a rapid, masked sequence; that is only in the procedure, the phases and the settings. For the same reason the game type differs from that of the catalog task it is a variant of, the Rapid Serial Visual Presentation Task.
+- Differs from *Attentional blink with subjective visibility rating, dual task (report T1 and rate T2)* in: rule asks: estimate (there: classify); target stimulus rate: balanced (there: frequent)
+- Game model limits: The rule answers describe the visibility rating of the second target but not that the item rated is the second target of a rapid, masked sequence; that is only in the procedure, the phases and the settings. The game type differs from that of the catalog task it is a variant of, the Rapid Serial Visual Presentation Task, only in the rule answers.
 
 ## Working memory
 
@@ -833,7 +829,7 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 
 **Pain threshold determination (method of limits)**
 
-- Game type: Report on yourself
+- Game type: Assess your own state
 - Catalog: new task; no catalog task is near
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: somatic; stimulus type: electrical, pain; task io device: stimulator
@@ -842,9 +838,9 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 
 **Differential classical conditioning with colored room lights and painful shock**
 
-- Game type: Experience passively
+- Game type: Undergo conditioning
 - Catalog: base form of [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md)
-- Rules: instruction: none; report after: rating
+- Rules: what is paired: cue against control; link told: not told
 - Motivators: incentive: outcome; sign: loss; earned by: nothing; what: aversive; real: paid
 - Phases: acquisition, extinction
 - Facets: stimulus modality: visual, somatic; stimulus type: lights, electrical, pain; emotional aspect: emotion induction; task io device: light source, stimulator; trial structure: fixed time trials, interleaved trials

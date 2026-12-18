@@ -14,7 +14,9 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: Participants report on a signal from their own body (counting heartbeats over timed intervals, judging whether outside stimuli coincide with beats, or detecting a load added to breathing). The signal itself is recorded or controlled by the experimenter.
 - Compares: Reports of the internal signal (counts, synchrony judgments, detected loads) against the signal actually recorded or delivered.
-- Game type: <a href="vocabulary.html#game-report-on-self">Report on yourself</a>
+- Game type: <a href="vocabulary.html#game-monitor-self">Monitor yourself</a>
+- Attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily signal</a>
+- Answer asked: Depends on the variation
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
@@ -58,12 +60,14 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-confidence-accuracy-paradigm"></span>Confidence-Accuracy Paradigm
   - On each trial the participant counts their heartbeats over a timed interval, says how many they counted and rates how confident they are in the count.
   - - Compares: Confidence in each report against the accuracy of that report.
+    - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-count">count</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-heartbeat-counting-schandry"></span>Heartbeat Counting (Schandry)
   - Without feeling for a pulse, the participant silently counts their own heartbeats during timed intervals, such as 25, 35 and 45 seconds, and reports each count. The real heartbeats are recorded.
   - - Compares: Counted heartbeats against recorded heartbeats.
+    - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-count">count</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
@@ -71,6 +75,7 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-heartbeat-discrimination-whitehead"></span>Heartbeat Discrimination (Whitehead)
   - Tones locked to each heartbeat, either at once or after a delay, are played, and the participant says whether the tones were in time with their heart.
   - - Compares: Tones in time with the heartbeat against delayed tones, in how often they are judged to be in time.
+    - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-compare-with-outside-signal">compare with outside signal</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
@@ -86,6 +91,7 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-respiratory-interoception-variant"></span>Respiratory Interoception Variant
   - The participant breathes through a mouthpiece and says on each breath whether an added resistance made it harder; the load is adjusted until the smallest one they can detect is found.
   - - Compares: Breaths with added resistance against breaths without, in the smallest detectable load.
+    - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-detect-change">detect change</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
@@ -93,7 +99,7 @@ The forms of the task that studies use, each described in full.
 
 ## Studies compared with this task
 
-- [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Observation condition: confidence rating for an observed decision (dataset task label main): new task, compared with the base form; 2 differences (draft model)
+- [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Observation condition: confidence rating for an observed decision (dataset task label main): new task, compared with the base form; 1 difference (draft model)
 
 ## Key references
 

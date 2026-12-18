@@ -182,7 +182,7 @@ The forms of the task that studies use, each described in full.
 ## Studies compared with this task
 
 - [Accou et al. (2024)](../papers/accou_2024_sparrkulee_speech_evoked.md), Flemish matrix test (speech reception threshold in noise; dataset label listeningActive, beh files): the variant "Speech-in-noise"; 3 differences (draft model)
-- [Del Cul et al. (2007)](../papers/del_cul_2007_brain_dynamics_underlying.md), Masked digit: comparison with 5, then subjective visibility rating: new variant; 4 differences (draft model)
+- [Del Cul et al. (2007)](../papers/del_cul_2007_brain_dynamics_underlying.md), Masked digit: comparison with 5, then subjective visibility rating: new variant; 3 differences (draft model)
 - [Mathewson et al. (2009)](../papers/mathewson_2009_prestimulus_alpha_phase.md), Metacontrast masking target detection: base form; 1 difference (draft model)
 
 ## Key references

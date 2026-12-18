@@ -158,15 +158,7 @@
         ],
         "reasoning": "The participant is told to keep still and mentally idle; nothing is presented and nothing is reported, so the whole job is to hold an instructed state."
       },
-      "rules": {
-        "attention_instruction": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [

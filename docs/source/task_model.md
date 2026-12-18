@@ -34,7 +34,7 @@ not say which mental processes the task engages, which is the job of
 
 | Part | The question it answers | How it is recorded |
 |---|---|---|
-| [Game type](#game-type) | What kind of game is the player playing? | One of thirteen types |
+| [Game type](#game-type) | What kind of game is the player playing? | One of eighteen types |
 | [Game rules](#game-rules) | How is this game played? | An answer to every rule question of the game type; a page shows only the answers that differ from the default |
 | [Game motivators](#game-motivators) | Why does the player try? | Answers to five questions, the same for every game type |
 | [Game phases](#game-phases) | Does the game have parts beyond its own structure? | A list of phase names, usually empty |
@@ -43,7 +43,7 @@ not say which mental processes the task engages, which is the job of
 (game-type)=
 ### Game type
 
-The game type says what the player is doing. There are thirteen, and every task has exactly
+The game type says what the player is doing. There are eighteen, and every task has exactly
 one. Each type has a sentence that tells it from the others, given in the "How to tell"
 column: a task is of that type when the sentence is true of it.
 
@@ -69,8 +69,8 @@ distinctive, and a model with no rules shown plays its game in the default way.
 ```{include} _generated/game_rules_table.md
 ```
 
-Three game types (Find the way, Report on yourself and Be observed) have no rule
-questions yet. Few tasks in the catalog are of those types,
+Four game types (Find the way, Assess your own state, Hold a state and Be observed) have no
+rule questions yet. Few tasks in the catalog are of those types,
 and a rule question is added only when it separates tasks that are actually there. As
 more tasks are modeled those types are expected to gain rules.
 
@@ -252,9 +252,9 @@ The form in which the Stroop Task was first published.
 
 A variation of the Pavlovian Conditioning Task.
 
-- **Game type:** Experience passively. No judgment or choice about what is presented
-  is asked and no answer is scored against a correct one; the measure is the reaction
-  to what is presented.
+- **Game type:** Experience passively. No conscious judgment or choice about what is
+  presented is asked and no answer is scored against a correct one; the player's
+  reaction is measured rather than reported by the player.
 - **Game rules:** one stated. *What is the player told to do while it runs?* `none`.
 - **Game motivators:** `incentive` is `outcome`; `sign` is `loss`; `earned_by` is
   `nothing`; `what` is `aversive`; `real` is `paid`. The shock comes whatever the player

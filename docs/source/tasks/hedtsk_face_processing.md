@@ -76,7 +76,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-dimensional-ratings"></span>Dimensional Ratings
   - The participant places each face on continuous scales, such as how pleasant it looks and how aroused, instead of choosing an emotion category.
   - - Compares: Faces showing one emotion against another, in their pleasantness and arousal ratings.
-    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-evaluate">evaluate</a>
     - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>

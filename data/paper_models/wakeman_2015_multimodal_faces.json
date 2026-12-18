@@ -837,7 +837,7 @@
       ],
       "summary": "The participant sees each of the 300 faces from the session again and presses one of three buttons: had not seen the face before the experiment, it looks familiar but they cannot say from where, or they know who it is.",
       "game_type": {
-        "value": "report_on_self",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -855,16 +855,139 @@
             "source": "paper",
             "where": "Methods, M/EEG acquisition",
             "quote": "remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job,"
-          },
-          {
-            "source": "paper",
-            "where": "Methods, M/EEG acquisition",
-            "quote": "a movie they were in, their name etc."
           }
         ],
-        "reasoning": "The rating reports each person's own knowledge of the face before the experiment, which cannot be checked against a correct answer."
+        "reasoning": "After the recording each of the 300 faces is shown again and the participant presses one of three buttons to say whether they had not seen the face before the experiment, it looks familiar, or they know the person. The face is the stimulus and the instructed three-way judgment is applied to it, so the game is Respond under a rule with rule_asks classify (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond under a rule). The boundary of that game type says the answer depends only on the stimulus and the rule, not on earlier material; here it depends on what the participant knew of the person before, so recall_from_life was weighed, but nothing in the paper describes a recall. answer_questionnaire was rejected because the items are shown as trials. The earlier choice, report_on_self, is being removed."
       },
-      "rules": {},
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
+            }
+          ],
+          "reasoning": "Nothing calls for a different answer; the face is shown alone."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
+            }
+          ],
+          "reasoning": "Nothing is described before the face."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "used three buttons to indicate whether"
+            }
+          ],
+          "reasoning": "The answer depends on the face shown and on what the participant knew of the person before the experiment; no item of the session is held for comparison. The knowledge comes from the participant's life, which the boundary of the game type does not name."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
+            }
+          ],
+          "reasoning": "Each of the 300 faces is shown again and rated."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "used three buttons to indicate whether"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "(1) they had not seen the face before the experiment, (2) the face looked familiar, but they could not"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job,"
+            }
+          ],
+          "reasoning": "Three buttons sort each face as not seen before the experiment, familiar, or known (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond under a rule)."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "used three buttons to indicate whether"
+            }
+          ],
+          "reasoning": "The participants were told what the three buttons mean."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "used three buttons to indicate whether"
+            }
+          ],
+          "reasoning": "The same three-way judgment is asked of every face."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
+            }
+          ],
+          "reasoning": "Each face is shown and rated in turn."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
+            }
+          ],
+          "reasoning": "Every face is rated."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -1144,7 +1267,7 @@
         "relation": "unclear",
         "hedtsk_id": "hedtsk_take_questionnaire",
         "hedvar_id": "",
-        "note": "No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (report_on_self, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: experience_passively with report_after rating, folded into FacePerception, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. A reviewer might also choose new_task."
+        "note": "No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (report_on_self, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: experience_passively with report_after rating, folded into FacePerception, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. A reviewer might also choose new_task. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks classify; hedtsk_take_questionnaire is no longer of the same game type and is kept only so that differences are computed."
       },
       "processes": [
         {

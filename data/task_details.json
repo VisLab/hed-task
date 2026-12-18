@@ -111,6 +111,41 @@
           ]
         },
         "material": "Photographs chosen to evoke a single discrete emotion, shown in blocks of one emotion."
+      },
+      {
+        "variant_id": "hedvar_affective_picture_viewing__picture_viewing_after_self_control_prime",
+        "name": "Picture Viewing after a Self-Control Prime",
+        "description": "The participant looks at emotional pictures and rates how they feel, with no instruction to change the feeling. Before the pictures the participant does a task meant to prime self-control, or a recovery period follows each picture. Researchers read a weaker response as emotion regulation that happens without instruction (implicit emotion regulation).",
+        "comparison": "Responses to emotional pictures after a self-control prime, or as the feeling recovers, against responses without them.",
+        "rules": {
+          "instruction": "attend",
+          "report_after": "rating"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli",
+            "explicit_emotion_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "Emotionally evocative pictures, with a self-control prime or a recovery period."
       }
     ],
     "source_task_numbers": [
@@ -7662,12 +7697,12 @@
       "Cognitive Reappraisal Task",
       "ER Task"
     ],
-    "short_definition": "Viewing of affective material under instructions to regulate the emotional response, or none; self-reported affect, physiological responses and neural activity index emotion regulation.",
-    "description": "Participants view emotionally evocative pictures or film clips and either look as they normally would or are asked to change their emotional response, for example by reinterpreting the scene, hiding their reaction, or doing another task; in some forms no instruction is given and regulation is inferred. After each trial they usually rate how they feel, and skin conductance, facial muscle activity and brain activity may be recorded as well. Regulation lowers the reported feeling and changes neural activity: reappraisal raises dorsolateral and ventrolateral prefrontal activity and lowers amygdala activity, which shows top-down prefrontal control of emotion.",
+    "short_definition": "Viewing of affective material under instructions to regulate the emotional response; self-reported affect, physiological responses and neural activity index emotion regulation.",
+    "description": "Participants view emotionally evocative pictures or film clips and either look as they normally would or are asked to change their emotional response, for example by reinterpreting the scene, hiding their reaction, or doing another task. After each trial they usually rate how they feel, and skin conductance, facial muscle activity and brain activity may be recorded as well. Regulation lowers the reported feeling and changes neural activity: reappraisal raises dorsolateral and ventrolateral prefrontal activity and lowers amygdala activity, which shows top-down prefrontal control of emotion.",
     "inclusion_test": {
       "procedure": [
         "Participants view emotionally evocative pictures or clips.",
-        "They are told to regulate their emotional response in a specified way, or to simply attend, or are given no instruction."
+        "They are told to regulate their emotional response in a specified way, or on comparison trials to simply attend."
       ],
       "manipulations": [
         "Regulation strategy (reappraise, distance, suppress, distract, accept, attend)",
@@ -7684,7 +7719,7 @@
       ],
       "comparison": "Emotional responses when the participant regulates their feelings, or is led to, against responses when they simply view."
     },
-    "game_type": "experience_passively",
+    "game_type": "regulate_own_state",
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -7698,8 +7733,8 @@
         "description": "Emotionally evocative pictures, usually negative photographs, are shown. On some trials the participant just looks; on others they are told to reinterpret what they see so that it feels less emotional, for instance seeing a car accident as a scene in a film. After each picture they rate how they feel.",
         "comparison": "Pictures viewed with reappraisal against pictures just looked at, in rated feeling and in physiological and brain responses.",
         "rules": {
-          "instruction": "regulate",
-          "report_after": "rating"
+          "direction": "weaker",
+          "method": "reinterpret"
         },
         "motivators": {
           "incentive": [
@@ -7734,8 +7769,8 @@
         "description": "While a picture is on the screen the participant does a second task, such as mental arithmetic or remembering letters, so that attention is drawn away from the picture; they then rate how they feel.",
         "comparison": "Pictures viewed during a distracting task against pictures viewed alone.",
         "rules": {
-          "instruction": "regulate",
-          "report_after": "rating"
+          "direction": "weaker",
+          "method": "distract"
         },
         "motivators": {
           "incentive": [
@@ -7780,8 +7815,8 @@
         "description": "The participant is told to keep their face and body still, hiding any sign of feeling, while they watch a picture or a film clip.",
         "comparison": "Viewing with the expression held back against viewing freely.",
         "rules": {
-          "instruction": "regulate",
-          "report_after": "rating"
+          "direction": "hide",
+          "method": "keep_still"
         },
         "motivators": {
           "incentive": [
@@ -7817,8 +7852,8 @@
         "description": "The participant chooses which picture or clip to be shown, or ends a clip early, so that they regulate by choosing how much they are exposed rather than by changing how they see what is on screen.",
         "comparison": "Chosen exposure against assigned exposure to emotional material, in how it is chosen and how it feels.",
         "rules": {
-          "instruction": "regulate",
-          "report_after": "rating"
+          "direction": "weaker",
+          "method": "choose_exposure"
         },
         "motivators": {
           "incentive": [
@@ -7857,8 +7892,8 @@
         "description": "The participant is told to make their feeling stronger rather than weaker while they view the picture.",
         "comparison": "Viewing with the instruction to increase the feeling against just looking.",
         "rules": {
-          "instruction": "regulate",
-          "report_after": "rating"
+          "direction": "stronger",
+          "method": "not_named"
         },
         "motivators": {
           "incentive": [
@@ -7889,41 +7924,6 @@
         "candidates": [
           "cand_uncaptured__emotion_regulation_task__up_regulation"
         ]
-      },
-      {
-        "variant_id": "hedvar_emotion_regulation__implicit_emotion_regulation",
-        "name": "Implicit Emotion Regulation",
-        "description": "No instruction to regulate is given. Regulation is inferred from how the participant responds to emotional pictures after a task that primes self-control, or from how the feeling recovers on its own.",
-        "comparison": "Responses to emotional pictures after a self-control prime, or as the feeling recovers, against responses without them.",
-        "rules": {
-          "instruction": "none",
-          "report_after": "rating"
-        },
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "pictures"
-          ],
-          "emotional_aspect": [
-            "emotional_stimuli",
-            "explicit_emotion_task"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ]
-        },
-        "material": "Emotionally evocative pictures, with a self-control prime or a recovery period."
       }
     ],
     "source_task_numbers": [
@@ -9188,7 +9188,7 @@
           "cue": "none",
           "reference": "none",
           "response_demand": "always_respond",
-          "rule_asks": "classify",
+          "rule_asks": "evaluate",
           "rule_source": "instructed",
           "rule_stability": "fixed",
           "temporal_structure": "discrete_trials",
@@ -12298,7 +12298,7 @@
         ],
         "combined_with": [
           {
-            "game_type": "report_on_self",
+            "game_type": "assess_own_state",
             "how": "inserted",
             "note": "A thought probe interrupts the stream."
           }
@@ -23316,9 +23316,10 @@
       ],
       "comparison": "Responses to the cue that predicts the unpleasant event against responses to a cue that does not."
     },
-    "game_type": "experience_passively",
+    "game_type": "undergo_conditioning",
     "rules": {
-      "instruction": "none"
+      "what_is_paired": "cue_against_control",
+      "link_told": "not_told"
     },
     "motivators": {
       "incentive": [
@@ -23341,8 +23342,8 @@
         "description": "A neutral shape or tone (the CS+) is repeatedly followed by a mild shock or a loud noise, and a second cue (the CS-) never is. In a later phase the CS+ is shown without the shock and the fear response fades.",
         "comparison": "Responses to the CS+ against the CS- during acquisition, and to the CS+ early against late in extinction.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "what_is_paired": "cue_against_control",
+          "link_told": "not_told"
         },
         "motivators": {
           "incentive": [
@@ -23389,8 +23390,8 @@
         "description": "No single cue predicts the shock. It comes at unpredictable times in one of two settings, such as two pictured scenes, so the setting itself comes to signal it, and fear is measured in each setting.",
         "comparison": "Fear in the setting where the shock can occur against the setting where it cannot.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "what_is_paired": "setting",
+          "link_told": "not_told"
         },
         "motivators": {
           "incentive": [
@@ -23437,8 +23438,8 @@
         "description": "A day or more after extinction, the extinguished cue is shown again without the shock, to see how much of the extinction is remembered.",
         "comparison": "Fear to the extinguished cue at the later test against fear at the end of extinction.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "what_is_paired": "cue_against_control",
+          "link_told": "not_told"
         },
         "motivators": {
           "incentive": [
@@ -23489,8 +23490,8 @@
         "description": "The cue is paired with the shock in one setting and extinguished in another. It is then shown without the shock back in the original setting or in a new one, where fear returns.",
         "comparison": "Fear to the extinguished cue in the original or a new setting against in the setting where it was extinguished.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "what_is_paired": "cue_against_control",
+          "link_told": "not_told"
         },
         "motivators": {
           "incentive": [
@@ -23540,8 +23541,8 @@
         "description": "After extinction a few unsignalled shocks are given, and the cue is then shown again without a shock, where fear returns.",
         "comparison": "Fear to the cue after the unsignalled shocks against before them.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "what_is_paired": "cue_against_control",
+          "link_told": "not_told"
         },
         "motivators": {
           "incentive": [
@@ -23591,8 +23592,8 @@
         "description": "A day after acquisition a single brief showing of the cue reminds the participant of the pairing, and extinction follows within minutes to hours; a later test shows whether the fear memory has changed.",
         "comparison": "Fear after extinction that begins within the window after the reminder against extinction at other times.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "what_is_paired": "cue_against_control",
+          "link_told": "not_told"
         },
         "motivators": {
           "incentive": [
@@ -23646,8 +23647,8 @@
         "description": "After the cue is paired with the shock, cues that differ from it by graded amounts (for example circles of different sizes) are shown without it, and fear is plotted against how similar each cue is to the original.",
         "comparison": "Fear to cues that differ from the paired cue by increasing amounts.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "what_is_paired": "cue_against_control",
+          "link_told": "not_told"
         },
         "motivators": {
           "incentive": [
@@ -23697,8 +23698,8 @@
         "description": "Some participants are told in advance which cue will be followed by the shock, so the link is given in words, while others learn it only by experiencing the pairings.",
         "comparison": "Fear to the cue in participants told the pairing against participants who learn it by experience.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "what_is_paired": "cue_against_control",
+          "link_told": "told"
         },
         "motivators": {
           "incentive": [
@@ -23748,8 +23749,8 @@
         "description": "Two cues, such as a light and a tone, are presented together before the shock, and are later tested alone and as a compound.",
         "comparison": "Fear to each cue alone against fear to the two together.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "what_is_paired": "compound",
+          "link_told": "not_told"
         },
         "motivators": {
           "incentive": [
@@ -24873,7 +24874,7 @@
         },
         "combined_with": [
           {
-            "game_type": "report_on_self",
+            "game_type": "assess_own_state",
             "how": "inserted",
             "note": "When naming fails, the player reports their retrieval state and what they partly know."
           }
@@ -45249,7 +45250,7 @@
       ],
       "comparison": "Reports of the internal signal (counts, synchrony judgments, detected loads) against the signal actually recorded or delivered."
     },
-    "game_type": "report_on_self",
+    "game_type": "monitor_self",
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -45267,6 +45268,10 @@
         "name": "Heartbeat Counting (Schandry)",
         "description": "Without feeling for a pulse, the participant silently counts their own heartbeats during timed intervals, such as 25, 35 and 45 seconds, and reports each count. The real heartbeats are recorded.",
         "comparison": "Counted heartbeats against recorded heartbeats.",
+        "rules": {
+          "attention_on": "bodily_signal",
+          "answer_asked": "count"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45294,6 +45299,10 @@
         "name": "Heartbeat Discrimination (Whitehead)",
         "description": "Tones locked to each heartbeat, either at once or after a delay, are played, and the participant says whether the tones were in time with their heart.",
         "comparison": "Tones in time with the heartbeat against delayed tones, in how often they are judged to be in time.",
+        "rules": {
+          "attention_on": "bodily_signal",
+          "answer_asked": "compare_with_outside_signal"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45331,6 +45340,10 @@
         "name": "Confidence-Accuracy Paradigm",
         "description": "On each trial the participant counts their heartbeats over a timed interval, says how many they counted and rates how confident they are in the count.",
         "comparison": "Confidence in each report against the accuracy of that report.",
+        "rules": {
+          "attention_on": "bodily_signal",
+          "answer_asked": "count"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45358,6 +45371,10 @@
         "name": "Interoceptive Attention Manipulation",
         "description": "In alternating blocks the participant attends to their heartbeat or to an outside tone or display, while heart and brain responses are recorded.",
         "comparison": "Heart and brain responses while attending to the heartbeat against while attending to an outside stimulus.",
+        "rules": {
+          "attention_on": "bodily_signal",
+          "answer_asked": "none"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45393,6 +45410,10 @@
         "name": "Respiratory Interoception Variant",
         "description": "The participant breathes through a mouthpiece and says on each breath whether an added resistance made it harder; the load is adjusted until the smallest one they can detect is found.",
         "comparison": "Breaths with added resistance against breaths without, in the smallest detectable load.",
+        "rules": {
+          "attention_on": "bodily_signal",
+          "answer_asked": "detect_change"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -46053,7 +46074,7 @@
       "Autobiographical Memory Test"
     ],
     "short_definition": "Describing personal events or facts brought to mind by a cue; the specificity, detail and period of what is retrieved index autobiographical memory.",
-    "description": "The participant is given a cue - a word, a sentence, a smell or an interview question - and describes a personal event, or a fact about their own life, that it brings to mind; in one form they imagine a future event instead. The descriptions are scored for how specific and detailed they are and for the period of life they come from. A tendency to give general summaries instead of particular episodes, called overgeneral memory, is a marker of depression and post-traumatic stress.",
+    "description": "The participant is given a cue - a word, a sentence, a smell or an interview question - and describes a personal event, or a fact about their own life, that it brings to mind. The descriptions are scored for how specific and detailed they are and for the period of life they come from. A tendency to give general summaries instead of particular episodes, called overgeneral memory, is a marker of depression and post-traumatic stress. Imagining a future event to the same kind of cue is the Episodic Future Thinking Task, which is often run beside this one.",
     "inclusion_test": {
       "procedure": [
         "The participant is given a cue (a word, a sentence, a smell or an interview question).",
@@ -46076,7 +46097,7 @@
       ],
       "comparison": "Memories cued by one kind of cue or from one period of life (positive against negative words, recent against remote years) against those of another, in how specific and detailed they are."
     },
-    "game_type": "report_on_self",
+    "game_type": "recall_from_life",
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -46093,6 +46114,10 @@
         "name": "Cue-Word Autobiographical Memory",
         "description": "Generic words such as garden, river or knife are shown one at a time. For each word the participant says aloud a personal memory it brings to mind and dates it.",
         "comparison": "Specific memories against general ones, and recent memories against remote ones.",
+        "rules": {
+          "what_is_recalled": "event",
+          "specific_event": "not_required"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -46121,6 +46146,10 @@
         "name": "Autobiographical Memory Test (Williams & Broadbent)",
         "description": "Positive and negative emotion words are shown one at a time. For each word the participant describes an event from one particular day, within a time limit, and each answer is scored as a specific memory, a general one or no memory.",
         "comparison": "Specific events against general or missing ones, for positive against negative cue words.",
+        "rules": {
+          "what_is_recalled": "event",
+          "specific_event": "required"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -46152,6 +46181,10 @@
         "name": "Autobiographical Memory Interview (Kopelman)",
         "description": "An examiner asks spoken questions about the participant's own life in three periods - childhood, early adulthood and recent years - about personal facts such as names and addresses and about particular incidents. Facts and incidents are scored separately.",
         "comparison": "Memory for personal facts against memory for incidents, in each of the three life periods.",
+        "rules": {
+          "what_is_recalled": "event_or_fact",
+          "specific_event": "required"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -46182,6 +46215,10 @@
         "name": "Sentence-Cue Variant",
         "description": "A sentence stem such as 'A time when I felt proud was...' is shown in place of a single word, and the participant completes it with a personal memory.",
         "comparison": "Memories cued by stems that name one kind of event against stems that name another, in specificity and detail.",
+        "rules": {
+          "what_is_recalled": "event",
+          "specific_event": "not_required"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -46210,6 +46247,10 @@
         "name": "Odor-Cued Autobiographical Memory",
         "description": "A smell, in a jar or on a strip, is presented, and the participant describes the personal memory it brings to mind.",
         "comparison": "Memories cued by smells against memories cued by words.",
+        "rules": {
+          "what_is_recalled": "event",
+          "specific_event": "not_required"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -46233,37 +46274,6 @@
         "material": "Odors in jars or on strips.",
         "hed_process_ids": [
           "hed_olfactory_perception"
-        ]
-      },
-      {
-        "variant_id": "hedvar_autobiographical_memory__future_episodic_simulation",
-        "name": "Future Episodic Simulation",
-        "description": "Given a cue word, the participant imagines and describes a specific, plausible event in their own future instead of recalling one from the past.",
-        "comparison": "Imagined future events against remembered past events, in specificity and detail.",
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "words"
-          ],
-          "task_io_device": [
-            "computer_screen",
-            "microphone"
-          ],
-          "trial_structure": [
-            "self_paced_trials",
-            "deadline_trials"
-          ]
-        },
-        "material": "Cue words, each used to recall a past event or to imagine a future one.",
-        "candidates": [
-          "cand_report_on_self__report_of__imagined_future_event"
         ]
       }
     ],
@@ -46479,6 +46489,123 @@
         "url": "https://doi.org/10.3758/bf03211330",
         "oa_status": "bronze",
         "citation_string": "Rubin, D. C., & Schulkind, M. D. (1997). The distribution of autobiographical memories across the lifespan. *Memory & Cognition*, 25(6), 859-866.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "hedtsk_id": "hedtsk_episodic_future_thinking",
+    "canonical_name": "Episodic Future Thinking Task",
+    "aliases": [
+      "Future Episodic Simulation",
+      "Episodic Simulation Task",
+      "Future Event Simulation"
+    ],
+    "short_definition": "Given a cue, the participant imagines a specific event that could happen in their own future, and describes or rates the event.",
+    "description": "The participant is given a cue, usually a word, and imagines one particular event that could plausibly happen in their own future, at a set place and time. The participant then describes the event aloud or rates how vivid and detailed the event was. The descriptions are scored for specificity and detail in the same way as recalled memories. The task is most often run beside the Autobiographical Memory Task, so that imagined future events can be compared with remembered past ones.",
+    "inclusion_test": {
+      "procedure": [
+        "The participant is given a cue, usually a word.",
+        "The participant imagines one specific event that could happen in their own future.",
+        "The participant describes the event, or rates the event for detail and vividness."
+      ],
+      "manipulations": [
+        "Time of the imagined event (near against far future)",
+        "Cue type (word, sentence, picture)",
+        "Cue valence (positive, negative, neutral)",
+        "Whether a past event is recalled on other trials"
+      ],
+      "measurements": [
+        "Specificity and amount of detail of the described event",
+        "Ratings of vividness, detail and emotional intensity",
+        "Time taken to bring the event to mind"
+      ],
+      "comparison": "Imagined future events against remembered past events, or near against far future events, in specificity and detail."
+    },
+    "game_type": "imagine_action",
+    "motivators": {
+      "incentive": [
+        "instructions_only"
+      ]
+    },
+    "task_facets": {},
+    "variants": [
+      {
+        "variant_id": "hedvar_episodic_future_thinking__cue_word_future_event",
+        "name": "Cue-Word Future Event",
+        "description": "A cue word is presented, and the participant imagines and describes a specific, plausible event in their own future.",
+        "comparison": "Imagined future events against remembered past events, in specificity and detail.",
+        "rules": {
+          "imagined_action": "thinking"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "computer_screen",
+            "microphone"
+          ],
+          "trial_structure": [
+            "self_paced_trials",
+            "deadline_trials"
+          ]
+        },
+        "material": "Cue words, each used to recall a past event or to imagine a future one.",
+        "candidates": [
+          "cand_report_on_self__report_of__imagined_future_event"
+        ]
+      }
+    ],
+    "source_task_numbers": [],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "recall_and_recognition",
+        "role": "primary",
+        "confidence": "review",
+        "rationale": "Run beside cued recall of personal memories, though the participant imagines and does not recall"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_episodic_memory",
+      "hed_self_referential_processing"
+    ],
+    "references": [
+      {
+        "title": "Remembering the past and imagining the future: Common and distinct neural substrates during event construction and elaboration",
+        "authors": "Addis, D. R., Wong, A. T., & Schacter, D. L.",
+        "year": 2007,
+        "journal": "Neuropsychologia",
+        "venue": "Neuropsychologia",
+        "venue_type": "journal",
+        "volume": "45",
+        "issue": "7",
+        "pages": "1363-1377",
+        "ids": {
+          "doi": "10.1016/j.neuropsychologia.2006.10.016",
+          "openalex_id": "W2099915326",
+          "pmid": "17126370",
+          "pmcid": null,
+          "s2_id": "b978f372ba65014d60cee1f30a6fd9931a25a849",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/j.neuropsychologia.2006.10.016",
+        "oa_status": "green",
+        "citation_string": "Addis, D. R., Wong, A. T., & Schacter, D. L. (2007). Remembering the past and imagining the future: Common and distinct neural substrates during event construction and elaboration. *Neuropsychologia*, 45(7), 1363-1377.",
         "source": "crossref",
         "confidence": "high",
         "verified_on": "2026-04-20",
@@ -47810,7 +47937,7 @@
       ],
       "comparison": "The judged timing of an action and its effect when the action is the participant's own voluntary one against when it is involuntary, someone else's or does not cause the effect."
     },
-    "game_type": "report_on_self",
+    "game_type": "respond_to_rule",
     "motivators": {},
     "task_facets": {},
     "candidates": [
@@ -47823,6 +47950,17 @@
         "name": "Libet Clock Intentional Binding",
         "description": "A clock hand rotates on a screen. The participant presses a key whenever they choose, and a tone follows after a fixed delay of about a quarter of a second. In separate blocks they report where the clock hand was when they pressed or when they heard the tone.",
         "comparison": "The judged time of the press and of the tone when the press caused the tone against when each occurs alone.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -47854,6 +47992,17 @@
         "name": "Interval Estimation Method",
         "description": "No clock is shown. After each key press and tone, the participant estimates or reproduces the time between them.",
         "comparison": "The judged interval between a voluntary press and its tone against the interval actually used.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -47885,6 +48034,17 @@
         "name": "Involuntary Action Control (TMS)",
         "description": "A magnetic pulse to motor cortex makes the participant's finger move, so the movement is not their decision, and a tone follows after a delay. They report the time of the movement or the tone.",
         "comparison": "The judged timing of an involuntary movement and its tone against a voluntary one.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -47918,6 +48078,17 @@
         "name": "Social Intentional Binding",
         "description": "Another person presses the key, or two people act together, and the participant judges the time of that person's action and of the tone that follows, so the action is someone else's and not their own.",
         "comparison": "The judged timing of an action and its tone when the participant's own action caused the tone against when another person's did.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -47958,6 +48129,17 @@
         "name": "Outcome Valence Manipulation",
         "description": "The key press produces a pleasant, an unpleasant or a neutral sound, or wins or loses money, and the participant judges the time of the press and of its outcome.",
         "comparison": "The judged timing of the press and its outcome for pleasant, unpleasant and neutral outcomes.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
         "motivators": {
           "incentive": [
             "outcome"
@@ -48926,9 +49108,6 @@
         "name": "Resting-State Recording",
         "description": "The participant sits still and relaxed, awake, with eyes closed or open on a fixation cross, for three to ten minutes while spontaneous activity is recorded, with nothing to process and nothing to do.",
         "comparison": "Rest against task blocks, or eyes closed against eyes open.",
-        "rules": {
-          "attention_instruction": "none"
-        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -48951,9 +49130,6 @@
         "name": "Fixation Cross Block",
         "description": "A fixation cross or dot is shown at the center of a blank or static background for the whole block. The participant keeps looking at it and makes no response.",
         "comparison": "Looking at the fixation target during the block against the blocks of other tasks it serves as a baseline for.",
-        "rules": {
-          "attention_instruction": "none"
-        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -49255,7 +49431,7 @@
       ],
       "comparison": "Answers and scale scores of one person or group against another's, or before a task block against after it (there is no contrast between kinds of trial)."
     },
-    "game_type": "report_on_self",
+    "game_type": "answer_questionnaire",
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -49272,6 +49448,9 @@
         "name": "On-Screen Questionnaire",
         "description": "Each item appears on a screen with its response options, and the participant answers with a key press or a tap at their own pace; the time of each answer can be recorded.",
         "comparison": "Answers and scale scores across people or groups, or before against after a task block.",
+        "rules": {
+          "about": "set_by_questionnaire"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -49299,6 +49478,9 @@
         "name": "Interviewer-Administered Questionnaire",
         "description": "An interviewer reads each item aloud and the participant answers in speech, and the interviewer records the answers.",
         "comparison": "Answers given aloud to an interviewer against answers recorded on a screen, or across people or groups.",
+        "rules": {
+          "about": "set_by_questionnaire"
+        },
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -49699,9 +49881,10 @@
       ],
       "comparison": "Meditation against rest or instructed mind wandering in the same people, or practitioners against novices."
     },
-    "game_type": "hold_state",
+    "game_type": "monitor_self",
     "rules": {
-      "attention_instruction": "directed"
+      "attention_on": "bodily_signal",
+      "answer_asked": "none"
     },
     "motivators": {
       "incentive": [
@@ -49719,7 +49902,8 @@
         "description": "The participant sits with eyes closed and keeps attention on the sensations of breathing; when they notice that the mind has wandered they bring attention back to the breath without judging the lapse.",
         "comparison": "Meditation against rest, or against instructed mind wandering.",
         "rules": {
-          "attention_instruction": "directed"
+          "attention_on": "bodily_signal",
+          "answer_asked": "none"
         },
         "motivators": {
           "incentive": [
@@ -49739,7 +49923,8 @@
         "description": "There is no single object of attention; the participant stays aware of whatever thoughts, sounds or sensations arise, without following any of them.",
         "comparison": "Open-monitoring meditation against focused attention, rest or instructed mind wandering.",
         "rules": {
-          "attention_instruction": "directed"
+          "attention_on": "whatever_arises",
+          "answer_asked": "none"
         },
         "motivators": {
           "incentive": [
@@ -49759,7 +49944,8 @@
         "description": "The participant silently repeats a word or phrase and returns to it when attention wanders, instead of attending to the breath.",
         "comparison": "Mantra meditation against rest or against attending to the breath.",
         "rules": {
-          "attention_instruction": "directed"
+          "attention_on": "repeated_phrase",
+          "answer_asked": "none"
         },
         "motivators": {
           "incentive": [
@@ -49779,7 +49965,8 @@
         "description": "The participant brings to mind feelings of goodwill and compassion toward themselves and other people, instead of attending to the breath.",
         "comparison": "Loving-kindness meditation against rest or against attending to the breath.",
         "rules": {
-          "attention_instruction": "directed"
+          "attention_on": "feeling",
+          "answer_asked": "none"
         },
         "motivators": {
           "incentive": [
@@ -49802,7 +49989,8 @@
         "description": "Long-term practitioners are asked to do the practice of their own tradition, so what is done in the block differs between people.",
         "comparison": "Practitioners doing their own practice against novices or against rest.",
         "rules": {
-          "attention_instruction": "directed"
+          "attention_on": "own_practice",
+          "answer_asked": "none"
         },
         "motivators": {
           "incentive": [
@@ -49822,7 +50010,8 @@
         "description": "Recorded spoken instructions lead the participant through the block, instead of a single instruction given before it.",
         "comparison": "Guided meditation against rest or against unguided meditation.",
         "rules": {
-          "attention_instruction": "directed"
+          "attention_on": "as_guided",
+          "answer_asked": "none"
         },
         "motivators": {
           "incentive": [

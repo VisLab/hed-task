@@ -9,7 +9,7 @@ explains the parts.
 
 ## Respond under a rule
 
-A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 38 tasks.
+A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 39 tasks.
 
 ### [AX Continuous Performance](hedtsk_ax_continuous_performance.md)
 
@@ -101,7 +101,7 @@ Base game `respond_to_rule[reference=held_in_mind,rule_asks=detect,target_stimul
 - <a href="hedtsk_face_processing.html#variation-emotion-labeling">Emotion Labeling</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
 - <a href="hedtsk_face_processing.html#variation-dynamic-expressions">Dynamic Expressions</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
 - <a href="hedtsk_face_processing.html#variation-expression-matching">Expression Matching</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
-- <a href="hedtsk_face_processing.html#variation-dimensional-ratings">Dimensional Ratings</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-dimensional-ratings">Dimensional Ratings</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-evaluate">evaluate</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
 - <a href="hedtsk_face_processing.html#variation-eye-region-photographs">Eye-Region Photographs</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
 - <a href="hedtsk_face_processing.html#variation-eye-region-photographs-for-children">Eye-Region Photographs for Children</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
 - <a href="hedtsk_face_processing.html#variation-dynamic-eyes">Dynamic Eyes</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
@@ -121,7 +121,7 @@ Base game `respond_to_rule[response_demand=withhold_on_some]`. *Must the player 
 - <a href="hedtsk_go_no_go.html#variation-reward-punishment-go-no-go">Reward/Punishment Go/No-Go</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a> (base: none)
 - <a href="hedtsk_go_no_go.html#variation-saccadic-go-no-go">Saccadic Go/No-Go</a>
 - <a href="hedtsk_go_no_go.html#variation-digit-sart">Digit SART</a>
-- <a href="hedtsk_go_no_go.html#variation-sart-with-thought-probes">SART with Thought Probes</a> - another game: combined with <a href="vocabulary.html#game-report-on-self">report on self</a> (inserted)
+- <a href="hedtsk_go_no_go.html#variation-sart-with-thought-probes">SART with Thought Probes</a> - another game: combined with <a href="vocabulary.html#game-assess-own-state">assess own state</a> (inserted)
 - <a href="hedtsk_go_no_go.html#variation-perceptual-sart">Perceptual SART</a>
 - <a href="hedtsk_go_no_go.html#variation-sustained-attention-with-response-switching">Sustained Attention with Response Switching</a> - another game: rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a> (base: fixed)
 - <a href="hedtsk_go_no_go.html#variation-child-adapted-sart">Child-Adapted SART</a>
@@ -161,6 +161,16 @@ Base game `respond_to_rule[cue=incentive_cue,rule_asks=detect]`. *Does a cue com
 - <a href="hedtsk_incentive_delay.html#variation-sid-with-personalized-social-stimuli">SID with Personalized Social Stimuli</a>
 - <a href="hedtsk_incentive_delay.html#variation-sid-vs-mid-within-subjects">SID vs. MID within-Subjects</a>
 - <a href="hedtsk_incentive_delay.html#variation-sid-with-real-social-interaction">SID with Real Social Interaction</a>
+
+### [Intentional Binding](hedtsk_intentional_binding.md)
+
+Base game `respond_to_rule[rule_asks=estimate]`. *What does the rule ask about each stimulus?* Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude.
+
+- <a href="hedtsk_intentional_binding.html#variation-libet-clock-intentional-binding">Libet Clock Intentional Binding</a>
+- <a href="hedtsk_intentional_binding.html#variation-interval-estimation-method">Interval Estimation Method</a>
+- <a href="hedtsk_intentional_binding.html#variation-involuntary-action-control-tms">Involuntary Action Control (TMS)</a>
+- <a href="hedtsk_intentional_binding.html#variation-social-intentional-binding">Social Intentional Binding</a>
+- <a href="hedtsk_intentional_binding.html#variation-outcome-valence-manipulation">Outcome Valence Manipulation</a>
 
 ### [Lexical Decision](hedtsk_lexical_decision.md)
 
@@ -247,7 +257,7 @@ Base game `respond_to_rule[rule_asks=identify]`. *What does the rule ask about e
 - <a href="hedtsk_picture_naming.html#variation-immediate-picture-naming">Immediate Picture Naming</a>
 - <a href="hedtsk_picture_naming.html#variation-blocked-cyclic-naming">Blocked-Cyclic Naming</a>
 - <a href="hedtsk_picture_naming.html#variation-object-action-naming">Object + Action Naming</a>
-- <a href="hedtsk_picture_naming.html#variation-tip-of-the-tongue-tot-paradigm">Tip-of-the-Tongue (TOT) Paradigm</a> - another game: combined with <a href="vocabulary.html#game-report-on-self">report on self</a> (inserted)
+- <a href="hedtsk_picture_naming.html#variation-tip-of-the-tongue-tot-paradigm">Tip-of-the-Tongue (TOT) Paradigm</a> - another game: combined with <a href="vocabulary.html#game-assess-own-state">assess own state</a> (inserted)
 - <a href="hedtsk_picture_naming.html#variation-naming-with-phonological-semantic-cues">Naming with Phonological/Semantic Cues</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a> (base: none)
 
 ### [Posner Spatial Cueing](hedtsk_posner_spatial_cueing.md)
@@ -651,6 +661,20 @@ Base game `study_then_test[cycles=learn_to_criterion,studied_material=pairs]`. *
 - <a href="hedtsk_think_no_think.html#variation-tnt-with-intrusion-reporting">TNT with Intrusion Reporting</a>
 - <a href="hedtsk_think_no_think.html#variation-emotional-tnt">Emotional TNT</a>
 
+## Recall from life
+
+The player is given a cue and asked to remember an event or a fact from their own life; what they recall is described and scored, or held in mind while the recording runs. Game type <a href="vocabulary.html#game-recall-from-life">recall from life</a>; 1 task.
+
+### [Autobiographical Memory](hedtsk_autobiographical_memory.md)
+
+Base game `recall_from_life`. Every rule takes the default of the game type.
+
+- <a href="hedtsk_autobiographical_memory.html#variation-cue-word-autobiographical-memory">Cue-Word Autobiographical Memory</a>
+- <a href="hedtsk_autobiographical_memory.html#variation-autobiographical-memory-test-williams-broadbent">Autobiographical Memory Test (Williams &amp; Broadbent)</a> - another game: specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-required">required</a> (base: not required)
+- <a href="hedtsk_autobiographical_memory.html#variation-autobiographical-memory-interview-kopelman">Autobiographical Memory Interview (Kopelman)</a> - another game: specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-required">required</a> (base: not required); what is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event-or-fact">event or fact</a> (base: event)
+- <a href="hedtsk_autobiographical_memory.html#variation-sentence-cue-variant">Sentence-Cue Variant</a>
+- <a href="hedtsk_autobiographical_memory.html#variation-odor-cued-autobiographical-memory">Odor-Cued Autobiographical Memory</a>
+
 ## Choose for a payoff
 
 The player picks an option, sees what it pays or whether it was right, and picks again. Game type <a href="vocabulary.html#game-choose-for-payoff">choose for payoff</a>; 11 tasks.
@@ -928,11 +952,17 @@ Base game `produce_movement[movement=traced_path]`. *What movement is made?* A c
 
 ## Imagine performing an action
 
-On a cue, the player imagines performing an action - moving, speaking, thinking of something - without doing it outwardly. Game type <a href="vocabulary.html#game-imagine-action">imagine action</a>; 1 task.
+On a cue, the player imagines performing an action - moving, speaking, or picturing a scene or an event - and makes no movement or sound. Game type <a href="vocabulary.html#game-imagine-action">imagine action</a>; 2 tasks.
+
+### [Episodic Future Thinking](hedtsk_episodic_future_thinking.md)
+
+Base game `imagine_action`. Same base game as [Motor Imagery Task](hedtsk_motor_imagery.md). Every rule takes the default of the game type.
+
+- <a href="hedtsk_episodic_future_thinking.html#variation-cue-word-future-event">Cue-Word Future Event</a> - another game: imagined action: <a href="vocabulary.html#rule-imagine-action-imagined-action-thinking">thinking</a> (base: moving)
 
 ### [Motor Imagery](hedtsk_motor_imagery.md)
 
-Base game `imagine_action`. Every rule takes the default of the game type.
+Base game `imagine_action`. Same base game as [Episodic Future Thinking Task](hedtsk_episodic_future_thinking.md). Every rule takes the default of the game type.
 
 - <a href="hedtsk_motor_imagery.html#variation-left-right-hand-imagery">Left-Right Hand Imagery</a>
 - <a href="hedtsk_motor_imagery.html#variation-other-body-parts">Other Body Parts</a>
@@ -944,7 +974,7 @@ Base game `imagine_action`. Every rule takes the default of the game type.
 
 ## Experience passively
 
-The player takes in what is presented without making a judgment or a choice about it; the measure is the reaction to it. Game type <a href="vocabulary.html#game-experience-passively">experience passively</a>; 8 tasks.
+The player takes in what is presented without making a conscious judgment or choice about it; the player's reaction is measured rather than reported by the player. Game type <a href="vocabulary.html#game-experience-passively">experience passively</a>; 6 tasks.
 
 ### [Affective Picture Viewing](hedtsk_affective_picture_viewing.md)
 
@@ -952,6 +982,7 @@ Base game `experience_passively`. Every rule takes the default of the game type.
 
 - <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a>
 - <a href="hedtsk_affective_picture_viewing.html#variation-category-specific-selection">Category-Specific Selection</a>
+- <a href="hedtsk_affective_picture_viewing.html#variation-picture-viewing-after-a-self-control-prime">Picture Viewing after a Self-Control Prime</a>
 
 ### [Animated Shapes](hedtsk_animated_shapes.md)
 
@@ -970,17 +1001,6 @@ Base game `experience_passively[instruction=none]`. *What is the player told to 
 - <a href="hedtsk_body_ownership_illusion.html#variation-somatosensory-rubber-hand-illusion">Somatosensory Rubber Hand Illusion</a>
 - <a href="hedtsk_body_ownership_illusion.html#variation-kinesthetic-mirror-illusion">Kinesthetic Mirror Illusion</a>
 - <a href="hedtsk_body_ownership_illusion.html#variation-threat-response-paradigm">Threat Response Paradigm</a>
-
-### [Emotion Regulation](hedtsk_emotion_regulation.md)
-
-Base game `experience_passively[instruction=regulate]`. *What is the player told to do while it runs?* The player is told to change their emotional response to what is presented.
-
-- <a href="hedtsk_emotion_regulation.html#variation-cognitive-reappraisal">Cognitive Reappraisal</a>
-- <a href="hedtsk_emotion_regulation.html#variation-distraction-attentional-deployment">Distraction/Attentional Deployment</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout)
-- <a href="hedtsk_emotion_regulation.html#variation-expressive-suppression">Expressive Suppression</a>
-- <a href="hedtsk_emotion_regulation.html#variation-situation-selection-modification">Situation Selection/Modification</a>
-- <a href="hedtsk_emotion_regulation.html#variation-up-regulation">Up-Regulation</a>
-- <a href="hedtsk_emotion_regulation.html#variation-implicit-emotion-regulation">Implicit Emotion Regulation</a> - another game: instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a> (base: regulate)
 
 ### [Language Comprehension](hedtsk_language_comprehension.md)
 
@@ -1003,20 +1023,6 @@ Base game `experience_passively[instruction=none,report_after=none] + experience
 - <a href="hedtsk_mismatch_negativity.html#variation-phoneme-speech-mmn">Phoneme/Speech MMN</a>
 - <a href="hedtsk_mismatch_negativity.html#variation-visual-mmn-vmmn">Visual MMN (vMMN)</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without <a href="vocabulary.html#game-experience-passively">experience passively</a> (throughout)
 
-### [Pavlovian Conditioning](hedtsk_pavlovian_conditioning.md)
-
-Base game `experience_passively[instruction=none]{acquisition,extinction}`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it. Played in phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>.
-
-- <a href="hedtsk_pavlovian_conditioning.html#variation-differential-fear-conditioning">Differential Fear Conditioning</a>
-- <a href="hedtsk_pavlovian_conditioning.html#variation-contextual-conditioning">Contextual Conditioning</a>
-- <a href="hedtsk_pavlovian_conditioning.html#variation-extinction-recall">Extinction Recall</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
-- <a href="hedtsk_pavlovian_conditioning.html#variation-renewal-context-change">Renewal (Context Change)</a>
-- <a href="hedtsk_pavlovian_conditioning.html#variation-reinstatement">Reinstatement</a>
-- <a href="hedtsk_pavlovian_conditioning.html#variation-reconsolidation-paradigm">Reconsolidation Paradigm</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
-- <a href="hedtsk_pavlovian_conditioning.html#variation-generalization-gradient">Generalization Gradient</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-test">test</a>
-- <a href="hedtsk_pavlovian_conditioning.html#variation-instructed-vs-uninstructed">Instructed vs. Uninstructed</a>
-- <a href="hedtsk_pavlovian_conditioning.html#variation-compound-cs-conditioning">Compound CS Conditioning</a>
-
 ### [Unexpected Event](hedtsk_unexpected_event.md)
 
 Base game `experience_passively[instruction=none,report_after=none]`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it. *Is anything asked afterwards?* Nothing is asked afterwards.
@@ -1024,6 +1030,24 @@ Base game `experience_passively[instruction=none,report_after=none]`. *What is t
 - <a href="hedtsk_unexpected_event.html#variation-object-persistence">Object Persistence</a>
 - <a href="hedtsk_unexpected_event.html#variation-false-belief-looking-time">False Belief (Looking Time)</a>
 - <a href="hedtsk_unexpected_event.html#variation-anticipatory-looking">Anticipatory Looking</a>
+
+## Undergo conditioning
+
+The player is given a cue or a setting that is followed, time after time, by a pleasant or unpleasant event such as food or a shock, and comes to react to the cue as a sign that the event is coming; that reaction is measured rather than reported by the player. Game type <a href="vocabulary.html#game-undergo-conditioning">undergo conditioning</a>; 1 task.
+
+### [Pavlovian Conditioning](hedtsk_pavlovian_conditioning.md)
+
+Base game `undergo_conditioning{acquisition,extinction}`. Every rule takes the default of the game type. Played in phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>.
+
+- <a href="hedtsk_pavlovian_conditioning.html#variation-differential-fear-conditioning">Differential Fear Conditioning</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-contextual-conditioning">Contextual Conditioning</a> - another game: what is paired: <a href="vocabulary.html#rule-undergo-conditioning-what-is-paired-setting">setting</a> (base: cue against control)
+- <a href="hedtsk_pavlovian_conditioning.html#variation-extinction-recall">Extinction Recall</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-renewal-context-change">Renewal (Context Change)</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-reinstatement">Reinstatement</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-reconsolidation-paradigm">Reconsolidation Paradigm</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-generalization-gradient">Generalization Gradient</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-test">test</a>
+- <a href="hedtsk_pavlovian_conditioning.html#variation-instructed-vs-uninstructed">Instructed vs. Uninstructed</a> - another game: link told: <a href="vocabulary.html#rule-undergo-conditioning-link-told-told">told</a> (base: not told)
+- <a href="hedtsk_pavlovian_conditioning.html#variation-compound-cs-conditioning">Compound CS Conditioning</a> - another game: what is paired: <a href="vocabulary.html#rule-undergo-conditioning-what-is-paired-compound">compound</a> (base: cue against control)
 
 ## Find the way
 
@@ -1051,69 +1075,70 @@ Base game `navigate`. Same base game as [Place Navigation Task](hedtsk_virtual_m
 
 The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change. Game type <a href="vocabulary.html#game-keep-control">keep control</a>; 0 tasks.
 
-## Report on yourself
+## Assess your own state
 
-The player reports an internal state, a timing, or a memory of their own. Game type <a href="vocabulary.html#game-report-on-self">report on self</a>; 4 tasks.
+The player assesses how they are at this moment - what they feel or experience - and reports that state. Game type <a href="vocabulary.html#game-assess-own-state">assess own state</a>; 0 tasks.
 
-### [Autobiographical Memory](hedtsk_autobiographical_memory.md)
+## Regulate your own state
 
-Base game `report_on_self`. Same base game as [Intentional Binding Task](hedtsk_intentional_binding.md), [Interoceptive Detection Task](hedtsk_interoceptive_detection.md), [Take Questionnaire Task](hedtsk_take_questionnaire.md).
+The player is told to change a state of their own - to make a feeling weaker or stronger, or to hide the feeling - by a method the experimenter names, usually while something that causes the feeling is presented; the state that results is rated by the player or measured. Game type <a href="vocabulary.html#game-regulate-own-state">regulate own state</a>; 1 task.
 
-- <a href="hedtsk_autobiographical_memory.html#variation-cue-word-autobiographical-memory">Cue-Word Autobiographical Memory</a>
-- <a href="hedtsk_autobiographical_memory.html#variation-autobiographical-memory-test-williams-broadbent">Autobiographical Memory Test (Williams &amp; Broadbent)</a>
-- <a href="hedtsk_autobiographical_memory.html#variation-autobiographical-memory-interview-kopelman">Autobiographical Memory Interview (Kopelman)</a>
-- <a href="hedtsk_autobiographical_memory.html#variation-sentence-cue-variant">Sentence-Cue Variant</a>
-- <a href="hedtsk_autobiographical_memory.html#variation-odor-cued-autobiographical-memory">Odor-Cued Autobiographical Memory</a>
-- <a href="hedtsk_autobiographical_memory.html#variation-future-episodic-simulation">Future Episodic Simulation</a>
+### [Emotion Regulation](hedtsk_emotion_regulation.md)
 
-### [Intentional Binding](hedtsk_intentional_binding.md)
+Base game `regulate_own_state`. Every rule takes the default of the game type.
 
-Base game `report_on_self`. Same base game as [Autobiographical Memory Task](hedtsk_autobiographical_memory.md), [Interoceptive Detection Task](hedtsk_interoceptive_detection.md), [Take Questionnaire Task](hedtsk_take_questionnaire.md).
+- <a href="hedtsk_emotion_regulation.html#variation-cognitive-reappraisal">Cognitive Reappraisal</a>
+- <a href="hedtsk_emotion_regulation.html#variation-distraction-attentional-deployment">Distraction/Attentional Deployment</a> - another game: method: <a href="vocabulary.html#rule-regulate-own-state-method-distract">distract</a> (base: reinterpret); combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout)
+- <a href="hedtsk_emotion_regulation.html#variation-expressive-suppression">Expressive Suppression</a> - another game: direction: <a href="vocabulary.html#rule-regulate-own-state-direction-hide">hide</a> (base: weaker); method: <a href="vocabulary.html#rule-regulate-own-state-method-keep-still">keep still</a> (base: reinterpret)
+- <a href="hedtsk_emotion_regulation.html#variation-situation-selection-modification">Situation Selection/Modification</a> - another game: method: <a href="vocabulary.html#rule-regulate-own-state-method-choose-exposure">choose exposure</a> (base: reinterpret)
+- <a href="hedtsk_emotion_regulation.html#variation-up-regulation">Up-Regulation</a> - another game: direction: <a href="vocabulary.html#rule-regulate-own-state-direction-stronger">stronger</a> (base: weaker); method: <a href="vocabulary.html#rule-regulate-own-state-method-not-named">not named</a> (base: reinterpret)
 
-- <a href="hedtsk_intentional_binding.html#variation-libet-clock-intentional-binding">Libet Clock Intentional Binding</a>
-- <a href="hedtsk_intentional_binding.html#variation-interval-estimation-method">Interval Estimation Method</a>
-- <a href="hedtsk_intentional_binding.html#variation-involuntary-action-control-tms">Involuntary Action Control (TMS)</a>
-- <a href="hedtsk_intentional_binding.html#variation-social-intentional-binding">Social Intentional Binding</a>
-- <a href="hedtsk_intentional_binding.html#variation-outcome-valence-manipulation">Outcome Valence Manipulation</a>
+## Answer a questionnaire
 
-### [Interoceptive Detection](hedtsk_interoceptive_detection.md)
-
-Base game `report_on_self`. Same base game as [Autobiographical Memory Task](hedtsk_autobiographical_memory.md), [Intentional Binding Task](hedtsk_intentional_binding.md), [Take Questionnaire Task](hedtsk_take_questionnaire.md).
-
-- <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-counting-schandry">Heartbeat Counting (Schandry)</a>
-- <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-discrimination-whitehead">Heartbeat Discrimination (Whitehead)</a>
-- <a href="hedtsk_interoceptive_detection.html#variation-confidence-accuracy-paradigm">Confidence-Accuracy Paradigm</a>
-- <a href="hedtsk_interoceptive_detection.html#variation-interoceptive-attention-manipulation">Interoceptive Attention Manipulation</a>
-- <a href="hedtsk_interoceptive_detection.html#variation-respiratory-interoception-variant">Respiratory Interoception Variant</a>
+The player is given a set questionnaire - about themselves, another person, the task or a topic - and answers each item in the fixed format of the questionnaire, with no time pressure and no answer that is correct. Game type <a href="vocabulary.html#game-answer-questionnaire">answer questionnaire</a>; 1 task.
 
 ### [Take Questionnaire](hedtsk_take_questionnaire.md)
 
-Base game `report_on_self`. Same base game as [Autobiographical Memory Task](hedtsk_autobiographical_memory.md), [Intentional Binding Task](hedtsk_intentional_binding.md), [Interoceptive Detection Task](hedtsk_interoceptive_detection.md).
+Base game `answer_questionnaire`. Every rule takes the default of the game type.
 
 - <a href="hedtsk_take_questionnaire.html#variation-on-screen-questionnaire">On-Screen Questionnaire</a>
 - <a href="hedtsk_take_questionnaire.html#variation-interviewer-administered-questionnaire">Interviewer-Administered Questionnaire</a>
 
 ## Hold a state
 
-The player keeps a bodily or mental state as instructed while the recording runs. Game type <a href="vocabulary.html#game-hold-state">hold state</a>; 2 tasks.
-
-### [Meditation](hedtsk_meditation.md)
-
-Base game `hold_state[attention_instruction=directed]`. *What is the player told to do with their attention while holding the state?* Attention or thought is directed and kept in a set way: on an object such as the breath or a mantra, on a feeling to cultivate, or in open monitoring of whatever arises (meditation), or on a kind of thought, such as recalling past events (instructed mind wandering).
-
-- <a href="hedtsk_meditation.html#variation-focused-attention-meditation">Focused-Attention Meditation</a>
-- <a href="hedtsk_meditation.html#variation-open-monitoring-meditation">Open Monitoring Meditation</a>
-- <a href="hedtsk_meditation.html#variation-mantra-meditation">Mantra Meditation</a>
-- <a href="hedtsk_meditation.html#variation-loving-kindness-meditation">Loving-Kindness Meditation</a>
-- <a href="hedtsk_meditation.html#variation-practitioner-s-own-practice">Practitioner&#x27;s Own Practice</a>
-- <a href="hedtsk_meditation.html#variation-guided-meditation">Guided Meditation</a>
+The player keeps a bodily or mental state as instructed while the recording runs. Game type <a href="vocabulary.html#game-hold-state">hold state</a>; 1 task.
 
 ### [Rest](hedtsk_rest.md)
 
-Base game `hold_state`. Every rule takes the default of the game type.
+Base game `hold_state`.
 
 - <a href="hedtsk_rest.html#variation-resting-state-recording">Resting-State Recording</a>
 - <a href="hedtsk_rest.html#variation-fixation-cross-block">Fixation Cross Block</a>
+
+## Monitor yourself
+
+The player keeps their attention on something going on in themselves - the breath, the heartbeat, a feeling, or whatever thoughts arise - and brings attention back whenever the mind wanders. The player may be asked for an answer about what the player sensed, such as a count of heartbeats, or may be asked for nothing. Game type <a href="vocabulary.html#game-monitor-self">monitor self</a>; 2 tasks.
+
+### [Interoceptive Detection](hedtsk_interoceptive_detection.md)
+
+Base game `monitor_self[answer_asked=count]`. *What answer about the signal is the player asked for?* The player counts occurrences of the signal, such as heartbeats, and reports the count.
+
+- <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-counting-schandry">Heartbeat Counting (Schandry)</a>
+- <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-discrimination-whitehead">Heartbeat Discrimination (Whitehead)</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-compare-with-outside-signal">compare with outside signal</a> (base: count)
+- <a href="hedtsk_interoceptive_detection.html#variation-confidence-accuracy-paradigm">Confidence-Accuracy Paradigm</a>
+- <a href="hedtsk_interoceptive_detection.html#variation-interoceptive-attention-manipulation">Interoceptive Attention Manipulation</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-none">none</a> (base: count)
+- <a href="hedtsk_interoceptive_detection.html#variation-respiratory-interoception-variant">Respiratory Interoception Variant</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-detect-change">detect change</a> (base: count)
+
+### [Meditation](hedtsk_meditation.md)
+
+Base game `monitor_self`. Every rule takes the default of the game type.
+
+- <a href="hedtsk_meditation.html#variation-focused-attention-meditation">Focused-Attention Meditation</a>
+- <a href="hedtsk_meditation.html#variation-open-monitoring-meditation">Open Monitoring Meditation</a> - another game: attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-whatever-arises">whatever arises</a> (base: bodily signal)
+- <a href="hedtsk_meditation.html#variation-mantra-meditation">Mantra Meditation</a> - another game: attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-repeated-phrase">repeated phrase</a> (base: bodily signal)
+- <a href="hedtsk_meditation.html#variation-loving-kindness-meditation">Loving-Kindness Meditation</a> - another game: attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-feeling">feeling</a> (base: bodily signal)
+- <a href="hedtsk_meditation.html#variation-practitioner-s-own-practice">Practitioner&#x27;s Own Practice</a> - another game: attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-own-practice">own practice</a> (base: bodily signal)
+- <a href="hedtsk_meditation.html#variation-guided-meditation">Guided Meditation</a> - another game: attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-as-guided">as guided</a> (base: bodily signal)
 
 ## Be observed
 

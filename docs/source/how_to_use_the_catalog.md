@@ -16,7 +16,7 @@ Four routes lead to a task page.
   definitions and variation names, so "CWIT", "Stroop" and "color-word interference"
   all reach the Stroop Task.
 - **By the kind of game.** [Tasks by base task](tasks/by_base_task.md) lists the
-  {{ n_tasks }} tasks under the thirteen game types, each with its base game described
+  {{ n_tasks }} tasks under the eighteen game types, each with its base game described
   and its variations linked, and
   [tasks by facet](tasks/by_facet.md) lists, for each facet value, the tasks and
   variations that carry it.

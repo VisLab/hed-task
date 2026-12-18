@@ -125,15 +125,7 @@
         ],
         "reasoning": "The paper calls the recording resting-state, a task-negative state with no stimulus, and the participants are patients and controls tested in a laboratory system, so the rest was asked of them; an instructed rest is Hold a state. The paper never gives the instruction itself or the eye state, so the instruction is inferred, not stated. Nothing in the paper suggests sleep or an uninstructed clinical recording, which would be Be observed."
       },
-      "rules": {
-        "attention_instruction": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [

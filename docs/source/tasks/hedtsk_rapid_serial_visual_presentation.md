@@ -178,8 +178,8 @@ Every variation listed here also has, beyond the base form:
 - [Luck et al. (1996)](../papers/luck_1996_word_meanings_accessed.md), Attentional blink task with semantic probe, experimental condition (report both targets): new variant; 4 differences (draft model)
 - [Luck et al. (1996)](../papers/luck_1996_word_meanings_accessed.md), Attentional blink task with semantic probe, control condition (ignore the first target): new variant; 4 differences (draft model)
 - [Müller et al. (2003)](../papers/muller_2003_sustained_division_attentional.md), Divided spatial attention to two of four symbol streams (SSVEP): new variant; 4 differences (draft model)
-- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, dual task (report T1 and rate T2): new variant; 6 differences (draft model)
-- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, single task (rate T2 only): new variant; 1 difference (draft model)
+- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, dual task (report T1 and rate T2): new variant; 5 differences (draft model)
+- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, single task (rate T2 only): new variant; 5 differences (draft model)
 - [Touryan et al. (2014)](../papers/touryan_2014_estimating_endogenous_changes.md), RSVP image triage task: new variant; 4 differences (draft model)
 
 ## Key references

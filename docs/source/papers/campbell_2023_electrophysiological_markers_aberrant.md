@@ -159,9 +159,9 @@ Pictures of puppies, nature scenes, babies, alcoholic drinks, neutral objects an
 
 ### Relation to the catalog
 
-**Base form of [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md).** Pictures in content categories (including alcohol) rated for pleasantness only; arousal is not rated. The checker's differences are not a different procedure: the response device and trial pacing are not stated (left empty or partly assumed), the sample runs to age 55, and one category is nature scenes. Kept as base_form on that ground; a reviewer may prefer unclear.
+**New task; compared with [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md).** Recoded 2026-12-17 (provisional): the relation was base_form of hedtsk_affective_picture_viewing and no longer holds, because the participant is told to rate how pleasant each picture felt, so the game is assess_own_state and the catalog task is experience_passively (picture viewing, with ratings that may be asked). No catalog task is assess_own_state; hedtsk_affective_picture_viewing is kept as the nearest task so that the differences are computed. Earlier note: Pictures in content categories (including alcohol) rated for pleasantness only; arousal is not rated. The checker's differences are not a different procedure: the response device and trial pacing are not stated (left empty or partly assumed), the sample runs to age 55, and one category is nature scenes. Kept as base_form on that ground; a reviewer may prefer unclear.
 
-The model differs from the base form on 3 answers; they are marked in the table below.
+The model differs from the base form on 1 answer; they are marked in the table below.
 
 ### Game model
 
@@ -172,9 +172,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | Experience passively | inferred | Methods, Beverage image set and participant ratings: "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."<br>The participant looks at each picture and then rates the feeling it gives; no answer is correct, and the rating is the report that follows. This is how the catalog models picture viewing with valence ratings. |
-| Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | attend | assumed | Methods, Beverage image set and participant ratings: "Participants were presented with an image from one of five categories"<br>The paper says only that images were presented; the usual instruction to look at each picture is assumed. |
-| Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-rating">rating</a> (default) | rating | stated | Methods, Beverage image set and participant ratings: "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)." |
+| Game type | **<a href="../tasks/vocabulary.html#game-assess-own-state">Assess your own state</a>** | Experience passively (differs) | inferred | Methods, Beverage image set and participant ratings: "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."<br>Methods, Beverage image set and participant ratings: "Participants were presented with an image from one of five categories: puppies, scenes of nature, babies, alcohol, neutral (e.g., a chair), and negative images (e.g., garbage)."<br>The participant is shown each picture and is told to rate how pleasant they felt it was, from 1 (very unpleasant) to 9 (very pleasant). How pleasant the participant feels is the participant's own state here and now, which the provisional ruling of 2026-12-17 gives to Assess your own state; no rating is correct. The earlier choice, experience_passively with a rating afterwards, no longer holds: a rating asked on each item is a judgment made throughout, not a report that follows. Respond under a rule with rule_asks evaluate (an opinion of the picture) was weighed, because the paper words the rating as how pleasant the image was; it was set aside on the word felt, and the choice is reported as a close call in the recoding note. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is said to be won or lost in the rating task. |
 | Phases | none | none | inferred | A single run of 36 ratings is described. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Methods, Beverage image set and participant ratings: "Participants were presented with an image from one of five categories" |
@@ -240,8 +238,6 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit):   facet stimulus_type: ['pictures', 'value_amounts'], catalog ['game_objects', 'value_amounts']
 - Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit):   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
 - Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit): relation is `new_variant` but no coded part of the job differs; keep it only for a change of job the vocabulary cannot code, said in the note
-- Image rating task: 3 answers are still `assumed`
-- Image rating task: 3 differences from the base form of hedtsk_affective_picture_viewing
-- Image rating task:   facet stimulus_type: ['pictures', 'scenes'], catalog ['pictures']
-- Image rating task:   facet task_io_device: ['computer_screen'], catalog ['computer_screen', 'keys_or_buttons']
-- Image rating task:   facet trial_structure: [], catalog ['fixed_time_trials']
+- Image rating task: 2 answers are still `assumed`
+- Image rating task: 1 differences from the base form of hedtsk_affective_picture_viewing
+- Image rating task:   game_type: 'assess_own_state', catalog 'experience_passively'

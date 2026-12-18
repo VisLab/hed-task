@@ -14,7 +14,13 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: An action, usually a key press, produces a sensory effect, usually a tone, after a short delay. The participant reports the perceived time of the action or of the effect, or the interval between them.
 - Compares: The judged timing of an action and its effect when the action is the participant's own voluntary one against when it is involuntary, someone else's or does not cause the effect.
-- Game type: <a href="vocabulary.html#game-report-on-self">Report on yourself</a>
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-estimate">estimate</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: Depends on the variation
 - Sign: Depends on the variation
 - Earned by: Depends on the variation
@@ -50,6 +56,10 @@ Each variation lists the further processes it engages.
 ## Variations
 
 The forms of the task that studies use, each described in full.
+
+Every variation listed here also has, beyond the base form:
+
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-estimate">estimate</a>
 
 ```{list-table}
 :widths: 20 40 40

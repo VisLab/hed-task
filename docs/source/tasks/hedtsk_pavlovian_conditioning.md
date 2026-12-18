@@ -14,9 +14,9 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: A neutral cue (CS+) is repeatedly paired with an unpleasant event (US, typically a mild shock or a loud noise). Another cue (CS-) is never paired with it. Acquisition is usually followed by extinction (the CS+ presented without the US). Optional: later phases test the retention of extinction, the return of fear after a change of setting or after unsignalled events, the effect of a reminder, or the spread of fear to similar cues.
 - Compares: Responses to the cue that predicts the unpleasant event against responses to a cue that does not.
-- Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
-- Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
-- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
+- Game type: <a href="vocabulary.html#game-undergo-conditioning">Undergo conditioning</a>
+- What is paired: <a href="vocabulary.html#rule-undergo-conditioning-what-is-paired-cue-against-control">cue against control</a>
+- Link told: <a href="vocabulary.html#rule-undergo-conditioning-link-told-not-told">not told</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
 - Sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
 - Earned by: <a href="vocabulary.html#motivator-earned-by-nothing">nothing</a>
@@ -142,7 +142,7 @@ Every variation listed here also has, beyond the base form:
 ## Studies compared with this task
 
 - [Miltner et al. (1999)](../papers/miltner_1999_coherence_gamma_band.md), Differential classical conditioning with colored room lights and painful shock: base form; 3 differences (draft model)
-- [Pavlov et al. (2026)](../papers/pavlov_2026_contingency_awareness_shapes.md), Semantic fear conditioning (dataset label conditioning): new variant; 7 differences (draft model)
+- [Pavlov et al. (2026)](../papers/pavlov_2026_contingency_awareness_shapes.md), Semantic fear conditioning (dataset label conditioning): new variant; 6 differences (draft model)
 
 ## Key references
 

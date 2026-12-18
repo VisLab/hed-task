@@ -5,7 +5,7 @@
 
 **Also known as:** Autobiographical Memory Interview, AMI, Cue-Word Autobiographical Memory Task, Galton-Crovitz Task, Autobiographical Memory Test
 
-The participant is given a cue - a word, a sentence, a smell or an interview question - and describes a personal event, or a fact about their own life, that it brings to mind; in one form they imagine a future event instead. The descriptions are scored for how specific and detailed they are and for the period of life they come from. A tendency to give general summaries instead of particular episodes, called overgeneral memory, is a marker of depression and post-traumatic stress.
+The participant is given a cue - a word, a sentence, a smell or an interview question - and describes a personal event, or a fact about their own life, that it brings to mind. The descriptions are scored for how specific and detailed they are and for the period of life they come from. A tendency to give general summaries instead of particular episodes, called overgeneral memory, is a marker of depression and post-traumatic stress. Imagining a future event to the same kind of cue is the Episodic Future Thinking Task, which is often run beside this one.
 
 ## Base form
 
@@ -14,7 +14,9 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: The participant is given a cue (a word, a sentence, a smell or an interview question). They describe a personal event, or a fact about their own life, that the cue brings to mind. Each description is scored for specificity, detail, emotional content and period of life.
 - Compares: Memories cued by one kind of cue or from one period of life (positive against negative words, recent against remote years) against those of another, in how specific and detailed they are.
-- Game type: <a href="vocabulary.html#game-report-on-self">Report on yourself</a>
+- Game type: <a href="vocabulary.html#game-recall-from-life">Recall from life</a>
+- What is recalled: Depends on the variation
+- Specific event: Depends on the variation
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
@@ -62,6 +64,8 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-autobiographical-memory-interview-kopelman"></span>Autobiographical Memory Interview (Kopelman)
   - An examiner asks spoken questions about the participant's own life in three periods - childhood, early adulthood and recent years - about personal facts such as names and addresses and about particular incidents. Facts and incidents are scored separately.
   - - Compares: Memory for personal facts against memory for incidents, in each of the three life periods.
+    - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event-or-fact">event or fact</a>
+    - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-required">required</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -69,6 +73,8 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-autobiographical-memory-test-williams-broadbent"></span>Autobiographical Memory Test (Williams & Broadbent)
   - Positive and negative emotion words are shown one at a time. For each word the participant describes an event from one particular day, within a time limit, and each answer is scored as a specific memory, a general one or no memory.
   - - Compares: Specific events against general or missing ones, for positive against negative cue words.
+    - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
+    - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-required">required</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -76,18 +82,16 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-cue-word-autobiographical-memory"></span>Cue-Word Autobiographical Memory
   - Generic words such as garden, river or knife are shown one at a time. For each word the participant says aloud a personal memory it brings to mind and dates it.
   - - Compares: Specific memories against general ones, and recent memories against remote ones.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-* - <span id="variation-future-episodic-simulation"></span>Future Episodic Simulation
-  - Given a cue word, the participant imagines and describes a specific, plausible event in their own future instead of recalling one from the past.
-  - - Compares: Imagined future events against remembered past events, in specificity and detail.
+    - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
+    - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not required</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
 * - <span id="variation-odor-cued-autobiographical-memory"></span>Odor-Cued Autobiographical Memory
   - A smell, in a jar or on a strip, is presented, and the participant describes the personal memory it brings to mind.
   - - Compares: Memories cued by smells against memories cued by words.
+    - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
+    - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not required</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-olfactory">olfactory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-odor">odor</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
@@ -95,10 +99,16 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-sentence-cue-variant"></span>Sentence-Cue Variant
   - A sentence stem such as 'A time when I felt proud was...' is shown in place of a single word, and the participant completes it with a personal memory.
   - - Compares: Memories cued by stems that name one kind of event against stems that name another, in specificity and detail.
+    - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
+    - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not required</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
 ```
+
+## Studies compared with this task
+
+- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 4 differences (draft model)
 
 ## Key references
 
@@ -120,4 +130,10 @@ Every variation listed here also has, beyond the base form:
 - BrainMap: [Episodic Recall](https://www.brainmap.org/taxonomy/paradigms/Episodic_Recall.html) (close match, provisional); CogPO: [Episodic Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Episodic_Recall_Paradigm)
 
 - BrainMap: [Trauma Recall](https://www.brainmap.org/taxonomy/paradigms/Trauma_Recall.html) (close match, provisional)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Meditation vs thinking task: [10.82901/nemar.on003969](https://doi.org/10.82901/nemar.on003969)
 

@@ -4,7 +4,7 @@
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-cue">Does a cue come before the target?</a> | `none` | `location_cue`, `incentive_cue`, `rule_cue`, `alerting_cue`, `demand_probability_cue`, `feature_cue` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-reference">Is something held in mind to compare against?</a> | `none` | `held_in_mind` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-response-demand">Must the player ever hold back?</a> | `always_respond` | `withhold_on_some`, `cancel_on_signal`, `covert_response`, `respond_opposite` |
-| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-asks">What does the rule ask about each stimulus?</a> | `classify` | `detect`, `compare`, `localize`, `generate`, `identify`, `count` |
+| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-asks">What does the rule ask about each stimulus?</a> | `classify` | `detect`, `compare`, `localize`, `generate`, `identify`, `count`, `estimate`, `evaluate` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-source">Where does the rule come from?</a> | `instructed` | `hidden_regularity` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-stability">Does the rule change during play?</a> | `fixed` | `changes_by_block`, `shifts_unsignalled`, `switches_on_cue` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-temporal-structure">How is play laid out in time?</a> | `discrete_trials` | `continuous`, `rapid_stream` |
@@ -18,6 +18,8 @@
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-instruction">What is the player told to remember?</a> | `remember_all` | `remember_or_forget_by_cue` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-job">What does the player do while studying?</a> | `view` | `incidental_judgment`, `self_reference_judgment` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-test-form">What form does the test take?</a> | `cued_recall` | `forced_choice`, `free_recall`, `serial_recall`, `old_new`, `old_new_remember_know`, `same_changed`, `source_attribution` |
+| Recall from life | <a href="tasks/vocabulary.html#rule-recall-from-life-what-is-recalled">What is the player asked to remember?</a> | `event` | `fact`, `event_or_fact` |
+| Recall from life | <a href="tasks/vocabulary.html#rule-recall-from-life-specific-event">Must the memory be of one particular event?</a> | `not_required` | `required` |
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-contingency-cue">Does a cue say which payoffs are in force?</a> | `none` | `per_trial_cue`, `change_signal` |
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-contingency-stability">Does what pays change?</a> | `fixed` | `drifting`, `reversal`, `rule_shift` |
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-option-set">What are the options?</a> | `k_hidden_outcome` | `stimulus_pairs`, `two_described`, `one_option_with_stop`, `two_stage`, `stimulus_dependent` |
@@ -38,9 +40,15 @@
 | Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-pacing">What sets the timing of the movement?</a> | `self_paced` | `cued_start`, `externally_paced`, `fastest_possible` |
 | Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-selection">What decides which movement or target?</a> | `fixed` | `cued`, `free_choice`, `demonstrated` |
 | Imagine performing an action | <a href="tasks/vocabulary.html#rule-imagine-action-imagined-action">What kind of action does the player imagine?</a> | `moving` | `speaking`, `thinking` |
-| Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-instruction">What is the player told to do while it runs?</a> | `attend` | `attend_one_source`, `none`, `regulate` |
+| Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-instruction">What is the player told to do while it runs?</a> | `attend` | `attend_one_source`, `none` |
 | Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-report-after">Is anything asked afterwards?</a> | `rating` | `comprehension_question`, `none`, `judgment`, `free_description` |
+| Undergo conditioning | <a href="tasks/vocabulary.html#rule-undergo-conditioning-what-is-paired">What goes with the event?</a> | `cue_against_control` | `one_cue`, `setting`, `compound` |
+| Undergo conditioning | <a href="tasks/vocabulary.html#rule-undergo-conditioning-link-told">Is the player told which cue is followed by the event?</a> | `not_told` | `told` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-thing">What does the player keep under control?</a> | `vehicle` | `own_body`, `cursor`, `game_character` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-dimensions">How many things, or quantities of one thing, does the player control at once?</a> | `one` | `several` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-challenge">What makes keeping control hard?</a> | `hold_steady` | `disturbances`, `sustained_disturbance`, `moving_target`, `hazards_and_goals`, `reach_target` |
-| Hold a state | <a href="tasks/vocabulary.html#rule-hold-state-attention-instruction">What is the player told to do with their attention while holding the state?</a> | `none` | `directed` |
+| Regulate your own state | <a href="tasks/vocabulary.html#rule-regulate-own-state-direction">Which way is the player told to change the state?</a> | `weaker` | `stronger`, `hide` |
+| Regulate your own state | <a href="tasks/vocabulary.html#rule-regulate-own-state-method">By what method is the player told to change the state?</a> | `reinterpret` | `distract`, `keep_still`, `choose_exposure`, `not_named` |
+| Answer a questionnaire | <a href="tasks/vocabulary.html#rule-answer-questionnaire-about">What is the questionnaire about?</a> | `set_by_questionnaire` | `self_now`, `self_in_general`, `another_person`, `task_or_material`, `opinions` |
+| Monitor yourself | <a href="tasks/vocabulary.html#rule-monitor-self-attention-on">What is the player told to keep attention on?</a> | `bodily_signal` | `repeated_phrase`, `feeling`, `whatever_arises`, `own_practice`, `as_guided` |
+| Monitor yourself | <a href="tasks/vocabulary.html#rule-monitor-self-answer-asked">What answer about the signal is the player asked for?</a> | `none` | `count`, `compare_with_outside_signal`, `detect_change` |

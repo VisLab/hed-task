@@ -245,7 +245,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-report-on-self">report on self</a> (A thought probe interrupts the stream)
+    - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-assess-own-state">assess own state</a> (A thought probe interrupts the stream)
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-sustained-attention-with-response-switching"></span>Sustained Attention with Response Switching
   - The rule for the key press changes from time to time during the run, so the participant follows the current rule while still holding back for the rare item.

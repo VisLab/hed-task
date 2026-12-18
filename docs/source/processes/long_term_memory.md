@@ -109,7 +109,7 @@ Processes by which perceptual input is transformed into a memory representation 
 
 Memory for specific events located in a particular place and time and accompanied by autonoetic consciousness.
 
-**Tasks that engage this process:** [Free Recall Task](../tasks/hedtsk_free_recall.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md)
+**Tasks that engage this process:** [Episodic Future Thinking Task](../tasks/hedtsk_episodic_future_thinking.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md)
 
 **Fundamental references**
 

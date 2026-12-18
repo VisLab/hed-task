@@ -3,11 +3,15 @@
 
 A study phase is followed, after minutes or longer, by a test that asks the participant to recall, recognize or attribute studied material; hits, false alarms and their decomposition are the measures.
 
-This family contains 6 tasks.
+This family contains 7 tasks.
 
 ## [Autobiographical Memory](../hedtsk_autobiographical_memory.md)
 
-Describing personal events or facts brought to mind by a cue; the specificity, detail and period of what is retrieved index autobiographical memory. Engages <span class="pop" tabindex="0">4 processes<span class="pop-card"><span><a href="../../processes/long_term_memory.html#hed-autobiographical-memory">Autobiographical memory</a></span><span><a href="../../processes/long_term_memory.html#hed-retrieval">Retrieval</a></span><span><a href="../../processes/long_term_memory.html#hed-recollection">Recollection</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-self-referential-processing">Self-referential processing</a></span></span></span>. <span class="pop" tabindex="0">5 aliases<span class="pop-card"><span>Autobiographical Memory Interview</span><span>AMI</span><span>Cue-Word Autobiographical Memory Task</span><span>Galton-Crovitz Task</span><span>Autobiographical Memory Test</span></span></span>, <span class="pop" tabindex="0">6 variants<span class="pop-card"><span><a href="../hedtsk_autobiographical_memory.html#variation-cue-word-autobiographical-memory">Cue-Word Autobiographical Memory</a></span><span><a href="../hedtsk_autobiographical_memory.html#variation-autobiographical-memory-test-williams-broadbent">Autobiographical Memory Test (Williams &amp; Broadbent)</a></span><span><a href="../hedtsk_autobiographical_memory.html#variation-autobiographical-memory-interview-kopelman">Autobiographical Memory Interview (Kopelman)</a></span><span><a href="../hedtsk_autobiographical_memory.html#variation-sentence-cue-variant">Sentence-Cue Variant</a></span><span><a href="../hedtsk_autobiographical_memory.html#variation-odor-cued-autobiographical-memory">Odor-Cued Autobiographical Memory</a></span><span><a href="../hedtsk_autobiographical_memory.html#variation-future-episodic-simulation">Future Episodic Simulation</a></span></span></span>, also filed under <span class="pop" tabindex="0">1 other family<span class="pop-card"><span><a href="../families/self_report.html">Self-report tasks</a></span></span></span>.
+Describing personal events or facts brought to mind by a cue; the specificity, detail and period of what is retrieved index autobiographical memory. Engages <span class="pop" tabindex="0">4 processes<span class="pop-card"><span><a href="../../processes/long_term_memory.html#hed-autobiographical-memory">Autobiographical memory</a></span><span><a href="../../processes/long_term_memory.html#hed-retrieval">Retrieval</a></span><span><a href="../../processes/long_term_memory.html#hed-recollection">Recollection</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-self-referential-processing">Self-referential processing</a></span></span></span>. <span class="pop" tabindex="0">5 aliases<span class="pop-card"><span>Autobiographical Memory Interview</span><span>AMI</span><span>Cue-Word Autobiographical Memory Task</span><span>Galton-Crovitz Task</span><span>Autobiographical Memory Test</span></span></span>, <span class="pop" tabindex="0">5 variants<span class="pop-card"><span><a href="../hedtsk_autobiographical_memory.html#variation-cue-word-autobiographical-memory">Cue-Word Autobiographical Memory</a></span><span><a href="../hedtsk_autobiographical_memory.html#variation-autobiographical-memory-test-williams-broadbent">Autobiographical Memory Test (Williams &amp; Broadbent)</a></span><span><a href="../hedtsk_autobiographical_memory.html#variation-autobiographical-memory-interview-kopelman">Autobiographical Memory Interview (Kopelman)</a></span><span><a href="../hedtsk_autobiographical_memory.html#variation-sentence-cue-variant">Sentence-Cue Variant</a></span><span><a href="../hedtsk_autobiographical_memory.html#variation-odor-cued-autobiographical-memory">Odor-Cued Autobiographical Memory</a></span></span></span>, also filed under <span class="pop" tabindex="0">1 other family<span class="pop-card"><span><a href="../families/self_report.html">Self-report tasks</a></span></span></span>.
+
+## [Episodic Future Thinking](../hedtsk_episodic_future_thinking.md)
+
+Given a cue, the participant imagines a specific event that could happen in their own future, and describes or rates the event. Engages <span class="pop" tabindex="0">2 processes<span class="pop-card"><span><a href="../../processes/long_term_memory.html#hed-episodic-memory">Episodic memory</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-self-referential-processing">Self-referential processing</a></span></span></span>. <span class="pop" tabindex="0">3 aliases<span class="pop-card"><span>Future Episodic Simulation</span><span>Episodic Simulation Task</span><span>Future Event Simulation</span></span></span>, <span class="pop" tabindex="0">1 variant<span class="pop-card"><span><a href="../hedtsk_episodic_future_thinking.html#variation-cue-word-future-event">Cue-Word Future Event</a></span></span></span>.
 
 ## [Free Recall](../hedtsk_free_recall.md)
 
@@ -29,11 +33,24 @@ Judging recognized items as 'remember' (vivid recollection) or 'know' (familiari
 
 Studying items under distinct sources, then judging each item's source; source accuracy dissociates contextual recollection from item familiarity. Engages <span class="pop" tabindex="0">5 processes<span class="pop-card"><span><a href="../../processes/long_term_memory.html#hed-source-memory">Source memory</a></span><span><a href="../../processes/long_term_memory.html#hed-retrieval">Retrieval</a></span><span><a href="../../processes/long_term_memory.html#hed-recollection">Recollection</a></span><span><a href="../../processes/long_term_memory.html#hed-familiarity">Familiarity</a></span><span><a href="../../processes/awareness_agency_and_metacognition.html#hed-self-monitoring">Self-monitoring</a></span></span></span>. <span class="pop" tabindex="0">4 aliases<span class="pop-card"><span>Source Monitoring Task</span><span>Reality Monitoring Task</span><span>Context Memory Task</span><span>Source Judgment Task</span></span></span>, <span class="pop" tabindex="0">6 variants<span class="pop-card"><span><a href="../hedtsk_source_memory.html#variation-voice-source-memory">Voice Source Memory</a></span><span><a href="../hedtsk_source_memory.html#variation-spatial-source-monitoring">Spatial Source Monitoring</a></span><span><a href="../hedtsk_source_memory.html#variation-temporal-source-monitoring">Temporal Source Monitoring</a></span><span><a href="../hedtsk_source_memory.html#variation-reality-monitoring">Reality Monitoring</a></span><span><a href="../hedtsk_source_memory.html#variation-internal-source-monitoring">Internal Source Monitoring</a></span><span><a href="../hedtsk_source_memory.html#variation-encoding-task-source-monitoring">Encoding Task Source Monitoring</a></span></span></span>.
 
+## Marked for review
+
+A `review` mark means the assignment is a judgement call the curator has flagged for a
+second opinion. On the family an entry is filed under it means "not sure this is the right
+home"; on a cross-listing it means "not sure this belongs here at all". The note names
+the alternative or the doubt. Comments go to the
+[issue tracker](https://github.com/hed-standard/hed-task/issues).
+
+| Task | Membership | Note |
+|---|---|---|
+| [Episodic Future Thinking](../hedtsk_episodic_future_thinking.md) | filed here | Run beside cued recall of personal memories, though the participant imagines and does not recall |
+
 ```{toctree}
 :hidden:
 :maxdepth: 1
 
 Autobiographical Memory <../hedtsk_autobiographical_memory>
+Episodic Future Thinking <../hedtsk_episodic_future_thinking>
 Free Recall <../hedtsk_free_recall>
 Paired Associates Learning <../hedtsk_paired_associates_learning>
 Recognition Memory <../hedtsk_recognition_memory>
