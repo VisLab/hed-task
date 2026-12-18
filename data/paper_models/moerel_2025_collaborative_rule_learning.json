@@ -137,7 +137,7 @@
             "quote": "This means that the stimulus sorting rules were indeed arbitrary, in that different pairs of individuals derived different sets of rules during the communication phase."
           }
         ],
-        "reasoning": "The partners jointly make an arbitrary grouping and must agree on it; nothing is paid and no grouping is correct. Play against another player needs a payoff that depends on the other player's move and a partner with a stake in the outcome; here there is no payoff at all, only an agreement to reach. Solve a puzzle needs an answer that has to be worked out, but any two of the four dimensions give a valid grouping, so there is nothing to solve beyond choosing. Report on yourself and the other types do not describe a joint choice. No game type covers two people cooperating to reach an agreement, so the value is left empty; see not_in_vocabulary."
+        "reasoning": "The partners jointly make an arbitrary grouping and must agree on it; nothing is paid and no grouping is correct. Play against another player needs a payoff that depends on the other player's move and a partner with a stake in the outcome; here there is no payoff at all, only an agreement to reach. Solve a puzzle needs an answer that has to be worked out, but any two of the four dimensions give a valid grouping, so there is nothing to solve beyond choosing. The other game types do not describe a joint choice. No game type covers two people cooperating to reach an agreement, so the value is left empty; see not_in_vocabulary."
       },
       "rules": {},
       "motivators": {

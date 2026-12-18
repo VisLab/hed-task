@@ -66,7 +66,7 @@
   "tasks": [
     {
       "task_label": "Masked digit: comparison with 5, then subjective visibility rating",
-      "experiment": "The only experiment of the paper: one task, run with EEG. On every trial two responses follow the same masked digit, an objective one (comparison with 5) and a subjective one (visibility rating); the rating is modeled as an inserted report_on_self game.",
+      "experiment": "The only experiment of the paper: one task, run with EEG. On every trial two responses follow the same masked digit, an objective one (comparison with 5) and a subjective one (visibility rating); the rating is an extra answer of the main game and is described in the notes.",
       "dataset_tasks": [],
       "summary": "A digit (1, 4, 6 or 9) flashes for 16 ms at one of four places around a fixation cross and is followed, after a delay of 16 to 100 ms, by a mask of four letters (M, M, E, E) around its place; on some trials only the mask appears. After a short wait the participant presses a key to say whether the digit was smaller or larger than 5, then moves a cursor along a bar from 'not seen' to 'maximal visibility' to say how well the digit was seen.",
       "game_type": {
@@ -80,7 +80,7 @@
             "quote": "Following each such stimulus, subjects performed two consecutive tasks: (1) forced-choice comparison of the target numeral with the numeral 5 and (2) evaluation of subjective target visibility using a continuous scale labelled ‘‘not seen’’ at left and ‘‘maximal visibility’’ at right."
           }
         ],
-        "reasoning": "The objective task applies an instructed rule (smaller or larger than 5) to the stimulus just shown, and its answer can be scored, so it is Respond under a rule. The visibility rating has no correct answer and is a report on the participant's own perception; it is the second game of the trial, under combined_with."
+        "reasoning": "The objective task applies an instructed rule (smaller or larger than 5) to the stimulus just shown, and its answer can be scored, so it is Respond under a rule. The visibility rating that follows on the same trial is an extra answer of this game, not a second game; the rating is described in the notes as Extra answer (clarity_of_own_perception)."
       },
       "rules": {
         "competitor": {

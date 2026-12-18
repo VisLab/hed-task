@@ -1412,7 +1412,7 @@
             "quote": "estimated the duration of an interval after reading instructions were displayed as text at the centre of a video screen."
           }
         ],
-        "reasoning": "The box appears and the participant applies an instructed rule - press when the target interval has elapsed - with one response per trial, so Respond under a rule is the closest game type. It does not quite fit: the answer is the timing of the response, not a judgment of the stimulus, and the interval to produce is held from earlier trials rather than read off the stimulus. Report on yourself is for reports that cannot be checked against a correct one, and here the produced time is compared with a set target. The gap is named in not_in_vocabulary."
+        "reasoning": "The box appears and the participant applies an instructed rule - press when the target interval has elapsed - with one response per trial, so Respond under a rule is the closest game type. It does not quite fit: the answer is the timing of the response, not a judgment of the stimulus, and the interval to produce is held from earlier trials rather than read off the stimulus. Assess your own state is for a report of a state that cannot be checked against a correct value, and here the produced time is compared with a set target. The gap is named in not_in_vocabulary."
       },
       "rules": {
         "competitor": {
@@ -2008,7 +2008,7 @@
         {
           "part": "game_type",
           "proposed": "produce_an_interval",
-          "description": "The player makes a response whose timing is the answer: a press when a target interval is judged to have elapsed, or a reproduction of a duration just presented. Defined by the produced time being scored against a target duration. Peak interval timing (this paper) and temporal reproduction tasks fall in it; a timing judgment that cannot be scored stays Report on yourself, and paced tapping to a beat stays Make a movement.",
+          "description": "The player makes a response whose timing is the answer: a press when a target interval is judged to have elapsed, or a reproduction of a duration just presented. Defined by the produced time being scored against a target duration. Peak interval timing (this paper) and temporal reproduction tasks fall in it; a judgment of when or how long something was, given as a report, is Respond under a rule with rule_asks estimate, and paced tapping to a beat stays Make a movement.",
           "evidence": [
             {
               "source": "paper",

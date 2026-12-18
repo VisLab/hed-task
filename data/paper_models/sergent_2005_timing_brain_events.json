@@ -102,7 +102,7 @@
             "quote": "In the dual-task condition only, once the participant had evaluated T2 visibility, they reported whether the central letters of T1 were ‘OO’ (T1 ¼ ‘XOOX’) or ‘XX’ (T1 ¼ ‘OXXO’)."
           }
         ],
-        "reasoning": "The question on the first target applies an instructed rule to what was just shown (are its central letters OO or XX) and its answer can be scored, so the game is Respond under a rule. The visibility rating of the second target has no correct answer and is a report on the participant's own perception; it is the second game of the trial, under combined_with, as in the model of Del Cul et al. (2007)."
+        "reasoning": "The question on the first target applies an instructed rule to what was just shown (are its central letters OO or XX) and its answer can be scored, so the game is Respond under a rule. The visibility rating of the second target, given on the same trial, is an extra answer of this game, not a second game, as in the model of Del Cul et al. (2007); the rating is described in the notes as Extra answer (clarity_of_own_perception)."
       },
       "rules": {
         "competitor": {
@@ -183,7 +183,7 @@
               "quote": "In the dual-task condition only, once the participant had evaluated T2 visibility, they reported whether the central letters of T1 were ‘OO’ (T1 ¼ ‘XOOX’) or ‘XX’ (T1 ¼ ‘OXXO’)."
             }
           ],
-          "reasoning": "The first target is put into one of two categories by its central letters, OO or XX. The visibility rating of the second target is not a rule answer; it is the inserted game under combined_with."
+          "reasoning": "The first target is put into one of two categories by its central letters, OO or XX. The visibility rating of the second target is not a rule answer; the rating is an extra answer, described in the notes."
         },
         "rule_source": {
           "value": "instructed",
@@ -250,7 +250,7 @@
               "quote": "Each trial ended with a question on the visibility of T2 (Q2: visibility scale) using a cursor (small rectangle on the scale) and, in the dual-task condition, a question on T1 (Q1)."
             }
           ],
-          "reasoning": "The first target, the item the rule is about, is shown and asked about on every trial. The second target is present on 60% of the trials; its rating is the inserted game. The standard RSVP form is `rare` because its targets are a few items in a long stream."
+          "reasoning": "The first target, the item the rule is about, is shown and asked about on every trial. The second target is present on 60% of the trials; its rating is an extra answer, described in the notes. The standard RSVP form is `rare` because its targets are a few items in a long stream."
         }
       },
       "motivators": {
