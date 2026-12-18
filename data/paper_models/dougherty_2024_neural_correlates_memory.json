@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Dougherty, M. R., Chang, W., Rudoler, J. H., Katerman, B. S., Halpern, D. J., Bruska, J. P., Diamond, N. B., & Kahana, M. J. (2024). Neural correlates of memory in a naturalistic spatiotemporal context. Journal of Experimental Psychology: Learning, Memory, and Cognition, 50(9), 1404-1420.",
     "doi": "10.1037/xlm0001341",
@@ -341,6 +341,13 @@
           "reasoning": "A virtual town shown on a desktop screen, which the participant moves through."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -829,6 +836,13 @@
           "reasoning": "A virtual town shown on a desktop screen, which the participant moves through."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1588,6 +1602,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults"
@@ -2081,6 +2102,13 @@
           "reasoning": "A virtual town shown on a desktop screen, which the participant moves through."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

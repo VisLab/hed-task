@@ -21,7 +21,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
@@ -78,7 +78,6 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
 * - <span id="variation-ant-i-callejas-et-al"></span>ANT-I (Callejas et al.)
   - The participant reports the direction of a central arrow among flanking arrows. On every trial a warning tone is present or absent and a visual cue that says where the arrows will appear is present or absent, each independently of the other.
@@ -86,7 +85,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 * - <span id="variation-arrow-ant"></span>Arrow ANT
   - A row of five arrows is shown above or below a fixation point. The participant presses a key for the direction of the central arrow while the arrows beside it point the same way or the opposite way. Before the arrows there may be no cue, a cue at the fixation point, cues at both possible places, or a cue at the place where the arrows will appear.
@@ -94,7 +92,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-child-ant"></span>Child ANT
   - A row of cartoon fish is shown and the child presses a key for the direction the central fish faces, as if feeding it, while the fish beside it face the same way or the other way. Trials are slower and the child gets feedback after each one.
   - - Compares: Fish facing the other way against fish facing the same way, and each kind of cue against no cue.
@@ -102,7 +99,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
 ```
 
 ## Key references

@@ -20,7 +20,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
 - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
@@ -78,7 +78,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-    - Population: <a href="vocabulary.html#facet-population-patients">patients</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-patients">patients</a>
     - Also engages: [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
 * - <span id="variation-mid-with-effort-component"></span>MID with Effort Component
   - Instead of one quick press the participant must squeeze a hand grip hard enough, or press a key many times, to earn the cued reward.
@@ -88,7 +88,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-grip-force-device">grip force device</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution), [Effort allocation](../processes/reward_anticipation_and_motivation.md#hed-effort-allocation)
 * - <span id="variation-monetary-incentive-delay"></span>Monetary Incentive Delay
 
@@ -100,7 +99,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
 * - <span id="variation-passive-mid"></span>Passive MID
   - The participant sees the cues and the outcomes but presses nothing; wins and losses follow a preset schedule.
@@ -110,7 +108,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
 * - <span id="variation-sid-vs-mid-within-subjects"></span>SID vs. MID within-Subjects
   - Social and monetary trials are mixed in one session: the cue says whether a face or money is at stake, and a fast press on the target earns it.
@@ -122,7 +119,6 @@ Every variation listed here also has, beyond the base form:
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
     - Also engages: [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 * - <span id="variation-sid-with-personalized-social-stimuli"></span>SID with Personalized Social Stimuli
@@ -135,7 +131,6 @@ Every variation listed here also has, beyond the base form:
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
     - Also engages: [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 * - <span id="variation-sid-with-real-social-interaction"></span>SID with Real Social Interaction
@@ -148,7 +143,6 @@ Every variation listed here also has, beyond the base form:
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>, <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
     - Also engages: [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
 * - <span id="variation-social-incentive-delay"></span>Social Incentive Delay
@@ -161,7 +155,6 @@ Every variation listed here also has, beyond the base form:
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
     - Also engages: [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 ```

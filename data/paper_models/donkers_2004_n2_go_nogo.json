@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Donkers, F. C. L., & van Boxtel, G. J. M. (2004). The N2 in go/no-go tasks reflects conflict monitoring not response inhibition. Brain and Cognition, 56(2), 165-176.",
     "doi": "10.1016/j.bandc.2004.04.005",
@@ -243,7 +243,7 @@
           ],
           "reasoning": "The mapping of colors and directions to responses stays the same within the task. The go probability changes between blocks, which is a change of the trial mix and not of the rule; the other task is modeled as its own entry."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -480,6 +480,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1100,7 +1107,7 @@
           ],
           "reasoning": "The mapping of colors and directions to responses stays the same within the task. The go probability changes between blocks, which is a change of the trial mix and not of the rule; the other task is modeled as its own entry."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -1337,6 +1344,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

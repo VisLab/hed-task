@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Braboszcz, C., Cahn, B. R., Levy, J., Fernandez, M., & Delorme, A. (2017). Increased gamma brainwave amplitude compared to control in three different meditation traditions. PLoS ONE, 12(1), e0170647.",
     "doi": "10.1371/journal.pone.0170647",
@@ -179,15 +179,10 @@
       ],
       "summary": "With eyes closed in a dark room, the participant first pays attention to the breath for 10 minutes. Through the intercom they are then told to switch to their own meditation practice for 10 more minutes: Vipassana meditators do their usual practice (presumably scanning sensations through the body), Himalayan Yoga meditators silently repeat their mantra, Isha meditators practice Shoonya, a conscious non-doing. Controls keep attending to the breath for all 20 minutes.",
       "game_type": {
-        "value": "hold_state",
+        "value": "monitor_self",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
-          {
-            "source": "paper",
-            "where": "Materials and Methods, Procedure",
-            "quote": "They were asked to keep their eyes closed and all lighting in the room was turned off during data collection."
-          },
           {
             "source": "paper",
             "where": "Materials and Methods, Procedure",
@@ -204,15 +199,44 @@
             "quote": "During the meditation condition, control subjects were instructed to remain aware of their breath for the duration of the recording period."
           }
         ],
-        "reasoning": "The participant keeps an instructed mental state, attention on the breath and then a meditative practice, for the whole recording. Nothing is presented that calls for a response and nothing is reported during the block; the ratings come in a separate questionnaire afterwards. That is the boundary of hold_state. imagine_action does not fit: there are no cues calling for an imagined action, only one state held through each 10-minute sub-block, which its boundary assigns to hold_state. The switch from breath focus to the tradition practice after 10 minutes changes the state to be held; it is recorded as a manipulation."
+        "reasoning": "The participant is told where to keep attention: on the breath for the first 10 minutes, then on the practice of their own tradition for the next 10; the control group keeps attention on the breath throughout. Nothing is presented and nothing is answered during the block. Attention kept on a signal of the participant's own body or mind, with no answer asked, is Monitor yourself (provisional ruling of 2026-12-17); hold_state with a directed attention instruction is being removed. The ratings come afterwards, in a separate questionnaire, and are extra answers."
       },
       "rules": {
-        "attention_instruction": {
-          "value": "directed",
+        "attention_on": {
+          "value": "own_practice",
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "Attention is kept on the breath and then on a meditative practice."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "After 10 minutes participants were told ... to practice their regular meditation practices for the remaining 10 minutes"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "In the MED block, participants were first instructed to pay attention to their breathing as to prepare for their meditation practice (breath focus): they were told to focus on noticing the air flowing in and out their noses, or if this was too difficult for them, they were given the alternative of attending to the sensations of their abdomen associated with inhalation and exhalation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Meditation practice, Control subjects",
+              "quote": "During the meditation condition, control subjects were instructed to remain aware of their breath for the duration of the recording period."
+            }
+          ],
+          "reasoning": "The block the paper compares is the practitioner's own practice, the 10 minutes after the breath focus; the catalog variant matched to this entry is the Practitioner's Own Practice. The first 10 minutes are attention on the breath (a bodily signal) for every participant, and the control group keeps to the breath for all 20 minutes, so the value describes the practitioner groups in the second half of the block and not the whole entry."
+        },
+        "answer_asked": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "In the MED block, participants were first instructed to pay attention to their breathing as to prepare for their meditation practice (breath focus): they were told to focus on noticing the air flowing in and out their noses, or if this was too difficult for them, they were given the alternative of attending to the sensations of their abdomen associated with inhalation and exhalation."
+            }
+          ],
+          "reasoning": "Nothing is asked of the participant during the block; ratings of the block come in a questionnaire afterwards."
         }
       },
       "motivators": {
@@ -380,6 +404,13 @@
           "reasoning": "A soundproof laboratory room at the Meditation Research Institute; the ordinary laboratory setting takes no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -730,7 +761,7 @@
       ],
       "summary": "With eyes closed in a dark room, the participant spends 20 minutes deliberately remembering everyday events of their own life, from childhood to the recent past, avoiding emotionally charged ones. After 10 minutes they are told over the intercom to carry on. Nothing is said or reported during the block.",
       "game_type": {
-        "value": "hold_state",
+        "value": "recall_from_life",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -742,23 +773,47 @@
           {
             "source": "paper",
             "where": "Materials and Methods, Procedure",
-            "quote": "after the first 10 minutes participants were told ... to continue doing the instructed mind wandering task for the next 10 minutes."
+            "quote": "They were explicitly told to avoid remembering emotionally charged events."
           },
           {
             "source": "paper",
-            "where": "Introduction",
-            "quote": "we incorporated an instructed mindwandering (IMW) task as a control mental state during which participants were instructed to consistently remember non-emotional autobiographical memories."
+            "where": "Materials and Methods, Procedure",
+            "quote": "They were given a list of potential events to remember before the recording session as examples (the list involved daily childhood life, travels, etc.)."
           }
         ],
-        "reasoning": "The participant keeps an instructed mental activity, recalling non-emotional autobiographical events, for the whole recording, with nothing presented and nothing reported during it. The Discussion describes the same block as letting the mind wander freely through those memories; on either reading it is one instructed state held for the block. That is hold_state. imagine_action (thinking) is not chosen because there are no cues for separate imagined acts: one instruction holds for the whole block, which its boundary assigns to hold_state. report_on_self does not fit because the memories are not reported; the ratings come in a separate questionnaire afterwards."
+        "reasoning": "The participant is told to remember events from their own life, from childhood to the recent past, for the whole block; nothing is said or reported while the recording runs. Remembering an event of the participant's own life is Recall from life (provisional ruling of 2026-12-17), and the game type allows the memory to be held in mind while the recording runs. The paper reads the block as a control state of mind wandering, but what the participant is told to do decides the game; the hint that this is Monitor yourself was set aside because the participant is not told to attend to a signal and bring attention back, but to remember events. The earlier choice, hold_state with a directed attention instruction, is being removed."
       },
       "rules": {
-        "attention_instruction": {
-          "value": "directed",
+        "what_is_recalled": {
+          "value": "event",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "In the instructed mind-wandering blocks, participants were instructed to remember autobiographical events from childhood to the most recent past."
+            }
+          ],
+          "reasoning": "The participants were told to remember autobiographical events; facts about their life are not mentioned."
+        },
+        "specific_event": {
+          "value": "not_required",
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "Thought is directed to recalling autobiographical events."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "In the instructed mind-wandering blocks, participants were instructed to remember autobiographical events from childhood to the most recent past."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "They were given a list of potential events to remember before the recording session as examples (the list involved daily childhood life, travels, etc.)."
+            }
+          ],
+          "reasoning": "The participant is told to remember events over a period of life, with examples such as daily childhood life and travels, and not one event at a particular time and place; any memory of the right kind is accepted."
         }
       },
       "motivators": {
@@ -932,6 +987,13 @@
           "reasoning": "A soundproof laboratory room at the Meditation Research Institute; the ordinary laboratory setting takes no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1143,9 +1205,9 @@
       ],
       "catalog_match": {
         "relation": "new_variant",
-        "hedtsk_id": "hedtsk_rest",
+        "hedtsk_id": "hedtsk_autobiographical_memory",
         "hedvar_id": "",
-        "note": "Rest with the eyes closed in which the content of thought is instructed: recall non-emotional autobiographical events. The catalog Rest Task lists an instruction to let the mind wander as a manipulation, but here the recall is directed, and the authors chose it precisely because plain rest instructions let meditators slip into meditation. Not hedtsk_autobiographical_memory: there the memories are cued and reported, here nothing is reported."
+        "note": "Recoded 2026-12-17 (provisional). The participant is told to remember events from their own life and nothing is described or scored, so the game is Recall from life, the game of hedtsk_autobiographical_memory, with the memory held in mind while the recording runs. The relation was before: new_variant of hedtsk_rest, for rest with the eyes closed in which the content of thought is instructed (the catalog Rest Task lists an instruction to let the mind wander as a manipulation, but here the recall is directed, and the authors chose it because plain rest instructions let meditators slip into meditation). It no longer holds, because Rest is hold_state and this entry is recall_from_life. Not the cued, described form of hedtsk_autobiographical_memory: here no cue is given and nothing is reported. The relation stays new_variant for a change of job that the rules of Recall from life cannot code: the catalog task gives a cue and has the participant describe the memory, which is scored, while here no cue is given, the memories are only held in mind for 20 minutes, and nothing is described or scored."
       },
       "processes": [
         {

@@ -32,6 +32,7 @@ from generators.utils import (
     vocab_link,
     write_page,
 )
+from paper_models import PAPER_ONLY_FACETS
 
 
 def generate(docs_dir: Path, data_dir: Path, tasks: list[dict]) -> int:
@@ -199,12 +200,14 @@ def _by_facet(facets: list[dict], tasks: list[dict]) -> str:
     parts = [
         "# Tasks by facet\n\n",
         "For each facet value, the tasks whose base form carries it and, after them, the\n"
-        "variants that state it (a variant inherits the base form's values for every facet\n"
-        "it does not state). The values are defined on the [game vocabulary](vocabulary.md)\n"
-        "page.\n\n",
+        "variants whose list for the facet is not the base form's. A facet that only the task\n"
+        "models of papers carry is left out. The values are defined on the\n"
+        "[game vocabulary](vocabulary.md) page.\n\n",
     ]
     for f in facets:
         fid = f["facet"]
+        if fid in PAPER_ONLY_FACETS:
+            continue
         parts.append(f"## {facet_label(fid)}\n\n{f['question']}\n\n")
         for v in f["values"]:
             value = v["value"]
@@ -214,6 +217,8 @@ def _by_facet(facets: list[dict], tasks: list[dict]) -> str:
                 for t in tasks
                 for x in t.get("variants") or []
                 if value in (x.get("task_facets") or {}).get(fid, [])
+                # a variation stores every facet list; it is listed where its list is its own
+                and set(x["task_facets"][fid]) != set((t.get("task_facets") or {}).get(fid, []))
             ]
             line = f"- {vocab_link(value, vocab_anchor('facet', fid, value))}: "
             line += ", ".join(std) if std else "no task's base form"

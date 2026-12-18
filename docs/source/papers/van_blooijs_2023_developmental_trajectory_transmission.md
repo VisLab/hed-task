@@ -10,7 +10,7 @@ van Blooijs, D., van den Boom, M. A., van der Aar, J. F., Huiskamp, G. M., Caste
 
 **Datasets:** NEMAR [on004080](https://nemar.org/dataexplorer/detail?dataset_id=on004080); OpenNeuro [ds004080](https://openneuro.org/datasets/ds004080)
 
-**Model file:** `data/paper_models/van_blooijs_2023_developmental_trajectory_transmission.json` (template version 0.6)
+**Model file:** `data/paper_models/van_blooijs_2023_developmental_trajectory_transmission.json` (template version 0.7)
 
 **Sources:**
 

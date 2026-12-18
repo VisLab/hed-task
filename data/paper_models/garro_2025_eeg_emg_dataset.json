@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Garro, F., Fenoglio, E., Ceroni, I., Forsiuk, I., Canepa, M., Mozzon, M., Bruschi, A., Zippo, F., Laffranchi, M., De Michieli, L., Buccelli, S., Chiappalone, M., & Semprini, M. (2025). An EEG-EMG dataset from a standardized reaching task for biomarker research in upper limb assessment. Scientific Data, 12(1), 831.",
     "doi": "10.1038/s41597-025-05042-4",
@@ -373,6 +373,13 @@
           "reasoning": "An ordinary laboratory setting. The platform could be combined with virtual or augmented environments, but the paper does not say this was done for the dataset."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

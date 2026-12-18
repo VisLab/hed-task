@@ -10,19 +10,19 @@ The site is published at **<https://www.hedtags.org/hed-task/>**.
 
 ## Contents
 
-| Section                                                                                     | Description                                                                                 |
-| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| [Introduction](https://www.hedtags.org/hed-task/introduction.html)                          | Why tasks are modeled, the two models in brief, the task catalog, identifiers               |
-| [The task model](https://www.hedtags.org/hed-task/task_model.html)                          | A task as a game: game type, rules, motivators, phases and facets, with worked examples     |
-| [The cognitive process model](https://www.hedtags.org/hed-task/process_model.html)          | What a process is, categories, and what a task-process link claims                          |
-| [The modeling process](https://www.hedtags.org/hed-task/modeling_process.html)              | How a task is modeled step by step, and the template for a paper                            |
-| [How to use the task catalog](https://www.hedtags.org/hed-task/how_to_use_the_catalog.html) | Finding and reading a task page, comparing tasks, tagging a dataset, proposing a change     |
-| [Tasks](https://www.hedtags.org/hed-task/tasks/index.html)                                  | The traditional tasks, each with its game model, inclusion test, variants and process links |
-| [Cognitive processes](https://www.hedtags.org/hed-task/processes/index.html)                | Processes grouped by category, each with definition, references and linked tasks            |
-| [Task-process links](https://www.hedtags.org/hed-task/task_process_links.html)              | The whole task-to-process matrix in both directions                                         |
-| [Methods](https://www.hedtags.org/hed-task/methods/task_criteria/index.html)                | Task and process selection criteria; how the Cognitive Atlas mapping was built              |
-| [Cognitive Atlas](https://www.hedtags.org/hed-task/atlas/what_is_the_cognitive_atlas.html)  | What the Atlas contains, how the Catalog relates to it, and the row-by-row mapping tables   |
-| [CogPO](https://www.hedtags.org/hed-task/cogpo/what_is_cogpo.html)                          | What CogPO contains, how the Catalog and HED relate to it                                   |
+| Section                                                                                     | Description                                                                               |
+| ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| [Introduction](https://www.hedtags.org/hed-task/introduction.html)                          | Why tasks are modeled, the two models in brief, the task catalog, identifiers             |
+| [The task model](https://www.hedtags.org/hed-task/task_model.html)                          | A task as a game: game type, rules, motivators, phases and facets, with worked examples   |
+| [The cognitive process model](https://www.hedtags.org/hed-task/process_model.html)          | What a process is, categories, and what a task-process link claims                        |
+| [The modeling process](https://www.hedtags.org/hed-task/modeling_process.html)              | How a task is modeled step by step, and the template for a paper                          |
+| [How to use the task catalog](https://www.hedtags.org/hed-task/how_to_use_the_catalog.html) | Finding and reading a task page, comparing tasks, tagging a dataset, proposing a change   |
+| [Tasks](https://www.hedtags.org/hed-task/tasks/index.html)                                  | The traditional tasks, each with its base form, variations and process links              |
+| [Cognitive processes](https://www.hedtags.org/hed-task/processes/index.html)                | Processes grouped by category, each with definition, references and linked tasks          |
+| [Task-process links](https://www.hedtags.org/hed-task/task_process_links.html)              | The whole task-to-process matrix in both directions                                       |
+| [Methods](https://www.hedtags.org/hed-task/methods/task_criteria/index.html)                | Task and process selection criteria; how the Cognitive Atlas mapping was built            |
+| [Cognitive Atlas](https://www.hedtags.org/hed-task/atlas/what_is_the_cognitive_atlas.html)  | What the Atlas contains, how the Catalog relates to it, and the row-by-row mapping tables |
+| [CogPO](https://www.hedtags.org/hed-task/cogpo/what_is_cogpo.html)                          | What CogPO contains, how the Catalog and HED relate to it                                 |
 
 ## Repository structure
 

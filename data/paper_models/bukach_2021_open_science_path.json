@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Bukach, C. M., Bukach, N., Reed, C. L., & Couperus, J. W. (2021). Open science as a path to education of new psychophysiologists. International Journal of Psychophysiology, 165, 76-83.",
     "doi": "10.1016/j.ijpsycho.2021.04.001",
@@ -311,7 +311,7 @@
           "evidence": [],
           "reasoning": "No change of rule is described in any source."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -531,6 +531,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -969,7 +976,7 @@
           "evidence": [],
           "reasoning": "No change of rule is described in any source."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -1180,6 +1187,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

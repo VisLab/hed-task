@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Liu, B., Wang, Y., Gao, X., & Chen, X. (2022). eldBETA: A Large Eldercare-oriented Benchmark Database of SSVEP-BCI for the Aging Population. Scientific Data, 9, 252.",
     "doi": "10.1038/s41597-022-01372-9",
@@ -239,7 +239,7 @@
           ],
           "reasoning": "The rule is the same on every trial; only which square is the target changes."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -462,6 +462,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

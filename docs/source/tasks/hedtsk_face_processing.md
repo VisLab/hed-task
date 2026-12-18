@@ -20,7 +20,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Rule asks: Depends on the variation
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
 - Target stimulus rate: Depends on the variation
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 
@@ -76,13 +76,12 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-dimensional-ratings"></span>Dimensional Ratings
   - The participant places each face on continuous scales, such as how pleasant it looks and how aroused, instead of choosing an emotion category.
   - - Compares: Faces showing one emotion against another, in their pleasantness and arousal ratings.
-    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-evaluate">evaluate</a>
     - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
     - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
 * - <span id="variation-dynamic-expressions"></span>Dynamic Expressions
@@ -94,7 +93,6 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
     - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
 * - <span id="variation-dynamic-eyes"></span>Dynamic Eyes
@@ -106,7 +104,6 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
     - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
 * - <span id="variation-dynamic-face-localizer"></span>Dynamic Face Localizer
@@ -118,7 +115,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
     - Also engages: [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 * - <span id="variation-emotion-labeling"></span>Emotion Labeling
@@ -130,7 +126,6 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
     - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
 * - <span id="variation-emotional-expressions"></span>Emotional Expressions
@@ -151,7 +146,6 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
     - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
 * - <span id="variation-eye-region-photographs"></span>Eye-Region Photographs
@@ -163,7 +157,18 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
+    - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
+* - <span id="variation-eye-region-photographs-for-children"></span>Eye-Region Photographs for Children
+  - Photographs show only the eye region of a face, each with four words; the child chooses the word that best describes what the person is thinking or feeling. The words are simpler than in the adult form and there are fewer items. Also known as the RMET Child Version.
+  - - Compares: The word that fits the eyes against the other three words offered.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
     - Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
     - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
 * - <span id="variation-face-localizer"></span>Face Localizer
@@ -175,7 +180,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
     - Also engages: [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 * - <span id="variation-familiar-vs-unfamiliar-faces"></span>Familiar vs. Unfamiliar Faces
@@ -187,7 +191,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
     - Also engages: [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception), [Face identity recognition](../processes/face_and_object_perception.md#hed-face-identity-recognition)
 * - <span id="variation-full-face-vs-eyes-only"></span>Full-Face vs. Eyes-Only
@@ -199,7 +202,6 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
     - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
 * - <span id="variation-identity-adaptation"></span>Identity Adaptation
@@ -211,7 +213,6 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
     - Also engages: [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception), [Face identity recognition](../processes/face_and_object_perception.md#hed-face-identity-recognition)
 ```
@@ -222,7 +223,7 @@ Every variation listed here also has, beyond the base form:
 - [Eimer et al. (2003)](../papers/eimer_2003_role_spatial_attention.md), Emotion task: new variant; 5 differences (draft model)
 - [Jacques et al. (2026)](../papers/jacques_2026_concurrent_category_selective.md), Fast periodic visual stimulation with faces every fifth image (dataset label fpvsfaces): new variant; 1 difference (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N170: new variant; 5 differences (draft model)
-- [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FacePerception: new variant; 1 difference (draft model)
+- [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FacePerception: new variant; 5 differences (draft model)
 
 ## Key references
 

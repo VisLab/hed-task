@@ -55,7 +55,6 @@ Every variation listed here also has, beyond the base form:
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40
@@ -72,11 +71,15 @@ Every variation listed here also has, beyond the base form:
   - The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed, and afterwards the participant may rate each picture's valence and arousal.
   - - Compares: Pleasant or unpleasant pictures against neutral pictures, in ratings and in physiological and neural responses.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-picture-viewing-after-a-self-control-prime"></span>Picture Viewing after a Self-Control Prime
+  - The participant looks at emotional pictures and rates how they feel, with no instruction to change the feeling. Before the pictures the participant does a task meant to prime self-control, or a recovery period follows each picture. Researchers read a weaker response as emotion regulation that happens without instruction (implicit emotion regulation).
+  - - Compares: Responses to emotional pictures after a self-control prime, or as the feeling recovers, against responses without them.
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 ```
 
 ## Studies compared with this task
 
-- [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Image rating task: base form; 3 differences (draft model)
+- [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Image rating task: new task, compared with the base form; 1 difference (draft model)
 - [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Emotion elicitation by film clips with ratings: base form; 5 differences (draft model)
 
 ## Key references

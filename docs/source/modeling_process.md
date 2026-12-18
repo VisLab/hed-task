@@ -12,13 +12,13 @@ last section describes the template that is filled in for a paper.
 ## Two things that are modeled
 
 - **A traditional task.** A named paradigm that many laboratories run, such as the
-  Stroop Color-Word Task. Its model describes a base form and lists the variants and
-  versions that whole studies use. The {{ n_tasks }} tasks of the [task catalog](tasks/index.md)
+  Stroop Task. Its model describes a base form, what every form of the task has, and
+  the variations that whole studies run, each as a complete game. The {{ n_tasks }} tasks of the [task catalog](tasks/index.md)
   are modeled this way, and they are where the vocabulary came from.
 - **The task in a paper.** What the participants of one study actually did. Its model
   describes one game exactly, with the values the study chose, and says how that game
-  relates to the catalog: the base form of a catalog task, one of its variants, a
-  form the catalog does not have, or a task the catalog does not have.
+  relates to the catalog: a variation of a catalog task, a form of a catalog task
+  that the catalog does not list, or a task the catalog does not have.
 
 The catalog is the reference that models of papers are compared with. Models of papers
 are the evidence for what the catalog and the vocabulary still lack.
@@ -41,13 +41,15 @@ as in a dual n-back, are one game, not two.
 
 ### 2. Choose the game type
 
-Read the "How to tell" sentence of each of the thirteen
+Read the "How to tell" sentence of each of the eighteen
 [game types](task_model.md#game-type) and choose the one that is true of the main game.
 The type follows from what the player does and what is scored, not from the construct
 the authors study. The questions that separate the types most often are these:
 
 - Is any answer scored against a correct one? If not, the game is Experience passively,
-  Report on yourself, Hold a state, Be observed, or Imagine performing an action.
+  Undergo conditioning, Recall from life, Assess your own state, Regulate your own state,
+  Answer a questionnaire, Hold a state, Monitor yourself, Be observed, or Imagine
+  performing an action.
 - Is the correct answer fixed by a rule and the stimulus in front of the player
   (Respond under a rule), by material the player studied earlier (Study, then be
   tested), or must it be worked out (Solve a puzzle)?
@@ -59,10 +61,12 @@ the authors study. The questions that separate the types most often are these:
 ### 3. Answer the game rules
 
 Take the [rule questions](task_model.md#game-rules) of the chosen game type and answer
-each one. The default answer is the usual way that game is played. For a catalog task
-only the answers that differ from the default are written down. For a paper every
-answer is written down, with a note of whether the paper states it, whether it follows
-from what the paper states, or whether it was assumed because the paper is silent.
+each one. The default answer is the usual way that game is played. For a variation of
+a catalog task and for a paper every answer is written down, defaults included; the
+base form of a catalog task answers only the rules on which all its variations agree.
+For a paper each answer also has a note of whether the paper states it, whether it
+follows from what the paper states, or whether it was assumed because the paper is
+silent.
 
 A game type with no rule questions yet is described by its type, its motivators, its
 facets and a note.
@@ -84,7 +88,7 @@ structure its game type already has, name them in order from the list of
 
 ### 6. Answer the game facets, and record what else defines the game
 
-For each of the eleven [game facets](task_model.md#game-facets), list the values that are
+For each of the twelve [game facets](task_model.md#game-facets), list the values that are
 present. Then record
 
 - the **settings**: for a catalog task, the names of the quantities studies vary; for a
@@ -118,14 +122,21 @@ four.
 | New task | No catalog task has this procedure | A candidate task, already modeled |
 
 Differences in delivery (the facets) and in motivators are listed but do not change the
-relation; the paper's own facets record the delivery.
+relation; the paper's own facets record the delivery. One facet is at present treated
+differently: a form designed for a particular group (`designed_for`), such as a form
+simplified for children, counts as a variation of its own, as it does in the catalog.
+
+The four relations were defined when a catalog task described one standard form. Each
+task now has a general base form, and every form that studies run is a variation, so
+the relations are due to be revised; see
+[Tasks, papers and datasets](tasks_papers_and_datasets.md).
 
 A difference in a setting's value, such as a larger set size, is not a
 difference of form: settings are what studies are expected to choose.
 
 For a traditional task the comparison is with the tasks already in the catalog, to
-decide whether it is a new task, a variant of one that is there, or another name for
-one. [Task facets and variants](methods/task_criteria/04_task_facets_and_variants.md)
+decide whether it is a new task, a variation of one that is there, or another name for
+one. [Task facets and variations](methods/task_criteria/04_task_facets_and_variants.md)
 gives the rules.
 
 ### 9. Link the cognitive processes
@@ -163,6 +174,10 @@ The traditional tasks were modeled in four passes.
    or name an instrument were marked as versions; on 2026-12-12 the named editions of a
    task (a published package that changes only its items, length or norms) were moved
    to its aliases.
+5. **Base forms.** In December 2026 the distinction between variants and versions was
+   dropped. Each task was given a general base form, which says what all its forms
+   have, and every form that studies run, the original included, became a variation
+   that is recorded in full and no longer as its differences from another form.
 
 The models in the catalog were written from the literature on each task, with the
 assistance of Claude. They are a first pass under review, not a finished reference.
@@ -194,7 +209,7 @@ whether it was read whole, in part or not at all. For each task it then holds
   **combined game**;
 - the **procedure**, **manipulations** and **measurements**, each item with its basis
   and evidence;
-- the **match to the catalog**: the task, the variant if there is one, and which of the
+- the **match to the catalog**: the task, the variation if one is named, and which of the
   four relations holds;
 - the **cognitive processes**, each with its source;
 - the participants and what was recorded; and
@@ -204,10 +219,11 @@ Once for the paper it also holds the **sessions**: what a participant goes throu
 order, with the modeled tasks and whatever comes between them, such as rest, practice
 or a questionnaire.
 
-A model of a paper differs from a model in the catalog in three ways. It describes one
-game, not a base form with variants and versions. Every answer is written out, defaults
-included, so that a reader can see that each question was asked. And each answer
-carries its evidence, so that it can be checked against the paper.
+A model of a paper differs from the model of a catalog task in two ways. It describes
+one game with the values the study chose, where a catalog task has a base form and a
+list of variations. And each answer carries its evidence, so that it can be checked
+against the paper. As in a catalog variation, every answer is written out, defaults
+included, so that a reader can see that each question was asked.
 
 The fit is what makes the models evidence about the vocabulary. An answer marked
 `nearest` or `none` must name what is missing under what the vocabulary **could not

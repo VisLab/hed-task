@@ -1,7 +1,7 @@
 # Task-process links
 
-Every link between the 99 tasks and 172 processes in the Catalog, in both
-directions: 404 links in all. A task is linked to a process when its inclusion test
+Every link between the 100 tasks and 172 processes in the Catalog, in both
+directions: 406 links in all. A task is linked to a process when its inclusion test
 engages that process; the [process criteria](methods/process_criteria/index.md) say when a
 link is justified. The same links appear on the individual task and process pages;
 this page is the single place to see the whole matrix.
@@ -38,7 +38,7 @@ Catalog and are marked as such.
 | [Auditory tone discrimination](processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-tone-discrimination) | [Mismatch Negativity Task](tasks/hedtsk_mismatch_negativity.md) |
 | [Pitch perception](processes/auditory_and_pre_attentive_deviance_processing.md#hed-pitch-perception) | [Mismatch Negativity Task](tasks/hedtsk_mismatch_negativity.md) |
 
-### Awareness, Agency, and Metacognition (26 tasks)
+### Awareness, Agency, and Metacognition (27 tasks)
 
 | Process | Tasks |
 |---|---|
@@ -52,7 +52,7 @@ Catalog and are marked as such.
 | [Metacognitive monitoring](processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring) | [Go/No-Go Task](tasks/hedtsk_go_no_go.md), [Intentional Binding Task](tasks/hedtsk_intentional_binding.md), [Interoceptive Detection Task](tasks/hedtsk_interoceptive_detection.md), [Metamemory Judgment Task](tasks/hedtsk_metamemory_judgment.md), [Picture Naming Task](tasks/hedtsk_picture_naming.md), [Remember/Know Task](tasks/hedtsk_remember_know.md), [Think/No-Think Task](tasks/hedtsk_think_no_think.md) |
 | [Perceptual awareness](processes/awareness_agency_and_metacognition.md#hed-perceptual-awareness) | [Priming Task](tasks/hedtsk_priming.md), [Rapid Serial Visual Presentation Task](tasks/hedtsk_rapid_serial_visual_presentation.md), [Sensory Masking Task](tasks/hedtsk_sensory_masking.md) |
 | [Self-monitoring](processes/awareness_agency_and_metacognition.md#hed-self-monitoring) | [Go/No-Go Task](tasks/hedtsk_go_no_go.md), [Imitation-Inhibition Task](tasks/hedtsk_imitation_inhibition.md), [Interoceptive Detection Task](tasks/hedtsk_interoceptive_detection.md), [Prospective Memory Task](tasks/hedtsk_prospective_memory.md), [Source Memory Task](tasks/hedtsk_source_memory.md), [Verbal Fluency Task](tasks/hedtsk_verbal_fluency.md) |
-| [Self-referential processing](processes/awareness_agency_and_metacognition.md#hed-self-referential-processing) | [Autobiographical Memory Task](tasks/hedtsk_autobiographical_memory.md), [Body Ownership Illusion Task](tasks/hedtsk_body_ownership_illusion.md), [Implicit Association Task](tasks/hedtsk_implicit_association.md), [Rest Task](tasks/hedtsk_rest.md), [Self-Referential Encoding Task](tasks/hedtsk_self_referential_encoding.md), [Take Questionnaire Task](tasks/hedtsk_take_questionnaire.md) |
+| [Self-referential processing](processes/awareness_agency_and_metacognition.md#hed-self-referential-processing) | [Autobiographical Memory Task](tasks/hedtsk_autobiographical_memory.md), [Body Ownership Illusion Task](tasks/hedtsk_body_ownership_illusion.md), [Episodic Future Thinking Task](tasks/hedtsk_episodic_future_thinking.md), [Implicit Association Task](tasks/hedtsk_implicit_association.md), [Rest Task](tasks/hedtsk_rest.md), [Self-Referential Encoding Task](tasks/hedtsk_self_referential_encoding.md), [Take Questionnaire Task](tasks/hedtsk_take_questionnaire.md) |
 | [Sense of agency](processes/awareness_agency_and_metacognition.md#hed-sense-of-agency) | [Intentional Binding Task](tasks/hedtsk_intentional_binding.md) |
 | [Spontaneous thought](processes/awareness_agency_and_metacognition.md#hed-mind-wandering) | [AX Continuous Performance Task](tasks/hedtsk_ax_continuous_performance.md), [Go/No-Go Task](tasks/hedtsk_go_no_go.md), [Meditation Task](tasks/hedtsk_meditation.md), [N-Back Task](tasks/hedtsk_n_back.md), [Oddball Task](tasks/hedtsk_oddball.md), [Psychomotor Vigilance Task](tasks/hedtsk_psychomotor_vigilance.md), [Rest Task](tasks/hedtsk_rest.md) |
 
@@ -133,7 +133,7 @@ Catalog and are marked as such.
 | [Verbal fluency](processes/language_comprehension_and_production.md#hed-verbal-fluency) | [Verbal Fluency Task](tasks/hedtsk_verbal_fluency.md) |
 | [Word recognition](processes/language_comprehension_and_production.md#hed-word-recognition) | [Acceptability Judgment Task](tasks/hedtsk_acceptability_judgment.md), [Go/No-Go Task](tasks/hedtsk_go_no_go.md), [Language Comprehension Task](tasks/hedtsk_language_comprehension.md), [Lexical Decision Task](tasks/hedtsk_lexical_decision.md), [Priming Task](tasks/hedtsk_priming.md) |
 
-### Long-Term Memory (23 tasks)
+### Long-Term Memory (24 tasks)
 
 | Process | Tasks |
 |---|---|
@@ -142,7 +142,7 @@ Catalog and are marked as such.
 | [Declarative memory](processes/long_term_memory.md#hed-declarative-memory) | [Paired Associates Learning Task](tasks/hedtsk_paired_associates_learning.md) |
 | [Directed forgetting](processes/long_term_memory.md#hed-directed-forgetting) | [Directed Forgetting Task](tasks/hedtsk_directed_forgetting.md), [Think/No-Think Task](tasks/hedtsk_think_no_think.md) |
 | [Encoding](processes/long_term_memory.md#hed-encoding) | [Change Detection Task](tasks/hedtsk_change_detection.md), [Delayed Match-to-Sample Task](tasks/hedtsk_delayed_match_to_sample.md), [Directed Forgetting Task](tasks/hedtsk_directed_forgetting.md), [Free Recall Task](tasks/hedtsk_free_recall.md), [Metamemory Judgment Task](tasks/hedtsk_metamemory_judgment.md), [Paired Associates Learning Task](tasks/hedtsk_paired_associates_learning.md), [Place Navigation Task](tasks/hedtsk_virtual_morris_water_maze.md), [Radial Arm Maze Task](tasks/hedtsk_virtual_radial_arm_maze.md), [Recognition Memory Task](tasks/hedtsk_recognition_memory.md), [Self-Referential Encoding Task](tasks/hedtsk_self_referential_encoding.md) |
-| [Episodic memory](processes/long_term_memory.md#hed-episodic-memory) | [Free Recall Task](tasks/hedtsk_free_recall.md), [Paired Associates Learning Task](tasks/hedtsk_paired_associates_learning.md), [Recognition Memory Task](tasks/hedtsk_recognition_memory.md), [Remember/Know Task](tasks/hedtsk_remember_know.md) |
+| [Episodic memory](processes/long_term_memory.md#hed-episodic-memory) | [Episodic Future Thinking Task](tasks/hedtsk_episodic_future_thinking.md), [Free Recall Task](tasks/hedtsk_free_recall.md), [Paired Associates Learning Task](tasks/hedtsk_paired_associates_learning.md), [Recognition Memory Task](tasks/hedtsk_recognition_memory.md), [Remember/Know Task](tasks/hedtsk_remember_know.md) |
 | [Familiarity](processes/long_term_memory.md#hed-familiarity) | [Metamemory Judgment Task](tasks/hedtsk_metamemory_judgment.md), [Recognition Memory Task](tasks/hedtsk_recognition_memory.md), [Remember/Know Task](tasks/hedtsk_remember_know.md), [Source Memory Task](tasks/hedtsk_source_memory.md) |
 | [Forgetting](processes/long_term_memory.md#hed-forgetting) | *none* |
 | [Pattern completion](processes/long_term_memory.md#hed-pattern-completion) | [Recognition Memory Task](tasks/hedtsk_recognition_memory.md) |
@@ -304,6 +304,7 @@ Catalog and are marked as such.
 | [Dot-Probe Task](tasks/hedtsk_dot_probe.md) | [Selective attention](processes/selective_and_sustained_attention.md#hed-selective-attention), [Spatial attention](processes/selective_and_sustained_attention.md#hed-spatial-attention), [Emotion recognition](processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Attentional capture](processes/selective_and_sustained_attention.md#hed-attentional-capture), [Orienting](processes/selective_and_sustained_attention.md#hed-orienting) |
 | [Effort-Based Decision-Making Task](tasks/hedtsk_effort_based_decision_making.md) | [Effort allocation](processes/reward_anticipation_and_motivation.md#hed-effort-allocation), [Valuation](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-valuation), [Reward anticipation](processes/reward_anticipation_and_motivation.md#hed-reward-anticipation), [Approach motivation](processes/reward_anticipation_and_motivation.md#hed-approach-motivation), [Value-based decision making](processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making) |
 | [Emotion Regulation Task](tasks/hedtsk_emotion_regulation.md) | [Emotion regulation](processes/emotion_perception_and_regulation.md#hed-emotion-regulation), [Cognitive reappraisal](processes/emotion_perception_and_regulation.md#hed-cognitive-reappraisal), [Expressive suppression](processes/emotion_perception_and_regulation.md#hed-expressive-suppression), [Emotion recognition](processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Executive attention](processes/inhibitory_control_and_conflict_monitoring.md#hed-executive-attention) |
+| [Episodic Future Thinking Task](tasks/hedtsk_episodic_future_thinking.md) | [Episodic memory](processes/long_term_memory.md#hed-episodic-memory), [Self-referential processing](processes/awareness_agency_and_metacognition.md#hed-self-referential-processing) |
 | [Eriksen Flanker Task](tasks/hedtsk_eriksen_flanker.md) | [Interference control](processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control), [Selective attention](processes/selective_and_sustained_attention.md#hed-selective-attention), [Conflict monitoring](processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring), [Response conflict](processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict), [Response selection](processes/motor_preparation_timing_and_execution.md#hed-response-selection) |
 | [Face Processing Task](tasks/hedtsk_face_processing.md) | [Face perception](processes/face_and_object_perception.md#hed-face-perception) |
 | [False Belief Task](tasks/hedtsk_false_belief.md) | [Perspective taking](processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking), [Self-other distinction](processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction), [Social perception](processes/social_cognition_and_strategic_social_choice.md#hed-social-perception), [Language comprehension](processes/language_comprehension_and_production.md#hed-language-comprehension) |

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen, J., & Cavanagh, J. F. (2023). Electrophysiological Markers of Aberrant Cue-Specific Exploration in Hazardous Drinkers. Computational Psychiatry, 7(1), 47-59.",
     "doi": "10.5334/cpsy.96",
@@ -433,6 +433,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -898,7 +905,7 @@
       "dataset_tasks": [],
       "summary": "Pictures of puppies, nature scenes, babies, alcoholic drinks, neutral objects and unpleasant things (such as garbage) are shown one at a time, and the participant rates how pleasant each one is from 1 (very unpleasant) to 9 (very pleasant).",
       "game_type": {
-        "value": "experience_passively",
+        "value": "assess_own_state",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -906,38 +913,16 @@
             "source": "paper",
             "where": "Methods, Beverage image set and participant ratings",
             "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Beverage image set and participant ratings",
+            "quote": "Participants were presented with an image from one of five categories: puppies, scenes of nature, babies, alcohol, neutral (e.g., a chair), and negative images (e.g., garbage)."
           }
         ],
-        "reasoning": "The participant looks at each picture and then rates the feeling it gives; no answer is correct, and the rating is the report that follows. This is how the catalog models picture viewing with valence ratings."
+        "reasoning": "The participant is shown each picture and is told to rate how pleasant they felt it was, from 1 (very unpleasant) to 9 (very pleasant). How pleasant the participant feels is the participant's own state here and now, which the provisional ruling of 2026-12-17 gives to Assess your own state; no rating is correct. The earlier choice, experience_passively with a rating afterwards, no longer holds: a rating asked on each item is a judgment made throughout, not a report that follows. Respond under a rule with rule_asks evaluate (an opinion of the picture) was weighed, because the paper words the rating as how pleasant the image was; it was set aside on the word felt, and the choice is reported as a close call in the recoding note."
       },
-      "rules": {
-        "instruction": {
-          "value": "attend",
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Beverage image set and participant ratings",
-              "quote": "Participants were presented with an image from one of five categories"
-            }
-          ],
-          "reasoning": "The paper says only that images were presented; the usual instruction to look at each picture is assumed."
-        },
-        "report_after": {
-          "value": "rating",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Beverage image set and participant ratings",
-              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
-            }
-          ],
-          "reasoning": ""
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [
@@ -1093,6 +1078,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -1222,10 +1214,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "base_form",
+        "relation": "new_task",
         "hedtsk_id": "hedtsk_affective_picture_viewing",
         "hedvar_id": "",
-        "note": "Pictures in content categories (including alcohol) rated for pleasantness only; arousal is not rated. The checker's differences are not a different procedure: the response device and trial pacing are not stated (left empty or partly assumed), the sample runs to age 55, and one category is nature scenes. Kept as base_form on that ground; a reviewer may prefer unclear."
+        "note": "Recoded 2026-12-17 (provisional): the relation was base_form of hedtsk_affective_picture_viewing and no longer holds, because the participant is told to rate how pleasant each picture felt, so the game is assess_own_state and the catalog task is experience_passively (picture viewing, with ratings that may be asked). No catalog task is assess_own_state; hedtsk_affective_picture_viewing is kept as the nearest task so that the differences are computed. Earlier note: Pictures in content categories (including alcohol) rated for pleasantness only; arousal is not rated. The checker's differences are not a different procedure: the response device and trial pacing are not stated (left empty or partly assumed), the sample runs to age 55, and one category is nature scenes. Kept as base_form on that ground; a reviewer may prefer unclear."
       },
       "processes": [
         {

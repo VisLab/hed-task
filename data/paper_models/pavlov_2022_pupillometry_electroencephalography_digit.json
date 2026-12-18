@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Pavlov, Y. G., Kasanov, D., Kosachenko, A. I., Kotyusov, A. I., & Busch, N. A. (2022). Pupillometry and electroencephalography in the digit span task. Scientific Data, 9, 325.",
     "doi": "10.1038/s41597-022-01414-2",
@@ -511,6 +511,13 @@
           "reasoning": "A laboratory room with controlled light; the laboratory is the default and gets no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1189,6 +1196,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -1514,15 +1528,7 @@
         ],
         "reasoning": "The participant is told to close the eyes and sit still; nothing is presented and nothing is answered. Keeping that instructed state is the whole job, which is Hold a state."
       },
-      "rules": {
-        "attention_instruction": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [
@@ -1666,6 +1672,13 @@
           "reasoning": "A laboratory room; the default, no value."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Kappenman, E. S., Farrens, J. L., Zhang, W., Stewart, A. X., & Luck, S. J. (2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465.",
     "doi": "10.1016/j.neuroimage.2020.117465",
@@ -315,7 +315,7 @@
           "evidence": [],
           "reasoning": "No change of rule is described."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -591,6 +591,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1154,7 +1161,7 @@
           ],
           "reasoning": "The rule is the same throughout: each letter is answered as target or non-target. Which letter is the target changes from block to block, as the paper and the supplement say; that is a change of the target under the same rule, not a rule change, and it is recorded under manipulations. Neither says in so many words how the target letter was announced; the written instructions on the display and the reminder instructions after each break, which the supplement describes for all tasks, are the likely means."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -1418,6 +1425,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2111,6 +2125,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults"
@@ -2542,7 +2563,7 @@
           "evidence": [],
           "reasoning": "No change of rule is described."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -2809,6 +2830,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -3292,7 +3320,7 @@
           ],
           "reasoning": "The rule is the same throughout: report whether the gap in the square of the target color is at the top or the bottom. The supplement (and the README) say blue is the target for half of the task and pink for the other half, in an order counterbalanced across participants; the paper says the color is given at the beginning of a block. That is a change of the target under the same rule, not a rule change, and it is recorded under manipulations."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -3556,6 +3584,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -4179,7 +4214,7 @@
           "evidence": [],
           "reasoning": "No change of rule is described."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -4447,6 +4482,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

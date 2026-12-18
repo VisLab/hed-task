@@ -8,7 +8,7 @@ Vogel, E. K., &amp; Machizawa, M. G. (2004). Neural activity predicts individual
 
 **Paper:** DOI [10.1038/nature02447](https://doi.org/10.1038/nature02447); [full text read](https://doi.org/10.1038/nature02447)
 
-**Model file:** `data/paper_models/vogel_2004_neural_activity_predicts.json` (template version 0.6)
+**Model file:** `data/paper_models/vogel_2004_neural_activity_predicts.json` (template version 0.7)
 
 **Sources:**
 
@@ -86,7 +86,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | **<a href="../tasks/vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-symbols">symbols</a>** | shapes (differs) | stated | Methods: "Each memory array consisted of 1–10 coloured squares (0.658 £ 0.658) in each hemifield."<br>Methods: "a central arrow cue instructed the subjects to remember the items in either the left or the right hemifield."<br>The material is colored squares; the arrow is the cue that says what to do on the trial. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | keys or buttons, computer screen | inferred | Main text, task description: "Subjects pressed one of two buttons"<br>The buttons are stated; the screen is inferred from the displays on a grey background with a fixation cross. The display equipment is not named. |
 | Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>** | fixed time trials (differs) | assumed | Methods: "At the beginning of each trial, a central arrow cue instructed the subjects to remember the items in either the left or the right hemifield."<br>The side to remember is cued trial by trial, so left and right trials are mixed; whether set sizes were mixed or blocked is not stated. The pacing is not stated in the text (the timeline of Fig. 1a was not extracted); fixed-time trials are taken from the catalog's base form. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Methods: "Twelve neurologically normal college students participated in each experiment (age range of 21–33)"<br>Ages 21-33 span the young-adult range and reach just into the adult range. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | not a catalog facet | stated | Methods: "Twelve neurologically normal college students participated in each experiment (age range of 21–33)"<br>Ages 21-33 span the young-adult range and reach just into the adult range. |
 
 ### Settings and material
 

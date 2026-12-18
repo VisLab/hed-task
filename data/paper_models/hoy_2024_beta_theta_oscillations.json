@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Hoy, C. W., de Hemptinne, C., Wang, S. S., Harmer, C. J., Apps, M. A. J., Husain, M., Starr, P. A., & Little, S. (2024). Beta and theta oscillations track effort and previous reward in the human basal ganglia and prefrontal cortex during decision making. Proceedings of the National Academy of Sciences, 121(31), e2322869121.",
     "doi": "10.1073/pnas.2322869121",
@@ -476,6 +476,13 @@
           "reasoning": "An ordinary laboratory, after the implant had been in place for some time; not the operating room."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

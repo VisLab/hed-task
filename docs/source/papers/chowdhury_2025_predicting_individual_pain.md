@@ -10,7 +10,7 @@ Chowdhury, N. S., Bi, C., Furman, A. J., Chiang, A. K. I., Skippen, P., Si, E., 
 
 **Datasets:** NEMAR [on005486](https://nemar.org/dataexplorer/detail?dataset_id=on005486); OpenNeuro [ds005486](https://openneuro.org/datasets/ds005486)
 
-**Model file:** `data/paper_models/chowdhury_2025_predicting_individual_pain.json` (template version 0.6)
+**Model file:** `data/paper_models/chowdhury_2025_predicting_individual_pain.json` (template version 0.7)
 
 **Sources:**
 
@@ -59,11 +59,10 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Methods, Experimental Protocol: "PAF was obtained via a 5-minute eyes-closed resting-state electroencephalography recording from 63 electrodes."<br>A 5-minute eyes-closed resting-state recording gives the participant nothing to respond to and nothing to report; keeping the resting state is the whole job, which is Hold a state. The paper does not give the instruction, but a resting-state recording with eyes closed is instructed rest, not Be observed, and with eyes closed there is no fixation mark. |
-| Rule: *What is the player told to do with their attention while holding the state?* | <a href="../tasks/vocabulary.html#rule-hold-state-attention-instruction-none">none</a> (default) | none | inferred | The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during the rest recording; the paper mentions no reward. Payment for taking part, if any, is not stated and would not be a motivator. |
 | Phases | none | none | inferred | Methods, Experimental Protocol: "PAF was obtained via a 5-minute eyes-closed resting-state electroencephalography recording from 63 electrodes."<br>Each recording is one unbroken 5-minute block in one eye state, with no parts within it. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Methods, Experimental Protocol: "PAF was obtained via a 5-minute eyes-closed resting-state electroencephalography recording from 63 electrodes."<br>Each recording is one 5-minute block with no trials. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | young adults (not compared) | stated | Abstract, Design, Setting, and Participants: "Participants were healthy adults aged 18 to 44 years with no history of chronic pain or a neurological or psychiatric condition."<br>Results: "The PREDICT trial enrolled 159 healthy participants, with 150 participants remaining after dropouts."<br>Healthy adults aged 18 to 44 years (mean about 25), which spans young adults and the lower end of adults. No group is defined by a diagnosis; the pain is induced in healthy volunteers. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | not a catalog facet | stated | Abstract, Design, Setting, and Participants: "Participants were healthy adults aged 18 to 44 years with no history of chronic pain or a neurological or psychiatric condition."<br>Results: "The PREDICT trial enrolled 159 healthy participants, with 150 participants remaining after dropouts."<br>Healthy adults aged 18 to 44 years (mean about 25), which spans young adults and the lower end of adults. No group is defined by a diagnosis; the pain is induced in healthy volunteers. |
 
 ### Settings and material
 

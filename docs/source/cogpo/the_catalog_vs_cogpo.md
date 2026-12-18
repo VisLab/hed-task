@@ -30,7 +30,7 @@ imaging study might do had to be codable.
 The Catalog was built for HED annotation of event-structured data. Its job is to give a
 dataset a task name that carries a stable meaning: a procedure that can be recognized, a
 set of processes that a reader can expect the events to bear on, and a list of the
-variants that keep the name. Hence the inclusion tests, the variant rules, the
+variations that keep the name. Hence the inclusion tests, the variation rules, the
 references and the process axis, and the exclusion of procedures with no trial
 structure.
 
@@ -110,7 +110,7 @@ their kin. The Catalog's reward tasks all fall under Reward Task Paradigm alone.
 Catalog has a specific task inside such a class, the entry is `close`; where it has only
 neighbours, `related`.
 
-**Variants, inclusion tests, references.** CogPO has none of the three.
+**Variations, inclusion tests, references.** CogPO has none of the three.
 
 ## What CogPO adds
 
@@ -135,6 +135,6 @@ omissions: most describe imaging-era block designs (film viewing, overt reading,
 recitation) whose event structure is thin.
 
 For a reader of CogPO, the Catalog supplies what CogPO left out: a process layer,
-variants, inclusion tests and references for the classes the two share, and, for
+variations, inclusion tests and references for the classes the two share, and, for
 the classes CogPO never populated, the paradigm-to-dimension assignments that its design
 called for and its curation never reached.

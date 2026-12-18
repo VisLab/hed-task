@@ -44,7 +44,7 @@ parties.
 
 Suggestions, corrections and ideas are welcome: please open an issue at
 <https://github.com/hed-standard/hed-task/issues/new/choose>, where a form for a new
-task, a new variant, a new process or a correction asks for what is needed. The
+task, a new variation, a new process or a correction asks for what is needed. The
 repository's
 [contributing guide](https://github.com/hed-standard/hed-task/blob/main/CONTRIBUTING.md)
 describes the process.

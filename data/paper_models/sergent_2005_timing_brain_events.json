@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events underlying access to consciousness during the attentional blink. Nature Neuroscience, 8(10), 1391-1400.",
     "doi": "10.1038/nn1549",
@@ -211,7 +211,7 @@
           ],
           "reasoning": "Within a block the same question(s) are asked on every trial; single-task and dual-task trials are run in different blocks and are modeled as two entries. The two questions of a dual-task trial are always asked in the same order about the same two items, so the rule does not switch during play; the catalog's RSVP with Task Switch variant codes a similar design as switches_on_cue."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "rapid_stream",
           "basis": "stated",
           "fit": "exact",
@@ -449,6 +449,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -577,14 +584,6 @@
         }
       ],
       "material": "Strings of four white uppercase letters at the centre of a black screen: the first target is XOOX or OXXO, the second target (on some trials) is one of four French number words with four small squares around it, and the masks are random consonant strings; a horizontal visibility scale with a cursor follows.",
-      "combined_with": [
-        {
-          "game_type": "report_on_self",
-          "task": "",
-          "how": "inserted",
-          "note": "At the end of every trial, before the question on the first target, the participant rates how visible the second target was by moving a cursor along a horizontal bar of 21 positions labeled 'nothing' at left and 'maximal visibility' at right, without time pressure, also on trials where no second target was shown. The rating has no correct answer; it is the measure of interest of the study."
-        }
-      ],
       "procedure": [
         {
           "text": "A fixation cross appears at the centre of the screen and stays on between the items.",
@@ -978,8 +977,9 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an inserted Report on yourself, and that game type has no rule answers, so the model does not say that the rating is graded in 21 steps or that the second target is absent on some trials; both are only in the procedure and the settings.",
-      "notes": "Not stated: how the next trial starts and the time between trials after the response; how SOA, T2 presence and T1 onset were ordered within a block; the number and length of blocks; what the short training held; whether the participants were told that T2 is sometimes absent; how the T1 answer was given; any payment. The extracted text renders the multiplication sign as a stray character, so the sizes '41 x 11' and '0.51 x 0.51' are probably 4 x 1 and 0.5 x 0.5 degrees of visual angle (the decimal points and degree signs are lost); the >= and < signs of the 50% criterion are rendered as Z and o. Trials with a wrong T1 answer were discarded from all analyses, and T2-absent trials rated above 50% from the ERP analysis. Supplementary material (a figure, a video and a table of results) was not available; it holds results, not methods. Timing: stimulus duration 43 ms (each of T1, T2 and the masks); between stimuli 43 ms (blank between T1 and its mask, and between T2 and each of its two masks); between stimuli 500 ms (from the offset of the last mask to the visibility scale; 715 from T2 onset); onset to onset 258 ms (short) or 688 (long), T1 to T2; between trials 516 or 860 ms of fixation before T1; the time from the response to the next fixation is not stated; response deadline none (no time pressure)."
+      "game_model_limits": "The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an extra answer of the main game, and the rules cannot say it, so the model does not say that the rating is graded in 21 steps or that the second target is absent on some trials; both are only in the notes, the procedure and the settings.",
+      "notes": "Not stated: how the next trial starts and the time between trials after the response; how SOA, T2 presence and T1 onset were ordered within a block; the number and length of blocks; what the short training held; whether the participants were told that T2 is sometimes absent; how the T1 answer was given; any payment. The extracted text renders the multiplication sign as a stray character, so the sizes '41 x 11' and '0.51 x 0.51' are probably 4 x 1 and 0.5 x 0.5 degrees of visual angle (the decimal points and degree signs are lost); the >= and < signs of the 50% criterion are rendered as Z and o. Trials with a wrong T1 answer were discarded from all analyses, and T2-absent trials rated above 50% from the ERP analysis. Supplementary material (a figure, a video and a table of results) was not available; it holds results, not methods. Timing: stimulus duration 43 ms (each of T1, T2 and the masks); between stimuli 43 ms (blank between T1 and its mask, and between T2 and each of its two masks); between stimuli 500 ms (from the offset of the last mask to the visibility scale; 715 from T2 onset); onset to onset 258 ms (short) or 688 (long), T1 to T2; between trials 516 or 860 ms of fixation before T1; the time from the response to the next fixation is not stated; response deadline none (no time pressure). Extra answer (clarity_of_own_perception): At the end of every trial, before the question on the first target, the participant rates how visible the second target was by moving a cursor along a horizontal bar of 21 positions labeled 'nothing' at left and 'maximal visibility' at right, without time pressure, also on trials where no second target was shown. The rating has no correct answer; it is the measure of interest of the study.",
+      "combined_with": []
     },
     {
       "task_label": "Attentional blink with subjective visibility rating, single task (rate T2 only)",
@@ -987,7 +987,7 @@
       "dataset_tasks": [],
       "summary": "The same flashed and masked sequence as the dual task: XOOX or OXXO, then, on half the trials, a French number word framed by four small squares. The participant ignores the first string and only rates on a sliding scale how visible the number word was.",
       "game_type": {
-        "value": "report_on_self",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1002,9 +1002,142 @@
             "quote": "The task on T2, performed shortly after T2 was presented, was to rate its visibility on a continuous scale (see Methods)."
           }
         ],
-        "reasoning": "The only response is a rating of how visible the second target was to the participant. That is a report of an internal state and no rating can be checked against a correct one, which is Report on yourself; the same rating is the inserted game of the dual task and of the model of Del Cul et al. (2007). Respond under a rule with rule_asks detect was rejected: the authors say the participants were merely asked to detect a stimulus, but the answer asked for is a graded rating of the participant's own perception, not a scored yes or no. Report on yourself has no rule answers, so the rapid masked sequence is described under procedure, phases and settings."
+        "reasoning": "The only response is a rating, on a continuous scale, of how visible the second target was. The participant is told to rate the visibility of T2 as finely as possible, and the second target, shown briefly and masked, is the stimulus, so the game is Respond under a rule with rule_asks estimate (provisional rulings of 2026-12-17: a rating of how visible a target was, given as the only answer of a trial, is an estimate). The rating is of the participant's own perception as well as of the stimulus, so assess_own_state was the other candidate. The earlier choice, report_on_self, is being removed."
       },
-      "rules": {},
+      "rules": {
+        "competitor": {
+          "value": "noise_or_mask",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Design and procedure",
+              "quote": "Each trial consisted in a simple sequence containing five items: T1 followed by a mask, and T2 (which could be present or absent) followed by two successive masks (Fig. 1)."
+            }
+          ],
+          "reasoning": "Each target is followed by a consonant-string mask that degrades it, as in the dual task."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Design and procedure",
+              "quote": "Four white squares (0.51 Â 0.51 each), presented simultaneously with T2, surrounded the zone where the number word was presented."
+            }
+          ],
+          "reasoning": "Nothing comes before the targets to say where or when; the four squares come on together with the second target and are not a cue before it."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Bimodal distribution of conscious reports",
+              "quote": "The task on T2, performed shortly after T2 was presented, was to rate its visibility on a continuous scale (see Methods)."
+            }
+          ],
+          "reasoning": "The rating is of the target just shown; nothing is held for comparison."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Bimodal distribution of conscious reports",
+              "quote": "The task on T2, performed shortly after T2 was presented, was to rate its visibility on a continuous scale (see Methods)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Design and procedure",
+              "quote": "In different blocks of trials, participants either performed only the subjective visibility rating on T2 (single task condition) or also performed a discrimination task on T1 (dual task condition)."
+            }
+          ],
+          "reasoning": "A rating is given on every trial, also when no second target was shown."
+        },
+        "rule_asks": {
+          "value": "estimate",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Bimodal distribution of conscious reports",
+              "quote": "The task on T2, performed shortly after T2 was presented, was to rate its visibility on a continuous scale (see Methods)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Design and procedure",
+              "quote": "At the beginning of the experiment, participants were instructed to use the scale to rate the visibility of T2 as finely as possible without time pressure."
+            }
+          ],
+          "reasoning": "The participant rates how visible the second target was on a continuous scale, a judgment of how visible a target was, as the only answer of the trial (provisional ruling of 2026-12-17). The authors also call the task one of detection; the graded rating is what is asked."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Design and procedure",
+              "quote": "At the beginning of the experiment, participants were instructed to use the scale to rate the visibility of T2 as finely as possible without time pressure."
+            }
+          ],
+          "reasoning": "The participants were instructed to use the scale to rate the visibility of T2."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Design and procedure",
+              "quote": "In different blocks of trials, participants either performed only the subjective visibility rating on T2 (single task condition) or also performed a discrimination task on T1 (dual task condition)."
+            }
+          ],
+          "reasoning": "Only the rating of T2 is asked, on every trial of the single-task blocks."
+        },
+        "temporal_structure": {
+          "value": "rapid_stream",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Design and procedure",
+              "quote": "T1, T2 and the masks were each presented for 43 ms and were separated by blank screens lasting 43 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Design and procedure",
+              "quote": "Each trial consisted in a simple sequence containing five items: T1 followed by a mask, and T2 (which could be present or absent) followed by two successive masks (Fig. 1)."
+            }
+          ],
+          "reasoning": "Five items appear one after another, each for 43 ms with 43-ms blanks, far faster than one response per item; the response comes at the end of the sequence."
+        },
+        "target_stimulus_rate": {
+          "value": "balanced",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Design and procedure",
+              "quote": "Four white squares (0.51 Â 0.51 each), presented simultaneously with T2, surrounded the zone where the number word was presented."
+            }
+          ],
+          "reasoning": "The second target, the item that is rated, is shown on 60% of the trials and its absence is also rated; this is neither the usual case nor the exception."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -1195,6 +1328,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1563,7 +1703,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
         "hedvar_id": "",
-        "note": "The single-task control of the same new variant: the identical sequence with T1 shown but not reported, so only T2 visibility is rated. The catalog has no single-target control variant of RSVP. The game type here is Report on yourself, not the catalog's Respond under a rule, because the first target is not asked about and the rating is the only response."
+        "note": "The single-task control of the same new variant: the identical sequence with T1 shown but not reported, so only T2 visibility is rated. The catalog has no single-target control variant of RSVP. The game type is Respond under a rule, as in the catalog, with rule_asks estimate; the first target is not asked about and the visibility rating is the only response."
       },
       "processes": [
         {
@@ -1637,7 +1777,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The whole task is Report on yourself, which has no rule answers, so the model does not say that the item rated is the second target of a rapid, masked sequence; that is only in the procedure, the phases and the settings. For the same reason the game type differs from that of the catalog task it is a variant of, the Rapid Serial Visual Presentation Task.",
+      "game_model_limits": "The rule answers describe the visibility rating of the second target but not that the item rated is the second target of a rapid, masked sequence; that is only in the procedure, the phases and the settings. The game type differs from that of the catalog task it is a variant of, the Rapid Serial Visual Presentation Task, only in the rule answers.",
       "notes": "Not stated: as for the dual task, plus whether ERPs to T2 in the single task were analyzed (the paper reports T2 ERPs only for the dual task at the short SOA). The single-task session enters the ERP analysis as the baseline for the effect of the T1 task. T2-absent trials rated above 50% were discarded from the ERP analysis. Timing: stimulus duration 43 ms (each of T1, T2 and the masks); between stimuli 43 ms (blank between T1 and its mask, and between T2 and each of its two masks); between stimuli 500 ms (from the offset of the last mask to the visibility scale; 715 from T2 onset); onset to onset 258 ms (short) or 688 (long), T1 to T2; between trials 516 or 860 ms of fixation before T1; the time from the response to the next fixation is not stated; response deadline none (no time pressure)."
     }
   ]

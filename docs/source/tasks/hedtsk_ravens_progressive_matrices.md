@@ -15,6 +15,10 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: A grid of figures is shown with one part missing, together with a set of alternatives. The participant finds the rules that govern the figures and picks the alternative that completes the grid.
 - Compares: Items that combine more or harder rules against items with fewer or easier rules (an ability test: the score is compared across people).
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a>
+- Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
+- Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
+- What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-hidden-rule">hidden rule</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
 
@@ -63,19 +67,17 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Correct answers on harder items against easier items, across people.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-older-adults">older adults</a>, <a href="vocabulary.html#facet-population-patients">patients</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>, <a href="vocabulary.html#facet-designed-for-older-adults">older adults</a>, <a href="vocabulary.html#facet-designed-for-patients">patients</a>
 * - <span id="variation-computerized-adaptive-version"></span>Computerized Adaptive Version
   - The items are shown on a computer and the next item is chosen from the answers so far, so that fewer items are needed to find the participant's level; the participant picks the answer with a key.
   - - Compares: Correct answers on harder items against easier items, with item difficulty adapted to each person.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-standard-progressive-matrices"></span>Standard Progressive Matrices
   - Printed items of rising difficulty each show a 3x3 pattern with one cell missing. The participant chooses the piece that completes it from a set of alternatives and marks it on paper, with or without an overall time limit.
   - - Compares: Correct answers on items that combine more rules against items with fewer, across people.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 
 ## Studies compared with this task

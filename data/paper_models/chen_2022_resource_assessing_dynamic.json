@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Chen, K., Wang, R., Huang, J., Gao, F., Yuan, Z., Qi, Y., & Wu, H. (2022). A resource for assessing dynamic binary choices in the adult brain using EEG and mouse-tracking. Scientific Data, 9, 416.",
     "doi": "10.1038/s41597-022-01538-5",
@@ -110,10 +110,15 @@
       "dataset_tasks": [],
       "summary": "A food picture appears at the center of the screen and the participant rates it on a five-point scale for how much they like its taste, how healthy it is, and how much they want to eat it after the experiment.",
       "game_type": {
-        "value": "report_on_self",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Session 2: Food choice task",
+            "quote": "Firstly, participants were required to rate the target food from three aspects, which were presented randomly."
+          },
           {
             "source": "paper",
             "where": "Methods, Session 2: Food choice task",
@@ -125,9 +130,132 @@
             "quote": "In the third rating, participants were asked to judge how much they wanted to eat the target food after the experiment"
           }
         ],
-        "reasoning": "The ratings report the participant's own liking, belief about healthiness and wanting; no rating can be checked against a correct one. Healthiness could in principle be checked against norms, but the paper asks what the participant thinks."
+        "reasoning": "The participant is shown a food picture and rates it on a five-point scale for how much they like it, how healthy it is and how much they want to eat it after the experiment. The pictures are stimuli presented one at a time, each with an instructed judgment, which is Respond under a rule. The rating is the participant's opinion of the item and no rating is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17). The earlier choice, report_on_self, is being removed."
       },
-      "rules": {},
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
+            }
+          ],
+          "reasoning": "Nothing competes with the rating."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
+            }
+          ],
+          "reasoning": "Nothing comes before the picture to say what to do."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
+            }
+          ],
+          "reasoning": "The rating depends on the picture and the question; nothing is held for comparison."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Firstly, participants were required to rate the target food from three aspects, which were presented randomly."
+            }
+          ],
+          "reasoning": "Every picture is rated."
+        },
+        "rule_asks": {
+          "value": "evaluate",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "In the third rating, participants were asked to judge how much they wanted to eat the target food after the experiment"
+            }
+          ],
+          "reasoning": "The participant gives an opinion of each food on a five-point scale (liking, healthiness, wanting to eat). The healthiness rating is also an opinion: the paper asks what the participant thinks, not what norms say."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
+            }
+          ],
+          "reasoning": "The participants were told what to rate."
+        },
+        "rule_stability": {
+          "value": "switches_on_cue",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Firstly, participants were required to rate the target food from three aspects, which were presented randomly."
+            }
+          ],
+          "reasoning": "The three aspects are presented in random order and the question names the aspect to rate. The paper does not say whether the three questions alternate from picture to picture or come in separate passes (see notes); if they came in passes the answer would be changes_by_block."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
+            }
+          ],
+          "reasoning": "Each rating is a trial of its own."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
+            }
+          ],
+          "reasoning": "Every picture is rated, so every stimulus is a target stimulus."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -264,6 +392,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -428,7 +563,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Ratings of pictures, not items of a questionnaire; Take Questionnaire is the nearest catalog task."
+        "note": "Ratings of pictures, not items of a questionnaire; Take Questionnaire is the nearest catalog task. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks evaluate; the relation is still new_task."
       },
       "processes": [
         {
@@ -478,7 +613,7 @@
       ],
       "summary": "Two food pictures appear in the upper left and upper right corners of the screen. The participant moves the mouse from a start box at the bottom of the screen to the food they prefer and clicks it; the chosen picture is outlined for a second.",
       "game_type": {
-        "value": "report_on_self",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -493,9 +628,142 @@
             "quote": "A food preference task based on mouse-tracking."
           }
         ],
-        "reasoning": "The participant says which of two foods they prefer. A preference is an internal state and no choice can be checked against a correct one, which is Report on yourself; the food ratings before the task are the same report in another form. Choose for a payoff was rejected because nothing pays: the paper describes no outcome shown, won or delivered, and the options are pictures of foods, not statements of what they pay (unlike Delay Discounting with hypothetical rewards, where each option states an amount and a delay). This rests on the paper's silence: if a chosen food was in fact given to the participant, the task would be Choose for a payoff with a real outcome. Respond under a rule was rejected because no rule makes one answer correct. Keep control with challenge reach_target was weighed and rejected: what the participant must do is set by the choice, not by how things stand from moment to moment, nothing makes steering hard, and the measures are the choice, the response time and how far the path bends toward the other option. Make a movement and Find the way were rejected because the path matters as an expression of the choice, not as a movement or route in itself."
+        "reasoning": "On every trial the participant is shown two foods and moves the mouse to the one they prefer and clicks it. The pair is the stimulus and the instructed choice is applied to it, so the game is Respond under a rule. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for a payoff was rejected because nothing pays: the paper describes no outcome shown, won or delivered, and the options are pictures of foods, not statements of what they pay. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for a payoff. Keep control with challenge reach_target was weighed and rejected: the mouse path expresses the choice and nothing makes steering hard. The earlier choice, report_on_self, is being removed."
       },
-      "rules": {},
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
+            }
+          ],
+          "reasoning": "The second food is the alternative to choose from, not something that calls for a different response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "The participant could click the start box once they were ready."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "up for 800 to 1500 ms (mean = 1150 ms)."
+            }
+          ],
+          "reasoning": "The start box and the fixation cross come before the pair but say nothing about it."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
+            }
+          ],
+          "reasoning": "The two foods are compared with each other on the screen; nothing is held in mind."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it."
+            }
+          ],
+          "reasoning": "The participant clicks a food on every trial."
+        },
+        "rule_asks": {
+          "value": "evaluate",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it."
+            }
+          ],
+          "reasoning": "The participant gives an opinion of the two foods by picking the preferred one, for which no answer is correct (provisional ruling of 2026-12-17: picking the preferred item among those presented is an evaluation)."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it."
+            }
+          ],
+          "reasoning": "The participants were asked to choose the preferred food."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it."
+            }
+          ],
+          "reasoning": "The same choice is asked on every trial."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "The participant could click the start box once they were ready."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Upon click, the selected picture would be highlighted in blue for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "up for 800 to 1500 ms (mean = 1150 ms)."
+            }
+          ],
+          "reasoning": "Each pair is a trial: start box, pair, click, highlight, fixation cross."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 2: Food choice task",
+              "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
+            }
+          ],
+          "reasoning": "Every pair is answered, so every stimulus is a target stimulus."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -658,6 +926,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -901,7 +1176,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is a report of which of two things the participant prefers. Take Questionnaire is the nearest catalog task of the same game type; the choice tasks with described options (Delay Discounting, Effort-Based Decision Making) state what each option pays, which this task does not."
+        "note": "No catalog task is a report of which of two things the participant prefers. Take Questionnaire is the nearest catalog task of the same game type; the choice tasks with described options (Delay Discounting, Effort-Based Decision Making) state what each option pays, which this task does not. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks evaluate; the relation is still new_task. Take Questionnaire, named above, is no longer of the same game type."
       },
       "processes": [
         {
@@ -1062,7 +1337,7 @@
           "evidence": [],
           "reasoning": "The same classification is asked throughout."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -1256,6 +1531,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1685,7 +1967,7 @@
           "evidence": [],
           "reasoning": "As in the image choice task, from which the procedure is carried over: The same classification is asked throughout."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -1890,6 +2172,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2293,15 +2582,7 @@
         ],
         "reasoning": "The participant is asked to look at the fixation cross and has nothing to answer or report; keeping the eyes on the cross is the whole job, which is Hold a state."
       },
-      "rules": {
-        "attention_instruction": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [
@@ -2456,6 +2737,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

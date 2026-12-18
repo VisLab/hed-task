@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., & Varlet, M. (2025). Collaborative rule learning promotes interbrain information alignment. PLoS Biology, 23(11), e3003479.",
     "doi": "10.1371/journal.pbio.3003479",
@@ -299,6 +299,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -664,7 +671,7 @@
           ],
           "reasoning": "The same four groups apply throughout and are shown again at the start of every block; nothing says the pair could change them."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -899,6 +906,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1414,7 +1428,7 @@
           ],
           "reasoning": "The same 1-back rule applies throughout."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "rapid_stream",
           "basis": "stated",
           "fit": "exact",
@@ -1618,6 +1632,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

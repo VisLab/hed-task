@@ -262,7 +262,7 @@
     },
     "rules": {
       "type": "object",
-      "description": "Rule answers that differ from the default, rule key -> value; both from the record's game type in data/task_game_defs.json.",
+      "description": "Rule answers, rule key -> value; both from the record's game type in data/task_game_defs.json. A variation states an answer to every rule of the game type; a base form states only the answers that define the task.",
       "propertyNames": {
         "pattern": "^[a-z][a-z0-9_]*$"
       },

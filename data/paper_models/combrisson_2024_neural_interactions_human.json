@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Combrisson, E., Basanisi, R., Gueguen, M. C., Rheims, S., Kahane, P., Bastin, J., & Brovelli, A. (2024). Neural interactions in the human frontal cortex dissociate reward and punishment learning. eLife, 12, RP92938.",
     "doi": "10.7554/elife.92938",
@@ -411,6 +411,13 @@
           "reasoning": "The patients were implanted with depth electrodes and recorded on the clinical video-EEG monitoring system of the epilepsy departments, so they did the task as inpatients under care; the paper does not describe the room."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

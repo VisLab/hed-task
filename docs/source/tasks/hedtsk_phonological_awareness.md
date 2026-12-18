@@ -19,7 +19,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Rule asks: Depends on the variation
 - Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
 - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 
@@ -68,58 +68,49 @@ Every variation listed here also has, beyond the base form:
   - The sounds of a word are played one at a time and the participant says the word that they make.
   - - Compares: Words correctly blended against not blended, for words of different length and complexity.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-onset-detection"></span>Onset Detection
   - The participant names the first sound of a spoken word, or judges whether two spoken words start with the same sound.
   - - Compares: Onsets named or matched correctly against incorrectly, for words that differ in difficulty.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-phoneme-deletion"></span>Phoneme Deletion
   - The participant removes a named sound from a spoken word and says the word that is left.
   - - Compares: Accuracy of the remaining word for deletions that differ in difficulty.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-phoneme-segmentation"></span>Phoneme Segmentation
   - The participant says each sound of a spoken word separately and in order, or in some versions counts them.
   - - Compares: Words split into the right sounds against wrongly split, for words of different length and complexity.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-phoneme-substitution"></span>Phoneme Substitution
   - The participant replaces one sound in a spoken word with another and says the new word.
   - - Compares: Accuracy of the new word for substitutions that differ in difficulty.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-rhyme-judgment"></span>Rhyme Judgment
   - Two spoken words are heard and the participant says whether they rhyme.
   - - Compares: Rhyming against non-rhyming pairs, matched or not for spelling, in accuracy and speed.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-rhyme-oddity"></span>Rhyme Oddity
   - Three or four spoken words are heard and the participant picks the one that does not rhyme with the others.
   - - Compares: The odd word out against the rhyming words, in accuracy and speed.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 * - <span id="variation-rhyme-production"></span>Rhyme Production
   - One spoken word is heard and the participant says words that rhyme with it.
   - - Compares: Rhymes produced for words that differ in difficulty, in number and accuracy.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 * - <span id="variation-spoonerisms"></span>Spoonerisms
   - Two spoken words are heard and the participant swaps their first sounds and says the two new words.
   - - Compares: Correct swaps against errors, for word pairs that differ in difficulty.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
-    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production), [Verbal working memory](../processes/short_term_and_working_memory.md#hed-verbal-working-memory)
 * - <span id="variation-syllable-awareness-tasks"></span>Syllable Awareness Tasks
   - Children hear spoken words and count or tap the syllables in each; it is an easier unit for younger children.
   - - Compares: Syllables counted correctly against incorrectly, for words of different length.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
 ```
 
 ## Key references

@@ -16,22 +16,27 @@ own anchor, which the task pages link to. The source files are
 |---|---|---|---|
 | <span id="game-respond-to-rule"></span>`respond_to_rule` | Respond under a rule | A stimulus appears; the player applies a rule they were given and responds. | The answer depends only on the stimulus in front of the player and the rule, not on material studied earlier. |
 | <span id="game-study-then-test"></span>`study_then_test` | Study, then be tested | The player takes material in, holds it over an interval, then shows what they kept. | There is material to keep and a later test of it, even when the interval is a second. |
+| <span id="game-recall-from-life"></span>`recall_from_life` | Recall from life | The player is given a cue and asked to remember an event or a fact from their own life; what they recall is described and scored, or held in mind while the recording runs. | The player remembers something from their own life, not something the experimenter gave them to learn. If the experimenter presented the material, even days earlier, the game is Study, then be tested. The answer is about the past; if the player is asked how they are right now, the game is Assess your own state. The player is asked to remember, not to imagine; if the player is asked to picture a future event or a fictitious one, the game is Imagine performing an action. |
 | <span id="game-choose-for-payoff"></span>`choose_for_payoff` | Choose for a payoff | The player picks an option, sees what it pays or whether it was right, and picks again. | No option is correct by instruction; the options differ in what they pay. |
 | <span id="game-interact-with-agent"></span>`interact_with_agent` | Play against another player | The player makes a move whose payoff depends on what another player does. | Another player, real or said to be real, has a stake in the outcome. |
 | <span id="game-solve-problem"></span>`solve_problem` | Solve a puzzle | The player works out an answer or a sequence of moves. | The answer has to be worked out; it cannot be read off the stimulus by a rule. |
 | <span id="game-produce-movement"></span>`produce_movement` | Make a movement | The player carries out or learns a movement pattern. | The movement is the point of the task, not a way to express a choice: the movement, or the brain activity that goes with it, is what is measured. |
-| <span id="game-imagine-action"></span>`imagine_action` | Imagine performing an action | On a cue, the player imagines performing an action - moving, speaking, thinking of something - without doing it outwardly. | Nothing outward is produced: imagining is not a motor action. The measure is the recording made while the action is imagined, whatever a decoder then moves on a screen. If an answer is worked out and reported or scored it is Solve a puzzle; if the movement is really made, or attempted by someone who cannot make it, it is Make a movement; if one state is kept through the whole recording with no cues it is Hold a state. |
-| <span id="game-experience-passively"></span>`experience_passively` | Experience passively | The player takes in what is presented without making a judgment or a choice about it; the measure is the reaction to it. | No judgment or choice about what is presented is asked while it runs, and no answer is scored against a correct one as a main measure. A report may follow; a second job done meanwhile is a combined game. |
+| <span id="game-imagine-action"></span>`imagine_action` | Imagine performing an action | On a cue, the player imagines performing an action - moving, speaking, or picturing a scene or an event - and makes no movement or sound. | The player imagines the action and makes no movement or sound; if the movement is really made, the game is Make a movement. The player imagines and does not work anything out; working out a sum or a count in the head is calculating, not imagining, and the game is Solve a puzzle. The player imagines on a cue each time; if one state is kept through the whole recording with no cues, the game is Hold a state. If the player is asked to describe or rate what the player imagined, the game is still Imagine performing an action, and the description or rating is recorded as an extra answer. |
+| <span id="game-experience-passively"></span>`experience_passively` | Experience passively | The player takes in what is presented without making a conscious judgment or choice about it; the player's reaction is measured rather than reported by the player. | No conscious judgment or choice about what is presented is asked while it runs, and no answer is scored against a correct one as a main measure. A report that was not announced may follow. When the player is told in advance that a judgment or report will be asked, at the end or on each item, the game is not Experience passively. A second job done meanwhile is a combined game. |
+| <span id="game-undergo-conditioning"></span>`undergo_conditioning` | Undergo conditioning | The player is given a cue or a setting that is followed, time after time, by a pleasant or unpleasant event such as food or a shock, and comes to react to the cue as a sign that the event is coming; that reaction is measured rather than reported by the player. | The event comes whatever the player does. If the player can act to get the event or to avoid the event, the game is Choose for a payoff. There is always a cue or a setting that goes with the event; an event given with no cue is not this game. If the player is also asked for a rating, such as how likely the event is, the game is still Undergo conditioning, and the rating is recorded as an extra answer. |
 | <span id="game-navigate"></span>`navigate` | Find the way | The player moves through a space to reach a goal. | The path through the space is the measure. |
 | <span id="game-keep-control"></span>`keep_control` | Keep control | The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change. | While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action. |
-| <span id="game-report-on-self"></span>`report_on_self` | Report on yourself | The player reports an internal state, a timing, or a memory of their own. | No answer can be checked against a correct one. |
-| <span id="game-hold-state"></span>`hold_state` | Hold a state | The player keeps a bodily or mental state as instructed while the recording runs. | Nothing is presented that calls for a response and nothing is reported; holding the instructed state is the whole job (rest, fixation, meditation). A state that takes its own course with no instruction, such as sleep, is Be observed. |
+| <span id="game-assess-own-state"></span>`assess_own_state` | Assess your own state | The player assesses how they are at this moment - what they feel or experience - and reports that state. | The answer is about the player's state now and cannot be checked against a correct value. Recalling one's life, judging when or how long something was, sensing a bodily signal that is recorded, and giving an opinion of an item are other games. |
+| <span id="game-regulate-own-state"></span>`regulate_own_state` | Regulate your own state | The player is told to change a state of their own - to make a feeling weaker or stronger, or to hide the feeling - by a method the experimenter names, usually while something that causes the feeling is presented; the state that results is rated by the player or measured. | The player is told to change a state of their own; if the player is asked only to look or to listen, the game is Experience passively. Trials on which the player is asked only to look, mixed in for comparison, are part of the same game. The player changes the state and does not only watch the state; if the player is asked to keep attention on their own body or mind, the game is Monitor yourself. If the player is asked to rate the state afterwards, the game is still Regulate your own state, and the rating is recorded as an extra answer. |
+| <span id="game-answer-questionnaire"></span>`answer_questionnaire` | Answer a questionnaire | The player is given a set questionnaire - about themselves, another person, the task or a topic - and answers each item in the fixed format of the questionnaire, with no time pressure and no answer that is correct. | The items belong to a set questionnaire and are answered as one block at the player's own pace; if the items are stimuli presented as trials of the experiment, such as faces rated one by one, the game is Respond under a rule. No item has a correct answer; a test with correct answers is not a questionnaire. A single rating asked during another game is not a questionnaire; that rating is recorded as an extra answer of the other game. |
+| <span id="game-hold-state"></span>`hold_state` | Hold a state | The player keeps a bodily or mental state as instructed while the recording runs. | Nothing is presented that calls for a response and nothing is reported; holding the instructed state is the whole job (rest, fixation). Nothing is said about where to keep attention; if the player is told to keep attention on the breath, a feeling or their own thoughts, the game is Monitor yourself. A state that takes its own course with no instruction, such as sleep, is Be observed. |
+| <span id="game-monitor-self"></span>`monitor_self` | Monitor yourself | The player keeps their attention on something going on in themselves - the breath, the heartbeat, a feeling, or whatever thoughts arise - and brings attention back whenever the mind wanders. The player may be asked for an answer about what the player sensed, such as a count of heartbeats, or may be asked for nothing. | The player attends to a signal of their own body or mind, not to something the experimenter presents. If the player is asked to attend to tones or pictures and to give no answer, the game is Experience passively; if the player is asked to count or judge tones or pictures, the game is Respond under a rule. An answer about the signal may be asked or not; counting one's own heartbeats and reporting the count is still Monitor yourself. The player is told where to keep their attention; if nothing is said about attention, as in rest, the game is Hold a state. If the player is asked only to say how the player feels at this moment, with no signal to keep attention on, the game is Assess your own state. If the player is asked for a rating after the block, such as how well the player kept their attention, the game is still Monitor yourself, and the rating is recorded as an extra answer. |
 | <span id="game-be-observed"></span>`be_observed` | Be observed | The player is given nothing to do and nothing is presented; their state takes its own course while the recording runs, and what happened is labelled afterwards by an observer or from the record. | No instruction to keep a state (that is Hold a state) and no stimulus delivered (that is Experience passively). Sleep, seizure monitoring, intensive care, anesthesia without stimulation, and recordings of daily life fall here. |
 
 ## Game rules
 
 Each game type has its own rules. A rule a task does not state takes its default; a
-task states a rule only to give another answer. 4 game types have no rules: Solve a puzzle, Find the way, Report on yourself, Be observed.
+task states a rule only to give another answer. 4 game types have no rules: Find the way, Assess your own state, Hold a state, Be observed.
 
 ### Respond under a rule
 
@@ -90,6 +95,8 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-rule-asks-generate"></span>`generate` | Produce an associated item, such as a verb for a noun. |
 | <span id="rule-respond-to-rule-rule-asks-identify"></span>`identify` | Say which one the stimulus is, by name. |
 | <span id="rule-respond-to-rule-rule-asks-count"></span>`count` | Say how many there are. |
+| <span id="rule-respond-to-rule-rule-asks-estimate"></span>`estimate` | Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude. |
+| <span id="rule-respond-to-rule-rule-asks-evaluate"></span>`evaluate` | Give an opinion of the item or items, for which no answer is correct: how much an item is liked, how attractive, how acceptable. The opinion may be given on a scale, as yes or no, or by picking or ranking the preferred items among those presented. |
 
 <span id="rule-respond-to-rule-rule-source"></span>**Where does the rule come from?** Rule `rule_source`, default `instructed`.
 
@@ -107,13 +114,13 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-rule-stability-shifts-unsignalled"></span>`shifts_unsignalled` | The rule changes without warning and the player finds out from feedback. |
 | <span id="rule-respond-to-rule-rule-stability-switches-on-cue"></span>`switches_on_cue` | The rule changes and a cue says which rule applies. |
 
-<span id="rule-respond-to-rule-stream"></span>**How do the stimuli arrive?** Rule `stream`, default `discrete_trials`.
+<span id="rule-respond-to-rule-temporal-structure"></span>**How is play laid out in time?** Rule `temporal_structure`, default `discrete_trials`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-respond-to-rule-stream-discrete-trials"></span>`discrete_trials` | One trial at a time, each with its own start and end, whether or not there is a pause between them. |
-| <span id="rule-respond-to-rule-stream-continuous"></span>`continuous` | The stimulus runs continuously with no trial boundaries (tracking, drawing through a display). |
-| <span id="rule-respond-to-rule-stream-rapid-stream"></span>`rapid_stream` | Items follow one another rapidly, at one place or several, faster than one response per item. |
+| <span id="rule-respond-to-rule-temporal-structure-discrete-trials"></span>`discrete_trials` | One trial at a time, each with its own start and end, whether or not there is a pause between them. |
+| <span id="rule-respond-to-rule-temporal-structure-continuous"></span>`continuous` | The stimulus runs continuously with no trial boundaries (tracking, drawing through a display). |
+| <span id="rule-respond-to-rule-temporal-structure-rapid-stream"></span>`rapid_stream` | Items follow one another rapidly, at one place or several, faster than one response per item. |
 
 <span id="rule-respond-to-rule-target-stimulus-rate"></span>**How often does the target stimulus, the stimulus that calls for the main response, occur?** Rule `target_stimulus_rate`, default `frequent`.
 
@@ -204,6 +211,25 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-test-form-old-new-remember-know"></span>`old_new_remember_know` | Say whether each item was studied and, if so, whether it is remembered or only known. |
 | <span id="rule-study-then-test-test-form-same-changed"></span>`same_changed` | Say whether a display is the same as the one studied or has changed. |
 | <span id="rule-study-then-test-test-form-source-attribution"></span>`source_attribution` | Say where or how each item was studied. |
+
+### Recall from life
+
+Rules of the game type `recall_from_life`.
+
+<span id="rule-recall-from-life-what-is-recalled"></span>**What is the player asked to remember?** Rule `what_is_recalled`, default `event`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-recall-from-life-what-is-recalled-event"></span>`event` | An event of the player's own life. |
+| <span id="rule-recall-from-life-what-is-recalled-fact"></span>`fact` | A fact about the player's own life, such as a name or an address. |
+| <span id="rule-recall-from-life-what-is-recalled-event-or-fact"></span>`event_or_fact` | Events and facts are both asked for. |
+
+<span id="rule-recall-from-life-specific-event"></span>**Must the memory be of one particular event?** Rule `specific_event`, default `not_required`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-recall-from-life-specific-event-not-required"></span>`not_required` | Any memory the cue brings to mind is accepted. |
+| <span id="rule-recall-from-life-specific-event-required"></span>`required` | The player is told that the memory must be of one event at a particular time and place. |
 
 ### Choose for a payoff
 
@@ -310,6 +336,47 @@ Rules of the game type `interact_with_agent`.
 | <span id="rule-interact-with-agent-transfer-transformation-none"></span>`none` | What one player sends is what the other receives. |
 | <span id="rule-interact-with-agent-transfer-transformation-multiplied"></span>`multiplied` | What one player sends is multiplied before the other receives it. |
 
+### Solve a puzzle
+
+Rules of the game type `solve_problem`.
+
+<span id="rule-solve-problem-answer-form"></span>**What does the player produce?** Rule `answer_form`, default `single_answer`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-solve-problem-answer-form-single-answer"></span>`single_answer` | One answer per problem, given by the player (the word that links three words, the result of a sum, where a character will look). |
+| <span id="rule-solve-problem-answer-form-choose-among-options"></span>`choose_among_options` | The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer). |
+| <span id="rule-solve-problem-answer-form-move-sequence"></span>`move_sequence` | A series of moves that changes the state of the problem toward a goal (moving discs between pegs). |
+| <span id="rule-solve-problem-answer-form-many-answers"></span>`many_answers` | As many different answers as possible within a limit (all the words that start with a letter). |
+| <span id="rule-solve-problem-answer-form-free-description"></span>`free_description` | The player describes in their own words what they saw or worked out, and the description is scored. |
+
+<span id="rule-solve-problem-attempts"></span>**Does the player get feedback on tries before the final answer?** Rule `attempts`, default `single_attempt`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-solve-problem-attempts-single-attempt"></span>`single_attempt` | The player works the problem out and answers. |
+| <span id="rule-solve-problem-attempts-try-and-feedback"></span>`try_and_feedback` | The player proposes an answer or a test, is told whether it fits, and tries again (proposing number triples for a hidden rule). |
+
+<span id="rule-solve-problem-problem-in-view"></span>**Does the problem stay in front of the player?** Rule `problem_in_view`, default `stays_in_view`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-solve-problem-problem-in-view-stays-in-view"></span>`stays_in_view` | The problem can be looked at while it is worked on. |
+| <span id="rule-solve-problem-problem-in-view-held-in-mind"></span>`held_in_mind` | The problem, or part of it, is given once and must be kept in mind while it is worked on (a sum read aloud, a running total, clues that are no longer shown). |
+
+<span id="rule-solve-problem-what-is-worked-out"></span>**What must the player find?** Rule `what_is_worked_out`, default `hidden_rule`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-solve-problem-what-is-worked-out-hidden-rule"></span>`hidden_rule` | A rule that lies behind examples (the rules that change a pattern from cell to cell). |
+| <span id="rule-solve-problem-what-is-worked-out-test-of-rule"></span>`test_of_rule` | Which evidence would show a stated rule true or false (which cards must be turned over). |
+| <span id="rule-solve-problem-what-is-worked-out-plan-to-goal"></span>`plan_to_goal` | A path from a start state to a goal state under constraints on the moves, usually in as few moves as possible. |
+| <span id="rule-solve-problem-what-is-worked-out-result-of-operations"></span>`result_of_operations` | The result of operations the player already knows, such as arithmetic. |
+| <span id="rule-solve-problem-what-is-worked-out-linking-item"></span>`linking_item` | One item that connects the items given (a word that goes with three others). |
+| <span id="rule-solve-problem-what-is-worked-out-items-meeting-constraint"></span>`items_meeting_constraint` | Items that fit a given constraint (words that start with a letter, members of a category, designs on a grid). |
+| <span id="rule-solve-problem-what-is-worked-out-mental-state"></span>`mental_state` | What someone believes, wants or intends. |
+| <span id="rule-solve-problem-what-is-worked-out-hidden-item"></span>`hidden_item` | One item among candidates, found by ruling candidates out with clues (Guess Who, Mastermind, twenty questions). |
+
 ### Make a movement
 
 Rules of the game type `produce_movement`.
@@ -355,7 +422,7 @@ Rules of the game type `imagine_action`.
 |---|---|
 | <span id="rule-imagine-action-imagined-action-moving"></span>`moving` | The player imagines making a movement, such as grasping with one hand. |
 | <span id="rule-imagine-action-imagined-action-speaking"></span>`speaking` | The player imagines saying a sound, a word or a sentence. |
-| <span id="rule-imagine-action-imagined-action-thinking"></span>`thinking` | The player imagines something other than a movement or speech: a picture, a scene, or a mental task such as silent counting whose answer is not reported. |
+| <span id="rule-imagine-action-imagined-action-thinking"></span>`thinking` | The player imagines something other than a movement or speech: a picture, a scene or an event. |
 
 ### Experience passively
 
@@ -368,7 +435,6 @@ Rules of the game type `experience_passively`.
 | <span id="rule-experience-passively-instruction-attend"></span>`attend` | The player is told to attend to what is presented; covers 'simply view' and 'listen'. |
 | <span id="rule-experience-passively-instruction-attend-one-source"></span>`attend_one_source` | Several sources run at once and the player is told to attend to one of them - a talker, an ear, a place, an item - and to let the rest pass. |
 | <span id="rule-experience-passively-instruction-none"></span>`none` | The player is told to ignore what is presented or is given no instruction about it. |
-| <span id="rule-experience-passively-instruction-regulate"></span>`regulate` | The player is told to change their emotional response to what is presented. |
 
 <span id="rule-experience-passively-report-after"></span>**Is anything asked afterwards?** Rule `report_after`, default `rating`.
 
@@ -378,6 +444,27 @@ Rules of the game type `experience_passively`.
 | <span id="rule-experience-passively-report-after-comprehension-question"></span>`comprehension_question` | A question about what was read or heard. |
 | <span id="rule-experience-passively-report-after-none"></span>`none` | Nothing is asked afterwards. |
 | <span id="rule-experience-passively-report-after-judgment"></span>`judgment` | A judgment about the content, such as how strongly one thing causes another. |
+| <span id="rule-experience-passively-report-after-free-description"></span>`free_description` | The player describes in their own words what they saw, heard or felt, and the description is scored (how the movements of animated shapes are described). |
+
+### Undergo conditioning
+
+Rules of the game type `undergo_conditioning`.
+
+<span id="rule-undergo-conditioning-what-is-paired"></span>**What goes with the event?** Rule `what_is_paired`, default `cue_against_control`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-undergo-conditioning-what-is-paired-one-cue"></span>`one_cue` | One cue is followed by the event. |
+| <span id="rule-undergo-conditioning-what-is-paired-cue-against-control"></span>`cue_against_control` | One cue is followed by the event and a second cue never is. |
+| <span id="rule-undergo-conditioning-what-is-paired-setting"></span>`setting` | The event comes in one setting, such as a pictured room, and not in another; no single cue predicts the event. |
+| <span id="rule-undergo-conditioning-what-is-paired-compound"></span>`compound` | Two or more cues are presented together before the event. |
+
+<span id="rule-undergo-conditioning-link-told"></span>**Is the player told which cue is followed by the event?** Rule `link_told`, default `not_told`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-undergo-conditioning-link-told-not-told"></span>`not_told` | The player learns the link only by going through the pairings. |
+| <span id="rule-undergo-conditioning-link-told-told"></span>`told` | The player is told before the pairings which cue is followed by the event. |
 
 ### Keep control
 
@@ -410,16 +497,66 @@ Rules of the game type `keep_control`.
 | <span id="rule-keep-control-challenge-hazards-and-goals"></span>`hazards_and_goals` | The scene holds things to avoid and things to collect or hit, and the player deals with them as they come. |
 | <span id="rule-keep-control-challenge-reach-target"></span>`reach_target` | The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display. |
 
-### Hold a state
+### Regulate your own state
 
-Rules of the game type `hold_state`.
+Rules of the game type `regulate_own_state`.
 
-<span id="rule-hold-state-attention-instruction"></span>**What is the player told to do with their attention while holding the state?** Rule `attention_instruction`, default `none`.
+<span id="rule-regulate-own-state-direction"></span>**Which way is the player told to change the state?** Rule `direction`, default `weaker`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-hold-state-attention-instruction-none"></span>`none` | No instruction about attention or thought: the player stays awake and still, the eyes closed or on a fixation target (rest). |
-| <span id="rule-hold-state-attention-instruction-directed"></span>`directed` | Attention or thought is directed and kept in a set way: on an object such as the breath or a mantra, on a feeling to cultivate, or in open monitoring of whatever arises (meditation), or on a kind of thought, such as recalling past events (instructed mind wandering). |
+| <span id="rule-regulate-own-state-direction-weaker"></span>`weaker` | The player is told to make the state weaker. |
+| <span id="rule-regulate-own-state-direction-stronger"></span>`stronger` | The player is told to make the state stronger. |
+| <span id="rule-regulate-own-state-direction-hide"></span>`hide` | The player is told to hide every outward sign of the state. |
+
+<span id="rule-regulate-own-state-method"></span>**By what method is the player told to change the state?** Rule `method`, default `reinterpret`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-regulate-own-state-method-reinterpret"></span>`reinterpret` | Think about what is presented in a different way. |
+| <span id="rule-regulate-own-state-method-distract"></span>`distract` | Draw attention away from what is presented, for example with a second job. |
+| <span id="rule-regulate-own-state-method-keep-still"></span>`keep_still` | Keep the face and the body still. |
+| <span id="rule-regulate-own-state-method-choose-exposure"></span>`choose_exposure` | Choose what is presented, or end what is presented early. |
+| <span id="rule-regulate-own-state-method-not-named"></span>`not_named` | No method is named. |
+
+### Answer a questionnaire
+
+Rules of the game type `answer_questionnaire`.
+
+<span id="rule-answer-questionnaire-about"></span>**What is the questionnaire about?** Rule `about`, default `set_by_questionnaire`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-answer-questionnaire-about-set-by-questionnaire"></span>`set_by_questionnaire` | The task does not fix the subject; the questionnaire that is given decides. |
+| <span id="rule-answer-questionnaire-about-self-now"></span>`self_now` | How the player is at the moment of answering. |
+| <span id="rule-answer-questionnaire-about-self-in-general"></span>`self_in_general` | How the player usually is, or has been over recent days or weeks. |
+| <span id="rule-answer-questionnaire-about-another-person"></span>`another_person` | Another person, such as the player's child. |
+| <span id="rule-answer-questionnaire-about-task-or-material"></span>`task_or_material` | The task just done or the material just presented. |
+| <span id="rule-answer-questionnaire-about-opinions"></span>`opinions` | The player's opinions on a topic. |
+
+### Monitor yourself
+
+Rules of the game type `monitor_self`.
+
+<span id="rule-monitor-self-attention-on"></span>**What is the player told to keep attention on?** Rule `attention_on`, default `bodily_signal`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-monitor-self-attention-on-bodily-signal"></span>`bodily_signal` | A signal from the player's own body, such as the breath or the heartbeat. |
+| <span id="rule-monitor-self-attention-on-repeated-phrase"></span>`repeated_phrase` | A word or a phrase that the player repeats silently. |
+| <span id="rule-monitor-self-attention-on-feeling"></span>`feeling` | A feeling that the player brings to mind and keeps, such as goodwill toward other people. |
+| <span id="rule-monitor-self-attention-on-whatever-arises"></span>`whatever_arises` | Whatever thoughts, sounds or sensations arise, without following any of them. |
+| <span id="rule-monitor-self-attention-on-own-practice"></span>`own_practice` | The practice of the player's own tradition, so what is attended to differs between players. |
+| <span id="rule-monitor-self-attention-on-as-guided"></span>`as_guided` | Whatever recorded spoken instructions direct during the block. |
+
+<span id="rule-monitor-self-answer-asked"></span>**What answer about the signal is the player asked for?** Rule `answer_asked`, default `none`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-monitor-self-answer-asked-none"></span>`none` | No answer is asked; the player only keeps attention on the signal. |
+| <span id="rule-monitor-self-answer-asked-count"></span>`count` | The player counts occurrences of the signal, such as heartbeats, and reports the count. |
+| <span id="rule-monitor-self-answer-asked-compare-with-outside-signal"></span>`compare_with_outside_signal` | The player says whether an outside signal, such as a tone, is in time with the signal of their own body. |
+| <span id="rule-monitor-self-answer-asked-detect-change"></span>`detect_change` | The player says whether a change in the signal took place, such as breathing made harder. |
 
 ## Game motivators
 
@@ -488,7 +625,7 @@ reports separately. A task with no such part names no phase.
 ## Game facets
 
 How the game is delivered: what the participant sees, uses and is, recorded as values
-that are present (there are no 'none' values). There are 11 facets. The HED
+that are present (there are no 'none' values). There are 12 facets. The HED
 tags column gives the tags a value corresponds to.
 
 ### Stimulus modality
@@ -685,22 +822,37 @@ The participant's state of consciousness while the task runs. Awake is the defau
 | <span id="facet-participant-state-sleep-stage-n3"></span>`sleep_stage_n3` | The participant is in stage N3 of sleep, the deep non-REM stage (slow-wave sleep), while the task, or a part of it, runs. | `Sleep-stage-N3` Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema. |
 | <span id="facet-participant-state-sleep-stage-rem"></span>`sleep_stage_rem` | The participant is in REM (rapid eye movement) sleep, while the task, or a part of it, runs. | `Sleep-stage-REM` Exact tag, from the HED SCORE library schema (score 2.2.0), not the standard schema. |
 
-### Population
+### Designed for
 
-<span id="facet-population"></span>**Who is there a version for?** Facet `population`.
+<span id="facet-designed-for"></span>**Which group is the form designed for?** Facet `designed_for`.
 
-Who the task has a version for. This facet records that such a version exists, not who was tested in any dataset. The standard young-adult form is stated in the positive, so every task carries at least one value. Age ranges are approximate because papers draw the lines differently.
+The group a form of the task is designed for, when it is designed for one: a form simplified for children, or a form that only makes sense for people who use two languages. An ordinary form carries no value. Who was tested in a study or a dataset is not recorded here. Age ranges are approximate because papers draw the lines differently.
 
 | Value | Definition | HED tags |
 |---|---|---|
-| <span id="facet-population-infants"></span>`infants` | A version for infants, under about 2 years, usually measured by looking time. | No standard tag; catalog only. |
-| <span id="facet-population-children"></span>`children` | A version for children, about 2 to 12 years: simpler instructions, fewer trials, child-friendly stimuli. | No standard tag; catalog only. |
-| <span id="facet-population-adolescents"></span>`adolescents` | A version for adolescents, about 13 to 17 years. | No standard tag; catalog only. |
-| <span id="facet-population-young-adults"></span>`young_adults` | The base form, about 18 to 30 years, typically college-age participants. | No standard tag; catalog only. |
-| <span id="facet-population-adults"></span>`adults` | A version for adults of about 31 to 59 years. | No standard tag; catalog only. |
-| <span id="facet-population-older-adults"></span>`older_adults` | A version for older adults, about 60 years and over. | No standard tag; catalog only. |
-| <span id="facet-population-patients"></span>`patients` | A version adapted for a clinical group of any age, such as shortened or simplified for patients. | No standard tag; catalog only (Sick is a state, not an adaptation). |
-| <span id="facet-population-bilinguals"></span>`bilinguals` | A version for people who use two languages. | No standard tag; catalog only. |
+| <span id="facet-designed-for-infants"></span>`infants` | A form for infants, under about 2 years, usually measured by looking time. | No standard tag; catalog only. |
+| <span id="facet-designed-for-children"></span>`children` | A form for children, about 2 to 12 years: simpler instructions, fewer trials, child-friendly stimuli. | No standard tag; catalog only. |
+| <span id="facet-designed-for-adolescents"></span>`adolescents` | A form for adolescents, about 13 to 17 years. | No standard tag; catalog only. |
+| <span id="facet-designed-for-older-adults"></span>`older_adults` | A form for older adults, about 60 years and over. | No standard tag; catalog only. |
+| <span id="facet-designed-for-patients"></span>`patients` | A form adapted for a clinical group of any age, such as shortened or simplified for patients. | No standard tag; catalog only. |
+| <span id="facet-designed-for-bilinguals"></span>`bilinguals` | A form for people who use two languages. | No standard tag; catalog only. |
+
+### Population
+
+<span id="facet-population"></span>**Who was tested?** Facet `population`.
+
+Who was tested in the study that a paper's task model describes. Only the task models of papers carry this facet; no catalog task or variation does. A form designed for a group is recorded under `designed_for`. Age ranges are approximate because papers draw the lines differently.
+
+| Value | Definition | HED tags |
+|---|---|---|
+| <span id="facet-population-infants"></span>`infants` | Infants, under about 2 years. | No standard tag. |
+| <span id="facet-population-children"></span>`children` | Children, about 2 to 12 years. | No standard tag. |
+| <span id="facet-population-adolescents"></span>`adolescents` | Adolescents, about 13 to 17 years. | No standard tag. |
+| <span id="facet-population-young-adults"></span>`young_adults` | Young adults, about 18 to 30 years, typically college-age participants. | No standard tag. |
+| <span id="facet-population-adults"></span>`adults` | Adults of about 31 to 59 years. | No standard tag. |
+| <span id="facet-population-older-adults"></span>`older_adults` | Older adults, about 60 years and over. | No standard tag. |
+| <span id="facet-population-patients"></span>`patients` | A clinical group of any age. | No standard tag. |
+| <span id="facet-population-bilinguals"></span>`bilinguals` | People who use two languages. | No standard tag. |
 
 ## Settings
 

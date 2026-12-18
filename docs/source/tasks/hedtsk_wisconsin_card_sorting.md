@@ -66,7 +66,6 @@ Every variation listed here also has, beyond the base form:
 
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40

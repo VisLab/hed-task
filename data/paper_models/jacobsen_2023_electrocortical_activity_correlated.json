@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Jacobsen, N. A., & Ferris, D. P. (2023). Electrocortical activity correlated with locomotor adaptation during split-belt treadmill walking. The Journal of Physiology, 601(17), 3921-3944.",
     "doi": "10.1113/JP284505",
@@ -407,6 +407,13 @@
           "reasoning": "Walking on a laboratory treadmill, with no virtual scene and not outdoors."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

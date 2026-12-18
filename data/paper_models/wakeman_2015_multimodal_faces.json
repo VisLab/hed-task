@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Wakeman, D. G., & Henson, R. N. (2015). A multi-subject, multi-modal human neuroimaging dataset. Scientific Data, 2, 150001.",
     "doi": "10.1038/sdata.2015.1",
@@ -82,7 +82,7 @@
     },
     {
       "label": "fMRI session",
-      "description": "The same face task in the scanner with the second set of 300 faces, nine runs, about three months from the M/EEG session. Not part of dataset on003645 and not modeled here.",
+      "description": "The face task in the scanner with the second set of 300 faces, nine runs, about three months from the M/EEG session. Not part of dataset on003645 and not modeled here.",
       "order": "not_stated",
       "evidence": [
         {
@@ -107,7 +107,7 @@
           "what": "fMRI version of the face task",
           "task_label": "",
           "catalog_task": "",
-          "note": "Different stimulus set and timing. MRI acquisition: '210 volumes were acquired in each of 9 runs' and 'The trial-timing during the functional runs was slightly different from the MEG experiment, in that 6 blocks of 20 s of fixation were interspersed after every 50 s of stimuli, in order to be able to estimate the BOLD response versus ‘baseline’.' The same visit also acquired a structural MPRAGE, Multi-Echo FLASH and a field map; the paper does not give the order of these and the functional runs, nor whether practice or a familiarity rating was run in this visit. On 13 participants a diffusion-weighted sequence was 'also acquired on a separate visit', a third, scan-only visit."
+          "note": "Different stimulus set and timing. MRI acquisition: '210 volumes were acquired in each of 9 runs' and 'The trial-timing during the functional runs was slightly different from the MEG experiment, in that 6 blocks of 20 s of fixation were interspersed after every 50 s of stimuli, in order to be able to estimate the BOLD response versus ‘baseline’.' The same visit also acquired a structural MPRAGE, Multi-Echo FLASH and a field map; the paper does not give the order of these and the functional runs, nor whether practice or a familiarity rating was run in this visit. On 13 participants a diffusion-weighted sequence was 'also acquired on a separate visit', a third, scan-only visit. The paper describes the scanner version only by these differences and does not say in so many words that the symmetry judgment was asked there."
         }
       ]
     }
@@ -125,19 +125,19 @@
       ],
       "summary": "A photograph of a famous face, an unfamiliar face, or a scrambled face appears for about a second, followed by a white circle. On each image the participant presses one of two keys to say whether it looks more or less symmetric than average. Each image is shown twice, either straight away or after 5 to 15 other images.",
       "game_type": {
-        "value": "experience_passively",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
           {
             "source": "paper",
             "where": "Methods, Experimental design",
-            "quote": "To ensure attention to each stimulus, participants were asked to press one of two keys with either their"
+            "quote": "To ensure attention to each stimulus, participants were asked to press one of two keys with either their left or right index finger"
           },
           {
             "source": "paper",
             "where": "Methods, Experimental design",
-            "quote": "The reason for using this task was because it can be performed equally well on face and non-face stimuli."
+            "quote": "Their key-press was based on how symmetric they regarded each image"
           },
           {
             "source": "paper",
@@ -145,33 +145,140 @@
             "quote": "Because this symmetry judgment is somewhat subjective however, there were no behavioral data of interest"
           }
         ],
-        "reasoning": "The measure is the brain's response to the face types and repeats; the judgment is there only to keep attention and has no right answer. Against: the game-type boundary says no judgment about what is presented is asked while it runs, and here one is asked on every image. See catalog_match.note."
+        "reasoning": "On every image the participant applies a rule they were given (more or less symmetric than average) and presses one of two keys, so the game is Respond under a rule. The paper says the judgment is there to hold attention and that it gives no behavioral data of interest; what the study analyses is the brain's response to the three kinds of image. The game type follows what the participant does."
       },
       "rules": {
-        "instruction": {
-          "value": "attend",
+        "competitor": {
+          "value": "none",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Experimental design",
-              "quote": "Participants were told to fixate centrally throughout the experiment"
+              "quote": "Their key-press was based on how symmetric they regarded each image"
+            }
+          ],
+          "reasoning": "One image and one judgment about it; nothing shown calls for the other key."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "The start of a trial was indicated by the appearance of a fixation cross for a random duration between 400 and 600 ms"
             },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "with the change from central circle to central cross helping to prepare the participant for each stimulus"
+            }
+          ],
+          "reasoning": "A fixation cross comes before every image and, the paper says, helps the participant prepare. It is the ordinary fixation mark of a trial and says nothing about the image, so it is not coded as a cue; alerting_cue is the other defensible value."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Their key-press was based on how symmetric they regarded each image"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "The range of symmetries (hence idea of average symmetry) was made apparent from a practice session of 23 separate photos"
+            }
+          ],
+          "reasoning": "The judgment is about the image in front of the participant. The idea of average symmetry comes from the practice photos; it is a standard, not an item kept in mind from an earlier trial."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
             {
               "source": "paper",
               "where": "Methods, Experimental design",
               "quote": "To ensure attention to each stimulus, participants were asked to press one of two keys with either their left or right index finger"
             }
           ],
-          "reasoning": "Attention is what the fixation instruction and the cover job are said to secure."
+          "reasoning": "A key press is asked for on each image."
         },
-        "report_after": {
-          "value": "none",
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Their key-press was based on how symmetric they regarded each image"
+            }
+          ],
+          "reasoning": "Each image is put in one of two classes, more or less symmetric than average."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "To ensure attention to each stimulus, participants were asked to press one of two keys with either their left or right index finger"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "The range of symmetries (hence idea of average symmetry) was made apparent from a practice session of 23 separate photos"
+            }
+          ],
+          "reasoning": "The participant is told the judgment and practises it before the runs."
+        },
+        "rule_stability": {
+          "value": "fixed",
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "Nothing is asked after each image or run. The familiarity rating after the session is modeled as its own task, FaceRecognition."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "To ensure attention to each stimulus, participants were asked to press one of two keys with either their left or right index finger"
+            }
+          ],
+          "reasoning": "The same judgment throughout. Which key means more symmetric is counterbalanced across participants, not changed within one."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "The start of a trial was indicated by the appearance of a fixation cross for a random duration between 400 and 600 ms"
+            }
+          ],
+          "reasoning": "Each trial is a cross, an image and a circle."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "To ensure attention to each stimulus, participants were asked to press one of two keys with either their left or right index finger"
+            }
+          ],
+          "reasoning": "Every image calls for the response."
         }
       },
       "motivators": {
@@ -375,6 +482,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -393,25 +507,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_repetitions",
-          "value": "2",
-          "unit": "presentations of each image",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Each image was presented twice, with the second presentation occurring either immediately after"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "(Immediate Repeats), or after 5–15 intervening stimuli (Delayed Repeats), with 50% of each type of repeat."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "block_duration",
           "value": "7.5 (six runs)",
@@ -472,16 +567,10 @@
       "material": "Greyscale photographs of famous and nonfamous faces (300 per session, half each), and phase-scrambled versions cropped to a face-shaped mask, on a black background with a white fixation cross.",
       "combined_with": [
         {
-          "game_type": "respond_to_rule",
+          "game_type": "",
           "task": "",
-          "how": "throughout",
-          "note": "A symmetry judgment on every image: one key for 'more' and one for 'less symmetric' than average (key assignment counterbalanced). The paper gives its purpose as keeping attention, chose it because it does not depend on face category, and does not analyse it. As a game it is rule_asks classify with no correct answer. 'inserted' is also defensible, since the judgment sits inside each trial."
-        },
-        {
-          "game_type": "hold_state",
-          "task": "",
-          "how": "throughout",
-          "note": "Fixate centrally throughout; do not blink during the cross or the image, blink freely during the circle. Methods, Experimental design: 'Participants were told to fixate centrally throughout the experiment' and 'They were also instructed to try to not blink during the cross-hair or stimulus (but to blink freely during the circle).'"
+          "how": "",
+          "note": ""
         }
       ],
       "procedure": [
@@ -661,7 +750,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_face_processing",
         "hedvar_id": "",
-        "note": "Modeled as the catalog codes Face Processing: passive viewing with a cover job, because the paper says the judgment is there 'To ensure attention to each stimulus', is subjective, and yields 'no behavioral data of interest'. Other defensible readings for a reviewer: (1) respond_to_rule with rule_asks classify (more or less symmetric), competitor none, target_stimulus_rate frequent, instructed, fixed, discrete_trials, with image type and repetition as manipulations - this is what the participant literally does on every trial, and the experience_passively boundary ('No judgment or choice about what is presented is asked while it runs') is broken by a judgment about each image; (2) the first half of a memory game (implicit repetition effects, immediate vs delayed), which the paper's repeat design supports but which has no explicit test: the later rating asks about knowing the face before the experiment, not about seeing it in the session. Relation new_variant rather than variant: the design is event-related, not blocked, and combines two existing variants - hedvar_face_processing__familiar_vs_unfamiliar_faces (famous vs unfamiliar) and hedvar_face_processing__identity_adaptation (repeats interleaved trial by trial) - with a symmetry judgment where the catalog has repetition detection."
+        "note": "The game is respond_to_rule with rule_asks classify: a symmetry judgment on every image. That is the game of the catalog variations that ask for a judgment on each face, such as Emotional Expressions, where the judgment is also not about the factor of interest. The form is none of the thirteen variations of the Face Processing Task: the comparison is famous against unfamiliar against scrambled faces, with an immediate or delayed repeat of each image, in an event-related design. Nearest by comparison are Face Localizer (faces against scrambled images), Familiar vs. Unfamiliar Faces and Identity Adaptation (repeats), all of which ask the participant to detect a repeat instead of judging each image. The repeat design could also be read as the first half of a memory game, but there is no test: the later rating asks about knowing the face before the experiment, not about seeing it in the session."
       },
       "processes": [
         {
@@ -726,26 +815,15 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "combined_with",
-          "proposed": "cover_judgment",
-          "description": "A judgment made on every presented item only to keep the participant attending; it has no correct answer, is chosen to be unrelated to the manipulated factor, and is not analysed. combined_with respond_to_rule cannot say that the second job is about the same item, unscored, and a device rather than a measure.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "To ensure attention to each stimulus, participants were asked to press one of two keys with either their"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "The reason for using this task was because it can be performed equally well on face and non-face stimuli."
-            }
-          ],
+          "part": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The participant judges every image as more or less symmetric than average, only to keep attention, and the judgment has no right answer. The model gives the game type Experience passively, whose boundary excludes a judgment about each item, and can only say the judgment as a combined game of responding under a rule (proposed value of combined_with: cover_judgment). That each image is shown twice, at once or after 5 to 15 others, is only in the procedure and the settings.",
-      "notes": "First drafted from short verbatim fragments returned by a fetch tool; checked against the full text of the paper, read from the PDF on 2026-12-03. Structural MRI (used for source localisation) comes from the separate MRI visit, not from this session, so it is not listed under recording. Not stated in the paper: payment, feedback, any speed instruction, the number of trials per run (the total is given), how the three image types were ordered within a run, and the response device (keys; the dataset HED says keyboard). The game type is the hardest call: the catalog's experience_passively reading follows the paper's stated purpose, but its boundary text excludes a judgment about each item, so a reviewer may prefer respond_to_rule (see catalog_match.note). The repetition structure, which the design is about, can be said only as a manipulation and a setting. Timing: stimulus duration 800-1000 ms (random); between trials 2100-2300 ms (a central white circle for 1700, then a fixation cross for 400-600)."
+      "game_model_limits": "The game model says that the participant classifies every image. It does not say that the judgment, more or less symmetric than average, is only there to hold attention, has no right answer and is not analysed, or that what the study measures is the brain's response to the three kinds of image. That each image is shown twice, at once or after 5 to 15 others, is said only in the procedure, the manipulations and the setting lag.",
+      "notes": "First drafted from short verbatim fragments returned by a fetch tool; checked against the full text of the paper, read from the PDF on 2026-12-03. Structural MRI (used for source localisation) comes from the separate MRI visit, not from this session, so it is not listed under recording. Not stated in the paper: payment, feedback, any speed instruction, the number of trials per run (the total is given), how the three image types were ordered within a run, and the response device (keys; the dataset HED says keyboard). The game type follows what the participant does, a judgment on every image, and not what the study analyses. The instruction to fixate and not to blink is in the procedure and is not coded as a combined game. The repetition structure, which the design is about, can be said only as a manipulation and a setting. Timing: stimulus duration 800-1000 ms (random); between trials 2100-2300 ms (a central white circle for 1700, then a fixation cross for 400-600)."
     },
     {
       "task_label": "FaceRecognition",
@@ -759,7 +837,7 @@
       ],
       "summary": "The participant sees each of the 300 faces from the session again and presses one of three buttons: had not seen the face before the experiment, it looks familiar but they cannot say from where, or they know who it is.",
       "game_type": {
-        "value": "report_on_self",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -777,16 +855,139 @@
             "source": "paper",
             "where": "Methods, M/EEG acquisition",
             "quote": "remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job,"
-          },
-          {
-            "source": "paper",
-            "where": "Methods, M/EEG acquisition",
-            "quote": "a movie they were in, their name etc."
           }
         ],
-        "reasoning": "The rating reports each person's own knowledge of the face before the experiment, which cannot be checked against a correct answer."
+        "reasoning": "After the recording each of the 300 faces is shown again and the participant presses one of three buttons to say whether they had not seen the face before the experiment, it looks familiar, or they know the person. The face is the stimulus and the instructed three-way judgment is applied to it, so the game is Respond under a rule with rule_asks classify (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond under a rule). The boundary of that game type says the answer depends only on the stimulus and the rule, not on earlier material; here it depends on what the participant knew of the person before, so recall_from_life was weighed, but nothing in the paper describes a recall. answer_questionnaire was rejected because the items are shown as trials. The earlier choice, report_on_self, is being removed."
       },
-      "rules": {},
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
+            }
+          ],
+          "reasoning": "Nothing calls for a different answer; the face is shown alone."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
+            }
+          ],
+          "reasoning": "Nothing is described before the face."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "used three buttons to indicate whether"
+            }
+          ],
+          "reasoning": "The answer depends on the face shown and on what the participant knew of the person before the experiment; no item of the session is held for comparison. The knowledge comes from the participant's life, which the boundary of the game type does not name."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
+            }
+          ],
+          "reasoning": "Each of the 300 faces is shown again and rated."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "used three buttons to indicate whether"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "(1) they had not seen the face before the experiment, (2) the face looked familiar, but they could not"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job,"
+            }
+          ],
+          "reasoning": "Three buttons sort each face as not seen before the experiment, familiar, or known (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond under a rule)."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "used three buttons to indicate whether"
+            }
+          ],
+          "reasoning": "The participants were told what the three buttons mean."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "used three buttons to indicate whether"
+            }
+          ],
+          "reasoning": "The same three-way judgment is asked of every face."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
+            }
+          ],
+          "reasoning": "Each face is shown and rated in turn."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, M/EEG acquisition",
+              "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
+            }
+          ],
+          "reasoning": "Every face is rated."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -926,10 +1127,10 @@
         },
         "feedback": {
           "value": [],
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [],
-          "reasoning": "No correct answer exists; no feedback is described."
+          "reasoning": "The paper does not mention feedback for the rating, and no correct answer exists."
         },
         "experimental_environment": {
           "value": [],
@@ -939,6 +1140,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1059,7 +1267,7 @@
         "relation": "unclear",
         "hedtsk_id": "hedtsk_take_questionnaire",
         "hedvar_id": "",
-        "note": "No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (report_on_self, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: experience_passively with report_after rating, folded into FacePerception, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. A reviewer might also choose new_task."
+        "note": "No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (report_on_self, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: experience_passively with report_after rating, folded into FacePerception, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. A reviewer might also choose new_task. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks classify; hedtsk_take_questionnaire is no longer of the same game type and is kept only so that differences are computed."
       },
       "processes": [
         {

@@ -10,7 +10,7 @@ Hatano, K., Kuroda, N., Uda, H., Sakakura, K., Cools, M. J., Luat, A. F., Osawa,
 
 **Datasets:** NEMAR [on007118](https://nemar.org/dataexplorer/detail?dataset_id=on007118); OpenNeuro [ds007118](https://openneuro.org/datasets/ds007118); NEMAR [on007119](https://nemar.org/dataexplorer/detail?dataset_id=on007119); OpenNeuro [ds007119](https://openneuro.org/datasets/ds007119); NEMAR [on007120](https://nemar.org/dataexplorer/detail?dataset_id=on007120); OpenNeuro [ds007120](https://openneuro.org/datasets/ds007120)
 
-**Model file:** `data/paper_models/hatano_2026_internal_external_validation.json` (template version 0.6)
+**Model file:** `data/paper_models/hatano_2026_internal_external_validation.json` (template version 0.7)
 
 **Sources:**
 

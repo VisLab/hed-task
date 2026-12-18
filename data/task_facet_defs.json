@@ -850,57 +850,100 @@
       ]
     },
     {
-      "facet": "population",
-      "question": "Who is there a version for?",
-      "description": "Who the task has a version for. This facet records that such a version exists, not who was tested in any dataset. The standard young-adult form is stated in the positive, so every task carries at least one value. Age ranges are approximate because papers draw the lines differently.",
+      "facet": "designed_for",
+      "question": "Which group is the form designed for?",
+      "description": "The group a form of the task is designed for, when it is designed for one: a form simplified for children, or a form that only makes sense for people who use two languages. An ordinary form carries no value. Who was tested in a study or a dataset is not recorded here. Age ranges are approximate because papers draw the lines differently.",
       "values": [
         {
           "value": "infants",
-          "definition": "A version for infants, under about 2 years, usually measured by looking time.",
+          "definition": "A form for infants, under about 2 years, usually measured by looking time.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
         {
           "value": "children",
-          "definition": "A version for children, about 2 to 12 years: simpler instructions, fewer trials, child-friendly stimuli.",
+          "definition": "A form for children, about 2 to 12 years: simpler instructions, fewer trials, child-friendly stimuli.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
         {
           "value": "adolescents",
-          "definition": "A version for adolescents, about 13 to 17 years.",
-          "hed_tags": [],
-          "hed_note": "No standard tag; catalog only."
-        },
-        {
-          "value": "young_adults",
-          "definition": "The base form, about 18 to 30 years, typically college-age participants.",
-          "hed_tags": [],
-          "hed_note": "No standard tag; catalog only."
-        },
-        {
-          "value": "adults",
-          "definition": "A version for adults of about 31 to 59 years.",
+          "definition": "A form for adolescents, about 13 to 17 years.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
         {
           "value": "older_adults",
-          "definition": "A version for older adults, about 60 years and over.",
+          "definition": "A form for older adults, about 60 years and over.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
         {
           "value": "patients",
-          "definition": "A version adapted for a clinical group of any age, such as shortened or simplified for patients.",
+          "definition": "A form adapted for a clinical group of any age, such as shortened or simplified for patients.",
           "hed_tags": [],
-          "hed_note": "No standard tag; catalog only (Sick is a state, not an adaptation)."
+          "hed_note": "No standard tag; catalog only."
         },
         {
           "value": "bilinguals",
-          "definition": "A version for people who use two languages.",
+          "definition": "A form for people who use two languages.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
+        }
+      ]
+    },
+    {
+      "facet": "population",
+      "question": "Who was tested?",
+      "description": "Who was tested in the study that a paper's task model describes. Only the task models of papers carry this facet; no catalog task or variation does. A form designed for a group is recorded under `designed_for`. Age ranges are approximate because papers draw the lines differently.",
+      "values": [
+        {
+          "value": "infants",
+          "definition": "Infants, under about 2 years.",
+          "hed_tags": [],
+          "hed_note": "No standard tag."
+        },
+        {
+          "value": "children",
+          "definition": "Children, about 2 to 12 years.",
+          "hed_tags": [],
+          "hed_note": "No standard tag."
+        },
+        {
+          "value": "adolescents",
+          "definition": "Adolescents, about 13 to 17 years.",
+          "hed_tags": [],
+          "hed_note": "No standard tag."
+        },
+        {
+          "value": "young_adults",
+          "definition": "Young adults, about 18 to 30 years, typically college-age participants.",
+          "hed_tags": [],
+          "hed_note": "No standard tag."
+        },
+        {
+          "value": "adults",
+          "definition": "Adults of about 31 to 59 years.",
+          "hed_tags": [],
+          "hed_note": "No standard tag."
+        },
+        {
+          "value": "older_adults",
+          "definition": "Older adults, about 60 years and over.",
+          "hed_tags": [],
+          "hed_note": "No standard tag."
+        },
+        {
+          "value": "patients",
+          "definition": "A clinical group of any age.",
+          "hed_tags": [],
+          "hed_note": "No standard tag."
+        },
+        {
+          "value": "bilinguals",
+          "definition": "People who use two languages.",
+          "hed_tags": [],
+          "hed_note": "No standard tag."
         }
       ]
     }

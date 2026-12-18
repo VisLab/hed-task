@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 99,
+  "total_tasks": 100,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -2533,6 +2533,10 @@
           "canonical_name": "Body Ownership Illusion Task"
         },
         {
+          "hedtsk_id": "hedtsk_episodic_future_thinking",
+          "canonical_name": "Episodic Future Thinking Task"
+        },
+        {
           "hedtsk_id": "hedtsk_implicit_association",
           "canonical_name": "Implicit Association Task"
         },
@@ -2549,7 +2553,7 @@
           "canonical_name": "Take Questionnaire Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": "Self-reference and the encoding of personal information.",
@@ -7506,6 +7510,10 @@
       "definition": "Memory for specific events located in a particular place and time and accompanied by autonoetic consciousness.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_episodic_future_thinking",
+          "canonical_name": "Episodic Future Thinking Task"
+        },
+        {
           "hedtsk_id": "hedtsk_free_recall",
           "canonical_name": "Free Recall Task"
         },
@@ -7522,7 +7530,7 @@
           "canonical_name": "Remember/Know Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": null,

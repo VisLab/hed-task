@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Mąka, S., Chrustowicz, M., Michałowski, J., & Okruszek, Ł. (2026). Discrepancy between self-report and neurophysiological markers of socio-affective responses in lonely individuals. Cerebral Cortex, 36(1), bhaf340.",
     "doi": "10.1093/cercor/bhaf340",
@@ -170,7 +170,7 @@
       ],
       "summary": "On each trial a word tells the participant either to WATCH the coming picture or to REAPPRAISE it, that is, to reinterpret it so that it feels less bad. A negative or neutral photograph, social or nonsocial, is shown for 5 s; the participant then rates, at their own pace, how aroused they feel and how pleasant the picture is, each on a 9-point picture scale (the Self-Assessment Manikin).",
       "game_type": {
-        "value": "experience_passively",
+        "value": "regulate_own_state",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -182,14 +182,19 @@
           {
             "source": "paper",
             "where": "Materials and methods, Emotion processing and regulation task",
-            "quote": "After viewing the image, participants rated arousal and valence using a 9-point Self-Assessment Manikin scale."
+            "quote": "Neutral images were always preceded by WATCH cues, while negative images were equally assigned to either WATCH or REAPPRAISE cues."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and methods, Emotion processing and regulation task",
+            "quote": "Before completing the main tasks, participants were informed about how to use cognitive reappraisal strategies and were trained to generate reinterpretations of unpleasant stimuli to reduce their emotional responses"
           }
         ],
-        "reasoning": "While the picture is on screen the participant makes no judgment or choice about it: they only look at it, or reinterpret it to change their feeling, and the measures are the brain, skin and rated responses to it. The ratings come after the picture, which the game type allows as a report that follows. Reappraisal and rating therefore make one game, Experience passively with the instruction regulate and a rating afterwards, and not a game combined with Report on yourself: a combined game is a second job done while the first runs, and here the rating is only the report asked at the end of each trial."
+        "reasoning": "On REAPPRAISE trials the participant is told to reinterpret the negative picture so that it feels less bad; on WATCH trials, which include every neutral picture and half of the negative ones, the participant only looks. The participant is told to change a state of their own, a feeling, by a named method, and trials with only looking are mixed in for comparison, so the game is Regulate your own state (provisional ruling of 2026-12-17). The earlier choice, experience_passively with the instruction regulate, is being removed. The ratings of arousal and valence after each picture are extra answers and do not change the game."
       },
       "rules": {
-        "instruction": {
-          "value": "regulate",
+        "direction": {
+          "value": "weaker",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
@@ -209,25 +214,30 @@
               "quote": "Before completing the main tasks, participants were informed about how to use cognitive reappraisal strategies and were trained to generate reinterpretations of unpleasant stimuli to reduce their emotional responses"
             }
           ],
-          "reasoning": "On REAPPRAISE trials the participant is told to reinterpret the picture so as to reduce the emotional response, which is the value regulate. On WATCH trials (all neutral pictures and half of the negative ones) the participant only looks, which is the attend comparison condition that the catalog task holds beside regulation. The rule takes one value, and the regulation instruction is what defines the task; that it is given by a cue on each trial is said in the procedure."
+          "reasoning": "The participant is told to reinterpret the picture so that the emotional response is reduced; nothing says to strengthen the feeling or hide it."
         },
-        "report_after": {
-          "value": "rating",
+        "method": {
+          "value": "reinterpret",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Materials and methods, Emotion processing and regulation task",
-              "quote": "After viewing the image, participants rated arousal and valence using a 9-point Self-Assessment Manikin scale."
+              "quote": "Each trial began with a 1-s cue instructing participants to either WATCH or REAPPRAISE the upcoming stimulus, followed by a 5-s presentation of the image."
             },
             {
               "source": "paper",
               "where": "Materials and methods, Emotion processing and regulation task",
-              "quote": "Ratings were given freely, with no time constraints."
+              "quote": "Neutral images were always preceded by WATCH cues, while negative images were equally assigned to either WATCH or REAPPRAISE cues."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, Emotion processing and regulation task",
+              "quote": "Before completing the main tasks, participants were informed about how to use cognitive reappraisal strategies and were trained to generate reinterpretations of unpleasant stimuli to reduce their emotional responses"
             }
           ],
-          "reasoning": "After every picture the participant rates arousal and valence on 9-point scales, with no time limit."
+          "reasoning": "The method named is cognitive reappraisal: to think about the picture in a different way, for example that the people in a sinking ship reach the lifeboats."
         }
       },
       "motivators": {
@@ -436,6 +446,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -862,7 +879,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The rule instruction takes one value, regulate, although the instruction changes from trial to trial by a cue: two thirds of the trials are WATCH trials on which the participant only looks. The model does not say that the regulation instruction is cued per trial or that the WATCH trials are the comparison condition; the procedure and the setting proportion_congruent say it.",
-      "notes": "The paper does not say how the ratings were entered (keys, mouse or other), whether the cue word stayed on during the picture, or how long the break between runs was; the 500 ms screen between the two rating scales is in Figure 1 only. The order of the ratings (arousal, then valence): the paper's text names both without an order, but Figure 1 shows the arousal scale first, and README.md line 20 of the NEMAR copy of the dataset agrees; the events sidecar codes valence as 48 and arousal as 49 without saying which came first. Not in the dataset, so not modeled: the behavioural tasks of the first session (the Set-Shifting task reported in the paper and social cognitive tasks unrelated to it), the reappraisal training and the online questionnaires between the sessions (CESD-R, LSAS, ERQ, CERQ), and the second laboratory session, which the paper does not describe; participants.tsv of the dataset does hold the questionnaire scores and the Set-Shifting cost as participant columns. The second paper of the same group runs the same task under transcranial direct current stimulation; that is not part of this dataset. Dataset files against the paper: README.md line 14 says the participants were right-handed, the paper says predominantly right-handed; README.md line 20 calls the recording a single session, the paper has two laboratory sessions with this task in the first (the README describes only the EEG session, so this is wording rather than a conflict); README.md line 42 lists an EKG channel, which the paper does not mention; README.md line 58 names ADJUST and SASICA for rejecting components, the paper names ADJUST only; dataset_description.json lines 3-6 list three authors, the paper four (the third author of the paper is not in the dataset's list). participants.tsv agrees with the paper: 148 rows, 77 with Gender 1 (female in participants.json), mean age 25.3. Timing: stimulus duration 5 s, picture; stimulus duration 1 s, cue word WATCH or REAPPRAISE; onset to onset 1 s, cue onset to picture onset; between stimuli 500 ms, fixation screen between the arousal scale and the valence scale; response deadline none the ratings have no time limit; between trials 1-2 s, fixation cross from the second rating to the next cue."
+      "notes": "The paper does not say how the ratings were entered (keys, mouse or other), whether the cue word stayed on during the picture, or how long the break between runs was; the 500 ms screen between the two rating scales is in Figure 1 only. The order of the ratings (arousal, then valence): the paper's text names both without an order, but Figure 1 shows the arousal scale first, and README.md line 20 of the NEMAR copy of the dataset agrees; the events sidecar codes valence as 48 and arousal as 49 without saying which came first. Not in the dataset, so not modeled: the behavioural tasks of the first session (the Set-Shifting task reported in the paper and social cognitive tasks unrelated to it), the reappraisal training and the online questionnaires between the sessions (CESD-R, LSAS, ERQ, CERQ), and the second laboratory session, which the paper does not describe; participants.tsv of the dataset does hold the questionnaire scores and the Set-Shifting cost as participant columns. The second paper of the same group runs the same task under transcranial direct current stimulation; that is not part of this dataset. Dataset files against the paper: README.md line 14 says the participants were right-handed, the paper says predominantly right-handed; README.md line 20 calls the recording a single session, the paper has two laboratory sessions with this task in the first (the README describes only the EEG session, so this is wording rather than a conflict); README.md line 42 lists an EKG channel, which the paper does not mention; README.md line 58 names ADJUST and SASICA for rejecting components, the paper names ADJUST only; dataset_description.json lines 3-6 list three authors, the paper four (the third author of the paper is not in the dataset's list). participants.tsv agrees with the paper: 148 rows, 77 with Gender 1 (female in participants.json), mean age 25.3. Timing: stimulus duration 5 s, picture; stimulus duration 1 s, cue word WATCH or REAPPRAISE; onset to onset 1 s, cue onset to picture onset; between stimuli 500 ms, fixation screen between the arousal scale and the valence scale; response deadline none the ratings have no time limit; between trials 1-2 s, fixation cross from the second rating to the next cue. Answers asked besides the regulation (the former report_after answer, rating): after each picture the participant rates arousal and valence, each on a nine-point Self-Assessment Manikin scale, with no time limit on the rating."
     }
   ]
 }

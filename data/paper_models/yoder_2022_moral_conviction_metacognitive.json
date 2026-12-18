@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Yoder, K. J., & Decety, J. (2022). Moral conviction and metacognitive ability shape multiple stages of information processing during social decision-making. Cortex, 151, 162-175.",
     "doi": "10.1016/j.cortex.2022.03.008",
@@ -132,7 +132,7 @@
       ],
       "summary": "On each trial the participant sees the name of a sociopolitical issue they rated in an earlier survey, then a pie chart said to show how many students at their university support the issue, then a photograph of a protest marked as for or against the issue. They then rate on a seven-point scale how much they support those protesters.",
       "game_type": {
-        "value": "report_on_self",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -148,13 +148,136 @@
           },
           {
             "source": "paper",
-            "where": "Methods 2.4, Behavioral analysis",
-            "quote": "was operationalized as a change in support for protesters relative to previous support for the same issue."
+            "where": "Methods 2.2.3, Sociopolitical judgment task",
+            "quote": "On a third screen, participants were shown a photo taken from a protest."
           }
         ],
-        "reasoning": "The response on every trial is a rating of how much the participant supports the protesters: a report of the participant's own attitude, which no answer can be checked against. The paper scores it only against the participant's own earlier survey rating (the change, read as conformity to the shown consensus). Experience passively with a rating afterwards was considered and not taken: the rating of the protesters is the judgment the task is built around and the main behavioural measure, not a report after material that is only taken in. Nothing is paid by the choice, so it is not choose_for_payoff, and the protesters have no stake in the rating, so it is not interact_with_agent."
+        "reasoning": "On every trial the participant is shown a photograph of protesters and rates on a seven-point scale how much they support those protesters. The photograph is the stimulus and the instructed judgment is applied to it on each trial, so the game is Respond under a rule. The rating is the participant's opinion of the people shown and no rating is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17). The paper analyses the change against the participant's earlier survey rating, but what the participant does decides the game, not the construct studied. The earlier choice, report_on_self, is being removed."
       },
-      "rules": {},
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Next, a pie chart appeared informing the participants what percentage of University of Chicago students supported the issue."
+            }
+          ],
+          "reasoning": "Nothing in the display calls for a different answer. The consensus pie chart is information that the study manipulates (see manipulations); it does not call for a response of its own."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Next, a pie chart appeared informing the participants what percentage of University of Chicago students supported the issue."
+            }
+          ],
+          "reasoning": "The issue name and the pie chart come before the photograph, but they say neither where, when nor which rule to apply; they are material of the trial, described in the procedure."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Lastly, participants indicated how much they supported those protesters"
+            }
+          ],
+          "reasoning": "The rating is an opinion of the protesters; nothing is held for comparison during the trial."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Lastly, participants indicated how much they supported those protesters"
+            }
+          ],
+          "reasoning": "A rating is given on every trial."
+        },
+        "rule_asks": {
+          "value": "evaluate",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Lastly, participants indicated how much they supported those protesters"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "using a seven-point scale."
+            }
+          ],
+          "reasoning": "The participant gives an opinion, how much they support the protesters, on a seven-point scale."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Lastly, participants indicated how much they supported those protesters"
+            }
+          ],
+          "reasoning": "The participants were told what to rate."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Lastly, participants indicated how much they supported those protesters"
+            }
+          ],
+          "reasoning": "The same rating is asked on every trial."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "On a third screen, participants were shown a photo taken from a protest."
+            }
+          ],
+          "reasoning": "Each trial is a sequence of screens with a rating at the end."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2.3, Sociopolitical judgment task",
+              "quote": "Lastly, participants indicated how much they supported those protesters"
+            }
+          ],
+          "reasoning": "Every photograph is rated, so every stimulus is a target stimulus."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -385,6 +508,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -716,7 +846,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task presents an issue, the share of peers who support it and a photograph of people taking a side, and asks for a rating of support for those people. The catalog's report_on_self tasks (hedtsk_take_questionnaire, hedtsk_interoceptive_detection, hedtsk_autobiographical_memory, hedtsk_intentional_binding) do not have this trial structure or a manipulation of social consensus. Proposed new task: a social-influence attitude rating task, in which a rating of one's own attitude is given after information about what others think."
+        "note": "No catalog task presents an issue, the share of peers who support it and a photograph of people taking a side, and asks for a rating of support for those people. The catalog's report_on_self tasks (hedtsk_take_questionnaire, hedtsk_interoceptive_detection, hedtsk_autobiographical_memory, hedtsk_intentional_binding) do not have this trial structure or a manipulation of social consensus. Proposed new task: a social-influence attitude rating task, in which a rating of one's own attitude is given after information about what others think. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks evaluate; the relation is still new_task."
       },
       "processes": [
         {

@@ -23,6 +23,7 @@ Local development uses `pip`; GitHub Actions uses `uv`. Do not use `uv` locally 
 - `docs/source/` - Sphinx sources, built into `docs/_build/`. Two kinds of page: **narrative pages** (`index.md`, `introduction.md`, `task_model.md`, `process_model.md`, `modeling_process.md`, `tasks_papers_and_datasets.md`, `how_to_use_the_catalog.md`, `atlas/what_is_the_cognitive_atlas.md`, `atlas/the_catalog_vs_the_atlas.md`, `atlas/task_mapping.md`, `atlas/process_mapping.md`, everything under `cogpo/` and `methods/`) are hand-written Markdown, edited directly, each marked by a comment at the top; **catalog pages** (`tasks/`, `processes/`, `task_process_links.md`, `_generated/`) are generated - edit the generator or the data, not these files. `generate_docs.py` lists the generated paths in `GENERATED_PATHS` and touches nothing else.
 - `data/` - the Catalog: `task_details.json`, `process_details.json`, `schemas/`, `mappings/`, `atlas_summary.json`, `cogpo_summary.json`, `brainmap_summary.json`, `brainmap_class_map.json` (the BrainMap and CogPO correspondence), the game vocabulary (`task_game_defs.json`, `task_facet_defs.json`), the task-family definitions, and `paper_models/` (the template and the task models of papers; checked by `python src/paper_models.py check data/paper_models/`, not by `generate_docs.py`). Edited here by pull request; `generate_docs.py` validates all of it except `paper_models/` before writing. See `data/README.md`.
 - `tests/` - unit tests.
+- `MODEL.md` - the model as it stands: every modeling statement tagged decided, provisional or open. Read it before any modeling work, and name it in every agent brief. It is rewritten, not appended to, when the model changes.
 - `.status/` - working notes. Gitignored; local to each machine.
 
 ## Conventions that differ from defaults
@@ -45,7 +46,7 @@ Local development uses `pip`; GitHub Actions uses `uv`. Do not use `uv` locally 
 `.status/` is gitignored - local to this machine, absent from clones and worktrees.
 
 - `.status/README.md` - the index. Read this first; it lists what is active.
-- `.status/decisions.md` - why things are the way they are. Read before proposing structural changes. Append entries; never rewrite one.
+- `.status/decisions.md` - the history of how things came to be. It does not say what holds now: `MODEL.md` at the repository root does, and an old entry may have been replaced since. Read an entry only when Kay names it or when you need the reason behind a statement. Append entries; never rewrite one.
 - `.status/plans/*.md` - active plans. Check the `Status:` header and the `[ ]` markers before starting work.
 - File names in `.status/plans/` and `.status/prompts/` start with the date the file is created, as notes do: `YYYY-MM-DD_slug.md` (`2026-12-11_paper_batch_10_models.md`). The name keeps that date when the file is later edited.
 - IMPORTANT: do not read `.status/archive/` or `.status/notes/` unless I name a file. Do not delete or rewrite anything under `.status/` without asking.
@@ -57,3 +58,20 @@ Local development uses `pip`; GitHub Actions uses `uv`. Do not use `uv` locally 
 - Give the file name and the line number when reporting a finding or a change.
 - Temporary scripts, experiments, and one-off test files go in `.status/scratch/` - never the repository root.
 - Say so explicitly when you are guessing about an external API or data format.
+
+## Choice questions and answer words
+
+Provisional since 2026-12-16: these words are being tried.
+
+- Ask Kay a choice in the chat as lettered text, never in a selection dialog: one line per option saying what will be done, then your pick and its reason. End with: "Answer with a letter and decided, provisional or once - or open, explain, rethink." A general rule gets its own option; never fold a rule into an option about one case.
+- Kay answers with a letter and one word:
+  - `decided` - final. It may be written as a rule, enforced by the validator as an error and stated on the site. Changing it needs a new question to Kay.
+  - `provisional` - the working choice. Do it now and apply it to cases of the same kind without asking again. Write "provisional" wherever you record it or pass it on, ask in any brief for the cases where it gives a bad result, and do not enforce it as an error or state it on the site as a rule.
+  - `once` - this item only. No rule follows; do not apply it to other cases or cite it as a precedent.
+- Or with one word alone:
+  - `open` - no choice. Leave things as they are, record the question as open, and do not ask again without new evidence.
+  - `explain` - restate the question and the options in plain words, with one concrete example of what changes under each, then ask again.
+  - `rethink` - none of the options is right; come back with different ones.
+- A bare letter, "yes", "okay", "go ahead", "for now" and "let's try this" mean provisional. Nothing is decided without the word "decided".
+- The word covers what the option says will be done. A rule that rides inside an option is provisional at most.
+- Record the answer with Kay's exact words. A `.status/decisions.md` heading starts with `[decided]`, `[provisional]` or `[once]`.

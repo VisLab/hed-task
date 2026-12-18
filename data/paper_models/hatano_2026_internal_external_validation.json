@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Hatano, K., Kuroda, N., Uda, H., Sakakura, K., Cools, M. J., Luat, A. F., Osawa, S.-I., Nemoto, H., Ukishiro, K., Endo, H., Nakasato, N., Takayama, Y., Iijima, K., Iwasaki, M., & Asano, E. (2026). Internal and external validation of comprehensive high-frequency activity biomarkers for epilepsy surgery. Clinical Neurophysiology, 190, 2111981.",
     "doi": "10.1016/j.clinph.2026.2111981",
@@ -328,6 +328,13 @@
             }
           ],
           "reasoning": "Only non-REM sleep is analysed, which the paper says includes stage 2 and slow-wave sleep, that is stages N2 and N3. The paper does not say how sleep was staged or whether a segment could hold stage N1."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

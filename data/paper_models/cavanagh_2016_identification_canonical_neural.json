@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Cavanagh, J. F., & Castellanos, J. (2016). Identification of canonical neural events during continuous gameplay of an 8-bit style video game. NeuroImage, 133, 1-13.",
     "doi": "10.1016/j.neuroimage.2016.02.075",
@@ -224,7 +224,7 @@
           ],
           "reasoning": "One standard and one oddball picture throughout; no change of rule is described."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -400,6 +400,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -975,6 +982,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1586,6 +1600,13 @@
           "reasoning": "A two-dimensional game on an ordinary monitor: a computer-generated space scene that scrolls as the participant steers a ship through it. virtual_world is any rendered world the participant moves through or acts in, on a screen as well as in a headset."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

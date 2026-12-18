@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Amorim, E., Zheng, W.-L., Ghassemi, M. M., Aghaeeaval, M., Kandhare, P., Karukonda, V., Lee, J. W., Herman, S. T., Sivaraju, A., Gaspard, N., Hofmeijer, J., van Putten, M. J. A. M., Sameni, R., Reyna, M. A., Clifford, G. D., & Westover, M. B. (2023). The International Cardiac Arrest Research (I-CARE) Consortium Electroencephalography Database. Critical Care Medicine, 51(12), 1802-1811.",
     "doi": "10.1097/CCM.0000000000006074",
@@ -283,6 +283,13 @@
             }
           ],
           "reasoning": "The patients are in a coma, and many are sedated, for at least the start of the recording; some regain consciousness during it. An empty value would mean awake, and the only values (asleep and the sleep stages) are for natural sleep, so no value fits. The proposed value is in not_in_vocabulary."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

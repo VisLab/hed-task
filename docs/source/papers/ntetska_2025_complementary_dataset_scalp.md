@@ -10,7 +10,7 @@ Ntetska, A., Miltiadous, A., Tsipouras, M. G., Tzimourta, K. D., Afrantou, T., I
 
 **Datasets:** NEMAR [on006036](https://nemar.org/dataexplorer/detail?dataset_id=on006036); OpenNeuro [ds006036](https://openneuro.org/datasets/ds006036)
 
-**Model file:** `data/paper_models/ntetska_2025_complementary_dataset_scalp.json` (template version 0.6)
+**Model file:** `data/paper_models/ntetska_2025_complementary_dataset_scalp.json` (template version 0.7)
 
 **Sources:**
 

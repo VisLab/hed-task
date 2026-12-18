@@ -10,7 +10,7 @@ Cao, Z., Chuang, C.-H., King, J.-K., &amp; Lin, C.-T. (2019). Multi-channel EEG 
 
 **Datasets:** NEMAR [nm000275](https://nemar.org/dataexplorer/detail?dataset_id=nm000275)
 
-**Model file:** `data/paper_models/cao_2019_sustained_attention_driving.json` (template version 0.6)
+**Model file:** `data/paper_models/cao_2019_sustained_attention_driving.json` (template version 0.7)
 
 **Sources:**
 

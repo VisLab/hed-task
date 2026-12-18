@@ -10,7 +10,7 @@ He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., &amp; Li, H. (202
 
 **Datasets:** NEMAR [nm000251](https://nemar.org/dataset/nm000251); Zenodo [14696348](https://doi.org/10.5281/zenodo.14696348)
 
-**Model file:** `data/paper_models/he_2025_vocalmind_stereotactic_eeg.json` (template version 0.6)
+**Model file:** `data/paper_models/he_2025_vocalmind_stereotactic_eeg.json` (template version 0.7)
 
 **Sources:**
 

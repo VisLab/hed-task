@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Peterson, S. M., & Ferris, D. P. (2018). Differentiation in theta and beta electrocortical activity between visual and physical perturbations to walking and standing balance. eNeuro, 5(4), e0207-18.2018.",
     "doi": "10.1523/ENEURO.0207-18.2018",
@@ -383,6 +383,13 @@
           "reasoning": "The headset shows the real laboratory through a camera, not a computer-generated world, and adds no overlays, so neither virtual_world nor augmented_reality is true; the setting is the laboratory. The virtual environment of the screening is not part of the task."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -62,7 +62,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-video">video</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-    - Population: <a href="vocabulary.html#facet-population-children">children</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
     - Also engages: [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking), [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 * - <span id="variation-false-belief-looking-time"></span>False Belief (Looking Time)
   - Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.
@@ -71,7 +71,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-    - Population: <a href="vocabulary.html#facet-population-infants">infants</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-infants">infants</a>
     - Also engages: [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking), [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 * - <span id="variation-object-persistence"></span>Object Persistence
   - An object is hidden behind a screen. The infant then sees an event that could happen only if the hidden object had stopped existing, such as a screen that rotates back through the space the object fills, or a matching event that respects the object, such as a screen that stops against it. How long the infant looks at each event is recorded.
@@ -79,7 +79,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-    - Population: <a href="vocabulary.html#facet-population-infants">infants</a>
+    - Designed for: <a href="vocabulary.html#facet-designed-for-infants">infants</a>
     - Also engages: [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
 ```
 

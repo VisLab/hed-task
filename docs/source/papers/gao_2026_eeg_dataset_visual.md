@@ -10,7 +10,7 @@ Gao, J., Liu, Y., Li, Z., Huang, K., Wang, F., Xu, J., Zhao, L., Li, T., &amp; F
 
 **Datasets:** NEMAR [nm000242](https://nemar.org/dataexplorer/detail?dataset_id=nm000242); Figshare [30227503](https://doi.org/10.6084/m9.figshare.30227503)
 
-**Model file:** `data/paper_models/gao_2026_eeg_dataset_visual.json` (template version 0.6)
+**Model file:** `data/paper_models/gao_2026_eeg_dataset_visual.json` (template version 0.7)
 
 **Sources:**
 

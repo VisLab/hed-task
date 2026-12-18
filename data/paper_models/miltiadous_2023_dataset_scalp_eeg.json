@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Miltiadous, A., Tzimourta, K. D., Afrantou, T., Ioannidis, P., Grigoriadis, N., Tsalikakis, D. G., Angelidis, P., Tsipouras, M. G., Glavas, E., Giannakeas, N., & Tzallas, A. T. (2023). A Dataset of Scalp EEG Recordings of Alzheimer’s Disease, Frontotemporal Dementia and Healthy Subjects from Routine EEG. Data, 8(6), 95.",
     "doi": "10.3390/data8060095",
@@ -118,15 +118,7 @@
         ],
         "reasoning": "The participant sits at rest with the eyes closed throughout the recording, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold a state. The README says the recording followed the clinical protocol with the participant seated and eyes closed, which implies an instruction to close the eyes and rest, so this is instructed rest and not Be observed, even though it was recorded in a hospital. No fixation mark is involved, so it is not Fixate."
       },
-      "rules": {
-        "attention_instruction": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [
@@ -285,6 +277,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The participants are taken to be awake at rest; neither the paper nor the README mentions sleep or drowsiness."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

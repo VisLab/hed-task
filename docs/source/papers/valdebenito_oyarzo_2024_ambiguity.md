@@ -10,7 +10,7 @@ Valdebenito-Oyarzo, G., Martínez-Molina, M. P., Soto-Icaza, P., Zamorano, F., F
 
 **Datasets:** NEMAR [on004917](https://nemar.org/dataexplorer/detail?dataset_id=on004917); OpenNeuro [ds004917](https://openneuro.org/datasets/ds004917)
 
-**Model file:** `data/paper_models/valdebenito_oyarzo_2024_ambiguity.json` (template version 0.6)
+**Model file:** `data/paper_models/valdebenito_oyarzo_2024_ambiguity.json` (template version 0.7)
 
 **Sources:**
 
@@ -78,7 +78,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-stimulator">stimulator</a> | open (not compared) | stated | Methods, Task: "Each option was represented by a bar color (on each side of the screen)"<br>Methods, Task: "The task was programmed and presented using Presentation Software (Neurobehavioral Systems TM)."<br>Results: "We focused on the time interval preceding participants’ button presses."<br>Methods, Task: "with a double inhibitory pulse separated by 100 ms."<br>The screen is stated; its kind (a monitor or a projection in the scanner) is not. The response device is not named; the button presses give keys_or_buttons. The coil is a stimulator. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a> | open (not compared) | stated | Methods, Task: "20 for the no-ambiguity condition and 20 for the ambiguity condition in 5-trial blocks."<br>Methods, Task: "participants completed 240 trials in 10-trial blocks"<br>Methods, Task: "per condition (no-ambiguity and ambiguity)."<br>Methods, EEG-TMS protocol: "2 consecutive single TMS pulses were delivered before the feedback presentation (−300 and −200 ms pre-stimulus onset)"<br>Fig 1 caption: "a double TMS pulse is delivered −300 and −200 ms before feedback presentation"<br>Results: "200 ms before the feedback onset"<br>Whether trials are response-terminated or fixed in time is not stated. |
 | Facet: Feedback | <a href="../tasks/vocabulary.html#facet-feedback-trial-feedback">trial feedback</a> | open (not compared) | stated | Methods, Task: "Feedback presentation (red or green circle) lasted for 3 s."<br>After each trial the circle reports the outcome of the gamble, won or not, which is what was won or lost on the trial. |
-| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | open (not compared) | stated | Methods, Participants: "Seventy-four healthy participants between the ages of 18 and 45 participated in the experimental protocol"<br>The quotation is the opening of a longer sentence. The dataset README gives 53 volunteers aged 18 to 31. |
+| Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | not a catalog facet | stated | Methods, Participants: "Seventy-four healthy participants between the ages of 18 and 45 participated in the experimental protocol"<br>The quotation is the opening of a longer sentence. The dataset README gives 53 volunteers aged 18 to 31. |
 
 ### Settings and material
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Anderson, J. E., Carlton, L. B., Kura, S., O’Brien, W. J., Rogers, D., Rahimi, P., Farzam, P. Y., Zaman, M. H., Boas, D. A., & Yücel, M. A. (2025). High-density multidistance fNIRS enhances detection of brain activity during a word-color Stroop task. Neurophotonics, 12(3), 035010.",
     "doi": "10.1117/1.NPh.12.3.035010",
@@ -260,7 +260,7 @@
           ],
           "reasoning": "In both block types the participant judges a print color against the meaning of a color word and presses the key for the position of the word that matches; what changes between blocks is the display (two words or four) and the number of keys in use, which are recorded as the congruency manipulation and as settings. The two conditions are given separate instructions, so a reading as changes_by_block is possible, but the dimension judged does not change and nothing before a block announces a rule."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -443,6 +443,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -63,7 +63,7 @@ what the task is designed to probe. The
 
 There are {{ n_links }} links. Each task in the catalog is linked to at least one
 process, and {{ n_linked }} of the {{ n_processes }} processes are linked to at least
-one task; the rest are kept because a task that engages them may be added. A variant
+one task; the rest are kept because a task that engages them may be added. A variation
 of a task can add processes to those of its base form. The
 [task-process links](task_process_links.md) page lists every link in both directions.
 

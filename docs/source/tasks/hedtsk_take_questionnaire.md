@@ -14,7 +14,8 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: The participant reads or hears each item of a questionnaire and records a response to it, in the instrument's format, with no time pressure.
 - Compares: Answers and scale scores of one person or group against another's, or before a task block against after it (there is no contrast between kinds of trial).
-- Game type: <a href="vocabulary.html#game-report-on-self">Report on yourself</a>
+- Game type: <a href="vocabulary.html#game-answer-questionnaire">Answer a questionnaire</a>
+- About: <a href="vocabulary.html#rule-answer-questionnaire-about-set-by-questionnaire">set by questionnaire</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
@@ -50,7 +51,6 @@ Every variation listed here also has, beyond the base form:
 
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40

@@ -10,7 +10,7 @@ Gramann, K., Hohlefeld, F. U., Gehrke, L., &amp; Klug, M. (2021). Human cortical
 
 **Datasets:** NEMAR [on004460](https://nemar.org/dataexplorer/detail?dataset_id=on004460); OpenNeuro [ds004460](https://openneuro.org/datasets/ds004460)
 
-**Model file:** `data/paper_models/gramann_2021_spot_rotation.json` (template version 0.6)
+**Model file:** `data/paper_models/gramann_2021_spot_rotation.json` (template version 0.7)
 
 **Sources:**
 

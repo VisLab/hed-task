@@ -34,16 +34,16 @@ not say which mental processes the task engages, which is the job of
 
 | Part | The question it answers | How it is recorded |
 |---|---|---|
-| [Game type](#game-type) | What kind of game is the player playing? | One of thirteen types |
-| [Game rules](#game-rules) | How is this game played? | Answers to the rule questions of the game type; only the answers that differ from the default are stated |
+| [Game type](#game-type) | What kind of game is the player playing? | One of eighteen types |
+| [Game rules](#game-rules) | How is this game played? | An answer to every rule question of the game type; a page shows only the answers that differ from the default |
 | [Game motivators](#game-motivators) | Why does the player try? | Answers to five questions, the same for every game type |
 | [Game phases](#game-phases) | Does the game have parts beyond its own structure? | A list of phase names, usually empty |
-| [Game facets](#game-facets) | How is the game delivered? | Values for eleven facets, the same for every game type |
+| [Game facets](#game-facets) | How is the game delivered? | Values for twelve facets, the same for every game type |
 
 (game-type)=
 ### Game type
 
-The game type says what the player is doing. There are thirteen, and every task has exactly
+The game type says what the player is doing. There are eighteen, and every task has exactly
 one. Each type has a sentence that tells it from the others, given in the "How to tell"
 column: a task is of that type when the sentence is true of it.
 
@@ -61,16 +61,16 @@ tested.
 ### Game rules
 
 Each game type asks its own questions about how the game is played. Every question has
-a **default answer**, the usual way that game is played, and a list of other answers. A
-model states a rule only when its answer differs from the default, so a model that
-states no rules plays its game in the default way, and the rules a model does state are
-exactly what makes it distinctive.
+a **default answer**, the usual way that game is played, and a list of other answers.
+Every variation of a catalog task stores its answer to every question. A page leaves the
+default answers unsaid, so the rules a page shows for a model are what makes it
+distinctive, and a model with no rules shown plays its game in the default way.
 
 ```{include} _generated/game_rules_table.md
 ```
 
-Five game types (Solve a puzzle, Find the way, Report on yourself, Hold a state and
-Be observed) have no rule questions yet. Few tasks in the catalog are of those types,
+Four game types (Find the way, Assess your own state, Hold a state and Be observed) have no
+rule questions yet. Few tasks in the catalog are of those types,
 and a rule question is added only when it separates tasks that are actually there. As
 more tasks are modeled those types are expected to gain rules.
 
@@ -144,9 +144,12 @@ sessions, is expected to show whether more is needed.
 ### Game facets
 
 The facets say how the game is delivered: what the player perceives, what equipment is
-used, how the trials are run, and who the players are. There are nine, the same for
+used, how the trials are run, and who the players are. There are twelve, the same for
 every game type. A facet lists the values that are present, and a facet with nothing to
-say is left out; there are no "none" values.
+say is left out; there are no "none" values. Two facets are about the players. For a
+catalog task, `designed_for` says which group a form of the task is designed for, such
+as children; an ordinary form names none. For the task of a paper, `population` says who
+was tested, which is a fact about the study and not about the task.
 
 ```{include} _generated/game_facets_table.md
 ```
@@ -184,47 +187,54 @@ but they are needed to compare two tasks or to rebuild one.
   items of a memory list, in the Operation Span Task, is a game of responding under a
   rule combined `interleaved`.
 
-## The base form, its variants and its versions
+## The base form and its variations
 
 A named task is not one game but a small family of them. The model of a catalog task
-therefore describes one **base form**: the participant's job as the task's inclusion
-test defines it - the game type, rules, motivators, phases and combined games - with
-the delivery (the facets) only where the delivery is part of what the task is. The
-oddball's base form, for example, leaves the sense open: a stream of tones and a
-stream of shapes on a screen are the same job. The record then lists two kinds of
-other form that whole studies run, each stating only what differs from the base form
-and inheriting the rest:
+therefore has two parts.
 
-- a **variant** changes the participant's job: a rule, the phases, a second game
-  combined in, or a change the vocabulary cannot yet code, said in its note;
-- a **version** is a way of running the base form with the same job: another sense,
-  material or device.
+The **base form** says what every form of the task has: what the participant does, the
+general form of what is compared, and the game as far as every form plays it - the game
+type, and the rules and motivators on which the forms agree. A rule that the forms
+answer differently is left open, and the task page shows it as "Depends on the
+variation". The base form is not a game that can be run on its own; it is what the
+forms have in common. The oddball's base form, for example, leaves the sense open: a
+stream of tones and a stream of shapes on a screen are the same job.
 
-Three forms of the Stroop Color-Word Task, as the catalog records them:
+The **variations** are the forms that whole studies run, side by side and on an equal
+footing; the form in which the task was first published is one of them. Each variation
+is a complete game. Its record gives its own answer to every rule of the game type and
+its own motivators, facets, phases and combined games, so it can be read without the
+base form or any other variation. The task page shows what each variation has beyond
+the base form and how it differs from the others.
 
-- **Counting Stroop** is a variant. It changes one rule: the rule asks the player to
-  `count`. A number word is printed one to four times and the player reports how many
-  words there are.
-- **Manual (Button-Press) Stroop** is a version. It changes one facet: the task I/O
-  device becomes a computer screen and keys. The ink color is reported by key press
-  instead of aloud.
-- **Face-Word Stroop** is a version. It changes four facets and adds two cognitive
-  processes. An emotion word is written across an expressive face and the player names
-  the expression.
+Three variations of the Stroop Task, as the catalog records them:
 
-The distinction decides how the task of a paper is related to the catalog: by its
-job. A paper's task with the job of the base form is the base form, whatever its
-delivery; its own facets say how it was delivered.
+- **Color-Word Stroop** is the form first published. A color word is printed in ink of
+  a matching or a different color, and the player names the ink color aloud.
+- **Manual (Button-Press) Stroop** plays the same game and is delivered differently:
+  the task I/O device is a computer screen and keys, and the ink color is reported by
+  key press.
+- **Counting Stroop** plays a different game: the rule asks the player to `count`. A
+  number word is printed one to four times and the player reports how many words there
+  are. It is a variation of the Stroop Task all the same, because it makes the Stroop
+  comparison.
 
-Not every difference between two studies is a variant or a version. A factor that one study varies
+How the task of a paper is related to a catalog task and its variations is described in
+[Tasks, papers and datasets](tasks_papers_and_datasets.md).
+
+Not every difference between two studies is a variation. A factor that one study varies
 (congruent against incongruent trials) is a manipulation, and a part that some studies
-add is an optional step of the procedure; both are recorded in the task's inclusion
-test. The rules are in
-[Task facets and variants](methods/task_criteria/04_task_facets_and_variants.md).
+add is an optional step of the procedure. The rules are in
+[Task facets and variations](methods/task_criteria/04_task_facets_and_variants.md).
 
 ## Worked examples
 
-### One rule: the Stroop Color-Word Task
+Each example is one variation of a catalog task, written as its page shows it: the
+rule answers that differ from the default are listed and the others are left unsaid.
+
+### One rule: Color-Word Stroop
+
+The form in which the Stroop Task was first published.
 
 - **Game type:** Respond under a rule. The answer depends only on the stimulus in front
   of the player and the rule: name the ink color.
@@ -234,26 +244,29 @@ test. The rules are in
 - **Game motivators:** `incentive` is `instructions_only`.
 - **Game phases:** none.
 - **Game facets:** stimulus modality `visual`; stimulus type `words`; task I/O device
-  `computer_screen` and `microphone`; trial structure `fixed_time_trials`; population
-  `young_adults`.
+  `computer_screen` and `microphone`; trial structure `fixed_time_trials`.
 - **Settings:** `proportion_congruent`. **Material:** color words printed in ink of a
   matching or a different color.
 
-### Motivators and phases: the Pavlovian Conditioning Task
+### Motivators and phases: Differential Fear Conditioning
 
-- **Game type:** Experience passively. No judgment or choice about what is presented
-  is asked and no answer is scored against a correct one; the measure is the reaction
-  to what is presented.
+A variation of the Pavlovian Conditioning Task.
+
+- **Game type:** Experience passively. No conscious judgment or choice about what is
+  presented is asked and no answer is scored against a correct one; the player's
+  reaction is measured rather than reported by the player.
 - **Game rules:** one stated. *What is the player told to do while it runs?* `none`.
 - **Game motivators:** `incentive` is `outcome`; `sign` is `loss`; `earned_by` is
   `nothing`; `what` is `aversive`; `real` is `paid`. The shock comes whatever the player
   does.
 - **Game phases:** `acquisition`, then `extinction`.
 - **Game facets:** stimulus modality `visual` and `somatic`; stimulus type `shapes` and
-  `electrical`; emotional aspect `emotion_induction`; task I/O device `computer_screen`;
-  trial structure `fixed_time_trials`; population `young_adults`.
+  `electrical`; emotional aspect `emotion_induction`; task I/O device `computer_screen`
+  and `stimulator`; trial structure `fixed_time_trials`.
 
 ### A game about winning: the Iowa Gambling Task
+
+In the catalog this is the variation Standard IGT of the Deck Gambling Task.
 
 - **Game type:** Choose for a payoff. No option is correct by instruction; the decks
   differ in what they pay.
@@ -266,9 +279,11 @@ test. The rules are in
 - **Game phases:** none.
 - **Game facets:** stimulus modality `visual`; stimulus type `value_amounts` and
   `game_objects`; task I/O device `keys_or_buttons` and `computer_screen`; trial structure
-  `self_paced_trials`; feedback `trial_feedback`; population `young_adults`.
+  `self_paced_trials`; feedback `trial_feedback`.
 
-### A second game: the Operation Span Task
+### A second game: Equation-Letter Span
+
+A variation of the Operation Span Task.
 
 - **Game type:** Study, then be tested.
 - **Game rules:** four stated. The studied material is a `sequence_order`; it is held
@@ -280,9 +295,10 @@ test. The rules are in
 ## Comparing tasks
 
 Because every model answers the same questions, two tasks are compared by laying their
-answers side by side. Three tasks of the catalog, in their base forms:
+answers side by side. Three variations, one from each of three catalog tasks (the Stroop
+Task, the Eriksen Flanker Task and the Go/No-Go Task):
 
-| Part | Stroop Color-Word | Eriksen Flanker | Go/No-Go |
+| Part | Color-Word Stroop | Arrow Flanker | Letter Go/No-Go |
 |---|---|---|---|
 | Game type | Respond under a rule | Respond under a rule | Respond under a rule |
 | Rule: what competes? | `irrelevant_dimension` | `neighbouring_items` | `none` (default) |
@@ -292,11 +308,11 @@ answers side by side. Three tasks of the catalog, in their base forms:
 | Facet: stimulus modality | `visual` | `visual` | `visual` |
 | Facet: stimulus type | `words` | `symbols` | `letters` |
 | Facet: task I/O device | `computer_screen`, `microphone` | `computer_screen`, `keys_or_buttons` | `computer_screen`, `keys_or_buttons` |
-| Facet: trial structure | `fixed_time_trials` | `fixed_time_trials` | `fixed_time_trials` |
+| Facet: trial structure | `fixed_time_trials` | `fixed_time_trials`, `deadline_trials` | `fixed_time_trials`, `deadline_trials` |
 
 The three are the same kind of game, motivated and delivered in much the same way. What
 separates them is one rule each, and the table says which. The same comparison can be
-made between a catalog task and the task in a paper, or between two papers, and it is
+made between a catalog variation and the task in a paper, or between two papers, and it is
 what the listings [tasks by base task](tasks/by_base_task.md) and
 [tasks by facet](tasks/by_facet.md) are built from.
 

@@ -15,6 +15,10 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: A rule is hidden and one example that fits it is given. The participant proposes items and is told after each whether it fits the rule. The participant states the rule.
 - Compares: Items the participant expects to fit against items expected not to fit, and their relation to finding the rule.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-single-answer">single answer</a>
+- Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-try-and-feedback">try and feedback</a>
+- Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
+- What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-hidden-rule">hidden rule</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
@@ -47,7 +51,6 @@ The variation also has, beyond the base form:
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 25 75

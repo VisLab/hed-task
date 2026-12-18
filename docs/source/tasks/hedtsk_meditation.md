@@ -14,8 +14,9 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: The participant sits still, usually with eyes closed, for a block of several minutes with no stimulus to process and no response to make. The instruction is to practice a form of meditation, with a chosen object of attention or with open awareness, and to return to it whenever attention wanders.
 - Compares: Meditation against rest or instructed mind wandering in the same people, or practitioners against novices.
-- Game type: <a href="vocabulary.html#game-hold-state">Hold a state</a>
-- Attention instruction: <a href="vocabulary.html#rule-hold-state-attention-instruction-directed">directed</a>
+- Game type: <a href="vocabulary.html#game-monitor-self">Monitor yourself</a>
+- Attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily signal</a>
+- Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-none">none</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
 
@@ -50,7 +51,6 @@ The forms of the task that studies use, each described in full.
 Every variation listed here also has, beyond the base form:
 
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-- Population: <a href="vocabulary.html#facet-population-adults">adults</a>
 
 ```{list-table}
 :widths: 20 40 40

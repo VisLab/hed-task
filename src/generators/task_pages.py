@@ -752,6 +752,31 @@ def _stated_parts(record: dict) -> dict[tuple[str, str], object]:
     return parts
 
 
+def _own_parts(variation: dict, task: dict, games: _Games) -> dict[tuple[str, str], object]:
+    """Return the parts on which a variation differs from its base form: what a page shows.
+
+    A variation stores every answer of its own. A page shows an answer only where it is
+    not the base form's - or, for a rule the base form leaves open, not the default of the
+    game type. Settings are stated by a variation only when it has its own.
+
+    Parameters:
+        variation: The variation record.
+        task: The task record, which holds the base form.
+        games: The computed games, for the rule defaults.
+    """
+    base = _stated_parts(task)
+    defaults = games.defaults.get(task["game_type"], {})
+    parts: dict[tuple[str, str], object] = {}
+    for part, value in _stated_parts(variation).items():
+        if part[0] == "settings":
+            parts[part] = value
+            continue
+        was = base.get(part, defaults.get(part[1]) if part[0] == "rule" else None)
+        if was is None or not _same(value, was):
+            parts[part] = value
+    return parts
+
+
 def _same(a: object, b: object) -> bool:
     """Compare two stated answers; lists of names compare as sets."""
     if isinstance(a, list) and isinstance(b, list) and all(isinstance(x, str) for x in a + b):
@@ -790,7 +815,10 @@ def _ordered(parts, games: _Games, gt: str) -> list[tuple[str, str]]:
 
 
 def _effective_rules(record: dict, gt: str, games: _Games) -> dict[str, str]:
-    """Return a record's value of every rule of its game type: stated, or the default."""
+    """Return a record's value of every rule of its game type.
+
+    A variation stores them all; for a base form, a rule it does not state takes the default.
+    """
     rules = dict(games.defaults.get(gt, {}))
     rules.update(record.get("rules") or {})
     return rules
@@ -835,7 +863,7 @@ def _task_section(task: dict, variations: list[dict], questions: _Questions, tas
             lines.append(f"{_capital(vocab_label(rule))}: {depends}")
         elif values != {"none"}:
             lines.append(_part_line(("rule", rule), values.pop(), gt, task_names))
-    stated = [_stated_parts(v) for v in variations]
+    stated = [_own_parts(v, task, games) for v in variations]
     motivators = {p for s in stated for p in s if p[0] == "motivator"} | {p for p in base if p[0] == "motivator"}
     for part in _ordered(motivators, games, gt):
         if part in base:
@@ -890,7 +918,7 @@ def _variations_section(
     """
     gt = task["game_type"]
     base = _stated_parts(task)
-    stated = [_stated_parts(v) for v in variations]
+    stated = [_own_parts(v, task, games) for v in variations]
     keys = set().union(*stated) - set(base)
     common = {p for p in keys if all(p in s and _same(s[p], stated[0][p]) for s in stated)}
     differing = _ordered(keys - common, games, gt)
@@ -928,7 +956,7 @@ def _variations_section(
             if part in s:
                 bullets.append(_part_line(part, s[part], gt, task_names))
             elif part[0] == "rule":
-                # A rule the variation does not state takes its default; "none" says nothing.
+                # The variation's answer is the default here; "none" says nothing.
                 default = games.defaults.get(gt, {}).get(part[1])
                 if default and default != "none":
                     bullets.append(_part_line(part, default, gt, task_names))

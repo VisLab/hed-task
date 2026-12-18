@@ -1,6 +1,6 @@
 # Tasks
 
-The task catalog holds 99 traditional cognitive and behavioral neuroscience tasks, the
+The task catalog holds 100 traditional cognitive and behavioral neuroscience tasks, the
 starting point of the HED task models. They were drawn from the Cognitive Atlas, with gaps
 filled from the literature, and each is modeled as a game. Each task page gives the canonical
 name and aliases, a description, the game model of the base form of the task (its game
@@ -15,7 +15,7 @@ other axis, and the two cross-link. Families are organizational, not a hierarchy
 task has one **primary** family, where its page is filed, and may be cross-listed under
 others as a **secondary** member; 21 tasks are cross-listed at present. The
 assignments are curation decisions and are expected to change as the task catalog grows;
-26 memberships are marked `review`. The
+27 memberships are marked `review`. The
 [task family assignment rules](../methods/task_criteria/06_task_family_assignment.md)
 say how families are assigned.
 
@@ -48,7 +48,7 @@ Ways in:
 | [Oddball, vigilance and continuous performance tasks](families/oddball_and_vigilance.md) | 6 | 1 |
 | [Perceptual judgment and psychophysics tasks](families/perceptual_judgment.md) | 4 | 3 |
 | [Short-term and working memory tasks](families/working_memory_span.md) | 6 | 1 |
-| [Recall and recognition memory tests](families/recall_and_recognition.md) | 6 | - |
+| [Recall and recognition memory tests](families/recall_and_recognition.md) | 7 | - |
 | [Memory control and prospective memory tasks](families/memory_control.md) | 4 | - |
 | [Metacognition, agency and interoception tasks](families/metacognition_and_interoception.md) | 4 | 1 |
 | [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md) | 9 | 2 |

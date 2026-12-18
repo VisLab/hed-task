@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Pavlov, Y. G., Menger, N. S., Keil, A., & Kotchoubey, B. (2026). Contingency awareness shapes neural responses in fear conditioning. Neuroscience of Consciousness, 2026(1), niaf065.",
     "doi": "10.1093/nc/niaf065",
@@ -135,14 +135,14 @@
       ],
       "summary": "With eyes closed, the participant hears a spoken German word (an animal or a piece of clothing), feels a short vibration on the left or right middle finger, and then hears a sound. In the first phase the animal words always go with one hand and the clothing words with the other, and the sound is always a neutral one; in the second phase half the trials break that pairing and are followed by a loud noise. The participant only listens and feels and presses nothing; the participant is not told to look for any rule.",
       "game_type": {
-        "value": "experience_passively",
-        "basis": "stated",
+        "value": "undergo_conditioning",
+        "basis": "inferred",
         "fit": "exact",
         "evidence": [
           {
             "source": "paper",
             "where": "Stimuli and procedure Task",
-            "quote": "They were simply instructed to remain seated with their eyes closed, attentively listen to the sounds, and perceive the vibrations."
+            "quote": "presentation of a word followed by tactile stimulation followed by an auditory stimulus. The word + tactile stimulus compounds served as CS, and the auditory stimulus served as US."
           },
           {
             "source": "paper",
@@ -155,54 +155,39 @@
             "quote": "Participants were not given explicit instructions to learn the associations between the stimuli."
           }
         ],
-        "reasoning": "The participant is asked only to listen to the sounds and feel the vibrations, makes no response and no choice during the task, and the measure is the brain's reaction to the words, vibrations and sounds. That is Experience passively; the awareness interview and the rating come after the task."
+        "reasoning": "A spoken word and a vibration on one finger together come before a sound, and in the second phase some of the combinations are followed by a loud noise. The participant only listens and feels, presses nothing, and the reaction measured is the brain's. A cue paired with an unpleasant event whatever the participant does is Undergo conditioning (provisional ruling of 2026-12-17). The earlier choice, experience_passively, rested on the instruction to listen and the lack of any response; the instruction is not what decides the game here. The awareness interview and the rating of the noise after the task are extra answers and do not change the game."
       },
       "rules": {
-        "instruction": {
-          "value": "attend",
+        "what_is_paired": {
+          "value": "compound",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Stimuli and procedure Task",
-              "quote": "They were simply instructed to remain seated with their eyes closed, attentively listen to the sounds, and perceive the vibrations."
-            },
+              "quote": "presentation of a word followed by tactile stimulation followed by an auditory stimulus. The word + tactile stimulus compounds served as CS, and the auditory stimulus served as US."
+            }
+          ],
+          "reasoning": "The word and the vibration are presented together as one compound CS before the sound, and only the combination predicts the loud noise."
+        },
+        "link_told": {
+          "value": "not_told",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
             {
               "source": "paper",
               "where": "Stimuli and procedure Task",
               "quote": "Participants were not given explicit instructions to learn the associations between the stimuli."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "They were simply instructed to remain seated with their eyes closed, attentively listen to the sounds, and perceive the vibrations."
             }
           ],
-          "reasoning": "The participant is told to listen attentively to the sounds and to perceive the vibrations, which is the value attend. The participant is not told to learn or look for the relation between the stimuli."
-        },
-        "report_after": {
-          "value": "judgment",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Definition of awareness",
-              "quote": "Contingency awareness was assessed with a structured, hierarchical post experiment interview following the approach of Weike et al. (2007)."
-            },
-            {
-              "source": "paper",
-              "where": "Definition of awareness",
-              "quote": "whether any words were predictive of the upcoming loud noise,"
-            },
-            {
-              "source": "paper",
-              "where": "Definition of awareness",
-              "quote": "whether a specific combination of words and vibration predicted the loud noise."
-            },
-            {
-              "source": "paper",
-              "where": "Stimuli and procedure, Stimuli",
-              "quote": "These SAM ratings for the US+ were collected again after the experiment, subsequent to the contingency awareness interview."
-            }
-          ],
-          "reasoning": "After the task a structured interview asks whether the words, the vibrations or their combination predicted the loud noise, a judgment about how one thing predicts another, and the answers sort the participants into aware and unaware groups. The rule takes one value; the valence and arousal rating of the loud noise, also given after the interview, is said in the procedure and the measurements."
+          "reasoning": "The participants were not told to learn the associations and were told nothing about which combination goes with the loud noise."
         }
       },
       "motivators": {
@@ -518,6 +503,13 @@
           "reasoning": "A soundproof EEG chamber is the ordinary lab setting."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1143,7 +1135,7 @@
         }
       ],
       "game_model_limits": "The game model says that the participant only takes in words, vibrations and sounds, but not that the noise is predicted only by a combination of word category and hand, with neither element predictive on its own; a rule for the structure of the cue is proposed (cue_configuration). The phase the paper calls test is also where the aversive relation is first learned, so the value test is only the nearest. The value acquisition fits the first phase, in which the word category-hand relation is first learned; the proposed phase name preexposure would rename it only to mark that the aversive relation is not yet in force.",
-      "notes": "The participant has nothing to do but listen with eyes closed and feel the vibrations; no response is asked and the relation is not mentioned. The brief that assigned this paper described the task as words of one kind being followed by an unpleasant event; in fact no word category predicts the noise on its own: the noise follows a word whose category is paired with the wrong hand. Not stated in the paper: the exact wording of the instructions, the order of the questionnaires and the noise familiarization before the task, whether the post-task state anxiety form came before or after the interview, and the number of trials in which each word appeared beyond a maximum of 12. The pilot study and Supplementary Fig. S2 are in the supplement, which was not available. Dataset files: the README and dataset_description.json cite the 2024 bioRxiv preprint of this paper (doi 10.1101/2024.08.13.607803) rather than the 2026 journal article; participants.tsv agrees with the paper (81 rows; 56 Female, 23 Male, 2 Other; ages 18-59, mean 28.5); the events sidecar lists the 22 words of the paper, the two vibration sides and the two sounds, with no code for the phase or the trial type. No dataset file contradicts the paper on the task. Timing: onset to onset 900 ms, word onset to vibration onset; onset to onset 1100 ms, vibration onset to sound onset; between trials 1450-1550 ms from the end of the 500-ms sound to the next word (2000 +/- 50 ms from the sound's onset, read from the paper's total of about 17 min for 250 trials); stimulus duration 413-772 ms, spoken words; stimulus duration 300 ms, vibration; stimulus duration 500 ms, loud noise and neutral sound."
+      "notes": "The participant has nothing to do but listen with eyes closed and feel the vibrations; no response is asked and the relation is not mentioned. The brief that assigned this paper described the task as words of one kind being followed by an unpleasant event; in fact no word category predicts the noise on its own: the noise follows a word whose category is paired with the wrong hand. Not stated in the paper: the exact wording of the instructions, the order of the questionnaires and the noise familiarization before the task, whether the post-task state anxiety form came before or after the interview, and the number of trials in which each word appeared beyond a maximum of 12. The pilot study and Supplementary Fig. S2 are in the supplement, which was not available. Dataset files: the README and dataset_description.json cite the 2024 bioRxiv preprint of this paper (doi 10.1101/2024.08.13.607803) rather than the 2026 journal article; participants.tsv agrees with the paper (81 rows; 56 Female, 23 Male, 2 Other; ages 18-59, mean 28.5); the events sidecar lists the 22 words of the paper, the two vibration sides and the two sounds, with no code for the phase or the trial type. No dataset file contradicts the paper on the task. Timing: onset to onset 900 ms, word onset to vibration onset; onset to onset 1100 ms, vibration onset to sound onset; between trials 1450-1550 ms from the end of the 500-ms sound to the next word (2000 +/- 50 ms from the sound's onset, read from the paper's total of about 17 min for 250 trials); stimulus duration 413-772 ms, spoken words; stimulus duration 300 ms, vibration; stimulus duration 500 ms, loud noise and neutral sound. Answers asked besides the conditioning, after the task (the former report_after answer, judgment): a structured interview on contingency awareness, which asks whether any words or a combination of words and vibration predicted the loud noise, and, after the interview, a rating of the loud noise on valence and arousal scales (Self-Assessment Manikins)."
     }
   ]
 }

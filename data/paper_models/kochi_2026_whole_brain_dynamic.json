@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Kochi, R., Kanno, A., Uda, H., Hatano, K., Endo, H., Cools, M., Rothermel, R., Luat, A. F., & Asano, E. (2026). Whole-Brain Dynamic Causal Tractography Atlas of Auditory and Visual Speech Networks Derived From Intracranial Neurophysiologic Data. Neurology, 106(2), e214448.",
     "doi": "10.1212/WNL.0000000000214448",
@@ -228,7 +228,7 @@
           ],
           "reasoning": "The same job holds on every trial; no change of rule is described."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -437,6 +437,13 @@
           "reasoning": "The task was done by patients with implanted electrodes during extraoperative video-iEEG monitoring at a hospital; the paper does not describe the room, but the patients were under care in the monitoring unit."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -828,7 +835,7 @@
           ],
           "reasoning": "The same job holds on every trial; no change of rule is described."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
@@ -1019,6 +1026,13 @@
           "reasoning": "The task was done by patients with implanted electrodes during extraoperative video-iEEG monitoring at a hospital; the paper does not describe the room, but the patients were under care in the monitoring unit."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

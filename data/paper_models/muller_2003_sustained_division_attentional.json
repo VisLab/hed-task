@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Müller, M. M., Malinowski, P., Gruber, T., & Hillyard, S. A. (2003). Sustained division of the attentional spotlight. Nature, 424(6946), 309-312.",
     "doi": "10.1038/nature01812",
@@ -182,7 +182,7 @@
           ],
           "reasoning": "The rule is the same in every block: press when the target symbol appears at both attended positions at once. What changes between blocks is which two positions are attended, announced verbally before the block. A change of which place holds the targets under the same rule is not a rule change (the note of this rule in the vocabulary), and the attended positions are listed under manipulations."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "rapid_stream",
           "basis": "stated",
           "fit": "exact",
@@ -397,6 +397,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

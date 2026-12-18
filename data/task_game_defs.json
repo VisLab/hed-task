@@ -154,6 +154,14 @@
             {
               "value": "count",
               "definition": "Say how many there are."
+            },
+            {
+              "value": "estimate",
+              "definition": "Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude."
+            },
+            {
+              "value": "evaluate",
+              "definition": "Give an opinion of the item or items, for which no answer is correct: how much an item is liked, how attractive, how acceptable. The opinion may be given on a scale, as yes or no, or by picking or ranking the preferred items among those presented."
             }
           ]
         },
@@ -197,10 +205,10 @@
           ]
         },
         {
-          "rule": "stream",
-          "question": "How do the stimuli arrive?",
+          "rule": "temporal_structure",
+          "question": "How is play laid out in time?",
           "default": "discrete_trials",
-          "note": "`continuous` means there are no trial boundaries (tracking, drawing through a display). A run of trials with no pause between them, as in N-Back, is `discrete_trials`.",
+          "note": "`continuous` means there are no trial boundaries (tracking, drawing through a display). A run of trials with no pause between them, as in N-Back, is `discrete_trials`. How fast the items come is the setting `presentation_rate`, not an answer to this rule.",
           "values": [
             {
               "value": "discrete_trials",
@@ -437,6 +445,48 @@
             {
               "value": "source_attribution",
               "definition": "Say where or how each item was studied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_type": "recall_from_life",
+      "name": "Recall from life",
+      "what_the_player_does": "The player is given a cue and asked to remember an event or a fact from their own life; what they recall is described and scored, or held in mind while the recording runs.",
+      "boundary": "The player remembers something from their own life, not something the experimenter gave them to learn. If the experimenter presented the material, even days earlier, the game is Study, then be tested. The answer is about the past; if the player is asked how they are right now, the game is Assess your own state. The player is asked to remember, not to imagine; if the player is asked to picture a future event or a fictitious one, the game is Imagine performing an action.",
+      "rules": [
+        {
+          "rule": "what_is_recalled",
+          "question": "What is the player asked to remember?",
+          "default": "event",
+          "values": [
+            {
+              "value": "event",
+              "definition": "An event of the player's own life."
+            },
+            {
+              "value": "fact",
+              "definition": "A fact about the player's own life, such as a name or an address."
+            },
+            {
+              "value": "event_or_fact",
+              "definition": "Events and facts are both asked for."
+            }
+          ]
+        },
+        {
+          "rule": "specific_event",
+          "question": "Must the memory be of one particular event?",
+          "default": "not_required",
+          "values": [
+            {
+              "value": "not_required",
+              "definition": "Any memory the cue brings to mind is accepted."
+            },
+            {
+              "value": "required",
+              "definition": "The player is told that the memory must be of one event at a particular time and place."
             }
           ]
         }
@@ -696,7 +746,104 @@
       "name": "Solve a puzzle",
       "what_the_player_does": "The player works out an answer or a sequence of moves.",
       "boundary": "The answer has to be worked out; it cannot be read off the stimulus by a rule.",
-      "rules": []
+      "rules": [
+        {
+          "rule": "answer_form",
+          "question": "What does the player produce?",
+          "default": "single_answer",
+          "values": [
+            {
+              "value": "single_answer",
+              "definition": "One answer per problem, given by the player (the word that links three words, the result of a sum, where a character will look)."
+            },
+            {
+              "value": "choose_among_options",
+              "definition": "The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer)."
+            },
+            {
+              "value": "move_sequence",
+              "definition": "A series of moves that changes the state of the problem toward a goal (moving discs between pegs)."
+            },
+            {
+              "value": "many_answers",
+              "definition": "As many different answers as possible within a limit (all the words that start with a letter)."
+            },
+            {
+              "value": "free_description",
+              "definition": "The player describes in their own words what they saw or worked out, and the description is scored."
+            }
+          ]
+        },
+        {
+          "rule": "attempts",
+          "question": "Does the player get feedback on tries before the final answer?",
+          "default": "single_attempt",
+          "values": [
+            {
+              "value": "single_attempt",
+              "definition": "The player works the problem out and answers."
+            },
+            {
+              "value": "try_and_feedback",
+              "definition": "The player proposes an answer or a test, is told whether it fits, and tries again (proposing number triples for a hidden rule)."
+            }
+          ]
+        },
+        {
+          "rule": "problem_in_view",
+          "question": "Does the problem stay in front of the player?",
+          "default": "stays_in_view",
+          "values": [
+            {
+              "value": "stays_in_view",
+              "definition": "The problem can be looked at while it is worked on."
+            },
+            {
+              "value": "held_in_mind",
+              "definition": "The problem, or part of it, is given once and must be kept in mind while it is worked on (a sum read aloud, a running total, clues that are no longer shown)."
+            }
+          ]
+        },
+        {
+          "rule": "what_is_worked_out",
+          "question": "What must the player find?",
+          "default": "hidden_rule",
+          "values": [
+            {
+              "value": "hidden_rule",
+              "definition": "A rule that lies behind examples (the rules that change a pattern from cell to cell)."
+            },
+            {
+              "value": "test_of_rule",
+              "definition": "Which evidence would show a stated rule true or false (which cards must be turned over)."
+            },
+            {
+              "value": "plan_to_goal",
+              "definition": "A path from a start state to a goal state under constraints on the moves, usually in as few moves as possible."
+            },
+            {
+              "value": "result_of_operations",
+              "definition": "The result of operations the player already knows, such as arithmetic."
+            },
+            {
+              "value": "linking_item",
+              "definition": "One item that connects the items given (a word that goes with three others)."
+            },
+            {
+              "value": "items_meeting_constraint",
+              "definition": "Items that fit a given constraint (words that start with a letter, members of a category, designs on a grid)."
+            },
+            {
+              "value": "mental_state",
+              "definition": "What someone believes, wants or intends."
+            },
+            {
+              "value": "hidden_item",
+              "definition": "One item among candidates, found by ruling candidates out with clues (Guess Who, Mastermind, twenty questions)."
+            }
+          ]
+        }
+      ]
     },
     {
       "game_type": "produce_movement",
@@ -796,8 +943,8 @@
     {
       "game_type": "imagine_action",
       "name": "Imagine performing an action",
-      "what_the_player_does": "On a cue, the player imagines performing an action - moving, speaking, thinking of something - without doing it outwardly.",
-      "boundary": "Nothing outward is produced: imagining is not a motor action. The measure is the recording made while the action is imagined, whatever a decoder then moves on a screen. If an answer is worked out and reported or scored it is Solve a puzzle; if the movement is really made, or attempted by someone who cannot make it, it is Make a movement; if one state is kept through the whole recording with no cues it is Hold a state.",
+      "what_the_player_does": "On a cue, the player imagines performing an action - moving, speaking, or picturing a scene or an event - and makes no movement or sound.",
+      "boundary": "The player imagines the action and makes no movement or sound; if the movement is really made, the game is Make a movement. The player imagines and does not work anything out; working out a sum or a count in the head is calculating, not imagining, and the game is Solve a puzzle. The player imagines on a cue each time; if one state is kept through the whole recording with no cues, the game is Hold a state. If the player is asked to describe or rate what the player imagined, the game is still Imagine performing an action, and the description or rating is recorded as an extra answer.",
       "rules": [
         {
           "rule": "imagined_action",
@@ -814,7 +961,7 @@
             },
             {
               "value": "thinking",
-              "definition": "The player imagines something other than a movement or speech: a picture, a scene, or a mental task such as silent counting whose answer is not reported."
+              "definition": "The player imagines something other than a movement or speech: a picture, a scene or an event."
             }
           ]
         }
@@ -823,8 +970,8 @@
     {
       "game_type": "experience_passively",
       "name": "Experience passively",
-      "what_the_player_does": "The player takes in what is presented without making a judgment or a choice about it; the measure is the reaction to it.",
-      "boundary": "No judgment or choice about what is presented is asked while it runs, and no answer is scored against a correct one as a main measure. A report may follow; a second job done meanwhile is a combined game.",
+      "what_the_player_does": "The player takes in what is presented without making a conscious judgment or choice about it; the player's reaction is measured rather than reported by the player.",
+      "boundary": "No conscious judgment or choice about what is presented is asked while it runs, and no answer is scored against a correct one as a main measure. A report that was not announced may follow. When the player is told in advance that a judgment or report will be asked, at the end or on each item, the game is not Experience passively. A second job done meanwhile is a combined game.",
       "rules": [
         {
           "rule": "instruction",
@@ -843,10 +990,6 @@
             {
               "value": "none",
               "definition": "The player is told to ignore what is presented or is given no instruction about it."
-            },
-            {
-              "value": "regulate",
-              "definition": "The player is told to change their emotional response to what is presented."
             }
           ]
         },
@@ -870,6 +1013,56 @@
             {
               "value": "judgment",
               "definition": "A judgment about the content, such as how strongly one thing causes another."
+            },
+            {
+              "value": "free_description",
+              "definition": "The player describes in their own words what they saw, heard or felt, and the description is scored (how the movements of animated shapes are described)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_type": "undergo_conditioning",
+      "name": "Undergo conditioning",
+      "what_the_player_does": "The player is given a cue or a setting that is followed, time after time, by a pleasant or unpleasant event such as food or a shock, and comes to react to the cue as a sign that the event is coming; that reaction is measured rather than reported by the player.",
+      "boundary": "The event comes whatever the player does. If the player can act to get the event or to avoid the event, the game is Choose for a payoff. There is always a cue or a setting that goes with the event; an event given with no cue is not this game. If the player is also asked for a rating, such as how likely the event is, the game is still Undergo conditioning, and the rating is recorded as an extra answer.",
+      "rules": [
+        {
+          "rule": "what_is_paired",
+          "question": "What goes with the event?",
+          "default": "cue_against_control",
+          "values": [
+            {
+              "value": "one_cue",
+              "definition": "One cue is followed by the event."
+            },
+            {
+              "value": "cue_against_control",
+              "definition": "One cue is followed by the event and a second cue never is."
+            },
+            {
+              "value": "setting",
+              "definition": "The event comes in one setting, such as a pictured room, and not in another; no single cue predicts the event."
+            },
+            {
+              "value": "compound",
+              "definition": "Two or more cues are presented together before the event."
+            }
+          ]
+        },
+        {
+          "rule": "link_told",
+          "question": "Is the player told which cue is followed by the event?",
+          "default": "not_told",
+          "values": [
+            {
+              "value": "not_told",
+              "definition": "The player learns the link only by going through the pairings."
+            },
+            {
+              "value": "told",
+              "definition": "The player is told before the pairings which cue is followed by the event."
             }
           ]
         }
@@ -961,30 +1154,169 @@
       ]
     },
     {
-      "game_type": "report_on_self",
-      "name": "Report on yourself",
-      "what_the_player_does": "The player reports an internal state, a timing, or a memory of their own.",
-      "boundary": "No answer can be checked against a correct one.",
+      "game_type": "assess_own_state",
+      "name": "Assess your own state",
+      "what_the_player_does": "The player assesses how they are at this moment - what they feel or experience - and reports that state.",
+      "boundary": "The answer is about the player's state now and cannot be checked against a correct value. Recalling one's life, judging when or how long something was, sensing a bodily signal that is recorded, and giving an opinion of an item are other games.",
       "rules": []
+    },
+    {
+      "game_type": "regulate_own_state",
+      "name": "Regulate your own state",
+      "what_the_player_does": "The player is told to change a state of their own - to make a feeling weaker or stronger, or to hide the feeling - by a method the experimenter names, usually while something that causes the feeling is presented; the state that results is rated by the player or measured.",
+      "boundary": "The player is told to change a state of their own; if the player is asked only to look or to listen, the game is Experience passively. Trials on which the player is asked only to look, mixed in for comparison, are part of the same game. The player changes the state and does not only watch the state; if the player is asked to keep attention on their own body or mind, the game is Monitor yourself. If the player is asked to rate the state afterwards, the game is still Regulate your own state, and the rating is recorded as an extra answer.",
+      "rules": [
+        {
+          "rule": "direction",
+          "question": "Which way is the player told to change the state?",
+          "default": "weaker",
+          "values": [
+            {
+              "value": "weaker",
+              "definition": "The player is told to make the state weaker."
+            },
+            {
+              "value": "stronger",
+              "definition": "The player is told to make the state stronger."
+            },
+            {
+              "value": "hide",
+              "definition": "The player is told to hide every outward sign of the state."
+            }
+          ]
+        },
+        {
+          "rule": "method",
+          "question": "By what method is the player told to change the state?",
+          "default": "reinterpret",
+          "values": [
+            {
+              "value": "reinterpret",
+              "definition": "Think about what is presented in a different way."
+            },
+            {
+              "value": "distract",
+              "definition": "Draw attention away from what is presented, for example with a second job."
+            },
+            {
+              "value": "keep_still",
+              "definition": "Keep the face and the body still."
+            },
+            {
+              "value": "choose_exposure",
+              "definition": "Choose what is presented, or end what is presented early."
+            },
+            {
+              "value": "not_named",
+              "definition": "No method is named."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_type": "answer_questionnaire",
+      "name": "Answer a questionnaire",
+      "what_the_player_does": "The player is given a set questionnaire - about themselves, another person, the task or a topic - and answers each item in the fixed format of the questionnaire, with no time pressure and no answer that is correct.",
+      "boundary": "The items belong to a set questionnaire and are answered as one block at the player's own pace; if the items are stimuli presented as trials of the experiment, such as faces rated one by one, the game is Respond under a rule. No item has a correct answer; a test with correct answers is not a questionnaire. A single rating asked during another game is not a questionnaire; that rating is recorded as an extra answer of the other game.",
+      "rules": [
+        {
+          "rule": "about",
+          "question": "What is the questionnaire about?",
+          "default": "set_by_questionnaire",
+          "values": [
+            {
+              "value": "set_by_questionnaire",
+              "definition": "The task does not fix the subject; the questionnaire that is given decides."
+            },
+            {
+              "value": "self_now",
+              "definition": "How the player is at the moment of answering."
+            },
+            {
+              "value": "self_in_general",
+              "definition": "How the player usually is, or has been over recent days or weeks."
+            },
+            {
+              "value": "another_person",
+              "definition": "Another person, such as the player's child."
+            },
+            {
+              "value": "task_or_material",
+              "definition": "The task just done or the material just presented."
+            },
+            {
+              "value": "opinions",
+              "definition": "The player's opinions on a topic."
+            }
+          ]
+        }
+      ]
     },
     {
       "game_type": "hold_state",
       "name": "Hold a state",
       "what_the_player_does": "The player keeps a bodily or mental state as instructed while the recording runs.",
-      "boundary": "Nothing is presented that calls for a response and nothing is reported; holding the instructed state is the whole job (rest, fixation, meditation). A state that takes its own course with no instruction, such as sleep, is Be observed.",
+      "boundary": "Nothing is presented that calls for a response and nothing is reported; holding the instructed state is the whole job (rest, fixation). Nothing is said about where to keep attention; if the player is told to keep attention on the breath, a feeling or their own thoughts, the game is Monitor yourself. A state that takes its own course with no instruction, such as sleep, is Be observed.",
+      "rules": []
+    },
+    {
+      "game_type": "monitor_self",
+      "name": "Monitor yourself",
+      "what_the_player_does": "The player keeps their attention on something going on in themselves - the breath, the heartbeat, a feeling, or whatever thoughts arise - and brings attention back whenever the mind wanders. The player may be asked for an answer about what the player sensed, such as a count of heartbeats, or may be asked for nothing.",
+      "boundary": "The player attends to a signal of their own body or mind, not to something the experimenter presents. If the player is asked to attend to tones or pictures and to give no answer, the game is Experience passively; if the player is asked to count or judge tones or pictures, the game is Respond under a rule. An answer about the signal may be asked or not; counting one's own heartbeats and reporting the count is still Monitor yourself. The player is told where to keep their attention; if nothing is said about attention, as in rest, the game is Hold a state. If the player is asked only to say how the player feels at this moment, with no signal to keep attention on, the game is Assess your own state. If the player is asked for a rating after the block, such as how well the player kept their attention, the game is still Monitor yourself, and the rating is recorded as an extra answer.",
       "rules": [
         {
-          "rule": "attention_instruction",
-          "question": "What is the player told to do with their attention while holding the state?",
+          "rule": "attention_on",
+          "question": "What is the player told to keep attention on?",
+          "default": "bodily_signal",
+          "values": [
+            {
+              "value": "bodily_signal",
+              "definition": "A signal from the player's own body, such as the breath or the heartbeat."
+            },
+            {
+              "value": "repeated_phrase",
+              "definition": "A word or a phrase that the player repeats silently."
+            },
+            {
+              "value": "feeling",
+              "definition": "A feeling that the player brings to mind and keeps, such as goodwill toward other people."
+            },
+            {
+              "value": "whatever_arises",
+              "definition": "Whatever thoughts, sounds or sensations arise, without following any of them."
+            },
+            {
+              "value": "own_practice",
+              "definition": "The practice of the player's own tradition, so what is attended to differs between players."
+            },
+            {
+              "value": "as_guided",
+              "definition": "Whatever recorded spoken instructions direct during the block."
+            }
+          ]
+        },
+        {
+          "rule": "answer_asked",
+          "question": "What answer about the signal is the player asked for?",
           "default": "none",
           "values": [
             {
               "value": "none",
-              "definition": "No instruction about attention or thought: the player stays awake and still, the eyes closed or on a fixation target (rest)."
+              "definition": "No answer is asked; the player only keeps attention on the signal."
             },
             {
-              "value": "directed",
-              "definition": "Attention or thought is directed and kept in a set way: on an object such as the breath or a mantra, on a feeling to cultivate, or in open monitoring of whatever arises (meditation), or on a kind of thought, such as recalling past events (instructed mind wandering)."
+              "value": "count",
+              "definition": "The player counts occurrences of the signal, such as heartbeats, and reports the count."
+            },
+            {
+              "value": "compare_with_outside_signal",
+              "definition": "The player says whether an outside signal, such as a tone, is in time with the signal of their own body."
+            },
+            {
+              "value": "detect_change",
+              "definition": "The player says whether a change in the signal took place, such as breathing made harder."
             }
           ]
         }

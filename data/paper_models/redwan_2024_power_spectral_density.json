@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Redwan, S. M., Uddin, M. P., Ulhaq, A., Sharif, M. I., & Krishnamoorthy, G. (2024). Power spectral density-based resting-state EEG classification of first-episode psychosis. Scientific Reports, 14, 15154.",
     "doi": "10.1038/s41598-024-66110-0",
@@ -125,15 +125,7 @@
         ],
         "reasoning": "The paper calls the recording resting-state, a task-negative state with no stimulus, and the participants are patients and controls tested in a laboratory system, so the rest was asked of them; an instructed rest is Hold a state. The paper never gives the instruction itself or the eye state, so the instruction is inferred, not stated. Nothing in the paper suggests sleep or an uninstructed clinical recording, which would be Be observed."
       },
-      "rules": {
-        "attention_instruction": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [
@@ -337,6 +329,13 @@
             }
           ],
           "reasoning": "This paper does not give the eye state; Phalen 2020, which describes the same recording, gives eyes open on a central cross. Awake takes no value; drowsiness checks are not reported."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

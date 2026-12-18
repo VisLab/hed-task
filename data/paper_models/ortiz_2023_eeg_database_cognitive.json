@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Ortiz, M., de la Ossa, L., Juan, J., Iáñez, E., Torricelli, D., Tornero, J., & Azorín, J. M. (2023). An EEG database for the cognitive assessment of motor imagery during walking with a lower-limb exoskeleton. Scientific Data, 10, 343.",
     "doi": "10.1038/s41597-023-02243-7",
@@ -430,6 +430,13 @@
           "evidence": [],
           "reasoning": ""
         },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
         "population": {
           "value": [
             "young_adults",
@@ -809,7 +816,7 @@
       ],
       "summary": "While the exoskeleton walks for them, the participant hears a spoken command and silently counts backwards from a large number, such as 900, in steps of 5 to 10, for about 20 seconds. The answers are not said or checked; the EEG is recorded.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "solve_problem",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -819,21 +826,60 @@
             "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving. The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number (typically between 5 and 10, but it was adjusted for every subject). Instructions were also given by voice command."
           }
         ],
-        "reasoning": "On a cue the participant does a mental task whose answer is not reported or scored; the measure is the EEG. That is Imagine performing an action with a thinking action, by its boundary: Solve a puzzle needs an answer that is reported or scored, which is the difference from the Mental Arithmetic Task. As for the motor imagery entry, the walking is a condition, not a second game: the exoskeleton does all of it."
+        "reasoning": "The participant is told, by voice, to subtract a small number again and again from a large one such as 900 for 22 seconds. Working out a sum or a count in the head is calculating, which the provisional ruling of 2026-12-17 gives to Solve a puzzle and not to Imagine performing an action. The earlier choice, imagine_action with thinking, rested on the answer being neither reported nor scored; the paper says what the participant is asked to work out, and that is the result of operations on numbers. That no answer is given is the one thing the rules of Solve a puzzle cannot say (see answer_form and the not_in_vocabulary row)."
       },
       "rules": {
-        "imagined_action": {
-          "value": "thinking",
+        "answer_form": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experience protocol",
+              "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving. The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number (typically between 5 and 10, but it was adjusted for every subject). Instructions were also given by voice command."
+            }
+          ],
+          "reasoning": "The participant works out a running subtraction but produces no answer: the count is silent and nothing in the paper says it was said, recorded or scored. No value of answer_form means a problem worked out without an answer given."
+        },
+        "attempts": {
+          "value": "single_attempt",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Experience protocol",
-              "quote": "The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number"
+              "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving. The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number (typically between 5 and 10, but it was adjusted for every subject). Instructions were also given by voice command."
             }
           ],
-          "reasoning": "The definition of thinking names a mental task such as silent counting whose answer is not reported. That the count was silent and unreported is inferred: no spoken answer, microphone or score is described, and the count was chosen because it needs no screen."
+          "reasoning": "The participant just keeps subtracting; no feedback on tries is described."
+        },
+        "problem_in_view": {
+          "value": "held_in_mind",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experience protocol",
+              "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving. The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number (typically between 5 and 10, but it was adjusted for every subject). Instructions were also given by voice command."
+            }
+          ],
+          "reasoning": "The start number and the step are given once, by voice command, and the running total has to be kept in mind; nothing is shown."
+        },
+        "what_is_worked_out": {
+          "value": "result_of_operations",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experience protocol",
+              "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving. The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number (typically between 5 and 10, but it was adjusted for every subject). Instructions were also given by voice command."
+            }
+          ],
+          "reasoning": "The participant carries out a cumulative subtraction, the result of operations the participant already knows."
         }
       },
       "motivators": {
@@ -1013,6 +1059,13 @@
           "reasoning": "Overground walking indoors in a hospital testing facility; none of the values applies."
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1248,7 +1301,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Nearest catalog task: hedtsk_mental_arithmetic, variant hedvar_mental_arithmetic__serial_subtraction (count down from a start in steps for a block of time). Not named as a match because its inclusion test requires the participant to give the result and its game type is Solve a puzzle; here the count is silent, unscored, and serves as a distracting mental state during assisted walking, which is Imagine performing an action (thinking). No catalog task has that game type."
+        "note": "Recoded 2026-12-17 (provisional): the game is now solve_problem, as in hedtsk_mental_arithmetic, variant hedvar_mental_arithmetic__serial_subtraction (count down from a start in steps for a block of time), with the same answers to the rules attempts, problem_in_view and what_is_worked_out. Not named as a match because the catalog task has the participant give the result (answer_form single_answer) and here the count is silent and unscored, serving as a mental state during assisted walking; the vocabulary cannot code that difference, which is why the relation stays new_task."
       },
       "processes": [
         {
@@ -1297,9 +1350,22 @@
             }
           ],
           "reasoning": ""
+        },
+        {
+          "part": "rule answer_form",
+          "proposed": "none_given",
+          "description": "The player works the problem out but gives no answer, and nothing is scored; the working serves as a mental state held while something else is recorded. Another task in the class: silent counting or mental rehearsal during a recording.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experience protocol",
+              "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving. The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number (typically between 5 and 10, but it was adjusted for every subject). Instructions were also given by voice command."
+            }
+          ],
+          "reasoning": "The paper describes only the silent subtraction and records no answers."
         }
       ],
-      "game_model_limits": "The count is silent and is neither reported nor scored, so the model gives it as thinking in a game of imagining, and the walking of the exoskeleton is only a condition of it, not a second game. In the second scenario the analysed period is marked by staff at events on a ramp, so its length follows the speed of the exoskeleton, and the model gives fixed-time trials (proposed value of the facet trial_structure: event_marked_periods).",
+      "game_model_limits": "The count is silent and is neither reported nor scored, so no value of the rule answer_form of Solve a puzzle says what the participant produces; the answer is left empty and named under not_in_vocabulary. The walking of the exoskeleton is only a condition of the count, not a second game. In the second scenario the analysed period is marked by staff at events on a ramp, so its length follows the speed of the exoskeleton, and the model gives fixed-time trials (proposed value of the facet trial_structure: event_marked_periods).",
       "notes": "Not stated: whether the count was silent (inferred, since no answers are recorded or scored), how the step was adjusted for each participant, whether the starting number changed between trials, the wording of the command, and practice. The Results give task code 758 both for motor imagery and for count on the way down the ramp. Dataset nm000320 differs from the paper in the subject count, sessions per subject, trial length and per-participant ages; see the notes of the motor imagery entry (README.md lines 13-18, 38, 47; participants.tsv lines 2-11)."
     }
   ]

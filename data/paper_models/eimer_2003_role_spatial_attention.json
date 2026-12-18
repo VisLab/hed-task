@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Eimer, M., Holmes, A., & McGlone, F. P. (2003). The role of spatial attention in the processing of facial expression: An ERP study of rapid brain responses to six basic emotions. Cognitive, Affective, & Behavioral Neuroscience, 3(2), 97-110.",
     "doi": "10.3758/CABN.3.2.97",
@@ -166,7 +166,7 @@
           ],
           "reasoning": "The rule is the same for all 12 blocks of this half; the other rule belongs to the other half and is modeled as the other task."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -398,6 +398,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The participants were awake."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [
@@ -921,7 +928,7 @@
           ],
           "reasoning": "The rule is the same for all 12 blocks of this half; the other rule belongs to the other half and is modeled as the other task."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -1152,6 +1159,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The participants were awake."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

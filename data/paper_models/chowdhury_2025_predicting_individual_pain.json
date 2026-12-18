@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Chowdhury, N. S., Bi, C., Furman, A. J., Chiang, A. K. I., Skippen, P., Si, E., Millard, S. K., Margerison, S. M., Spies, D., Keaser, M. L., Da Silva, J. T., Chen, S., Schabrun, S. M., & Seminowicz, D. A. (2025). Predicting individual pain sensitivity using a novel cortical biomarker signature. JAMA Neurology, 82(3), 237-246.",
     "doi": "10.1001/jamaneurol.2024.4857",
@@ -165,15 +165,7 @@
         ],
         "reasoning": "A 5-minute eyes-closed resting-state recording gives the participant nothing to respond to and nothing to report; keeping the resting state is the whole job, which is Hold a state. The paper does not give the instruction, but a resting-state recording with eyes closed is instructed rest, not Be observed, and with eyes closed there is no fixation mark."
       },
-      "rules": {
-        "attention_instruction": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant is given no instruction about where to direct attention or what to think, only to stay still with the eyes closed, open or on a target."
-        }
-      },
+      "rules": {},
       "motivators": {
         "incentive": {
           "value": [
@@ -343,6 +335,13 @@
             }
           ],
           "reasoning": "The participant is awake, the default, so no value of the facet applies. But the recordings of days 2 and 5 are made while the participant is in prolonged jaw pain induced by the NGF injections given at the end of the day 0 and day 2 visits, and the facet, which speaks only of consciousness and sleep, has no value for a bodily condition induced by the experimenter. The induced pain is also recorded as a manipulation (day of recording)."
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "population": {
           "value": [

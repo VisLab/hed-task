@@ -180,7 +180,7 @@ Ongoing evaluation of one's own performance against task goals and expected outc
 
 Processing of information in relation to the self, yielding enhanced encoding for self-relevant material and characteristic engagement of cortical midline structures (mPFC, PCC).
 
-**Tasks that engage this process:** [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md), [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Rest Task](../tasks/hedtsk_rest.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md)
+**Tasks that engage this process:** [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md), [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Episodic Future Thinking Task](../tasks/hedtsk_episodic_future_thinking.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Rest Task](../tasks/hedtsk_rest.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md)
 
 **Fundamental references**
 

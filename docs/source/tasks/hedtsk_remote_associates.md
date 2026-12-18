@@ -15,6 +15,10 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: Three seemingly unrelated words are presented (for example pine, crab, sauce). The participant finds a single word that forms a compound or common phrase with, or is related to, each of them (apple).
 - Compares: Items whose answer is weakly linked to the three words against items whose answer is strongly linked.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-single-answer">single answer</a>
+- Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
+- Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
+- What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-linking-item">linking item</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
 
@@ -49,7 +53,6 @@ Every variation listed here also has, beyond the base form:
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
 :widths: 20 40 40

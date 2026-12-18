@@ -47,8 +47,9 @@ A game is described by five things.
 | Game phases | Does the game have parts beyond its own structure? | None |
 | Game facets | How is the game delivered? | Visual words on a computer screen, answered aloud into a microphone, in fixed-time trials |
 
-There are thirteen game types. Each game type has its own rule questions, and every rule
-has a default answer, so a model states only the answers that differ. The motivators,
+There are eighteen game types. Each game type has its own rule questions, and every rule
+has a default answer, the usual way that game is played; a page shows only the answers
+that differ from it. The motivators,
 phases and facets are the same questions for every game type. Every answer comes from
 a closed [game vocabulary](tasks/vocabulary.md), and each facet value corresponds to
 HED tags.
@@ -79,12 +80,13 @@ named paradigms of the field, such as the Stroop Color-Word Task, the N-Back Tas
 the Iowa Gambling Task. Each task in the catalog has
 
 - a canonical name, its aliases, a definition and a description;
-- a **game model** of its base form, in the five parts above;
+- a **base form**, which says what every form of the task has: what the participant
+  does, what is compared, and the game in the five parts above as far as every form
+  plays it;
 - an **inclusion test**, three lists (procedure, manipulations, measurements) that
   decide whether a particular experiment is an instance of the task;
-- its **variants**, the forms of the task that change the participant's job, and its
-  **versions**, the named ways of running it with the same job, each stating only how
-  it differs from the base form;
+- its **variations**, the forms of the task that studies run, the form in which it
+  was first published among them, each described in full as a game of its own;
 - its links to **cognitive processes**; and
 - references, and the corresponding Cognitive Atlas entry where there is one.
 
@@ -133,7 +135,7 @@ at sight:
 | Kind | Form | Example |
 | --- | --- | --- |
 | Task | `hedtsk_<slug>` | `hedtsk_stroop` |
-| Task variant | `hedvar_<task slug>__<variant slug>` | `hedvar_stroop__counting_stroop` |
+| Task variation | `hedvar_<task slug>__<variation slug>` | `hedvar_stroop__counting_stroop` |
 | Process | `hed_<slug>` | `hed_response_inhibition` |
 | Process category | `<slug>` | `inhibitory_control_and_conflict_monitoring` |
 | Task family | `<slug>` | `conflict_and_interference` |
@@ -177,7 +179,7 @@ in a paper.
 :link-type: doc
 
 {{ n_tasks }} traditional tasks in {{ n_families }} task families, each with its game
-model, inclusion test, variants, processes and references.
+model, inclusion test, variations, processes and references.
 :::
 
 ::::

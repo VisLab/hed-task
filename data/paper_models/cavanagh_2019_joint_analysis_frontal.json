@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Cavanagh, J. F., Rieger, R. E., Wilson, J. K., Gill, D., Fullerton, L., Brandt, E., & Mayer, A. R. (2020). Joint analysis of frontal theta synchrony and white matter following mild traumatic brain injury. Brain Imaging and Behavior, 14, 2210-2223.",
     "doi": "10.1007/s11682-019-00171-y",
@@ -360,7 +360,7 @@
           ],
           "reasoning": "One set of instructed cue-probe mappings holds in all five blocks; nothing in the paper says the mapping changed between blocks or during play. The cue is the first element of the target sequence within this one rule, held in mind over the delay; it does not switch to a new rule."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "discrete_trials",
           "basis": "stated",
           "fit": "exact",
@@ -579,6 +579,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",

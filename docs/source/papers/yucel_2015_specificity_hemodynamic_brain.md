@@ -10,7 +10,7 @@ Yücel, M. A., Aasted, C. M., Petkov, M. P., Borsook, D., Boas, D. A., &amp; Bec
 
 **Datasets:** NEMAR [on005776](https://nemar.org/dataexplorer/detail?dataset_id=on005776); OpenNeuro [ds005776](https://openneuro.org/datasets/ds005776)
 
-**Model file:** `data/paper_models/yucel_2015_specificity_hemodynamic_brain.json` (template version 0.6)
+**Model file:** `data/paper_models/yucel_2015_specificity_hemodynamic_brain.json` (template version 0.7)
 
 **Sources:**
 
@@ -138,7 +138,7 @@ Electrical stimulation of the left thumb starts at 0.7 mA and is raised in 0.05 
 
 ### Relation to the catalog
 
-**New task.** A pain-threshold procedure (ascending method of limits with pain ratings). The catalog has no task for setting stimulus intensity by self-report.
+**New task.** A pain-threshold procedure (ascending method of limits with pain ratings). The catalog has no task for setting stimulus intensity by self-report. Recoded 2026-12-17 from report_on_self to assess_own_state; the relation is still new_task.
 
 ### Game model
 
@@ -149,7 +149,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-report-on-self">Report on yourself</a> | inferred | Methods, Subjects and Experimental Design: "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"<br>The participant reports their own pain level; no report can be checked against a correct answer. |
+| Game type | <a href="../tasks/vocabulary.html#game-assess-own-state">Assess your own state</a> | inferred | Methods, Subjects and Experimental Design: "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"<br>Methods, Subjects and Experimental Design: "(innocuous) and 7 (noxious) on a 0 to 10 scale."<br>The current is raised step by step and the participant says when it feels like pain level 3 and then level 7 on a 0 to 10 scale. How painful the stimulation feels now is the participant's own state here and now, which the provisional ruling of 2026-12-17 gives to Assess your own state; no report can be checked against a correct value. The earlier choice, report_on_self, is being removed. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | inferred | The participant reports because asked to; the stimulation is the thing rated, not an outcome of the report. |
 | Phases | none | inferred | One ascending series; no phases. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-somatic">somatic</a> | stated | Methods, Subjects and Experimental Design: "left thumb through electrodes with a 5 Hz electrical stimulator (Neurometer CPT, Neurotron, Baltimore, MD)" |

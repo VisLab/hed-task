@@ -1,5 +1,5 @@
 {
-  "template_version": "0.6",
+  "template_version": "0.7",
   "paper": {
     "citation": "Clark, V. P., & Hillyard, S. A. (1996). Spatial selective attention affects early extrastriate but not striate components of the visual evoked potential. Journal of Cognitive Neuroscience, 8(5), 387-402.",
     "doi": "10.1162/jocn.1996.8.5.387",
@@ -230,7 +230,7 @@
           ],
           "reasoning": "The rule is the same in every run: press for the smaller checkerboard at the attended place and ignore the other side. What changes between runs is which side is attended, announced before the run. A change of which item or place is the target under the same rule is not a rule change (the note of this rule in the vocabulary), and the attended side is listed under manipulations. The Mueller 2003 model is coded the same way."
         },
-        "stream": {
+        "temporal_structure": {
           "value": "rapid_stream",
           "basis": "inferred",
           "fit": "exact",
@@ -456,6 +456,13 @@
           "reasoning": ""
         },
         "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
           "value": [],
           "basis": "",
           "fit": "",
