@@ -3428,7 +3428,7 @@
         {
           "repository": "NEMAR",
           "id": "nm000202",
-          "name": "\"P300 dataset BI2012 from a \"\"Brain Invaders\"\" experiment\"",
+          "name": "P300 dataset BI2012 from a \"Brain Invaders\" experiment",
           "doi": "10.82901/nemar.nm000202"
         }
       ],
@@ -3858,7 +3858,7 @@
         {
           "repository": "NEMAR",
           "id": "nm000215",
-          "name": "\"P300 dataset BI2014b from a \"\"Brain Invaders\"\" experiment\"",
+          "name": "P300 dataset BI2014b from a \"Brain Invaders\" experiment",
           "doi": "10.82901/nemar.nm000215"
         }
       ],
@@ -3904,7 +3904,7 @@
         {
           "repository": "NEMAR",
           "id": "nm000216",
-          "name": "\"P300 dataset BI2015a from a \"\"Brain Invaders\"\" experiment\"",
+          "name": "P300 dataset BI2015a from a \"Brain Invaders\" experiment",
           "doi": "10.82901/nemar.nm000216"
         }
       ],
@@ -3938,7 +3938,7 @@
         {
           "repository": "NEMAR",
           "id": "nm000217",
-          "name": "\"P300 dataset BI2015b from a \"\"Brain Invaders\"\" experiment\"",
+          "name": "P300 dataset BI2015b from a \"Brain Invaders\" experiment",
           "doi": "10.82901/nemar.nm000217"
         }
       ],
@@ -4767,7 +4767,7 @@
         {
           "repository": "NEMAR",
           "id": "nm000244",
-          "name": "\"P300 dataset BI2014a from a \"\"Brain Invaders\"\" experiment\"",
+          "name": "P300 dataset BI2014a from a \"Brain Invaders\" experiment",
           "doi": "10.82901/nemar.nm000244"
         }
       ],
@@ -33742,7 +33742,7 @@
         {
           "repository": "NEMAR",
           "id": "on005574",
-          "name": "\"The \"\"Podcast\"\" ECoG dataset\"",
+          "name": "The \"Podcast\" ECoG dataset",
           "doi": "10.82901/nemar.on005574"
         },
         {
