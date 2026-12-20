@@ -106,7 +106,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000228",
-          "task_label": "delong",
+          "author_task_name": "delong",
           "note": ""
         }
       ],
@@ -766,7 +766,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000228",
-          "task_label": "control",
+          "author_task_name": "control",
           "note": "Per the dataset README, recordings with this label exist only for the Bristol participants and London participants 1-2, though the paper has all participants run it."
         }
       ],

@@ -167,7 +167,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000339",
-          "task_label": "imagery",
+          "author_task_name": "imagery",
           "note": ""
         }
       ],
@@ -804,7 +804,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000339",
-          "task_label": "imagery",
+          "author_task_name": "imagery",
           "note": ""
         }
       ],
@@ -1441,7 +1441,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000339",
-          "task_label": "imagery",
+          "author_task_name": "imagery",
           "note": ""
         }
       ],

@@ -116,7 +116,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003517",
-          "task_label": "ContinuousVideoGamePlay",
+          "author_task_name": "ContinuousVideoGamePlay",
           "note": "The label is named for the video game. The dataset README says the participants first completed the oddball and doors tasks and that each task sends triggers to the EEG file, so the recording holds this task too."
         }
       ],
@@ -678,7 +678,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003517",
-          "task_label": "ContinuousVideoGamePlay",
+          "author_task_name": "ContinuousVideoGamePlay",
           "note": "The label is named for the video game. The dataset README says the participants first completed the oddball and doors tasks and that each task sends triggers to the EEG file, so the recording holds this task too."
         }
       ],
@@ -1280,7 +1280,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003517",
-          "task_label": "ContinuousVideoGamePlay",
+          "author_task_name": "ContinuousVideoGamePlay",
           "note": "The task the label is named for; the recording also holds the oddball and doors tasks run before it."
         }
       ],

@@ -244,7 +244,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004395",
-          "task_label": "ltpFR",
+          "author_task_name": "ltpFR",
           "note": "The label ltpFR holds PEERS Experiments 1 to 3 (dataset README); the label is named for this list free recall task. A session recording also holds the final free recall (half of the sessions) and the recognition test that end the session, which are modeled as their own entries. Which of the three experiments a session belongs to is not told by the label."
         }
       ],
@@ -1141,7 +1141,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004395",
-          "task_label": "ltpFR",
+          "author_task_name": "ltpFR",
           "note": "The ltpFR recordings are named for the list free recall task; the final free recall is part of the same session in a random half of the sessions of Experiments 1 to 3. That it is in the recordings is inferred from the session structure; the events files were not in the local mirror."
         }
       ],
@@ -1728,7 +1728,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004395",
-          "task_label": "ltpFR",
+          "author_task_name": "ltpFR",
           "note": "The ltpFR recordings are named for the list free recall task; the recognition test ends every session of Experiments 1 to 3. That it is in the recordings is supported by the paper, which analyses brain activity preceding the recognition decision (Results, Spectral Markers of Memory Retrieval); the events files were not in the local mirror."
         }
       ],
@@ -2367,7 +2367,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004395",
-          "task_label": "ltpFR2",
+          "author_task_name": "ltpFR2",
           "note": "The label ltpFR2 holds PEERS Experiment 4 (dataset README)."
         }
       ],
@@ -3151,7 +3151,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004395",
-          "task_label": "VFFR",
+          "author_task_name": "VFFR",
           "note": "The label VFFR holds PEERS Experiment 5 (dataset README) and is named for its long-delay final free recall; the recordings also hold this reading-aloud task, which fills sessions 1-5 and follows the final free recall in sessions 6-10."
         }
       ],
@@ -3827,7 +3827,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004395",
-          "task_label": "VFFR",
+          "author_task_name": "VFFR",
           "note": "The label VFFR (verbal final free recall, by its name) holds PEERS Experiment 5 and is named for this task, which opens sessions 6-10; the same recordings hold the reading-aloud task. The paper reports EEG recorded during this recall (Figure 11 note: spectral power for delayed recall versus immediate recall in Experiment 5)."
         }
       ],

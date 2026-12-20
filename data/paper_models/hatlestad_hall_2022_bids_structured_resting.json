@@ -169,7 +169,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003775",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The NEMAR task table has no task label for this dataset; the paper names the files task-resteyesc (section 1.2 and Figure 1, which shows the file names), but the NEMAR mirror holds no subject files, so the label could not be checked there. Every recording of the dataset (sessions t1 and t2) is this eyes-closed rest segment."
         }
       ],

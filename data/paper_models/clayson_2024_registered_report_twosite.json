@@ -135,7 +135,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004883",
-          "task_label": "ffa",
+          "author_task_name": "ffa",
           "note": "The events sidecar task-ffa_events.json says flanker task version A."
         }
       ],
@@ -823,7 +823,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004883",
-          "task_label": "ffb",
+          "author_task_name": "ffb",
           "note": "The events sidecar task-ffb_events.json says flanker task version B."
         }
       ],
@@ -1517,7 +1517,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004883",
-          "task_label": "ffc",
+          "author_task_name": "ffc",
           "note": "The events sidecar task-ffc_events.json says flanker task version C."
         }
       ],

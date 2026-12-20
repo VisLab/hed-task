@@ -207,7 +207,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003518",
-          "task_label": "SimonConflict",
+          "author_task_name": "SimonConflict",
           "note": "Holds both studies: Study I as single sessions and Study II as two sessions per participant (drug or placebo per the participants file)."
         }
       ],

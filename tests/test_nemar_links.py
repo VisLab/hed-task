@@ -24,7 +24,7 @@ def _entry(label, game_type, hedtsk_id, *dataset_tasks):
         "task_label": label,
         "game_type": {"value": game_type},
         "catalog_match": {"hedtsk_id": hedtsk_id, "hedvar_id": ""},
-        "dataset_tasks": [{"dataset_id": d, "task_label": k, "note": ""} for d, k in dataset_tasks],
+        "dataset_tasks": [{"dataset_id": d, "author_task_name": k, "note": ""} for d, k in dataset_tasks],
     }
 
 
@@ -196,9 +196,9 @@ class CheckDatasetTasksTest(unittest.TestCase):
     def test_wrong_dataset_wrong_label_and_double_listing_are_problems(self):
         model = _model()
         model["tasks"][3]["dataset_tasks"] = [
-            {"dataset_id": "on000005", "task_label": "x", "note": ""},
-            {"dataset_id": "on000001", "task_label": "nolabel", "note": ""},
-            {"dataset_id": "on000001", "task_label": "rest", "note": ""},
+            {"dataset_id": "on000005", "author_task_name": "x", "note": ""},
+            {"dataset_id": "on000001", "author_task_name": "nolabel", "note": ""},
+            {"dataset_id": "on000001", "author_task_name": "rest", "note": ""},
         ]
         problems, _ = paper_models.check_dataset_tasks("smith_2020_a", model, self.TABLE)
         self.assertEqual(len(problems), 3)

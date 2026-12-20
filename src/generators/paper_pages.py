@@ -367,7 +367,8 @@ def _task_section(
     links = [link for link in entry["dataset_tasks"] if link["dataset_id"]]
     if links:
         shown = ", ".join(
-            f"{_nemar_link(link['dataset_id'])} " + (f"`{link['task_label']}`" if link["task_label"] else "(no task label)")
+            f"{_nemar_link(link['dataset_id'])} "
+            + (f"`{link['author_task_name']}`" if link["author_task_name"] else "(no task label)")
             for link in links
         )
         parts.append(f"**In the dataset:** {shown}\n\n")

@@ -153,7 +153,7 @@ def model_claims(stem: str, model: dict) -> dict[str, dict[str, dict]]:
     covered: dict[tuple[str, str], list[tuple[dict, str]]] = {}
     for entry in model["tasks"]:
         for link in entry.get("dataset_tasks", []):
-            covered.setdefault((link["dataset_id"], link["task_label"]), []).append((entry, link["note"]))
+            covered.setdefault((link["dataset_id"], link["author_task_name"]), []).append((entry, link["note"]))
     for (dataset_id, label), found in covered.items():
         if dataset_id not in out:
             continue

@@ -215,7 +215,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000179",
-          "task_label": "resting",
+          "author_task_name": "resting",
           "note": "One recording per participant holds all 16 blocks; markers S210 (eyes closed) and S200 (eyes open) mark the block onsets."
         }
       ],

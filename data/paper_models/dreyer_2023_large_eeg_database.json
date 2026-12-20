@@ -542,7 +542,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000250",
-          "task_label": "imagery",
+          "author_task_name": "imagery",
           "note": "The label holds the six runs (two calibration runs with sham feedback, four online training runs); the dataset README gives 6 runs per session. The NEMAR conversion holds only these six runs (acquisition labels R1acquisition to R6online, six per subject, four for sub-59); the eyes-open and eyes-closed baselines of the Zenodo deposit were not converted, and the resting_state in the README task list (line 54) names no recording."
         }
       ],

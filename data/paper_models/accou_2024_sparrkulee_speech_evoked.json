@@ -200,7 +200,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000238",
-          "task_label": "listeningActive",
+          "author_task_name": "listeningActive",
           "note": "The label is named for this task: every EEG recording of a story or podcast (runs 01 to 10 of a session) carries it, whatever the stimulus category. The paper says the same label also names the beh files of the Flemish matrix test, which is modeled as its own entry. Whether the question after each trial falls inside the recording is not stated; the paper defines a trial as the time a stimulus was playing."
         }
       ],
@@ -1101,7 +1101,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000238",
-          "task_label": "restingState",
+          "author_task_name": "restingState",
           "note": "Two runs per session in the paper's example file tree: run-01 before the first listening recording and run-02 after the last."
         }
       ],
@@ -1418,7 +1418,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000238",
-          "task_label": "listeningActive",
+          "author_task_name": "listeningActive",
           "note": "The label is named for the story listening; the paper says the behavioral files of the matrix test (runs 1 to 3, one per list, in the beh folder) carry the same task label."
         }
       ],

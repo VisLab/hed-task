@@ -124,17 +124,17 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007827",
-          "task_label": "RovingOddball",
+          "author_task_name": "RovingOddball",
           "note": "Matches Study 2 by its counts: participants.tsv has 99 rows, 36 Lonely and 63 Non-Lonely, which is the paper's 99 participants who completed the EEG study (36 lonely, 63 non-lonely); the paper analysed 71 of them after quality control, while the dataset flags 7 for exclusion. Link likely, not stated: the paper does not name the dataset. Agrees: authors (the second author's surname has a prefix in the dataset that the paper omits), University of Amsterdam, the roving oddball with happy and angry FACES pictures, the image ratings after the session, the PHQ-9, GAD-7, PSS-10 and LSNS-6 totals. Differs: the dataset README describes the red fixation cross as a cue before a train and lists rare neutral faces and serial positions up to 8, and gives 72 channels at 2048 Hz (README line 16) where the paper gives 64 channels at 512 Hz, although README line 7 says 64-channel EEG, which agrees with the paper (see notes). The serial positions up to 8 agree with the figure graphic (6-8 presentations), not with the 6 to 10 of the text."
         },
         {
           "dataset_id": "on004802",
-          "task_label": "RovingOddball",
+          "author_task_name": "RovingOddball",
           "note": "Matches Study 1 by its counts: participants.tsv has 38 rows, the paper's initial Study 1 sample of 38 before two were excluded for technical problems; there are no groups, and the mean UCLA score of the 38 rows (47.6) is close to the Study 1 mean the paper reports (47.36). Link likely, not stated: the paper does not name the dataset. Agrees: the dataset title is 'Pilot data for' the paper's title, its authors are two of the paper's three, and its README links the same OSF project as the paper's materials link; the events sidecar describes the same white and red fixation crosses on happy and angry faces with deviant and standard positions. Differs: the sidecar also lists neutral faces and positions up to 8 only, and the gender counts (24 female, 13 male, 1 other of 38) cannot be checked against the paper's 22 female of the final 36. The positions up to 8 agree with the figure graphic (6-8 presentations), not with the 6 to 10 of the text. participants.tsv also has a diagnosis column (No 30, Yes 6, Don't know 2); the paper names no diagnosis criterion for Study 1, so this neither agrees nor disagrees. The mirror holds no recordings, so which participants carry this label rather than roddball is not known."
         },
         {
           "dataset_id": "on004802",
-          "task_label": "roddball",
+          "author_task_name": "roddball",
           "note": "Same task and same dataset as the label RovingOddball (Study 1, see that note); the task-roddball_events.json sidecar describes the roving oddball events. Why the dataset has two labels for one task is not said in the dataset files."
         }
       ],

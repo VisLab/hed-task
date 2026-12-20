@@ -202,7 +202,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004580",
-          "task_label": "Simon",
+          "author_task_name": "Simon",
           "note": ""
         }
       ],
@@ -771,7 +771,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004574",
-          "task_label": "Oddball",
+          "author_task_name": "Oddball",
           "note": "The label says oddball, but the rare events are task-irrelevant sounds (and visual cues) before an arrow that is answered on every trial; there is no target to detect."
         }
       ],
@@ -1391,7 +1391,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004579",
-          "task_label": "IntervalTiming",
+          "author_task_name": "IntervalTiming",
           "note": ""
         }
       ],
@@ -2077,7 +2077,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004584",
-          "task_label": "Rest",
+          "author_task_name": "Rest",
           "note": "Described only in the dataset README; the paper does not mention a rest recording."
         }
       ],

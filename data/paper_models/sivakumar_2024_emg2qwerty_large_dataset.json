@@ -117,7 +117,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000104",
-          "task_label": "typing",
+          "author_task_name": "typing",
           "note": ""
         }
       ],

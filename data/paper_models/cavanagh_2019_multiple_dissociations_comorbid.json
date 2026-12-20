@@ -144,7 +144,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003474",
-          "task_label": "ProbabilisticSelection",
+          "author_task_name": "ProbabilisticSelection",
           "note": ""
         }
       ],
@@ -946,7 +946,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003478",
-          "task_label": "Rest",
+          "author_task_name": "Rest",
           "note": "Both recordings, before and after the task (README: rest1 and rest2); participant 516 has no second recording."
         }
       ],

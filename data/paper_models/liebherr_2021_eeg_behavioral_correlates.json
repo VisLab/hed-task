@@ -140,7 +140,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003620",
-          "task_label": "oddball",
+          "author_task_name": "oddball",
           "note": ""
         }
       ],
@@ -981,7 +981,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003620",
-          "task_label": "oddball",
+          "author_task_name": "oddball",
           "note": ""
         }
       ],

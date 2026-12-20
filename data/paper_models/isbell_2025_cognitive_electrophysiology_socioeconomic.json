@@ -279,7 +279,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006018",
-          "task_label": "auditoryoddball",
+          "author_task_name": "auditoryoddball",
           "note": ""
         }
       ],
@@ -839,7 +839,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006018",
-          "task_label": "visualoddball",
+          "author_task_name": "visualoddball",
           "note": ""
         }
       ],
@@ -1516,7 +1516,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006018",
-          "task_label": "visualsearch",
+          "author_task_name": "visualsearch",
           "note": ""
         }
       ],
@@ -2261,7 +2261,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006018",
-          "task_label": "flanker",
+          "author_task_name": "flanker",
           "note": ""
         }
       ],

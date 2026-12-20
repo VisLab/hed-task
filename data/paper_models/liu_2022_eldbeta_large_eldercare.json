@@ -94,7 +94,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000130",
-          "task_label": "ssvep",
+          "author_task_name": "ssvep",
           "note": "The label is taken from the NEMAR task table (data/mappings/nemar_task_to_hed.tsv); the local mirror of nm000130 holds no task-* files to check it against. Each of the seven blocks is a BIDS session of the dataset."
         }
       ],

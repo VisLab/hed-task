@@ -129,7 +129,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005410",
-          "task_label": "conditioning",
+          "author_task_name": "conditioning",
           "note": "One recording per participant holds both phases (acquisition and test); the sidecar has no code for the phase or for CS+ and CS-."
         }
       ],

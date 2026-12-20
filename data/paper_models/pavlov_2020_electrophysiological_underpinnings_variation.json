@@ -107,7 +107,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003655",
-          "task_label": "VerbalWorkingMemory",
+          "author_task_name": "VerbalWorkingMemory",
           "note": "The label names the whole recording, which holds both the Retention and the Manipulation task; it is linked from both entries."
         }
       ],
@@ -834,7 +834,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003655",
-          "task_label": "VerbalWorkingMemory",
+          "author_task_name": "VerbalWorkingMemory",
           "note": "The label names the whole recording, which holds both the Retention and the Manipulation task; it is linked from both entries."
         }
       ],

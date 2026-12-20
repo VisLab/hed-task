@@ -120,7 +120,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004362",
-          "task_label": "motion",
+          "author_task_name": "motion",
           "note": "The label motion names the whole recording of each participant, which holds all 14 runs: the two baseline runs and the twelve runs of executed and imagined movement. The label is named for the movement tasks. This entry is runs 3, 7 and 11 (Task 1) and 5, 9 and 13 (Task 3); event codes TASK1T0-T2 and TASK3T0-T2."
         }
       ],
@@ -666,7 +666,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004362",
-          "task_label": "motion",
+          "author_task_name": "motion",
           "note": "The label motion names the whole recording of each participant, which holds all 14 runs: the two baseline runs and the twelve runs of executed and imagined movement. The label is named for the movement tasks. This entry is runs 4, 8 and 12 (Task 2) and 6, 10 and 14 (Task 4); event codes TASK2T0-T2 and TASK4T0-T2."
         }
       ],
@@ -1173,7 +1173,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004362",
-          "task_label": "motion",
+          "author_task_name": "motion",
           "note": "The label motion names the whole recording of each participant, which holds all 14 runs: the two baseline runs and the twelve runs of executed and imagined movement. The label is named for the movement tasks. This entry is runs 1 and 2; event codes BASE1T0 and BASE2T0."
         }
       ],

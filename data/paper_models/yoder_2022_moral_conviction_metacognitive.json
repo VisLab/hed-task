@@ -126,7 +126,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004067",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset's files carry no task label; the README describes only this task. The mirror holds no events sidecar; the NEMAR metadata gives 254 files in BrainVision format, about one recording per participant, so whether the recordings also hold the 10-minute eyes-closed rest the paper describes is not known."
         }
       ],

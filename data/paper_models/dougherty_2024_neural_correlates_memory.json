@@ -150,12 +150,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004706",
-          "task_label": "NiclsCourierClosedLoop",
+          "author_task_name": "NiclsCourierClosedLoop",
           "note": "The label is a kind of session; a session of that kind runs this task among others."
         },
         {
           "dataset_id": "on004706",
-          "task_label": "NiclsCourierReadOnly",
+          "author_task_name": "NiclsCourierReadOnly",
           "note": "The label is a kind of session; a session of that kind runs this task among others."
         }
       ],
@@ -500,12 +500,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004706",
-          "task_label": "NiclsCourierClosedLoop",
+          "author_task_name": "NiclsCourierClosedLoop",
           "note": "The label is a kind of session; a session of that kind runs this task among others."
         },
         {
           "dataset_id": "on004706",
-          "task_label": "NiclsCourierReadOnly",
+          "author_task_name": "NiclsCourierReadOnly",
           "note": "The label is a kind of session; a session of that kind runs this task among others."
         }
       ],
@@ -1273,12 +1273,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004706",
-          "task_label": "NiclsCourierClosedLoop",
+          "author_task_name": "NiclsCourierClosedLoop",
           "note": "The label is a kind of session; a session of that kind runs this task among others."
         },
         {
           "dataset_id": "on004706",
-          "task_label": "NiclsCourierReadOnly",
+          "author_task_name": "NiclsCourierReadOnly",
           "note": "The label is a kind of session; a session of that kind runs this task among others."
         }
       ],
@@ -1791,12 +1791,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004706",
-          "task_label": "NiclsCourierClosedLoop",
+          "author_task_name": "NiclsCourierClosedLoop",
           "note": "The label is a kind of session; a session of that kind runs this task among others."
         },
         {
           "dataset_id": "on004706",
-          "task_label": "NiclsCourierReadOnly",
+          "author_task_name": "NiclsCourierReadOnly",
           "note": "The label is a kind of session; a session of that kind runs this task among others."
         }
       ],

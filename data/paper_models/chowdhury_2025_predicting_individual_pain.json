@@ -147,7 +147,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005486",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset files carry no task label and do not say what was recorded; the metadata give EEG as the only modality. That the EEG files are these resting recordings is inferred from the paper, which names no other EEG recording (a guess; the mirror holds no file list)."
         }
       ],

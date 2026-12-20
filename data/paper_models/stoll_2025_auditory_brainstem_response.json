@@ -184,12 +184,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006434",
-          "task_label": "exp1DioticCortex",
+          "author_task_name": "exp1DioticCortex",
           "note": ""
         },
         {
           "dataset_id": "on006434",
-          "task_label": "exp1DioticSubcortex",
+          "author_task_name": "exp1DioticSubcortex",
           "note": ""
         }
       ],
@@ -956,12 +956,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006434",
-          "task_label": "exp2DichoticCortex",
+          "author_task_name": "exp2DichoticCortex",
           "note": ""
         },
         {
           "dataset_id": "on006434",
-          "task_label": "exp2DichoticSubcortex",
+          "author_task_name": "exp2DichoticSubcortex",
           "note": ""
         }
       ],
@@ -1678,7 +1678,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006434",
-          "task_label": "exp3Passive",
+          "author_task_name": "exp3Passive",
           "note": ""
         }
       ],

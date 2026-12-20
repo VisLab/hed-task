@@ -255,7 +255,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003574",
-          "task_label": "game",
+          "author_task_name": "game",
           "note": ""
         }
       ],
@@ -938,7 +938,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003574",
-          "task_label": "game",
+          "author_task_name": "game",
           "note": ""
         }
       ],
@@ -2432,7 +2432,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003574",
-          "task_label": "rest",
+          "author_task_name": "rest",
           "note": "The dataset README (line 8) calls it the EPI session during resting including wake and sleep; the paper calls it the sleep session."
         }
       ],

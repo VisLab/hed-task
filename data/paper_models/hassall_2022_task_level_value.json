@@ -97,7 +97,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004147",
-          "task_label": "casinos",
+          "author_task_name": "casinos",
           "note": ""
         }
       ],

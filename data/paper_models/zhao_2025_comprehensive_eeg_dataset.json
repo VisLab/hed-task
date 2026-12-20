@@ -272,47 +272,47 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005284",
-          "task_label": "26ByBiosemi",
+          "author_task_name": "26ByBiosemi",
           "note": "Experiment 1 (music study; only the non-intervention laser data). Left hand, one intensity set to a rating of 7, 1 block of 16 trials; interval 1-3 s, fixation after the pulse 3-5 s, rating window 3-5 s; BioSemi 62-channel EEG."
         },
         {
           "dataset_id": "on005285",
-          "task_label": "29ByANT",
+          "author_task_name": "29ByANT",
           "note": "Experiment 2 (virtual reality and TENS study; only the non-intervention laser data). Left hand, two intensities set to ratings of 4 and 7, 4 blocks of 40 trials; interval 6-8 s, fixation 3 s, rating 5 s; ANT 32-channel EEG."
         },
         {
           "dataset_id": "on005289",
-          "task_label": "39ByBP",
+          "author_task_name": "39ByBP",
           "note": "Experiment 3 (movement-induced hypoalgesia study; only the non-intervention laser data). Left hand, one intensity set to a rating of 7, 1 block of 10 trials; interval 7 s, fixation 5 s, rating 5 s; Brain Products 64-channel EEG."
         },
         {
           "dataset_id": "on005286",
-          "task_label": "30ByANT",
+          "author_task_name": "30ByANT",
           "note": "Experiment 4 (sustained effects of drumming; only the non-intervention laser data). Right hand, one intensity set to a rating of 7, 1 block of 30 trials; interval 2-4 s, fixation 3 s, rating 5 s; ANT 32-channel EEG."
         },
         {
           "dataset_id": "on005291",
-          "task_label": "65ByANT",
+          "author_task_name": "65ByANT",
           "note": "Experiment 5 (acute effects of drumming; only the non-intervention laser data). Right hand, one intensity set to a rating of 7, 1 block of 30 trials; interval 2-4 s, fixation 3 s, rating 5 s; ANT 32-channel EEG."
         },
         {
           "dataset_id": "on005293",
-          "task_label": "95ByBP",
+          "author_task_name": "95ByBP",
           "note": "Experiment 6. Both hands, four fixed intensities (2.25/3/3.75/4.5, 2.5/3/3.5/4 or 2/2.5/3/3.5 J), 6 blocks of 12-14 trials; interval 4.75-6.75 s, fixation 3-5 s, rating 3.5 s; Brain Products 64-channel EEG. The dataset README describes individually calibrated intensities instead (see notes)."
         },
         {
           "dataset_id": "on005292",
-          "task_label": "142ByBiosemi",
+          "author_task_name": "142ByBiosemi",
           "note": "Experiment 7. Left hand, two fixed intensities (3 and 3.5 J, or 3.5 and 4 J), 3 blocks of 10 trials; interval 4-6 s, fixation 3 s, rating 5 s; BioSemi 62-channel EEG."
         },
         {
           "dataset_id": "on005280",
-          "task_label": "223ByBP",
+          "author_task_name": "223ByBP",
           "note": "Experiment 8. Left hand, two fixed intensities (3 and 3.5 J, or 3.5 and 4 J), 3 blocks of 10 trials; interval 4-6 s, fixation 3 s, rating 5 s; Brain Products 64-channel EEG."
         },
         {
           "dataset_id": "on005473",
-          "task_label": "29ByBP",
+          "author_task_name": "29ByBP",
           "note": "Experiment 9 (concomitant A-delta and C nociceptor study). Left hand (right for sub013), fifteen intensities from 1 to 4.5 J in 0.25 J steps, 2 blocks of 60-75 trials; interval 2-7 s, fixation 3-6 s, rating 5 s; Brain Products 64-channel EEG."
         }
       ],

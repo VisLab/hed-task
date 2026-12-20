@@ -141,7 +141,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006861",
-          "task_label": "EmotionProcessingandRegulationtask",
+          "author_task_name": "EmotionProcessingandRegulationtask",
           "note": "Two sessions per participant, ses-1 (sham) and ses-2 (active) by the README; 120 trials each."
         }
       ],

@@ -114,7 +114,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005628",
-          "task_label": "Edzna",
+          "author_task_name": "Edzna",
           "note": "The label Edzna is named for the simulation; the paper (section 3, Table 1) says each subject has three runs, of which the first is the basal state. Not checked against the recordings: the mirror of the dataset holds no subject folders. The dataset has 102 subjects for the 51 participants because each participant appears twice: sub-N holds the raw recordings and sub-Np the preprocessed recordings of the same participant (paper, section 3; dataset README, Description of the contents; participants.tsv has sub-1p to sub-51p and sub-1 to sub-51). The visual and audiovisual versions are not two subjects: they are runs of one subject."
         }
       ],
@@ -411,7 +411,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005628",
-          "task_label": "Edzna",
+          "author_task_name": "Edzna",
           "note": "The label is named for this task. The paper (section 3, Table 1) says run 2 is the visual and run 3 the audiovisual experience, although the two were shown in random order; which run was recorded first is in metadata.xlsx, whose copy in the mirror is empty. Not checked against the recordings: the mirror holds no subject folders. The dataset has 102 subjects for the 51 participants because each participant appears twice: sub-N holds the raw recordings and sub-Np the preprocessed recordings of the same participant (paper, section 3; dataset README, Description of the contents; participants.tsv has sub-1p to sub-51p and sub-1 to sub-51). The visual and audiovisual versions are not two subjects: they are runs of one subject."
         }
       ],

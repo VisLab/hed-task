@@ -108,7 +108,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007139",
-          "task_label": "Flanker",
+          "author_task_name": "Flanker",
           "note": "Link likely, not confirmed: the dataset does not name this paper and the paper names an OSF repository, not this dataset."
         }
       ],

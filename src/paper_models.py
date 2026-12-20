@@ -180,7 +180,7 @@ def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> di
     entry = {
         "task_label": "",
         "experiment": "",
-        "dataset_tasks": [{"dataset_id": "", "task_label": "", "note": ""}],
+        "dataset_tasks": [{"dataset_id": "", "author_task_name": "", "note": ""}],
         "summary": "",
         "game_type": _answer(game_type, basis),
         "rules": {rule: _answer(value, "assumed") for rule, value in rules.items()},
@@ -914,13 +914,13 @@ def check_dataset_tasks(stem: str, model: dict, table: list[dict]) -> tuple[list
         for link in entry["dataset_tasks"]:
             if not any(link.values()):
                 continue
-            where = f"{entry['task_label']}: dataset_tasks {link['dataset_id']} {link['task_label']!r}"
+            where = f"{entry['task_label']}: dataset_tasks {link['dataset_id']} {link['author_task_name']!r}"
             if link["dataset_id"] not in named:
                 problems.append(f"{where}: the dataset is not a NEMAR dataset under paper.datasets")
-            elif link["dataset_id"] in labels and link["task_label"] not in labels[link["dataset_id"]]:
+            elif link["dataset_id"] in labels and link["author_task_name"] not in labels[link["dataset_id"]]:
                 problems.append(f"{where}: the dataset has no such task label in {links.TABLE.name}")
             else:
-                linked[link["dataset_id"]].add(link["task_label"])
+                linked[link["dataset_id"]].add(link["author_task_name"])
     for dataset in model["paper"]["datasets"]:
         if dataset["repository"] != "NEMAR" or not dataset["id"]:
             if dataset["tasks_not_modeled"]:

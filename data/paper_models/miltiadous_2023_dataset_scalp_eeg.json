@@ -90,7 +90,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004504",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The NEMAR task table has no task label for this dataset; the paper says the files are named task-eyesclosed. Every recording of the dataset is this one eyes-closed rest recording."
         }
       ],

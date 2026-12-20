@@ -118,12 +118,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000232",
-          "task_label": "train",
+          "author_task_name": "train",
           "note": ""
         },
         {
           "dataset_id": "nm000232",
-          "task_label": "test",
+          "author_task_name": "test",
           "note": ""
         }
       ],
@@ -760,7 +760,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000232",
-          "task_label": "rest",
+          "author_task_name": "rest",
           "note": "run-01 is the recording before the main experiment and run-02 the one after (README.md line 42)."
         }
       ],

@@ -258,7 +258,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005752",
-          "task_label": "artifact",
+          "author_task_name": "artifact",
           "note": ""
         }
       ],
@@ -637,7 +637,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005752",
-          "task_label": "haririhammer",
+          "author_task_name": "haririhammer",
           "note": ""
         }
       ],
@@ -1228,7 +1228,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005752",
-          "task_label": "sternberg",
+          "author_task_name": "sternberg",
           "note": ""
         }
       ],
@@ -1726,7 +1726,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005752",
-          "task_label": "airpuff",
+          "author_task_name": "airpuff",
           "note": "The paper calls it the somatosensory task; the dataset label and the Table 5 marks name the air-driven stimulus."
         }
       ],
@@ -2089,7 +2089,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005752",
-          "task_label": "gonogo",
+          "author_task_name": "gonogo",
           "note": ""
         }
       ],
@@ -2528,7 +2528,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005752",
-          "task_label": "oddball",
+          "author_task_name": "oddball",
           "note": ""
         }
       ],
@@ -2983,7 +2983,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005752",
-          "task_label": "movie",
+          "author_task_name": "movie",
           "note": ""
         }
       ],

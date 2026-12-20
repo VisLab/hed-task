@@ -110,7 +110,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000112",
-          "task_label": "watchingVideoClips",
+          "author_task_name": "watchingVideoClips",
           "note": "The task the label is named for; the session also has arithmetic problems between the blocks of clips."
         }
       ],
@@ -801,7 +801,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000112",
-          "task_label": "watchingVideoClips",
+          "author_task_name": "watchingVideoClips",
           "note": "The label is named for the film clips. The arithmetic problems come between the blocks of clips in the same session; the dataset README does not say whether those stretches are kept in the files."
         }
       ],

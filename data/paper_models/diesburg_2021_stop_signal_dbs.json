@@ -111,7 +111,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000465",
-          "task_label": "stopsignal",
+          "author_task_name": "stopsignal",
           "note": ""
         }
       ],
@@ -831,7 +831,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000465",
-          "task_label": "localizer",
+          "author_task_name": "localizer",
           "note": ""
         }
       ],

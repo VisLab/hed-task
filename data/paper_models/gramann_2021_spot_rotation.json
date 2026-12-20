@@ -137,7 +137,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004460",
-          "task_label": "Rotation",
+          "author_task_name": "Rotation",
           "note": ""
         }
       ],

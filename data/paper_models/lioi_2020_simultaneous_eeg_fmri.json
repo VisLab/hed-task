@@ -212,7 +212,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on002336",
-          "task_label": "motorloc",
+          "author_task_name": "motorloc",
           "note": ""
         }
       ],
@@ -675,27 +675,27 @@
       "dataset_tasks": [
         {
           "dataset_id": "on002336",
-          "task_label": "MIpre",
+          "author_task_name": "MIpre",
           "note": ""
         },
         {
           "dataset_id": "on002336",
-          "task_label": "eegNF",
+          "author_task_name": "eegNF",
           "note": ""
         },
         {
           "dataset_id": "on002336",
-          "task_label": "fmriNF",
+          "author_task_name": "fmriNF",
           "note": ""
         },
         {
           "dataset_id": "on002336",
-          "task_label": "eegfmriNF",
+          "author_task_name": "eegfmriNF",
           "note": ""
         },
         {
           "dataset_id": "on002336",
-          "task_label": "MIpost",
+          "author_task_name": "MIpost",
           "note": ""
         }
       ],
@@ -1378,22 +1378,22 @@
       "dataset_tasks": [
         {
           "dataset_id": "on002338",
-          "task_label": "MIpre",
+          "author_task_name": "MIpre",
           "note": ""
         },
         {
           "dataset_id": "on002338",
-          "task_label": "1dNF",
+          "author_task_name": "1dNF",
           "note": ""
         },
         {
           "dataset_id": "on002338",
-          "task_label": "2dNF",
+          "author_task_name": "2dNF",
           "note": ""
         },
         {
           "dataset_id": "on002338",
-          "task_label": "MIpost",
+          "author_task_name": "MIpost",
           "note": ""
         }
       ],

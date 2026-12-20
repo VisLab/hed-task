@@ -145,7 +145,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004789",
-          "task_label": "FR1",
+          "author_task_name": "FR1",
           "note": "The dataset holds 280 patients; the paper analyses the 188 with 25 or more lists."
         }
       ],
@@ -841,7 +841,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004809",
-          "task_label": "catFR1",
+          "author_task_name": "catFR1",
           "note": "The dataset holds 258 patients; the paper analyses the 157 with 25 or more lists."
         }
       ],

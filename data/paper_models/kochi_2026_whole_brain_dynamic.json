@@ -119,7 +119,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006233",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset's files carry no task label; dataset_description.json names the dataset 'Picture naming', and the README gives event codes 401 (stimulus onset) and 501 (response onset)."
         }
       ],

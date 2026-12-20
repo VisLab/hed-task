@@ -119,7 +119,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003645",
-          "task_label": "FacePerception",
+          "author_task_name": "FacePerception",
           "note": ""
         }
       ],
@@ -831,7 +831,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003645",
-          "task_label": "FaceRecognition",
+          "author_task_name": "FaceRecognition",
           "note": ""
         }
       ],

@@ -115,7 +115,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on002181",
-          "task_label": "Baseline",
+          "author_task_name": "Baseline",
           "note": "One label for both cohorts; the participant number says the cohort (below 2000 the 36-month cohort, above 2000 the 6-month cohort)."
         }
       ],

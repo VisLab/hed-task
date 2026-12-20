@@ -199,7 +199,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on002158",
-          "task_label": "main",
+          "author_task_name": "main",
           "note": ""
         }
       ],
@@ -1107,7 +1107,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on002158",
-          "task_label": "main",
+          "author_task_name": "main",
           "note": ""
         }
       ],

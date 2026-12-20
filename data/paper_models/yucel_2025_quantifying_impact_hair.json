@@ -125,22 +125,22 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006377",
-          "task_label": "001RestingLH",
+          "author_task_name": "001RestingLH",
           "note": "Rest run 1 (after fast capping), recording of the left-hemisphere system; reading of the label inferred."
         },
         {
           "dataset_id": "on006377",
-          "task_label": "002RestingRH",
+          "author_task_name": "002RestingRH",
           "note": "Rest run 1 (after fast capping), recording of the right-hemisphere system; reading of the label inferred."
         },
         {
           "dataset_id": "on006377",
-          "task_label": "003RestingLH",
+          "author_task_name": "003RestingLH",
           "note": "Rest run 2 (after proper capping), recording of the left-hemisphere system; reading of the label inferred."
         },
         {
           "dataset_id": "on006377",
-          "task_label": "004RestingRH",
+          "author_task_name": "004RestingRH",
           "note": "Rest run 2 (after proper capping), recording of the right-hemisphere system; this is the run used for the signal-quality analyses of the paper. Reading of the label inferred."
         }
       ],
@@ -532,12 +532,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006377",
-          "task_label": "009BallLH",
+          "author_task_name": "009BallLH",
           "note": "The ball-squeezing run, recording of the left-hemisphere system; reading of the label inferred. LH names the recording system, not the hand: both hands are used in the run."
         },
         {
           "dataset_id": "on006377",
-          "task_label": "010BallRH",
+          "author_task_name": "010BallRH",
           "note": "The ball-squeezing run, recording of the right-hemisphere system, the one analysed in the paper; reading of the label inferred. RH names the recording system, not the hand: both hands are used in the run."
         }
       ],

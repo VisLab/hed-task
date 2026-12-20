@@ -140,12 +140,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007358",
-          "task_label": "ec",
+          "author_task_name": "ec",
           "note": "The eyes-closed recording (EC in the paper)."
         },
         {
           "dataset_id": "on007358",
-          "task_label": "eo",
+          "author_task_name": "eo",
           "note": "The eyes-open recording (EO in the paper)."
         }
       ],
@@ -559,7 +559,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007358",
-          "task_label": "pc",
+          "author_task_name": "pc",
           "note": "Neither the paper nor the dataset files explain pc. The dataset has three labels and the paper three recordings (EC, EO, TASK); ec and eo match the rest recordings, so pc is taken to be the Raven's task recording (perhaps for pattern completion). Inferred, not stated."
         }
       ],

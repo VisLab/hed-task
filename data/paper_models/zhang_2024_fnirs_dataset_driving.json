@@ -107,62 +107,62 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004973",
-          "task_label": "1",
+          "author_task_name": "1",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         },
         {
           "dataset_id": "on004973",
-          "task_label": "2",
+          "author_task_name": "2",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         },
         {
           "dataset_id": "on004973",
-          "task_label": "3",
+          "author_task_name": "3",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         },
         {
           "dataset_id": "on004973",
-          "task_label": "4",
+          "author_task_name": "4",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         },
         {
           "dataset_id": "on004973",
-          "task_label": "5",
+          "author_task_name": "5",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         },
         {
           "dataset_id": "on004973",
-          "task_label": "6",
+          "author_task_name": "6",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         },
         {
           "dataset_id": "on004973",
-          "task_label": "7",
+          "author_task_name": "7",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         },
         {
           "dataset_id": "on004973",
-          "task_label": "8",
+          "author_task_name": "8",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         },
         {
           "dataset_id": "on004973",
-          "task_label": "9",
+          "author_task_name": "9",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         },
         {
           "dataset_id": "on004973",
-          "task_label": "10",
+          "author_task_name": "10",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         },
         {
           "dataset_id": "on004973",
-          "task_label": "11",
+          "author_task_name": "11",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         },
         {
           "dataset_id": "on004973",
-          "task_label": "12",
+          "author_task_name": "12",
           "note": "The labels 1 to 12 are the twelve drives of each participant (the dataset README counts 240 tasks for 20 participants)."
         }
       ],

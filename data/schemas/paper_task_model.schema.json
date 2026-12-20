@@ -85,6 +85,13 @@
                     }
                   }
                 }
+              },
+              "first_pass": {
+                "type": "array",
+                "description": "For a NEMAR dataset: the hand tasks of data/datasets.json that this model replaced, kept as a record, in the task shape of data/schemas/datasets.schema.json. Omitted when there were none.",
+                "items": {
+                  "$ref": "#/definitions/dataset_task"
+                }
               }
             }
           }
@@ -361,13 +368,13 @@
         },
         "dataset_tasks": {
           "type": "array",
-          "description": "The task labels of the paper's NEMAR datasets that this entry models. Empty when the task is in no dataset.",
+          "description": "The tasks of the paper's NEMAR datasets that this entry models, each by a name the dataset or the paper gives it. Empty when the task is in no dataset.",
           "items": {
             "type": "object",
             "additionalProperties": false,
             "required": [
               "dataset_id",
-              "task_label",
+              "author_task_name",
               "note"
             ],
             "properties": {
@@ -375,9 +382,13 @@
                 "type": "string",
                 "description": "A NEMAR number listed under paper.datasets."
               },
-              "task_label": {
+              "author_task_name": {
                 "type": "string",
-                "description": "The BIDS task label, exactly as in the dataset; empty when the dataset has none."
+                "description": "A name under which the dataset's recordings of this task are found, exactly as written where it was found (file names, README, events, sidecars, other metadata, or the paper or its supplement); empty when there is none."
+              },
+              "found_in": {
+                "type": "string",
+                "description": "Where the name was found: a source id of this model, or one of file_names, readme, events, sidecar, metadata. Omitted means file_names."
               },
               "note": {
                 "type": "string",
@@ -735,6 +746,194 @@
           "description": "The coder's argument: why the passages give this answer, or why no passage is needed."
         }
       }
+    },
+    "dataset_task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "does",
+        "game_type",
+        "basis",
+        "confidence",
+        "read_from",
+        "checked",
+        "notes",
+        "history"
+      ],
+      "properties": {
+        "does": {
+          "type": "string",
+          "description": "What the participant does, in plain words; empty when the sources do not say."
+        },
+        "game_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The main game, a game_type of data/task_game_defs.json; null when basis is none."
+        },
+        "combined_with": {
+          "type": "array",
+          "minItems": 1,
+          "description": "A second job done inside the task; omitted when there is none.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "game_type",
+              "how"
+            ],
+            "properties": {
+              "game_type": {
+                "type": "string"
+              },
+              "how": {
+                "type": "string",
+                "description": "A combination of data/task_game_defs.json."
+              }
+            }
+          }
+        },
+        "where": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Which session, runs, blocks or part of the recording; omitted when the task fills the dataset."
+        },
+        "author_task_names": {
+          "type": "array",
+          "minItems": 1,
+          "description": "The names, from the entry's list, under which the task's recordings are found; omitted when the task is under every name or when the sources do not say.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "basis": {
+          "enum": [
+            "first_pass",
+            "same_kind",
+            "none"
+          ]
+        },
+        "same_kind_as": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "hedtsk_id",
+            "paper_model"
+          ],
+          "description": "For basis same_kind: the catalog task or paper model of the same kind.",
+          "properties": {
+            "hedtsk_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "paper_model": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low",
+            null
+          ],
+          "description": "How sure the reading is; null when basis is none."
+        },
+        "read_from": {
+          "type": "string",
+          "description": "The key in sources of the copy that was read."
+        },
+        "checked": {
+          "type": "boolean",
+          "description": "True once a person has confirmed the task."
+        },
+        "notes": {
+          "type": "string",
+          "description": "What is not plain, or empty."
+        },
+        "history": {
+          "type": "array",
+          "description": "Earlier game types of the task.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "date",
+              "was",
+              "why"
+            ],
+            "properties": {
+              "date": {
+                "type": "string",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "was": {
+                "type": "string",
+                "description": "The old game type cell as written; it may join games with '; '."
+              },
+              "why": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "basis": {
+                "const": "same_kind"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "same_kind_as"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "same_kind_as"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "basis": {
+                "const": "none"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "game_type": {
+                "const": null
+              },
+              "confidence": {
+                "const": null
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "game_type": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ]
     }
   }
 }

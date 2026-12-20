@@ -106,7 +106,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006802",
-          "task_label": "categorisation",
+          "author_task_name": "categorisation",
           "note": ""
         }
       ],
@@ -551,7 +551,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006802",
-          "task_label": "categorisation",
+          "author_task_name": "categorisation",
           "note": ""
         }
       ],
@@ -1308,7 +1308,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006802",
-          "task_label": "categorisation",
+          "author_task_name": "categorisation",
           "note": "The pre-test and post-test are inside this recording: the events file marks them as parts 1 and 3 (task_part_number) and as fast streams (is_fast_stream)."
         }
       ],

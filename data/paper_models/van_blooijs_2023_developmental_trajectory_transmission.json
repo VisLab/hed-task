@@ -93,7 +93,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004080",
-          "task_label": "SPESclin",
+          "author_task_name": "SPESclin",
           "note": ""
         }
       ],

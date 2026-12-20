@@ -151,7 +151,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004602",
-          "task_label": "flanker",
+          "author_task_name": "flanker",
           "note": ""
         }
       ],
@@ -976,7 +976,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004602",
-          "task_label": "stroop",
+          "author_task_name": "stroop",
           "note": ""
         }
       ],
@@ -1829,7 +1829,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004602",
-          "task_label": "gonogo",
+          "author_task_name": "gonogo",
           "note": ""
         }
       ],

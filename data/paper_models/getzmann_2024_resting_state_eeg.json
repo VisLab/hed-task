@@ -146,12 +146,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005385",
-          "task_label": "EyesClosed",
+          "author_task_name": "EyesClosed",
           "note": "The eyes-closed recording (EC in the paper); the files of each session hold a pre and a post recording (acq-pre and post in the paper's Fig. 2)."
         },
         {
           "dataset_id": "on005385",
-          "task_label": "EyesOpen",
+          "author_task_name": "EyesOpen",
           "note": "The eyes-open recording (EO in the paper); the files of each session hold a pre and a post recording."
         }
       ],
