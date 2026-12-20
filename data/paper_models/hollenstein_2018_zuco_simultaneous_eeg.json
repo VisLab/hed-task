@@ -797,54 +797,149 @@
       ],
       "summary": "Sentences about notable people from Wikipedia appear one at a time. The participant reads each at their own pace and presses a key to go on. After 68 of the 300 sentences a multiple-choice question about the sentence just read is answered with the number keys.",
       "game_type": {
-        "value": "experience_passively",
-        "basis": "stated",
+        "value": "study_then_test",
+        "basis": "inferred",
         "fit": "exact",
         "evidence": [
           {
             "source": "paper",
-            "where": "Methods, Stimuli & Experimental Design",
-            "quote": "Although the reading material was of the same type, in Task 2 passive reading was recorded, while in Task 3 the subjects had to search for a specific relation type."
+            "where": "Background & Summary",
+            "quote": "In all tasks, the text understanding was tested by specific questions."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Task 2: Normal reading (Wikipedia), Participant instructions",
+            "quote": "Who was his childhood hero? 1) Superman 2) Spiderman 3) Batman"
           },
           {
             "source": "paper",
             "where": "Methods, Task 2: Normal reading (Wikipedia)",
-            "quote": "In the second task, the subjects were presented with sentences that contained semantic relations. The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
+            "quote": "The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli & Experimental Design",
+            "quote": "Although the reading material was of the same type, in Task 2 passive reading was recorded, while in Task 3 the subjects had to search for a specific relation type."
           }
         ],
-        "reasoning": "The paper calls this passive reading; the measure is the eye movements and EEG during reading, and the comprehension questions after a minority of sentences are a control."
+        "reasoning": "Provisional ruling of 2026-12-18: reading material and then answering questions about its content is study_then_test when the participant knows the questions are coming. The paper says that in all tasks the understanding was tested by questions, and the on-screen instructions show an example multiple-choice question about a sentence, so the participant knows that questions come; a question follows 68 of the 300 sentences. Before this ruling the entry was coded experience_passively with report_after comprehension_question. The paper calls the reading passive and the questions a control condition, and only about one sentence in four is followed by a question, so the result may look forced."
       },
       "rules": {
-        "instruction": {
-          "value": "attend",
-          "basis": "stated",
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Task 2: Normal reading (Wikipedia)",
+              "quote": "The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
+            }
+          ],
+          "reasoning": "Each sentence is read once, and a question follows some of them; nothing is read again."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the participant's own memory is asked."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 2: Normal reading (Wikipedia)",
+              "quote": "The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
+            }
+          ],
+          "reasoning": "The question follows the sentence it is about; the paper describes no other job between the two."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 2: Normal reading (Wikipedia)",
+              "quote": "The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
+            }
+          ],
+          "reasoning": "The sentence is read first and its question, when there is one, follows it; sentences with a question and sentences without alternate through the run."
+        },
+        "retention_interval": {
+          "value": "seconds",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 2: Normal reading (Wikipedia)",
+              "quote": "The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
+            }
+          ],
+          "reasoning": "The question is about the previous sentence, so the sentence is held for seconds. The test is announced (see game_type)."
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 2: Normal reading (Wikipedia)",
+              "quote": "The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
+            }
+          ],
+          "reasoning": "The material is single sentences, each a unit read once and asked about on its own; items is the closest value and fits a sentence as a single item."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 2: Normal reading (Wikipedia), Participant instructions",
               "quote": "Please read the following sentences. After you read each sentence, press 1 to continue. Press 6 to start the task."
             }
           ],
-          "reasoning": "The on-screen instruction is to read the sentences."
+          "reasoning": "The participant is told to read the sentences; nothing is cued to be forgotten. That questions come is shown by the example question on the instruction screen, not by a statement to remember."
         },
-        "report_after": {
-          "value": "comprehension_question",
-          "basis": "stated",
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
-              "where": "Methods, Task 2: Normal reading (Wikipedia)",
-              "quote": "In the second task, the subjects were presented with sentences that contained semantic relations. The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
-            },
+              "where": "Methods, Task 2: Normal reading (Wikipedia), Participant instructions",
+              "quote": "Please read the following sentences. After you read each sentence, press 1 to continue. Press 6 to start the task."
+            }
+          ],
+          "reasoning": "The participant only reads each sentence at their own pace and presses a key to go on."
+        },
+        "test_form": {
+          "value": "forced_choice",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
             {
               "source": "paper",
               "where": "Methods, Task 2: Normal reading (Wikipedia)",
-              "quote": "The sentences were presented to the subject in the same manner as in Task 1. The numbers on the control pad were used to choose the answers of the control questions."
+              "quote": "The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task 2: Normal reading (Wikipedia), Participant instructions",
+              "quote": "Who was his childhood hero? 1) Superman 2) Spiderman 3) Batman"
             }
           ],
-          "reasoning": "A multiple-choice question about the content follows 68 of the 300 sentences."
+          "reasoning": "A multiple-choice question about the content of the previous sentence, answered with a number key (the example has three answers). forced_choice is the nearest value: the alternatives are answers about the content, not studied items. See not_in_vocabulary."
         }
       },
       "motivators": {
@@ -1302,7 +1397,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Same form as Task 1 with neutral factual sentences and multiple-choice comprehension questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but no syntactic ambiguity is manipulated."
+        "note": "Same form as Task 1 with neutral factual sentences and multiple-choice comprehension questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but no syntactic ambiguity is manipulated. Recoded 2026-12-18 from experience_passively with report_after comprehension_question to study_then_test (provisional)."
       },
       "processes": [
         {
@@ -1352,14 +1447,20 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "",
-          "proposed": "",
-          "description": "",
-          "evidence": [],
-          "reasoning": ""
+          "part": "rule test_form",
+          "proposed": "content_question",
+          "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 2: Normal reading (Wikipedia)",
+              "quote": "The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
+            }
+          ],
+          "reasoning": "Multiple-choice questions about the content of the sentence just read."
         }
       ],
-      "game_model_limits": "",
+      "game_model_limits": "The questions follow only 68 of the 300 sentences and the paper calls them a control condition; the rules cannot say that the test is sparse and runs through the reading, and the test is a question about content, said only as the nearest value forced_choice. That questions come is shown by the instruction screen and a general statement, not by a sentence telling the participant to remember.",
       "notes": "Not stated: how the 68 questioned sentences were chosen, the number of answer options for every question (both examples have three), feedback, payment. The Materials section says 650 sentences were selected for normal reading and that 300 were used; Table 3 also gives 300 for Task 2, and the Task 2 section gives only the 68 questioned sentences. 48 sentences appear in both Task 2 and Task 3."
     },
     {

@@ -206,8 +206,8 @@
       ],
       "summary": "The participant sits in a soundproof booth with insert earphones, eyes open, and listens to about 15 minutes of natural Dutch speech: a children's or adult audiobook, sometimes with steady speech-shaped noise added, or a popular-science podcast, sometimes with a video of the speaker. After each recording one question about its content is asked; 6 to 10 such recordings make up the session.",
       "game_type": {
-        "value": "experience_passively",
-        "basis": "stated",
+        "value": "study_then_test",
+        "basis": "inferred",
         "fit": "exact",
         "evidence": [
           {
@@ -224,14 +224,96 @@
             "source": "paper",
             "where": "2.2.2 EEG",
             "quote": "As the questions were not calibrated, they merely motivated the participant to pay attention to the stimulus, and no further analysis of the answers is provided."
+          },
+          {
+            "source": "dataset_sidecar_listening",
+            "where": "Instructions",
+            "quote": "Listen carefully to the presented fragment and then answer the question that follows."
           }
         ],
-        "reasoning": "The participant is told only to listen; nothing is judged or chosen while the speech plays, and the measure is the EEG response to the speech. The question after each recording does not make it a second game: it is one question about what was heard, asked after the recording, whose answers are not analysed. The paper says it only made the participant pay attention. That is a report afterwards, which the boundary of Experience passively allows, and it is coded as report_after."
+        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering a question about its content is study_then_test when the participant knows the questions are coming. Here one question about the content follows every recording, and the events sidecar of the dataset tells the participant to listen and then answer the question that follows; the paper itself does not say what the participant was told, and the sidecar was written for the NEMAR re-host. The recording is the material, the question after it tests what was kept. Before this ruling the entry was coded experience_passively with report_after comprehension_question. The paper says the questions only motivated the participant to pay attention and that the answers are not analysed, so the result may look forced."
       },
       "rules": {
-        "instruction": {
-          "value": "attend",
-          "basis": "stated",
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 EEG",
+              "quote": "All participants listened to 6, 7, 8, or 10 trials, each of approximately 15 min."
+            }
+          ],
+          "reasoning": "Each recording is heard once and followed by its own question; the 6 to 10 recordings are different material, not a repeat."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the participant's own memory is asked; only the content question."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 EEG",
+              "quote": "After each trial, a question about the stimulus content was asked to determine attention to and comprehension of all audio stimuli."
+            }
+          ],
+          "reasoning": "The question comes after the recording; the paper describes no other job between the two."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 EEG",
+              "quote": "After each trial, a question about the stimulus content was asked to determine attention to and comprehension of all audio stimuli."
+            }
+          ],
+          "reasoning": "The recording plays first and the question follows it."
+        },
+        "retention_interval": {
+          "value": "minutes",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 EEG",
+              "quote": "All participants listened to 6, 7, 8, or 10 trials, each of approximately 15 min."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.2 EEG",
+              "quote": "After each trial, a question about the stimulus content was asked to determine attention to and comprehension of all audio stimuli."
+            }
+          ],
+          "reasoning": "The material is a recording of about 15 minutes and the question comes after it, so what is asked about was heard over minutes. The test is announced (see game_type), so surprise does not apply."
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 EEG",
+              "quote": "All participants listened to 6, 7, 8, or 10 trials, each of approximately 15 min."
+            }
+          ],
+          "reasoning": "What is taken in is a continuous recording of natural speech of about 15 min, not single items; items is the nearest value. See not_in_vocabulary."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -245,25 +327,33 @@
               "quote": "Listen carefully to the presented fragment and then answer the question that follows."
             }
           ],
-          "reasoning": "Told to listen to the speech; the rule note puts listen under attend. The instruction text in the events sidecar was written for the NEMAR re-host (see notes) and adds that a question follows."
+          "reasoning": "The participant is told to listen, and (by the sidecar) that a question follows; nothing is cued to be forgotten. The wording of the instruction is not in the paper."
         },
-        "report_after": {
-          "value": "comprehension_question",
-          "basis": "stated",
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
           "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 EEG",
+              "quote": "Participants were instructed to listen to the speech while seated and minimize muscle movements."
+            }
+          ],
+          "reasoning": "The participant only listens to the recording; no judgment is made during it."
+        },
+        "test_form": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
           "evidence": [
             {
               "source": "paper",
               "where": "2.2.2 EEG",
               "quote": "After each trial, a question about the stimulus content was asked to determine attention to and comprehension of all audio stimuli."
-            },
-            {
-              "source": "paper",
-              "where": "2.2.2 EEG",
-              "quote": "As the questions were not calibrated, they merely motivated the participant to pay attention to the stimulus, and no further analysis of the answers is provided."
             }
           ],
-          "reasoning": "One question about the content of what was heard follows each recording. The value means exactly a question about what was heard; the paper does not say how many answer options it had or how it was answered."
+          "reasoning": "One question about the content of the recording follows each recording. The paper does not say whether it was open or multiple choice, so no value of test_form fits. See not_in_vocabulary."
         }
       },
       "motivators": {
@@ -921,7 +1011,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is listening to continuous natural speech for minutes with no judgment during it. The nearest, hedtsk_language_comprehension, is also experience_passively with a comprehension question afterwards, but its inclusion test needs sentences with a temporary syntactic ambiguity presented word by word. The same gap is recorded for the story listening of brennan_2019_alice_listening; both would be one new task, naturalistic speech listening."
+        "note": "No catalog task is listening to continuous natural speech for minutes with no judgment during it. The nearest, hedtsk_language_comprehension, is also experience_passively with a comprehension question afterwards, but its inclusion test needs sentences with a temporary syntactic ambiguity presented word by word. The same gap is recorded for the story listening of brennan_2019_alice_listening; both would be one new task, naturalistic speech listening. Recoded 2026-12-18 from experience_passively with report_after comprehension_question to study_then_test (provisional)."
       },
       "processes": [
         {
@@ -974,8 +1064,35 @@
       "recording": [
         "EEG, BioSemi ActiveTwo, 64 active Ag-AgCl electrodes (10-20 system) plus two mastoid electrodes, 8192 Hz; triggers every second from the audio interface for alignment with the stimulus. A 3D scan of electrode positions (Polaris Krios) for every participant."
       ],
-      "not_in_vocabulary": [],
-      "game_model_limits": "The model has the listening only as a passive game with one question afterwards; what distinguishes the recordings - audiobook against podcast, a compressed against an uncompressed dynamic range, noise, a video of the speaker, the speaker's sex - is in the manipulations, not in the game. The content of the study, how well the EEG tracks the speech envelope, lives in the analysis.",
+      "not_in_vocabulary": [
+        {
+          "part": "rule studied_material",
+          "proposed": "continuous_episode",
+          "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 EEG",
+              "quote": "All participants listened to 6, 7, 8, or 10 trials, each of approximately 15 min."
+            }
+          ],
+          "reasoning": "The recordings are continuous speech of about 15 minutes each, heard as a whole."
+        },
+        {
+          "part": "rule test_form",
+          "proposed": "content_question",
+          "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 EEG",
+              "quote": "After each trial, a question about the stimulus content was asked to determine attention to and comprehension of all audio stimuli."
+            }
+          ],
+          "reasoning": "One question about what the recording said; its form is not stated in the paper."
+        }
+      ],
+      "game_model_limits": "The material is continuous natural speech, said only as the nearest value items, and the test is one question about its content, for which no value of test_form fits. The paper says the questions only keep the participant attentive and are not analysed, and that the participant knew a question would follow is shown only by the dataset sidecar; what distinguishes the recordings (audiobook or podcast, noise, video of the speaker) is in the manipulations.",
       "notes": "Does a question follow each story? Yes: after every recording one question about its content was asked, so it is in the model as report_after comprehension_question and not as a second game - it is a single question after 15 minutes of listening, the paper says it only made the participant pay attention, and the answers are not analysed. Not stated in the paper: the wording of the instruction beyond listening and keeping still, the form of the question (open or multiple choice) and the device used to answer it, whether participants knew a question would come, whether the question falls inside the EEG recording, the display used for the video, any fixation mark during audio-only recordings, and feedback. Table 2 shows three blocks of three stimuli (nine) while the text says 6, 7, 8 or 10 trials; the table is presumably a typical schedule. The task description and instructions in task-listeningActive_events.json were filled in by the NEMAR re-host conversion (dataset_description.json, GeneratedBy), not by the authors; they agree with the paper except that they call the video silent, which the paper does not say. Dataset differences from the paper: README.md line 7 (and the Notes of dataset_description.json) says the re-host covers 11 session types, shortstories01 and varyingStories01..10, while the paper (3.1 Raw Data) gives ses-varyingstoriesxx with xx = 01 to 09, that is 10 session folders. README.md line 9 lists 5 excluded participants; the paper says 11 participants' data (107 recordings) are under restricted access. README.md lines 47-51 list three listening recordings without enough triggers to align with the stimulus, which the paper does not mention."
     },
     {
