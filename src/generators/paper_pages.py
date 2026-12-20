@@ -11,7 +11,7 @@ Files written, all under docs/source/papers/ (a generated path):
 - vocabulary_gaps.md  everything the models list under `not_in_vocabulary`, grouped by
                       the part of the model it belongs to
 - nemar_datasets.md   the task labels of the NEMAR datasets that a model covers, from
-                      data/mappings/nemar_task_to_hed.tsv
+                      data/datasets.json and the models (`dataset_records.rows`)
 
 The models are read from data/paper_models/*.json (template.json excepted) and checked
 with src/paper_models.py; a file with problems is reported and left out, so that a
@@ -22,11 +22,11 @@ is `draft` is shown with a notice saying so. `study_lines` gives the task pages 
 
 from __future__ import annotations
 
-import csv
 import html
 import re
 from pathlib import Path
 
+import dataset_records
 from generators.utils import (
     cell,
     count_phrase,
@@ -688,7 +688,6 @@ _BASIS_TEXT = {
     "own_paper": "modeled",
     "not_modeled": "not modeled",
     "unmatched": "not yet matched",
-    "same_battery": "same tasks as a modeled dataset",
     "same_kind": "same kind of task as a modeled one",
 }
 
@@ -701,15 +700,13 @@ def _datasets_page(data_dir: Path, models: list[dict], games: dict) -> str:
     """Return the page that lists the task labels of the NEMAR datasets a model covers.
 
     Parameters:
-        data_dir: The data/ directory, for mappings/nemar_task_to_hed.tsv.
+        data_dir: The data/ directory, for datasets.json and the paper models.
         models: The result of `load_models`; a link is made only to a model among them.
         games: The game vocabulary, for the names of the game types.
     """
-    path = data_dir / "mappings" / "nemar_task_to_hed.tsv"
-    rows = []
-    if path.exists():
-        with path.open(encoding="utf-8", newline="") as handle:
-            rows = list(csv.DictReader(handle, delimiter="\t"))
+    rows = dataset_records.rows(
+        dataset_records.load(data_dir / "datasets.json"), dataset_records.all_claims(data_dir / "paper_models")
+    )
     titles = {m["stem"]: m["title"] for m in models}
     names = {g["game_type"]: g["name"] for g in games["game_types"]}
     lines = []
@@ -743,10 +740,9 @@ def _datasets_page(data_dir: Path, models: list[dict], games: dict) -> str:
         "lists them all; a label that the model has no task for is marked not modeled. A dataset\n"
         "whose number begins with `on` is the OpenNeuro dataset of the same number.\n\n"
         "The status says how the row is tied to the model. **Modeled**: the model was written from\n"
-        "the dataset's own paper. **Same tasks as a modeled dataset**: the dataset ran the tasks of\n"
-        "another dataset whose paper is modeled, and the row carries that task. **Same kind of task\n"
-        "as a modeled one**: a first reading of the dataset's files put the task beside a model of\n"
-        "another paper; no task of that model has been matched to it, and nobody has checked it.\n\n",
+        "the dataset's own paper. **Same kind of task as a modeled one**: a first reading of the\n"
+        "dataset's files put the task beside a model of another paper; no task of that model has\n"
+        "been matched to it, and nobody has checked it.\n\n",
         f"{count_phrase(len(lines), 'task label')} of {count_phrase(len(datasets), 'dataset')}: "
         + ", ".join(f"{counts[b]} {_BASIS_TEXT[b]}" for b in _BASIS_TEXT if b in counts)
         + ".\n\n",
