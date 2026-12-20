@@ -58,6 +58,7 @@ Local development uses `pip`; GitHub Actions uses `uv`. Do not use `uv` locally 
 - Give the file name and the line number when reporting a finding or a change.
 - Temporary scripts, experiments, and one-off test files go in `.status/scratch/` - never the repository root.
 - Say so explicitly when you are guessing about an external API or data format.
+- Never ask Kay to review a list of records (provisional, 2026-12-20). Prove the mechanical part by script, read every judgment case yourself and fix the plain errors, merge the rest into the few questions they turn on, and bring Kay one worked example per question - a handful in all. Apply each answer to its group yourself and report only counts and exceptions.
 
 ## Choice questions and answer words
 
