@@ -95,7 +95,7 @@
         {
           "dataset_id": "nm000130",
           "author_task_name": "ssvep",
-          "note": "The label is taken from the NEMAR task table (data/mappings/nemar_task_to_hed.tsv); the local mirror of nm000130 holds no task-* files to check it against. Each of the seven blocks is a BIDS session of the dataset."
+          "note": "The label is taken from the task names of the dataset in data/datasets.json; the local mirror of nm000130 holds no task-* files to check it against. Each of the seven blocks is a BIDS session of the dataset."
         }
       ],
       "summary": "Nine squares with the digits 1 to 9 are shown in a 3 by 3 grid on a monitor. One square gets a green border for 4 s; then all nine flicker at different rates for 5 s while the participant looks at the center of the marked square. The computer reads from the EEG which square was looked at and covers it with a red rectangle for 1 s.",

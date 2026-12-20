@@ -146,7 +146,7 @@ The same tones as the main task without any stop signals: a short tone sounds in
 
 ### Relation to the catalog
 
-**New task.** An auditory two-choice reaction time task (press on the side of the tone). The catalog has no plain choice reaction time task. Not hedtsk_stop_signal: its inclusion test requires stop signals, and the paper calls this 'purely a two-alternative forced-choice reaction time task' (so data/mappings/nemar_task_to_hed.tsv:1823, an automatic title match to the Stop-Signal Task marked for review, is wrong). Not hedtsk_simon: the side is the relevant feature, not an irrelevant one. Not hedtsk_serial_reaction_time: no hidden sequence is described. Not hedtsk_psychomotor_vigilance: two choices, not a single detection response.
+**New task.** An auditory two-choice reaction time task (press on the side of the tone). The catalog has no plain choice reaction time task. Not hedtsk_stop_signal: its inclusion test requires stop signals, and the paper calls this 'purely a two-alternative forced-choice reaction time task' (so the automatic title match to the Stop-Signal Task that the old NEMAR task table made for this dataset, marked for review, is wrong). Not hedtsk_simon: the side is the relevant feature, not an irrelevant one. Not hedtsk_serial_reaction_time: no hidden sequence is described. Not hedtsk_psychomotor_vigilance: two choices, not a single detection response.
 
 ### Game model
 

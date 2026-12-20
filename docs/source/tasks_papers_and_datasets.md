@@ -102,10 +102,12 @@ form. They will be revised to name the variation a paper ran.
 ## Datasets
 
 A paper model lists the datasets the paper published and, for each of its tasks, the
-task labels under which that task appears in each dataset. From these the table
-`data/mappings/nemar_task_to_hed.tsv` is built: one row for each task label of each of
-the 900 NEMAR datasets, saying which task of which paper model it is and how that is
-known. [NEMAR datasets](papers/nemar_datasets.md) lists the modeled datasets.
+task labels under which that task appears in each dataset. The file `data/datasets.json`
+holds the 900 NEMAR datasets: their ids, the task names their authors used and, for a
+dataset whose paper is not modeled, the tasks its participants do. For a modeled dataset the
+pages read the tasks from the paper model, so each task label of each dataset says which task
+of which paper model it is and how that is known.
+[NEMAR datasets](papers/nemar_datasets.md) lists the modeled datasets.
 
 A link from a dataset to a catalog task is known in one of two ways.
 
@@ -124,7 +126,7 @@ by its title and its DOI.
 
 | Link | Recorded in | How it is made |
 |---|---|---|
-| Dataset task label to the task of a paper model | `dataset_tasks` of the paper model; the table `data/mappings/nemar_task_to_hed.tsv` | The model is written by hand; the table is rebuilt from the models by a script |
+| Dataset task label to the task of a paper model | `dataset_tasks` of the paper model; the names of the dataset in `data/datasets.json` | The model is written by hand; the pages read the links from the models |
 | Task of a paper model to a catalog task and variation | `catalog_match` of the paper model | Written with the model, checked against the catalog by a script |
 | Catalog task to cognitive processes | The task's base form | Written in the catalog |
 | Variation to further cognitive processes | The variation | Written in the catalog |
