@@ -1,12 +1,12 @@
 """Tests of data/datasets.json and its schema, data/schemas/datasets.schema.json.
 
 The fixture tests/fixtures/datasets_examples.json holds the examples of the conversion plan.
-The vocabulary checks (game types and combinations) are done here against
-data/task_game_defs.json rather than by enums copied into the schema.
+The checks the schema cannot make (vocabulary, names, pointers, unique ids) are
+`dataset_records.problems`, which `src/generate_docs.py` runs; they are tried here on broken
+copies of the fixture and run on the file itself.
 """
 
 import copy
-import json
 import sys
 import unittest
 from pathlib import Path
@@ -14,67 +14,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
+import dataset_records  # noqa: E402
 from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = ROOT / "data"
 FIXTURE = Path(__file__).resolve().parent / "fixtures" / "datasets_examples.json"
 DATASETS_FILE = DATA_DIR / "datasets.json"
-
-
-def vocabulary(game_defs: dict) -> tuple[set[str], set[str]]:
-    """Return the game types and the combination words of the game vocabulary.
-
-    Parameters:
-        game_defs: The contents of data/task_game_defs.json.
-
-    Returns:
-        The set of game types and the set of combination words (`how`).
-    """
-    return {g["game_type"] for g in game_defs["game_types"]}, {c["how"] for c in game_defs["combinations"]}
-
-
-def problems(data: dict, game_defs: dict) -> list[str]:
-    """Check what the schema cannot: vocabulary, names, and unique ids.
-
-    Parameters:
-        data: The contents of a datasets file.
-        game_defs: The contents of data/task_game_defs.json.
-
-    Returns:
-        One message per problem; empty when there is none.
-    """
-    game_types, hows = vocabulary(game_defs)
-    found = []
-    seen_ids: dict[str, str] = {}
-    seen_repository_ids: dict[tuple[str, str], str] = {}
-    for entry in data["datasets"]:
-        did = entry["dataset_id"]
-        if did in seen_ids:
-            found.append(f"{did}: dataset_id is used by more than one entry")
-        seen_ids[did] = did
-        for item in entry["ids"]:
-            key = (item["repository"], item["id"])
-            if key in seen_repository_ids and seen_repository_ids[key] != did:
-                found.append(f"{did}: id {key[0]} {key[1]} also belongs to {seen_repository_ids[key]}")
-            elif key in seen_repository_ids:
-                found.append(f"{did}: id {key[0]} {key[1]} is listed twice")
-            seen_repository_ids[key] = did
-        names = {n["name"] for n in entry["author_task_names"]}
-        for i, task in enumerate(entry["tasks"]):
-            where = f"{did} task {i + 1}"
-            if task["game_type"] is not None and task["game_type"] not in game_types:
-                found.append(f"{where}: game type {task['game_type']} is not in the vocabulary")
-            for combined in task.get("combined_with", []):
-                if combined["game_type"] not in game_types:
-                    found.append(f"{where}: combined game type {combined['game_type']} is not in the vocabulary")
-                if combined["how"] not in hows:
-                    found.append(f"{where}: how {combined['how']} is not a combination of the vocabulary")
-            for name in task.get("author_task_names", []):
-                if name not in names:
-                    found.append(f"{where}: task name {name} is not in the entry's author_task_names")
-            if task["read_from"] not in data["sources"]:
-                found.append(f"{where}: read_from {task['read_from']} is not in sources")
-    return found
 
 
 class DatasetsTestCase(unittest.TestCase):
@@ -103,23 +48,23 @@ class TestFixture(DatasetsTestCase):
         self.assertEqual(self.schema_errors(self.fixture), [])
 
     def test_fixture_has_no_problems(self):
-        self.assertEqual(problems(self.fixture, self.game_defs), [])
+        self.assertEqual(dataset_records.problems(self.fixture, self.game_defs), [])
 
     def test_game_type_not_in_vocabulary(self):
         data = self.changed("hedds_affective_bcmi_calibration", lambda e: e["tasks"][0].update(game_type="listen"))
-        self.assertTrue(any("game type listen" in p for p in problems(data, self.game_defs)))
+        self.assertTrue(any("game type listen" in p for p in dataset_records.problems(data, self.game_defs)))
 
     def test_combined_game_type_not_in_vocabulary(self):
         data = self.changed(
             "hedds_electrode_walking_study", lambda e: e["tasks"][2]["combined_with"][0].update(game_type="walk")
         )
-        self.assertTrue(any("combined game type walk" in p for p in problems(data, self.game_defs)))
+        self.assertTrue(any("combined game type walk" in p for p in dataset_records.problems(data, self.game_defs)))
 
     def test_how_not_in_vocabulary(self):
         data = self.changed(
             "hedds_electrode_walking_study", lambda e: e["tasks"][2]["combined_with"][0].update(how="meanwhile")
         )
-        self.assertTrue(any("how meanwhile" in p for p in problems(data, self.game_defs)))
+        self.assertTrue(any("how meanwhile" in p for p in dataset_records.problems(data, self.game_defs)))
 
     def test_found_in_not_in_list(self):
         data = self.changed("hedds_pursue_p300_visual_oddball", lambda e: e["author_task_names"][0].update(found_in="paper"))
@@ -129,24 +74,51 @@ class TestFixture(DatasetsTestCase):
         data = self.changed(
             "hedds_exploring_electrophysiology_parkinson", lambda e: e["tasks"][0].update(author_task_names=["run7"])
         )
-        self.assertTrue(any("task name run7" in p for p in problems(data, self.game_defs)))
+        self.assertTrue(any("task name run7" in p for p in dataset_records.problems(data, self.game_defs)))
 
     def test_duplicate_dataset_id(self):
         data = self.changed(
             "hedds_affective_bcmi_calibration", lambda e: e.update(dataset_id="hedds_ofner_2017_motor_imagery")
         )
-        self.assertTrue(any("used by more than one entry" in p for p in problems(data, self.game_defs)))
+        self.assertTrue(any("used by more than one entry" in p for p in dataset_records.problems(data, self.game_defs)))
 
     def test_id_in_two_entries(self):
         def change(e):
             e["ids"].append({"repository": "NEMAR", "id": "nm000173", "name": None, "doi": None})
 
         data = self.changed("hedds_affective_bcmi_calibration", change)
-        self.assertTrue(any("id NEMAR nm000173 also belongs to" in p for p in problems(data, self.game_defs)))
+        self.assertTrue(any("id NEMAR nm000173 also belongs to" in p for p in dataset_records.problems(data, self.game_defs)))
+
+    def test_same_kind_pointer_to_a_missing_task_or_model(self):
+        def change(e):
+            e["tasks"][0]["same_kind_as"] = {"hedtsk_id": "hedtsk_nothing", "paper_model": "nobody_1999_nothing"}
+
+        data = self.changed("hedds_same_kind_example", change)
+        self.assertEqual(dataset_records.problems(data, self.game_defs), [])  # not checked without the sets
+        found = dataset_records.problems(data, self.game_defs, catalog_ids={"hedtsk_rest"}, model_stems={"smith_2020_a"})
+        self.assertTrue(any("catalog task hedtsk_nothing" in p for p in found))
+        self.assertTrue(any("paper model nobody_1999_nothing" in p for p in found))
+
+    def test_dataset_named_by_a_model_but_not_in_the_file(self):
+        claims = {"on999999": {None: {"paper_model": "smith_2020_a"}}}
+        found = dataset_records.problems(self.fixture, self.game_defs, claims=claims)
+        self.assertTrue(any("on999999: a paper model names the dataset (smith_2020_a)" in p for p in found))
+
+    def test_ascii_outside_names(self):
+        data = self.changed(
+            "hedds_ofner_2017_motor_imagery", lambda e: e["tasks"][0].update(does="Moves an arm \u2192 and rests.")
+        )
+        self.assertTrue(any("non-ASCII U+2192" in p for p in dataset_records.ascii_problems(data)))
+
+    def test_a_letter_in_a_name_is_allowed_but_a_symbol_is_not(self):
+        data = self.changed("hedds_ofner_2017_motor_imagery", lambda e: e["ids"][0].update(name="Caf\u00e9 dataset"))
+        self.assertEqual(dataset_records.ascii_problems(data), [])
+        data = self.changed("hedds_ofner_2017_motor_imagery", lambda e: e["ids"][0].update(name="Caf\u00e9 \u2014 dataset"))
+        self.assertTrue(any("the name of nm000173 has non-ASCII symbols" in p for p in dataset_records.ascii_problems(data)))
 
     def test_read_from_not_in_sources(self):
         data = self.changed("hedds_ofner_2017_motor_imagery", lambda e: e["tasks"][0].update(read_from="somewhere"))
-        self.assertTrue(any("read_from somewhere" in p for p in problems(data, self.game_defs)))
+        self.assertTrue(any("read_from somewhere" in p for p in dataset_records.problems(data, self.game_defs)))
 
     def test_same_kind_needs_its_pointer(self):
         data = self.changed("hedds_same_kind_example", lambda e: e["tasks"][0].pop("same_kind_as"))
@@ -187,16 +159,25 @@ class TestDatasetsFile(DatasetsTestCase):
         self.assertEqual(self.schema_errors(self.data)[:5], [])
 
     def test_file_has_no_problems(self):
-        self.assertEqual(problems(self.data, self.game_defs)[:10], [])
+        """The checks of generate_docs, on the file itself, with the catalog and the paper models."""
+        tasks = load_json(DATA_DIR / "task_details.json")
+        stems = {p.stem for p in (DATA_DIR / "paper_models").glob("*.json") if p.name != "template.json"}
+        found = dataset_records.problems(
+            self.data,
+            self.game_defs,
+            catalog_ids={t["hedtsk_id"] for t in tasks},
+            model_stems=stems,
+            claims=dataset_records.all_claims(),
+        )
+        self.assertEqual(found[:10], [])
 
-    def test_file_is_ascii_outside_names_and_authors(self):
-        """Only dataset titles (the `name` of an id) may hold non-ASCII characters."""
-        data = copy.deepcopy(self.data)
-        for entry in data["datasets"]:
-            for item in entry["ids"]:
-                item["name"] = None
-        text = json.dumps(data, ensure_ascii=False)
-        self.assertEqual([c for c in text if ord(c) > 127], [])
+    def test_file_is_ascii_outside_names(self):
+        """Only the `name` of an id (a title) may hold letters outside ASCII."""
+        self.assertEqual(dataset_records.ascii_problems(self.data)[:5], [])
+
+    def test_no_dataset_has_its_own_tasks_and_a_paper_model(self):
+        """Provisional: the tasks of a dataset leave the file when a model covers it. A note in generate_docs, a test here."""
+        self.assertEqual(dataset_records.covered_with_hand_tasks(self.data, dataset_records.all_claims()), [])
 
 
 if __name__ == "__main__":

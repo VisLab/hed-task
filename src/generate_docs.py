@@ -54,6 +54,7 @@ _HERE = Path(__file__).parent
 if str(_HERE) not in sys.path:
     sys.path.insert(0, str(_HERE))
 
+import dataset_records  # noqa: E402
 from generators import (  # noqa: E402
     crossref_atlas_pages,
     crossref_brainmap_pages,
@@ -537,14 +538,16 @@ def validate_catalog(data_dir: Path, tasks: list[dict], proc_data: dict) -> None
         print(f"  note: {note}")
 
     # ASCII only, apart from letters in author names and published titles. Of the TSV
-    # tables only mappings/nemar_datasets.tsv has such a field (the dataset titles); the
-    # others are ASCII throughout, and the Atlas tables are cleaned when
-    # src/build_atlas_maps.py writes them.
+    # tables only one with a `title` column has such a field (the dataset titles of the old
+    # mappings table of NEMAR titles); the others are ASCII throughout, and the Atlas tables are
+    # cleaned when src/build_atlas_maps.py writes them. The titles of data/datasets.json are the
+    # `name` of its ids, checked in validate_datasets.
     _check_ascii("task_details.json", tasks, problems)
     _check_ascii("process_details.json", proc_data, problems)
     for tsv in sorted(data_dir.rglob("*.tsv")):
-        for n, line in enumerate(tsv.read_text(encoding="utf-8").splitlines(), 1):
-            titled = tsv.name == "nemar_datasets.tsv"
+        lines = tsv.read_text(encoding="utf-8").splitlines()
+        titled = bool(lines) and "title" in lines[0].split("\t")
+        for n, line in enumerate(lines, 1):
             bad = sorted({c for c in line if ord(c) > 127 and not (titled and c.isalpha())})
             if bad:
                 chars = ", ".join(f"U+{ord(c):04X}" for c in bad)
@@ -552,6 +555,44 @@ def validate_catalog(data_dir: Path, tasks: list[dict], proc_data: dict) -> None
 
     if problems:
         sys.exit(f"Catalog data is inconsistent ({len(problems)} problems); nothing written.\n  " + "\n  ".join(problems))
+
+
+def validate_datasets(data_dir: Path, tasks: list[dict]) -> tuple[dict, dict[str, dict[str, dict]]]:
+    """Check data/datasets.json against its schema and the rest of the data; exit on any problem.
+
+    The checks are those of `dataset_records.problems` (vocabulary, names, pointers to the
+    catalog and the paper models, unique ids) and `dataset_records.ascii_problems`. A dataset
+    that a paper model names and that also has tasks of its own is printed as a note, not
+    refused: that its tasks leave the file is a provisional answer.
+
+    Parameters:
+        data_dir: The data/ directory.
+        tasks: Task records from data/task_details.json.
+
+    Returns:
+        The contents of the file and the claims of the paper models (`dataset_records.all_claims`).
+    """
+    problems: list[str] = []
+    data = dataset_records.load(data_dir / "datasets.json")
+    _schema_check(data, data_dir / "schemas" / "datasets.schema.json", "datasets.json", problems)
+    claims = dataset_records.all_claims(data_dir / "paper_models")
+    if not problems:
+        stems = {p.stem for p in (data_dir / "paper_models").glob("*.json") if p.name != "template.json"}
+        problems += dataset_records.problems(
+            data,
+            load_json(data_dir / "task_game_defs.json"),
+            catalog_ids={t["hedtsk_id"] for t in tasks},
+            model_stems=stems,
+            claims=claims,
+        )
+        problems += dataset_records.ascii_problems(data)
+    if problems:
+        sys.exit(
+            f"data/datasets.json is inconsistent ({len(problems)} problems); nothing written.\n  " + "\n  ".join(problems)
+        )
+    for line in dataset_records.covered_with_hand_tasks(data, claims):
+        print(f"  note: {line} (provisional)")
+    return data, claims
 
 
 def load_families(data_dir: Path, tasks: list[dict]) -> list[dict]:
@@ -628,21 +669,22 @@ def clear_generated(docs_dir: Path) -> int:
     return removed
 
 
-def _task_datasets(data_dir: Path) -> dict[str, list[dict]]:
+def _task_datasets(data: dict, claims: dict[str, dict[str, dict]]) -> dict[str, list[dict]]:
     """Return the NEMAR datasets linked to each catalog task, with their titles and DOIs.
 
-    A row of data/mappings/nemar_task_to_hed.tsv whose label is modeled by several task
+    The rows are those of `dataset_records.rows`. A row whose name is modeled by several task
     entries lists their tasks and variants separated by "; ", "-" for an entry with none.
     Each task gets a dataset once: from the row whose link is surest (a task model before
     a first-pass guess), with the variant of that entry.
 
     Parameters:
-        data_dir: The data/ directory.
+        data: The contents of data/datasets.json.
+        claims: What the paper models say about their datasets (`dataset_records.all_claims`).
     """
-    info = {r["dataset_id"]: r for r in read_tsv(data_dir / "mappings" / "nemar_datasets.tsv")}
-    surest = ("own_paper", "same_battery", "same_kind", "first_pass")
+    info = dataset_records.titles(data)
+    surest = ("own_paper", "same_kind", "first_pass")
     best: dict[tuple[str, str], dict] = {}
-    for row in read_tsv(data_dir / "mappings" / "nemar_task_to_hed.tsv"):
+    for row in dataset_records.rows(data, claims):
         if not row["hedtsk_id"] or row["basis"] not in surest:
             continue
         task_ids = row["hedtsk_id"].split("; ")
@@ -701,7 +743,9 @@ def main() -> None:
     # class each BrainMap class descends from.
     brainmap_links = validate_brainmap(data_dir, tasks)
 
-    datasets = _task_datasets(data_dir)
+    print("Validating data/datasets.json ...")
+    dataset_data, dataset_claims = validate_datasets(data_dir, tasks)
+    datasets = _task_datasets(dataset_data, dataset_claims)
 
     tasks_by_id: dict[str, dict] = {t["hedtsk_id"]: t for t in tasks}
     processes_by_id: dict[str, dict] = {p["process_id"]: p for p in processes}
