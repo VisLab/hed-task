@@ -855,7 +855,7 @@
         "EEG (Biosemi Active II, 64 scalp electrodes and 8 external electrodes around the eyes and on the mastoids, 512 Hz)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The whole task is Report on yourself, which has no rule answers, so the model does not say that a prompt after the image names which of three attributes to judge, that the three attributes are mixed at random within blocks, or that the yes/no key mapping changes at random from trial to trial; that is only in the procedure, the manipulations and the settings.",
+      "game_model_limits": "The rule answers say that the judgment asked changes from trial to trial on a cue, but not that the cue is a prompt shown after the image, that three attributes are mixed at random within blocks, or that the yes/no key mapping changes at random from trial to trial; that is only in the procedure, the manipulations and the settings.",
       "notes": "Not stated in the paper: a response deadline (the dataset sidecar flags responses slower than 5 s, and the analysis drops them), any feedback, whether the image stays on screen during the prompt, and the time from the response to the next fixation cross. The sidecar calls the willingness-to-eat trial type decision. Dataset files that differ from the paper: (1) on007012 participants.json lines 12-14 code gender 1 as Male and 2 as Female, and participants.tsv then has 84 participants coded 1 and 32 coded 2, which would be 84 male and 32 female; the paper says 84 identified as female and 32 as male, so the codes or the labels in the dataset are swapped. (2) README.md line 35 says the derivatives hold cleaned EEG for 110 participants, with seven excluded; the paper (Data Records) says the derivatives folder holds the cleaned recordings for all subjects. (3) README.md line 25 cites the 2025 bioRxiv preprint; the model cites the published paper (Scientific Data 2026). The README, the events sidecar and participants.tsv otherwise agree with the paper (two sessions, 2 s images, yes/no on three attributes, six blocks of 60, 360 trials, seven participants marked for exclusion with the reasons the paper gives). Timing: stimulus duration 2 s (food image, before the prompt); onset to onset 2 s (food image onset to prompt onset); between trials 1 s (fixation cross that opens each trial)."
     },
     {
@@ -1318,7 +1318,7 @@
       },
       "recording": [],
       "not_in_vocabulary": [],
-      "game_model_limits": "The whole task is Report on yourself, which has no rule answers, so the model does not say that each image is rated on a continuous scale with the mouse for three attributes, one per trial; that is only in the procedure and the settings.",
+      "game_model_limits": "The rule answers do not say that each image is rated on a continuous scale with the mouse for three attributes, one per trial; that is only in the procedure and the settings.",
       "notes": "Not stated: whether a time limit applied, whether the scale showed numbers, and whether the participants were still fasting. The 0-100 range is stated for these ratings only where the paired food choice task uses them; the dataset README says the Session 1 ratings were 0-100. Not in the NEMAR dataset; the paper puts them in the Ratings directory on the Open Science Framework."
     },
     {
@@ -2398,7 +2398,7 @@
       },
       "recording": [],
       "not_in_vocabulary": [],
-      "game_model_limits": "The whole task is Report on yourself, which has no rule answers, so the model does not say that two foods are shown as a pair, that every pairing of the same 25 foods comes once, or that the chosen food is shown again; that is only in the procedure, the manipulations and the settings.",
+      "game_model_limits": "The rule answers do not say that two foods are shown as a pair, that every pairing of the same 25 foods comes once, or that the chosen food is shown again; that is only in the procedure, the manipulations and the settings.",
       "notes": "Not stated: a time limit for the choice, the order of the pairs, the length of the screen that shows the chosen food, and whether a chosen food was ever given to the participant. The paper does not say which of the two Session 2 tasks came first. The behavioural file is task-pairedchoice_beh.tsv in the dataset (README.md line 33); the label pairedchoice is not in the dataset summary. Timing: between trials 1 s (fixation cross)."
     }
   ]

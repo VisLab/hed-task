@@ -902,49 +902,144 @@
       "dataset_tasks": [],
       "summary": "The participant lies in the scanner and watches the same 8-min Hitchcock excerpt with sound, projected on a screen seen in a mirror. At the end of the run seven multiple-choice questions about events in the movie appear, each with four answers to choose from.",
       "game_type": {
-        "value": "experience_passively",
-        "basis": "inferred",
+        "value": "study_then_test",
+        "basis": "stated",
         "fit": "exact",
         "evidence": [
           {
             "source": "paper",
             "where": "Methods, Task",
-            "quote": "The fMRI part of the experiment only contained the movie watching phase (no recognition memory test)."
+            "quote": "Participants were informed prior to the start of the movie watching phase that it would be followed by a memory or attention test."
           },
           {
             "source": "paper",
-            "where": "Background & Summary",
-            "quote": "While movie viewing was passive"
+            "where": "Methods, Task",
+            "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Task",
+            "quote": "In the movie watching phase, participants were instructed to watch the audio-visual movie."
           }
         ],
-        "reasoning": "Nothing is asked while the movie runs and the measure is the brain's response to it; the questions afterwards are a report, which the game type allows."
+        "reasoning": "Provisional ruling of 2026-12-18: watching material and then answering questions about its content is study_then_test when the participant knows the questions are coming. The participants were told before the movie that a memory or attention test would follow, and at the end of each run they answered seven multiple-choice questions about events in the movie; the paper says the questions assessed attention and memory for the movie. This is the pattern of the EMU runs entry of this file. Before this ruling the entry was coded experience_passively with report_after comprehension_question. The paper calls the viewing passive and analyses only the brain response to the movie."
       },
       "rules": {
-        "instruction": {
-          "value": "attend",
-          "basis": "stated",
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+            }
+          ],
+          "reasoning": "The movie is watched once in a run and tested once; the second run repeats the whole game with the other seven questions, for test-retest."
+        },
+        "inserted_judgment": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No judgment about the participant's own memory is asked."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+            }
+          ],
+          "reasoning": "The questions come at the end of the run; the paper describes no other job between the movie and the questions."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+            }
+          ],
+          "reasoning": "The movie is watched first and the questions follow it."
+        },
+        "retention_interval": {
+          "value": "minutes",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+            }
+          ],
+          "reasoning": "The movie lasts 8 minutes and the questions come at its end, so the material is held for minutes. The test is announced, so surprise does not apply."
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+            }
+          ],
+          "reasoning": "What is taken in is one continuous audio-visual episode, an 8-min movie; items is the nearest value. The same gap is recorded for the EMU runs entry of this file. See not_in_vocabulary."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Task",
               "quote": "In the movie watching phase, participants were instructed to watch the audio-visual movie."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "Participants were informed prior to the start of the movie watching phase that it would be followed by a memory or attention test."
             }
           ],
-          "reasoning": ""
+          "reasoning": "The participant is told to watch the movie and that a memory or attention test follows; nothing is cued to be forgotten."
         },
-        "report_after": {
-          "value": "comprehension_question",
-          "basis": "stated",
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
-              "where": "Methods, Task",
-              "quote": "Instead, at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+              "where": "Background & Summary",
+              "quote": "While movie viewing was passive"
             }
           ],
-          "reasoning": "Questions about what happened in the movie, which was seen and heard. The score is reported (mean 5.97 of 7 correct) but not used to exclude anyone or analysed with the BOLD signal."
+          "reasoning": "The participant only watches the movie; the paper calls the viewing passive."
+        },
+        "test_form": {
+          "value": "forced_choice",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+            }
+          ],
+          "reasoning": "Each of seven questions about events in the movie has four answers to choose from. forced_choice is the nearest value: the alternatives are answers about events, not studied items. See not_in_vocabulary."
         }
       },
       "motivators": {
@@ -1282,7 +1377,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no movie-watching task. The questions could also be read as a forced-choice memory test of the movie (study_then_test), but the paper calls them an attention test and analyses only the BOLD response to the movie."
+        "note": "The catalog has no movie-watching task. Recoded 2026-12-18 from experience_passively with report_after comprehension_question to study_then_test (provisional)."
       },
       "processes": [
         {
@@ -1342,8 +1437,35 @@
         "fMRI BOLD, 3 T Siemens TIM Trio, 32-channel head coil, multiband EPI, TR 1016 ms, 2.5 mm isotropic (TR 700 ms after an upgrade to Prisma Fit, for three participants)",
         "Structural T1w and T2w MRI"
       ],
-      "not_in_vocabulary": [],
-      "game_model_limits": "",
+      "not_in_vocabulary": [
+        {
+          "part": "rule studied_material",
+          "proposed": "continuous_episode",
+          "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+            }
+          ],
+          "reasoning": "One 8-minute movie is watched as a whole and asked about."
+        },
+        {
+          "part": "rule test_form",
+          "proposed": "content_question",
+          "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+            }
+          ],
+          "reasoning": "Four-answer questions about events in the movie."
+        }
+      ],
+      "game_model_limits": "The material is one continuous 8-minute movie and the test is seven four-answer questions about events in it, which the rules can say only through the nearest values items and forced_choice. The paper calls the questions an attention test as well as a memory test, and only the brain response to the movie is analysed.",
       "notes": "Not stated in the paper: how the questions were shown and answered (device, time allowed), how the sound was delivered in the scanner, the wording of the instructions, and the questions themselves (they are in Naci et al. 2014, not read). Eye tracking was not reliable in the scanner and is not released. The abstract's '11 of these participants' for fMRI disagrees with Table 1 and the Methods, which give 15 participants with fMRI runs (11 with both sessions and 4 with fMRI only). Dataset differences: none; nm000357 holds only the EMU iEEG, and its participants.tsv lists n_fmri_runs for its 16 participants in agreement with Table 1."
     }
   ]

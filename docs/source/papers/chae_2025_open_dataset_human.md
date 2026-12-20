@@ -146,7 +146,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The whole task is Report on yourself, which has no rule answers, so the model does not say that a prompt after the image names which of three attributes to judge, that the three attributes are mixed at random within blocks, or that the yes/no key mapping changes at random from trial to trial; that is only in the procedure, the manipulations and the settings.
+The rule answers say that the judgment asked changes from trial to trial on a cue, but not that the cue is a prompt shown after the image, that three attributes are mixed at random within blocks, or that the yes/no key mapping changes at random from trial to trial; that is only in the procedure, the manipulations and the settings.
 
 ### Notes
 
@@ -230,7 +230,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The whole task is Report on yourself, which has no rule answers, so the model does not say that each image is rated on a continuous scale with the mouse for three attributes, one per trial; that is only in the procedure and the settings.
+The rule answers do not say that each image is rated on a continuous scale with the mouse for three attributes, one per trial; that is only in the procedure and the settings.
 
 ### Notes
 
@@ -414,7 +414,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The whole task is Report on yourself, which has no rule answers, so the model does not say that two foods are shown as a pair, that every pairing of the same 25 foods comes once, or that the chosen food is shown again; that is only in the procedure, the manipulations and the settings.
+The rule answers do not say that two foods are shown as a pair, that every pairing of the same 25 foods comes once, or that the chosen food is shown again; that is only in the procedure, the manipulations and the settings.
 
 ### Notes
 

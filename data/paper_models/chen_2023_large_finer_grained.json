@@ -116,7 +116,7 @@
       ],
       "summary": "The participant looks at a fixation cross for 5 s, then watches a film clip of about a minute, with sound, chosen to bring on one emotion. After the clip they rate how much they felt each of eight emotions, and valence, arousal, liking and familiarity, on a 0 to 7 scale, then rest for at least 30 s.",
       "game_type": {
-        "value": "experience_passively",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -129,13 +129,18 @@
             "source": "paper",
             "where": "Methods, Stimuli and experiment procedure",
             "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli and experiment procedure",
+            "quote": "The meaning of the 12 items was explained to the subjects before the experiment."
           }
         ],
-        "reasoning": "The participant only watches the clip; no judgment or choice is asked while it runs, and the report comes after it. Nothing is scored against a correct answer."
+        "reasoning": "A film clip is shown on each trial and, after the clip, the participant rates how much of each of eight emotions the clip made them feel, and valence, arousal, liking and familiarity. The clip is a stimulus the experimenter presents and the instructed ratings are applied to what the clip caused, so the game is Respond under a rule, and the ratings are of a magnitude, so the rule asks the participant to estimate. Provisional ruling of 2026-12-18: a rating of the emotion that a presented item caused in the participant, given for each item, is an estimate, like a rating of how painful a delivered pulse was; Assess your own state is for a state not tied to one presented item. Until 2026-12-18 the entry was coded Experience passively with a rating afterwards; that no longer holds, because the rating items were explained before the experiment and a rating follows every clip, so the participant knows the judgment is coming and makes it throughout. The measures are the EEG and the ratings."
       },
       "rules": {
-        "instruction": {
-          "value": "attend",
+        "competitor": {
+          "value": "none",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -145,11 +150,50 @@
               "quote": "Each trial began with subjects focusing on a fixation cross for 5 seconds, followed by watching a video clip."
             }
           ],
-          "reasoning": "The paper describes the job as watching the clip and gives no other instruction for the viewing; nothing says the participant was told to change or suppress the emotion."
+          "reasoning": "Nothing competes with the ratings."
         },
-        "report_after": {
-          "value": "rating",
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Each trial began with subjects focusing on a fixation cross for 5 seconds, followed by watching a video clip."
+            }
+          ],
+          "reasoning": "A fixation cross comes before each clip and says nothing about the clip."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+            }
+          ],
+          "reasoning": "Each clip is rated against the scales; nothing is held for comparison."
+        },
+        "response_demand": {
+          "value": "always_respond",
           "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+            }
+          ],
+          "reasoning": "The 12 ratings follow every clip."
+        },
+        "rule_asks": {
+          "value": "estimate",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -163,7 +207,64 @@
               "quote": "Self-reporting ratings (continuous scale of 0–7) 12 items"
             }
           ],
-          "reasoning": ""
+          "reasoning": "The participant judges how strongly the clip made them feel each of eight emotions, and how positive and how aroused they felt: magnitudes of what the clip caused, each on a scale from 0 to 7. Two of the 12 items, liking and familiarity, are about the clip; one value is given for the set and names what ten of the items ask."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "The meaning of the 12 items was explained to the subjects before the experiment."
+            }
+          ],
+          "reasoning": "The items to rate were explained before the experiment."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+            }
+          ],
+          "reasoning": "The same 12 items are asked after every clip."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "Each trial began with subjects focusing on a fixation cross for 5 seconds, followed by watching a video clip."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+            }
+          ],
+          "reasoning": "The paper describes trials: one clip, then the ratings."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+            }
+          ],
+          "reasoning": "Every clip is rated, so every stimulus is a target stimulus."
         }
       },
       "motivators": {
@@ -620,10 +721,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "base_form",
+        "relation": "new_task",
         "hedtsk_id": "hedtsk_affective_picture_viewing",
         "hedvar_id": "",
-        "note": "The same game as the catalog's affective picture viewing with ratings, but the stimuli are film clips with sound lasting about a minute, each followed by a 12-item rating of felt emotions, and the clips are chosen to bring on nine discrete emotion categories. Closest variant: hedvar_affective_picture_viewing__category_specific_selection, where pictures are chosen per discrete emotion and blocked by emotion; here the blocks group four clips of one valence, mixing emotions within a block. A film-clip emotion-induction variant does not exist in the catalog."
+        "note": "Recoded 2026-12-18 (provisional): the game is respond_to_rule with rule_asks estimate, a rating of the emotion each clip caused. The catalog task hedtsk_affective_picture_viewing is experience_passively (the pictures are viewed and a rating may follow), so the relation is new_task; that task is kept as the nearest task so that the differences are computed. Before 2026-12-18 the relation was base_form of hedtsk_affective_picture_viewing. Earlier note: The same game as the catalog's affective picture viewing with ratings, but the stimuli are film clips with sound lasting about a minute, each followed by a 12-item rating of felt emotions, and the clips are chosen to bring on nine discrete emotion categories. Closest variant: hedvar_affective_picture_viewing__category_specific_selection, where pictures are chosen per discrete emotion and blocked by emotion; here the blocks group four clips of one valence, mixing emotions within a block. A film-clip emotion-induction variant does not exist in the catalog."
       },
       "processes": [
         {
@@ -691,7 +792,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "",
+      "game_model_limits": "The rule answers give one judgment for each clip. They do not say that 12 ratings follow each clip, that ten of the ratings are of what the participant felt (eight emotions, valence, arousal) and two are about the clip (liking, familiarity), or that the clip lasts about a minute and is rated only after its end; that is only in the summary, the procedure and the measurements.",
       "notes": "Not stated in the paper: the wording of the instructions for watching, how the ratings were given (mouse, keyboard or other device), how long the rating took, whether the participant started the next trial after the 30-s minimum rest, and any payment. The list of clips, their sources and durations is in Supplementary Table S1, which was not read; the dataset README gives per-category durations. The relation to the catalog is a judgment: film-clip emotion induction could also be argued as a new task, since the catalog task is defined on still pictures. Dataset files that differ from the paper: (1) README.md line 11 says each clip lasted 'typically 30-60 seconds'; the paper gives 34 to 129 s with a mean of about 66 s (and README.md lines 15-23 list per-category durations up to 129 s). (2) README.md lines 51, 61 and 73 and dataset_description.json line 7 give the authors as Yisi Liu, Olga Sourina and Minh Khoa Nguyen and the citation as Scientific Data 10(1), 809; the paper (same DOI) is by Chen, Wang, Huang, Hu, Shen and Zhang, Scientific Data 10:740. (3) README.md line 78 and .nemar/metadata.json line 6 say the EEG system was Biosemi; the paper says a wireless NeuSen.W32 system by Neuracle. (4) README.md line 77 (and participants.tsv) give a mean age of 22.94; the paper and README.md line 11 say 23.2. (5) README.md line 28 calls trigger 100 'Task/block start' and line 32 lists 201/202 block boundary markers; the paper's Table 2 has 100 as the start of the experiment and no 201 or 202. Timing: stimulus duration 34-129 s (mean about 66) per clip; between trials between two clips: the 12 ratings (duration not stated), at least 30 s of rest, and a 5 s fixation cross s."
     },
     {

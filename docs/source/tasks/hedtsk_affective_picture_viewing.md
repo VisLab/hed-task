@@ -80,7 +80,7 @@ Every variation listed here also has, beyond the base form:
 ## Studies compared with this task
 
 - [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Image rating task: new task, compared with the base form; 1 difference (draft model)
-- [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Emotion elicitation by film clips with ratings: base form; 5 differences (draft model)
+- [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Emotion elicitation by film clips with ratings: new task, compared with the base form; 1 difference (draft model)
 
 ## Key references
 

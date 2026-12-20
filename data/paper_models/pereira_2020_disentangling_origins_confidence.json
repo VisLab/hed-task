@@ -220,7 +220,7 @@
             "quote": "In the active condition, 20 participants were presented with two arrays of dots for 60 ms and were asked to indicate which of the two arrays contained more dots by pressing a button with the left or right hand (numerosity first-order task)."
           }
         ],
-        "reasoning": "Each display is answered by applying an instructed rule (press on the side with more dots), and the answer can be checked against the display, so the first-order job is Respond under a rule. The confidence rating that follows has no correct answer and is modeled as a second game, Report on yourself, under combined_with."
+        "reasoning": "Each display is answered by applying an instructed rule (press on the side with more dots), and the answer can be checked against the display, so the first-order job is Respond under a rule. The confidence rating that follows on the same trial is an extra answer of this game, not a second game; the rating is described in the notes as Extra answer (confidence_in_own_answer)."
       },
       "rules": {
         "competitor": {
@@ -1765,7 +1765,7 @@
         "relation": "new_task",
         "hedtsk_id": "hedtsk_interoceptive_detection",
         "hedvar_id": "",
-        "note": "No catalog task asks for confidence in a choice someone else made. The catalog's only Report on yourself task with a confidence rating is the Confidence-Accuracy Paradigm variant of the Interoceptive Detection Task (formerly the Heartbeat Detection Task), named here only so that the differences are computed; the two share the game type and nothing of the procedure. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks estimate; the relation is still new_task and the game type no longer matches that of the catalog task named, which is only named so that differences are computed."
+        "note": "No catalog task asks for confidence in a choice someone else made. The one catalog form with a confidence rating is the Confidence-Accuracy Paradigm variant of the Interoceptive Detection Task (formerly the Heartbeat Detection Task; game type monitor_self), named here only so that the differences are computed; the two share neither the game type nor the procedure. Recoded 2026-12-17 from the removed type report_on_self to respond_to_rule with rule_asks estimate, kept by the provisional ruling of 2026-12-18; the relation is still new_task."
       },
       "processes": [
         {

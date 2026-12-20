@@ -110,7 +110,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The whole task is Report on yourself, which has no rule answers, so the model does not say that each food picture is rated three times on a five-point scale, for liking, healthiness and wanting; that is only in the procedure and the settings.
+The rule answers do not say that each food picture is rated three times on a five-point scale, for liking, healthiness and wanting; that is only in the procedure and the settings.
 
 ### Notes
 
@@ -207,7 +207,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The whole task is Report on yourself, which has no rule answers, so the model does not say that two foods are shown as a pair and that the preference is given by moving the mouse to one of them and clicking; that is only in the procedure and the settings.
+The rule answers do not say that two foods are shown as a pair and that the preference is given by moving the mouse to one of them and clicking; that is only in the procedure and the settings.
 
 ### Notes
 

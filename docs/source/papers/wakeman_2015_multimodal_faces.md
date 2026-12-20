@@ -29,7 +29,7 @@ Wakeman, D. G., &amp; Henson, R. N. (2015). A multi-subject, multi-modal human n
 |---|---|---|---|
 | 1 | practice of the symmetry judgment | not modeled here | 23 photographs not used in the main experiment, repeated until the participant was comfortable with the task. Not modeled. |
 | 2 | face task, six runs of 7.5 min | modeled below: **FacePerception** | Each run begins with 20 s of recording before the stimuli start (no continuous HPI): 'Twenty seconds of data without continuous HPI were collected at the start of each run prior to beginning the stimulus program.' Whether participants had any instruction during it is not stated. |
-| 3 | familiarity rating of each face, after the recording | modeled below: **FaceRecognition** | - |
+| 3 | familiarity rating of each face, after the recording | modeled below: **FaceRecognition** | The 300 faces rated here are the faces of the six runs of FacePerception, each shown twice there, so the first task in a sense trains this one (provisional ruling of 2026-12-18). The game model has no slot for this tie between two tasks; it is said here and in the notes of the FaceRecognition entry. |
 
 **fMRI session.** The face task in the scanner with the second set of 300 faces, nine runs, about three months from the M/EEG session. Not part of dataset on003645 and not modeled here.
 
@@ -152,7 +152,7 @@ The participant sees each of the 300 faces from the session again and presses on
 
 ### Relation to the catalog
 
-**Unclear; compared with [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md).** No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (report_on_self, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: experience_passively with report_after rating, folded into FacePerception, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. A reviewer might also choose new_task. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks classify; hedtsk_take_questionnaire is no longer of the same game type and is kept only so that differences are computed.
+**Unclear; compared with [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md).** No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (answer_questionnaire, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: experience_passively with report_after rating, folded into FacePerception, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. A reviewer might also choose new_task. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks classify; hedtsk_take_questionnaire is no longer of the same game type and is kept only so that differences are computed.
 
 The model differs from the base form on 1 answer; they are marked in the table below.
 
@@ -225,13 +225,19 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** behavior only (button presses)
 
+### What the vocabulary could not say
+
+| Part of the model | Proposed | What it means | Evidence |
+|---|---|---|---|
+| combined_with | `trained_by_earlier_task` | An earlier task of the session presents or trains the material that this task uses. Here every face classified was shown twice in the six runs of FacePerception, so the first task in a sense trains the second. The values of how two games are combined (in_quick_succession, throughout, interleaved, inserted, chained) describe two games played together or one game feeding its outcome to the next, not one task that prepares the material of a later task. | Methods, Experimental design: "Each image was presented twice"<br>Methods, M/EEG acquisition: "After the M/EEG acquisition, participants saw each of the 300 faces again"<br>Provisional ruling of 2026-12-18: the game type stays respond_to_rule with classify, and the tie to FacePerception is written in words only (this row, the limits text, the notes and the session), with no vocabulary change. This is the first paper model in which one task trains another; the row is here so that a second case can be counted. |
+
 ### Game model limits
 
-The game type Report on yourself has no rule answers, so the model does not say that each of the 300 faces is shown again and rated on three levels, as not seen before the experiment, looking familiar, or known by name; that is only in the procedure and the settings. The rating is about knowing the face before the experiment, not about seeing it in the session, so it is not a memory test.
+The rule answers do not say that all 300 faces were shown twice in the six runs of FacePerception earlier in the session, so that the first task in a sense trains this one: a face the participant never saw before the study is no longer new when the face is classified here. The tie between the two tasks is only in the session and the notes.
 
 ### Notes
 
-The sketch modeled this as study_then_test with a surprise retention interval. The paper's wording overturns that: level 1 is 'they had not seen the face before the experiment', so the rating is about knowing the person before the study, not about seeing the face in the session; every face rated had been seen twice in the session. Not stated in the paper: whether the participants were told about the rating in advance, its timing and display, payment. Methods, M/EEG acquisition: 'On average across participants, 73% of famous faces were given a rating of 2–3, and 86% of nonfamous faces were given a rating of 1.' The ratings 'were not used in the current validation'.
+Tie to FacePerception (provisional ruling of 2026-12-18): the first task in a sense trains this one. All 300 faces were shown twice in the six runs of FacePerception, so the answers here depend in part on what was shown there; the game type stays respond_to_rule with classify and the two tasks stay two entries. The sketch modeled this as study_then_test with a surprise retention interval. The paper's wording overturns that: level 1 is 'they had not seen the face before the experiment', so the rating is about knowing the person before the study, not about seeing the face in the session; every face rated had been seen twice in the session. Not stated in the paper: whether the participants were told about the rating in advance, its timing and display, payment. Methods, M/EEG acquisition: 'On average across participants, 73% of famous faces were given a rating of 2–3, and 86% of nonfamous faces were given a rating of 1.' The ratings 'were not used in the current validation'.
 
 ## Checker notes
 

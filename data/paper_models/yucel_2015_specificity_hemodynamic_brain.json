@@ -650,7 +650,7 @@
       "dataset_tasks": [],
       "summary": "Electrical stimulation of the left thumb starts at 0.7 mA and is raised in 0.05 mA steps; the participant says when it reaches a pain level of 3 and then of 7 on a 0 to 10 scale. The two currents are used in the experiment.",
       "game_type": {
-        "value": "assess_own_state",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -665,9 +665,142 @@
             "quote": "(innocuous) and 7 (noxious) on a 0 to 10 scale."
           }
         ],
-        "reasoning": "The current is raised step by step and the participant says when it feels like pain level 3 and then level 7 on a 0 to 10 scale. How painful the stimulation feels now is the participant's own state here and now, which the provisional ruling of 2026-12-17 gives to Assess your own state; no report can be checked against a correct value. The earlier choice, report_on_self, is being removed."
+        "reasoning": "The current is raised step by step and the participant says when the stimulus reaches pain level 3 and then level 7 on a 0 to 10 scale. The stimulation is delivered by the experimenter and the instructed judgment is applied to the stimulation, so the game is Respond under a rule, and the judgment is of a magnitude, so the rule asks the participant to estimate. Provisional ruling of 2026-12-18: a rating of the sensation caused by a stimulus delivered on that trial (how painful, how loud, how bright, how visible) is an estimate; Assess your own state is for a state not tied to one delivered stimulus. The paper words the answer as a judgment of the stimulus (when the electrical stimulus reaches a pain level). From 2026-12-17 to 2026-12-18 the entry was coded Assess your own state."
       },
-      "rules": {},
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            }
+          ],
+          "reasoning": "Nothing competes with the judgment."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            }
+          ],
+          "reasoning": "Nothing is said to come before a step of the current."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "(innocuous) and 7 (noxious) on a 0 to 10 scale."
+            }
+          ],
+          "reasoning": "The levels to report, 3 and 7, are given by instruction; nothing presented earlier is held for comparison."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            }
+          ],
+          "reasoning": "The participant says nothing while the current is below the level and reports once when the level is reached. withhold_on_some is the nearest value: its steps without a response are not a kind of stimulus that calls for holding back, they are the part of a rising series before the level."
+        },
+        "rule_asks": {
+          "value": "estimate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "(innocuous) and 7 (noxious) on a 0 to 10 scale."
+            }
+          ],
+          "reasoning": "The participant judges how painful the stimulation is, a magnitude of the sensation the stimulation causes, and says when that magnitude reaches 3 and then 7 of 10."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            }
+          ],
+          "reasoning": "The participant is told which levels to report."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "(innocuous) and 7 (noxious) on a 0 to 10 scale."
+            }
+          ],
+          "reasoning": "The same judgment is asked throughout; only the level to report changes, from 3 to 7."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            }
+          ],
+          "reasoning": "Each increment of 0.05 mA is taken as a trial. The paper does not say whether the stimulation ran without a break while the current was raised; if so, continuous would be the value."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            }
+          ],
+          "reasoning": "The step that calls for the report, the one at which the level is reached, comes once in each rising series of steps."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -971,7 +1104,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "A pain-threshold procedure (ascending method of limits with pain ratings). The catalog has no task for setting stimulus intensity by self-report. Recoded 2026-12-17 from report_on_self to assess_own_state; the relation is still new_task."
+        "note": "A pain-threshold procedure (ascending method of limits with pain ratings). The catalog has no task for setting stimulus intensity by self-report. Recoded 2026-12-17 from report_on_self to assess_own_state; the relation is still new_task. Recoded 2026-12-18 from assess_own_state to respond_to_rule with rule_asks estimate (provisional); the relation is still new_task."
       },
       "processes": [
         {
@@ -999,9 +1132,22 @@
             }
           ],
           "reasoning": ""
+        },
+        {
+          "part": "rule response_demand",
+          "proposed": "respond_when_level_reached",
+          "description": "The player gives one response at the moment a stimulus that is stepped or changing reaches a named level, and none before (ascending method of limits). Differs from withhold_on_some, where some stimuli call for a response and others for none by their kind. Another task in the class: a hearing threshold found by raising a tone until the listener reports hearing the tone.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            }
+          ],
+          "reasoning": ""
         }
       ],
-      "game_model_limits": "The game type Report on yourself has no rule answers, so the model does not say that the current is raised in steps of 0.05 mA from 0.7 mA until the participant says that it reaches a pain level of 3 and then of 7; that is only in the procedure and the settings. The vocabulary has no trial structure for an ascending series (proposed value of the facet trial_structure: ascending_series).",
+      "game_model_limits": "The rule answers do not say that the current is raised in steps of 0.05 mA from 0.7 mA until the participant says that the stimulus reaches a pain level of 3 and then of 7, so that one report ends each rise; that is only in the procedure and the settings. The vocabulary has no trial structure for an ascending series (proposed value of the facet trial_structure: ascending_series) and no response demand for one report given when a rising stimulus reaches a named level (proposed value: respond_when_level_reached).",
       "notes": "Not stated: whether the stimulation was continuous or in trains while the current was raised, how the participant gave the rating, whether 3 and 7 were found in one series or two, whether the procedure was repeated, and whether fNIRS was recorded during it. Dataset differences: none beyond those noted for the stimulation run."
     }
   ]

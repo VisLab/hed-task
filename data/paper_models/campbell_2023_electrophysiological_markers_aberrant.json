@@ -905,10 +905,15 @@
       "dataset_tasks": [],
       "summary": "Pictures of puppies, nature scenes, babies, alcoholic drinks, neutral objects and unpleasant things (such as garbage) are shown one at a time, and the participant rates how pleasant each one is from 1 (very unpleasant) to 9 (very pleasant).",
       "game_type": {
-        "value": "assess_own_state",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Beverage image set and participant ratings",
+            "quote": "An image rating task was administered to obtain ratings of liking of various image categories."
+          },
           {
             "source": "paper",
             "where": "Methods, Beverage image set and participant ratings",
@@ -920,9 +925,137 @@
             "quote": "Participants were presented with an image from one of five categories: puppies, scenes of nature, babies, alcohol, neutral (e.g., a chair), and negative images (e.g., garbage)."
           }
         ],
-        "reasoning": "The participant is shown each picture and is told to rate how pleasant they felt it was, from 1 (very unpleasant) to 9 (very pleasant). How pleasant the participant feels is the participant's own state here and now, which the provisional ruling of 2026-12-17 gives to Assess your own state; no rating is correct. The earlier choice, experience_passively with a rating afterwards, no longer holds: a rating asked on each item is a judgment made throughout, not a report that follows. Respond under a rule with rule_asks evaluate (an opinion of the picture) was weighed, because the paper words the rating as how pleasant the image was; it was set aside on the word felt, and the choice is reported as a close call in the recoding note."
+        "reasoning": "Each picture is shown as a trial and the participant rates how pleasant the picture is, from 1 (very unpleasant) to 9 (very pleasant). The picture is the stimulus and the instructed rating is applied to the picture, so the game is Respond under a rule, and the rating is an opinion of the item with no correct answer, so the rule asks the participant to evaluate. Provisional ruling of 2026-12-18: when the question names the item as the thing rated, the answer is an evaluation of the item whatever verb the paper uses; Assess your own state is for a question about the participant with no item as its object. The paper says the task was given to obtain ratings of liking, and the ends of the scale describe the image. From 2026-12-17 to 2026-12-18 the entry was coded Assess your own state on the word felt; before that, Experience passively with a rating afterwards, which no longer holds because a rating asked on each item is a judgment made throughout."
       },
-      "rules": {},
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            }
+          ],
+          "reasoning": "Nothing competes with the rating."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            }
+          ],
+          "reasoning": "Nothing is said to come before the picture."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            }
+          ],
+          "reasoning": "The rating depends on the picture shown; nothing is held for comparison."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Six images from each category were presented (a total of 36 images)."
+            }
+          ],
+          "reasoning": "Every one of the 36 pictures is rated."
+        },
+        "rule_asks": {
+          "value": "evaluate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "An image rating task was administered to obtain ratings of liking of various image categories."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            }
+          ],
+          "reasoning": "The participant gives an opinion of each picture, how pleasant the picture is, on a nine-point scale; the paper calls the answers ratings of liking. No rating is correct."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            }
+          ],
+          "reasoning": "The participants were told what to rate."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            }
+          ],
+          "reasoning": "One question, how pleasant, is asked of every picture."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Six images from each category were presented (a total of 36 images)."
+            }
+          ],
+          "reasoning": "The pictures are shown and rated one at a time; how long each was shown is not stated."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Beverage image set and participant ratings",
+              "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+            }
+          ],
+          "reasoning": "Every picture is rated, so every stimulus is a target stimulus."
+        }
+      },
       "motivators": {
         "incentive": {
           "value": [
@@ -1217,7 +1350,7 @@
         "relation": "new_task",
         "hedtsk_id": "hedtsk_affective_picture_viewing",
         "hedvar_id": "",
-        "note": "Recoded 2026-12-17 (provisional): the relation was base_form of hedtsk_affective_picture_viewing and no longer holds, because the participant is told to rate how pleasant each picture felt, so the game is assess_own_state and the catalog task is experience_passively (picture viewing, with ratings that may be asked). No catalog task is assess_own_state; hedtsk_affective_picture_viewing is kept as the nearest task so that the differences are computed. Earlier note: Pictures in content categories (including alcohol) rated for pleasantness only; arousal is not rated. The checker's differences are not a different procedure: the response device and trial pacing are not stated (left empty or partly assumed), the sample runs to age 55, and one category is nature scenes. Kept as base_form on that ground; a reviewer may prefer unclear."
+        "note": "Recoded 2026-12-18 (provisional): the game is respond_to_rule with rule_asks evaluate, an opinion of each picture. The catalog task hedtsk_affective_picture_viewing is experience_passively (the pictures are viewed and a rating may follow), so the relation is new_task; that task is kept as the nearest task so that the differences are computed. The catalog form that plays the same game is Dimensional Ratings of hedtsk_face_processing, which rates faces. From 2026-12-17 to 2026-12-18 the entry was assess_own_state; before that the relation was base_form of hedtsk_affective_picture_viewing. Earlier note: Pictures in content categories (including alcohol) rated for pleasantness only; arousal is not rated. The checker's differences are not a different procedure: the response device and trial pacing are not stated (left empty or partly assumed), the sample runs to age 55, and one category is nature scenes. Kept as base_form on that ground; a reviewer may prefer unclear."
       },
       "processes": [
         {
