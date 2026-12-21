@@ -19,7 +19,10 @@ import paper_models  # noqa: E402
 TABLE = ROOT / "data" / "mappings" / "nemar_task_to_hed.tsv"
 DRAFTS = ROOT / ".status" / "scratch" / "datasets_json_conversion" / "drafts.tsv"
 FIXTURE = Path(__file__).resolve().parent / "fixtures" / "datasets_examples.json"
-CONVERTER_WORDS = ("split by the converter", "drafted by the converter")
+# A task drafted by the converter, or changed in step 10 of the conversion (the drafts checked by
+# hand, and the single-game rows whose note named a second job), carries a history item whose
+# `why` starts with one of these words; such a dataset is left out of the comparison with the table.
+CONVERTER_WORDS = ("split by the converter", "drafted by the converter", "step 10 of the conversion")
 
 
 def _entry(label, game_type, hedtsk_id, *dataset_tasks):
