@@ -9,8 +9,10 @@ Reads ``data/mappings/nemar_task_to_hed.tsv`` (one row per dataset and task labe
 ``dataset_description.json`` and ``CHANGES`` of each dataset in a local NEMAR mirror, and
 writes ``data/datasets.json`` (schema ``data/schemas/datasets.schema.json``): one entry per
 dataset with its ids, its authors' task names and the tasks the participants do. Kept as the
-record of the conversion of December 2026, like ``src/import_catalog.py``; the TSVs are not
-changed. The conversion runs in two stages within one run, each followed by a check:
+record of the conversion of December 2026, like ``src/import_catalog.py``. The two TSVs were
+removed from the repository after the conversion (they are last present at ``6eff3b2``), so
+the script no longer runs as it stands. The conversion ran in two stages within one run, each
+followed by a check:
 
 Stage a, grouping. One entry per dataset, in the order of ``nemar_datasets.tsv``.
 

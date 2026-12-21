@@ -1,7 +1,0 @@
-dataset_id	task_label	like_dataset_id	like_task_label	note
-on007052	WordPR	nm000132	N400	PURSUE project; the dataset README says the task design is that of Kappenman 2021 (ERP CORE), collected at three undergraduate institutions.
-on007056	VisualOddball	nm000132	P3	PURSUE project; the dataset README says the task design is that of Kappenman 2021 (ERP CORE), collected at three undergraduate institutions.
-on007069	AuditoryOddball	nm000132	MMN	PURSUE project; the dataset README says the task design is that of Kappenman 2021 (ERP CORE), collected at three undergraduate institutions.
-on007096	FacePerception	nm000132	N170	PURSUE project; the dataset README says the task design is that of Kappenman 2021 (ERP CORE), collected at three undergraduate institutions.
-on007137	VisualSearch	nm000132	N2pc	PURSUE project; the dataset README says the task design is that of Kappenman 2021 (ERP CORE), collected at three undergraduate institutions.
-on007139	Flanker	nm000132	flankers	PURSUE project; the dataset README says the task design is that of Kappenman 2021 (ERP CORE), collected at three undergraduate institutions.

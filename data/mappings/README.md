@@ -52,4 +52,4 @@ The correspondence with BrainMap's paradigm classes and with CogPO, the Cognitiv
 
 ## NEMAR datasets
 
-The task labels of the NEMAR datasets and their titles are no longer a table here. They are in `data/datasets.json`, described under "Datasets" in `data/README.md`. The two tables that held them stay in this folder until they are removed; nothing reads them.
+The task labels of the NEMAR datasets and their titles are no longer a table here. They are in `data/datasets.json`, described under "Datasets" in `data/README.md`. The two tables that held them, and the table of datasets that share a battery, were removed on 2026-12-21; git keeps them (last at `6eff3b2`).

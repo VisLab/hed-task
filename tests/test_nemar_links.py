@@ -1,7 +1,6 @@
 """Tests of src/dataset_records.py (the rows the generators read), src/build_nemar_datasets.py and the dataset checks of src/paper_models.py."""
 
 import copy
-import csv
 import json
 import sys
 import tempfile
@@ -16,13 +15,7 @@ import build_nemar_datasets as builder  # noqa: E402
 import dataset_records as records  # noqa: E402
 import paper_models  # noqa: E402
 
-TABLE = ROOT / "data" / "mappings" / "nemar_task_to_hed.tsv"
-DRAFTS = ROOT / ".status" / "scratch" / "datasets_json_conversion" / "drafts.tsv"
 FIXTURE = Path(__file__).resolve().parent / "fixtures" / "datasets_examples.json"
-# A task drafted by the converter, or changed in step 10 of the conversion (the drafts checked by
-# hand, and the single-game rows whose note named a second job), carries a history item whose
-# `why` starts with one of these words; such a dataset is left out of the comparison with the table.
-CONVERTER_WORDS = ("split by the converter", "drafted by the converter", "step 10 of the conversion")
 
 
 def _entry(label, game_type, hedtsk_id, *dataset_tasks):
@@ -226,34 +219,7 @@ class RowsTest(unittest.TestCase):
 
 
 class RepositoryTest(unittest.TestCase):
-    """The file and the paper models of this repository give the rows of the old table."""
-
-    @unittest.skipUnless(TABLE.exists(), "data/mappings/nemar_task_to_hed.tsv is removed")
-    def test_rows_equal_the_old_table_outside_the_drafts(self):
-        """Every cell of every row of a dataset that the conversion did not draft is as the table had it."""
-        data = records.load()
-        rows = records.rows(data, records.all_claims())
-        drafted = {
-            repository
-            for entry in data["datasets"]
-            if any(h["why"].startswith(CONVERTER_WORDS) for t in entry["tasks"] for h in t["history"])
-            for repository in [records.repository_id(entry, "NEMAR")]
-        }
-        if DRAFTS.exists():
-            with DRAFTS.open(encoding="utf-8", newline="") as handle:
-                drafted |= {r["dataset"] for r in csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE)}
-        with TABLE.open(encoding="utf-8", newline="") as handle:
-            old = [r for r in csv.DictReader(handle, delimiter="\t") if r["dataset_id"] not in drafted]
-        new = [r for r in rows if r["dataset_id"] not in drafted]
-        self.assertGreater(len(old), 2000)
-        self.assertEqual(list(new[0]), list(records.COLUMNS))
-
-        def cells(row):
-            """The cells of a row; the notes of a paper-model row come from the model, which has been reworded since."""
-            paper = row["basis"] in ("own_paper", "not_modeled", "unmatched")
-            return tuple("" if paper and c == "notes" else row[c] for c in records.COLUMNS)
-
-        self.assertEqual([cells(r) for r in new], [cells(r) for r in old])
+    """The file and the paper models of this repository give the rows the pages read."""
 
     def test_paper_model_rows_are_the_claims(self):
         rows = records.rows(records.load(), records.all_claims())
