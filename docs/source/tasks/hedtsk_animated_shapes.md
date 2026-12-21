@@ -14,9 +14,13 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: The participant watches a short animation of simple shapes that move. The participant describes what happened or answers a question about it.
 - Compares: Animations whose movements suggest intentions or mental states against animations whose shapes move at random, in how the movements are described.
-- Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
-- Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-attend">attend</a>
-- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-free-description">free description</a>
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-describe">describe</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 
 An experiment is an instance of the task when it has the base form, varies at least

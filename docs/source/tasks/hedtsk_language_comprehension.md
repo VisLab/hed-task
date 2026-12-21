@@ -12,11 +12,17 @@ The participant reads or listens to language - single sentences, passages or who
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Sentences, passages or stories are read or heard. No judgment is made while they run; a question about the content follows.
+- Does: Sentences, passages or stories are read or heard. A question about the content follows each item, and the participant knows it is coming; no judgment is made while the item is read or heard.
 - Compares: Places in the language that are hard to understand (ambiguous, implausible or unpredictable) against easier places, or the response at each word against a property of that word.
-- Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
-- Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-attend">attend</a>
-- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-comprehension-question">comprehension question</a>
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
@@ -59,6 +65,8 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 

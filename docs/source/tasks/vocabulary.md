@@ -97,6 +97,7 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-rule-asks-count"></span>`count` | Say how many there are. |
 | <span id="rule-respond-to-rule-rule-asks-estimate"></span>`estimate` | Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude. |
 | <span id="rule-respond-to-rule-rule-asks-evaluate"></span>`evaluate` | Give an opinion of the item or items, for which no answer is correct: how much an item is liked, how attractive, how acceptable. The opinion may be given on a scale, as yes or no, or by picking or ranking the preferred items among those presented. |
+| <span id="rule-respond-to-rule-rule-asks-describe"></span>`describe` | Give an account of what the stimulus shows or what happened in it, with no categories given and no single correct answer; the account is scored for what it contains, such as how often moving shapes are given intentions. Picking which given category fits is classify; naming the item is identify. |
 
 <span id="rule-respond-to-rule-rule-source"></span>**Where does the rule come from?** Rule `rule_source`, default `instructed`.
 
@@ -348,7 +349,7 @@ Rules of the game type `solve_problem`.
 | <span id="rule-solve-problem-answer-form-choose-among-options"></span>`choose_among_options` | The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer). |
 | <span id="rule-solve-problem-answer-form-move-sequence"></span>`move_sequence` | A series of moves that changes the state of the problem toward a goal (moving discs between pegs). |
 | <span id="rule-solve-problem-answer-form-many-answers"></span>`many_answers` | As many different answers as possible within a limit (all the words that start with a letter). |
-| <span id="rule-solve-problem-answer-form-free-description"></span>`free_description` | The player describes in their own words what they saw or worked out, and the description is scored. |
+| <span id="rule-solve-problem-answer-form-free-description"></span>`free_description` | The answer is given in the player's own words, not chosen from given options, and is scored afterwards. |
 
 <span id="rule-solve-problem-attempts"></span>**Does the player get feedback on tries before the final answer?** Rule `attempts`, default `single_attempt`.
 
@@ -444,7 +445,7 @@ Rules of the game type `experience_passively`.
 | <span id="rule-experience-passively-report-after-comprehension-question"></span>`comprehension_question` | A question about what was read or heard. |
 | <span id="rule-experience-passively-report-after-none"></span>`none` | Nothing is asked afterwards. |
 | <span id="rule-experience-passively-report-after-judgment"></span>`judgment` | A judgment about the content, such as how strongly one thing causes another. |
-| <span id="rule-experience-passively-report-after-free-description"></span>`free_description` | The player describes in their own words what they saw, heard or felt, and the description is scored (how the movements of animated shapes are described). |
+| <span id="rule-experience-passively-report-after-free-description"></span>`free_description` | The answer is given in the player's own words, not chosen from given options or placed on a scale, and is scored afterwards. |
 
 ### Undergo conditioning
 

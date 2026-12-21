@@ -2779,6 +2779,18 @@
       "promote_when": ""
     },
     {
+      "candidate_id": "cand_study_then_test__test_form__content_question",
+      "kind": "rule_value",
+      "definition": "Answer a question about the content of what was read, heard or watched.",
+      "status": "candidate",
+      "issue": "single use",
+      "discussion": "Proposed as test_form content_question in paper models with questions about content (Accou 2024, Hollenstein 2018, Nieuwland 2018); in the catalog the nearest value is forced_choice.",
+      "seen_in": [
+        "Language Comprehension Task"
+      ],
+      "promote_when": "Used in a second task."
+    },
+    {
       "candidate_id": "cand_experience_passively__instruction__choose_exposure",
       "kind": "rule_value",
       "definition": "the participant selects or terminates what is shown.",
