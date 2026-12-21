@@ -91,15 +91,10 @@
       ],
       "summary": "Photographs of objects flash up six per second at the center of the screen for about a minute, and every fifth one is a face. The participant keeps the eyes on a small black cross in the middle of the images and watches for the moments when it briefly turns red; nothing is asked about the images.",
       "game_type": {
-        "value": "experience_passively",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
-          {
-            "source": "paper",
-            "where": "Methods, Procedure",
-            "quote": "Participants viewed continuous sequences of natural images of objects presented at a fast rate of 6 Hz (i.e., stimulus onset asynchrony of 167ms) through sinusoidal contrast modulation."
-          },
           {
             "source": "paper",
             "where": "Methods, Procedure",
@@ -111,10 +106,23 @@
             "quote": "observers perform an orthogonal task, are unaware of the periodicity of face stimulation and unable to determine it due to the rapid base stimulation rate."
           }
         ],
-        "reasoning": "The images are what is measured, and no judgment or choice about them is asked: the measure is the neural response to faces against objects. The only job is detecting color changes of the fixation cross, which the authors call orthogonal to the images. Following the reading agreed on 2026-12-09, a stream watched with a small attention check on the fixation cross is experience_passively combined with a second game, which is entered under combined_with."
+        "reasoning": "The participant's instructed job is to fixate the cross at the center of the images and detect its brief color changes. Watching for and picking out a change is responding to a rule, so the game is respond_to_rule; the stream of objects and faces, whose responses the study measures, is the watched material and not a game. Recoded 2026-12-21 from experience_passively with this job as a combined respond_to_rule game, by the decided rule that a participant told to watch and pick out certain things plays respond_to_rule and the watched material is not a game (MODEL.md; Kay, 2026-12-21)."
       },
       "rules": {
-        "instruction": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion, section 1",
+              "quote": "observers perform an orthogonal task, are unaware of the periodicity of face stimulation and unable to determine it due to the rapid base stimulation rate."
+            }
+          ],
+          "reasoning": "The images are not to be judged; the paper does not treat them as competing with the cross."
+        },
+        "cue": {
           "value": "none",
           "basis": "inferred",
           "fit": "exact",
@@ -125,14 +133,98 @@
               "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
             }
           ],
-          "reasoning": "The only instruction the paper reports is about the fixation cross. Nothing is said to the participant about the images, which is what `none` covers (given no instruction about what is presented). The images are at fixation and so are seen; `attend` would also be defensible if 'viewed' is read as an instruction to view, but the paper gives no such instruction."
+          "reasoning": "Nothing announces a color change."
         },
-        "report_after": {
+        "reference": {
           "value": "none",
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The Methods describe each sequence and the fixation job and mention nothing asked after a sequence."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": "Each moment of the cross is judged on its own: black or red."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": "The paper does not say how a detection was reported; a press for each color change is assumed."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": "Detect the color changes of the cross."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": "The participants were instructed to detect the changes."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": "The same job in every sequence."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": "The cross is on screen throughout a sequence and changes at unannounced moments."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": "Brief changes of 500 ms in a 70 s sequence; how many is not stated."
         }
       },
       "motivators": {
@@ -456,10 +548,10 @@
       "material": "Grayscale photographs of 200 non-face objects from 14 categories and of 50 faces, varying in size, viewpoint, lighting and background, shown at the center of the screen with a small black fixation cross on top.",
       "combined_with": [
         {
-          "game_type": "respond_to_rule",
+          "game_type": "",
           "task": "",
-          "how": "throughout",
-          "note": "Fixate the small black cross at the center of the images for the whole sequence and detect its brief (500 ms) changes from black to red. As a game it is respond_to_rule with rule_asks detect, target_stimulus_rate rare, competitor none (the images are not to be judged), instructed and fixed. The paper does not say how the detections were reported (presumably a button press), how many changes there were or when, or how well participants did; the detection is not analysed. The authors call it an orthogonal task (Discussion, section 1). Keeping the eyes on the cross is part of this job and is not coded as a separate hold_state game."
+          "how": "",
+          "note": ""
         }
       ],
       "procedure": [
@@ -629,7 +721,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_face_processing",
         "hedvar_id": "",
-        "note": "Faces are contrasted with non-face objects to locate face-selective cortex while a simple job keeps attention, which is the inclusion test of the Face Processing Task; the catalog codes it the same way, as experience_passively with a respond_to_rule job throughout. It is a new variant because the faces are not in blocks but inserted periodically into a rapid 6 Hz stream of objects (fast periodic visual stimulation, frequency tagging), the face-selective response is read out at the face frequency, and the cover job is on the fixation cross rather than a repetition detection on the images. No variant of the catalog has this form. Proposed variant name: Fast Periodic Visual Stimulation (faces among objects)."
+        "note": "Faces are contrasted with non-face objects to locate face-selective cortex while a simple job keeps attention, which is the inclusion test of the Face Processing Task; the catalog's base form is respond_to_rule, as this model is since 2026-12-21. It is a new variant because the faces are not in blocks but inserted periodically into a rapid 6 Hz stream of objects (fast periodic visual stimulation, frequency tagging), the face-selective response is read out at the face frequency, and the cover job is on the fixation cross rather than a repetition detection on the images. No variant of the catalog has this form. Proposed variant name: Fast Periodic Visual Stimulation (faces among objects)."
       },
       "processes": [
         {
@@ -703,7 +795,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Experience passively has no rule that says how what is presented is structured, so the defining design of this task - a face inserted as every fifth image of a 6 Hz stream so that the face response is tagged at 1.2 Hz - is said only by the settings presentation_rate and stimulus_frequency. The instruction value `none` says that nothing was asked about the images, but not that the eyes were held on them by a job on the fixation cross; that is said under combined_with, whose detection job is itself only partly described by the paper.",
+      "game_model_limits": "Respond under a rule describes the job on the fixation cross. The defining design of this task - a face inserted as every fifth image of a 6 Hz stream so that the face response is tagged at 1.2 Hz - is the watched material and is said only by the settings presentation_rate and stimulus_frequency. The paper gives little about the detection job itself (how it was reported, how many changes, performance).",
       "notes": "Not stated in the paper: how the fixation-cross color changes were reported (button or not), how many changes a sequence held and when, the detection performance, the screen size and viewing distance, the image size, whether the sequences of one participant were run in one sitting, payment, and practice. The paper says the HFB onset was shifted by 33 ms to allow for the sinusoidal fade-in of each image. The supplement (Table S1, Figures S1-S7) was not available as text. The Figure 1B caption (paper line 83) says a sequence lasts 65 s and gives the face interval as 0.835 s; the Methods (line 301) say 70 s, of which 66 s at full contrast, and the analysis window is 79 face cycles, about 65.8 s (line 329). Dataset files that differ from the paper: (1) participants.tsv lines 2-3 (sub-001, sub-002) give a sequence_length of 50 s, where the paper says a sequence lasted 70 s; (2) participants.tsv has 123 R, 13 L, 4 n/a and no A in the handedness column (n/a at lines 47, 48, 58, 129), where the paper reports 123 right-handed and 3 ambidextrous; (3) README.md line 7 and participants.tsv (lines 5, 8, 70: sub-004, sub-007, sub-069) give 3 files sampled at 256 Hz, where the paper says recordings were sampled at 500 or 512 Hz; (4) README.md line 3 and dataset_description.json line 2 date the paper 2025, where the Reviewed Preprint is dated January 22, 2026. participants.tsv agrees with the paper on 140 participants, 71 female, mean age (32.99) and the number of sequences per participant (69, 6, 55, 1, 3 and 6); it adds an age range of 14 to 56 that the paper does not give. Timing: stimulus duration 500 ms (color change of the fixation cross, second job)."
     }
   ]

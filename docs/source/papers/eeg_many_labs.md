@@ -633,14 +633,13 @@ Carretié, L., Hinojosa, J. A., Martín-Loeches, M., Mercado, F., & Tapia, M. (2
 
 **Visual passive oddball with emotional deviant pictures and a frame-color counting task**
 
-- Game type: Experience passively
+- Game type: Respond under a rule
 - Catalog: new variant of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md)
-- Rules: instruction: none; report after: rating
+- Rules: competitor: distractor; cue: none; reference: held in mind; response demand: covert response; rule asks: count; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: pictures; emotional aspect: emotional stimuli; social aspect: social stimuli; task io device: computer screen; trial structure: fixed time trials, interleaved trials
-- Combined with: Respond under a rule (throughout)
 - Not in the vocabulary (proposed): `stimulus_size` (setting stimulus_size)
-- Game model limits: The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). The rule answers describe only the report after the blocks, the ratings of the four pictures. The silent count of frame-color changes, which keeps attention off the pictures, is in the combined game and the procedure, not in these answers.
+- Game model limits: The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). Respond under a rule has no rule for a report asked after the recording, so the ratings of the four pictures for valence, arousal, familiarity and complexity are said only in the procedure and the measurements.
 
 ## Seeing a masked or briefly shown target
 

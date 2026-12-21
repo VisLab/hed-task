@@ -110,7 +110,7 @@ The forms of the task that studies use, each described in full.
 
 ## Studies compared with this task
 
-- [Carretié et al. (2004)](../papers/carretie_2004_automatic_attention_emotional.md), Visual passive oddball with emotional deviant pictures and a frame-color counting task: new variant; 6 differences (draft model)
+- [Carretié et al. (2004)](../papers/carretie_2004_automatic_attention_emotional.md), Visual passive oddball with emotional deviant pictures and a frame-color counting task: new variant; 1 difference (draft model)
 - [Denaro et al. (2025)](../papers/denaro_2025_procrastination_anxiety_aspects.md), passive auditory oddball (MMN): base form; 3 differences (draft model)
 - [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Passive auditory oddball: base form; 3 differences (draft model)
 - [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Passive auditory oddball: base form; 3 differences (draft model)
