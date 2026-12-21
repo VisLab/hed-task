@@ -537,8 +537,9 @@
       "author_task_names": [],
       "tasks": [
         {
-          "does": "In the task recordings the participant hears frequent standard tones and rare target tones and mentally counts the targets; other recordings are eyes-closed and eyes-open rest.",
+          "does": "Hears frequent standard tones and rare target tones and silently counts the targets.",
           "game_type": "respond_to_rule",
+          "where": "the task recordings",
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_oddball",
@@ -547,8 +548,31 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The single empty label covers three conditions: eyes-closed rest and eyes-open rest (hold_state) and an auditory oddball with silent counting (respond_to_rule). Game type given for the task condition; the rest runs would be hold_state.",
-          "history": []
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Rests with eyes closed, and with eyes open.",
+          "game_type": "hold_state",
+          "where": "the rest recordings",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -811,7 +835,29 @@
       ],
       "tasks": [
         {
-          "does": "Looks at one of three cued flickering stimuli for 5 s while standing, walking or running on a treadmill.",
+          "does": "Looks at one of three cued flickering stimuli for 5 s while standing still.",
+          "game_type": "respond_to_rule",
+          "where": "the standing condition",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The cue procedure is not spelled out. Taken as separate conditions; that they are separate blocks is a guess.",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "respond_to_rule; produce_movement",
+              "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; produce_movement",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Looks at one of three cued flickering stimuli for 5 s while walking or running on a treadmill.",
           "game_type": "respond_to_rule",
           "combined_with": [
             {
@@ -819,16 +865,22 @@
               "how": "throughout"
             }
           ],
+          "where": "the walking and running conditions",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The cue procedure is not spelled out; walking or running is a concurrent movement condition.",
+          "notes": "The cue procedure is not spelled out. Taken as separate conditions; that they are separate blocks is a guess.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "respond_to_rule; produce_movement",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; produce_movement",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
             }
           ]
         }
@@ -1062,13 +1114,7 @@
       "tasks": [
         {
           "does": "Views natural images for 300 ms each in a rapid stream and presses space when an image repeats the one just before.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "study_then_test",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "study_then_test",
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
@@ -1077,12 +1123,17 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": "Picking out a repeat of the image just before could also be read as respond_to_rule with the reference held in mind (Kay, 'C and R provisional', 2026-12-21); kept study_then_test.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "experience_passively; study_then_test",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; study_then_test",
+              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (Kay, 'B+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -1108,13 +1159,7 @@
       "tasks": [
         {
           "does": "Views object images for 100 ms each in a rapid stream and presses a button when a Woody character catch image appears.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
@@ -1129,6 +1174,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -1412,14 +1462,55 @@
       ],
       "tasks": [
         {
-          "does": "On a cue, performs one of five mental tasks for 7 s without moving: word association, mental subtraction, spatial navigation, right-hand or feet motor imagery.",
+          "does": "On a cue, imagines moving the right hand or the feet, or imagines moving through a familiar space, for 7 s without moving.",
           "game_type": "imagine_action",
+          "where": "the motor imagery and spatial navigation trials",
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "The five mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "On a cue, subtracts in the head for 7 s without moving or answering aloud.",
+          "game_type": "solve_problem",
+          "where": "the mental subtraction trials",
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The five mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "On a cue, silently produces associated words for 7 s without moving.",
+          "game_type": "respond_to_rule",
+          "where": "the word association trials",
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The five mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -1522,9 +1613,9 @@
       ],
       "tasks": [
         {
-          "does": "Watches an educational video and then answers factual multiple-choice questions about it; in another session rewatches it while silently counting backwards by 7.",
+          "does": "Watches an educational video, then answers factual multiple-choice questions about it.",
           "game_type": "study_then_test",
-          "where": "session 1 is watch then answer multiple-choice questions",
+          "where": "session 1",
           "author_task_names": [
             "stim01",
             "stim02",
@@ -1534,40 +1625,24 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Label is one video; session 1 is watch then answer multiple-choice questions (study_then_test), session 2 is rewatching while silently counting backwards by 7 with no test (experience_passively with mental arithmetic).",
+          "notes": "Each label is one video.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "study_then_test; experience_passively",
               "why": "split by the converter from 3 table rows; in turn, from the word 'session' in the note."
-            }
-          ]
-        },
-        {
-          "does": "Watches an educational video and then answers factual multiple-choice questions about it; in another session rewatches it while silently counting backwards by 7.",
-          "game_type": "experience_passively",
-          "where": "session 2 is rewatching while silently counting backwards by 7 with no test",
-          "author_task_names": [
-            "stim01",
-            "stim02",
-            "stim03"
-          ],
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "Label is one video; session 1 is watch then answer multiple-choice questions (study_then_test), session 2 is rewatching while silently counting backwards by 7 with no test (experience_passively with mental arithmetic).",
-          "history": [
+            },
             {
-              "date": "2026-12-20",
+              "date": "2026-12-21",
               "was": "study_then_test; experience_passively",
-              "why": "split by the converter from 3 table rows; in turn, from the word 'session' in the note."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
             }
           ]
         },
         {
-          "does": "Watches an educational video attentively without being tested on it; in another session rewatches it while silently counting backwards by 7.",
+          "does": "Watches an educational video attentively without being tested on it.",
           "game_type": "experience_passively",
+          "where": "session 1",
           "author_task_names": [
             "stim04",
             "stim05",
@@ -1578,7 +1653,41 @@
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
           "notes": "Methods say only the second video set (stim01-03) was tested, so these videos look like plain viewing, but the README summary says questions followed each video; experience_passively vs study_then_test.",
-          "history": []
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Rewatches the video while silently counting backwards by 7, with no test.",
+          "game_type": "experience_passively",
+          "combined_with": [
+            {
+              "game_type": "solve_problem",
+              "how": "throughout"
+            }
+          ],
+          "where": "session 2",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Each label is one video.",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "study_then_test; experience_passively",
+              "why": "split by the converter from 3 table rows; in turn, from the word 'session' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; experience_passively",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -1656,14 +1765,44 @@
       "author_task_names": [],
       "tasks": [
         {
-          "does": "The participant watches five educational videos and answers factual multiple-choice questions about each afterward; in a second session they rewatch while silently counting backwards by 7, with no test.",
+          "does": "Watches five educational videos and answers factual multiple-choice questions about each afterward.",
           "game_type": "study_then_test",
+          "where": "session 1",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Session 1 is study_then_test; session 2 (watch while counting backwards, no test) is closer to experience_passively combined with a mental arithmetic job (solve_problem). Both sessions share the empty label.",
-          "history": []
+          "notes": "Both sessions share the empty label.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Rewatches the videos while silently counting backwards by 7, with no test.",
+          "game_type": "experience_passively",
+          "combined_with": [
+            {
+              "game_type": "solve_problem",
+              "how": "throughout"
+            }
+          ],
+          "where": "session 2",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Both sessions share the empty label.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -2544,14 +2683,38 @@
       ],
       "tasks": [
         {
-          "does": "On a cue the participant makes or, in a separate session, imagines a sustained right-arm movement (elbow flexion or extension, supination, pronation, hand open or close) or rests.",
-          "game_type": "imagine_action",
+          "does": "On a cue makes a sustained right-arm movement (elbow flexion or extension, supination, pronation, hand open or close) or rests.",
+          "game_type": "produce_movement",
+          "where": "session movement_execution",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "One label covers a movement execution session (produce_movement) and a motor imagery session (imagine_action); sessions are named movement_execution and motor_imagery.",
-          "history": []
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "On a cue imagines the same movements, or rests.",
+          "game_type": "imagine_action",
+          "where": "session motor_imagery",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -3576,14 +3739,44 @@
       ],
       "tasks": [
         {
-          "does": "Rest blocks and blocks of the MATB-II multitasking simulation at three difficulty levels are recorded under this label.",
+          "does": "Rests.",
           "game_type": "hold_state",
+          "where": "the rest blocks",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The label covers both resting-state blocks (hold_state) and MATB-II blocks (tracking plus monitoring, keep_control with respond_to_rule); they are separate blocks, not one combined game. The old name match gave hedtsk_rest, which the first pass did not take.",
-          "history": []
+          "notes": "The old name match gave hedtsk_rest, which the first pass did not take.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "hold_state",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Does the MATB-II multitasking simulation, tracking while monitoring, at three difficulty levels.",
+          "game_type": "keep_control",
+          "combined_with": [
+            {
+              "game_type": "respond_to_rule",
+              "how": "throughout"
+            }
+          ],
+          "where": "the MATB-II blocks",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "hold_state",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -3870,14 +4063,9 @@
       ],
       "tasks": [
         {
-          "does": "Brain Invaders played in pairs: symbols flash in groups of six and each player attends to the target alien to destroy it; solo and collaboration conditions.",
+          "does": "Plays Brain Invaders alone: symbols flash in groups of six and the player attends to the target alien to destroy it.",
           "game_type": "respond_to_rule",
-          "combined_with": [
-            {
-              "game_type": "interact_with_agent",
-              "how": "throughout"
-            }
-          ],
+          "where": "the solo conditions",
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_oddball",
@@ -3886,12 +4074,49 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Collaboration condition: two players control the game together; solo conditions are one player.",
+          "notes": "",
           "history": [
             {
               "date": "2026-12-20",
               "was": "respond_to_rule; interact_with_agent",
               "why": "drafted by the converter from one table row; at once, from the word 'together' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; interact_with_agent",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Plays Brain Invaders with a partner: symbols flash in groups of six and the two players attend to the target alien together to destroy it.",
+          "game_type": "respond_to_rule",
+          "combined_with": [
+            {
+              "game_type": "interact_with_agent",
+              "how": "throughout"
+            }
+          ],
+          "where": "the collaboration condition",
+          "basis": "same_kind",
+          "same_kind_as": {
+            "hedtsk_id": "hedtsk_oddball",
+            "paper_model": null
+          },
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "respond_to_rule; interact_with_agent",
+              "why": "drafted by the converter from one table row; at once, from the word 'together' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; interact_with_agent",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
             }
           ]
         }
@@ -5280,36 +5505,52 @@
       ],
       "tasks": [
         {
-          "does": "Watches an educational video and later answers factual multiple-choice questions about it; in a second session rewatches it while silently counting backwards by 7, with no test.",
+          "does": "Watches an educational video and later answers factual multiple-choice questions about it.",
           "game_type": "study_then_test",
-          "where": "session 1 is watch then answer multiple-choice questions",
+          "where": "session 1",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Label is one video; session 1 is watch then answer multiple-choice questions (study_then_test), session 2 is rewatching while silently counting backwards by 7 with no test (experience_passively with mental arithmetic).",
+          "notes": "Each label is one video.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "study_then_test; experience_passively",
               "why": "split by the converter from 5 table rows; in turn, from the word 'session' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; experience_passively",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
             }
           ]
         },
         {
-          "does": "Watches an educational video and later answers factual multiple-choice questions about it; in a second session rewatches it while silently counting backwards by 7, with no test.",
+          "does": "Rewatches the video while silently counting backwards by 7, with no test.",
           "game_type": "experience_passively",
-          "where": "session 2 is rewatching while silently counting backwards by 7 with no test",
+          "combined_with": [
+            {
+              "game_type": "solve_problem",
+              "how": "throughout"
+            }
+          ],
+          "where": "session 2",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Label is one video; session 1 is watch then answer multiple-choice questions (study_then_test), session 2 is rewatching while silently counting backwards by 7 with no test (experience_passively with mental arithmetic).",
+          "notes": "Each label is one video.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "study_then_test; experience_passively",
               "why": "split by the converter from 5 table rows; in turn, from the word 'session' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; experience_passively",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
             }
           ]
         }
@@ -5354,36 +5595,52 @@
       ],
       "tasks": [
         {
-          "does": "Watches an educational video knowing it will be tested, then answers factual multiple-choice questions; in a second session rewatches it while silently counting backwards by 7, with no test.",
+          "does": "Watches an educational video knowing it will be tested, then answers factual multiple-choice questions.",
           "game_type": "study_then_test",
-          "where": "session 1 is watch then answer multiple-choice questions",
+          "where": "session 1",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Label is one video; session 1 is watch then answer multiple-choice questions (study_then_test), session 2 is rewatching while silently counting backwards by 7 with no test (experience_passively with mental arithmetic).",
+          "notes": "Each label is one video.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "study_then_test; experience_passively",
               "why": "split by the converter from 6 table rows; in turn, from the word 'session' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; experience_passively",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
             }
           ]
         },
         {
-          "does": "Watches an educational video knowing it will be tested, then answers factual multiple-choice questions; in a second session rewatches it while silently counting backwards by 7, with no test.",
+          "does": "Rewatches the video while silently counting backwards by 7, with no test.",
           "game_type": "experience_passively",
-          "where": "session 2 is rewatching while silently counting backwards by 7 with no test",
+          "combined_with": [
+            {
+              "game_type": "solve_problem",
+              "how": "throughout"
+            }
+          ],
+          "where": "session 2",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Label is one video; session 1 is watch then answer multiple-choice questions (study_then_test), session 2 is rewatching while silently counting backwards by 7 with no test (experience_passively with mental arithmetic).",
+          "notes": "Each label is one video.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "study_then_test; experience_passively",
               "why": "split by the converter from 6 table rows; in turn, from the word 'session' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; experience_passively",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
             }
           ]
         }
@@ -5857,24 +6114,46 @@
       ],
       "tasks": [
         {
-          "does": "The participant performs or imagines upper-limb rehabilitation exercises under several paradigms; the label is the imagery task but the sources do not separate imagined from executed runs.",
+          "does": "Imagines upper-limb rehabilitation exercises under several paradigms.",
           "game_type": "imagine_action",
-          "combined_with": [
-            {
-              "game_type": "produce_movement",
-              "how": "throughout"
-            }
-          ],
+          "where": "the imagery runs",
           "basis": "first_pass",
-          "confidence": "medium",
+          "confidence": "low",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Sources say performed/imagined; the multi-paradigm protocol may include real movement runs, which would be produce_movement.",
+          "notes": "The sources say performed or imagined but do not separate imagined from executed runs; separate runs are a guess.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "imagine_action; produce_movement",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; produce_movement",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Performs the same upper-limb rehabilitation exercises.",
+          "game_type": "produce_movement",
+          "where": "the movement runs, if any",
+          "basis": "first_pass",
+          "confidence": "low",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The sources say performed or imagined but do not separate imagined from executed runs; separate runs are a guess.",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "imagine_action; produce_movement",
+              "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; produce_movement",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
             }
           ]
         }
@@ -6312,8 +6591,9 @@
       ],
       "tasks": [
         {
-          "does": "On cues performs one of three mental tasks without moving: kinesthetic imagery of the non-dominant hand, mental subtraction, or generating words from a letter; feedback is sham (BrainHero interface).",
+          "does": "On a cue, imagines moving the non-dominant hand (kinesthetic imagery) without moving; feedback is sham (BrainHero interface).",
           "game_type": "imagine_action",
+          "where": "the motor imagery trials",
           "author_task_names": [
             "AcquisitionBH"
           ],
@@ -6321,12 +6601,59 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
         },
         {
-          "does": "On cues performs one of three mental tasks without moving: kinesthetic imagery of the non-dominant hand, mental subtraction, or generating words from a letter; feedback is sham (Graz interface).",
+          "does": "On a cue, subtracts in the head without moving or answering aloud; feedback is sham (BrainHero interface).",
+          "game_type": "solve_problem",
+          "where": "the mental subtraction trials",
+          "author_task_names": [
+            "AcquisitionBH"
+          ],
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "On a cue, silently generates words beginning with a given letter; feedback is sham (BrainHero interface).",
+          "game_type": "respond_to_rule",
+          "where": "the word generation trials",
+          "author_task_names": [
+            "AcquisitionBH"
+          ],
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "On a cue, imagines moving the non-dominant hand (kinesthetic imagery) without moving; feedback is sham (Graz interface).",
           "game_type": "imagine_action",
+          "where": "the motor imagery trials",
           "author_task_names": [
             "AcquisitionGraz"
           ],
@@ -6334,8 +6661,54 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "On a cue, subtracts in the head without moving or answering aloud; feedback is sham (Graz interface).",
+          "game_type": "solve_problem",
+          "where": "the mental subtraction trials",
+          "author_task_names": [
+            "AcquisitionGraz"
+          ],
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "On a cue, silently generates words beginning with a given letter; feedback is sham (Graz interface).",
+          "game_type": "respond_to_rule",
+          "where": "the word generation trials",
+          "author_task_names": [
+            "AcquisitionGraz"
+          ],
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
         },
         {
           "does": "Rests with eyes closed.",
@@ -6372,8 +6745,9 @@
           "history": []
         },
         {
-          "does": "On cues performs one of three mental tasks without moving: kinesthetic imagery of the non-dominant hand, mental subtraction, or generating words from a letter; real feedback via the BrainHero interface.",
+          "does": "On a cue, imagines moving the non-dominant hand (kinesthetic imagery) without moving; real feedback via the BrainHero interface.",
           "game_type": "imagine_action",
+          "where": "the motor imagery trials",
           "author_task_names": [
             "OnlineRawBH"
           ],
@@ -6381,12 +6755,59 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
         },
         {
-          "does": "On cues performs one of three mental tasks without moving: kinesthetic imagery of the non-dominant hand, mental subtraction, or generating words from a letter; real feedback via the Graz interface.",
+          "does": "On a cue, subtracts in the head without moving or answering aloud; real feedback via the BrainHero interface.",
+          "game_type": "solve_problem",
+          "where": "the mental subtraction trials",
+          "author_task_names": [
+            "OnlineRawBH"
+          ],
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "On a cue, silently generates words beginning with a given letter; real feedback via the BrainHero interface.",
+          "game_type": "respond_to_rule",
+          "where": "the word generation trials",
+          "author_task_names": [
+            "OnlineRawBH"
+          ],
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "On a cue, imagines moving the non-dominant hand (kinesthetic imagery) without moving; real feedback via the Graz interface.",
           "game_type": "imagine_action",
+          "where": "the motor imagery trials",
           "author_task_names": [
             "OnlineRawGraz"
           ],
@@ -6394,8 +6815,54 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "On a cue, subtracts in the head without moving or answering aloud; real feedback via the Graz interface.",
+          "game_type": "solve_problem",
+          "where": "the mental subtraction trials",
+          "author_task_names": [
+            "OnlineRawGraz"
+          ],
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "On a cue, silently generates words beginning with a given letter; real feedback via the Graz interface.",
+          "game_type": "respond_to_rule",
+          "where": "the word generation trials",
+          "author_task_names": [
+            "OnlineRawGraz"
+          ],
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The three mental tasks are cued in random order within the same runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -6480,22 +6947,12 @@
         {
           "does": "For three right-hand movements (open/close, wrist rotation, finger tapping) the participant rests, imagines the movement, then actually performs it, each 6 s after a fixation cross.",
           "game_type": "imagine_action",
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "Rest, imagery and execution phases run as a triplet in the same recording; imagery is the main labelled task.",
-          "history": [
+          "combined_with": [
             {
-              "date": "2026-12-20",
-              "was": "imagine_action; produce_movement",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "game_type": "produce_movement",
+              "how": "inserted"
             }
-          ]
-        },
-        {
-          "does": "For three right-hand movements (open/close, wrist rotation, finger tapping) the participant rests, imagines the movement, then actually performs it, each 6 s after a fixation cross.",
-          "game_type": "produce_movement",
+          ],
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -6506,6 +6963,11 @@
               "date": "2026-12-20",
               "was": "imagine_action; produce_movement",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; produce_movement",
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -6956,22 +7418,12 @@
         {
           "does": "Sees an image of a precision pinch or closed fist and imagines and prepares that grip; overt execution follows a later auditory go cue, outside the released interval.",
           "game_type": "imagine_action",
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+          "combined_with": [
             {
-              "date": "2026-12-20",
-              "was": "imagine_action; produce_movement",
-              "why": "split by the converter from one table row; in turn, from the word 'follows' in the note."
+              "game_type": "produce_movement",
+              "how": "inserted"
             }
-          ]
-        },
-        {
-          "does": "Sees an image of a precision pinch or closed fist and imagines and prepares that grip; overt execution follows a later auditory go cue, outside the released interval.",
-          "game_type": "produce_movement",
+          ],
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -6982,6 +7434,11 @@
               "date": "2026-12-20",
               "was": "imagine_action; produce_movement",
               "why": "split by the converter from one table row; in turn, from the word 'follows' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; produce_movement",
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -7769,14 +8226,44 @@
       ],
       "tasks": [
         {
-          "does": "Rest blocks and blocks of the MATB-II multitasking simulation at three difficulty levels are recorded under this label.",
+          "does": "Rests.",
           "game_type": "hold_state",
+          "where": "the rest blocks",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The label covers both resting-state blocks (hold_state) and MATB-II blocks (tracking plus monitoring, keep_control with respond_to_rule); they are separate blocks, not one combined game. The old name match gave hedtsk_rest, which the first pass did not take.",
-          "history": []
+          "notes": "The old name match gave hedtsk_rest, which the first pass did not take.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "hold_state",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Does the MATB-II multitasking simulation, tracking while monitoring, at three difficulty levels.",
+          "game_type": "keep_control",
+          "combined_with": [
+            {
+              "game_type": "respond_to_rule",
+              "how": "throughout"
+            }
+          ],
+          "where": "the MATB-II blocks",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "hold_state",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -7975,13 +8462,7 @@
         },
         {
           "does": "Listens to a 1 kHz tone amplitude-modulated at 4 or 6 Hz for 2 s per trial; on about 10% of trials the fixation cross changes colour and a key press is required.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "author_task_names": [
             "ssaep"
           ],
@@ -7995,18 +8476,17 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         },
         {
           "does": "Watches a vertical grating flickering at 4 or 6 Hz for 2 s per trial; on about 10% of trials the fixation cross changes colour and a key press is required.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "author_task_names": [
             "ssvep"
           ],
@@ -8020,6 +8500,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -8146,8 +8631,9 @@
           "history": []
         },
         {
-          "does": "In cued 2-3 s blocks, moves the hand or tongue in some runs and only imagines the movement kinesthetically in others.",
+          "does": "In cued 2-3 s blocks, imagines moving the hand or tongue kinesthetically, without moving.",
           "game_type": "imagine_action",
+          "where": "the imagery runs",
           "author_task_names": [
             "imagerybasic"
           ],
@@ -8155,46 +8641,40 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The label holds both actual-movement and imagery runs; imagery is taken as the main game.",
+          "notes": "",
           "history": [
             {
               "date": "2026-12-20",
               "was": "imagine_action; produce_movement",
               "why": "split by the converter from one table row; in turn, from the word 'in some runs' in the note."
-            }
-          ]
-        },
-        {
-          "does": "In cued 2-3 s blocks, moves the hand or tongue in some runs and only imagines the movement kinesthetically in others.",
-          "game_type": "produce_movement",
-          "author_task_names": [
-            "imagerybasic"
-          ],
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "The label holds both actual-movement and imagery runs; imagery is taken as the main game.",
-          "history": [
+            },
             {
-              "date": "2026-12-20",
+              "date": "2026-12-21",
               "was": "imagine_action; produce_movement",
-              "why": "split by the converter from one table row; in turn, from the word 'in some runs' in the note."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The movement runs of imagerybasic are the task of motorbasic, so the two are merged."
             }
           ]
         },
         {
           "does": "Moves the hand or tongue in cued 2-3 s blocks alternating with rest.",
           "game_type": "produce_movement",
+          "where": "the movement runs of imagerybasic, and all of motorbasic",
           "author_task_names": [
+            "imagerybasic",
             "motorbasic"
           ],
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "imagerybasic holds movement runs and imagery runs; its movement runs are this task.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The movement runs of imagerybasic are the task of motorbasic, so the two are merged."
+            }
+          ]
         },
         {
           "does": "Reads aloud a list of 40 nouns three times, then generates a verb for each noun three times.",
@@ -10032,24 +10512,46 @@
       ],
       "tasks": [
         {
-          "does": "The patient alternates between finding a T among Ls and reporting whether it is in the upper or lower half, and answering yes or no to statements about their own past.",
+          "does": "Finds a T among Ls and reports whether it is in the upper or lower half.",
           "game_type": "respond_to_rule",
-          "combined_with": [
-            {
-              "game_type": "recall_from_life",
-              "how": "interleaved"
-            }
-          ],
+          "where": "the search trials",
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The old name match gave hedtsk_attention_network, which the first pass did not take.",
+          "notes": "The two kinds of trial alternate within the runs. The old name match gave hedtsk_attention_network, which the first pass did not take.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "respond_to_rule; recall_from_life",
               "why": "drafted by the converter from one table row; at once, from the word 'alternates' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; recall_from_life",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "Answers yes or no to statements about their own past.",
+          "game_type": "recall_from_life",
+          "where": "the autobiographical trials",
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The two kinds of trial alternate within the runs.",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "respond_to_rule; recall_from_life",
+              "why": "drafted by the converter from one table row; at once, from the word 'alternates' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; recall_from_life",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
             }
           ]
         }
@@ -10194,14 +10696,9 @@
           ]
         },
         {
-          "does": "Following on-screen cues, executes or imagines right-arm reaching.",
+          "does": "Following on-screen cues, executes (attempts) right-arm reaching.",
           "game_type": "produce_movement",
-          "combined_with": [
-            {
-              "game_type": "imagine_action",
-              "how": "interleaved"
-            }
-          ],
+          "where": "the executed trials",
           "author_task_names": [
             "mappingre"
           ],
@@ -10215,18 +10712,43 @@
               "date": "2026-12-20",
               "was": "produce_movement; imagine_action",
               "why": "drafted by the converter from one table row; at once, from the word 'mix' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement; imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
             }
           ]
         },
         {
-          "does": "Following on-screen cues, executes or imagines reaching and wrist extension together.",
-          "game_type": "produce_movement",
-          "combined_with": [
-            {
-              "game_type": "imagine_action",
-              "how": "throughout"
-            }
+          "does": "Following on-screen cues, imagines right-arm reaching.",
+          "game_type": "imagine_action",
+          "where": "the imagined trials",
+          "author_task_names": [
+            "mappingre"
           ],
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Runs mix executed (attempted, tetraplegia) and imagined trials; label suffix meanings (re reach, we wrist extension, dt one executed and one imagined) are inferred from the README.",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "produce_movement; imagine_action",
+              "why": "drafted by the converter from one table row; at once, from the word 'mix' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement; imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "Following on-screen cues, executes (attempts) reaching and wrist extension together.",
+          "game_type": "produce_movement",
+          "where": "the executed trials",
           "author_task_names": [
             "mappingrewe"
           ],
@@ -10240,18 +10762,43 @@
               "date": "2026-12-20",
               "was": "produce_movement; imagine_action",
               "why": "drafted by the converter from one table row; at once, from the word 'together' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement; imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
             }
           ]
         },
         {
-          "does": "Following on-screen cues, executes or imagines right wrist extension.",
-          "game_type": "produce_movement",
-          "combined_with": [
-            {
-              "game_type": "imagine_action",
-              "how": "interleaved"
-            }
+          "does": "Following on-screen cues, imagines reaching and wrist extension together.",
+          "game_type": "imagine_action",
+          "where": "the imagined trials",
+          "author_task_names": [
+            "mappingrewe"
           ],
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Runs mix executed (attempted, tetraplegia) and imagined trials; label suffix meanings (re reach, we wrist extension, dt one executed and one imagined) are inferred from the README.",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "produce_movement; imagine_action",
+              "why": "drafted by the converter from one table row; at once, from the word 'together' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement; imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "Following on-screen cues, executes (attempts) right wrist extension.",
+          "game_type": "produce_movement",
+          "where": "the executed trials",
           "author_task_names": [
             "mappingwe"
           ],
@@ -10265,18 +10812,43 @@
               "date": "2026-12-20",
               "was": "produce_movement; imagine_action",
               "why": "drafted by the converter from one table row; at once, from the word 'mix' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement; imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
             }
           ]
         },
         {
-          "does": "Executes or imagines a cued arm or hand movement; the movement named by wlgr is not explained.",
-          "game_type": "produce_movement",
-          "combined_with": [
-            {
-              "game_type": "imagine_action",
-              "how": "throughout"
-            }
+          "does": "Following on-screen cues, imagines right wrist extension.",
+          "game_type": "imagine_action",
+          "where": "the imagined trials",
+          "author_task_names": [
+            "mappingwe"
           ],
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Runs mix executed (attempted, tetraplegia) and imagined trials; label suffix meanings (re reach, we wrist extension, dt one executed and one imagined) are inferred from the README.",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "produce_movement; imagine_action",
+              "why": "drafted by the converter from one table row; at once, from the word 'mix' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement; imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "Executes (attempts) a cued arm or hand movement; the movement named by wlgr is not explained.",
+          "game_type": "produce_movement",
+          "where": "the executed trials",
           "author_task_names": [
             "mappingwlgr"
           ],
@@ -10284,12 +10856,42 @@
           "confidence": "low",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Label suffix wlgr is not explained in the sources.",
+          "notes": "Label suffix wlgr is not explained in the sources. That its runs mix executed and imagined trials, as the other mapping runs do, is a guess.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "produce_movement; imagine_action",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement; imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "Imagines a cued arm or hand movement; the movement named by wlgr is not explained.",
+          "game_type": "imagine_action",
+          "where": "the imagined trials",
+          "author_task_names": [
+            "mappingwlgr"
+          ],
+          "basis": "first_pass",
+          "confidence": "low",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Label suffix wlgr is not explained in the sources. That its runs mix executed and imagined trials, as the other mapping runs do, is a guess.",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "produce_movement; imagine_action",
+              "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement; imagine_action",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
             }
           ]
         }
@@ -19031,8 +19633,9 @@
       ],
       "tasks": [
         {
-          "does": "Sees 20 ms photographs and lifts a finger from a button for targets (an animal, or a probe image learned just before) and keeps pressing for non-targets.",
+          "does": "Sees 20 ms photographs and lifts a finger from a button when the photograph shows an animal, and keeps pressing otherwise.",
           "game_type": "respond_to_rule",
+          "where": "the animal categorization trials",
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_go_no_go",
@@ -19041,8 +19644,31 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The label covers two alternating tasks: animal categorization (respond_to_rule) and recognition of a studied probe image (study_then_test).",
-          "history": []
+          "notes": "The label covers two alternating tasks.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Sees 20 ms photographs and lifts a finger from a button when the photograph is the probe image learned just before, and keeps pressing otherwise.",
+          "game_type": "study_then_test",
+          "where": "the recognition trials",
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "The label covers two alternating tasks.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -21509,14 +22135,55 @@
       ],
       "tasks": [
         {
-          "does": "Performs three cross-species tasks in one label, apparently a 5-choice continuous performance task, a probabilistic learning task and a progressive-ratio breakpoint task.",
+          "does": "Does a 5-choice continuous performance task, as far as the label tells.",
           "game_type": "respond_to_rule",
+          "where": "the 5C-CPT part",
           "basis": "first_pass",
           "confidence": "low",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "One label covers three different tasks; README gives no procedure. 5C-CPT is respond_to_rule, probabilistic learning is choose_for_payoff, progressive ratio is effort for reward.",
-          "history": []
+          "notes": "One label covers three tasks; README gives no procedure.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Does a probabilistic learning task, as far as the label tells.",
+          "game_type": "choose_for_payoff",
+          "where": "the probabilistic learning part",
+          "basis": "first_pass",
+          "confidence": "low",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "One label covers three tasks; README gives no procedure.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Does a progressive-ratio breakpoint task, working for a reward whose effort cost rises, as far as the label tells.",
+          "game_type": "choose_for_payoff",
+          "where": "the progressive-ratio part",
+          "basis": "first_pass",
+          "confidence": "low",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "One label covers three tasks; README gives no procedure. The note called this task effort for reward and named no game; choose_for_payoff (whether the reward is worth the rising effort) is a guess.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -21874,22 +22541,6 @@
       "tasks": [
         {
           "does": "Listens to frequency-tagged spoken phrases; afterwards judges whether test sentences were in the audio.",
-          "game_type": "experience_passively",
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
-            {
-              "date": "2026-12-20",
-              "was": "experience_passively; study_then_test",
-              "why": "split by the converter from one table row; in turn, from the word 'afterwards' in the note."
-            }
-          ]
-        },
-        {
-          "does": "Listens to frequency-tagged spoken phrases; afterwards judges whether test sentences were in the audio.",
           "game_type": "study_then_test",
           "basis": "first_pass",
           "confidence": "medium",
@@ -21901,6 +22552,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; study_then_test",
               "why": "split by the converter from one table row; in turn, from the word 'afterwards' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; study_then_test",
+              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (Kay, 'B+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -22445,13 +23101,7 @@
       "tasks": [
         {
           "does": "Watches streams of object images at 10 per second while pressing a button when the fixation point changes colour.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
@@ -22462,6 +23112,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -22800,8 +23455,9 @@
       ],
       "tasks": [
         {
-          "does": "Classifies single object images as alive or not alive within 1 s; in another part watches rapid image streams and presses when the fixation cross changes colour.",
+          "does": "Classifies single object images as alive or not alive within 1 s.",
           "game_type": "respond_to_rule",
+          "where": "the classification part",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -22812,12 +23468,18 @@
               "date": "2026-12-20",
               "was": "respond_to_rule; experience_passively",
               "why": "split by the converter from one table row; in turn, from the word 'in another part' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; experience_passively",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         },
         {
-          "does": "Classifies single object images as alive or not alive within 1 s; in another part watches rapid image streams and presses when the fixation cross changes colour.",
-          "game_type": "experience_passively",
+          "does": "Watches rapid image streams and presses when the fixation cross changes colour.",
+          "game_type": "respond_to_rule",
+          "where": "the RSVP part",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -22828,6 +23490,11 @@
               "date": "2026-12-20",
               "was": "respond_to_rule; experience_passively",
               "why": "split by the converter from one table row; in turn, from the word 'in another part' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; experience_passively",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -22859,8 +23526,9 @@
       ],
       "tasks": [
         {
-          "does": "Classifies single object images as can move or still within 1 s; in another part watches rapid image streams and presses when the fixation cross changes colour.",
+          "does": "Classifies single object images as can move or still within 1 s.",
           "game_type": "respond_to_rule",
+          "where": "the classification part",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -22871,12 +23539,18 @@
               "date": "2026-12-20",
               "was": "respond_to_rule; experience_passively",
               "why": "split by the converter from one table row; in turn, from the word 'in another part' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; experience_passively",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         },
         {
-          "does": "Classifies single object images as can move or still within 1 s; in another part watches rapid image streams and presses when the fixation cross changes colour.",
-          "game_type": "experience_passively",
+          "does": "Watches rapid image streams and presses when the fixation cross changes colour.",
+          "game_type": "respond_to_rule",
+          "where": "the RSVP part",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -22887,6 +23561,11 @@
               "date": "2026-12-20",
               "was": "respond_to_rule; experience_passively",
               "why": "split by the converter from one table row; in turn, from the word 'in another part' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; experience_passively",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -22918,14 +23597,38 @@
       ],
       "tasks": [
         {
-          "does": "Sees and hears audiovisual sequences and judges either causality or temporal order; some blocks are passive auditory or visual localizers.",
+          "does": "Sees and hears audiovisual sequences and judges either causality or temporal order.",
           "game_type": "respond_to_rule",
+          "where": "the judgment blocks",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Mixed blocks: judgment blocks (respond_to_rule; causality judgment is partly a subjective report) and passive localizer blocks (experience_passively).",
-          "history": []
+          "notes": "The causality judgment is partly a subjective report.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Sees or hears passive auditory or visual localizer sequences.",
+          "game_type": "experience_passively",
+          "where": "the localizer blocks",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -23291,12 +23994,6 @@
         {
           "does": "Watches streams of object images at 5 or 20 Hz, looking for target images (boats or stars), and reports how many targets appeared in the stream.",
           "game_type": "respond_to_rule",
-          "combined_with": [
-            {
-              "game_type": "experience_passively",
-              "how": "throughout"
-            }
-          ],
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
@@ -23311,6 +24008,11 @@
               "date": "2026-12-20",
               "was": "respond_to_rule; experience_passively",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; experience_passively",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -23493,33 +24195,79 @@
       ],
       "tasks": [
         {
-          "does": "Electrode-type session holding all tasks: eyes open/closed rest, silently counting deviant tones while standing or walking, and walking with an experimenter naturally, blinded or synchronizing steps.",
-          "game_type": "respond_to_rule",
-          "author_task_names": [
-            "act"
-          ],
+          "does": "Rests with eyes open, then with eyes closed.",
+          "game_type": "hold_state",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Label names the electrode type (active), not a task; the session mixes hold_state, respond_to_rule (oddball count) and produce_movement (step synchronization).",
-          "history": []
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         },
         {
-          "does": "Electrode-type session holding all tasks: eyes open/closed rest, silently counting deviant tones while standing or walking, and walking with an experimenter naturally, blinded or synchronizing steps.",
+          "does": "Silently counts deviant tones while standing.",
           "game_type": "respond_to_rule",
-          "author_task_names": [
-            "pas"
-          ],
+          "where": "the standing blocks",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Label names the electrode type (passive), not a task; same mix of tasks as the act session.",
-          "history": []
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Silently counts deviant tones while walking.",
+          "game_type": "respond_to_rule",
+          "combined_with": [
+            {
+              "game_type": "produce_movement",
+              "how": "throughout"
+            }
+          ],
+          "where": "the walking blocks",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Walks with an experimenter, naturally, blinded, or synchronizing steps.",
+          "game_type": "produce_movement",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
-      "notes": ""
+      "notes": "The names act and pas name the electrode type (active, passive), not a task; both sessions hold the same four tasks."
     },
     {
       "dataset_id": "hedds_cannard_2022_trance_channeling_eeg",
@@ -24516,13 +25264,7 @@
       "tasks": [
         {
           "does": "The participant fixates and watches for a fixation color change while bar stimuli sweep across the screen.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "author_task_names": [
             "prf"
           ],
@@ -24536,18 +25278,17 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         },
         {
           "does": "The participant fixates and watches for a fixation color change while color images of bodies, buildings, faces, objects, scenes and scrambled images are flashed.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "author_task_names": [
             "sixcatlocdiffisi",
             "sixcatlocisidiff",
@@ -24563,18 +25304,17 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from 3 table rows; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         },
         {
           "does": "The participant fixates and watches for a fixation color change while gratings, patterns and filtered faces, letters and houses are flashed.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "author_task_names": [
             "soc"
           ],
@@ -24588,18 +25328,17 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         },
         {
           "does": "The participant fixates and watches for a fixation color change while patterns varying in contrast and density are flashed.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "author_task_names": [
             "spatialpattern"
           ],
@@ -24613,18 +25352,17 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         },
         {
           "does": "The participant fixates and watches for a fixation color change while patterns are shown for varied durations or in pairs with varied gaps.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "author_task_names": [
             "temporalpattern"
           ],
@@ -24638,6 +25376,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -24782,12 +25525,6 @@
         {
           "does": "Watches streams of rotated object images at 5 or 20 Hz and presses a button when a target appears.",
           "game_type": "respond_to_rule",
-          "combined_with": [
-            {
-              "game_type": "experience_passively",
-              "how": "throughout"
-            }
-          ],
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
@@ -24802,6 +25539,11 @@
               "date": "2026-12-20",
               "was": "respond_to_rule; experience_passively",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; experience_passively",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -25040,22 +25782,12 @@
         {
           "does": "Listens to a spoken Spanish sentence, then silently repeats it in the mind without moving.",
           "game_type": "imagine_action",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+          "combined_with": [
             {
-              "date": "2026-12-20",
-              "was": "imagine_action; experience_passively",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "game_type": "experience_passively",
+              "how": "inserted"
             }
-          ]
-        },
-        {
-          "does": "Listens to a spoken Spanish sentence, then silently repeats it in the mind without moving.",
-          "game_type": "experience_passively",
+          ],
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
@@ -25066,6 +25798,11 @@
               "date": "2026-12-20",
               "was": "imagine_action; experience_passively",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; experience_passively",
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -25138,24 +25875,46 @@
       ],
       "tasks": [
         {
-          "does": "Perceives a picture, written word or sound of a guitar, flower or penguin, or imagines one on cue.",
-          "game_type": "imagine_action",
-          "combined_with": [
-            {
-              "game_type": "experience_passively",
-              "how": "throughout"
-            }
-          ],
+          "does": "Perceives a picture, written word or sound of a guitar, flower or penguin.",
+          "game_type": "experience_passively",
+          "where": "the perception trials",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": "Whether the perception and imagery trials are mixed or in separate blocks is not stated.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "imagine_action; experience_passively",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; experience_passively",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "Imagines a guitar, flower or penguin on cue.",
+          "game_type": "imagine_action",
+          "where": "the imagery trials",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Whether the perception and imagery trials are mixed or in separate blocks is not stated.",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "imagine_action; experience_passively",
+              "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; experience_passively",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
             }
           ]
         }
@@ -25497,13 +26256,7 @@
       "tasks": [
         {
           "does": "Views fast streams of Gabor-like stimuli at 6.67 Hz or 20 Hz while watching for a change in the colour of the fixation point.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
@@ -25514,6 +26267,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -26454,14 +27212,37 @@
       ],
       "tasks": [
         {
-          "does": "Plays real table tennis, returning balls from a ball machine and from a human player; a standing baseline is also recorded.",
+          "does": "Plays real table tennis, returning balls from a ball machine and from a human player.",
           "game_type": "keep_control",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Continuous rally play fits keep_control; play against a human could be read as interact_with_agent; baseline is hold_state.",
-          "history": []
+          "notes": "Continuous rally play fits keep_control; play against a human could be read as interact_with_agent.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "keep_control",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Stands still for a baseline recording.",
+          "game_type": "hold_state",
+          "where": "the standing baseline",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "keep_control",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -26963,13 +27744,7 @@
       "tasks": [
         {
           "does": "The participant feels touches to their own fingers or watches videos of touch to another person's fingers; occasional target trials are to be detected.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -26980,6 +27755,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -28087,8 +28867,9 @@
       ],
       "tasks": [
         {
-          "does": "Fixates system status indicators that show or remove codes such as FA or OK, then reports after each trial which indicator showed what; in some blocks also answers math questions.",
+          "does": "Fixates system status indicators that show or remove codes such as FA or OK, then reports after each trial which indicator showed what.",
           "game_type": "study_then_test",
+          "where": "the blocks without math questions",
           "basis": "first_pass",
           "confidence": "low",
           "read_from": "nemar_mirror_2026_10_13",
@@ -28099,22 +28880,39 @@
               "date": "2026-12-20",
               "was": "study_then_test; respond_to_rule",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; respond_to_rule",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
             }
           ]
         },
         {
-          "does": "Fixates system status indicators that show or remove codes such as FA or OK, then reports after each trial which indicator showed what; in some blocks also answers math questions.",
-          "game_type": "respond_to_rule",
+          "does": "Does the same and also answers math questions.",
+          "game_type": "study_then_test",
+          "combined_with": [
+            {
+              "game_type": "respond_to_rule",
+              "how": "inserted"
+            }
+          ],
+          "where": "the blocks with math questions",
           "basis": "first_pass",
           "confidence": "low",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The old name match gave hedtsk_oddball, which the first pass did not take.",
+          "notes": "The old name match gave hedtsk_oddball, which the first pass did not take. Where the math questions fall in a trial is not stated.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "study_then_test; respond_to_rule",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; respond_to_rule",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -28891,14 +29689,38 @@
       "author_task_names": [],
       "tasks": [
         {
-          "does": "ICU burn patients rest with eyes closed or fixated, then receive a music-assisted relaxation session from a therapist, then are recorded again afterwards.",
-          "game_type": "experience_passively",
+          "does": "ICU burn patients rest with eyes closed or fixating, before and after the intervention.",
+          "game_type": "hold_state",
+          "where": "the pre and post phases",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The pre and post phases are rest (hold_state); the intervention phase is passive music relaxation. One label covers all three phases.",
-          "history": []
+          "notes": "One label covers all three phases.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "ICU burn patients receive a music-assisted relaxation session from a therapist.",
+          "game_type": "experience_passively",
+          "where": "the intervention phase",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "One label covers all three phases.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -29987,8 +30809,9 @@
       ],
       "tasks": [
         {
-          "does": "Parkinson patient sits at rest for 5 minutes, then holds the left forearm extended in a static posture, with pauses.",
+          "does": "Holds the left forearm extended in a static posture, with pauses.",
           "game_type": "produce_movement",
+          "where": "after the rest",
           "author_task_names": [
             "HoldL"
           ],
@@ -30002,31 +30825,18 @@
               "date": "2026-12-20",
               "was": "produce_movement; hold_state",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
-            }
-          ]
-        },
-        {
-          "does": "Parkinson patient sits at rest for 5 minutes, then holds the left forearm extended in a static posture, with pauses.",
-          "game_type": "hold_state",
-          "author_task_names": [
-            "HoldL"
-          ],
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+            },
             {
-              "date": "2026-12-20",
+              "date": "2026-12-21",
               "was": "produce_movement; hold_state",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
             }
           ]
         },
         {
-          "does": "Parkinson patient sits at rest for 5 minutes, then holds the right forearm extended in a static posture, with pauses.",
+          "does": "Holds the right forearm extended in a static posture, with pauses.",
           "game_type": "produce_movement",
+          "where": "after the rest",
           "author_task_names": [
             "HoldR"
           ],
@@ -30040,31 +30850,18 @@
               "date": "2026-12-20",
               "was": "produce_movement; hold_state",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
-            }
-          ]
-        },
-        {
-          "does": "Parkinson patient sits at rest for 5 minutes, then holds the right forearm extended in a static posture, with pauses.",
-          "game_type": "hold_state",
-          "author_task_names": [
-            "HoldR"
-          ],
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+            },
             {
-              "date": "2026-12-20",
+              "date": "2026-12-21",
               "was": "produce_movement; hold_state",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
             }
           ]
         },
         {
-          "does": "Parkinson patient sits at rest for 5 minutes, then clenches the left fist repeatedly at a self-chosen pace, with pauses.",
+          "does": "Clenches the left fist repeatedly at a self-chosen pace, with pauses.",
           "game_type": "produce_movement",
+          "where": "after the rest",
           "author_task_names": [
             "MoveL"
           ],
@@ -30078,31 +30875,18 @@
               "date": "2026-12-20",
               "was": "produce_movement; hold_state",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
-            }
-          ]
-        },
-        {
-          "does": "Parkinson patient sits at rest for 5 minutes, then clenches the left fist repeatedly at a self-chosen pace, with pauses.",
-          "game_type": "hold_state",
-          "author_task_names": [
-            "MoveL"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+            },
             {
-              "date": "2026-12-20",
+              "date": "2026-12-21",
               "was": "produce_movement; hold_state",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
             }
           ]
         },
         {
-          "does": "Parkinson patient sits at rest for 5 minutes, then clenches the right fist repeatedly at a self-chosen pace, with pauses.",
+          "does": "Clenches the right fist repeatedly at a self-chosen pace, with pauses.",
           "game_type": "produce_movement",
+          "where": "after the rest",
           "author_task_names": [
             "MoveR"
           ],
@@ -30116,34 +30900,17 @@
               "date": "2026-12-20",
               "was": "produce_movement; hold_state",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
-            }
-          ]
-        },
-        {
-          "does": "Parkinson patient sits at rest for 5 minutes, then clenches the right fist repeatedly at a self-chosen pace, with pauses.",
-          "game_type": "hold_state",
-          "author_task_names": [
-            "MoveR"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+            },
             {
-              "date": "2026-12-20",
+              "date": "2026-12-21",
               "was": "produce_movement; hold_state",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
             }
           ]
         },
         {
-          "does": "Parkinson patient sits at rest while MEG and subthalamic LFP are recorded.",
+          "does": "Parkinson patient sits at rest for 5 minutes while MEG and subthalamic LFP are recorded.",
           "game_type": "hold_state",
-          "author_task_names": [
-            "Rest"
-          ],
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_rest",
@@ -30152,8 +30919,14 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "In the HoldL, HoldR, MoveL and MoveR recordings the rest comes before the movement part.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "hold_state",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -30547,13 +31320,7 @@
       "tasks": [
         {
           "does": "Views object and word images flashed at 5 Hz to the left, right or centre of the screen while detecting occasional red targets.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
@@ -30564,6 +31331,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -31038,7 +31810,7 @@
           "combined_with": [
             {
               "game_type": "respond_to_rule",
-              "how": "throughout"
+              "how": "interleaved"
             }
           ],
           "basis": "first_pass",
@@ -31051,6 +31823,11 @@
               "date": "2026-12-20",
               "was": "study_then_test; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'during' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; respond_to_rule",
+              "why": "step 10 of the conversion: a job the test does not need, done on some encoding trials, is a combined game interleaved (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -33252,16 +34029,44 @@
               "how": "throughout"
             }
           ],
+          "where": "the game recordings",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The same empty label also holds eyes-closed and eyes-open rest recordings (hold_state); the automatic rest match fits only those. The old name match gave hedtsk_rest, which the first pass did not take.",
+          "notes": "The old name match gave hedtsk_rest, which the first pass did not take.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "interact_with_agent; keep_control",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "interact_with_agent; keep_control",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Rests with eyes closed, and with eyes open.",
+          "game_type": "hold_state",
+          "where": "the rest recordings",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "interact_with_agent; keep_control",
+              "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "interact_with_agent; keep_control",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
             }
           ]
         }
@@ -33305,22 +34110,11 @@
               "date": "2026-12-20",
               "was": "study_then_test; navigate",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
-            }
-          ]
-        },
-        {
-          "does": "The participant is driven to a visible object in a virtual arena twice, then from a new start navigates to where the now invisible object was and presses a button.",
-          "game_type": "navigate",
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+            },
             {
-              "date": "2026-12-20",
+              "date": "2026-12-21",
               "was": "study_then_test; navigate",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (Kay, 'B+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -33364,22 +34158,11 @@
               "date": "2026-12-20",
               "was": "study_then_test; navigate",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
-            }
-          ]
-        },
-        {
-          "does": "Same object-location task as YC1, with brain stimulation on half the learning trials: driven to an object twice, then navigate to its remembered location.",
-          "game_type": "navigate",
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+            },
             {
-              "date": "2026-12-20",
+              "date": "2026-12-21",
               "was": "study_then_test; navigate",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (Kay, 'B+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -33469,14 +34252,38 @@
       "author_task_names": [],
       "tasks": [
         {
-          "does": "In one context participants watch emotional video clips; in the other they imagine an emotional scene and press a button when the feeling is strong.",
+          "does": "Watches emotional video clips; after each trial rates joy, fear, valence, arousal and other items.",
           "game_type": "experience_passively",
+          "where": "the video context",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "After each trial they rate joy, fear, valence, arousal and other items. One label covers two contexts: video viewing (experience_passively) and emotion imagery (imagine_action, thinking of something on cue). Both are followed by self-report ratings.",
-          "history": []
+          "notes": "A rating, after each clip, of the emotion the clip caused may make this respond_to_rule (rule_asks estimate) under the provisional ruling of 2026-12-18; not recoded.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Imagines an emotional scene and presses a button when the feeling is strong; after each trial rates joy, fear, valence, arousal and other items.",
+          "game_type": "imagine_action",
+          "where": "the imagery context",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -34004,13 +34811,7 @@
       "tasks": [
         {
           "does": "Views human faces, illusory faces and matched objects shown centrally at 3.75 Hz while doing an orthogonal target detection task.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -34021,6 +34822,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -34127,22 +34933,12 @@
         {
           "does": "Views an image for 6 s on a prompt, then closes the eyes and imagines the same image for 6 s.",
           "game_type": "imagine_action",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+          "combined_with": [
             {
-              "date": "2026-12-20",
-              "was": "imagine_action; experience_passively",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "game_type": "experience_passively",
+              "how": "inserted"
             }
-          ]
-        },
-        {
-          "does": "Views an image for 6 s on a prompt, then closes the eyes and imagines the same image for 6 s.",
-          "game_type": "experience_passively",
+          ],
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
@@ -34153,6 +34949,11 @@
               "date": "2026-12-20",
               "was": "imagine_action; experience_passively",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; experience_passively",
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -35211,22 +36012,11 @@
               "date": "2026-12-20",
               "was": "study_then_test; respond_to_rule",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
-            }
-          ]
-        },
-        {
-          "does": "Sees a cue (picture, word, literal or metaphorical sentence) and then decides whether a target picture matches it, by button press.",
-          "game_type": "respond_to_rule",
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+            },
             {
-              "date": "2026-12-20",
+              "date": "2026-12-21",
               "was": "study_then_test; respond_to_rule",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (Kay, 'B+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -35258,14 +36048,9 @@
       ],
       "tasks": [
         {
-          "does": "The participant views gratings and noise patterns while fixating a central dot; one participant pressed a button whenever the dot changed colour.",
+          "does": "Views gratings and noise patterns while fixating a central dot.",
           "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "where": "every participant but one",
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
@@ -35276,6 +36061,33 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule (Kay, 'C and R provisional', 2026-12-21); only one participant was, so split into a viewing task and a detection task."
+            }
+          ]
+        },
+        {
+          "does": "Views gratings and noise patterns while fixating a central dot and presses a button whenever the dot changes colour.",
+          "game_type": "respond_to_rule",
+          "where": "one participant",
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "experience_passively; respond_to_rule",
+              "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule (Kay, 'C and R provisional', 2026-12-21); only one participant was, so split into a viewing task and a detection task."
             }
           ]
         }
@@ -35927,14 +36739,55 @@
       "author_task_names": [],
       "tasks": [
         {
-          "does": "Before and after psilocybin, participants rest, follow a guided meditation, listen to music and watch a movie during EEG and fMRI.",
-          "game_type": "experience_passively",
+          "does": "Rests.",
+          "game_type": "hold_state",
+          "where": "the rest part",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "One label covers rest (hold_state), guided meditation (hold_state) and music and movie (experience_passively).",
-          "history": []
+          "notes": "Recorded before and after psilocybin.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Follows a guided meditation.",
+          "game_type": "hold_state",
+          "where": "the guided meditation part",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Recorded before and after psilocybin. Meditation is monitor_self by the provisional ruling of 2026-12-17; kept hold_state as the note had it, not recoded.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Listens to music and watches a movie.",
+          "game_type": "experience_passively",
+          "where": "the music and movie parts",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Recorded before and after psilocybin.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -36375,14 +37228,55 @@
       ],
       "tasks": [
         {
-          "does": "A child with learning difficulties rests with eyes open for 3 minutes, then either reads a text aloud and answers questions on it, or solves two blocks of 20 addition and subtraction problems.",
-          "game_type": "solve_problem",
+          "does": "Rests with eyes open for 3 minutes.",
+          "game_type": "hold_state",
+          "where": "the rest part",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "One label covers three parts: eyes-open rest (hold_state), reading aloud then comprehension questions (study_then_test) and mental arithmetic (solve_problem); which applies depends on the child's group.",
-          "history": []
+          "notes": "A child with learning difficulties; every child rests first.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "solve_problem",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Reads a text aloud and answers questions on it.",
+          "game_type": "study_then_test",
+          "where": "the reading part, for one group of children",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Which of reading and arithmetic a child does depends on the child's group.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "solve_problem",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Solves two blocks of 20 addition and subtraction problems.",
+          "game_type": "solve_problem",
+          "where": "the arithmetic part, for the other group of children",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Which of reading and arithmetic a child does depends on the child's group.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "solve_problem",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -36503,22 +37397,12 @@
         {
           "does": "Watches audiovisual speech movies and judges audio-video synchrony, does an odd/even distractor, then sees a speaker's face and recalls the associated speech.",
           "game_type": "study_then_test",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "Encoding includes a synchrony judgment and a parity distractor (respond_to_rule); the main game is cued memory retrieval.",
-          "history": [
+          "combined_with": [
             {
-              "date": "2026-12-20",
-              "was": "study_then_test; respond_to_rule",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "game_type": "respond_to_rule",
+              "how": "inserted"
             }
-          ]
-        },
-        {
-          "does": "Watches audiovisual speech movies and judges audio-video synchrony, does an odd/even distractor, then sees a speaker's face and recalls the associated speech.",
-          "game_type": "respond_to_rule",
+          ],
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
@@ -36529,6 +37413,11 @@
               "date": "2026-12-20",
               "was": "study_then_test; respond_to_rule",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; respond_to_rule",
+              "why": "step 10 of the conversion: a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -36638,14 +37527,9 @@
       ],
       "tasks": [
         {
-          "does": "Memorizes cued objects among 2 or 6; in half the blocks finds a same-category object among distractors during the delay; then picks the cued object from two probes.",
+          "does": "Memorizes cued objects among 2 or 6, then picks the cued object from two probes.",
           "game_type": "study_then_test",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "where": "the blocks without a search",
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_delayed_match_to_sample",
@@ -36660,6 +37544,43 @@
               "date": "2026-12-20",
               "was": "study_then_test; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'during' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; respond_to_rule",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "Memorizes cued objects among 2 or 6, finds a same-category object among distractors during the delay, then picks the cued object from two probes.",
+          "game_type": "study_then_test",
+          "combined_with": [
+            {
+              "game_type": "respond_to_rule",
+              "how": "inserted"
+            }
+          ],
+          "where": "the blocks with a search",
+          "basis": "same_kind",
+          "same_kind_as": {
+            "hedtsk_id": "hedtsk_delayed_match_to_sample",
+            "paper_model": null
+          },
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "study_then_test; respond_to_rule",
+              "why": "drafted by the converter from one table row; at once, from the word 'during' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; respond_to_rule",
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -37111,22 +38032,12 @@
         {
           "does": "Reads a Pinyin syllable on screen and produces it aloud, silently articulated, and imagined in successive phases.",
           "game_type": "imagine_action",
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+          "combined_with": [
             {
-              "date": "2026-12-20",
-              "was": "imagine_action; produce_movement",
-              "why": "split by the converter from one table row; in turn, from the word 'successive' in the note."
+              "game_type": "produce_movement",
+              "how": "inserted"
             }
-          ]
-        },
-        {
-          "does": "Reads a Pinyin syllable on screen and produces it aloud, silently articulated, and imagined in successive phases.",
-          "game_type": "produce_movement",
+          ],
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -37137,6 +38048,11 @@
               "date": "2026-12-20",
               "was": "imagine_action; produce_movement",
               "why": "split by the converter from one table row; in turn, from the word 'successive' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; produce_movement",
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -37375,8 +38291,9 @@
       ],
       "tasks": [
         {
-          "does": "Hears standard, target and distractor tones and presses a button to targets (active runs); in passive runs listens without responding; control and threat-of-shock conditions.",
+          "does": "Hears standard, target and distractor tones and presses a button to targets, under control and threat-of-shock conditions.",
           "game_type": "respond_to_rule",
+          "where": "the active runs",
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_oddball",
@@ -37385,8 +38302,48 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "One label covers active runs (respond_to_rule) and passive runs (experience_passively), and also eyes-open/closed rest periods (hold_state).",
-          "history": []
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Listens to the same tones without responding.",
+          "game_type": "experience_passively",
+          "where": "the passive runs",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
+        },
+        {
+          "does": "Rests with eyes open, and with eyes closed.",
+          "game_type": "hold_state",
+          "where": "the rest periods",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -37828,12 +38785,6 @@
         {
           "does": "Sees scene pairs (A then B), sometimes with a face replacing B, and makes a response scored for accuracy while the pair structure is learned incidentally.",
           "game_type": "respond_to_rule",
-          "combined_with": [
-            {
-              "game_type": "experience_passively",
-              "how": "throughout"
-            }
-          ],
           "author_task_names": [
             "study"
           ],
@@ -37847,6 +38798,11 @@
               "date": "2026-12-20",
               "was": "respond_to_rule; experience_passively",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule; experience_passively",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21). The pairs are learned incidentally; that learning is not a job."
             }
           ]
         }
@@ -38379,13 +39335,7 @@
       "tasks": [
         {
           "does": "Watches stimuli following a visual trajectory that is sometimes violated, and responds when a catch probe appears.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -38396,6 +39346,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -39080,22 +40035,12 @@
         {
           "does": "A colored shape is shown, then after a 2.9 s delay the participant reports its color on a color wheel with a knob; on most trials a triangle in the delay calls for a knob press.",
           "game_type": "study_then_test",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "The old name match gave hedtsk_delayed_match_to_sample, which the first pass did not take.",
-          "history": [
+          "combined_with": [
             {
-              "date": "2026-12-20",
-              "was": "study_then_test; respond_to_rule",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "game_type": "respond_to_rule",
+              "how": "inserted"
             }
-          ]
-        },
-        {
-          "does": "A colored shape is shown, then after a 2.9 s delay the participant reports its color on a color wheel with a knob; on most trials a triangle in the delay calls for a knob press.",
-          "game_type": "respond_to_rule",
+          ],
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
@@ -39106,6 +40051,11 @@
               "date": "2026-12-20",
               "was": "study_then_test; respond_to_rule",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test; respond_to_rule",
+              "why": "step 10 of the conversion: a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
             }
           ]
         }
@@ -42949,25 +43899,12 @@
         {
           "does": "Listens to a speech stimulus, then silently imagines speaking it (covert speech).",
           "game_type": "imagine_action",
-          "author_task_names": [
-            "listeningcovert"
-          ],
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": [
+          "combined_with": [
             {
-              "date": "2026-12-20",
-              "was": "imagine_action; experience_passively",
-              "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+              "game_type": "experience_passively",
+              "how": "inserted"
             }
-          ]
-        },
-        {
-          "does": "Listens to a speech stimulus, then silently imagines speaking it (covert speech).",
-          "game_type": "experience_passively",
+          ],
           "author_task_names": [
             "listeningcovert"
           ],
@@ -42981,6 +43918,11 @@
               "date": "2026-12-20",
               "was": "imagine_action; experience_passively",
               "why": "split by the converter from one table row; in turn, from the word 'then' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; experience_passively",
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
             }
           ]
         },
@@ -43485,13 +44427,7 @@
       "tasks": [
         {
           "does": "Views object images flashed at 3.33 Hz and responds to occasional target images.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -43502,6 +44438,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -43842,13 +44783,7 @@
       "tasks": [
         {
           "does": "The participant keeps central fixation while watching 3-second naturalistic videos with sound; on occasional task trials a response is required.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "respond_to_rule",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
@@ -43859,6 +44794,11 @@
               "date": "2026-12-20",
               "was": "experience_passively; respond_to_rule",
               "why": "drafted by the converter from one table row; at once, from the word 'while' in the note."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively; respond_to_rule",
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
             }
           ]
         }
@@ -43947,24 +44887,46 @@
       ],
       "tasks": [
         {
-          "does": "On each trial imagines or actually performs speaking or writing one of four Chinese strokes or four English letters, by cued condition.",
-          "game_type": "imagine_action",
-          "combined_with": [
-            {
-              "game_type": "produce_movement",
-              "how": "throughout"
-            }
-          ],
+          "does": "On each trial speaks or writes one of four Chinese strokes or four English letters, by cued condition.",
+          "game_type": "produce_movement",
+          "where": "the executed trials",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Imagined and executed trials are interleaved in the same runs; imagine_action given as main, produce_movement for the executed trials.",
+          "notes": "Imagined and executed trials are interleaved in the same runs.",
           "history": [
             {
               "date": "2026-12-20",
               "was": "imagine_action; produce_movement",
               "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; produce_movement",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+            }
+          ]
+        },
+        {
+          "does": "On each trial imagines speaking or writing one of four Chinese strokes or four English letters, by cued condition.",
+          "game_type": "imagine_action",
+          "where": "the imagined trials",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Imagined and executed trials are interleaved in the same runs.",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "was": "imagine_action; produce_movement",
+              "why": "drafted by the converter from one table row; no word in the note says how the games fit, so drafted as one task with a combined game."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action; produce_movement",
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
             }
           ]
         }
