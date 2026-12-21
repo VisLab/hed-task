@@ -9,7 +9,7 @@ explains the parts.
 
 ## Respond under a rule
 
-A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 39 tasks.
+A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 40 tasks.
 
 ### [AX Continuous Performance](hedtsk_ax_continuous_performance.md)
 
@@ -24,6 +24,16 @@ Base game `respond_to_rule`. Same base game as [Biological Motion Perception Tas
 - <a href="hedtsk_acceptability_judgment.html#variation-acceptability-judgment">Acceptability Judgment</a>
 - <a href="hedtsk_acceptability_judgment.html#variation-speed-accuracy-tradeoff-sat-studies">Speed-Accuracy Tradeoff (SAT) Studies</a>
 - <a href="hedtsk_acceptability_judgment.html#variation-sentence-maze">Sentence Maze</a>
+
+### [Affective Stimulus Rating](hedtsk_affective_stimulus_rating.md)
+
+Base game `respond_to_rule[rule_asks=estimate]`. Same base game as [Intentional Binding Task](hedtsk_intentional_binding.md). *What does the rule ask about each stimulus?* Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude.
+
+- <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a>
+- <a href="hedtsk_affective_stimulus_rating.html#variation-pleasantness-of-the-picture">Pleasantness of the Picture</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-evaluate">evaluate</a> (base: estimate)
+- <a href="hedtsk_affective_stimulus_rating.html#variation-film-clip-rating">Film Clip Rating</a>
+- <a href="hedtsk_affective_stimulus_rating.html#variation-music-or-sound-rating">Music or Sound Rating</a>
+- <a href="hedtsk_affective_stimulus_rating.html#variation-rating-after-a-self-control-prime">Rating after a Self-Control Prime</a>
 
 ### [Anti-Saccade](hedtsk_anti_saccade.md)
 
@@ -164,7 +174,7 @@ Base game `respond_to_rule[cue=incentive_cue,rule_asks=detect]`. *Does a cue com
 
 ### [Intentional Binding](hedtsk_intentional_binding.md)
 
-Base game `respond_to_rule[rule_asks=estimate]`. *What does the rule ask about each stimulus?* Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude.
+Base game `respond_to_rule[rule_asks=estimate]`. Same base game as [Affective Stimulus Rating Task](hedtsk_affective_stimulus_rating.md). *What does the rule ask about each stimulus?* Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude.
 
 - <a href="hedtsk_intentional_binding.html#variation-libet-clock-intentional-binding">Libet Clock Intentional Binding</a>
 - <a href="hedtsk_intentional_binding.html#variation-interval-estimation-method">Interval Estimation Method</a>
@@ -978,11 +988,10 @@ The player takes in what is presented without making a conscious judgment or cho
 
 ### [Affective Picture Viewing](hedtsk_affective_picture_viewing.md)
 
-Base game `experience_passively`. Every rule takes the default of the game type.
+Base game `experience_passively[report_after=none]`. *Is anything asked afterwards?* Nothing is asked afterwards.
 
 - <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a>
 - <a href="hedtsk_affective_picture_viewing.html#variation-category-specific-selection">Category-Specific Selection</a>
-- <a href="hedtsk_affective_picture_viewing.html#variation-picture-viewing-after-a-self-control-prime">Picture Viewing after a Self-Control Prime</a>
 
 ### [Animated Shapes](hedtsk_animated_shapes.md)
 

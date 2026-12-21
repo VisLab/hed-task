@@ -1,4 +1,4 @@
-### Experimental paradigms not in the Catalog (449)
+### Experimental paradigms not in the Catalog (448)
 
 | Atlas entry | Definition chars | Concepts |
 |---|---|---|
@@ -297,7 +297,6 @@
 | [phonological discrimination](https://www.cognitiveatlas.org/task/id/trm_4c89922cb6402) | 165 | 4 |
 | [Piaget's Water Jar Task](https://www.cognitiveatlas.org/task/id/trm_5206bf053acf4) | 378 | 1 |
 | [pitch/monitor discrimination](https://www.cognitiveatlas.org/task/id/trm_4c89924414c69) | 333 | 1 |
-| [pleasantness rating task](https://www.cognitiveatlas.org/task/id/tsk_Jb7hdmvDY3rLV) | 159 | - |
 | [Plus-minus](https://www.cognitiveatlas.org/task/id/trm_5696b316c220a) | 109 | - |
 | [point subtraction aggression paradigm](https://www.cognitiveatlas.org/task/id/tsk_zMlmDcfxjld0K) | 109 | - |
 | [pointing task](https://www.cognitiveatlas.org/task/id/trm_4c89926767870) | 92 | 4 |

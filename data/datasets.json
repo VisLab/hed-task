@@ -20023,11 +20023,15 @@
             "run4",
             "run5"
           ],
-          "basis": "first_pass",
+          "basis": "same_kind",
+          "same_kind_as": {
+            "hedtsk_id": "hedtsk_affective_stimulus_rating",
+            "paper_model": null
+          },
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": " Same kind as the Affective Stimulus Rating Task (2026-12-21, provisional): material chosen for its emotional content is rated item by item.",
           "history": [
             {
               "date": "2026-12-18",
@@ -20082,11 +20086,15 @@
         {
           "does": "Listens to 40 s synthetic music clips meant to induce two affective states in turn and reports felt valence and arousal.",
           "game_type": "respond_to_rule",
-          "basis": "first_pass",
+          "basis": "same_kind",
+          "same_kind_as": {
+            "hedtsk_id": "hedtsk_affective_stimulus_rating",
+            "paper_model": null
+          },
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": " Same kind as the Affective Stimulus Rating Task (2026-12-21, provisional): material chosen for its emotional content is rated item by item.",
           "history": [
             {
               "date": "2026-12-18",
@@ -20145,11 +20153,15 @@
         {
           "does": "Listens to 60 s synthetic music clips that a brain-computer interface adapts on the fly to move the listener toward a target emotion, and reports valence and arousal.",
           "game_type": "respond_to_rule",
-          "basis": "first_pass",
+          "basis": "same_kind",
+          "same_kind_as": {
+            "hedtsk_id": "hedtsk_affective_stimulus_rating",
+            "paper_model": null
+          },
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": " Same kind as the Affective Stimulus Rating Task (2026-12-21, provisional): material chosen for its emotional content is rated item by item.",
           "history": [
             {
               "date": "2026-12-18",
@@ -20200,11 +20212,15 @@
         {
           "does": "Listens to 40 s synthetic music clips meant to induce two affective states in turn and reports felt valence and arousal.",
           "game_type": "respond_to_rule",
-          "basis": "first_pass",
+          "basis": "same_kind",
+          "same_kind_as": {
+            "hedtsk_id": "hedtsk_affective_stimulus_rating",
+            "paper_model": null
+          },
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": " Same kind as the Affective Stimulus Rating Task (2026-12-21, provisional): material chosen for its emotional content is rated item by item.",
           "history": [
             {
               "date": "2026-12-18",
@@ -20262,11 +20278,15 @@
           "author_task_names": [
             "classicalMusic"
           ],
-          "basis": "first_pass",
+          "basis": "same_kind",
+          "same_kind_as": {
+            "hedtsk_id": "hedtsk_affective_stimulus_rating",
+            "paper_model": null
+          },
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Report of felt affect is made while listening, so report_on_self is primary with listening as the second game.",
+          "notes": "Report of felt affect is made while listening, so report_on_self is primary with listening as the second game. Same kind as the Affective Stimulus Rating Task (2026-12-21, provisional): material chosen for its emotional content is rated item by item.",
           "history": [
             {
               "date": "2026-12-18",
@@ -20283,11 +20303,15 @@
             "genMusic02",
             "genMusic03"
           ],
-          "basis": "first_pass",
+          "basis": "same_kind",
+          "same_kind_as": {
+            "hedtsk_id": "hedtsk_affective_stimulus_rating",
+            "paper_model": null
+          },
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Report of felt affect is made while listening, so report_on_self is primary with listening as the second game.",
+          "notes": "Report of felt affect is made while listening, so report_on_self is primary with listening as the second game. Same kind as the Affective Stimulus Rating Task (2026-12-21, provisional): material chosen for its emotional content is rated item by item.",
           "history": [
             {
               "date": "2026-12-18",
@@ -22809,11 +22833,15 @@
         {
           "does": "Watches emotion-eliciting multimedia videos, then rates each on valence, arousal, dominance, liking, familiarity, relevance and emotion category with mouse clicks.",
           "game_type": "respond_to_rule",
-          "basis": "first_pass",
+          "basis": "same_kind",
+          "same_kind_as": {
+            "hedtsk_id": "hedtsk_affective_stimulus_rating",
+            "paper_model": null
+          },
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": " Same kind as the Affective Stimulus Rating Task (2026-12-21, provisional): material chosen for its emotional content is rated item by item.",
           "history": [
             {
               "date": "2026-12-18",
@@ -34394,11 +34422,15 @@
           "author_task_names": [
             "arousal"
           ],
-          "basis": "first_pass",
+          "basis": "same_kind",
+          "same_kind_as": {
+            "hedtsk_id": "hedtsk_affective_stimulus_rating",
+            "paper_model": null
+          },
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": " Same kind as the Affective Stimulus Rating Task (2026-12-21, provisional): material chosen for its emotional content is rated item by item.",
           "history": [
             {
               "date": "2026-12-18",
@@ -34446,11 +34478,15 @@
           "does": "Watches emotional video clips; after each trial rates joy, fear, valence, arousal and other items.",
           "game_type": "respond_to_rule",
           "where": "the video context",
-          "basis": "first_pass",
+          "basis": "same_kind",
+          "same_kind_as": {
+            "hedtsk_id": "hedtsk_affective_stimulus_rating",
+            "paper_model": null
+          },
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": " Same kind as the Affective Stimulus Rating Task (2026-12-21, provisional): material chosen for its emotional content is rated item by item.",
           "history": [
             {
               "date": "2026-12-21",

@@ -6,12 +6,12 @@
       "IAPS Viewing",
       "Passive Viewing Task"
     ],
-    "short_definition": "Viewing of pictures chosen for their emotional content while ratings of valence and arousal, or physiological and neural responses, are recorded.",
-    "description": "Participants look at color photographs chosen for their emotional content, such as those of the International Affective Picture System (IAPS), a validated set of 1,182 images that vary in valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Each picture is shown for a few seconds and no overt response is needed; afterwards the participant may rate valence and arousal on 9-point scales. The task is a standard way to evoke emotion in neuroimaging and psychophysiology, and it consistently activates the amygdala (for high-arousal images), visual cortex (enhanced processing of emotional pictures) and prefrontal regions.",
+    "short_definition": "Viewing of pictures chosen for their emotional content while physiological and neural responses are recorded, with no response and no rating announced.",
+    "description": "Participants look at color photographs chosen for their emotional content, such as those of the International Affective Picture System (IAPS), a validated set of 1,182 images that vary in valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Each picture is shown for a few seconds and no overt response is needed. When each picture is rated, as the participant is told in advance, the task is the Affective Stimulus Rating Task. The task is a standard way to evoke emotion in neuroimaging and psychophysiology, and it consistently activates the amygdala (for high-arousal images), visual cortex (enhanced processing of emotional pictures) and prefrontal regions.",
     "inclusion_test": {
       "procedure": [
         "Participants view emotionally valenced pictures, each shown for several seconds.",
-        "Participants may rate valence and arousal, or simply view while physiological signals are recorded."
+        "Participants view without responding while physiological or neural signals are recorded; a rating after the whole set that was not announced in advance is allowed."
       ],
       "manipulations": [
         "Emotional valence (positive, negative, neutral) and arousal level of the images",
@@ -19,14 +19,13 @@
         "Picture selection (single discrete emotion per block vs. mixed valence and arousal)"
       ],
       "measurements": [
-        "Subjective valence and arousal ratings (SAM)",
         "Skin conductance",
         "Startle reflex magnitude",
         "Corrugator and zygomatic EMG",
         "ERP components (LPP)",
         "fMRI amygdala/PFC activation"
       ],
-      "comparison": "Pleasant or unpleasant pictures against neutral pictures, in ratings and in physiological and neural responses."
+      "comparison": "Pleasant or unpleasant pictures against neutral pictures, in physiological and neural responses."
     },
     "game_type": "experience_passively",
     "motivators": {
@@ -44,11 +43,11 @@
       {
         "variant_id": "hedvar_affective_picture_viewing__original_form",
         "name": "IAPS Picture Viewing",
-        "description": "The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed, and afterwards the participant may rate each picture's valence and arousal.",
-        "comparison": "Pleasant or unpleasant pictures against neutral pictures, in ratings and in physiological and neural responses.",
+        "description": "The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed.",
+        "comparison": "Pleasant or unpleasant pictures against neutral pictures, in physiological and neural responses.",
         "rules": {
           "instruction": "attend",
-          "report_after": "rating"
+          "report_after": "none"
         },
         "motivators": {
           "incentive": [
@@ -83,7 +82,7 @@
         "comparison": "Pictures of one discrete emotion against neutral pictures or pictures of another emotion.",
         "rules": {
           "instruction": "attend",
-          "report_after": "rating"
+          "report_after": "none"
         },
         "motivators": {
           "incentive": [
@@ -111,41 +110,6 @@
           ]
         },
         "material": "Photographs chosen to evoke a single discrete emotion, shown in blocks of one emotion."
-      },
-      {
-        "variant_id": "hedvar_affective_picture_viewing__picture_viewing_after_self_control_prime",
-        "name": "Picture Viewing after a Self-Control Prime",
-        "description": "The participant looks at emotional pictures and rates how they feel, with no instruction to change the feeling. Before the pictures the participant does a task meant to prime self-control, or a recovery period follows each picture. Researchers read a weaker response as emotion regulation that happens without instruction (implicit emotion regulation).",
-        "comparison": "Responses to emotional pictures after a self-control prime, or as the feeling recovers, against responses without them.",
-        "rules": {
-          "instruction": "attend",
-          "report_after": "rating"
-        },
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "pictures"
-          ],
-          "emotional_aspect": [
-            "emotional_stimuli",
-            "explicit_emotion_task"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ]
-        },
-        "material": "Emotionally evocative pictures, with a self-control prime or a recovery period."
       }
     ],
     "source_task_numbers": [
@@ -279,6 +243,342 @@
         "verified_on": "2026-04-20",
         "roles": [
           "unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "hedtsk_id": "hedtsk_affective_stimulus_rating",
+    "canonical_name": "Affective Stimulus Rating Task",
+    "aliases": [
+      "Affective Picture Rating",
+      "SAM Rating Task",
+      "Pleasantness Rating Task",
+      "Film Clip Rating"
+    ],
+    "short_definition": "Emotional pictures, film clips or sounds are presented one at a time and the participant rates each one, either how they felt (valence, arousal or a named emotion) or how pleasant the item is.",
+    "description": "Participants are presented with material chosen for its emotional content - color photographs such as those of the International Affective Picture System (IAPS), film clips chosen to bring on one emotion, or music and natural sounds - and after each item give a rating they were told in advance to give. The standard rating is the Self-Assessment Manikin (SAM): how unpleasant or pleasant and how calm or excited the participant felt, each on a 9-point scale. Other forms ask how strongly each of a list of emotions was felt, or how pleasant the item itself is. Ratings are recorded together with physiological and neural responses. When nothing is rated item by item, the material is viewed in the Affective Picture Viewing Task.",
+    "inclusion_test": {
+      "procedure": [
+        "Emotional pictures, film clips or sounds are presented one at a time.",
+        "After each item the participant gives a rating they were told about in advance: of the feeling the item caused, or of the item itself."
+      ],
+      "manipulations": [
+        "Emotional valence and arousal of the items, or the discrete emotion each item is chosen to bring on",
+        "Material (pictures, film clips, music or sounds)",
+        "What is rated (felt valence and arousal, felt discrete emotions, pleasantness of the item)"
+      ],
+      "measurements": [
+        "Ratings of felt valence and arousal (SAM) or of discrete emotions",
+        "Ratings of the item's pleasantness",
+        "Skin conductance",
+        "Corrugator and zygomatic EMG",
+        "ERP components (LPP)",
+        "fMRI amygdala/PFC activation"
+      ],
+      "comparison": "Ratings and responses for pleasant or unpleasant items against neutral items."
+    },
+    "game_type": "respond_to_rule",
+    "motivators": {
+      "incentive": [
+        "instructions_only"
+      ]
+    },
+    "task_facets": {
+      "emotional_aspect": [
+        "explicit_emotion_task",
+        "emotional_stimuli"
+      ]
+    },
+    "variants": [
+      {
+        "variant_id": "hedvar_affective_stimulus_rating__original_form",
+        "name": "IAPS Picture Rating (SAM)",
+        "description": "The participant looks at each photograph from a validated set such as the International Affective Picture System for a few seconds, then rates on the Self-Assessment Manikin how unpleasant or pleasant and how calm or excited they felt while viewing it.",
+        "comparison": "Ratings and responses for pleasant or unpleasant pictures against neutral pictures.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "Color photographs from a validated set such as the International Affective Picture System, varying in emotional valence (pleasant, unpleasant, neutral) and arousal."
+      },
+      {
+        "variant_id": "hedvar_affective_stimulus_rating__picture_pleasantness",
+        "name": "Pleasantness of the Picture",
+        "description": "The participant rates how pleasant each picture is, not how they felt, for example from 1 (very unpleasant) to 9 (very pleasant).",
+        "comparison": "Ratings and responses for pictures of different content categories.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "evaluate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "Pictures in content categories chosen for their pleasantness."
+      },
+      {
+        "variant_id": "hedvar_affective_stimulus_rating__film_clips",
+        "name": "Film Clip Rating",
+        "description": "The participant watches film clips of a minute or more, each chosen to bring on one emotion, and after each clip rates how strongly they felt each of a list of emotions, or their valence and arousal, instead of rating a picture shown for a few seconds.",
+        "comparison": "Ratings and responses for clips of each emotion against neutral clips.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "video"
+          ],
+          "emotional_aspect": [
+            "emotion_induction",
+            "emotional_stimuli",
+            "explicit_emotion_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen",
+            "loudspeaker"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "Film clips with sound, each chosen to bring on one discrete emotion."
+      },
+      {
+        "variant_id": "hedvar_affective_stimulus_rating__music_or_sounds",
+        "name": "Music or Sound Rating",
+        "description": "The participant listens to music excerpts or natural sounds, such as those of the International Affective Digitized Sounds, instead of looking at pictures, and after each one rates how they felt.",
+        "comparison": "Ratings and responses for pleasant or unpleasant sounds against neutral sounds.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "music"
+          ],
+          "emotional_aspect": [
+            "emotion_induction",
+            "emotional_stimuli",
+            "explicit_emotion_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "loudspeaker"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "Music excerpts or natural sounds varying in emotional valence and arousal."
+      },
+      {
+        "variant_id": "hedvar_affective_stimulus_rating__after_self_control_prime",
+        "name": "Rating after a Self-Control Prime",
+        "description": "The participant looks at emotional pictures and rates how they feel, with no instruction to change the feeling. Before the pictures the participant does a task meant to prime self-control, or a recovery period follows each picture. Researchers read a weaker response as emotion regulation that happens without instruction (implicit emotion regulation).",
+        "comparison": "Responses to emotional pictures after a self-control prime, or as the feeling recovers, against responses without them.",
+        "note": "Moved on 2026-12-21 from the Affective Picture Viewing Task (hedvar_affective_picture_viewing__picture_viewing_after_self_control_prime), because each picture is rated; before 2026-12-17 it was the Implicit Emotion Regulation form of the Emotion Regulation Task.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli",
+            "explicit_emotion_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "Emotionally evocative pictures, with a self-control prime or a recovery period."
+      }
+    ],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "emotion",
+        "role": "primary",
+        "confidence": "high",
+        "rationale": "Rate emotional material"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_emotion_recognition",
+      "hed_emotion_regulation",
+      "hed_visual_perception",
+      "hed_interoceptive_awareness",
+      "hed_approach_motivation",
+      "hed_avoidance_motivation"
+    ],
+    "references": [
+      {
+        "title": "Measuring emotion: The Self-Assessment Manikin and the Semantic Differential",
+        "authors": "Bradley, M. M., & Lang, P. J.",
+        "year": 1994,
+        "journal": "Journal of Behavior Therapy and Experimental Psychiatry",
+        "venue": "Journal of Behavior Therapy and Experimental Psychiatry",
+        "venue_type": "journal",
+        "volume": "25",
+        "issue": "1",
+        "pages": "49-59",
+        "ids": {
+          "doi": "10.1016/0005-7916(94)90063-9",
+          "openalex_id": null,
+          "pmid": "7962581",
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/0005-7916(94)90063-9",
+        "oa_status": "unknown",
+        "citation_string": "Bradley, M. M., & Lang, P. J. (1994). Measuring emotion: The Self-Assessment Manikin and the Semantic Differential. *Journal of Behavior Therapy and Experimental Psychiatry*, 25(1), 49-59.",
+        "source": "assistant",
+        "confidence": "high",
+        "verified_on": "2026-12-21",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Emotion elicitation using films",
+        "authors": "Gross, J. J., & Levenson, R. W.",
+        "year": 1995,
+        "journal": "Cognition and Emotion",
+        "venue": "Cognition and Emotion",
+        "venue_type": "journal",
+        "volume": "9",
+        "issue": "1",
+        "pages": "87-108",
+        "ids": {
+          "doi": "10.1080/02699939508408966",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1080/02699939508408966",
+        "oa_status": "unknown",
+        "citation_string": "Gross, J. J., & Levenson, R. W. (1995). Emotion elicitation using films. *Cognition and Emotion*, 9(1), 87-108.",
+        "source": "assistant",
+        "confidence": "review",
+        "verified_on": "2026-12-21",
+        "roles": [
+          "historical"
         ]
       }
     ]

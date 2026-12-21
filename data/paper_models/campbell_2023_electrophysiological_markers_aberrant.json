@@ -1347,10 +1347,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_task",
-        "hedtsk_id": "hedtsk_affective_picture_viewing",
-        "hedvar_id": "",
-        "note": "Recoded 2026-12-18 (provisional): the game is respond_to_rule with rule_asks evaluate, an opinion of each picture. The catalog task hedtsk_affective_picture_viewing is experience_passively (the pictures are viewed and a rating may follow), so the relation is new_task; that task is kept as the nearest task so that the differences are computed. The catalog form that plays the same game is Dimensional Ratings of hedtsk_face_processing, which rates faces. From 2026-12-17 to 2026-12-18 the entry was assess_own_state; before that the relation was base_form of hedtsk_affective_picture_viewing. Earlier note: Pictures in content categories (including alcohol) rated for pleasantness only; arousal is not rated. The checker's differences are not a different procedure: the response device and trial pacing are not stated (left empty or partly assumed), the sample runs to age 55, and one category is nature scenes. Kept as base_form on that ground; a reviewer may prefer unclear."
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_affective_stimulus_rating",
+        "hedvar_id": "hedvar_affective_stimulus_rating__picture_pleasantness",
+        "note": "Matched 2026-12-21 (provisional) to the Pleasantness of the Picture form of the Affective Stimulus Rating Task, made that day for rated emotional material: the game is respond_to_rule with rule_asks evaluate, an opinion of each picture. From 2026-12-18 to 2026-12-21 the relation was new_task to hedtsk_affective_picture_viewing; from 2026-12-17 to 2026-12-18 the entry was assess_own_state; before that the relation was base_form of hedtsk_affective_picture_viewing. Pictures in content categories (including alcohol) are rated for pleasantness only; arousal is not rated."
       },
       "processes": [
         {

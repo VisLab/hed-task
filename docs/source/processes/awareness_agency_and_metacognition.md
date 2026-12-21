@@ -61,7 +61,7 @@ Judgment that information currently not retrievable would be recognized if prese
 
 Conscious perception of internal bodily signals such as heartbeat, respiration, and visceral state; indexed by heartbeat-detection accuracy, heartbeat-evoked potentials, and interoceptive sensibility measures.
 
-**Tasks that engage this process:** [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Interoceptive Detection Task](../tasks/hedtsk_interoceptive_detection.md), [Meditation Task](../tasks/hedtsk_meditation.md)
+**Tasks that engage this process:** [Affective Stimulus Rating Task](../tasks/hedtsk_affective_stimulus_rating.md), [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Interoceptive Detection Task](../tasks/hedtsk_interoceptive_detection.md), [Meditation Task](../tasks/hedtsk_meditation.md)
 
 **Fundamental references**
 

@@ -2,6 +2,7 @@
 |---|---|---|---|
 | [Acceptability Judgment Task](../tasks/hedtsk_acceptability_judgment.md) | `exact` | [syntactic acceptability judgement task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e7c) | Atlas syntactic acceptability judgement task |
 | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | `close` | [International Affective Picture System](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949aca) | Atlas entry is the IAPS stimulus database, not the viewing procedure |
+| [Affective Stimulus Rating Task](../tasks/hedtsk_affective_stimulus_rating.md) | `close` | [pleasantness rating task](https://www.cognitiveatlas.org/task/id/tsk_Jb7hdmvDY3rLV) | Atlas entry is a pleasantness rating; felt-emotion ratings are forms of the same task |
 | [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md) | `none` | - | No Atlas entry names an animated-shapes task |
 | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | `exact` | [antisaccade/prosaccade task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949869) | - |
 | [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md) | `exact` | [artificial grammar learning task](https://www.cognitiveatlas.org/task/id/trm_4f244a88013ae) | Atlas entry has zero concepts |

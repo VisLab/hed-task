@@ -43,7 +43,8 @@
       "hedtsk_id": "hedtsk_affective_picture_viewing",
       "hed_variant_id": null,
       "also": [
-        "hedtsk_emotion_regulation"
+        "hedtsk_emotion_regulation",
+        "hedtsk_affective_stimulus_rating"
       ],
       "would_need": null,
       "cogpo_row_disagrees": false,
@@ -392,7 +393,8 @@
       "hedtsk_id": "hedtsk_affective_picture_viewing",
       "hed_variant_id": null,
       "also": [
-        "hedtsk_emotion_regulation"
+        "hedtsk_emotion_regulation",
+        "hedtsk_affective_stimulus_rating"
       ],
       "would_need": "game_or_facet",
       "cogpo_row_disagrees": false,

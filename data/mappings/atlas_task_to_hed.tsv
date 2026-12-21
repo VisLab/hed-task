@@ -564,7 +564,7 @@ trm_4dadbfd771a54	picture-word Stroop test	203		paradigm	close	variant	hedtsk_st
 trm_4c89924414c69	pitch/monitor discrimination	333	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_5585c83d15fad	Pittsburgh Sleep Quality Index	494	1	questionnaire	close	task	hedtsk_take_questionnaire	Take Questionnaire Task			Self-report instrument; answering it is the Take Questionnaire Task, and the instrument is a parameter of that task
 tsk_U9gDp8utahAfO	Pittsburgh Stress Battery	441	1	battery	none						Standardized test battery, outside the catalog's scope
-tsk_Jb7hdmvDY3rLV	pleasantness rating task	159		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
+tsk_Jb7hdmvDY3rLV	pleasantness rating task	159		paradigm	close	task	hedtsk_affective_stimulus_rating	Affective Stimulus Rating Task			Rating of pleasantness after each item; the task covers felt-emotion ratings as well
 trm_5696b316c220a	Plus-minus	109		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 tsk_zMlmDcfxjld0K	point subtraction aggression paradigm	109		paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_4c89926767870	pointing task	92	4	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog

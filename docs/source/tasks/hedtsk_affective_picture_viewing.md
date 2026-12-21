@@ -5,18 +5,17 @@
 
 **Also known as:** IAPS Viewing, Passive Viewing Task
 
-Participants look at color photographs chosen for their emotional content, such as those of the International Affective Picture System (IAPS), a validated set of 1,182 images that vary in valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Each picture is shown for a few seconds and no overt response is needed; afterwards the participant may rate valence and arousal on 9-point scales. The task is a standard way to evoke emotion in neuroimaging and psychophysiology, and it consistently activates the amygdala (for high-arousal images), visual cortex (enhanced processing of emotional pictures) and prefrontal regions.
+Participants look at color photographs chosen for their emotional content, such as those of the International Affective Picture System (IAPS), a validated set of 1,182 images that vary in valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Each picture is shown for a few seconds and no overt response is needed. When each picture is rated, as the participant is told in advance, the task is the Affective Stimulus Rating Task. The task is a standard way to evoke emotion in neuroimaging and psychophysiology, and it consistently activates the amygdala (for high-arousal images), visual cortex (enhanced processing of emotional pictures) and prefrontal regions.
 
 ## Base form
 
 What every variation of the task has. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants view emotionally valenced pictures, each shown for several seconds. Participants may rate valence and arousal, or simply view while physiological signals are recorded.
-- Compares: Pleasant or unpleasant pictures against neutral pictures, in ratings and in physiological and neural responses.
+- Does: Participants view emotionally valenced pictures, each shown for several seconds. Participants view without responding while physiological or neural signals are recorded; a rating after the whole set that was not announced in advance is allowed.
+- Compares: Pleasant or unpleasant pictures against neutral pictures, in physiological and neural responses.
 - Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
 - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-attend">attend</a>
-- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
 
@@ -28,7 +27,6 @@ one of the variables and records at least one of the measures below.
   - Viewing instructions (passive, reappraise, suppress)
   - Picture selection (single discrete emotion per block vs. mixed valence and arousal)
 - Measures:
-  - Subjective valence and arousal ratings (SAM)
   - Skin conductance
   - Startle reflex magnitude
   - Corrugator and zygomatic EMG
@@ -52,6 +50,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-none">none</a>
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -68,19 +67,10 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Pictures of one discrete emotion against neutral pictures or pictures of another emotion.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 * - <span id="variation-iaps-picture-viewing"></span>IAPS Picture Viewing
-  - The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed, and afterwards the participant may rate each picture's valence and arousal.
-  - - Compares: Pleasant or unpleasant pictures against neutral pictures, in ratings and in physiological and neural responses.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-picture-viewing-after-a-self-control-prime"></span>Picture Viewing after a Self-Control Prime
-  - The participant looks at emotional pictures and rates how they feel, with no instruction to change the feeling. Before the pictures the participant does a task meant to prime self-control, or a recovery period follows each picture. Researchers read a weaker response as emotion regulation that happens without instruction (implicit emotion regulation).
-  - - Compares: Responses to emotional pictures after a self-control prime, or as the feeling recovers, against responses without them.
+  - The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed.
+  - - Compares: Pleasant or unpleasant pictures against neutral pictures, in physiological and neural responses.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 ```
-
-## Studies compared with this task
-
-- [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Image rating task: new task, compared with the base form; 1 difference (draft model)
-- [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Emotion elicitation by film clips with ratings: new task, compared with the base form; 1 difference (draft model)
 
 ## Key references
 
@@ -95,10 +85,4 @@ Every variation listed here also has, beyond the base form:
 ## External links
 
 - Cognitive Atlas: [International Affective Picture System](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949aca) (close match)
-
-### Datasets
-
-Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
-
-- FACED - Finer-grained Affective Computing EEG Dataset: [10.82901/nemar.nm000112](https://doi.org/10.82901/nemar.nm000112)
 

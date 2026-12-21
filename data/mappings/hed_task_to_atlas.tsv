@@ -1,6 +1,7 @@
 hedtsk_id	hed_task_name	match_type	atlas_id	atlas_name	atlas_def_chars	atlas_concept_count	atlas_entry_count	notes
 hedtsk_acceptability_judgment	Acceptability Judgment Task	exact	tsk_4a57abb949e7c	syntactic acceptability judgement task	158	3	1	Atlas syntactic acceptability judgement task
 hedtsk_affective_picture_viewing	Affective Picture Viewing Task	close	tsk_4a57abb949aca	International Affective Picture System	51	1	2	Atlas entry is the IAPS stimulus database, not the viewing procedure
+hedtsk_affective_stimulus_rating	Affective Stimulus Rating Task	close	tsk_Jb7hdmvDY3rLV	pleasantness rating task	159		1	Atlas entry is a pleasantness rating; felt-emotion ratings are forms of the same task
 hedtsk_animated_shapes	Animated Shapes Task	none						No Atlas entry names an animated-shapes task
 hedtsk_anti_saccade	Anti-Saccade Task	exact	tsk_4a57abb949869	antisaccade/prosaccade task	173	2	3	
 hedtsk_artificial_grammar_learning	Artificial Grammar Learning Task	exact	trm_4f244a88013ae	artificial grammar learning task	246		1	Atlas entry has zero concepts
