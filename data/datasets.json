@@ -25571,10 +25571,10 @@
           "does": "In blocks of 10 trials, each opened by five tones that give the target interval (0.8, 1.65 or 2.5 s), either hears a beep and presses a button when the target time has passed, or hears two beeps and judges whether the interval between them matched the target; feedback after each trial, points paid as a bonus.",
           "game_type": "respond_to_rule",
           "basis": "first_pass",
-          "confidence": "medium",
+          "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "hassall_2022_temporal_scaling_human.md:106 to :116: 18 production and 18 perception blocks of 10 trials in random order; before each block five isochronic tones give the target interval; production feedback is too early, too late or on time against a staircased window; perception asks whether the test interval (very early to very late) matched the target, with feedback; two points per correct response, minus one per error, paid at the end. The blocks are not interleaved trials, so by hed-task MODEL.md:29 production and perception are two tasks if their games differ; the game waits with Singh 2023 interval timing (estimate).",
+          "notes": "hassall_2022_temporal_scaling_human.md:106 to :116: 18 production and 18 perception blocks of 10 trials in random order; before each block five isochronic tones give the target interval; production feedback is too early, too late or on time against a staircased window; perception asks whether the test interval (very early to very late) matched the target, with feedback; two points per correct response, minus one per error, paid at the end. Producing an interval and judging one are both respond_to_rule with rule_asks estimate (Kay's answer of 2026-12-21, \"A provisional\"), so the production and perception blocks do not differ in game and stay one task (hed-task MODEL.md:29).",
           "history": []
         }
       ],
