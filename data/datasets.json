@@ -6454,7 +6454,7 @@
       "tasks": [
         {
           "does": "Looks at 12 versions of a stimulus flickering at 10 Hz (5 s on, 5 s off) and makes pairwise comfort ratings between them.",
-          "game_type": "experience_passively",
+          "game_type": "respond_to_rule",
           "author_task_names": [
             "T1"
           ],
@@ -6462,8 +6462,14 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Viewing of flicker with comfort preference ratings after; rating is the second game.",
-          "history": []
+          "notes": "README.md:23: stimulus personalization, 12 stimuli flickering at 10 Hz; the comfort ratings are kept in sourcedata (README.md:73). Whether comfort is an opinion of the stimulus (evaluate) or the sensation it causes (estimate) is not settled; either way the game is respond_to_rule.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the comfort ratings are the job of the personalization run (README.md:23, :73), so they are announced; a judgment of presented items is respond_to_rule (hed-task MODEL.md:18, provisional)."
+            }
+          ]
         },
         {
           "does": "Plays a 4-target SSVEP game: looks at the flickering corner target for the instructed move for 5 s so the decoder moves the character on the map.",
@@ -7498,14 +7504,38 @@
       ],
       "tasks": [
         {
-          "does": "Follows text cues in 4 s trials to imagine, and in other runs really perform, one of 11 arm movements (reaching in 6 directions, 3 grasps, 2 wrist twists).",
+          "does": "Follows text cues in 4 s trials to imagine one of 11 arm movements (reaching in 6 directions, 3 grasps, 2 wrist twists) without moving.",
           "game_type": "imagine_action",
+          "where": "the motor imagery condition",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Dataset mixes motor imagery and real movement conditions under one label; imagery taken as the main game.",
-          "history": []
+          "notes": "README.md:50: MI and real movement conditions, 3 sessions; whether the two are in separate runs is not said, so the split holds either way.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 13 of the conversion: motor imagery and real movement are separate conditions (README.md:50); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional) and trials of games of equal standing are one task per game (hed-task MODEL.md:30, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "Follows text cues in 4 s trials to really perform one of 11 arm movements (reaching in 6 directions, 3 grasps, 2 wrist twists).",
+          "game_type": "produce_movement",
+          "where": "the real movement condition",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "README.md:50: MI and real movement conditions, 3 sessions.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 13 of the conversion: motor imagery and real movement are separate conditions (README.md:50); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional) and trials of games of equal standing are one task per game (hed-task MODEL.md:30, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -11511,7 +11541,7 @@
         },
         {
           "does": "A Parkinson's patient rests while 130 Hz deep brain stimulation is delivered through the STN leads.",
-          "game_type": "experience_passively",
+          "game_type": "hold_state",
           "author_task_names": [
             "stim"
           ],
@@ -11519,8 +11549,14 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Recording at rest during stimulation; the patient has no task, so hold_state rather than a stimulus to experience.",
-          "history": []
+          "notes": "Recording at rest during stimulation (README.md:7, :43); the 130 Hz DBS is a setting of the recording, not presented material, so hold_state as in the rest recordings. Periods without stimulation are included (README.md:44).",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the patient rests while stimulation is delivered through the implanted leads; no material is presented, so hold_state, as the note said."
+            }
+          ]
         },
         {
           "does": "",
@@ -18300,7 +18336,7 @@
           "confidence": "low",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Only the task name (face interpretation-bias task) is given; if the faces are ambiguous and no answer is correct, report_on_self would fit better.",
+          "notes": "Only the task name (face interpretation-bias task, README.md:6) is given. Whether the faces have a correct reading or not, a judgment of each presented face is respond_to_rule (hed-task MODEL.md:18, provisional: evaluate when no answer is correct).",
           "history": []
         }
       ],
@@ -19709,7 +19745,7 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The cued mental concentration fits imagine_action (thinking of something on a cue); hold_state competes, since the job is keeping a mental state, but the state is cued and alternates with relax.",
+          "notes": "README.md:3 to :17: eyes closed, spoken cues to relax, get ready, then mentally concentrate on a target for about 15 s, 20 times. dataset_description.json (ReferencesAndLinks) cites Radin et al. 2015, 'Psychophysical interactions with a single-photon double-slit optical system', so the target is presumably an optical system outside the body (a guess from the title), not a signal of the body or mind, so not monitor_self.",
           "history": []
         }
       ],
@@ -20507,14 +20543,20 @@
       "author_task_names": [],
       "tasks": [
         {
-          "does": "CTF phantom recording with DBS artefacts for testing artefact rejection; no participant.",
-          "game_type": "experience_passively",
-          "basis": "first_pass",
-          "confidence": "medium",
+          "does": "",
+          "game_type": null,
+          "basis": "none",
+          "confidence": null,
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "CTF phantom recording with DBS artefacts for testing artefact rejection; no participant.",
-          "history": []
+          "notes": "No participant: a CTF phantom recording with DBS artefacts for testing artefact rejection, so no game is played.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: a phantom recording has no participant, so no game is played; basis none."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -20618,13 +20660,19 @@
       "tasks": [
         {
           "does": "Eyes closed, listens to voice prompts and imagines scenarios to feel each of 15 emotions, pressing a button when the feeling starts and again when it wanes.",
-          "game_type": "imagine_action",
+          "game_type": "regulate_own_state",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "README.md:3 to :7: voice-guided imagery to enter 15 emotion states; button presses when the feeling starts and when it wanes are extra answers; the participant is asked to attend to bodily sensations to intensify the feeling.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 13 of the conversion: the participant is told to bring on an emotion of their own by imagining a scenario; regulate_own_state (Kay, 'B provisional', 2026-12-21, question 1 of step 13)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -22066,14 +22114,38 @@
       "author_task_names": [],
       "tasks": [
         {
-          "does": "On a cue, says one of four direction words (up, down, right, left) silently in the head, or aloud, or visualizes the direction.",
+          "does": "On a cue, says one of four direction words (up, down, right, left) silently in the head, or visualizes the direction.",
           "game_type": "imagine_action",
+          "where": "the inner speech and visualized conditions",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Three conditions share the label: inner speech and visualized are imagine_action; the pronounced-speech runs would be produce_movement.",
-          "history": []
+          "notes": "README.md:14 and :16: conditions inner speech, pronounced speech and visualized; classes up, down, right, left. Whether the conditions are in separate blocks is not said, so the split holds either way.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 13 of the conversion: three conditions share the recordings (README.md:14) and the pronounced-speech condition is a different game; sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional) and trials of games of equal standing are one task per game (hed-task MODEL.md:30, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "On a cue, says one of four direction words (up, down, right, left) aloud.",
+          "game_type": "produce_movement",
+          "where": "the pronounced speech condition",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "README.md:14.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 13 of the conversion: three conditions share the recordings (README.md:14) and the pronounced-speech condition is a different game; sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional) and trials of games of equal standing are one task per game (hed-task MODEL.md:30, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -22864,13 +22936,19 @@
       "tasks": [
         {
           "does": "Listens to a song with eyes closed, then opens the eyes and rates familiarity and enjoyment from 1 to 5.",
-          "game_type": "experience_passively",
+          "game_type": "respond_to_rule",
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "README.md:5: after each song a double beep asks for ratings of familiarity and enjoyment (1 to 5). Enjoyment is an opinion of the song (evaluate); familiarity is a judgment of the song from the listener's past.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the rating follows every song (README.md:5), so the participant knows it is coming; an answer about a presented item, given for each item, is respond_to_rule (hed-task MODEL.md:18, provisional), rule_asks evaluate."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -23966,7 +24044,7 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Discrimination and visual search stages share the empty label; the visual-search match fits only the middle stage. The old name match gave hedtsk_visual_search, which the first pass did not take.",
+          "notes": "README.md:5 to :9: stage 1 and stage 3 are a two-alternative discrimination of b and d, stage 2 a visual search for b or d among p and q; all three are respond_to_rule, so one task (hed-task MODEL.md:29 separates only parts that differ in a game). The old name match gave hedtsk_visual_search, which the first pass did not take.",
           "history": []
         }
       ],
@@ -28141,7 +28219,7 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": "README.md:3: participants browse supermarket brochures and are instructed to select the products they intend to buy. A pick by preference with no correct answer and nothing paid: rule_asks evaluate for now, the first case of the candidate value choose in hed-task data/vocabulary_candidates.json (Kay, 'D. provisional', 2026-12-21, question 4 of step 13).",
           "history": []
         }
       ],
@@ -29133,14 +29211,20 @@
       "author_task_names": [],
       "tasks": [
         {
-          "does": "MEG phantom measurement to characterize deep brain stimulation artefacts; no participant.",
-          "game_type": "experience_passively",
-          "basis": "first_pass",
-          "confidence": "medium",
+          "does": "",
+          "game_type": null,
+          "basis": "none",
+          "confidence": null,
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "MEG phantom measurement to characterize deep brain stimulation artefacts; no participant.",
-          "history": []
+          "notes": "No participant: an MEG phantom measurement to characterize deep brain stimulation artefacts, so no game is played.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: a phantom measurement has no participant, so no game is played; basis none."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -30475,7 +30559,7 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The main measure is the response to the letters themselves; only catch trials need a response, so experience_passively is close. What a catch trial is is not stated.",
+          "notes": "README.md:11 to :20: Braille letters under the left and right index fingers; catch trials (S200) call for a pedal press, scored correct or incorrect. Feeling the letters and pressing on catch trials is watching for and picking out certain things, so respond_to_rule (hed-task MODEL.md:17, decided).",
           "history": []
         }
       ],
@@ -32593,14 +32677,38 @@
       "author_task_names": [],
       "tasks": [
         {
-          "does": "Participants watch a 25-minute reality TV excerpt, answer five comprehension questions, then rest with eyes closed for 15 minutes.",
+          "does": "Participants watch a 25-minute reality TV excerpt and then answer five comprehension questions.",
           "game_type": "experience_passively",
+          "where": "the video and the quiz",
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The eyes-closed rest after the video is a separate hold_state period under the same empty label.",
-          "history": []
+          "notes": "README.md:11: five questions follow the only video; whether the participants were told of them before is not said, so experience_passively stays, as for Brennan 2019 (hed-task MODEL.md:16).",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the eyes-closed rest after the quiz is a separate part (README.md:11); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "Rests with eyes closed for 15 minutes without an explicit task.",
+          "game_type": "hold_state",
+          "where": "the rest after the quiz",
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "README.md:11: instructed to close the eyes for 15 minutes without an explicit task.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the eyes-closed rest after the quiz is a separate part (README.md:11); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -33007,14 +33115,38 @@
       ],
       "tasks": [
         {
-          "does": "The participant watches resting and moving stereoscopic scenes in mixed reality, then rates each movement scene.",
+          "does": "Watches two resting (still) stereoscopic scenes in mixed reality.",
           "game_type": "experience_passively",
+          "where": "the two resting scenes (events 11 and 13)",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The old name match gave hedtsk_rest, which the first pass did not take.",
-          "history": []
+          "notes": "README.md:4, :7 to :8. Whether a resting scene shows anything to look at or is closer to rest is not said.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the resting scenes and the movement scenes are separate parts (README.md:4, :8), and a rating follows every movement scene (README.md:5); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional); an answer about a presented item, given for each item, is respond_to_rule (hed-task MODEL.md:18, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "Watches 15 stereoscopic scenes of reciprocal movement in depth in mixed reality and rates each scene after watching it.",
+          "game_type": "respond_to_rule",
+          "where": "the 15 movement scenes (event 12)",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "README.md:4 to :6: a rating scene follows each movement scene; what is rated is not said (fatigue or comfort is a guess from the title). The old name match gave hedtsk_rest, which the first pass did not take.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the resting scenes and the movement scenes are separate parts (README.md:4, :8), and a rating follows every movement scene (README.md:5); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional); an answer about a presented item, given for each item, is respond_to_rule (hed-task MODEL.md:18, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -34258,24 +34390,29 @@
       "tasks": [
         {
           "does": "Watches emotional video clips; after each trial rates joy, fear, valence, arousal and other items.",
-          "game_type": "experience_passively",
+          "game_type": "respond_to_rule",
           "where": "the video context",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "A rating, after each clip, of the emotion the clip caused may make this respond_to_rule (rule_asks estimate) under the provisional ruling of 2026-12-18; not recoded.",
+          "notes": "",
           "history": [
             {
               "date": "2026-12-21",
               "was": "experience_passively",
               "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the participant rates, after each clip, the emotion the clip caused; by the provisional ruling of 2026-12-18 that rating is respond_to_rule (rule_asks estimate) (hed-task MODEL.md:18)."
             }
           ]
         },
         {
           "does": "Imagines an emotional scene and presses a button when the feeling is strong; after each trial rates joy, fear, valence, arousal and other items.",
-          "game_type": "imagine_action",
+          "game_type": "regulate_own_state",
           "where": "the imagery context",
           "basis": "first_pass",
           "confidence": "medium",
@@ -34287,6 +34424,11 @@
               "date": "2026-12-21",
               "was": "experience_passively",
               "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "imagine_action",
+              "why": "step 13 of the conversion: the participant is told to bring on an emotion of their own by imagining a scenario; regulate_own_state (Kay, 'B provisional', 2026-12-21, question 1 of step 13)."
             }
           ]
         }
@@ -35968,14 +36110,38 @@
       ],
       "tasks": [
         {
-          "does": "Observes and executes hand or motor actions of varying complexity.",
-          "game_type": "produce_movement",
+          "does": "Watches hand or motor actions of varying complexity.",
+          "game_type": "experience_passively",
+          "where": "the observation condition",
           "basis": "first_pass",
           "confidence": "low",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Only sketched: observation (experience_passively) and execution (produce_movement) conditions share one label; no events or README detail.",
-          "history": []
+          "notes": "dataset_description.json: Li et al. 2020, 'Brain correlates of motor complexity during observed and executed actions'; the README has no procedure, so whether the participant is asked to watch for anything is not known.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement",
+              "why": "step 13 of the conversion: observation and execution of actions are separate conditions (dataset_description.json, HowToAcknowledge: 'observed and executed actions'); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional) and trials of games of equal standing are one task per game (hed-task MODEL.md:30, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "Executes hand or motor actions of varying complexity.",
+          "game_type": "produce_movement",
+          "where": "the execution condition",
+          "basis": "first_pass",
+          "confidence": "low",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "dataset_description.json: Li et al. 2020; procedure not in the README.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement",
+              "why": "step 13 of the conversion: observation and execution of actions are separate conditions (dataset_description.json, HowToAcknowledge: 'observed and executed actions'); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional) and trials of games of equal standing are one task per game (hed-task MODEL.md:30, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -36126,12 +36292,36 @@
         {
           "does": "Four screens give a new instruction (which images, which feature, which key); then two target images appear and the participant presses whether the targets fulfil the instruction.",
           "game_type": "respond_to_rule",
+          "where": "the instruction-following blocks (16 blocks of 32 trials)",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The instruction must be held for a few seconds, so study_then_test is close. The same label also holds 1-back localizer blocks (a study_then_test game).",
-          "history": []
+          "notes": "README.md:6 to :17: four instruction screens, then two target images; the participant presses whether the targets fulfil the instruction; catch trials ask for both keys when a target differs from the instructed ones. The instruction is held for a few seconds, but it is a rule for the trial, not material tested later.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 13 of the conversion: the dataset holds two tasks in separate blocks, the instruction-following task and a 1-back localizer (README.md:3, :20, :23 to :28); a 1-back stream is respond_to_rule (hed-task MODEL.md:32, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "Sees one image per trial and presses a key for whether it is from the same subcategory as the image before (1-back).",
+          "game_type": "respond_to_rule",
+          "where": "the localizer blocks (8 blocks of 40 trials)",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "README.md:20, :26.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 13 of the conversion: the dataset holds two tasks in separate blocks, the instruction-following task and a 1-back localizer (README.md:3, :20, :23 to :28); a 1-back stream is respond_to_rule (hed-task MODEL.md:32, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -36405,14 +36595,95 @@
       "author_task_names": [],
       "tasks": [
         {
-          "does": "In the scanner participants watch scenes that fade gradually from one to the next and press for frequent scenes and withhold for rare ones (gradCPT).",
-          "game_type": "respond_to_rule",
+          "does": "Rests with eyes open, and with eyes closed, in the scanner.",
+          "game_type": "hold_state",
+          "where": "the resting-state runs (EO, EC)",
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "README_dataset.txt:44 to :46.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 13 of the conversion: the recordings hold five tasks with their own file names (README_dataset.txt:44 to :54; README.md:5); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "Views a checkerboard flickering at 15 Hz.",
+          "game_type": "experience_passively",
+          "where": "the checkerboard runs (CB)",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The empty label also holds rest (eyes open and closed), a 15 Hz checkerboard, an imagery task and gradCPT with imagery; the gradCPT rule is from general knowledge of the task.",
-          "history": []
+          "notes": "README_dataset.txt:48 to :49; no response is described.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 13 of the conversion: the recordings hold five tasks with their own file names (README_dataset.txt:44 to :54; README.md:5); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "In the scanner participants watch scenes that fade gradually from one to the next and press for frequent scenes and withhold for rare ones (gradCPT).",
+          "game_type": "respond_to_rule",
+          "where": "the gradCPT runs (GRAD)",
+          "basis": "first_pass",
+          "confidence": "medium",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "README_dataset.txt:52; the gradCPT rule is from general knowledge of the task.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 13 of the conversion: the recordings hold five tasks with their own file names (README_dataset.txt:44 to :54; README.md:5); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "Performs an imagery task in the scanner; what is imagined is not described.",
+          "game_type": "imagine_action",
+          "where": "the imagery runs (IMAG)",
+          "basis": "first_pass",
+          "confidence": "low",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "README_dataset.txt:53 names an imagery task among the attentional tasks; the procedure is not given.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 13 of the conversion: the recordings hold five tasks with their own file names (README_dataset.txt:44 to :54; README.md:5); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "Performs the gradCPT while also carrying out the imagery task.",
+          "game_type": "respond_to_rule",
+          "combined_with": [
+            {
+              "game_type": "imagine_action",
+              "how": "throughout"
+            }
+          ],
+          "where": "the gradCPT with imagery runs (IMGRAD)",
+          "basis": "first_pass",
+          "confidence": "low",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "README_dataset.txt:54 names 'GradCPT with Imagery'; how the imagery fits the gradCPT is a guess (throughout).",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 13 of the conversion: the recordings hold five tasks with their own file names (README_dataset.txt:44 to :54; README.md:5); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -36762,18 +37033,23 @@
         },
         {
           "does": "Follows a guided meditation.",
-          "game_type": "hold_state",
+          "game_type": "monitor_self",
           "where": "the guided meditation part",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Recorded before and after psilocybin. Meditation is monitor_self by the provisional ruling of 2026-12-17; kept hold_state as the note had it, not recoded.",
+          "notes": "Recorded before and after psilocybin. README.md:3 names only a guided meditation condition; what the guidance asks attention to rest on is not said.",
           "history": [
             {
               "date": "2026-12-21",
               "was": "experience_passively",
               "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "hold_state",
+              "why": "step 13 of the conversion: guided meditation is monitor_self (Kay, 'B provisional', 2026-12-21, question 2 of step 13)."
             }
           ]
         },
@@ -36980,13 +37256,19 @@
       "tasks": [
         {
           "does": "Watches 10 s clips from movies seen before, reports whether the movie is recognised and remembered, and on a second viewing clicks the moments that prompted recognition.",
-          "game_type": "respond_to_rule",
+          "game_type": "recall_from_life",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "README.md:9 to :13: 10 s clips from movies the participant watched before; for each clip, whether the movie is recognised and whether having watched it is remembered; recognised clips are shown again and the participant clicks the moments that prompted recognition (an extra answer).",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "respond_to_rule",
+              "why": "step 13 of the conversion: the clips come from movies seen before the experiment, and the participant says whether the movie is recognised and remembered (README.md:9 to :13); remembering from one's life is recall_from_life (hed-task MODEL.md:21, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -38131,7 +38413,7 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": "README.md:6: run under threat of unpredictable shock; whether or how often shocks were given is not said, and no cue within the run predicts a shock. Threat of shock with no paired cue is not conditioning, so the task keeps the game of its control twin (Kay, 'A provisional', 2026-12-21, question 5 of step 13).",
           "history": []
         },
         {
@@ -38157,7 +38439,7 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": "README.md:6: run under threat of unpredictable shock; whether or how often shocks were given is not said, and no cue within the run predicts a shock. Threat of shock with no paired cue is not conditioning, so the task keeps the game of its control twin (Kay, 'A provisional', 2026-12-21, question 5 of step 13).",
           "history": []
         },
         {
@@ -38191,7 +38473,7 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": "README.md:6: run under threat of unpredictable shock; whether or how often shocks were given is not said, and no cue within the run predicts a shock. Threat of shock with no paired cue is not conditioning, so the task keeps the game of its control twin (Kay, 'A provisional', 2026-12-21, question 5 of step 13).",
           "history": []
         }
       ],
@@ -39598,7 +39880,7 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
+          "notes": "README.md:92: each image is rated on nine scales (arousal, valence, dominance, stress, openness, safety, beauty, hominess, fascination), one scale per trial, primed by a word pair. Ratings of the emotion an item caused (estimate) and of opinions of the item (evaluate) are both respond_to_rule by the provisional rulings of 2026-12-18 (hed-task MODEL.md:18).",
           "history": []
         }
       ],
@@ -39794,13 +40076,19 @@
       "tasks": [
         {
           "does": "Presumably receives painful stimulation during rhythmic visual stimulation and rates the pain felt.",
-          "game_type": "assess_own_state",
+          "game_type": "respond_to_rule",
           "basis": "first_pass",
           "confidence": "low",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Procedure not given; pain rating assumed from the title. Could be experience_passively with a later rating.",
-          "history": []
+          "notes": "Procedure not given: README.md:3 to :9 name only the study (rhythmic visual stimulation and experimental pain perception) and refer to the paper. A rating of the pain of each stimulus is a guess from the title; if no rating is asked the game is experience_passively.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "assess_own_state",
+              "why": "step 13 of the conversion: pain caused by a delivered stimulus is not the player's own state apart from a stimulus; a rating of the sensation a delivered stimulus causes is respond_to_rule with estimate (hed-task MODEL.md:18, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -39831,13 +40119,19 @@
       "tasks": [
         {
           "does": "Receives pressure pain tests before and after high-intensity interval training; pain perception is measured.",
-          "game_type": "assess_own_state",
+          "game_type": "respond_to_rule",
           "basis": "first_pass",
           "confidence": "low",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The procedure of the pressure pain test (threshold or rating) is not described.",
-          "history": []
+          "notes": "README.md:4: participants underwent high-intensity interval training (HIIT) and pressure pain tests while fNIRS was recorded; whether the test asks for a threshold or a rating is not said. The recordings may also cover the HIIT itself (README.md:5), which would be a separate task; not split, because the label does not say.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "assess_own_state",
+              "why": "step 13 of the conversion: a pressure pain test asks for a judgment of a delivered stimulus (threshold or rating), which is respond_to_rule with estimate (hed-task MODEL.md:18, provisional), not the player's own state."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -40150,7 +40444,7 @@
       "tasks": [
         {
           "does": "In VR contemplates a tree with a glowing core while following an audio-recorded compassion meditation with visualization exercises.",
-          "game_type": "hold_state",
+          "game_type": "regulate_own_state",
           "author_task_names": [
             "compTree"
           ],
@@ -40158,8 +40452,14 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Guided meditation taken as holding a mental state; imagine_action is close for the visualization.",
-          "history": []
+          "notes": "README.md:24 to :28: contemplates a tree with a glowing core while listening to an audio-recorded compassion meditation and performing visualization exercises centred on universal compassion.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "hold_state",
+              "why": "step 13 of the conversion: a compassion meditation with visualization brings on a feeling of the participant's own, so regulate_own_state (Kay, 'B provisional', 2026-12-21, question 2 of step 13)."
+            }
+          ]
         },
         {
           "does": "In a VR clinic converses freely with Ivan, an agitated patient avatar voiced by a live actor, practising compassion.",
@@ -40171,12 +40471,12 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Free conversation with a live-actor avatar; there is no payoff that depends on the other player, so interact_with_agent fits only loosely.",
+          "notes": "README.md:15 to :19, :29 to :34: free conversation with Ivan, an agitated patient avatar animated by a live actor, to practise the feeling of compassion. There is no payoff; the other player's stake is read as the shared conversation (Kay, 'A. provisional', 2026-12-21, question 3 of step 13).",
           "history": []
         },
         {
           "does": "In a VR meditation hall follows an audio-guided meditation, regulating breathing with a pulsating orb.",
-          "game_type": "hold_state",
+          "game_type": "monitor_self",
           "author_task_names": [
             "medBall"
           ],
@@ -40184,8 +40484,14 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Guided breathing meditation taken as holding a state.",
-          "history": []
+          "notes": "README.md:20 to :23: an audio-recorded guided meditation in a meditation hall with a pulsating orb designed to help participants regulate their breathing. The orb paces the breathing, so the experimenter shapes the attended signal (a case hed-task MODEL.md:23 asks to report).",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "hold_state",
+              "why": "step 13 of the conversion: a guided breathing meditation keeps attention on the participant's own breath, so monitor_self (Kay, 'B provisional', 2026-12-21, question 2 of step 13)."
+            }
+          ]
         },
         {
           "does": "Probably a resting baseline recorded after the VR session.",
@@ -40996,7 +41302,7 @@
       "tasks": [
         {
           "does": "Rests in the scanner and is intermittently probed to rate current thought content and processes on 13 dimensions of experience.",
-          "game_type": "hold_state",
+          "game_type": "assess_own_state",
           "author_task_names": [
             "ExperienceSampling"
           ],
@@ -41004,8 +41310,14 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "README.md:5: a resting state condition with intermittent experience sampling of 13 dimensions of thought contents and processes, 36 probes per run; README.md:47: rs-MDES runs.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "hold_state",
+              "why": "step 13 of the conversion: the participant rests and is probed for the content of current thought (README.md:5); a report of the player's own state now, not tied to a stimulus, is assess_own_state (hed-task MODEL.md:19, provisional), and hold_state allows no report."
+            }
+          ]
         },
         {
           "does": "Watches images that gradually morph one into the next and presses for frequent category images while withholding for rare ones (gradual-onset continuous performance task).",
@@ -41954,13 +42266,19 @@
       "tasks": [
         {
           "does": "Two participants together play a duet or a constant-pitch sequence on electronic music boxes, keeping in time with each other, then each rates the sense of joint agency from 1 to 7.",
-          "game_type": "produce_movement",
+          "game_type": "interact_with_agent",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The movement is coordinated with a partner, so interact_with_agent or keep_control could be argued; there is no payoff that depends on the partner's move.",
-          "history": []
+          "notes": "README.md:73 to :156: 8 tone sequences (4 duets, 4 constant-pitch), 5 joint trials each; synchronization is measured as the asynchrony between the two players' notes; each player rates joint agency from 1 to 7 after every trial (an extra answer). There is no payoff; the stake is the shared performance.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "produce_movement",
+              "why": "step 13 of the conversion: the partner's live timing sets what the player does next and the two share the outcome, so interact_with_agent (Kay, 'A. provisional', 2026-12-21, question 3 of step 13)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -42840,13 +43158,19 @@
       "tasks": [
         {
           "does": "Reads standardized articles page by page while eye movements are tracked, then reports retrospectively which text spans they mind-wandered on and answers multiple-choice comprehension questions.",
-          "game_type": "experience_passively",
+          "game_type": "study_then_test",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Procedure only sketched; the retrospective mind-wandering report is the second game.",
-          "history": []
+          "notes": "README.md:14: naturalistic reading with a retrospective self-report paradigm (ReMind); README.md:19 to :20: span-level mind-wandering annotations and page-level multiple-choice comprehension questions. The mind-wandering report is an extra answer about the reader's own past attention; it may be the main measure, so study_then_test may be forced.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: comprehension questions follow every page (README.md:20), so the participant knows they are coming; by the provisional ruling of 2026-12-18 the game is study_then_test (hed-task MODEL.md:16)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -43320,7 +43644,7 @@
         },
         {
           "does": "The participant reads a political statement followed by a politician's face; on about 18% of trials they rate their agreement, surprise or upset.",
-          "game_type": "experience_passively",
+          "game_type": "respond_to_rule",
           "author_task_names": [
             "StatementsFaces"
           ],
@@ -43328,8 +43652,14 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "",
-          "history": []
+          "notes": "README.md:35: on about 18% of trials the participant rates agreement, surprise or upset; README.md:14 and :45: the ratings are analysed. Only about one trial in five is rated, so respond_to_rule may be forced.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: ratings of agreement (an opinion of the statement) and of surprise or upset (the emotion it caused) are asked on trials the participant cannot foresee, so judging is announced; an answer about a presented item, given for each item, is respond_to_rule (hed-task MODEL.md:18, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -44400,7 +44730,7 @@
           "confidence": "low",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Free word association: the participant produces or picks a word with no correct answer. No game type covers open word production; report_on_self is closest but nothing internal is reported.",
+          "notes": "README.md:24 to :31: given fear-related word prompts, the participant selects a suggested word or types a new word of their own; no answer is correct. Producing an associated word is rule_asks generate, as the word generation of nm000290 (Kay, 'D. provisional', 2026-12-21, question 4 of step 13).",
           "history": []
         }
       ],
@@ -44594,14 +44924,38 @@
       ],
       "tasks": [
         {
-          "does": "The participant sits through eyes-open and eyes-closed baselines, then listens to two short soundscapes (jungle, deconstruct) and afterwards rates how much they liked each.",
-          "game_type": "experience_passively",
+          "does": "Sits with eyes open, then with eyes closed, about 20 s each, ending each segment with a button.",
+          "game_type": "hold_state",
+          "where": "the eyes-open and eyes-closed baseline segments",
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The same label also holds the eyes-open and eyes-closed baselines (hold_state).",
-          "history": []
+          "notes": "README.md:5, :18 to :25.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the eyes-open and eyes-closed baselines in the same file are a separate part (README.md:5); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "Listens to two short soundscapes (jungle, deconstruct) of about 17 s and afterwards rates how much they liked each.",
+          "game_type": "experience_passively",
+          "where": "the soundscape segments",
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "README.md:5 to :6: liking ratings are kept in participants.tsv; whether they were announced is not said, so experience_passively stays.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the eyes-open and eyes-closed baselines in the same file are a separate part (README.md:5); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
@@ -45187,14 +45541,38 @@
       ],
       "tasks": [
         {
-          "does": "The participant sits through eyes-open and eyes-closed baselines, then listens to two short soundscapes (jungle, deconstruct) and afterwards rates how much they liked each.",
-          "game_type": "experience_passively",
+          "does": "Sits with eyes open, then with eyes closed, ending each segment with a button.",
+          "game_type": "hold_state",
+          "where": "the eyes-open and eyes-closed baseline segments",
           "basis": "first_pass",
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "The same label also holds the eyes-open and eyes-closed baselines (hold_state).",
-          "history": []
+          "notes": "README.md:5 and :10: the four conditions in a fixed order, eyes open, eyes closed, jungle, deconstruct.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the eyes-open and eyes-closed baselines in the same file are a separate part (README.md:5); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional)."
+            }
+          ]
+        },
+        {
+          "does": "Listens to two short soundscapes (jungle, deconstruct) of about 17 s and afterwards rates how much they liked each.",
+          "game_type": "experience_passively",
+          "where": "the soundscape segments",
+          "basis": "first_pass",
+          "confidence": "high",
+          "read_from": "nemar_mirror_2026_10_13",
+          "checked": false,
+          "notes": "Liking ratings are kept in participants.tsv (README.md:5 to :6); whether they were announced is not said, so experience_passively stays.",
+          "history": [
+            {
+              "date": "2026-12-21",
+              "was": "experience_passively",
+              "why": "step 13 of the conversion: the eyes-open and eyes-closed baselines in the same file are a separate part (README.md:5); sessions, runs, blocks or parts that differ in a game are separate tasks (hed-task MODEL.md:29, provisional)."
+            }
+          ]
         }
       ],
       "notes": ""
