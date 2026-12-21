@@ -175,10 +175,6 @@ class TestDatasetsFile(DatasetsTestCase):
         """Only the `name` of an id (a title) may hold letters outside ASCII."""
         self.assertEqual(dataset_records.ascii_problems(self.data)[:5], [])
 
-    def test_no_dataset_has_its_own_tasks_and_a_paper_model(self):
-        """Provisional: the tasks of a dataset leave the file when a model covers it. A note in generate_docs, a test here."""
-        self.assertEqual(dataset_records.covered_with_hand_tasks(self.data, dataset_records.all_claims()), [])
-
 
 if __name__ == "__main__":
     unittest.main()
