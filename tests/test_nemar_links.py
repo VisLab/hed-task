@@ -292,6 +292,16 @@ class CheckDatasetTasksTest(unittest.TestCase):
         self.assertEqual(problems, [])
         self.assertTrue(any("tasks of its own" in n and "provisional" in n for n in notes))
 
+    def test_a_name_a_model_claims_that_the_entry_lacks_is_a_problem_of_the_file(self):
+        """Such a name gives no row, so the validator of generate_docs must refuse it, not only paper_models check."""
+        game_defs = json.loads((ROOT / "data" / "task_game_defs.json").read_text(encoding="utf-8"))
+        claims = {"on000001": records.model_claims("smith_2020_a", _model())["on000001"]}
+        self.assertEqual(records.problems(self.DATA, game_defs, claims=claims), [])
+        data = _data(_dataset("on000001", ["flanker", "rest", "extra"], []))
+        found = records.problems(data, game_defs, claims=claims)
+        self.assertEqual(len(found), 1)
+        self.assertIn("names the task name mixed, which is not in the entry's author_task_names", found[0])
+
 
 class BuilderTest(unittest.TestCase):
     """A run of the builder on a fixture mirror writes only the keys a program owns."""
@@ -357,9 +367,40 @@ class BuilderTest(unittest.TestCase):
         del self.contents["on002722"]["top_level_files"][0]
         data = json.loads(self.file.read_text(encoding="utf-8"))
         _, report = builder.refresh(data, self.mirror, self.contents)
-        self.assertTrue(any("on002722: the name 'run1' is not in the file names" in line for line in report))
+        self.assertTrue(any("on002722: the name 'run1' is not in the indexed file names" in line for line in report))
         entry = next(e for e in data["datasets"] if records.repository_id(e, "NEMAR") == "on002722")
         self.assertIn("run1", [n["name"] for n in entry["author_task_names"]])
+
+    def test_an_added_name_reports_the_tasks_that_list_no_names(self):
+        """Provisional: those tasks now cover the new name; the builder says so and leaves them alone."""
+        self.contents["on004033"]["event_files"] = [{"path": "sub-1/task-extra_events.tsv"}]
+        self.contents["on004998"]["event_files"] = [{"path": "sub-1/task-extra_events.tsv"}]
+        data = json.loads(self.file.read_text(encoding="utf-8"))
+        tasks_before = copy.deepcopy([e["tasks"] for e in data["datasets"]])
+        _, report = builder.refresh(data, self.mirror, self.contents)
+        self.assertIn("on004033: task name 'extra' added; 4 tasks list no names and now cover it - check them", report)
+        self.assertFalse(any(line.startswith("on004998: task name") for line in report))
+        self.assertEqual([e["tasks"] for e in data["datasets"]], tasks_before)
+
+    def test_a_decomposed_accent_is_composed_not_refused(self):
+        """A title with e and a combining accent becomes one letter instead of stopping the run."""
+        self.assertEqual(builder.title_and_doi({"Name": "Cafe\u0301 study"})[0], "Caf\u00e9 study")
+
+    def test_a_second_nemar_id_is_reported_and_left_alone(self):
+        data = json.loads(self.file.read_text(encoding="utf-8"))
+        entry = next(e for e in data["datasets"] if records.repository_id(e, "NEMAR") == "on007056")
+        entry["ids"].append({"repository": "NEMAR", "id": "nm999999", "name": "Hand", "doi": None})
+        _, report = builder.refresh(data, self.mirror, self.contents)
+        self.assertIn("on007056: the entry also has the NEMAR ids ['nm999999'], which are not refreshed", report)
+        self.assertEqual(entry["ids"][-1]["name"], "Hand")
+
+    def test_a_name_the_readme_gives_as_a_file_is_not_reported(self):
+        """The index lists top-level and event files only; a beh file named in the README is not missing."""
+        del self.contents["on002722"]["top_level_files"][0]
+        (self.mirror / "on002722" / "README.md").write_text("Responses are in `task-run1_beh.tsv`.", encoding="utf-8")
+        data = json.loads(self.file.read_text(encoding="utf-8"))
+        _, report = builder.refresh(data, self.mirror, self.contents)
+        self.assertFalse(any("'run1'" in line for line in report))
 
     def test_a_dataset_of_the_file_missing_from_the_mirror_is_reported(self):
         (self.mirror / "nm000173" / "dataset_description.json").unlink()

@@ -345,7 +345,8 @@ def problems(
         model_stems: The file stems of the paper models; ``same_kind_as`` models are checked
             against it when given.
         claims: The result of :func:`all_claims`; when given, a dataset a model names that is
-            not in the file is reported.
+            not in the file is reported, and so is a task name a model links or lists as not
+            modeled that the entry's ``author_task_names`` lacks (it would give no row).
 
     Returns:
         One message per problem; empty when there is none.
@@ -388,6 +389,16 @@ def problems(
             if model_stems is not None and same.get("paper_model") and same["paper_model"] not in model_stems:
                 found.append(f"{where}: same_kind_as names the paper model {same['paper_model']}, which does not exist")
     if claims is not None:
+        for entry in data["datasets"]:
+            labels = claims.get(repository_id(entry, "NEMAR"))
+            if labels is None:
+                continue
+            names = set(label_names(entry))  # [""] when the dataset has no names, as in its row
+            found += [
+                f"{entry['dataset_id']}: the paper model {labels[label]['paper_model']} names the task name {label}, "
+                "which is not in the entry's author_task_names, so its row would be left off the pages"
+                for label in sorted(k for k in labels if k is not None and k not in names)
+            ]
         have = {repository_id(entry, "NEMAR") for entry in data["datasets"]}
         found += [
             f"{nemar}: a paper model names the dataset ({labels[None]['paper_model']}) but {DATASETS_FILE.name} does not have it"

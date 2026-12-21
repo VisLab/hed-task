@@ -563,7 +563,8 @@ def validate_datasets(data_dir: Path, tasks: list[dict]) -> tuple[dict, dict[str
     The checks are those of `dataset_records.problems` (vocabulary, names, pointers to the
     catalog and the paper models, unique ids) and `dataset_records.ascii_problems`. A dataset
     that a paper model names and that also has tasks of its own is printed as a note, not
-    refused: that its tasks leave the file is a provisional answer.
+    refused: that its tasks leave the file is a provisional answer. An entry with no NEMAR id is printed as a
+    note too: it gives no rows, so no page shows it.
 
     Parameters:
         data_dir: The data/ directory.
@@ -592,6 +593,10 @@ def validate_datasets(data_dir: Path, tasks: list[dict]) -> tuple[dict, dict[str
         )
     for line in dataset_records.covered_with_hand_tasks(data, claims):
         print(f"  note: {line} (provisional)")
+    for entry in data["datasets"]:
+        if not dataset_records.repository_id(entry, "NEMAR"):
+            # The pages key their rows by the NEMAR id (dataset_records.entry_rows).
+            print(f"  note: {entry['dataset_id']} has no NEMAR id, so no page shows it")
     return data, claims
 
 

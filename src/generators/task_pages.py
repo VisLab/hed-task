@@ -972,8 +972,7 @@ def _variations_section(
 
 
 # How a NEMAR link was made (the `basis` of a row of `dataset_records.rows`): from the task
-# model of the dataset's own paper, or as a label of the same battery as such a dataset; or
-# a guess not yet checked against the dataset.
+# model of the dataset's own paper, or a guess not yet checked against the dataset.
 _DATASET_FROM_MODEL = ("own_paper",)
 _DATASET_GUESSED = ("same_kind", "first_pass")
 
