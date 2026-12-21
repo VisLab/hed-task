@@ -1114,7 +1114,7 @@
       "tasks": [
         {
           "does": "Views natural images for 300 ms each in a rapid stream and presses space when an image repeats the one just before.",
-          "game_type": "study_then_test",
+          "game_type": "respond_to_rule",
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
@@ -1123,7 +1123,7 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Picking out a repeat of the image just before could also be read as respond_to_rule with the reference held in mind (Kay, 'C and R provisional', 2026-12-21); kept study_then_test.",
+          "notes": "A 1-back: each image is judged against the one just before (reference held in mind), as in the N-Back Task.",
           "history": [
             {
               "date": "2026-12-20",
@@ -1134,6 +1134,11 @@
               "date": "2026-12-21",
               "was": "experience_passively; study_then_test",
               "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (Kay, 'B+R provisional', 2026-12-21)."
+            },
+            {
+              "date": "2026-12-21",
+              "was": "study_then_test",
+              "why": "after step 10 of the conversion: a stream in which each item is judged against an item a set number of steps back is respond_to_rule with the reference held in mind (Kay, 'A and R provisional', 2026-12-21)."
             }
           ]
         }
