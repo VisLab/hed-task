@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Brennan, J. R., & Hale, J. T. (2019). Hierarchical structure guides rapid linguistic predictions during naturalistic listening. PLoS ONE, 14(1), e0207741.",
     "doi": "10.1371/journal.pone.0207741",
@@ -99,7 +99,7 @@
           "what": "listening to chapter one of Alice's Adventures in Wonderland, then eight comprehension questions",
           "task_label": "Story listening with comprehension questions (dataset label alicelistening)",
           "catalog_task": "",
-          "note": "The questions are modeled as the report_after of this task, not as a separate questionnaire."
+          "note": "The questions are in the list of answers of this task (content_presented), not a separate questionnaire."
         }
       ]
     }
@@ -132,7 +132,7 @@
             "quote": "recorded from human participants who listen passively to an audiobook story"
           }
         ],
-        "reasoning": "The participant listens to the story with nothing else to do; no judgment is made and nothing is chosen while it plays, and the EEG response to the words is the measure. That is Experience passively. The questions come only after the story and are recorded under the rule report_after."
+        "reasoning": "The participant listens to the story with nothing else to do; no judgment is made and nothing is chosen while it plays, and the EEG response to the words is the measure. That is Experience passively. The questions come only after the story, and the paper does not say that the participant knew of them; they are in the list of answers as content_presented."
       },
       "rules": {
         "instruction": {
@@ -147,26 +147,80 @@
             }
           ],
           "reasoning": "The rule note puts 'listen' under attend. The paper does not give the wording of the instruction given to participants."
-        },
-        "report_after": {
-          "value": "comprehension_question",
-          "basis": "stated",
-          "fit": "nearest",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "Following the 12.4 m story, participants completed an eight-question multiple-choice questionnaire"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "asking about events in the story."
-            }
-          ],
-          "reasoning": "comprehension_question is the nearest value; it does not say that the questions only screen participants. See not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "content_presented": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Following the 12.4 m story, participants completed an eight-question multiple-choice questionnaire"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Each question had four possible answers."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Following the 12.4 m story, participants completed an eight-question multiple-choice questionnaire asking about events in the story."
+              }
+            ],
+            "reasoning": "The questions ask about events in the story. The paper does not say that the participant knew of them, so they are an answer beyond a game of listening and not the game's own."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Each question had four possible answers."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Following the 12.4 m story, participants completed an eight-question multiple-choice questionnaire asking about events in the story."
+              }
+            ],
+            "reasoning": "The questions come after the whole story."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Introduction",
+                "quote": "asking participants to simply listen passively to a 12 minute audiobook story"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Following the 12.4 m story, participants completed an eight-question multiple-choice questionnaire asking about events in the story."
+              }
+            ],
+            "reasoning": "The paper says only that the participants listened and that the questions followed."
+          },
+          "note": "Eight questions after the story."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -423,20 +477,6 @@
           "reasoning": "The dataset README gives 4 questions for an early subset; see notes."
         },
         {
-          "setting": "number_of_alternatives",
-          "value": "4",
-          "unit": "answers per question",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "Each question had four possible answers."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "session_duration",
           "value": "1-1.5",
           "unit": "h",
@@ -617,7 +657,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Nearest is hedtsk_language_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test requires sentences with a temporary syntactic ambiguity read word by word, and its facets are visual, keys_or_buttons and self-paced trials. Here a continuous natural story is heard with no manipulated sentences. None of the other experience_passively tasks in the catalog (affective picture viewing, emotion regulation, face processing, mismatch negativity, Pavlovian fear conditioning, causal learning, body ownership illusion) is naturalistic listening or viewing, and no catalog task mentions naturalistic, audiobook, story or movie material. Proposed new task: naturalistic story listening."
+        "note": "Nearest is hedtsk_language_comprehension (study_then_test, with an announced question about each sentence), but its inclusion test requires sentences with a temporary syntactic ambiguity read word by word, and its facets are visual, keys_or_buttons and self-paced trials. Here a continuous natural story is heard with no manipulated sentences. None of the other experience_passively tasks in the catalog (affective picture viewing, emotion regulation, face processing, mismatch negativity, Pavlovian fear conditioning, causal learning, body ownership illusion) is naturalistic listening or viewing, and no catalog task mentions naturalistic, audiobook, story or movie material. Proposed new task: naturalistic story listening."
       },
       "processes": [
         {
@@ -666,9 +706,9 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule report_after",
+          "part": "answer label",
           "proposed": "comprehension_check",
-          "description": "The vocabulary says that a report follows, not what it is for. Here the comprehension questions are a screening check that excludes participants (at least 5 of 8 correct), not a measure analysed with the EEG.",
+          "description": "The list of answers says that questions about the content are asked, not what they are for. Here the comprehension questions are a screening check that excludes participants (at least 5 of 8 correct), not a measure analysed with the EEG.",
           "evidence": [
             {
               "source": "paper",
@@ -684,8 +724,8 @@
           "reasoning": "The paper uses the score only to exclude participants, not as a measure analysed with the EEG."
         }
       ],
-      "game_model_limits": "The eight questions after the story are only a check, and a participant who gets fewer than 5 right is excluded; the questions are not a measure that is analysed. The model can say only that a comprehension question follows, which is the nearest value (a proposed value, comprehension_check). The study itself is about how well each word of a continuous natural story can be predicted, and that is in the analysis, not in the game model.",
-      "notes": "Is the comprehension test part of the game? Yes, modeled as report_after comprehension_question: it follows the story in the same session and is about the story, and the game type allows a report afterwards. It does not break the boundary of experience_passively, because the score is used only to exclude participants (fewer than 5 of 8 correct), not as a main measure; that role is listed under not_in_vocabulary. Not stated in the paper: whether participants were told before listening that questions would follow (which would bear on how they listened), the exact instruction wording, any instruction about eyes or fixation, whether the 12 audio segments were separated by pauses, how and on what the questions were answered, and feedback. The study's real content, word-by-word prediction measured by surprisal, lives in the analysis and the events file, not in the game: the model is correctly almost empty. The catalog has no process for linguistic prediction or prediction in general; hed_syntactic_parsing is the nearest. Discrepancies: the paper says 52 participants and an online filter of 0.1-200 Hz; the dataset README says 49 recorded and 0.01-200 Hz, and calls the earphones ER-2 where the paper reads EA-2. The dataset README also says 4 comprehension questions for an early subset of participants; the paper does not mention this, and its 5-of-8 criterion cannot apply to them. The model was first coded from excerpts returned by an automated fetch of the paper page; the full text was then read from the PDF on 2026-12-03 and the quotations checked against it."
+      "game_model_limits": "The eight questions after the story are only a check, and a participant who gets fewer than 5 right is excluded; the questions are not a measure that is analysed. The list of answers can say only that questions about the content follow, not that they are a check (proposed comprehension_check). The study itself is about how well each word of a continuous natural story can be predicted, and that is in the analysis, not in the game model.",
+      "notes": "Is the comprehension test part of the game? It is an answer beyond the game's own, in the list of answers as content_presented: it follows the story in the same session and is about the story, and the paper does not say that it was announced. It does not break the boundary of experience_passively, because the score is used only to exclude participants (fewer than 5 of 8 correct), not as a main measure; that role is listed under not_in_vocabulary. Not stated in the paper: whether participants were told before listening that questions would follow (which would bear on how they listened), the exact instruction wording, any instruction about eyes or fixation, whether the 12 audio segments were separated by pauses, how and on what the questions were answered, and feedback. The study's real content, word-by-word prediction measured by surprisal, lives in the analysis and the events file, not in the game: the model is correctly almost empty. The catalog has no process for linguistic prediction or prediction in general; hed_syntactic_parsing is the nearest. Discrepancies: the paper says 52 participants and an online filter of 0.1-200 Hz; the dataset README says 49 recorded and 0.01-200 Hz, and calls the earphones ER-2 where the paper reads EA-2. The dataset README also says 4 comprehension questions for an early subset of participants; the paper does not mention this, and its 5-of-8 criterion cannot apply to them. The model was first coded from excerpts returned by an automated fetch of the paper page; the full text was then read from the PDF on 2026-12-03 and the quotations checked against it."
     }
   ]
 }

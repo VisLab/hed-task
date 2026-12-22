@@ -777,7 +777,7 @@ Vogel, E. K., & Machizawa, M. G. (2004). Neural activity predicts individual dif
 
 - Game type: Study, then be tested
 - Catalog: variant of [Change Detection Task](../tasks/hedtsk_change_detection.md), variant *Change Detection with Filtering*
-- Rules: cycles: one; inserted judgment: none; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: items (nearest value); study instruction: remember or forget by cue (nearest value); study job: view; test form: same changed
+- Rules: cycles: one; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: items (nearest value); study instruction: remember or forget by cue (nearest value); study job: view; test form: same changed
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: shapes, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials
 - Not in the vocabulary (proposed): `sample_array` (rule studied_material); `remember_cued_subset` (rule study_instruction)
@@ -801,7 +801,7 @@ Onton, J., Delorme, A., & Makeig, S. (2005). Frontal midline EEG dynamics during
 
 - Game type: Study, then be tested
 - Catalog: variant of [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), variant *Sternberg with Ignored Items*
-- Rules: cycles: one; inserted judgment: none; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: items; study job: view; test form: old new
+- Rules: cycles: one; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: items; study job: view; test form: old new
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual, auditory; stimulus type: letters, tones; task io device: keys or buttons, computer screen; trial structure: self paced trials, blocked trials; feedback: trial feedback
 - Not in the vocabulary (proposed): `remember_cued_subset` (rule study_instruction)

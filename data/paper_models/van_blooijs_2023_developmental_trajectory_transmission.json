@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "van Blooijs, D., van den Boom, M. A., van der Aar, J. F., Huiskamp, G. M., Castegnaro, G., Demuru, M., Zweiphenning, W. J. E. M., van Eijsden, P., Miller, K. J., Leijten, F. S. S., & Hermes, D. (2023). Developmental trajectory of transmission speed in the human brain. Nature Neuroscience, 26(4), 537-541.",
     "doi": "10.1038/s41593-023-01272-0",
@@ -134,15 +134,9 @@
             }
           ],
           "reasoning": "The paper does not say what the patients were told. The stimulation was a clinical procedure on the monitoring ward and nothing in the paper asks the patient to attend to it, so the value for no instruction about what is presented is taken."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No question, rating or report from the patient is described; the only data analysed are the evoked potentials. The paper does not say whether sensations were asked about during the clinical procedure."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

@@ -97,7 +97,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued working memory task in virtual reality: new variant; 4 differences (draft model)
+- [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued working memory task in virtual reality: new variant; 5 differences (draft model)
 - [Vogel and Machizawa (2004)](../papers/vogel_2004_neural_activity_predicts.md), Lateralized visual change detection (cued hemifield): the variant "Change Detection with Filtering"; 2 differences (draft model)
 
 ## Key references

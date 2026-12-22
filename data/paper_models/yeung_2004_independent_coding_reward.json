@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Yeung, N., & Sanfey, A. G. (2004). Independent coding of reward magnitude and valence in the human brain. The Journal of Neuroscience, 24(28), 6258-6264.",
     "doi": "10.1523/JNEUROSCI.4537-03.2004",
@@ -157,6 +157,63 @@
           "reasoning": "A large card can win more but can lose more; the authors call the large decks risky. Expected value is the same for both kinds of deck, so the choice is between a bigger possible win and a bigger possible loss, as for the Iowa decks."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "Participants were presented on each trial with a choice of two colored cards, one of which they selected with a left- or right-hand keypress."
+              }
+            ],
+            "reasoning": "One of the two cards is picked."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "Participants were presented on each trial with a choice of two colored cards, one of which they selected with a left- or right-hand keypress."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "Participants were presented on each trial with a choice of two colored cards, one of which they selected with a left- or right-hand keypress."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "Participants were presented on each trial with a choice of two colored cards, one of which they selected with a left- or right-hand keypress."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -489,20 +546,6 @@
               "source": "paper",
               "where": "Materials and Methods, Procedure",
               "quote": "Four colors of cards were used: red, green, blue, and purple."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "cards per trial",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "Participants were presented on each trial with a choice of two colored cards, one of which they selected with a left- or right-hand keypress."
             }
           ],
           "reasoning": ""

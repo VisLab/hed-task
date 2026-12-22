@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Denaro, C. M., Hartley, A. A., Couperus, J. W., Bukach, C. M., & Reed, C. L. (2025). Procrastination and anxiety aspects of self-control predict individual differences in the mismatch negativity (MMN). International Journal of Psychophysiology, 214, 113202.",
     "doi": "10.1016/j.ijpsycho.2025.113202",
@@ -168,15 +168,9 @@
             }
           ],
           "reasoning": "The paper does not give the instruction about the tones. It says they played in the background of a silent video and calls the task passive, and it says the paradigm copies Kappenman et al. (2021), where participants were told to ignore the tones. Either reading - told to ignore them or told nothing about them - is the value none."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The paper mentions no question about the tones or the video afterwards."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Frank, M. J., Woroch, B. S., & Curran, T. (2005). Error-related negativity predicts reinforcement learning and conflict biases. Neuron, 47(4), 495-501.",
     "doi": "10.1016/j.neuron.2005.06.020",
@@ -180,6 +180,68 @@
           "reasoning": "The participant learns which character of each pair is followed by positive feedback more often; amounts do not differ and nothing else is traded."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental Procedures, Task Procedures",
+                "quote": "Participants press the left key on the button box to select the stimulus on the left or press the right key to select the stimulus on the right."
+              }
+            ],
+            "reasoning": "The participant picks one of the two characters of a pair."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental Procedures, Task Procedures",
+                "quote": "Participants press the left key on the button box to select the stimulus on the left or press the right key to select the stimulus on the right."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental Procedures, Task Procedures",
+                "quote": "Participants press the left key on the button box to select the stimulus on the left or press the right key to select the stimulus on the right."
+              },
+              {
+                "source": "paper",
+                "where": "Experimental Procedures, Task Procedures",
+                "quote": "After reaching this criterion, participants were subsequently tested with the same training pairs, in addition to all novel combinations of stimuli, in random sequence."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental Procedures, Task Procedures",
+                "quote": "Participants press the left key on the button box to select the stimulus on the left or press the right key to select the stimulus on the right."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": "The same choice is asked in training, with feedback, and in the test, without feedback."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -448,20 +510,6 @@
             }
           ],
           "reasoning": "F at 40 percent follows from E being correct in 60 percent of EF trials."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "characters per trial",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental Procedures, Task Procedures",
-              "quote": "Participants press the left key on the button box to select the stimulus on the left or press the right key to select the stimulus on the right."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "set_size",

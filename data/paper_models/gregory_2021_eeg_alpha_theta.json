@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Gregory, S. E. A., Wang, H., & Kessler, K. (2022). EEG alpha and theta signatures of socially and non-socially cued working memory in virtual reality. Social Cognitive and Affective Neuroscience, 17(6), 531-540.",
     "doi": "10.1093/scan/nsab123",
@@ -219,13 +219,6 @@
           ],
           "reasoning": "Each trial shows its own set of four items once and tests it once; nothing is studied again."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "stated",
@@ -338,6 +331,133 @@
           "reasoning": "Each trial has two tests. The first, a single greyscale item shown at its own or another item's former location, is a same-or-changed judgment about where the item was, which same_changed covers. The second, a written yes-or-no question about the state of one item (was the bowl full), is not covered by any value: it is not old_new (the item is not judged studied or not), not same_changed (no display is compared), and not cued_recall (nothing is recalled and produced). Nor is it source_attribution, which asks about the context an item was studied in (a list, a voice, a location), while the status question asks about a feature of the item itself. The value takes the first test; the gap is named in not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "After a blank maintenance interval (1000 ms) a probe item was shown in greyscale either in the location in which it was initially presented, or in a different location (occupied previously by another object)."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "Participants responded with a button press and received accuracy feedback."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Design",
+                "quote": "Further controlled variables were probe-item location (same/different, 50% each) and correct answer to status question (yes/no, 50% each)."
+              }
+            ],
+            "reasoning": "The item is where it was or somewhere else, and the participant answers with a button."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Design",
+                "quote": "Further controlled variables were probe-item location (same/different, 50% each) and correct answer to status question (yes/no, 50% each)."
+              }
+            ],
+            "reasoning": "Same place or different place."
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "After a blank maintenance interval (1000 ms) a probe item was shown in greyscale either in the location in which it was initially presented, or in a different location (occupied previously by another object)."
+              }
+            ],
+            "reasoning": "The probe comes after the interval."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Introduction",
+                "quote": "Participants were asked to remember multidimensional (i.e. Baddeley, 2010) location and status information about the four presented items."
+              }
+            ],
+            "reasoning": "The participants were asked to remember where the items were."
+          },
+          "note": "Whether the item is in the place where it was shown."
+        },
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "Next, the status of an item at encoding was probed using text ... and participants responded with a button press and received feedback."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Design",
+                "quote": "Further controlled variables were probe-item location (same/different, 50% each) and correct answer to status question (yes/no, 50% each)."
+              }
+            ],
+            "reasoning": "A yes-or-no question."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Design",
+                "quote": "Further controlled variables were probe-item location (same/different, 50% each) and correct answer to status question (yes/no, 50% each)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "Next, the status of an item at encoding was probed using text ... and participants responded with a button press and received feedback."
+              }
+            ],
+            "reasoning": "The question follows the first test."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Introduction",
+                "quote": "Participants were asked to remember multidimensional (i.e. Baddeley, 2010) location and status information about the four presented items."
+              }
+            ],
+            "reasoning": "The participants were asked to remember the state of the items."
+          },
+          "note": "Whether one item was in the state that the question names."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1147,13 +1267,6 @@
           "evidence": [],
           "reasoning": "The paper does not say how the five items were given out across trials. In Experiment 1 each trial showed its own set once and tested it once, and the follow-up is taken to work the same way."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is mentioned; the paper does not describe the trial in full, so this is the default, as in Experiment 1."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "assumed",
@@ -1233,6 +1346,63 @@
           "reasoning": "The participant says whether the probe item was one of the five studied, which is a judgment of whether an item was studied."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Behavioural",
+                "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+              }
+            ],
+            "reasoning": "The probe was among the five items or not."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Behavioural",
+                "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+              }
+            ],
+            "reasoning": "In the set or not."
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Behavioural",
+                "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+              }
+            ],
+            "reasoning": "The test comes after the material it is about."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Behavioural",
+                "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+              }
+            ],
+            "reasoning": "The test follows every trial or list, so the participant knows of it from the instructions or the first trials on; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

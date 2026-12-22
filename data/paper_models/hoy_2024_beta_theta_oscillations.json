@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Hoy, C. W., de Hemptinne, C., Wang, S. S., Harmer, C. J., Apps, M. A. J., Husain, M., Starr, P. A., & Little, S. (2024). Beta and theta oscillations track effort and previous reward in the human basal ganglia and prefrontal cortex during decision making. Proceedings of the National Academy of Sciences, 121(31), e2322869121.",
     "doi": "10.1073/pnas.2322869121",
@@ -239,6 +239,83 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants made binary choices to accept or reject the decision"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "On each decision trial, participants made binary choices to accept or reject the decision by pressing the left or right arrow keys on a keyboard, with their right hand."
+              }
+            ],
+            "reasoning": "The offer is accepted or rejected."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants made binary choices to accept or reject the decision"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "On each decision trial, participants made binary choices to accept or reject the decision by pressing the left or right arrow keys on a keyboard, with their right hand."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants made binary choices to accept or reject the decision"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "On each decision trial, participants made binary choices to accept or reject the decision by pressing the left or right arrow keys on a keyboard, with their right hand."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants made binary choices to accept or reject the decision"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "On each decision trial, participants made binary choices to accept or reject the decision by pressing the left or right arrow keys on a keyboard, with their right hand."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -530,20 +607,6 @@
               "source": "paper",
               "where": "Methods, Experimental design",
               "quote": "A yellow mark on the trunk of the tree indicated the amount of physical effort required (16, 32, 48, 64, or 80% of maximum force) to receive the reward."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (accept, reject)",
-          "unit": "responses",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "participants made binary choices to accept or reject the decision"
             }
           ],
           "reasoning": ""

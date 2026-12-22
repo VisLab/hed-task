@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Ntetska, A., Miltiadous, A., Tsipouras, M. G., Tzimourta, K. D., Afrantou, T., Ioannidis, P., Tsalikakis, D. G., Sakkas, K., Oikonomou, E. D., Grigoriadis, N., Angelidis, P., Giannakeas, N., & Tzallas, A. T. (2025). A Complementary Dataset of Scalp EEG Recordings Featuring Participants with Alzheimer’s Disease, Frontotemporal Dementia, and Healthy Controls, Obtained from Photostimulation EEG. Data, 10, 64.",
     "doi": "10.3390/data10050064",
@@ -143,21 +143,9 @@
             }
           ],
           "reasoning": "The only instruction the paper reports is to keep the eyes open; nothing is said about attending to the light, looking at a point or doing anything with it. Keeping the eyes open is what lets the light reach the eyes, not an instruction about the material, so the participant is given no instruction about what is presented. If the clinical routine included a request to look at the lamp, attend would apply; the paper does not say."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.1 EEG Recordings",
-              "quote": "Participants were exposed to photic stimulation while sitting with their eyes open during the recordings."
-            }
-          ],
-          "reasoning": "No question, rating or report after the stimulation is described anywhere in the paper; the recording is a step of a routine clinical EEG."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

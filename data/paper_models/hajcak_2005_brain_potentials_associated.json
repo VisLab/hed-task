@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Hajcak, G., Holroyd, C. B., Moser, J. S., & Simons, R. F. (2005). Brain potentials associated with expected and unexpected good and bad outcomes. Psychophysiology, 42(2), 161-170.",
     "doi": "10.1111/j.1469-8986.2005.00278.x",
@@ -237,6 +237,83 @@
           "reasoning": "The outcome does not depend on the door chosen, so nothing is traded against anything; no value of the rule applies. See not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Participants were instructed to press the left and right"
+              }
+            ],
+            "reasoning": "The participant guesses one of four doors."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Participants were instructed to press the left and right"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Participants were instructed to press the left and right"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Participants were instructed to press the left and right"
+              }
+            ],
+            "reasoning": "The instructions ask for the guess."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -526,20 +603,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "4",
-          "unit": "doors",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "reward_probability",
           "value": "0.25, 0.50, 0.75 (cues 1, 2, 3)",
@@ -1058,6 +1121,78 @@
           "reasoning": "The outcome does not depend on the balloon chosen, so nothing is traded; no value applies. See not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task",
+                "quote": "On each trial of the task, participants saw an imperative stimulus (0.61 high, 5.01 wide, blue color against a black background) consisting of four circles in a row"
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task",
+                "quote": "The imperative stimulus remained on the screen until the participant selected a balloon by pressing one of four buttons on a response pad."
+              }
+            ],
+            "reasoning": "The participant picks one of four balloons."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task",
+                "quote": "On each trial of the task, participants saw an imperative stimulus (0.61 high, 5.01 wide, blue color against a black background) consisting of four circles in a row"
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task",
+                "quote": "The imperative stimulus remained on the screen until the participant selected a balloon by pressing one of four buttons on a response pad."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task",
+                "quote": "On each trial of the task, participants saw an imperative stimulus (0.61 high, 5.01 wide, blue color against a black background) consisting of four circles in a row"
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task",
+                "quote": "The imperative stimulus remained on the screen until the participant selected a balloon by pressing one of four buttons on a response pad."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task",
+                "quote": "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."
+              }
+            ],
+            "reasoning": "The instructions describe the choice."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1331,25 +1466,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "4",
-          "unit": "balloons",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "On each trial of the task, participants saw an imperative stimulus (0.61 high, 5.01 wide, blue color against a black background) consisting of four circles in a row"
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "The imperative stimulus remained on the screen until the participant selected a balloon by pressing one of four buttons on a response pad."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "reward_probability",
           "value": "0.25, 0.50, 0.75 (one per block)",
@@ -1899,6 +2015,62 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, footnote 2",
+                "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+              }
+            ],
+            "reasoning": "The participants counted the targets. The paper does not say that the count was reported; a report of the number is taken as the answer."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "assumed",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, footnote 2",
+                "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, footnote 2",
+                "quote": "The oddball task consisted of two blocks of 200 trials each."
+              }
+            ],
+            "reasoning": "A count is complete only at the end of a block."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, footnote 2",
+                "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
+              }
+            ],
+            "reasoning": "Counting is the job given."
+          },
+          "note": "A silent count of the targets."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

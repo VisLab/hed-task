@@ -100,7 +100,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Yeung and Sanfey (2004)](../papers/yeung_2004_independent_coding_reward.md), Gambling game with two colored cards (chosen and alternative outcomes): new variant; 3 differences (draft model)
+- [Yeung and Sanfey (2004)](../papers/yeung_2004_independent_coding_reward.md), Gambling game with two colored cards (chosen and alternative outcomes): new variant; 4 differences (draft model)
 
 ## Key references
 

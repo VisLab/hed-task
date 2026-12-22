@@ -10,7 +10,7 @@ Moerel, D., Grootswagers, T., Chin, J. L. L., Ciardo, F., Nijhuis, P., Quek, G. 
 
 **Datasets:** NEMAR [on006761](https://nemar.org/dataexplorer/detail?dataset_id=on006761); OpenNeuro [ds006761](https://openneuro.org/datasets/ds006761)
 
-**Model file:** `data/paper_models/moerel_2025_neural_decoding_competitive.json` (template version 0.7)
+**Model file:** `data/paper_models/moerel_2025_neural_decoding_competitive.json` (template version 0.8)
 
 **Sources:**
 
@@ -56,6 +56,10 @@ and *no value fits* means the answer was left empty.
 | Rule: *Who makes a move?* | <a href="../tasks/vocabulary.html#rule-interact-with-agent-players-acting-both">both</a> (default) | stated | Methods, Stimuli and experiment: "In each game, both players choose between Rock, Paper, or Scissors." |
 | Rule: *Is the game played once or repeatedly?* | <a href="../tasks/vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a> | stated | Methods, Stimuli and experiment: "The experiment consisted of 480 games of Rock–Paper–Scissors, divided into 12 blocks of 40 games"<br>The same two participants play all 480 games against each other. |
 | Rule: *Is what is sent changed on the way?* | <a href="../tasks/vocabulary.html#rule-interact-with-agent-transfer-transformation-none">none</a> (default) | inferred | Nothing is sent from one player to the other; the outcome follows from the two moves alone. As in the catalog's Prisoner's Dilemma, which also sends nothing, the default none is taken. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *In what form is the answer given?* | <a href="../tasks/vocabulary.html#answer-form-categories">categories</a> | stated | Methods, Stimuli and experiment: "In each game, both players choose between Rock, Paper, or Scissors."<br>The player picks one of three moves. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *How many categories or scale steps is the answer picked from?* | 3 | stated | Methods, Stimuli and experiment: "In each game, both players choose between Rock, Paper, or Scissors." |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *When is the answer asked?* | <a href="../tasks/vocabulary.html#answer-when-answer-each-item">answer each item</a> | stated | Methods, Stimuli and experiment: "In each game, both players choose between Rock, Paper, or Scissors."<br>One answer is asked on every trial. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *Was the player told beforehand that the answer would be asked?* | <a href="../tasks/vocabulary.html#answer-told-told-in-advance">told in advance</a> | inferred | Fig. 1 caption: "The rules of the game as shown to the participants. Rock beats Scissors, Scissors beat Paper, and Paper beats Rock. The three options are displayed as a cartoon of the hand shapes associated with the game."<br>Methods, Stimuli and experiment: "During the Response phase, participants saw a prompt to “Select your response,” and the three options were displayed as a cartoon of the hand shapes associated with the game (Fig. 1a)"<br>The rules of the game are shown to the players, and every game asks for a move. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-outcome">outcome</a> | inferred | Methods, Stimuli and experiment: "The outcome was displayed above the response images, as “Player 1 wins,” “Player 2 wins,” or “Draw.”"<br>Winning the game is what the game is about. The paper does not say what the players were told to aim for; that each tried to win is inferred from the game being presented as a competition with a win, loss or draw shown after every game. |
 | Motivator: *Can the player gain, lose, or both?* | <a href="../tasks/vocabulary.html#motivator-sign-both">both</a> | stated | Methods, Stimuli and experiment: "For each player, wins, losses, or draws therefore have equal probability."<br>Each game can be won or lost (or drawn). |
 | Motivator: *What earns the outcome, as the task is presented to the player?* | <a href="../tasks/vocabulary.html#motivator-earned-by-joint-moves">joint moves</a> | stated | Methods, Stimuli and experiment: "Rock beats Scissors, Scissors beat Paper, and Paper beats Rock. If both players choose the same response, the game is a tie." |
@@ -75,7 +79,6 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-number-of-alternatives">number of alternatives</a> | 3 | moves (Rock, Paper, Scissors) | stated | Methods, Stimuli and experiment: "In each game, both players choose between Rock, Paper, or Scissors." |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 480 in 12 blocks of 40 | games | stated | Methods, Stimuli and experiment: "The experiment consisted of 480 games of Rock–Paper–Scissors, divided into 12 blocks of 40 games" |
 | <a href="../tasks/vocabulary.html#setting-session-duration">session duration</a> | about 45 (game); about 120 (whole EEG session) | min | stated | Methods, Stimuli and experiment: "divided into 12 blocks of 40 games, and took approximately 45 minutes to complete."<br>Methods, Participants: "The EEG session took approximately 2 hours in total to complete"<br>The dataset README gives 1 hour for the experiment. |
 

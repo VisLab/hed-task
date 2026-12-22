@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Pavlov, Y. G., & Kotchoubey, B. (2020). The electrophysiological underpinnings of variation in verbal working memory capacity. Scientific Reports, 10, 16090.",
     "doi": "10.1038/s41598-020-72940-5",
@@ -149,13 +149,6 @@
           ],
           "reasoning": "Each trial has its own letter set, drawn from a pool of 1200 sets, studied once and tested once."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "stated",
@@ -258,6 +251,68 @@
           "reasoning": "The probe is always a letter of the set, shown with a digit for a serial position, and the participant says whether the letter is at that position. old_new does not fit, because every probe letter was studied; serial_recall and same_changed do not describe a single item-and-position probe. The value is left empty and the proposed one is in not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "Depending on the task, the participants indicated whether the probe was on the corresponding position either in the original set (retention task), or in the set resulted from alphabetical reordering (manipulation task)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": "The probe is right or wrong."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "At the end of the delay period, a randomly chosen letter from the previously presented set appeared on the screen together with a digit that represented the serial number of this letter."
+              }
+            ],
+            "reasoning": "The probe comes at the end of the delay."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": "The participants were asked to press one of the buttons."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -876,13 +931,6 @@
           ],
           "reasoning": "Each trial has its own letter set, drawn from a pool of 1200 sets, studied once and tested once."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "inferred",
@@ -990,6 +1038,68 @@
           "reasoning": "The probe is always a letter of the set, shown with a digit for a serial position, and the participant says whether the letter is at that position. old_new does not fit, because every probe letter was studied; serial_recall and same_changed do not describe a single item-and-position probe. The value is left empty and the proposed one is in not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "Depending on the task, the participants indicated whether the probe was on the corresponding position either in the original set (retention task), or in the set resulted from alphabetical reordering (manipulation task)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": "The probe is right or wrong."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "At the end of the delay period, a randomly chosen letter from the previously presented set appeared on the screen together with a digit that represented the serial number of this letter."
+              }
+            ],
+            "reasoning": "The probe comes at the end of the delay."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": "The participants were asked to press one of the buttons."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

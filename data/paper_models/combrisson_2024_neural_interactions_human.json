@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Combrisson, E., Basanisi, R., Gueguen, M. C., Rheims, S., Kahane, P., Bastin, J., & Brovelli, A. (2024). Neural interactions in the human frontal cortex dissociate reward and punishment learning. eLife, 12, RP92938.",
     "doi": "10.7554/elife.92938",
@@ -188,6 +188,78 @@
           "reasoning": "Both options of a pair have the same two outcomes; what differs is how often each gives the better one."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral task and set-up",
+                "quote": "To choose between the left or right cues, participants used their left or right index to press the corresponding button on a joystick (Logitech Dual Action)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral task and set-up",
+                "quote": "The two cues of a pair were always presented together on the left and right of a central fixation cross and their relative position was counterbalanced across trials."
+              }
+            ],
+            "reasoning": "The patient picks one of the two cues of a pair."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral task and set-up",
+                "quote": "To choose between the left or right cues, participants used their left or right index to press the corresponding button on a joystick (Logitech Dual Action)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral task and set-up",
+                "quote": "The two cues of a pair were always presented together on the left and right of a central fixation cross and their relative position was counterbalanced across trials."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral task and set-up",
+                "quote": "To choose between the left or right cues, participants used their left or right index to press the corresponding button on a joystick (Logitech Dual Action)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral task and set-up",
+                "quote": "The two cues of a pair were always presented together on the left and right of a central fixation cross and their relative position was counterbalanced across trials."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral task and set-up",
+                "quote": "Participants received written instructions that the goal of the task was to maximize their financial payoff by considering reward-seeking and punishment avoidance as equally important. Instructions were reformulated orally if necessary."
+              }
+            ],
+            "reasoning": "The written instructions give the goal of the choices."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -443,20 +515,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "cues per trial",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral task and set-up",
-              "quote": "The two cues of a pair were always presented together on the left and right of a central fixation cross and their relative position was counterbalanced across trials."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "set_size",
           "value": "4 pairs (8 cues) per session: 2 reward pairs and 2 punishment pairs",

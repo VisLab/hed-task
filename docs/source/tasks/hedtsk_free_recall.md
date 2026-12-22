@@ -170,11 +170,11 @@ Every variation listed here also has, beyond the base form:
 - [Colyer and Kahana (2025)](../papers/colyer_2025_phase_consistency_dynamics.md), Delayed free recall of unrelated word lists (FR1): the variant "Delayed Free Recall (DFR)"; 2 differences (draft model)
 - [Colyer and Kahana (2025)](../papers/colyer_2025_phase_consistency_dynamics.md), Delayed free recall of categorized word lists (catFR1): the variant "Delayed Free Recall (DFR)"; 2 differences (draft model)
 - [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Courier task delivery day with immediate free recall: new variant; 9 differences (draft model)
-- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cumulative free recall: new variant; 6 differences (draft model)
+- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cumulative free recall: new variant; 7 differences (draft model)
 - [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Immediate free recall of word lists with encoding tasks (PEERS Experiments 1-3): new variant; 10 differences (draft model)
-- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Final free recall of all lists of the session (PEERS Experiments 1-3): the variant "Final Free Recall"; 6 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Final free recall of all lists of the session (PEERS Experiments 1-3): the variant "Final Free Recall"; 9 differences (draft model)
 - [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Delayed free recall of word lists (PEERS Experiment 4): the variant "Delayed Free Recall (DFR)"; 8 differences (draft model)
-- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Long-delay final free recall (PEERS Experiment 5): new variant; 7 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Long-delay final free recall (PEERS Experiment 5): new variant; 8 differences (draft model)
 
 ## Key references
 

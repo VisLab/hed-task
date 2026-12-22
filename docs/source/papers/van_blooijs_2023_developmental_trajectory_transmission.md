@@ -10,7 +10,7 @@ van Blooijs, D., van den Boom, M. A., van der Aar, J. F., Huiskamp, G. M., Caste
 
 **Datasets:** NEMAR [on004080](https://nemar.org/dataexplorer/detail?dataset_id=on004080); OpenNeuro [ds004080](https://openneuro.org/datasets/ds004080)
 
-**Model file:** `data/paper_models/van_blooijs_2023_developmental_trajectory_transmission.json` (template version 0.7)
+**Model file:** `data/paper_models/van_blooijs_2023_developmental_trajectory_transmission.json` (template version 0.8)
 
 **Sources:**
 
@@ -51,7 +51,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | Methods, Subjects: "we included all subjects who underwent single-pulse electrical stimulation for clinical purposes during the intracranial grid monitoring period between 2012 and 2020 and met inclusion criteria."<br>Methods, Acquisition: "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."<br>Methods, Subjects: "No different experimental conditions were applied to the subjects and randomization was not possible."<br>Electrical pulses are delivered to the cortex and the measure is the brain's response to them; the patient is asked for no judgment, choice or report. Stimulation delivered with no task is Experience passively, also when nothing is perceived. It is not Be observed, because a stimulus is delivered, and not Hold a state, because no state is instructed. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-none">none</a> | assumed | Methods, Subjects: "we included all subjects who underwent single-pulse electrical stimulation for clinical purposes during the intracranial grid monitoring period between 2012 and 2020 and met inclusion criteria."<br>The paper does not say what the patients were told. The stimulation was a clinical procedure on the monitoring ward and nothing in the paper asks the patient to attend to it, so the value for no instruction about what is presented is taken. |
-| Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-none">none</a> | assumed | No question, rating or report from the patient is described; the only data analysed are the evoked potentials. The paper does not say whether sensations were asked about during the clinical procedure. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a> | inferred | Methods, Subjects: "Subjects were not provided with compensation."<br>Methods, Subjects: "we included all subjects who underwent single-pulse electrical stimulation for clinical purposes during the intracranial grid monitoring period between 2012 and 2020 and met inclusion criteria."<br>Nothing is won or lost and no speed or accuracy instruction exists. The patient is asked to do nothing and has nothing to try for, which is nothing_asked. The statement about compensation concerns taking part in the study, not a motivator. |
 | Phases | none | inferred | Methods, Subjects: "No different experimental conditions were applied to the subjects and randomization was not possible."<br>One procedure with no phases: the same ten-pulse stimulation is repeated over electrode pairs. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-neuromodulation">neuromodulation</a> | stated | Methods, Acquisition: "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."<br>Methods, Acquisition: "Single-pulse electrical stimulation was performed during ECoG recordings with data sampled at 2,048 Hz using a MicroMed LTM64/128 express electroencephalography headbox with integrated programmable stimulator (MicroMed)."<br>Current is passed between two adjacent subdural electrodes on the cortex, which is stimulation applied to the brain directly. |
@@ -112,4 +112,4 @@ Not stated in the paper: what the patients were told, whether they were awake or
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Clinical single-pulse electrical stimulation during ECoG monitoring (dataset label SPESclin): 3 answers are still `assumed`
+- Clinical single-pulse electrical stimulation during ECoG monitoring (dataset label SPESclin): 2 answers are still `assumed`

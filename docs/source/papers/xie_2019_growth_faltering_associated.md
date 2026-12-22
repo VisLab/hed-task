@@ -10,7 +10,7 @@ Xie, W., Jensen, S. K. G., Wade, M., Kumar, S., Westerlund, A., Kakon, S. H., Ha
 
 **Datasets:** NEMAR [on002181](https://nemar.org/dataexplorer/detail?dataset_id=on002181); OpenNeuro [ds002181](https://openneuro.org/datasets/ds002181)
 
-**Model file:** `data/paper_models/xie_2019_growth_faltering_associated.json` (template version 0.7)
+**Model file:** `data/paper_models/xie_2019_growth_faltering_associated.json` (template version 0.8)
 
 **Sources:**
 
@@ -52,7 +52,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | Methods, EEG data collection and processing: "EEG was recorded from a 128-channel HydroCel Geodesic Sensor Net (HGSN) that was connected to a NetAmps 300 amplifier (Electrical Geodesic Inc., Eugene, OR) while children watched a screensaver with abstract shapes and soothing sounds for 2 min."<br>Background: "resting-state (baseline) EEG data were collected at 6 months"<br>README: "These are the EEG baseline data used in the study on the association between stunting and EEG brain functional connectivity in Bangladeshi children (https://doi.org/10.1101/447722)." (source: dataset readme)<br>A display with sound is presented and the children only watch it; no judgment, choice or response is asked and the measure is the EEG during it. The paper calls the recording resting-state (baseline), but something is presented, so it is Experience passively, not Hold a state (Rest). |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-none">none</a> | inferred | Methods, EEG data collection and processing: "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."<br>No instruction is reported. Infants of 6 months cannot be instructed, and the screensaver serves to keep the child looking and still rather than to set a job. The 36-month-olds may have been told to watch, which would be attend, but the paper does not say so; the inference holds for the infant cohort only, and for the toddler cohort the answer is an assumption from the paper's silence. |
-| Rule: *Is anything asked afterwards?* | <a href="../tasks/vocabulary.html#rule-experience-passively-report-after-none">none</a> | inferred | No question or rating after the recording is described, and the infants could not give one. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a> | inferred | Methods, EEG data collection and processing: "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."<br>Nothing is asked of the children and nothing is won or lost; they only watch the screensaver. |
 | Phases | none | inferred | Methods, EEG data collection and processing: "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."<br>One continuous 2-minute display; no parts are described. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | stated | Methods, EEG data collection and processing: "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."<br>The screensaver is seen and its sounds are heard. |

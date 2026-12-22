@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Shirazi, S. Y., Franco, A., Scopel Hoffmann, M., Esper, N. B., Truong, D., Delorme, A., Milham, M. P., & Makeig, S. (2024). HBN-EEG: The FAIR implementation of the Healthy Brain Network (HBN) electroencephalography dataset. bioRxiv.",
     "doi": "10.1101/2024.10.03.615261",
@@ -396,6 +396,7 @@
         "reasoning": "The participant keeps an instructed eye state and gaze while the recording runs; the voice prompts say only which state to hold and call for no response, which is Hold a state. An eyes-open block with a fixation cross is rest, not a separate fixation game."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -897,15 +898,9 @@
             }
           ],
           "reasoning": "The only instruction given (Langer 2017) is to keep fixation; nothing is said about the disks. Shirazi 2024 says only that participants observed the sequence."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "Neither source describes a question or rating after the runs."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1642,15 +1637,9 @@
             }
           ],
           "reasoning": ""
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "Neither source describes a question or rating after the films."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2217,6 +2206,83 @@
           "reasoning": "Langer 2017 calls the target onsets infrequent; a change is under way about a third of the time."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Contrast Change Detection",
+                "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
+              },
+              {
+                "source": "dataset_sidecar_ccd",
+                "where": "value, Levels",
+                "quote": "\"right_buttonPress\": \"The right mouse button was pressed\""
+              }
+            ],
+            "reasoning": "The left or the right button for the pattern that got stronger."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Contrast Change Detection",
+                "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
+              },
+              {
+                "source": "dataset_sidecar_ccd",
+                "where": "value, Levels",
+                "quote": "\"right_buttonPress\": \"The right mouse button was pressed\""
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Contrast Change Detection",
+                "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
+              },
+              {
+                "source": "dataset_sidecar_ccd",
+                "where": "value, Levels",
+                "quote": "\"right_buttonPress\": \"The right mouse button was pressed\""
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Contrast Change Detection",
+                "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
+              },
+              {
+                "source": "paper",
+                "where": "Contrast Change Detection",
+                "quote": "soon as they could identify the disk."
+              }
+            ],
+            "reasoning": "The participants were asked for the answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2540,20 +2606,6 @@
             }
           ],
           "reasoning": "From Langer 2017."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left, right)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Contrast Change Detection",
-              "quote": "Participants were asked to identify the left-leaning or right-leaning grated disks with dominant contrast as"
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "Two overlaid gratings tilted left and right in a disk around a central dot, flickering at 20 and 25 Hz from a 50% contrast baseline; green smiley and red sad faces as feedback; a recorded warning voice.",
@@ -2926,13 +2978,6 @@
           ],
           "reasoning": ""
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about memory is described."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "assumed",
@@ -3012,6 +3057,67 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Sequence Learning",
+                "quote": "participants were asked to repeat the sequence using a"
+              },
+              {
+                "source": "paper",
+                "where": "Sequence Learning",
+                "quote": "computer mouse. The participant's response sequence was recorded for each repetition"
+              },
+              {
+                "source": "paper",
+                "where": "Sequence Learning",
+                "quote": "Participants were shown a sequence of 10 (or 7 if <8 years old) flashed circles among 8 (or 6) possible and"
+              }
+            ],
+            "reasoning": "The places are marked on the screen, and the participant clicks them in order."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Sequence Learning",
+                "quote": "sequence was repeated five times, and after each repetition, participants were asked to repeat the sequence using a"
+              }
+            ],
+            "reasoning": "Each showing is followed by its reproduction."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Sequence Learning",
+                "quote": "sequence was repeated five times, and after each repetition, participants were asked to repeat the sequence using a"
+              }
+            ],
+            "reasoning": "The participants were asked to repeat the sequence."
+          },
+          "note": "The answer is a series of picks, given in order. There are eight places, or six for participants under 8."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -3665,6 +3771,78 @@
           "reasoning": "Each row is a stimulus to be judged and is answered yes or no by its category, so every row counts as the target stimulus, as for Stroop or flanker in the rule's note. The proportion of rows that contain a matching symbol is not stated in either paper."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Symbol Search",
+                "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+              },
+              {
+                "source": "langer_2017",
+                "where": "Paradigm #6, Participant Instructions",
+                "quote": "If you accidently press the wrong button you can make a correction by simply clicking on the other response."
+              }
+            ],
+            "reasoning": "Yes or no for each row."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Symbol Search",
+                "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+              },
+              {
+                "source": "langer_2017",
+                "where": "Paradigm #6, Participant Instructions",
+                "quote": "If you accidently press the wrong button you can make a correction by simply clicking on the other response."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Symbol Search",
+                "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+              },
+              {
+                "source": "langer_2017",
+                "where": "Paradigm #6, Participant Instructions",
+                "quote": "If you accidently press the wrong button you can make a correction by simply clicking on the other response."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Symbol Search",
+                "quote": "were asked to confirm if either of the target symbols in each row were present in the five search symbols present in the"
+              }
+            ],
+            "reasoning": "The participants were asked for the answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

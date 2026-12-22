@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Moerel, D., Grootswagers, T., Chin, J. L. L., Ciardo, F., Nijhuis, P., Quek, G. L., Smit, S., & Varlet, M. (2025). Neural decoding of competitive decision-making in Rock-Paper-Scissors. Social Cognitive and Affective Neuroscience, 20(1), nsaf101.",
     "doi": "10.1093/scan/nsaf101",
@@ -191,6 +191,68 @@
           "reasoning": "Nothing is sent from one player to the other; the outcome follows from the two moves alone. As in the catalog's Prisoner's Dilemma, which also sends nothing, the default none is taken."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment",
+                "quote": "In each game, both players choose between Rock, Paper, or Scissors."
+              }
+            ],
+            "reasoning": "The player picks one of three moves."
+          },
+          "options": {
+            "value": "3",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment",
+                "quote": "In each game, both players choose between Rock, Paper, or Scissors."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment",
+                "quote": "In each game, both players choose between Rock, Paper, or Scissors."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "The rules of the game as shown to the participants. Rock beats Scissors, Scissors beat Paper, and Paper beats Rock. The three options are displayed as a cartoon of the hand shapes associated with the game."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment",
+                "quote": "During the Response phase, participants saw a prompt to “Select your response,” and the three options were displayed as a cartoon of the hand shapes associated with the game (Fig. 1a)"
+              }
+            ],
+            "reasoning": "The rules of the game are shown to the players, and every game asks for a move."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -425,20 +487,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "3",
-          "unit": "moves (Rock, Paper, Scissors)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and experiment",
-              "quote": "In each game, both players choose between Rock, Paper, or Scissors."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "number_of_trials",
           "value": "480 in 12 blocks of 40",

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Yücel, M. A., Aasted, C. M., Petkov, M. P., Borsook, D., Boas, D. A., & Becerra, L. (2015). Specificity of hemodynamic brain responses to painful stimuli: a functional near-infrared spectroscopy study. Scientific Reports, 5, 9469.",
     "doi": "10.1038/srep09469",
@@ -193,21 +193,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what participants were told to do during the run. The default is taken; none (no instruction) is as likely."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and Experimental Design",
-              "quote": "Each run lasted 12.5 minutes and consisted of 12 innocuous and 12 noxious stimuli which were randomly ordered (Figure 7, panel C)."
-            }
-          ],
-          "reasoning": "The paper does not say whether participants rated the stimuli during or after the run; the run is described as stimuli and rest only. The default (rating) was not taken because no rating of the run appears anywhere in the analysis; the only ratings in the paper are those made before the run to set the currents, which are modeled as a separate task."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -801,6 +789,73 @@
           "reasoning": "The step that calls for the report, the one at which the level is reached, comes once in each rising series of steps."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjects and Experimental Design",
+                "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Subjects and Experimental Design",
+                "quote": "(innocuous) and 7 (noxious) on a 0 to 10 scale."
+              }
+            ],
+            "reasoning": "At each step of the current the participant says that the level is reached or says nothing."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjects and Experimental Design",
+                "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+              }
+            ],
+            "reasoning": "Reached or not yet."
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjects and Experimental Design",
+                "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+              }
+            ],
+            "reasoning": "The current is raised step by step, and each step can be the one that is reported."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjects and Experimental Design",
+                "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Subjects and Experimental Design",
+                "quote": "(innocuous) and 7 (noxious) on a 0 to 10 scale."
+              }
+            ],
+            "reasoning": "The participant has to know the two levels before the current is raised."
+          },
+          "note": "Reported once for pain level 3 and once for level 7, on a scale from 0 to 10."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

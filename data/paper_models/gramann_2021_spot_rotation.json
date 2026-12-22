@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Gramann, K., Hohlefeld, F. U., Gehrke, L., & Klug, M. (2021). Human cortical dynamics during full-body heading changes. Scientific Reports, 11, 18186.",
     "doi": "10.1038/s41598-021-97749-8",
@@ -168,13 +168,6 @@
           "evidence": [],
           "reasoning": "Each trial has one start heading and one return to it."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about memory is described in what was read."
-        },
         "interval_filler": {
           "value": "",
           "basis": "inferred",
@@ -267,6 +260,72 @@
           "reasoning": "The blue sphere is the cue and the participant turns back to the start heading. The answer is a turn scored by its angular error, not a recalled item; `cued_recall` is the nearest value. See not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design and task",
+                "quote": "turned blue, which indicated that participants had to rotate back to the initial heading"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral data analysis - heading error",
+                "quote": "the absolute heading error was defined by taking the absolute difference between the participant’s initial start orientation (yaw; Euler angles) and the participant’s orientation after completing the backward rotation"
+              }
+            ],
+            "reasoning": "The participant turns to the remembered heading; any angle can be given, and the answer is scored by the angle it is off."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design and task",
+                "quote": "turned blue, which indicated that participants had to rotate back to the initial heading"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design and task",
+                "quote": "they confirmed their heading with a button press and the red pole reappeared for reorientation"
+              }
+            ],
+            "reasoning": "The heading is reproduced after the outward turn."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design and task",
+                "quote": "instructions presented on screen"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design and task",
+                "quote": "turned blue, which indicated that participants had to rotate back to the initial heading"
+              }
+            ],
+            "reasoning": "Three practice trials with instructions on the screen come first."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

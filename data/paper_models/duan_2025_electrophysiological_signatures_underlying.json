@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Duan, W., Xu, Z., Chen, D., Wang, J., Liu, J., Tan, Z., Xiao, X., Lv, P., Wang, M., Paller, K. A., Axmacher, N., & Wang, L. (2025). Electrophysiological signatures underlying variability in human memory consolidation. Nature Communications, 16, 2472.",
     "doi": "10.1038/s41467-025-57766-x",
@@ -166,13 +166,6 @@
           ],
           "reasoning": "Learning rounds repeat until all objects meet the placement criterion on two consecutive rounds; objects that meet it drop out."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
-        },
         "interval_filler": {
           "value": "sleep",
           "basis": "stated",
@@ -300,6 +293,126 @@
           "reasoning": "The object (with its sound) is the cue and the participant recalls its location by placing it; the answer is scored as the distance from the correct location, not chosen from a set."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Experimental task and behavioral results",
+                "quote": "Drop error was assessed as the Euclidean distance between the response location and the correct location."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental task",
+                "quote": "Trials were self-paced and terminated after the participant confirmed object placement by a button press."
+              }
+            ],
+            "reasoning": "The object is moved to a place on the grid; the answer is scored by its distance from the right place, so any place can be given."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental task",
+                "quote": "Approximately 40 min after the learning stage, during which time participants were allowed to rest, the pre-sleep test was administered with all 50 objects and no feedback, providing pre-sleep memory results."
+              }
+            ],
+            "reasoning": "The test comes about 40 minutes after learning."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "During preview phase (left), item paired with a characteristic sound was presented at specific locations one after the other and participants were instructed to remember the location of each item."
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "The process of pre-sleep test and the post-sleep test were identical with learning except there was no feedback in the tests."
+              }
+            ],
+            "reasoning": "The participant is told to remember the places, and has placed every object with the same procedure during learning."
+          },
+          "note": "The test before sleep. Each object was also placed during learning, with the correct place shown afterwards."
+        },
+        {
+          "game_answer": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental task",
+                "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+              },
+              {
+                "source": "paper",
+                "where": "Results, Experimental task and behavioral results",
+                "quote": "Drop error was assessed as the Euclidean distance between the response location and the correct location."
+              }
+            ],
+            "reasoning": "The object is moved to a place on the grid; the answer is scored by its distance from the right place, so any place can be given."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental task",
+                "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+              }
+            ],
+            "reasoning": "The test comes the next morning."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental task",
+                "quote": "When the participants woke up the next morning, all object locations were tested as in the pre-sleep test."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental task",
+                "quote": "The experiment consisted of five consecutive stages: preview, learning, pre-sleep test, sleep, and post-sleep test."
+              }
+            ],
+            "reasoning": "The paper does not say whether the participant knew of a second test."
+          },
+          "note": "The test after sleep."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
