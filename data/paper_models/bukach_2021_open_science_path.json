@@ -177,7 +177,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007096",
-          "task_label": "FacePerception",
+          "author_task_name": "FacePerception",
           "note": "The only task label of the dataset."
         }
       ],
@@ -832,7 +832,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007052",
-          "task_label": "WordPR",
+          "author_task_name": "WordPR",
           "note": "The only task label of the dataset."
         }
       ],

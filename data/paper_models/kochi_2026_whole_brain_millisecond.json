@@ -140,7 +140,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006910",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset's files carry no task label; its README and dataset_description.json (Name 'Auditory Naming EC') say every EDF file holds the auditory naming task, with events 401 (stimulus onset), 402 (stimulus offset) and 501 (response onset), from 121 individuals."
         }
       ],
@@ -732,7 +732,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006914",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset's files carry no task label; its README and dataset_description.json (Name 'Visual Naming EC') say every EDF file holds the visual naming task, with events 401 (stimulus onset) and 501 (response onset), from 110 individuals."
         }
       ],

@@ -132,7 +132,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000181",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset has no task label; each recording of a patient over 2 years old belongs to this entry, and the recordings of children 2 years or under to the sleep entry. The dataset files do not say which is which."
         }
       ],
@@ -610,7 +610,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000181",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset has no task label; the recordings of children aged 2 years or less belong to this entry, the others to the awake entry. The dataset files do not say which is which."
         }
       ],

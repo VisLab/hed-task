@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 100,
+  "total_tasks": 101,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -1647,6 +1647,10 @@
       "notes": "(new 2026-04-15)",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_affective_stimulus_rating",
+          "canonical_name": "Affective Stimulus Rating Task"
+        },
+        {
           "hedtsk_id": "hedtsk_body_ownership_illusion",
           "canonical_name": "Body Ownership Illusion Task"
         },
@@ -1659,7 +1663,7 @@
           "canonical_name": "Meditation Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 4,
       "references": [
         {
           "title": "Heart Beat Perception and Emotional Experience",
@@ -3334,6 +3338,10 @@
           "canonical_name": "Affective Picture Viewing Task"
         },
         {
+          "hedtsk_id": "hedtsk_affective_stimulus_rating",
+          "canonical_name": "Affective Stimulus Rating Task"
+        },
+        {
           "hedtsk_id": "hedtsk_biological_motion_perception",
           "canonical_name": "Biological Motion Perception Task"
         },
@@ -3378,7 +3386,7 @@
           "canonical_name": "Stroop Task"
         }
       ],
-      "task_count": 12,
+      "task_count": 13,
       "references": [
         {
           "title": null,
@@ -3427,6 +3435,10 @@
           "canonical_name": "Affective Picture Viewing Task"
         },
         {
+          "hedtsk_id": "hedtsk_affective_stimulus_rating",
+          "canonical_name": "Affective Stimulus Rating Task"
+        },
+        {
           "hedtsk_id": "hedtsk_emotion_regulation",
           "canonical_name": "Emotion Regulation Task"
         },
@@ -3447,7 +3459,7 @@
           "canonical_name": "Ultimatum Game Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": "The Emerging Field of Emotion Regulation: An Integrative Review",
@@ -4404,6 +4416,10 @@
           "canonical_name": "Affective Picture Viewing Task"
         },
         {
+          "hedtsk_id": "hedtsk_affective_stimulus_rating",
+          "canonical_name": "Affective Stimulus Rating Task"
+        },
+        {
           "hedtsk_id": "hedtsk_biological_motion_perception",
           "canonical_name": "Biological Motion Perception Task"
         },
@@ -4484,7 +4500,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 21,
+      "task_count": 22,
       "references": [
         {
           "title": "Receptive fields, binocular interaction and functional architecture in the cat's visual cortex",
@@ -10875,6 +10891,10 @@
           "canonical_name": "Affective Picture Viewing Task"
         },
         {
+          "hedtsk_id": "hedtsk_affective_stimulus_rating",
+          "canonical_name": "Affective Stimulus Rating Task"
+        },
+        {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
           "canonical_name": "Sequential Risk-Taking Task"
         },
@@ -10899,7 +10919,7 @@
           "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": null,
@@ -10976,6 +10996,10 @@
           "canonical_name": "Affective Picture Viewing Task"
         },
         {
+          "hedtsk_id": "hedtsk_affective_stimulus_rating",
+          "canonical_name": "Affective Stimulus Rating Task"
+        },
+        {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
           "canonical_name": "Sequential Risk-Taking Task"
         },
@@ -11000,7 +11024,7 @@
           "canonical_name": "Rule Shifting Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": null,

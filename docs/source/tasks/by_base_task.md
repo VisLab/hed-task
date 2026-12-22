@@ -9,7 +9,7 @@ explains the parts.
 
 ## Respond under a rule
 
-A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 39 tasks.
+A stimulus appears; the player applies a rule they were given and responds. Game type <a href="vocabulary.html#game-respond-to-rule">respond to rule</a>; 42 tasks.
 
 ### [AX Continuous Performance](hedtsk_ax_continuous_performance.md)
 
@@ -24,6 +24,22 @@ Base game `respond_to_rule`. Same base game as [Biological Motion Perception Tas
 - <a href="hedtsk_acceptability_judgment.html#variation-acceptability-judgment">Acceptability Judgment</a>
 - <a href="hedtsk_acceptability_judgment.html#variation-speed-accuracy-tradeoff-sat-studies">Speed-Accuracy Tradeoff (SAT) Studies</a>
 - <a href="hedtsk_acceptability_judgment.html#variation-sentence-maze">Sentence Maze</a>
+
+### [Affective Stimulus Rating](hedtsk_affective_stimulus_rating.md)
+
+Base game `respond_to_rule[rule_asks=estimate]`. Same base game as [Body Ownership Illusion Task](hedtsk_body_ownership_illusion.md), [Intentional Binding Task](hedtsk_intentional_binding.md). *What does the rule ask about each stimulus?* Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude.
+
+- <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a>
+- <a href="hedtsk_affective_stimulus_rating.html#variation-pleasantness-of-the-picture">Pleasantness of the Picture</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-evaluate">evaluate</a> (base: estimate)
+- <a href="hedtsk_affective_stimulus_rating.html#variation-film-clip-rating">Film Clip Rating</a>
+- <a href="hedtsk_affective_stimulus_rating.html#variation-music-or-sound-rating">Music or Sound Rating</a>
+- <a href="hedtsk_affective_stimulus_rating.html#variation-rating-after-a-self-control-prime">Rating after a Self-Control Prime</a>
+
+### [Animated Shapes](hedtsk_animated_shapes.md)
+
+Base game `respond_to_rule[rule_asks=describe]`. *What does the rule ask about each stimulus?* Give an account of what the stimulus shows or what happened in it, with no categories given and no single correct answer; the account is scored for what it contains, such as how often moving shapes are given intentions. Picking which given category fits is classify; naming the item is identify.
+
+- <a href="hedtsk_animated_shapes.html#variation-animated-triangles-heider-simmel">Animated Triangles (Heider-Simmel)</a>
 
 ### [Anti-Saccade](hedtsk_anti_saccade.md)
 
@@ -56,6 +72,18 @@ Base game `respond_to_rule`. Same base game as [Acceptability Judgment Task](hed
 - <a href="hedtsk_biological_motion_perception.html#variation-gender-identity-discrimination">Gender/Identity Discrimination</a>
 - <a href="hedtsk_biological_motion_perception.html#variation-emotion-from-body-motion">Emotion from Body Motion</a>
 - <a href="hedtsk_biological_motion_perception.html#variation-partial-occluded-displays">Partial/Occluded Displays</a>
+
+### [Body Ownership Illusion](hedtsk_body_ownership_illusion.md)
+
+Base game `respond_to_rule[rule_asks=estimate]`. Same base game as [Affective Stimulus Rating Task](hedtsk_affective_stimulus_rating.md), [Intentional Binding Task](hedtsk_intentional_binding.md). *What does the rule ask about each stimulus?* Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude.
+
+- <a href="hedtsk_body_ownership_illusion.html#variation-rubber-hand-illusion">Rubber Hand Illusion</a>
+- <a href="hedtsk_body_ownership_illusion.html#variation-full-body-illusion-body-swap">Full Body Illusion (Body Swap)</a>
+- <a href="hedtsk_body_ownership_illusion.html#variation-virtual-hand-virtual-body-illusion">Virtual Hand / Virtual Body Illusion</a>
+- <a href="hedtsk_body_ownership_illusion.html#variation-enfacement-illusion">Enfacement Illusion</a> - another game: rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: estimate)
+- <a href="hedtsk_body_ownership_illusion.html#variation-somatosensory-rubber-hand-illusion">Somatosensory Rubber Hand Illusion</a>
+- <a href="hedtsk_body_ownership_illusion.html#variation-kinesthetic-mirror-illusion">Kinesthetic Mirror Illusion</a>
+- <a href="hedtsk_body_ownership_illusion.html#variation-threat-response-paradigm">Threat Response Paradigm</a>
 
 ### [Contextual Cueing](hedtsk_contextual_cueing.md)
 
@@ -164,7 +192,7 @@ Base game `respond_to_rule[cue=incentive_cue,rule_asks=detect]`. *Does a cue com
 
 ### [Intentional Binding](hedtsk_intentional_binding.md)
 
-Base game `respond_to_rule[rule_asks=estimate]`. *What does the rule ask about each stimulus?* Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude.
+Base game `respond_to_rule[rule_asks=estimate]`. Same base game as [Affective Stimulus Rating Task](hedtsk_affective_stimulus_rating.md), [Body Ownership Illusion Task](hedtsk_body_ownership_illusion.md). *What does the rule ask about each stimulus?* Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude.
 
 - <a href="hedtsk_intentional_binding.html#variation-libet-clock-intentional-binding">Libet Clock Intentional Binding</a>
 - <a href="hedtsk_intentional_binding.html#variation-interval-estimation-method">Interval Estimation Method</a>
@@ -464,7 +492,7 @@ Base game `respond_to_rule[competitor=preceding_prime]`. Same base game as [Prim
 
 ## Study, then be tested
 
-The player takes material in, holds it over an interval, then shows what they kept. Game type <a href="vocabulary.html#game-study-then-test">study then test</a>; 18 tasks.
+The player takes material in, holds it over an interval, then shows what they kept. Game type <a href="vocabulary.html#game-study-then-test">study then test</a>; 19 tasks.
 
 ### [Artificial Grammar Learning](hedtsk_artificial_grammar_learning.md)
 
@@ -494,7 +522,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=same_changed]`. 
 
 ### [Delayed Match-to-Sample](hedtsk_delayed_match_to_sample.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
+Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Language Comprehension Task](hedtsk_language_comprehension.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
 
 - <a href="hedtsk_delayed_match_to_sample.html#variation-picture-dmts">Picture DMTS</a>
 - <a href="hedtsk_delayed_match_to_sample.html#variation-dmts-with-distraction-during-delay">DMTS with Distraction During Delay</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a> (base: nothing)
@@ -525,6 +553,16 @@ Base game `study_then_test[retention_interval=seconds,test_form=free_recall]`. *
 - <a href="hedtsk_free_recall.html#variation-recognition-trial">Recognition Trial</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
 - <a href="hedtsk_free_recall.html#variation-shortened-ravlt">Shortened RAVLT</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
 - <a href="hedtsk_free_recall.html#variation-proactive-interference-paradigm">Proactive Interference Paradigm</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
+
+### [Language Comprehension](hedtsk_language_comprehension.md)
+
+Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
+
+- <a href="hedtsk_language_comprehension.html#variation-garden-path-reading">Garden-Path Reading</a>
+- <a href="hedtsk_language_comprehension.html#variation-eye-tracking-reading">Eye-Tracking Reading</a>
+- <a href="hedtsk_language_comprehension.html#variation-self-paced-reading">Self-Paced Reading</a>
+- <a href="hedtsk_language_comprehension.html#variation-cumulative-self-paced-reading">Cumulative Self-Paced Reading</a>
+- <a href="hedtsk_language_comprehension.html#variation-cross-modal-self-paced-listening">Cross-Modal Self-Paced Listening</a>
 
 ### [Memory Span](hedtsk_memory_span.md)
 
@@ -974,43 +1012,14 @@ Base game `imagine_action`. Same base game as [Episodic Future Thinking Task](he
 
 ## Experience passively
 
-The player takes in what is presented without making a conscious judgment or choice about it; the player's reaction is measured rather than reported by the player. Game type <a href="vocabulary.html#game-experience-passively">experience passively</a>; 6 tasks.
+The player takes in what is presented without making a conscious judgment or choice about it; the player's reaction is measured rather than reported by the player. Game type <a href="vocabulary.html#game-experience-passively">experience passively</a>; 3 tasks.
 
 ### [Affective Picture Viewing](hedtsk_affective_picture_viewing.md)
 
-Base game `experience_passively`. Every rule takes the default of the game type.
+Base game `experience_passively[report_after=none]`. *Is anything asked afterwards?* Nothing is asked afterwards.
 
 - <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a>
 - <a href="hedtsk_affective_picture_viewing.html#variation-category-specific-selection">Category-Specific Selection</a>
-- <a href="hedtsk_affective_picture_viewing.html#variation-picture-viewing-after-a-self-control-prime">Picture Viewing after a Self-Control Prime</a>
-
-### [Animated Shapes](hedtsk_animated_shapes.md)
-
-Base game `experience_passively[report_after=free_description]`. *Is anything asked afterwards?* The player describes in their own words what they saw, heard or felt, and the description is scored (how the movements of animated shapes are described).
-
-- <a href="hedtsk_animated_shapes.html#variation-animated-triangles-heider-simmel">Animated Triangles (Heider-Simmel)</a>
-
-### [Body Ownership Illusion](hedtsk_body_ownership_illusion.md)
-
-Base game `experience_passively[instruction=none]`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it.
-
-- <a href="hedtsk_body_ownership_illusion.html#variation-rubber-hand-illusion">Rubber Hand Illusion</a>
-- <a href="hedtsk_body_ownership_illusion.html#variation-full-body-illusion-body-swap">Full Body Illusion (Body Swap)</a>
-- <a href="hedtsk_body_ownership_illusion.html#variation-virtual-hand-virtual-body-illusion">Virtual Hand / Virtual Body Illusion</a>
-- <a href="hedtsk_body_ownership_illusion.html#variation-enfacement-illusion">Enfacement Illusion</a> - another game: report after: <a href="vocabulary.html#rule-experience-passively-report-after-judgment">judgment</a> (base: rating)
-- <a href="hedtsk_body_ownership_illusion.html#variation-somatosensory-rubber-hand-illusion">Somatosensory Rubber Hand Illusion</a>
-- <a href="hedtsk_body_ownership_illusion.html#variation-kinesthetic-mirror-illusion">Kinesthetic Mirror Illusion</a>
-- <a href="hedtsk_body_ownership_illusion.html#variation-threat-response-paradigm">Threat Response Paradigm</a>
-
-### [Language Comprehension](hedtsk_language_comprehension.md)
-
-Base game `experience_passively[report_after=comprehension_question]`. *Is anything asked afterwards?* A question about what was read or heard.
-
-- <a href="hedtsk_language_comprehension.html#variation-garden-path-reading">Garden-Path Reading</a>
-- <a href="hedtsk_language_comprehension.html#variation-eye-tracking-reading">Eye-Tracking Reading</a>
-- <a href="hedtsk_language_comprehension.html#variation-self-paced-reading">Self-Paced Reading</a>
-- <a href="hedtsk_language_comprehension.html#variation-cumulative-self-paced-reading">Cumulative Self-Paced Reading</a>
-- <a href="hedtsk_language_comprehension.html#variation-cross-modal-self-paced-listening">Cross-Modal Self-Paced Listening</a>
 
 ### [Mismatch Negativity](hedtsk_mismatch_negativity.md)
 

@@ -958,17 +958,17 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004350",
-          "task_label": "NB1",
+          "author_task_name": "NB1",
           "note": "The n-back task at 1-back: the number in the label is how many items back the item to match is."
         },
         {
           "dataset_id": "on004350",
-          "task_label": "NB2",
+          "author_task_name": "NB2",
           "note": "The n-back task at 2-back: the number in the label is how many items back the item to match is."
         },
         {
           "dataset_id": "on004350",
-          "task_label": "NB3",
+          "author_task_name": "NB3",
           "note": "The n-back task at 3-back: the number in the label is how many items back the item to match is."
         }
       ],
@@ -1583,7 +1583,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004350",
-          "task_label": "SART",
+          "author_task_name": "SART",
           "note": ""
         }
       ],
@@ -2169,7 +2169,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004350",
-          "task_label": "LG",
+          "author_task_name": "LG",
           "note": ""
         }
       ],

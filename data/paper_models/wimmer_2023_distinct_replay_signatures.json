@@ -194,7 +194,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004398",
-          "task_label": "loc",
+          "author_task_name": "loc",
           "note": ""
         }
       ],
@@ -704,7 +704,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004398",
-          "task_label": "struct",
+          "author_task_name": "struct",
           "note": ""
         }
       ],
@@ -1512,7 +1512,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004398",
-          "task_label": "rew",
+          "author_task_name": "rew",
           "note": ""
         }
       ],

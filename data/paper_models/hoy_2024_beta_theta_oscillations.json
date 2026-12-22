@@ -155,7 +155,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000476",
-          "task_label": "effort",
+          "author_task_name": "effort",
           "note": ""
         }
       ],

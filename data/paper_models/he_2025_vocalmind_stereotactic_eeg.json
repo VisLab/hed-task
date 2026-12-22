@@ -128,7 +128,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000251",
-          "task_label": "vocalized",
+          "author_task_name": "vocalized",
           "note": ""
         }
       ],
@@ -724,7 +724,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000251",
-          "task_label": "mimed",
+          "author_task_name": "mimed",
           "note": ""
         }
       ],
@@ -1303,7 +1303,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000251",
-          "task_label": "imagined",
+          "author_task_name": "imagined",
           "note": ""
         }
       ],

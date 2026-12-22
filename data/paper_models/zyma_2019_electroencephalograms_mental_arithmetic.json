@@ -105,7 +105,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000109",
-          "task_label": "",
+          "author_task_name": "",
           "note": ""
         }
       ],
@@ -647,7 +647,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000109",
-          "task_label": "",
+          "author_task_name": "",
           "note": ""
         }
       ],

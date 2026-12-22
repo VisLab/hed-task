@@ -5,9 +5,8 @@ Usage: python src/match_nemar_tasks.py [inventory.tsv] [output.tsv]
 Reads the inventory written by ``build_nemar_inventory.py`` and
 ``data/task_details.json``. Writes a table with every automatic hit at confidence
 ``review`` and everything else ``unresolved``. Its first run, of 2026-10, was the start
-of ``data/mappings/nemar_task_to_hed.tsv``, which has since been reshaped and is
-maintained by ``build_nemar_links.py`` and by hand; the default output is therefore a
-scratch file, not that table.
+of the old table of NEMAR task labels, which has since been replaced by ``data/datasets.json``
+(see ``dataset_records.py``); the default output is therefore a scratch file, not that file.
 """
 
 import csv

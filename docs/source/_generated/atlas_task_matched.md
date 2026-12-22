@@ -3,6 +3,7 @@
 | [syntactic acceptability judgement task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e7c) | `exact` | [Acceptability Judgment Task](../tasks/hedtsk_acceptability_judgment.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [International Affective Picture System](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949aca) | `close` | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [passive viewing](https://www.cognitiveatlas.org/task/id/trm_4c899211a965c) | `related` | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | - | Generic passive viewing, not affective specifically |
+| [pleasantness rating task](https://www.cognitiveatlas.org/task/id/tsk_Jb7hdmvDY3rLV) | `close` | [Affective Stimulus Rating Task](../tasks/hedtsk_affective_stimulus_rating.md) | - | Rating of pleasantness after each item; the task covers felt-emotion ratings as well |
 | [antisaccade/prosaccade task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949869) | `exact` | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [memory guided saccade task](https://www.cognitiveatlas.org/task/id/trm_4f2457d94fd93) | `exact` | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | Memory-Guided Anti-Saccade | - |
 | [visually guided saccade task](https://www.cognitiveatlas.org/task/id/trm_4f24108555294) | `close` | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | Prosaccade (Control Condition) | - |

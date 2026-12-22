@@ -88,7 +88,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004117",
-          "task_label": "WorkingMemory",
+          "author_task_name": "WorkingMemory",
           "note": ""
         }
       ],

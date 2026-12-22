@@ -97,7 +97,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003944",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset's files carry no task label; each subject has the one 5-minute resting EEG recording (README.md, lines 4-5). The paper uses 72 of the 82 subjects, leaving out the ten subjects of the second sample (README.md, line 7). The same label is also linked from the model of the dataset's original paper (Phalen 2020)."
         }
       ],

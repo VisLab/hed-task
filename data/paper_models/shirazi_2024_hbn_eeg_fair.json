@@ -312,62 +312,62 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000103",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": ""
         },
         {
           "dataset_id": "on005505",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": ""
         },
         {
           "dataset_id": "on005506",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": ""
         },
         {
           "dataset_id": "on005507",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": ""
         },
         {
           "dataset_id": "on005508",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": ""
         },
         {
           "dataset_id": "on005509",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": ""
         },
         {
           "dataset_id": "on005510",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": ""
         },
         {
           "dataset_id": "on005511",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": ""
         },
         {
           "dataset_id": "on005512",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": ""
         },
         {
           "dataset_id": "on005514",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": ""
         },
         {
           "dataset_id": "on005515",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         },
         {
           "dataset_id": "on005516",
-          "task_label": "RestingState",
+          "author_task_name": "RestingState",
           "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         }
       ],
@@ -806,62 +806,62 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000103",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": ""
         },
         {
           "dataset_id": "on005505",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": ""
         },
         {
           "dataset_id": "on005506",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": ""
         },
         {
           "dataset_id": "on005507",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": ""
         },
         {
           "dataset_id": "on005508",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": ""
         },
         {
           "dataset_id": "on005509",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": ""
         },
         {
           "dataset_id": "on005510",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": ""
         },
         {
           "dataset_id": "on005511",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": ""
         },
         {
           "dataset_id": "on005512",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": ""
         },
         {
           "dataset_id": "on005514",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": ""
         },
         {
           "dataset_id": "on005515",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         },
         {
           "dataset_id": "on005516",
-          "task_label": "surroundSupp",
+          "author_task_name": "surroundSupp",
           "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         }
       ],
@@ -1366,242 +1366,242 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000103",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "nm000103",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "nm000103",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "nm000103",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005505",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005505",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005505",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005505",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005506",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005506",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005506",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005506",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005507",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005507",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005507",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005507",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005508",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005508",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005508",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005508",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005509",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005509",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005509",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005509",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005510",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005510",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005510",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005510",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005511",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005511",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005511",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005511",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005512",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005512",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005512",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005512",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005514",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005514",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005514",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005514",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry."
         },
         {
           "dataset_id": "on005515",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         },
         {
           "dataset_id": "on005515",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         },
         {
           "dataset_id": "on005515",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         },
         {
           "dataset_id": "on005515",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         },
         {
           "dataset_id": "on005516",
-          "task_label": "DespicableMe",
+          "author_task_name": "DespicableMe",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         },
         {
           "dataset_id": "on005516",
-          "task_label": "DiaryOfAWimpyKid",
+          "author_task_name": "DiaryOfAWimpyKid",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         },
         {
           "dataset_id": "on005516",
-          "task_label": "FunwithFractals",
+          "author_task_name": "FunwithFractals",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         },
         {
           "dataset_id": "on005516",
-          "task_label": "ThePresent",
+          "author_task_name": "ThePresent",
           "note": "One of the four films of Movie Watching; all four film labels link to this one entry. The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         }
       ],
@@ -2028,62 +2028,62 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000103",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": ""
         },
         {
           "dataset_id": "on005505",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": ""
         },
         {
           "dataset_id": "on005506",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": ""
         },
         {
           "dataset_id": "on005507",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": ""
         },
         {
           "dataset_id": "on005508",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": ""
         },
         {
           "dataset_id": "on005509",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": ""
         },
         {
           "dataset_id": "on005510",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": ""
         },
         {
           "dataset_id": "on005511",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": ""
         },
         {
           "dataset_id": "on005512",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": ""
         },
         {
           "dataset_id": "on005514",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": ""
         },
         {
           "dataset_id": "on005515",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         },
         {
           "dataset_id": "on005516",
-          "task_label": "contrastChangeDetection",
+          "author_task_name": "contrastChangeDetection",
           "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         }
       ],
@@ -2799,102 +2799,102 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000103",
-          "task_label": "seqLearning6target",
+          "author_task_name": "seqLearning6target",
           "note": "Version for participants under 8: 7 flashes over 6 possible places."
         },
         {
           "dataset_id": "nm000103",
-          "task_label": "seqLearning8target",
+          "author_task_name": "seqLearning8target",
           "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
         },
         {
           "dataset_id": "on005505",
-          "task_label": "seqLearning6target",
+          "author_task_name": "seqLearning6target",
           "note": "Version for participants under 8: 7 flashes over 6 possible places."
         },
         {
           "dataset_id": "on005505",
-          "task_label": "seqLearning8target",
+          "author_task_name": "seqLearning8target",
           "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
         },
         {
           "dataset_id": "on005506",
-          "task_label": "seqLearning6target",
+          "author_task_name": "seqLearning6target",
           "note": "Version for participants under 8: 7 flashes over 6 possible places."
         },
         {
           "dataset_id": "on005506",
-          "task_label": "seqLearning8target",
+          "author_task_name": "seqLearning8target",
           "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
         },
         {
           "dataset_id": "on005507",
-          "task_label": "seqLearning6target",
+          "author_task_name": "seqLearning6target",
           "note": "Version for participants under 8: 7 flashes over 6 possible places."
         },
         {
           "dataset_id": "on005507",
-          "task_label": "seqLearning8target",
+          "author_task_name": "seqLearning8target",
           "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
         },
         {
           "dataset_id": "on005508",
-          "task_label": "seqLearning6target",
+          "author_task_name": "seqLearning6target",
           "note": "Version for participants under 8: 7 flashes over 6 possible places."
         },
         {
           "dataset_id": "on005508",
-          "task_label": "seqLearning8target",
+          "author_task_name": "seqLearning8target",
           "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
         },
         {
           "dataset_id": "on005509",
-          "task_label": "seqLearning6target",
+          "author_task_name": "seqLearning6target",
           "note": "Version for participants under 8: 7 flashes over 6 possible places."
         },
         {
           "dataset_id": "on005509",
-          "task_label": "seqLearning8target",
+          "author_task_name": "seqLearning8target",
           "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
         },
         {
           "dataset_id": "on005510",
-          "task_label": "seqLearning6target",
+          "author_task_name": "seqLearning6target",
           "note": "Version for participants under 8: 7 flashes over 6 possible places."
         },
         {
           "dataset_id": "on005510",
-          "task_label": "seqLearning8target",
+          "author_task_name": "seqLearning8target",
           "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
         },
         {
           "dataset_id": "on005511",
-          "task_label": "seqLearning6target",
+          "author_task_name": "seqLearning6target",
           "note": "Version for participants under 8: 7 flashes over 6 possible places."
         },
         {
           "dataset_id": "on005511",
-          "task_label": "seqLearning8target",
+          "author_task_name": "seqLearning8target",
           "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
         },
         {
           "dataset_id": "on005512",
-          "task_label": "seqLearning6target",
+          "author_task_name": "seqLearning6target",
           "note": "Version for participants under 8: 7 flashes over 6 possible places."
         },
         {
           "dataset_id": "on005512",
-          "task_label": "seqLearning8target",
+          "author_task_name": "seqLearning8target",
           "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
         },
         {
           "dataset_id": "on005514",
-          "task_label": "seqLearning6target",
+          "author_task_name": "seqLearning6target",
           "note": "Version for participants under 8: 7 flashes over 6 possible places."
         },
         {
           "dataset_id": "on005514",
-          "task_label": "seqLearning8target",
+          "author_task_name": "seqLearning8target",
           "note": "Version for participants 8 and over: 10 flashes over 8 possible places."
         }
       ],
@@ -3491,62 +3491,62 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000103",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": ""
         },
         {
           "dataset_id": "on005505",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": ""
         },
         {
           "dataset_id": "on005506",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": ""
         },
         {
           "dataset_id": "on005507",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": ""
         },
         {
           "dataset_id": "on005508",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": ""
         },
         {
           "dataset_id": "on005509",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": ""
         },
         {
           "dataset_id": "on005510",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": ""
         },
         {
           "dataset_id": "on005511",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": ""
         },
         {
           "dataset_id": "on005512",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": ""
         },
         {
           "dataset_id": "on005514",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": ""
         },
         {
           "dataset_id": "on005515",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         },
         {
           "dataset_id": "on005516",
-          "task_label": "symbolSearch",
+          "author_task_name": "symbolSearch",
           "note": "The events sidecar of this dataset is a placeholder with no event levels (value levels 'one': 'place holder')."
         }
       ],

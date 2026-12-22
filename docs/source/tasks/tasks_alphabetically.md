@@ -1,6 +1,6 @@
 # Tasks and variants alphabetically
 
-All 100 tasks and 565 variants in name order, one sentence each. A
+All 101 tasks and 569 variants in name order, one sentence each. A
 variant links to its row on its task's page. [Tasks by base task](by_base_task.md) lists
 the same variants under their task, and [Tasks by family](tasks_by_family.md) groups the
 tasks by family.
@@ -26,9 +26,10 @@ tasks by family.
 - <a href="hedtsk_visual_search.html#variation-additional-singleton-paradigm">Additional-Singleton Paradigm</a>, variant of [Visual Search Task](hedtsk_visual_search.md): The participant looks for a target that differs in shape.
 - <a href="hedtsk_delay_discounting.html#variation-adjusting-amount-discounting">Adjusting-Amount Discounting</a>, variant of [Delay Discounting Task](hedtsk_delay_discounting.md): On each trial the participant chooses between a smaller reward now and a larger reward after a delay (such as $10 now or $25 in 1 week).
 - <a href="hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a>, variant of [False Belief Task](hedtsk_false_belief.md): Adults read or watch many short scenarios and answer each by pressing one of several keys, so response time as well as accuracy is measured.
-- [Affective Picture Viewing Task](hedtsk_affective_picture_viewing.md): Viewing of pictures chosen for their emotional content while ratings of valence and arousal, or physiological and neural responses, are recorded.
+- [Affective Picture Viewing Task](hedtsk_affective_picture_viewing.md): Viewing of pictures chosen for their emotional content while physiological and neural responses are recorded, with no response and no rating announced.
 - <a href="hedtsk_priming.html#variation-affective-picture-word-priming">Affective Picture-Word Priming</a>, variant of [Priming Task](hedtsk_priming.md): The prime is an emotional photograph instead of a word; the target word is judged good or bad.
 - <a href="hedtsk_priming.html#variation-affective-priming">Affective Priming</a>, variant of [Priming Task](hedtsk_priming.md): A word, face or picture of positive or negative feeling is flashed briefly, and the participant then judges a target word as good or bad.
+- [Affective Stimulus Rating Task](hedtsk_affective_stimulus_rating.md): Emotional pictures, film clips or sounds are presented one at a time and the participant rates each one, either how they felt (valence, arousal or a named emotion) or how pleasant the item is.
 - <a href="hedtsk_metamemory_judgment.html#variation-aggregate-vs-item-by-item-judgments">Aggregate vs. Item-by-Item Judgments</a>, variant of [Metamemory Judgment Task](hedtsk_metamemory_judgment.md): Participants study a list of word pairs and then estimate how many of them they will recall, instead of, or as well as, rating each pair.
 - <a href="hedtsk_task_switching.html#variation-alternating-runs-aabb">Alternating Runs (AABB)</a>, variant of [Task Switching Task](hedtsk_task_switching.md): No cue is shown.
 - <a href="hedtsk_serial_reaction_time.html#variation-alternating-serial-reaction-time-asrt">Alternating Serial Reaction Time (ASRT)</a>, variant of [Serial Reaction Time Task](hedtsk_serial_reaction_time.md): Positions that follow a fixed sequence alternate item by item with random positions, so the regularity spans every other element, and the participant presses the matching key for each.
@@ -270,6 +271,7 @@ tasks by family.
 - <a href="hedtsk_posner_spatial_cueing.html#variation-feature-based-cueing">Feature-Based Cueing</a>, variant of [Posner Spatial Cueing Task](hedtsk_posner_spatial_cueing.md): Before the target, a cue tells the participant which color or orientation the target will have, instead of where it will be.
 - <a href="hedtsk_category_learning.html#variation-feedback-vs-observation-learning">Feedback vs. Observation Learning</a>, variant of [Category Learning Task](hedtsk_category_learning.md): In one version the participant predicts each outcome and is told whether it was right.
 - <a href="hedtsk_metamemory_judgment.html#variation-feeling-of-knowing-with-feedback">Feeling-of-Knowing with Feedback</a>, variant of [Metamemory Judgment Task](hedtsk_metamemory_judgment.md): Participants study word pairs, try to recall them, and rate how likely they are to recognize each answer they cannot recall.
+- <a href="hedtsk_affective_stimulus_rating.html#variation-film-clip-rating">Film Clip Rating</a>, variant of [Affective Stimulus Rating Task](hedtsk_affective_stimulus_rating.md): The participant watches film clips of a minute or more, each chosen to bring on one emotion, and after each clip rates how strongly they felt each of a list of emotions, or their valence and arousal, instead of rating a picture shown for a few seconds.
 - <a href="hedtsk_free_recall.html#variation-final-free-recall">Final Free Recall</a>, variant of [Free Recall Task](hedtsk_free_recall.md): Several lists are each studied and recalled in turn.
 - <a href="hedtsk_motor_sequence_learning.html#variation-finger-opposition">Finger Opposition</a>, variant of [Motor Sequence Learning Task](hedtsk_motor_sequence_learning.md): The thumb touches each of the other fingers in a fixed order, over and over and as fast as possible, with no keys or screen; the order is given by instruction.
 - <a href="hedtsk_imitation_inhibition.html#variation-finger-lift-imitation-inhibition">Finger-Lift Imitation-Inhibition</a>, variant of [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md): A digit tells the participant which finger to lift while a video shows another person's hand lifting the same finger, lifting a different finger, or staying still.
@@ -312,6 +314,7 @@ tasks by family.
 
 ## I
 
+- <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a>, variant of [Affective Stimulus Rating Task](hedtsk_affective_stimulus_rating.md): The participant looks at each photograph from a validated set such as the International Affective Picture System for a few seconds, then rates on the Self-Assessment Manikin how unpleasant or pleasant and how calm or excited they felt while viewing it.
 - <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a>, variant of [Affective Picture Viewing Task](hedtsk_affective_picture_viewing.md): The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed.
 - <a href="hedtsk_n_back.html#variation-identical-pairs-cpt">Identical Pairs CPT</a>, variant of [N-Back Task](hedtsk_n_back.md): Digits or shapes appear one at a time.
 - <a href="hedtsk_face_processing.html#variation-identity-adaptation">Identity Adaptation</a>, variant of [Face Processing Task](hedtsk_face_processing.md): Faces are shown in pairs or short runs in which the person stays the same or changes from one face to the next.
@@ -415,6 +418,7 @@ tasks by family.
 - <a href="hedtsk_prisoners_dilemma.html#variation-multiplayer-public-goods-version">Multiplayer/Public Goods Version</a>, variant of [Prisoner's Dilemma Task](hedtsk_prisoners_dilemma.md): Several players each decide how much of their money to put into a shared pool, which is multiplied and divided equally among all; each chooses an amount, not simply cooperate or defect.
 - [Multiple Object Tracking Task](hedtsk_multiple_object_tracking.md): Tracking a few marked objects among identical moving ones for several seconds; accuracy under load measures sustained attention to several objects at once.
 - <a href="hedtsk_visual_search.html#variation-multiple-target-search-foraging">Multiple-Target Search (Foraging)</a>, variant of [Visual Search Task](hedtsk_visual_search.md): Each display holds several targets that the participant collects by clicking them.
+- <a href="hedtsk_affective_stimulus_rating.html#variation-music-or-sound-rating">Music or Sound Rating</a>, variant of [Affective Stimulus Rating Task](hedtsk_affective_stimulus_rating.md): The participant listens to music excerpts or natural sounds, such as those of the International Affective Digitized Sounds, instead of looking at pictures, and after each one rates how they felt.
 
 ## N
 
@@ -482,10 +486,10 @@ tasks by family.
 - <a href="hedtsk_stroop.html#variation-pictorial-emotional-stroop">Pictorial Emotional Stroop</a>, variant of [Stroop Task](hedtsk_stroop.md): An emotional or neutral picture carries a colored border or tint; the participant names the color and ignores the picture.
 - <a href="hedtsk_delayed_match_to_sample.html#variation-picture-dmts">Picture DMTS</a>, variant of [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md): A picture or pattern is shown and then removed.
 - [Picture Naming Task](hedtsk_picture_naming.md): Naming of pictured items; RT and errors index lexical retrieval and are sensitive to name agreement, frequency and age of acquisition.
-- <a href="hedtsk_affective_picture_viewing.html#variation-picture-viewing-after-a-self-control-prime">Picture Viewing after a Self-Control Prime</a>, variant of [Affective Picture Viewing Task](hedtsk_affective_picture_viewing.md): The participant looks at emotional pictures and rates how they feel, with no instruction to change the feeling.
 - <a href="hedtsk_stroop.html#variation-picture-word-interference">Picture-Word Interference</a>, variant of [Stroop Task](hedtsk_stroop.md): A picture of an object is shown with a written or spoken word, and the participant names the picture aloud and ignores the word.
 - <a href="hedtsk_priming.html#variation-picture-word-priming">Picture-Word Priming</a>, variant of [Priming Task](hedtsk_priming.md): A picture is shown and then a word or nonword, or the reverse, and the participant decides whether the word is real; picture and word are related in meaning or unrelated.
 - [Place Navigation Task](hedtsk_virtual_morris_water_maze.md): Moving through a virtual space to a goal that has to be located from spatial cues; path, latency and search pattern index spatial learning and navigation.
+- <a href="hedtsk_affective_stimulus_rating.html#variation-pleasantness-of-the-picture">Pleasantness of the Picture</a>, variant of [Affective Stimulus Rating Task](hedtsk_affective_stimulus_rating.md): The participant rates how pleasant each picture is, not how they felt, for example from 1 (very unpleasant) to 9 (very pleasant).
 - <a href="hedtsk_biological_motion_perception.html#variation-point-light-walker">Point-Light Walker</a>, variant of [Biological Motion Perception Task](hedtsk_biological_motion_perception.md): A walking person is shown as about a dozen points of light on the joints, intact, scrambled or upside down.
 - <a href="hedtsk_self_referential_encoding.html#variation-positive-negative-valence-split">Positive/Negative Valence Split</a>, variant of [Self-Referential Encoding Task](hedtsk_self_referential_encoding.md): The words are an even mix of positive and negative traits, each judged for whether it describes the participant, and the answers and later recall are analysed by whether the trait is positive or negative.
 - [Posner Spatial Cueing Task](hedtsk_posner_spatial_cueing.md): A cue says where or what the target will be, and responses after a correct cue are compared with responses after a misleading or uninformative one; the difference measures how attention is oriented.
@@ -521,6 +525,7 @@ tasks by family.
 - [Random Dot Kinematogram Task](hedtsk_random_dot_kinematogram.md): Reporting the direction in which part of a field of moving dots moves together; accuracy and response time across coherence levels show how perceptual decisions are made.
 - <a href="hedtsk_rapid_serial_visual_presentation.html#variation-rapid-scene-categorization">Rapid Scene Categorization</a>, variant of [Rapid Serial Visual Presentation Task](hedtsk_rapid_serial_visual_presentation.md): Photographs of natural scenes are shown at very high rates.
 - [Rapid Serial Visual Presentation Task](hedtsk_rapid_serial_visual_presentation.md): A rapid stream of items at one place with one or more targets; how well a second target is reported shortly after a first shows how attention is allocated in time.
+- <a href="hedtsk_affective_stimulus_rating.html#variation-rating-after-a-self-control-prime">Rating after a Self-Control Prime</a>, variant of [Affective Stimulus Rating Task](hedtsk_affective_stimulus_rating.md): Moved on 2026-12-21 from the Affective Picture Viewing Task (hedvar_affective_picture_viewing__picture_viewing_after_self_control_prime), because each picture is rated; before 2026-12-17 it was the Implicit Emotion Regulation form of the Emotion Regulation Task.
 - <a href="hedtsk_free_recall.html#variation-ravlt">RAVLT</a>, variant of [Free Recall Task](hedtsk_free_recall.md): An examiner reads a list of 15 unrelated words aloud five times, and after each reading the participant says as many words as they can.
 - <a href="hedtsk_operation_span.html#variation-reading-span-rspan">Reading Span (RSPAN)</a>, variant of [Operation Span Task](hedtsk_operation_span.md): The participant reads a sentence and judges whether it makes sense, and then sees a word or letter to remember.
 - <a href="hedtsk_visual_search.html#variation-real-world-naturalistic-search">Real-World/Naturalistic Search</a>, variant of [Visual Search Task](hedtsk_visual_search.md): The participant searches a photograph of a real scene, or a three-dimensional environment, for a named object and presses a key when it is found.
@@ -746,6 +751,7 @@ tasks by family.
 AX Continuous Performance <hedtsk_ax_continuous_performance>
 Acceptability Judgment <hedtsk_acceptability_judgment>
 Affective Picture Viewing <hedtsk_affective_picture_viewing>
+Affective Stimulus Rating <hedtsk_affective_stimulus_rating>
 Animated Shapes <hedtsk_animated_shapes>
 Anti-Saccade <hedtsk_anti_saccade>
 Artificial Grammar Learning <hedtsk_artificial_grammar_learning>

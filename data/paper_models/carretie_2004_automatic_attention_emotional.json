@@ -69,69 +69,150 @@
       "dataset_tasks": [],
       "summary": "Pictures flash one at a time in the middle of the screen. Most are the same wristwatch; now and then a nude of the opposite sex, a snarling wolf's open mouth or a wheel appears instead. The participant is not asked about the pictures: the job is to count silently how often the color of the picture's frame (green or red) changes from one picture to the next, and to say the count aloud after each block. After the recording the participant rates each of the four pictures.",
       "game_type": {
-        "value": "experience_passively",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
           {
             "source": "paper",
             "where": "Subjects and Methods, Stimuli and Procedure",
-            "quote": "the passive oddball paradigm was used as experimental task"
+            "quote": "The task consisted of “mentally counting” the number of changes in the color frame from the previous presentation to the current one."
+          },
+          {
+            "source": "paper",
+            "where": "Subjects and Methods, Stimuli and Procedure",
+            "quote": "The 378 presentations (303 standard and 75 deviant) were divided into 9 blocks of 43 presentations, and subjects verbally reported the number of changes they counted after each of the blocks."
           },
           {
             "source": "paper",
             "where": "Subjects and Methods, Stimuli and Procedure",
             "quote": "this distracting task was designed to ensure that participants directed their limited controlled resources mainly to this distracting task, rather than to the images’ content."
-          },
-          {
-            "source": "paper",
-            "where": "Introduction",
-            "quote": "In contrast to the active oddball task, subjects are not instructed to attend actively to deviant stimuli."
           }
         ],
-        "reasoning": "The pictures, and the participant's reaction to them in the ERP, are what the study measures; no judgment about the pictures is asked while they run. The participant's only job, counting frame-color changes, is there to draw controlled attention away from the picture content, so it is coded as a combined game under combined_with, as the experience_passively boundary says for a second job done meanwhile."
+        "reasoning": "The participant's instructed job is to count, silently, how often the color of each picture's frame changes from the previous picture, and to say the count after each block. Picking out the frame changes is responding to a rule, so the game is respond_to_rule; the pictures, whose ERPs the study measures, are the watched material and not a game. Recoded 2026-12-21 from experience_passively with this job as a combined respond_to_rule game, by the decided rule that a participant told to watch and pick out certain things plays respond_to_rule and the watched material is not a game (MODEL.md; Kay, 2026-12-21)."
       },
       "rules": {
-        "instruction": {
+        "competitor": {
+          "value": "distractor",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Subjects and Methods, Stimuli and Procedure",
+              "quote": "this distracting task was designed to ensure that participants directed their limited controlled resources mainly to this distracting task, rather than to the images’ content."
+            }
+          ],
+          "reasoning": "The emotional pictures inside the frames must be ignored for the counting job, call for no count of their own, and can draw attention away; keeping attention off their content is the job's stated purpose."
+        },
+        "cue": {
           "value": "none",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
-              "where": "Introduction",
-              "quote": "In contrast to the active oddball task, subjects are not instructed to attend actively to deviant stimuli."
-            },
-            {
-              "source": "paper",
               "where": "Subjects and Methods, Stimuli and Procedure",
-              "quote": "this distracting task was designed to ensure that participants directed their limited controlled resources mainly to this distracting task, rather than to the images’ content."
-            },
-            {
-              "source": "paper",
-              "where": "Introduction",
-              "quote": "To avoid the interference of differential voluntary attention toward these stimuli, subjects were requested to carry out a distracting, high-demand task while the images were being presented."
+              "quote": "The task consisted of “mentally counting” the number of changes in the color frame from the previous presentation to the current one."
             }
           ],
-          "reasoning": "The paper says that in the passive oddball subjects are not told to attend to the deviants, and that the counting job was designed to keep controlled attention off the images' content. It does not quote an instruction to ignore the pictures, so the value is inferred: no instruction about the pictures themselves is described."
+          "reasoning": "Nothing announces a picture or a frame change."
         },
-        "report_after": {
-          "value": "rating",
+        "reference": {
+          "value": "held_in_mind",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
-              "where": "Results, Control Analyses",
-              "quote": "Each subject filled out a bidimensional scaling test for each type of picture after the recording sessions, assessing its valence"
+              "where": "Subjects and Methods, Stimuli and Procedure",
+              "quote": "The task consisted of “mentally counting” the number of changes in the color frame from the previous presentation to the current one."
+            }
+          ],
+          "reasoning": "Each frame is compared with the frame of the previous picture, which is held in mind."
+        },
+        "response_demand": {
+          "value": "covert_response",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Subjects and Methods, Stimuli and Procedure",
+              "quote": "The task consisted of “mentally counting” the number of changes in the color frame from the previous presentation to the current one."
             },
             {
               "source": "paper",
-              "where": "Results, Control Analyses",
-              "quote": "subjects also assessed the familiarity"
+              "where": "Subjects and Methods, Stimuli and Procedure",
+              "quote": "The 378 presentations (303 standard and 75 deviant) were divided into 9 blocks of 43 presentations, and subjects verbally reported the number of changes they counted after each of the blocks."
             }
           ],
-          "reasoning": "After the recording each participant rated each of the four pictures for valence, arousal, familiarity and physical complexity on scales from -2 to 2. The verbal count after each block belongs to the combined counting job, not to the pictures."
+          "reasoning": "The changes are counted silently; the count is said once after each block."
+        },
+        "rule_asks": {
+          "value": "count",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Subjects and Methods, Stimuli and Procedure",
+              "quote": "The task consisted of “mentally counting” the number of changes in the color frame from the previous presentation to the current one."
+            }
+          ],
+          "reasoning": "Count the frame-color changes."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Subjects and Methods, Stimuli and Procedure",
+              "quote": "The task consisted of “mentally counting” the number of changes in the color frame from the previous presentation to the current one."
+            }
+          ],
+          "reasoning": "The counting task was given to the participants."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Subjects and Methods, Stimuli and Procedure",
+              "quote": "The 378 presentations (303 standard and 75 deviant) were divided into 9 blocks of 43 presentations, and subjects verbally reported the number of changes they counted after each of the blocks."
+            }
+          ],
+          "reasoning": "The same counting task runs in all 9 blocks."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Subjects and Methods, Stimuli and Procedure",
+              "quote": "Intertrial interval was 1,000 msec."
+            }
+          ],
+          "reasoning": "One picture every 1.2 s (200 ms on, 1,000 ms interval), not a rapid stream."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Subjects and Methods, Stimuli and Procedure",
+              "quote": "Green- and red-framed stimuli were presented in random order."
+            }
+          ],
+          "reasoning": "The two frame colors come in random order, 50% each, so a change follows about half of the pictures."
         }
       },
       "motivators": {
@@ -529,10 +610,10 @@
       "material": "Four color photographs shown at the center of the screen - a wristwatch (standard), an opposite-gender nude (positive deviant), the open mouth of a snarling wolf (negative deviant) and a wheel (neutral deviant) - each surrounded by a thin green or red frame.",
       "combined_with": [
         {
-          "game_type": "respond_to_rule",
+          "game_type": "",
           "task": "",
-          "how": "throughout",
-          "note": "Counting job on the frames of the same pictures: silently count how often the frame color (green or red, random order, 50% each) changes from the previous picture to the current one, and say the count aloud after each of the 9 blocks. As a game it is rule_asks count with reference held_in_mind (each frame is compared with the previous one), target_stimulus_rate frequent, instructed, fixed. Its purpose is to keep controlled attention off picture content; the counts are reported only to show the job was hard (no participant was correct; mean deviation 15.22, SD 18.87). Subjects and Methods, Stimuli and Procedure."
+          "how": "",
+          "note": ""
         }
       ],
       "procedure": [
@@ -831,7 +912,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). The rule answers describe only the report after the blocks, the ratings of the four pictures. The silent count of frame-color changes, which keeps attention off the pictures, is in the combined game and the procedure, not in these answers.",
+      "game_model_limits": "The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). Respond under a rule has no rule for a report asked after the recording, so the ratings of the four pictures for valence, arousal, familiarity and complexity are said only in the procedure and the measurements.",
       "notes": "Not stated in the paper: the exact instructions (in particular whether participants were told anything about the pictures), the order of the deviants within the sequence and whether deviants could follow each other, whether the 1000 ms interval is offset-to-onset, practice, payment, who recorded the spoken counts, any feedback on the counts, how the ratings were collected, and whether the positive deviant was one photograph per gender (it is an opposite-gender nude, so it differed between men and women). The paper says 378 presentations in 9 blocks of 43, which would be 387; one of the numbers is wrong. Recording is said to be by a 60-electrode array in the abstract and 58 scalp electrodes in the methods (the two mastoids make 60). No dataset was read. Timing: stimulus duration 200 ms; between stimuli 1000 ms."
     }
   ]

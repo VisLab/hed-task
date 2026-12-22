@@ -264,8 +264,8 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003522",
-          "task_label": "ThreeStimAuditoryOddball",
-          "note": "The task the label is named for. The only task label of on003522 (from data/mappings/nemar_task_to_hed.tsv; the local mirror holds no task-* files). The label is named for the oddball task; the dataset title and README say rest data are also included, and with no second label the rest recording is taken to be in the same files. Not checked against the data files."
+          "author_task_name": "ThreeStimAuditoryOddball",
+          "note": "The task the label is named for. The only task label of on003522 (from data/datasets.json; the local mirror holds no task-* files). The label is named for the oddball task; the dataset title and README say rest data are also included, and with no second label the rest recording is taken to be in the same files. Not checked against the data files."
         }
       ],
       "summary": "Sounds play one at a time from loudspeakers: mostly low tones, now and then a high tone, and now and then an odd natural sound. The participant silently counts the high tones and ignores the rest; nothing is pressed.",
@@ -981,7 +981,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003522",
-          "task_label": "ThreeStimAuditoryOddball",
+          "author_task_name": "ThreeStimAuditoryOddball",
           "note": "The only task label of on003522. The label is named for the oddball task; the dataset title and README say rest data are also included. The events.tsv files of the NEMAR copy of the dataset (on003522) carry the oddball label and hold eyes-open and eyes-closed rest periods interspersed (seen 2026-12-10). The local mirror holds no events.tsv, so no file is quoted."
         }
       ],

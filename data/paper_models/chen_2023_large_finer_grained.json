@@ -110,7 +110,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000112",
-          "task_label": "watchingVideoClips",
+          "author_task_name": "watchingVideoClips",
           "note": "The task the label is named for; the session also has arithmetic problems between the blocks of clips."
         }
       ],
@@ -721,10 +721,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_task",
-        "hedtsk_id": "hedtsk_affective_picture_viewing",
-        "hedvar_id": "",
-        "note": "Recoded 2026-12-18 (provisional): the game is respond_to_rule with rule_asks estimate, a rating of the emotion each clip caused. The catalog task hedtsk_affective_picture_viewing is experience_passively (the pictures are viewed and a rating may follow), so the relation is new_task; that task is kept as the nearest task so that the differences are computed. Before 2026-12-18 the relation was base_form of hedtsk_affective_picture_viewing. Earlier note: The same game as the catalog's affective picture viewing with ratings, but the stimuli are film clips with sound lasting about a minute, each followed by a 12-item rating of felt emotions, and the clips are chosen to bring on nine discrete emotion categories. Closest variant: hedvar_affective_picture_viewing__category_specific_selection, where pictures are chosen per discrete emotion and blocked by emotion; here the blocks group four clips of one valence, mixing emotions within a block. A film-clip emotion-induction variant does not exist in the catalog."
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_affective_stimulus_rating",
+        "hedvar_id": "hedvar_affective_stimulus_rating__film_clips",
+        "note": "Matched 2026-12-21 (provisional) to the Film Clip Rating form of the Affective Stimulus Rating Task, made that day for rated emotional material: the game is respond_to_rule with rule_asks estimate, a rating of the emotion each clip caused. From 2026-12-18 to 2026-12-21 the relation was new_task to hedtsk_affective_picture_viewing; before 2026-12-18 it was base_form of that task."
       },
       "processes": [
         {
@@ -801,7 +801,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000112",
-          "task_label": "watchingVideoClips",
+          "author_task_name": "watchingVideoClips",
           "note": "The label is named for the film clips. The arithmetic problems come between the blocks of clips in the same session; the dataset README does not say whether those stretches are kept in the files."
         }
       ],

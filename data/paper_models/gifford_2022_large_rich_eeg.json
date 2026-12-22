@@ -118,18 +118,18 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000232",
-          "task_label": "train",
+          "author_task_name": "train",
           "note": ""
         },
         {
           "dataset_id": "nm000232",
-          "task_label": "test",
+          "author_task_name": "test",
           "note": ""
         }
       ],
       "summary": "While keeping their eyes on a bull's eye in the middle of the screen, the participant watches streams of 20 photographs of objects on natural backgrounds, five per second. After each stream they blink and then press a key to say whether a picture of the Toy Story character Buzz Lightyear was in it.",
       "game_type": {
-        "value": "experience_passively",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -140,32 +140,27 @@
           },
           {
             "source": "paper",
-            "where": "Abstract",
-            "quote": "Here we collected a large and rich dataset of high temporal resolution EEG responses to images of objects on a natural background."
-          },
-          {
-            "source": "paper",
-            "where": "Methods, 2.4 EEG recording and preprocessing",
-            "quote": "All trials containing target stimuli were not analyzed further"
+            "where": "Methods, 2.3 Experimental paradigm",
+            "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
           }
         ],
-        "reasoning": "What is measured is the EEG response to each object image, and nothing is asked about the object images themselves. The paper calls the target detection orthogonal and gives its purpose as making participants attend, and it drops every trial with a target from the analysis; so the detection is a second game played throughout (see combined_with), and the main game is taking in the object images. Respond under a rule (an RSVP target detection) is the other defensible reading, since the participant's only scored job is detection; see catalog_match."
+        "reasoning": "The participant's instructed job is to watch each stream for a picture of Buzz Lightyear and report after the stream whether one appeared. Watching for and picking out a target is responding to a rule, so the game is respond_to_rule; the object images, whose EEG responses the study models, are the watched material and not a game. Recoded 2026-12-21 from experience_passively with this job as a combined respond_to_rule game, by the decided rule that a participant told to watch and pick out certain things plays respond_to_rule and the watched material is not a game (MODEL.md; Kay, 2026-12-21)."
       },
       "rules": {
-        "instruction": {
-          "value": "attend",
+        "competitor": {
+          "value": "none",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, 2.3 Experimental paradigm",
-              "quote": "with an orthogonal target detection task to ensure participants paid attention to the visual stimuli"
+              "quote": "The experiment consisted in a RSVP paradigm (Intraub, 1981; Keysers et al., 2001; Grootswagers et al., 2019) with an orthogonal target detection task to ensure participants paid attention to the visual stimuli (Fig. 1C)."
             }
           ],
-          "reasoning": "The participant is not told to ignore the object images; the detection job is there to keep attention on them. The wording of the instructions about the images is not given."
+          "reasoning": "The paper does not treat the object images around a target as competing with it."
         },
-        "report_after": {
+        "cue": {
           "value": "none",
           "basis": "inferred",
           "fit": "exact",
@@ -176,7 +171,98 @@
               "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
             }
           ],
-          "reasoning": "The only report after a stream is the answer of the target-detection job, which is modeled as the combined game. Nothing is asked about the object images."
+          "reasoning": "Nothing announces a target."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
+            }
+          ],
+          "reasoning": "Each image is judged against the one target class, which does not change."
+        },
+        "response_demand": {
+          "value": "covert_response",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
+            }
+          ],
+          "reasoning": "No response is made during the stream; whether a target appeared is reported once after it."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
+            }
+          ],
+          "reasoning": "Say whether the target appeared."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
+            }
+          ],
+          "reasoning": "The participants were told the target."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "The images were presented in a pseudo-randomized order, and a target image appeared in 6 sequences per run."
+            }
+          ],
+          "reasoning": "The same target throughout."
+        },
+        "temporal_structure": {
+          "value": "rapid_stream",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "each of the 20 images was presented centrally with a visual angle of 7° for 100 ms and a stimulus onset asynchrony (SOA) of 200 ms"
+            }
+          ],
+          "reasoning": "Twenty images at five per second at one place."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "The images were presented in a pseudo-randomized order, and a target image appeared in 6 sequences per run."
+            }
+          ],
+          "reasoning": "A target appears in 6 of the 56 sequences of a run."
         }
       },
       "motivators": {
@@ -513,12 +599,6 @@
       "material": "Square photographs from the THINGS database of single objects on natural backgrounds, shown at 500 x 500 pixels and 7 degrees of visual angle: 16,540 training images (10 per object concept for 1654 concepts) and 200 test images (1 per concept for 200 other concepts), with the concepts of the two sets balanced over 27 higher-level categories; 10 images of Buzz Lightyear as targets; a bull's eye fixation target throughout.",
       "combined_with": [
         {
-          "game_type": "respond_to_rule",
-          "task": "hedtsk_rapid_serial_visual_presentation",
-          "how": "throughout",
-          "note": "Target detection: watch each 20-image stream for any of 10 images of Buzz Lightyear and, after the stream, report with a keypress whether one appeared. Targets are in 6 sequences per run; mean accuracy 99.55%. The paper calls the job orthogonal and uses it to keep attention on the images; trials with targets are left out of the analysis. As a game it is respond_to_rule with rule_asks detect, target_stimulus_rate rare and rapid_stream, closest to hedvar_rapid_serial_visual_presentation__rapid_scene_categorization (presence reported once per stream), but with object photographs instead of scenes."
-        },
-        {
           "game_type": "hold_state",
           "task": "",
           "how": "throughout",
@@ -709,7 +789,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Viewing a very large set of object photographs in rapid streams so that the EEG response to each image can be modeled; no catalog task has this as its procedure. Nearest: hedtsk_face_processing (experience_passively, faces vs objects), whose inclusion test is about face-selective responses; and hedtsk_rapid_serial_visual_presentation, whose inclusion test (a rapid stream, targets among distractors) the cover job meets, which is why that task is named under combined_with. A reviewer could instead model the whole as respond_to_rule matched to hedvar_rapid_serial_visual_presentation__rapid_scene_categorization (presence of a target reported once per stream), with object photographs instead of scenes and a keypress after every stream; that reading takes what the participant is scored on as the game and ignores that the targets are dropped from all analysis. Proposed new task: rapid serial viewing of object images for neural encoding (THINGS-style)."
+        "note": "Viewing a very large set of object photographs in rapid streams so that the EEG response to each image can be modeled; no catalog task has this as its procedure. Nearest: hedtsk_face_processing (faces vs objects), whose inclusion test is about face-selective responses; and hedtsk_rapid_serial_visual_presentation, whose inclusion test (a rapid stream, targets among distractors) the detection job meets. Since 2026-12-21 the model takes that job as the game (respond_to_rule), so the closest form is hedvar_rapid_serial_visual_presentation__rapid_scene_categorization (presence of a target reported once per stream), with object photographs instead of scenes and a keypress after every stream; the study drops the target trials from all analysis. Proposed new task: rapid serial viewing of object images for neural encoding (THINGS-style)."
       },
       "processes": [
         {
@@ -751,7 +831,7 @@
         "EEG (64 channels, 1000 Hz)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The rule answers describe only the viewing of the object images. The job of reporting after each stream whether a target picture was in it is a second game run throughout, and that game's own answers, a rare target in a rapid stream, are only in its note.",
+      "game_model_limits": "The rule answers describe the target-detection job. What the study measures, the EEG response to each of the object images, which are judged only as not-targets, is said in the measurements and the material, not in the rule answers.",
       "notes": "Not stated in the paper: the wording of the instructions, whether the keypress after a stream is made on every stream (two keys, yes or no) or only when a target was seen, the response device, how many target images a target sequence holds and where in the stream, what is on the screen in the 100 ms between images, whether a keypress ends the 2-s window, practice, breaks between runs, and feedback. The supplement (figures only, by its citations) was not read. Dataset files that differ from the paper: README.md lines 14-16 give 5 training runs of about 3,360 trials and 1 test run of about 4,080 trials per session, where the paper has 15 training runs of 1120 image trials and 4 test runs of 1020 (the totals agree, so the dataset probably joins the runs); README.md line 15 says the training runs of a session cover about 16,540 unique images, where the paper shows half of them (8270) per session; README.md line 19 gives about 32,540 training trials per subject, where the paper has 16,540 x 4 = 66,160 kept (67,200 shown); README.md line 28 gives an online band-pass of 0.01-100 Hz, where the paper has 0.1-100 Hz; README.md line 36 describes rest with a fixation cross, where the paper has a bull's eye on a gray background; README.md line 58 describes a target as a random catch trial on which the subject must press a button, where the paper has a keypress report after every stream of whether the target appeared. .nemar/metadata.json line 6 repeats the run counts and the 0.01-100 Hz band-pass of the README. participants.tsv agrees with the paper (mean 28.5, 8 F and 2 M). Timing: stimulus duration 100 ms; onset to onset 200 ms; between stimuli 100 ms; response deadline up to 2 s after each sequence."
     },
     {
@@ -760,7 +840,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000232",
-          "task_label": "rest",
+          "author_task_name": "rest",
           "note": "run-01 is the recording before the main experiment and run-02 the one after (README.md line 42)."
         }
       ],

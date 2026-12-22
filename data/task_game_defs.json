@@ -162,6 +162,10 @@
             {
               "value": "evaluate",
               "definition": "Give an opinion of the item or items, for which no answer is correct: how much an item is liked, how attractive, how acceptable. The opinion may be given on a scale, as yes or no, or by picking or ranking the preferred items among those presented."
+            },
+            {
+              "value": "describe",
+              "definition": "Give an account of what the stimulus shows or what happened in it, with no categories given and no single correct answer; the account is scored for what it contains, such as how often moving shapes are given intentions. Picking which given category fits is classify; naming the item is identify."
             }
           ]
         },
@@ -770,7 +774,7 @@
             },
             {
               "value": "free_description",
-              "definition": "The player describes in their own words what they saw or worked out, and the description is scored."
+              "definition": "The answer is given in the player's own words, not chosen from given options, and is scored afterwards."
             }
           ]
         },
@@ -1016,7 +1020,7 @@
             },
             {
               "value": "free_description",
-              "definition": "The player describes in their own words what they saw, heard or felt, and the description is scored (how the movements of animated shapes are described)."
+              "definition": "The answer is given in the player's own words, not chosen from given options or placed on a scale, and is scored afterwards."
             }
           ]
         }

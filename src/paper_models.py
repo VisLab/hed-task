@@ -51,6 +51,7 @@ _HERE = Path(__file__).parent
 if str(_HERE) not in sys.path:
     sys.path.insert(0, str(_HERE))
 
+import dataset_records  # noqa: E402
 from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = _HERE.parent / "data"
@@ -180,7 +181,7 @@ def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> di
     entry = {
         "task_label": "",
         "experiment": "",
-        "dataset_tasks": [{"dataset_id": "", "task_label": "", "note": ""}],
+        "dataset_tasks": [{"dataset_id": "", "author_task_name": "", "note": ""}],
         "summary": "",
         "game_type": _answer(game_type, basis),
         "rules": {rule: _answer(value, "assumed") for rule, value in rules.items()},
@@ -888,39 +889,42 @@ def check_sessions(vocab: Vocabulary, model: dict) -> tuple[list[str], list[str]
     return problems, notes
 
 
-def check_dataset_tasks(stem: str, model: dict, table: list[dict]) -> tuple[list[str], list[str]]:
-    """Check the links from the task entries of a paper model to the task labels of its NEMAR datasets.
+def check_dataset_tasks(stem: str, model: dict, datasets: dict) -> tuple[list[str], list[str]]:
+    """Check the links from the task entries of a paper model to the task names of its NEMAR datasets.
 
     Parameters:
         stem: The file stem of the model.
         model: The content of the model file.
-        table: The rows of data/mappings/nemar_task_to_hed.tsv.
+        datasets: The content of data/datasets.json.
 
     Returns:
-        Problems (a link to a dataset the paper does not list, or to a label the dataset
-        does not have; a label both linked and listed as not modeled) and notes (a
-        dataset that is not in the table; a label the model says nothing about).
+        Problems (a link to a dataset the paper does not list, or to a name the dataset
+        does not have; a name both linked and listed as not modeled) and notes (a
+        dataset that is not in the file; a name the model says nothing about; a dataset the
+        model names that also has tasks of its own in the file, which are not read).
     """
-    import build_nemar_links as links
-
     problems: list[str] = []
     notes: list[str] = []
     labels: dict[str, set[str]] = {}
-    for row in table:
-        labels.setdefault(row["dataset_id"], set()).add(row["task_label"])
-    named = links.nemar_ids(model)
+    hand: dict[str, int] = {}
+    for entry in datasets["datasets"]:
+        nemar = dataset_records.repository_id(entry, "NEMAR")
+        if nemar:
+            labels[nemar] = set(dataset_records.label_names(entry))
+            hand[nemar] = len(entry["tasks"])
+    named = dataset_records.nemar_ids(model)
     linked: dict[str, set[str]] = {d: set() for d in named}
     for entry in model["tasks"]:
         for link in entry["dataset_tasks"]:
             if not any(link.values()):
                 continue
-            where = f"{entry['task_label']}: dataset_tasks {link['dataset_id']} {link['task_label']!r}"
+            where = f"{entry['task_label']}: dataset_tasks {link['dataset_id']} {link['author_task_name']!r}"
             if link["dataset_id"] not in named:
                 problems.append(f"{where}: the dataset is not a NEMAR dataset under paper.datasets")
-            elif link["dataset_id"] in labels and link["task_label"] not in labels[link["dataset_id"]]:
-                problems.append(f"{where}: the dataset has no such task label in {links.TABLE.name}")
+            elif link["dataset_id"] in labels and link["author_task_name"] not in labels[link["dataset_id"]]:
+                problems.append(f"{where}: the dataset has no such task label in {dataset_records.DATASETS_FILE.name}")
             else:
-                linked[link["dataset_id"]].add(link["task_label"])
+                linked[link["dataset_id"]].add(link["author_task_name"])
     for dataset in model["paper"]["datasets"]:
         if dataset["repository"] != "NEMAR" or not dataset["id"]:
             if dataset["tasks_not_modeled"]:
@@ -928,8 +932,13 @@ def check_dataset_tasks(stem: str, model: dict, table: list[dict]) -> tuple[list
             continue
         dataset_id = dataset["id"]
         if dataset_id not in labels:
-            notes.append(f"dataset {dataset_id} is not in {links.TABLE.name}")
+            notes.append(f"dataset {dataset_id} is not in {dataset_records.DATASETS_FILE.name}")
             continue
+        if hand[dataset_id]:
+            notes.append(
+                f"dataset {dataset_id}: {dataset_records.DATASETS_FILE.name} also holds {hand[dataset_id]} tasks of its own "
+                "for it, which are not read (provisional: they leave the file when a model covers the dataset)"
+            )
         left_out = {item["task_label"] for item in dataset["tasks_not_modeled"]}
         for label in sorted(left_out - labels[dataset_id]):
             problems.append(f"paper.datasets {dataset_id}: tasks_not_modeled names {label!r}, which the dataset does not have")
@@ -1043,13 +1052,11 @@ def main() -> None:
     for path in args.paths:
         files += sorted(p for p in path.glob("*.json") if p.name != "template.json") if path.is_dir() else [path]
     failed = 0
-    import build_nemar_links as links
-
-    table = links.read_table(links.TABLE) if links.TABLE.exists() else []
+    datasets = dataset_records.load()
     for path in files:
         problems, notes = check_file(vocab, path, schema, args.texts)
-        if table and not problems:
-            p, m = check_dataset_tasks(path.stem, json.loads(path.read_text(encoding="utf-8")), table)
+        if datasets["datasets"] and not problems:
+            p, m = check_dataset_tasks(path.stem, json.loads(path.read_text(encoding="utf-8")), datasets)
             problems += p
             notes += m
         failed += bool(problems)
@@ -1058,11 +1065,15 @@ def main() -> None:
             print(f"  PROBLEM {line}")
         for line in notes:
             print(f"  note    {line}")
-    if table and any(path.is_dir() and path.resolve() == links.MODELS.resolve() for path in args.paths):
-        found = links.link_problems(table, links.current_claims()[0])
-        for dataset_id in found["stale"]:
-            print(f"{links.TABLE.name}: PROBLEM the rows of {dataset_id} are out of date; run python src/build_nemar_links.py")
-        failed += bool(found["stale"])
+    if datasets["datasets"] and any(
+        path.is_dir() and path.resolve() == dataset_records.MODELS.resolve() for path in args.paths
+    ):
+        have = {dataset_records.repository_id(e, "NEMAR") for e in datasets["datasets"]}
+        for dataset_id in sorted(set(dataset_records.all_claims()) - have):
+            print(
+                f"{dataset_records.DATASETS_FILE.name}: PROBLEM the dataset {dataset_id} is named by a paper model but is not in the file"
+            )
+            failed += 1
     print(f"{len(files)} files checked, {failed} with problems")
     sys.exit(1 if failed else 0)
 

@@ -123,7 +123,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007137",
-          "task_label": "VisualSearch",
+          "author_task_name": "VisualSearch",
           "note": ""
         }
       ],

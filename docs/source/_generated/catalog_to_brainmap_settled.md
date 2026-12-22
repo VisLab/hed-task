@@ -2,6 +2,7 @@
 |---|---|
 | [Acceptability Judgment Task](../tasks/hedtsk_acceptability_judgment.md) | - |
 | [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md) | [Emotion Induction](https://www.brainmap.org/taxonomy/paradigms/Emotion_Induction.html) (related, provisional); [Film Viewing](https://www.brainmap.org/taxonomy/paradigms/Film_Viewing.html) (also, provisional) |
+| [Affective Stimulus Rating Task](../tasks/hedtsk_affective_stimulus_rating.md) | [Emotion Induction](https://www.brainmap.org/taxonomy/paradigms/Emotion_Induction.html) (also, provisional) |
 | [Animated Shapes Task](../tasks/hedtsk_animated_shapes.md) | [Theory of Mind](https://www.brainmap.org/taxonomy/paradigms/Theory_of_Mind.html) (also, provisional) |
 | [Anti-Saccade Task](../tasks/hedtsk_anti_saccade.md) | [Anti-Saccades](https://www.brainmap.org/taxonomy/paradigms/Anti-Saccades.html) (exact, provisional); [Saccades](https://www.brainmap.org/taxonomy/paradigms/Saccades.html) (close, variation [Prosaccade (Control Condition)](../tasks/hedtsk_anti_saccade.md#variation-prosaccade-control-condition), provisional) |
 | [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md) | - |

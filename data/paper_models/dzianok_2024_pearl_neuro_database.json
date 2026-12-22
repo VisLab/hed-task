@@ -269,7 +269,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004796",
-          "task_label": "msit",
+          "author_task_name": "msit",
           "note": ""
         }
       ],
@@ -1006,7 +1006,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004796",
-          "task_label": "sternberg",
+          "author_task_name": "sternberg",
           "note": ""
         }
       ],
@@ -1718,7 +1718,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004796",
-          "task_label": "rest",
+          "author_task_name": "rest",
           "note": "The EEG recording holds both eye conditions in one file (markers S 2 and S 4). The dataset also holds fMRI; that its fMRI rest run carries the same label is a guess, since the mirror holds no file list."
         }
       ],

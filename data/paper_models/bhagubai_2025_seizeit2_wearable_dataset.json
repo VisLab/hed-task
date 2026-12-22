@@ -90,7 +90,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005873",
-          "task_label": "szMonitoring",
+          "author_task_name": "szMonitoring",
           "note": ""
         }
       ],

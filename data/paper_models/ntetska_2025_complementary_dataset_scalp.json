@@ -102,7 +102,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006036",
-          "task_label": "photomark",
+          "author_task_name": "photomark",
           "note": "The only task label of the dataset; each participant has one recording that holds the whole photic stimulation series."
         }
       ],

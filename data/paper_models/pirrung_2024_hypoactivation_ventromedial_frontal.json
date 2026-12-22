@@ -155,7 +155,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005356",
-          "task_label": "pst",
+          "author_task_name": "pst",
           "note": "Training and test; the paper analyzes the feedback of the training phase."
         }
       ],

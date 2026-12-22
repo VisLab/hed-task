@@ -216,7 +216,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005305",
-          "task_label": "restingstate",
+          "author_task_name": "restingstate",
           "note": "The only task label of the dataset: the session-1 rest recording. The README describes one 5-min rest in session 1; which of the paper's two rest recordings of session 1 the files hold is not stated (probably the first, which is the one analyzed; a guess)."
         }
       ],

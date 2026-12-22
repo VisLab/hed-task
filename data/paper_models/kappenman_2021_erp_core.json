@@ -177,7 +177,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000132",
-          "task_label": "flankers",
+          "author_task_name": "flankers",
           "note": ""
         }
       ],
@@ -1023,7 +1023,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000132",
-          "task_label": "P3",
+          "author_task_name": "P3",
           "note": ""
         }
       ],
@@ -1816,7 +1816,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000132",
-          "task_label": "MMN",
+          "author_task_name": "MMN",
           "note": ""
         }
       ],
@@ -2435,7 +2435,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000132",
-          "task_label": "N170",
+          "author_task_name": "N170",
           "note": ""
         }
       ],
@@ -3177,7 +3177,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000132",
-          "task_label": "N2pc",
+          "author_task_name": "N2pc",
           "note": ""
         }
       ],
@@ -4072,7 +4072,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000132",
-          "task_label": "N400",
+          "author_task_name": "N400",
           "note": ""
         }
       ],

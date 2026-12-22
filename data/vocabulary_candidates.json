@@ -1956,6 +1956,18 @@
       "promote_when": "Used in a second task."
     },
     {
+      "candidate_id": "cand_respond_to_rule__rule_asks__choose",
+      "kind": "rule_value",
+      "definition": "Pick one or more of the items presented, by preference, where no answer is correct and nothing is paid (such as the products one intends to buy).",
+      "status": "candidate",
+      "issue": "single use",
+      "discussion": "Raised by Kay in step 13 of the datasets conversion (2026-12-21, 'D. provisional'): a pick by preference reads as a choice rather than an opinion. Until a second case, such a pick is coded evaluate, whose definition covers 'picking or ranking the preferred items among those presented'; if promoted, that wording moves out of evaluate and the tasks coded evaluate by picking are recoded. choose_for_payoff does not fit, because the options do not differ in what they pay.",
+      "seen_in": [
+        "NEMAR on004588 (Neuma): selects the brochure products one intends to buy"
+      ],
+      "promote_when": "Used in a second task."
+    },
+    {
       "candidate_id": "cand_respond_to_rule__rule_source__learned_from_observation",
       "kind": "rule_value",
       "definition": "Learned from observation. For Probabilistic Classification Learning Task / Feedback vs. Observation Learning.",
@@ -2765,6 +2777,18 @@
         "Change Detection Task"
       ],
       "promote_when": ""
+    },
+    {
+      "candidate_id": "cand_study_then_test__test_form__content_question",
+      "kind": "rule_value",
+      "definition": "Answer a question about the content of what was read, heard or watched.",
+      "status": "candidate",
+      "issue": "single use",
+      "discussion": "Proposed as test_form content_question in paper models with questions about content (Accou 2024, Hollenstein 2018, Nieuwland 2018); in the catalog the nearest value is forced_choice.",
+      "seen_in": [
+        "Language Comprehension Task"
+      ],
+      "promote_when": "Used in a second task."
     },
     {
       "candidate_id": "cand_experience_passively__instruction__choose_exposure",

@@ -101,7 +101,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on004551",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset's files carry no task label; each recording is the slow-wave sleep iEEG of one patient."
         }
       ],

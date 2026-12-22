@@ -81,7 +81,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006761",
-          "task_label": "RPS",
+          "author_task_name": "RPS",
           "note": ""
         }
       ],

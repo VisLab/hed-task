@@ -90,7 +90,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006107",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset's files carry no task label and its README, dataset_description.json and participants files do not say what the recordings hold; the paper names the dataset as its data and analyses only the slow-wave sleep segment."
         }
       ],

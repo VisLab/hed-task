@@ -275,7 +275,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003509",
-          "task_label": "SimonConflict",
+          "author_task_name": "SimonConflict",
           "note": ""
         }
       ],
@@ -1299,7 +1299,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003506",
-          "task_label": "ReinforcementLearning",
+          "author_task_name": "ReinforcementLearning",
           "note": ""
         }
       ],

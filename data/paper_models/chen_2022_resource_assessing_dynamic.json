@@ -607,7 +607,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003766",
-          "task_label": "foodchoice",
+          "author_task_name": "foodchoice",
           "note": ""
         }
       ],
@@ -1246,7 +1246,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003766",
-          "task_label": "imagechoice",
+          "author_task_name": "imagechoice",
           "note": ""
         }
       ],
@@ -1871,7 +1871,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003766",
-          "task_label": "wordchoice",
+          "author_task_name": "wordchoice",
           "note": ""
         }
       ],
@@ -2564,7 +2564,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on003766",
-          "task_label": "resting",
+          "author_task_name": "resting",
           "note": "The paper and the dataset call it resting state; the participants were asked to look at a fixation cross."
         }
       ],

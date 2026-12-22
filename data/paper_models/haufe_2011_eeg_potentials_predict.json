@@ -109,7 +109,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000243",
-          "task_label": "p300",
+          "author_task_name": "p300",
           "note": ""
         }
       ],

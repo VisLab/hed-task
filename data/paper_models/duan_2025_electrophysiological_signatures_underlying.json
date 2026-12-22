@@ -119,12 +119,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000374",
-          "task_label": "learning",
+          "author_task_name": "learning",
           "note": ""
         },
         {
           "dataset_id": "nm000374",
-          "task_label": "sleeptmr",
+          "author_task_name": "sleeptmr",
           "note": ""
         }
       ],

@@ -1,0 +1,177 @@
+{
+  "description": "The examples of the plan for data/datasets.json, used as test fixtures. The on004998 entry wraps the tasks fragment of the plan in a full entry; the other entries are as the plan shows them.",
+  "sources": {
+    "nemar_mirror_2026_10_13": "The local mirror of the nemarDatasets GitHub organization, read 2026-10-13."
+  },
+  "datasets": [
+    {
+      "dataset_id": "hedds_pursue_p300_visual_oddball",
+      "ids": [
+        {"repository": "NEMAR", "id": "on007056", "name": "PURSUE P300 Visual Oddball", "doi": "10.82901/nemar.on007056"},
+        {"repository": "OpenNeuro", "id": "ds007056", "name": null, "doi": null, "role": "original"}
+      ],
+      "author_task_names": [{"name": "VisualOddball", "found_in": "file_names"}],
+      "tasks": [],
+      "notes": ""
+    },
+    {
+      "dataset_id": "hedds_affective_bcmi_calibration",
+      "ids": [
+        {"repository": "NEMAR", "id": "on002722", "name": "A dataset recorded during development of an affective brain-computer music interface: calibration session", "doi": "10.82901/nemar.on002722"},
+        {"repository": "OpenNeuro", "id": "ds002722", "name": null, "doi": null, "role": "original"}
+      ],
+      "author_task_names": [
+        {"name": "run1", "found_in": "file_names"},
+        {"name": "run2", "found_in": "file_names"},
+        {"name": "run3", "found_in": "file_names"},
+        {"name": "run4", "found_in": "file_names"},
+        {"name": "run5", "found_in": "file_names"}
+      ],
+      "tasks": [
+        {
+          "does": "Listens to 40 s synthetic music clips meant to induce two affective states in turn and reports felt valence and arousal.",
+          "game_type": "respond_to_rule",
+          "basis": "first_pass", "confidence": "high", "read_from": "nemar_mirror_2026_10_13",
+          "checked": false, "notes": "",
+          "history": [
+            {"date": "2026-12-18", "was": "experience_passively", "why": "the participant rates, for each item, the emotion the item caused in them; by the provisional ruling of 2026-12-18 that rating is respond_to_rule (rule_asks estimate), like a rating of the pain a pulse caused."}
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "dataset_id": "hedds_exploring_electrophysiology_parkinson",
+      "ids": [
+        {"repository": "NEMAR", "id": "on004998", "name": null, "doi": "10.82901/nemar.on004998"},
+        {"repository": "OpenNeuro", "id": "ds004998", "name": null, "doi": null, "role": "original"}
+      ],
+      "author_task_names": [
+        {"name": "HoldL", "found_in": "file_names"},
+        {"name": "HoldR", "found_in": "file_names"},
+        {"name": "MoveL", "found_in": "file_names"},
+        {"name": "MoveR", "found_in": "file_names"},
+        {"name": "Rest", "found_in": "file_names"}
+      ],
+      "tasks": [
+        {
+          "does": "Sits at rest for 5 minutes.",
+          "game_type": "hold_state",
+          "where": "before the movement part",
+          "author_task_names": ["MoveR"],
+          "basis": "first_pass", "confidence": "high", "read_from": "nemar_mirror_2026_10_13",
+          "checked": false, "notes": "",
+          "history": [{"date": "2026-12-20", "was": "produce_movement; hold_state", "why": "split by the converter from one table row; in turn, from the word 'then' in the note."}]
+        },
+        {
+          "does": "Clenches the right fist repeatedly at a self-chosen pace, with pauses.",
+          "game_type": "produce_movement",
+          "where": "after the rest",
+          "author_task_names": ["MoveR"],
+          "basis": "first_pass", "confidence": "high", "read_from": "nemar_mirror_2026_10_13",
+          "checked": false, "notes": "",
+          "history": [{"date": "2026-12-20", "was": "produce_movement; hold_state", "why": "split by the converter from one table row; in turn, from the word 'then' in the note."}]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "dataset_id": "hedds_ofner_2017_motor_imagery",
+      "ids": [
+        {"repository": "NEMAR", "id": "nm000173", "name": "Motor Imagery ataset from Ofner et al 2017", "doi": "10.82901/nemar.nm000173"}
+      ],
+      "author_task_names": [{"name": "imagery", "found_in": "file_names"}],
+      "tasks": [
+        {
+          "does": "On a cue makes a sustained right-arm movement (elbow flexion or extension, supination, pronation, hand open or close) or rests.",
+          "game_type": "produce_movement",
+          "where": "session movement_execution",
+          "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
+          "checked": false, "notes": "", "history": []
+        },
+        {
+          "does": "On a cue imagines the same movements, or rests.",
+          "game_type": "imagine_action",
+          "where": "session motor_imagery",
+          "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
+          "checked": false, "notes": "", "history": []
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "dataset_id": "hedds_electrode_walking_study",
+      "ids": [
+        {"repository": "NEMAR", "id": "on004033", "name": "Electrode walking study", "doi": "10.82901/nemar.on004033"},
+        {"repository": "OpenNeuro", "id": "ds004033", "name": null, "doi": null, "role": "original"}
+      ],
+      "author_task_names": [
+        {"name": "act", "found_in": "file_names"},
+        {"name": "pas", "found_in": "file_names"}
+      ],
+      "tasks": [
+        {
+          "does": "Rests with eyes open, then with eyes closed.",
+          "game_type": "hold_state",
+          "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
+          "checked": false, "notes": "",
+          "history": [{"date": "2026-12-20", "was": "respond_to_rule", "why": "the table row named one game for a session holding four tasks; split into tasks."}]
+        },
+        {
+          "does": "Silently counts deviant tones while standing.",
+          "game_type": "respond_to_rule",
+          "where": "the standing blocks",
+          "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
+          "checked": false, "notes": "", "history": []
+        },
+        {
+          "does": "Silently counts deviant tones while walking.",
+          "game_type": "respond_to_rule",
+          "combined_with": [{"game_type": "produce_movement", "how": "throughout"}],
+          "where": "the walking blocks",
+          "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
+          "checked": false, "notes": "", "history": []
+        },
+        {
+          "does": "Walks with an experimenter, naturally, blinded, or synchronizing steps.",
+          "game_type": "produce_movement",
+          "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
+          "checked": false, "notes": "",
+          "history": [{"date": "2026-12-20", "was": "respond_to_rule", "why": "the table row named one game for a session holding four tasks; split into tasks."}]
+        }
+      ],
+      "notes": "The names act and pas name the electrode type (active, passive), not a task; both sessions hold the same four tasks."
+    },
+    {
+      "dataset_id": "hedds_same_kind_example",
+      "ids": [
+        {"repository": "NEMAR", "id": "nm000290", "name": "PROTEUS BCI Bordeaux - EEG/EMG Foundation Challenge 2026, Track 02", "doi": "10.82901/nemar.nm000290"}
+      ],
+      "author_task_names": [
+        {"name": "BaselineCE", "found_in": "file_names"},
+        {"name": "BaselineOE", "found_in": "file_names"},
+        {"name": "Unknown", "found_in": "file_names"}
+      ],
+      "tasks": [
+        {
+          "does": "Rests with eyes closed.",
+          "game_type": "hold_state",
+          "author_task_names": ["BaselineCE"],
+          "basis": "same_kind",
+          "same_kind_as": {"hedtsk_id": "hedtsk_rest", "paper_model": null},
+          "confidence": "high", "read_from": "nemar_mirror_2026_10_13",
+          "checked": false, "notes": "", "history": []
+        },
+        {
+          "does": "",
+          "game_type": null,
+          "author_task_names": ["Unknown"],
+          "basis": "none",
+          "confidence": null, "read_from": "nemar_mirror_2026_10_13",
+          "checked": false, "notes": "First pass: the dataset files do not say what the participant does.", "history": []
+        }
+      ],
+      "notes": "Not an example of the plan: added to the fixtures to cover the same_kind and none bases."
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Datasets: their ids in every repository, their authors' task names, and the tasks the participants do",
+  "type": "object",
+  "required": [
+    "description",
+    "sources",
+    "datasets"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "description": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "The copies of the datasets that were read, each key naming one with its date; a task's read_from names one of these keys."
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/dataset"
+      }
+    }
+  },
+  "definitions": {
+    "dataset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dataset_id",
+        "ids",
+        "author_task_names",
+        "tasks",
+        "notes"
+      ],
+      "properties": {
+        "dataset_id": {
+          "type": "string",
+          "pattern": "^hedds_[a-z0-9]+(_[a-z0-9]+)*$",
+          "description": "The id minted here, never changed: hedds_<first author>_<year>_<three title words>, or the first five title words when the author or year is missing; _2, _3 on a collision."
+        },
+        "ids": {
+          "type": "array",
+          "minItems": 1,
+          "description": "One item for each copy of the dataset. Any of these ids finds the entry.",
+          "items": {
+            "$ref": "#/definitions/repository_id"
+          }
+        },
+        "author_task_names": {
+          "type": "array",
+          "description": "Every task name the dataset itself uses, exactly as written; empty when it uses none. A name only helps to find the recordings; it is not evidence of which task was done.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "found_in"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "found_in": {
+                "$ref": "#/definitions/found_in"
+              }
+            }
+          }
+        },
+        "tasks": {
+          "type": "array",
+          "description": "One item for each task the participants do, as read from the dataset. Empty when a paper model of the dataset's own paper covers it.",
+          "items": {
+            "$ref": "#/definitions/task"
+          }
+        },
+        "notes": {
+          "type": "string",
+          "description": "Anything about the dataset as a whole, or empty."
+        }
+      }
+    },
+    "repository_id": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "id",
+        "name",
+        "doi"
+      ],
+      "properties": {
+        "repository": {
+          "enum": [
+            "NEMAR",
+            "OpenNeuro",
+            "OSF",
+            "Figshare",
+            "Zenodo",
+            "Dryad",
+            "PhysioNet"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The id of the dataset in that repository."
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The dataset's title in that repository, or null when not known."
+        },
+        "doi": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The DOI of that copy, or null."
+        },
+        "role": {
+          "enum": [
+            "original"
+          ],
+          "description": "original for the first deposit, when known; omitted otherwise."
+        }
+      }
+    },
+    "found_in": {
+      "enum": [
+        "file_names",
+        "readme",
+        "events",
+        "sidecar",
+        "metadata"
+      ],
+      "description": "Where in the dataset the name was found."
+    },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "does",
+        "game_type",
+        "basis",
+        "confidence",
+        "read_from",
+        "checked",
+        "notes",
+        "history"
+      ],
+      "properties": {
+        "does": {
+          "type": "string",
+          "description": "What the participant does, in plain words; empty when the sources do not say."
+        },
+        "game_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The main game, a game_type of data/task_game_defs.json; null when basis is none."
+        },
+        "combined_with": {
+          "type": "array",
+          "minItems": 1,
+          "description": "A second job done inside the task; omitted when there is none.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "game_type",
+              "how"
+            ],
+            "properties": {
+              "game_type": {
+                "type": "string"
+              },
+              "how": {
+                "type": "string",
+                "description": "A combination of data/task_game_defs.json."
+              }
+            }
+          }
+        },
+        "where": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Which session, runs, blocks or part of the recording; omitted when the task fills the dataset."
+        },
+        "author_task_names": {
+          "type": "array",
+          "minItems": 1,
+          "description": "The names, from the entry's list, under which the task's recordings are found; omitted when the task is under every name or when the sources do not say.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "basis": {
+          "enum": [
+            "first_pass",
+            "same_kind",
+            "none"
+          ]
+        },
+        "same_kind_as": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "hedtsk_id",
+            "paper_model"
+          ],
+          "description": "For basis same_kind: the catalog task or paper model of the same kind.",
+          "properties": {
+            "hedtsk_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "paper_model": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low",
+            null
+          ],
+          "description": "How sure the reading is; null when basis is none."
+        },
+        "read_from": {
+          "type": "string",
+          "description": "The key in sources of the copy that was read."
+        },
+        "checked": {
+          "type": "boolean",
+          "description": "True once a person has confirmed the task."
+        },
+        "notes": {
+          "type": "string",
+          "description": "What is not plain, or empty."
+        },
+        "history": {
+          "type": "array",
+          "description": "Earlier game types of the task.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "date",
+              "was",
+              "why"
+            ],
+            "properties": {
+              "date": {
+                "type": "string",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "was": {
+                "type": "string",
+                "description": "The old game type cell as written; it may join games with '; '."
+              },
+              "why": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "basis": {
+                "const": "same_kind"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "same_kind_as"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "same_kind_as"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "basis": {
+                "const": "none"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "game_type": {
+                "const": null
+              },
+              "confidence": {
+                "const": null
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "game_type": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

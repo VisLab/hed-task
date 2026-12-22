@@ -152,7 +152,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007172",
-          "task_label": "rest",
+          "author_task_name": "rest",
           "note": "The README codes the eyes-open and eyes-closed periods as events 1 and 2."
         }
       ],
@@ -619,7 +619,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007172",
-          "task_label": "words",
+          "author_task_name": "words",
           "note": ""
         }
       ],
@@ -1314,7 +1314,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007172",
-          "task_label": "faces",
+          "author_task_name": "faces",
           "note": ""
         }
       ],
@@ -2034,12 +2034,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007172",
-          "task_label": "emotions",
+          "author_task_name": "emotions",
           "note": ""
         },
         {
           "dataset_id": "on007172",
-          "task_label": "emotios",
+          "author_task_name": "emotios",
           "note": "A misspelt copy of the label emotions: only sub-044 has files with it, and that participant's task-emotios events file is byte-identical (same size and git hash) to its task-emotions events file, so it is the same emotions recording filed twice."
         }
       ],
@@ -2795,7 +2795,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007172",
-          "task_label": "houses",
+          "author_task_name": "houses",
           "note": ""
         }
       ],

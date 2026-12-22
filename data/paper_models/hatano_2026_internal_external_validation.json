@@ -126,17 +126,17 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007118",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset's files carry no task label; it holds non-REM sleep iEEG (part 1 of three parts, per dataset_description.json line 2). The local mirror holds only the top-level files, and their participants.tsv lists all 233 participants of the four cohorts, identical in the three datasets, so which cohort's or which participants' recordings this part holds is not said by the paper or the dataset files."
         },
         {
           "dataset_id": "on007120",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset's files carry no task label; it holds non-REM sleep iEEG (part 2 of three parts, per dataset_description.json line 2). The local mirror holds only the top-level files, and their participants.tsv lists all 233 participants of the four cohorts, identical in the three datasets, so which cohort's or which participants' recordings this part holds is not said by the paper or the dataset files."
         },
         {
           "dataset_id": "on007119",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The dataset's files carry no task label; it holds non-REM sleep iEEG (part 3 of three parts, per dataset_description.json line 2). The local mirror holds only the top-level files, and their participants.tsv lists all 233 participants of the four cohorts, identical in the three datasets, so which cohort's or which participants' recordings this part holds is not said by the paper or the dataset files."
         }
       ],

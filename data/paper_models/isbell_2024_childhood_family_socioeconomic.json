@@ -185,7 +185,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005863",
-          "task_label": "auditoryoddball",
+          "author_task_name": "auditoryoddball",
           "note": ""
         }
       ],
@@ -776,7 +776,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005863",
-          "task_label": "visualoddball",
+          "author_task_name": "visualoddball",
           "note": ""
         }
       ],
@@ -1449,7 +1449,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005863",
-          "task_label": "visualsearch",
+          "author_task_name": "visualsearch",
           "note": "Not described in the paper; modeled from the 2025 data descriptor of the same laboratory."
         }
       ],
@@ -2182,7 +2182,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005863",
-          "task_label": "flanker",
+          "author_task_name": "flanker",
           "note": "Not described in the paper; modeled from the 2025 data descriptor of the same laboratory."
         }
       ],

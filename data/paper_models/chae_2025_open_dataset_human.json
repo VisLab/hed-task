@@ -177,7 +177,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007012",
-          "task_label": "categorisation",
+          "author_task_name": "categorisation",
           "note": "The EEG recording of Session 1 holds this task only; the continuous ratings that follow it in Session 1 were made in Qualtrics and are not in the recording."
         }
       ],
@@ -1327,7 +1327,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007012",
-          "task_label": "gonogo",
+          "author_task_name": "gonogo",
           "note": "A behaviour-only task of session 2: the dataset README names the file task-gonogo_beh.tsv; there is no EEG for it, and the dataset summary does not list the label."
         }
       ],
@@ -1900,7 +1900,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "on007012",
-          "task_label": "pairedchoice",
+          "author_task_name": "pairedchoice",
           "note": "A behaviour-only task of session 2: the dataset README names the file task-pairedchoice_beh.tsv; there is no EEG for it, and the dataset summary does not list the label."
         }
       ],

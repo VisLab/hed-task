@@ -90,7 +90,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000289",
-          "task_label": "",
+          "author_task_name": "",
           "note": "The NEMAR task table has no task label for this dataset. The dataset README names the files with the label icu (task-icu), one run per hourly segment; the whole recording is this one task."
         }
       ],

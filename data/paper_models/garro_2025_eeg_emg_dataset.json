@@ -107,7 +107,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000322",
-          "task_label": "imagery",
+          "author_task_name": "imagery",
           "note": ""
         }
       ],

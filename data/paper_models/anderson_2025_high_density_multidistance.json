@@ -136,12 +136,12 @@
       "dataset_tasks": [
         {
           "dataset_id": "on006459",
-          "task_label": "WordStroop",
+          "author_task_name": "WordStroop",
           "note": ""
         },
         {
           "dataset_id": "on006460",
-          "task_label": "WordStroop",
+          "author_task_name": "WordStroop",
           "note": ""
         }
       ],

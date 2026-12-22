@@ -6,12 +6,12 @@
       "IAPS Viewing",
       "Passive Viewing Task"
     ],
-    "short_definition": "Viewing of pictures chosen for their emotional content while ratings of valence and arousal, or physiological and neural responses, are recorded.",
-    "description": "Participants look at color photographs chosen for their emotional content, such as those of the International Affective Picture System (IAPS), a validated set of 1,182 images that vary in valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Each picture is shown for a few seconds and no overt response is needed; afterwards the participant may rate valence and arousal on 9-point scales. The task is a standard way to evoke emotion in neuroimaging and psychophysiology, and it consistently activates the amygdala (for high-arousal images), visual cortex (enhanced processing of emotional pictures) and prefrontal regions.",
+    "short_definition": "Viewing of pictures chosen for their emotional content while physiological and neural responses are recorded, with no response and no rating announced.",
+    "description": "Participants look at color photographs chosen for their emotional content, such as those of the International Affective Picture System (IAPS), a validated set of 1,182 images that vary in valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Each picture is shown for a few seconds and no overt response is needed. When each picture is rated, as the participant is told in advance, the task is the Affective Stimulus Rating Task. The task is a standard way to evoke emotion in neuroimaging and psychophysiology, and it consistently activates the amygdala (for high-arousal images), visual cortex (enhanced processing of emotional pictures) and prefrontal regions.",
     "inclusion_test": {
       "procedure": [
         "Participants view emotionally valenced pictures, each shown for several seconds.",
-        "Participants may rate valence and arousal, or simply view while physiological signals are recorded."
+        "Participants view without responding while physiological or neural signals are recorded; a rating after the whole set that was not announced in advance is allowed."
       ],
       "manipulations": [
         "Emotional valence (positive, negative, neutral) and arousal level of the images",
@@ -19,14 +19,13 @@
         "Picture selection (single discrete emotion per block vs. mixed valence and arousal)"
       ],
       "measurements": [
-        "Subjective valence and arousal ratings (SAM)",
         "Skin conductance",
         "Startle reflex magnitude",
         "Corrugator and zygomatic EMG",
         "ERP components (LPP)",
         "fMRI amygdala/PFC activation"
       ],
-      "comparison": "Pleasant or unpleasant pictures against neutral pictures, in ratings and in physiological and neural responses."
+      "comparison": "Pleasant or unpleasant pictures against neutral pictures, in physiological and neural responses."
     },
     "game_type": "experience_passively",
     "motivators": {
@@ -44,11 +43,11 @@
       {
         "variant_id": "hedvar_affective_picture_viewing__original_form",
         "name": "IAPS Picture Viewing",
-        "description": "The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed, and afterwards the participant may rate each picture's valence and arousal.",
-        "comparison": "Pleasant or unpleasant pictures against neutral pictures, in ratings and in physiological and neural responses.",
+        "description": "The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed.",
+        "comparison": "Pleasant or unpleasant pictures against neutral pictures, in physiological and neural responses.",
         "rules": {
           "instruction": "attend",
-          "report_after": "rating"
+          "report_after": "none"
         },
         "motivators": {
           "incentive": [
@@ -83,7 +82,7 @@
         "comparison": "Pictures of one discrete emotion against neutral pictures or pictures of another emotion.",
         "rules": {
           "instruction": "attend",
-          "report_after": "rating"
+          "report_after": "none"
         },
         "motivators": {
           "incentive": [
@@ -111,41 +110,6 @@
           ]
         },
         "material": "Photographs chosen to evoke a single discrete emotion, shown in blocks of one emotion."
-      },
-      {
-        "variant_id": "hedvar_affective_picture_viewing__picture_viewing_after_self_control_prime",
-        "name": "Picture Viewing after a Self-Control Prime",
-        "description": "The participant looks at emotional pictures and rates how they feel, with no instruction to change the feeling. Before the pictures the participant does a task meant to prime self-control, or a recovery period follows each picture. Researchers read a weaker response as emotion regulation that happens without instruction (implicit emotion regulation).",
-        "comparison": "Responses to emotional pictures after a self-control prime, or as the feeling recovers, against responses without them.",
-        "rules": {
-          "instruction": "attend",
-          "report_after": "rating"
-        },
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "pictures"
-          ],
-          "emotional_aspect": [
-            "emotional_stimuli",
-            "explicit_emotion_task"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ]
-        },
-        "material": "Emotionally evocative pictures, with a self-control prime or a recovery period."
       }
     ],
     "source_task_numbers": [
@@ -279,6 +243,342 @@
         "verified_on": "2026-04-20",
         "roles": [
           "unknown"
+        ]
+      }
+    ]
+  },
+  {
+    "hedtsk_id": "hedtsk_affective_stimulus_rating",
+    "canonical_name": "Affective Stimulus Rating Task",
+    "aliases": [
+      "Affective Picture Rating",
+      "SAM Rating Task",
+      "Pleasantness Rating Task",
+      "Film Clip Rating"
+    ],
+    "short_definition": "Emotional pictures, film clips or sounds are presented one at a time and the participant rates each one, either how they felt (valence, arousal or a named emotion) or how pleasant the item is.",
+    "description": "Participants are presented with material chosen for its emotional content - color photographs such as those of the International Affective Picture System (IAPS), film clips chosen to bring on one emotion, or music and natural sounds - and after each item give a rating they were told in advance to give. The standard rating is the Self-Assessment Manikin (SAM): how unpleasant or pleasant and how calm or excited the participant felt, each on a 9-point scale. Other forms ask how strongly each of a list of emotions was felt, or how pleasant the item itself is. Ratings are recorded together with physiological and neural responses. When nothing is rated item by item, the material is viewed in the Affective Picture Viewing Task.",
+    "inclusion_test": {
+      "procedure": [
+        "Emotional pictures, film clips or sounds are presented one at a time.",
+        "After each item the participant gives a rating they were told about in advance: of the feeling the item caused, or of the item itself."
+      ],
+      "manipulations": [
+        "Emotional valence and arousal of the items, or the discrete emotion each item is chosen to bring on",
+        "Material (pictures, film clips, music or sounds)",
+        "What is rated (felt valence and arousal, felt discrete emotions, pleasantness of the item)"
+      ],
+      "measurements": [
+        "Ratings of felt valence and arousal (SAM) or of discrete emotions",
+        "Ratings of the item's pleasantness",
+        "Skin conductance",
+        "Corrugator and zygomatic EMG",
+        "ERP components (LPP)",
+        "fMRI amygdala/PFC activation"
+      ],
+      "comparison": "Ratings and responses for pleasant or unpleasant items against neutral items."
+    },
+    "game_type": "respond_to_rule",
+    "motivators": {
+      "incentive": [
+        "instructions_only"
+      ]
+    },
+    "task_facets": {
+      "emotional_aspect": [
+        "explicit_emotion_task",
+        "emotional_stimuli"
+      ]
+    },
+    "variants": [
+      {
+        "variant_id": "hedvar_affective_stimulus_rating__original_form",
+        "name": "IAPS Picture Rating (SAM)",
+        "description": "The participant looks at each photograph from a validated set such as the International Affective Picture System for a few seconds, then rates on the Self-Assessment Manikin how unpleasant or pleasant and how calm or excited they felt while viewing it.",
+        "comparison": "Ratings and responses for pleasant or unpleasant pictures against neutral pictures.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "Color photographs from a validated set such as the International Affective Picture System, varying in emotional valence (pleasant, unpleasant, neutral) and arousal."
+      },
+      {
+        "variant_id": "hedvar_affective_stimulus_rating__picture_pleasantness",
+        "name": "Pleasantness of the Picture",
+        "description": "The participant rates how pleasant each picture is, not how they felt, for example from 1 (very unpleasant) to 9 (very pleasant).",
+        "comparison": "Ratings and responses for pictures of different content categories.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "evaluate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "emotional_aspect": [
+            "explicit_emotion_task",
+            "emotional_stimuli"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "Pictures in content categories chosen for their pleasantness."
+      },
+      {
+        "variant_id": "hedvar_affective_stimulus_rating__film_clips",
+        "name": "Film Clip Rating",
+        "description": "The participant watches film clips of a minute or more, each chosen to bring on one emotion, and after each clip rates how strongly they felt each of a list of emotions, or their valence and arousal, instead of rating a picture shown for a few seconds.",
+        "comparison": "Ratings and responses for clips of each emotion against neutral clips.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "auditory"
+          ],
+          "stimulus_type": [
+            "video"
+          ],
+          "emotional_aspect": [
+            "emotion_induction",
+            "emotional_stimuli",
+            "explicit_emotion_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen",
+            "loudspeaker"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "Film clips with sound, each chosen to bring on one discrete emotion."
+      },
+      {
+        "variant_id": "hedvar_affective_stimulus_rating__music_or_sounds",
+        "name": "Music or Sound Rating",
+        "description": "The participant listens to music excerpts or natural sounds, such as those of the International Affective Digitized Sounds, instead of looking at pictures, and after each one rates how they felt.",
+        "comparison": "Ratings and responses for pleasant or unpleasant sounds against neutral sounds.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "auditory"
+          ],
+          "stimulus_type": [
+            "music"
+          ],
+          "emotional_aspect": [
+            "emotion_induction",
+            "emotional_stimuli",
+            "explicit_emotion_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "loudspeaker"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "Music excerpts or natural sounds varying in emotional valence and arousal."
+      },
+      {
+        "variant_id": "hedvar_affective_stimulus_rating__after_self_control_prime",
+        "name": "Rating after a Self-Control Prime",
+        "description": "The participant looks at emotional pictures and rates how they feel, with no instruction to change the feeling. Before the pictures the participant does a task meant to prime self-control, or a recovery period follows each picture. Researchers read a weaker response as emotion regulation that happens without instruction (implicit emotion regulation).",
+        "comparison": "Responses to emotional pictures after a self-control prime, or as the feeling recovers, against responses without them.",
+        "note": "Moved on 2026-12-21 from the Affective Picture Viewing Task (hedvar_affective_picture_viewing__picture_viewing_after_self_control_prime), because each picture is rated; before 2026-12-17 it was the Implicit Emotion Regulation form of the Emotion Regulation Task.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "emotional_aspect": [
+            "emotional_stimuli",
+            "explicit_emotion_task"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "Emotionally evocative pictures, with a self-control prime or a recovery period."
+      }
+    ],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "emotion",
+        "role": "primary",
+        "confidence": "high",
+        "rationale": "Rate emotional material"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_emotion_recognition",
+      "hed_emotion_regulation",
+      "hed_visual_perception",
+      "hed_interoceptive_awareness",
+      "hed_approach_motivation",
+      "hed_avoidance_motivation"
+    ],
+    "references": [
+      {
+        "title": "Measuring emotion: The Self-Assessment Manikin and the Semantic Differential",
+        "authors": "Bradley, M. M., & Lang, P. J.",
+        "year": 1994,
+        "journal": "Journal of Behavior Therapy and Experimental Psychiatry",
+        "venue": "Journal of Behavior Therapy and Experimental Psychiatry",
+        "venue_type": "journal",
+        "volume": "25",
+        "issue": "1",
+        "pages": "49-59",
+        "ids": {
+          "doi": "10.1016/0005-7916(94)90063-9",
+          "openalex_id": null,
+          "pmid": "7962581",
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1016/0005-7916(94)90063-9",
+        "oa_status": "unknown",
+        "citation_string": "Bradley, M. M., & Lang, P. J. (1994). Measuring emotion: The Self-Assessment Manikin and the Semantic Differential. *Journal of Behavior Therapy and Experimental Psychiatry*, 25(1), 49-59.",
+        "source": "assistant",
+        "confidence": "high",
+        "verified_on": "2026-12-21",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Emotion elicitation using films",
+        "authors": "Gross, J. J., & Levenson, R. W.",
+        "year": 1995,
+        "journal": "Cognition and Emotion",
+        "venue": "Cognition and Emotion",
+        "venue_type": "journal",
+        "volume": "9",
+        "issue": "1",
+        "pages": "87-108",
+        "ids": {
+          "doi": "10.1080/02699939508408966",
+          "openalex_id": null,
+          "pmid": null,
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1080/02699939508408966",
+        "oa_status": "unknown",
+        "citation_string": "Gross, J. J., & Levenson, R. W. (1995). Emotion elicitation using films. *Cognition and Emotion*, 9(1), 87-108.",
+        "source": "assistant",
+        "confidence": "review",
+        "verified_on": "2026-12-21",
+        "roles": [
+          "historical"
         ]
       }
     ]
@@ -10523,9 +10823,9 @@
       ],
       "comparison": "Animations whose movements suggest intentions or mental states against animations whose shapes move at random, in how the movements are described."
     },
-    "game_type": "experience_passively",
+    "game_type": "respond_to_rule",
     "rules": {
-      "report_after": "free_description"
+      "rule_asks": "describe"
     },
     "motivators": {
       "incentive": [
@@ -10540,8 +10840,15 @@
         "description": "The participant watches shapes move as if with intentions and describes what happened; the description is scored for mental-state language, and there is no false belief and no correct answer.",
         "comparison": "Descriptions of shapes that move as if with intentions against descriptions of shapes that move randomly.",
         "rules": {
-          "instruction": "attend",
-          "report_after": "free_description"
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "describe",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
         },
         "motivators": {
           "incentive": [
@@ -31286,7 +31593,7 @@
     "inclusion_test": {
       "procedure": [
         "Sentences, passages or stories are read or heard.",
-        "No judgment is made while they run; a question about the content follows."
+        "A question about the content follows each item, and the participant knows it is coming; no judgment is made while the item is read or heard."
       ],
       "manipulations": [
         "Ambiguity type (main verb/reduced relative, NP/S, etc.)",
@@ -31314,10 +31621,7 @@
       ],
       "comparison": "Places in the language that are hard to understand (ambiguous, implausible or unpredictable) against easier places, or the response at each word against a property of that word."
     },
-    "game_type": "experience_passively",
-    "rules": {
-      "report_after": "comprehension_question"
-    },
+    "game_type": "study_then_test",
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -31331,8 +31635,15 @@
         "description": "The participant reads sentences that contain a temporary syntactic ambiguity, such as 'The horse raced past the barn fell', at their own pace and answers a question about each one afterwards.",
         "comparison": "Reading at the disambiguating word of an ambiguous sentence against the same place in an unambiguous one.",
         "rules": {
-          "instruction": "attend",
-          "report_after": "comprehension_question"
+          "cycles": "one",
+          "inserted_judgment": "none",
+          "interval_filler": "nothing",
+          "study_and_test": "separate",
+          "retention_interval": "seconds",
+          "studied_material": "items",
+          "study_instruction": "remember_all",
+          "study_job": "view",
+          "test_form": "forced_choice"
         },
         "motivators": {
           "incentive": [
@@ -31361,6 +31672,9 @@
           "hed_reading",
           "hed_error_detection",
           "hed_conflict_monitoring"
+        ],
+        "candidates": [
+          "cand_study_then_test__test_form__content_question"
         ]
       },
       {
@@ -31369,8 +31683,15 @@
         "description": "The whole sentence is shown at once and the participant reads it freely while the eyes are tracked, so gaze time at each word and looks back to earlier words are recorded instead of key-press times.",
         "comparison": "Gaze time and looks back at the disambiguating word of an ambiguous sentence against an unambiguous one.",
         "rules": {
-          "instruction": "attend",
-          "report_after": "comprehension_question"
+          "cycles": "one",
+          "inserted_judgment": "none",
+          "interval_filler": "nothing",
+          "study_and_test": "separate",
+          "retention_interval": "seconds",
+          "studied_material": "items",
+          "study_instruction": "remember_all",
+          "study_job": "view",
+          "test_form": "forced_choice"
         },
         "motivators": {
           "incentive": [
@@ -31400,6 +31721,9 @@
           "hed_reading",
           "hed_error_detection",
           "hed_conflict_monitoring"
+        ],
+        "candidates": [
+          "cand_study_then_test__test_form__content_question"
         ]
       },
       {
@@ -31408,45 +31732,15 @@
         "description": "A sentence or passage is revealed a word or a phrase at a time: each key press shows the next piece and hides the previous one, and the time between presses is the reading time. A question follows each item.",
         "comparison": "Reading time at the critical word or phrase against the same place in a control sentence.",
         "rules": {
-          "instruction": "attend",
-          "report_after": "comprehension_question"
-        },
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "text"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "self_paced_trials"
-          ]
-        },
-        "material": "Sentences or passages revealed one word or phrase at a time, with a comprehension question after each.",
-        "hed_process_ids": [
-          "hed_discourse_processing",
-          "hed_semantic_processing",
-          "hed_lexical_access",
-          "hed_word_recognition"
-        ]
-      },
-      {
-        "variant_id": "hedvar_language_comprehension__cumulative_self_paced_reading",
-        "name": "Cumulative Self-Paced Reading",
-        "description": "As in self-paced reading, each key press shows the next word or phrase, but the earlier words stay on screen so the reader can look back at them.",
-        "comparison": "Reading time at the critical region against a control sentence, with the earlier words still visible.",
-        "rules": {
-          "instruction": "attend",
-          "report_after": "comprehension_question"
+          "cycles": "one",
+          "inserted_judgment": "none",
+          "interval_filler": "nothing",
+          "study_and_test": "separate",
+          "retention_interval": "seconds",
+          "studied_material": "items",
+          "study_instruction": "remember_all",
+          "study_job": "view",
+          "test_form": "forced_choice"
         },
         "motivators": {
           "incentive": [
@@ -31476,7 +31770,55 @@
           "hed_word_recognition"
         ],
         "candidates": [
-          "cand_uncaptured__self_paced_reading_task__cumulative_self_paced_reading"
+          "cand_study_then_test__test_form__content_question"
+        ]
+      },
+      {
+        "variant_id": "hedvar_language_comprehension__cumulative_self_paced_reading",
+        "name": "Cumulative Self-Paced Reading",
+        "description": "As in self-paced reading, each key press shows the next word or phrase, but the earlier words stay on screen so the reader can look back at them.",
+        "comparison": "Reading time at the critical region against a control sentence, with the earlier words still visible.",
+        "rules": {
+          "cycles": "one",
+          "inserted_judgment": "none",
+          "interval_filler": "nothing",
+          "study_and_test": "separate",
+          "retention_interval": "seconds",
+          "studied_material": "items",
+          "study_instruction": "remember_all",
+          "study_job": "view",
+          "test_form": "forced_choice"
+        },
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "text"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "self_paced_trials"
+          ]
+        },
+        "material": "Sentences or passages revealed one word or phrase at a time, with a comprehension question after each.",
+        "hed_process_ids": [
+          "hed_discourse_processing",
+          "hed_semantic_processing",
+          "hed_lexical_access",
+          "hed_word_recognition"
+        ],
+        "candidates": [
+          "cand_uncaptured__self_paced_reading_task__cumulative_self_paced_reading",
+          "cand_study_then_test__test_form__content_question"
         ]
       },
       {
@@ -31485,8 +31827,15 @@
         "description": "The sentence is spoken in segments; each key press plays the next segment, and the time between presses is the listening time.",
         "comparison": "Listening time at the critical segment against the same place in a control sentence.",
         "rules": {
-          "instruction": "attend",
-          "report_after": "comprehension_question"
+          "cycles": "one",
+          "inserted_judgment": "none",
+          "interval_filler": "nothing",
+          "study_and_test": "separate",
+          "retention_interval": "seconds",
+          "studied_material": "items",
+          "study_instruction": "remember_all",
+          "study_job": "view",
+          "test_form": "forced_choice"
         },
         "motivators": {
           "incentive": [
@@ -31515,6 +31864,9 @@
           "hed_lexical_access",
           "hed_word_recognition",
           "hed_speech_perception"
+        ],
+        "candidates": [
+          "cand_study_then_test__test_form__content_question"
         ]
       }
     ],
@@ -47029,6 +47381,7 @@
       "procedure": [
         "The participant's own body part is hidden, or cannot be seen, while a counterpart (an artificial or virtual body part, a mirror image or the other hand) is in a plausible position.",
         "Matching stimulation or movement is applied to both, in time (synchronous), with out-of-time (asynchronous) stimulation as the control.",
+        "After each block the participant rates how much the counterpart felt like their own, or points to where their own hidden body part feels to be.",
         "Optional: after the illusion is induced the counterpart is threatened and the response to the threat is recorded."
       ],
       "manipulations": [
@@ -47049,9 +47402,9 @@
       ],
       "comparison": "Seen and felt stimulation that agree in time and place (synchronous) against stimulation that does not (asynchronous or displaced)."
     },
-    "game_type": "experience_passively",
+    "game_type": "respond_to_rule",
     "rules": {
-      "instruction": "none"
+      "rule_asks": "estimate"
     },
     "motivators": {
       "incentive": [
@@ -47066,8 +47419,15 @@
         "description": "The participant's hand is hidden while a rubber hand lies in view in a plausible position. The two hands are stroked with paintbrushes, in time or out of time, for a minute or two, and the participant rates how much the rubber hand feels like their own.",
         "comparison": "Synchronous against asynchronous stroking, in the felt ownership of the rubber hand and the shift in where the hidden hand is placed.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
         },
         "motivators": {
           "incentive": [
@@ -47098,8 +47458,15 @@
         "description": "Cameras on a mannequin feed a head-mounted display, so the participant sees a mannequin's body where their own should be. Their body and the mannequin's body are touched in time or out of time, and the participant rates whether they feel the mannequin's body is theirs.",
         "comparison": "Synchronous against asynchronous touch, in the felt ownership of the whole body.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
         },
         "motivators": {
           "incentive": [
@@ -47131,8 +47498,15 @@
         "description": "A virtual hand or body in virtual reality moves as the participant moves, or is touched in time with their real body, and the participant rates how much it feels like their own.",
         "comparison": "A virtual body that moves or is touched in time with the real body against one that does not.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
         },
         "motivators": {
           "incentive": [
@@ -47167,8 +47541,15 @@
         "description": "The participant's face is stroked while they watch a video of another person's face being stroked in time or out of time. Afterwards they judge pictures morphed between the two faces as self or other.",
         "comparison": "Synchronous against asynchronous stroking, in how much of the other person's face is accepted as the participant's own.",
         "rules": {
-          "instruction": "none",
-          "report_after": "judgment"
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "classify",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
         },
         "motivators": {
           "incentive": [
@@ -47208,8 +47589,15 @@
         "description": "The participant is blindfolded. They guide one hand to stroke a rubber hand while their other, hidden hand is stroked the same way, so the illusion arises without sight.",
         "comparison": "Matching against mismatching stroking of the rubber hand and the hidden hand, without vision.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
         },
         "motivators": {
           "incentive": [
@@ -47242,8 +47630,15 @@
         "description": "A mirror stands between the participant's hands so that the reflection of the moving hand appears where the still hand is, and the participant feels the hidden hand move. Nothing is stroked and no artificial hand is used.",
         "comparison": "The felt movement of the hidden hand when its mirror image moves with the other hand against when it does not.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
         },
         "motivators": {
           "incentive": [
@@ -47278,8 +47673,15 @@
         "description": "After the rubber hand illusion has been induced, the experimenter threatens the rubber hand, for example with a needle or a knife, and the participant's skin conductance or brain response is recorded.",
         "comparison": "Responses to a threat to the rubber hand after synchronous stroking against after asynchronous stroking.",
         "rules": {
-          "instruction": "none",
-          "report_after": "rating"
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "always_respond",
+          "rule_asks": "estimate",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
         },
         "motivators": {
           "incentive": [

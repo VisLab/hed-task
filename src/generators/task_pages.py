@@ -100,9 +100,9 @@ def generate(
             `paper_pages.study_lines`.
         vocab: The paper-model vocabulary over the same catalog, from which the game of
             every base form and variant is computed.
-        datasets: hedtsk_id -> the rows of data/mappings/nemar_task_to_hed.tsv that link a
-            NEMAR dataset to the task, each with its `title` and `dataset_doi` from
-            data/mappings/nemar_datasets.tsv.
+        datasets: hedtsk_id -> the rows of `dataset_records.rows` (from data/datasets.json and
+            the paper models) that link a NEMAR dataset to the task, each with its `title` and
+            `dataset_doi` from `dataset_records.titles`.
 
     Returns the number of files written.
     """
@@ -971,10 +971,9 @@ def _variations_section(
     return "".join(parts)
 
 
-# How a NEMAR link was made (data/mappings/nemar_task_to_hed.tsv `basis`): from the task
-# model of the dataset's own paper, or as a label of the same battery as such a dataset; or
-# a guess not yet checked against the dataset.
-_DATASET_FROM_MODEL = ("own_paper", "same_battery")
+# How a NEMAR link was made (the `basis` of a row of `dataset_records.rows`): from the task
+# model of the dataset's own paper, or a guess not yet checked against the dataset.
+_DATASET_FROM_MODEL = ("own_paper",)
 _DATASET_GUESSED = ("same_kind", "first_pass")
 
 
@@ -1002,7 +1001,7 @@ def _datasets_part(rows: list[dict], variations: list[dict]) -> str:
     follow under their own heading. Each list is in dataset order.
 
     Parameters:
-        rows: The task's rows of data/mappings/nemar_task_to_hed.tsv, with title and DOI.
+        rows: The task's rows of `dataset_records.rows`, with title and DOI.
         variations: The task's variations, to name the one a dataset runs.
     """
     names = {v["variant_id"]: v["name"] for v in variations}

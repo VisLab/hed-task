@@ -85,7 +85,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000371",
-          "task_label": "wordProduction",
+          "author_task_name": "wordProduction",
           "note": ""
         }
       ],

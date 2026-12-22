@@ -106,7 +106,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000281",
-          "task_label": "emg2pose",
+          "author_task_name": "emg2pose",
           "note": "The label names the whole recording, every stage of the protocol; this entry models its prompted gesture stages, which are most of them."
         }
       ],
@@ -830,7 +830,7 @@
       "dataset_tasks": [
         {
           "dataset_id": "nm000281",
-          "task_label": "emg2pose",
+          "author_task_name": "emg2pose",
           "note": "The label names the whole recording, every stage of the protocol; this entry models its freeform stages (FingerFreeform, Unconstrained, Freestyle1, Freestyle2 by their names)."
         }
       ],
