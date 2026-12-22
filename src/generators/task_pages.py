@@ -16,7 +16,7 @@ Files written:
                                  grouped by the game they play
 
 The games are computed by paper_models.py (`catalog_games`, `game_key`): a variant's
-game is the base form's with the variant's rules, phases and combined games put in. No
+game is made of its own rules, phases, combined games and extra answers. No
 kind is stored on a variant; whether it plays the base game is computed.
 
 The vocabulary page and the by-facet listing under docs/tasks/ are written by
@@ -64,7 +64,7 @@ from generators.utils import (
     vocab_link,
     write_page,
 )
-from paper_models import Vocabulary, catalog_games, game_key
+from paper_models import Vocabulary, catalog_games, game_key, unmatched_answers
 
 ATLAS_TASK_URL = "https://www.cognitiveatlas.org/task/id/"
 
@@ -594,6 +594,7 @@ class _Games:
             for r in g.get("rules", [])
             for v in r.get("values", [])
         }
+        self.replaced_rules = vocab.replaced_rules
         self.defaults = {gt: {rule: d for rule, (d, _) in rules.items()} for gt, rules in vocab.rules.items()}
         self.base_ids = {rid for rid in self.games if rid.startswith("hedtsk_")}
         # The order of the vocabulary files, in which a page lists rules, motivators and facets.
@@ -614,8 +615,8 @@ class _Games:
     def changes(self, rid: str, tid: str, linked: bool) -> list[str]:
         """Return how the game of record `rid` differs from the base game of task `tid`.
 
-        One phrase per rule answer, phase list and combined game that differs; empty when
-        the record plays the base game.
+        One phrase per rule answer, phase list, combined game and extra answer that differs;
+        empty when the record plays the base game.
 
         Parameters:
             rid: A variant id (or the task id itself).
@@ -639,6 +640,9 @@ class _Games:
             out.extend([f"combined with {self._combined_name(what, linked)} ({vocab_label(how)})"] * n)
         for (what, how), n in (theirs - ours).items():
             out.extend([f"without {self._combined_name(what, linked)} ({vocab_label(how)})"] * n)
+        ours, theirs = unmatched_answers(game["extra_answers"], base["extra_answers"])
+        out.extend(f"also asks for {_extra_answer(a, linked)}" for a in ours)
+        out.extend(f"does not ask for {_extra_answer(a, linked)}" for a in theirs)
         return out
 
     def base_description(self, task: dict) -> str:
@@ -662,6 +666,8 @@ class _Games:
             )
         for c in task.get("combined_with") or []:
             sentences.append(f"Combined with: {_combined_line(c, self.task_names)}.")
+        if game["extra_answers"]:
+            sentences.append("Also asks for: " + ", ".join(_extra_answer(a, True) for a in game["extra_answers"]) + ".")
         return " ".join(sentences)
 
 
@@ -725,6 +731,58 @@ def _combined_line(c: dict, task_names: dict[str, str]) -> str:
     return f"{how}, {other}{note}"
 
 
+# The plain words for the values of an answer, by part (see `_answer_line`).
+_ANSWER_WORDS = {
+    "form": {
+        "categories": "one of a set of categories",
+        "ordered_scale": "one step on an ordered scale",
+        "continuous": "a place on a continuous scale",
+        "number": "a number",
+        "free_response": "a free response",
+    },
+    "when": {
+        "answer_each_item": "on each item",
+        "answer_later": "asked later",
+        "answer_when_probed": "when probed during the run",
+    },
+    "told": {
+        "told_in_advance": "the player is told beforehand",
+        "not_told_in_advance": "the player is not told beforehand",
+        "not_stated": "whether the player is told beforehand is not stated",
+    },
+}
+
+
+def _answer_word(part: str, value: str) -> str:
+    return _ANSWER_WORDS[part].get(value, vocab_label(value))
+
+
+def _extra_answer(answer: tuple[str, str], linked: bool) -> str:
+    """Return an extra answer of a game, (label, when), as "<label> (<when>)"."""
+    label, when = answer
+    shown = vocab_link(label, vocab_anchor("answer", "answer", label)) if linked else vocab_label(label)
+    return f"{shown} ({_answer_word('when', when)})"
+
+
+def _answer_line(asked: dict) -> str:
+    """Return one entry of a list of answers in plain words.
+
+    "Main answer: one of 4 categories, on each item; the player is told beforehand."
+
+    Parameters:
+        asked: An entry of a catalog record's `answers`.
+    """
+    form, options = _answer_word("form", asked["form"]), asked.get("options")
+    if options and asked["form"] == "categories":
+        form = f"one of {options} categories" if options > 1 else "a single category"
+    elif options:
+        form = f"one step on a scale of {count_phrase(options, 'step')}"
+    label = _capital(vocab_label(asked["answer"]))
+    line = f'<a href="vocabulary.html#{vocab_anchor("answer", "answer", asked["answer"])}">{label}</a>: {form}, '
+    line += f"{_answer_word('when', asked['when'])}; {_answer_word('told', asked['told'])}."
+    return line + (f" {asked['note']}" if asked.get("note") else "")
+
+
 def _capital(text: str) -> str:
     """Return `text` with its first letter in upper case."""
     return text[:1].upper() + text[1:]
@@ -741,6 +799,8 @@ def _stated_parts(record: dict) -> dict[tuple[str, str], object]:
     parts: dict[tuple[str, str], object] = {}
     for rule, value in (record.get("rules") or {}).items():
         parts[("rule", rule)] = value
+    if "answers" in record:
+        parts[("answers", "")] = record["answers"]
     for question, answer in (record.get("motivators") or {}).items():
         parts[("motivator", question)] = answer
     for facet, values in (record.get("task_facets") or {}).items():
@@ -757,7 +817,8 @@ def _own_parts(variation: dict, task: dict, games: _Games) -> dict[tuple[str, st
 
     A variation stores every answer of its own. A page shows an answer only where it is
     not the base form's - or, for a rule the base form leaves open, not the default of the
-    game type. Settings are stated by a variation only when it has its own.
+    game type. Settings are stated by a variation only when it has its own. A rule that the
+    list of answers replaces is left out of a variation that has the list.
 
     Parameters:
         variation: The variation record.
@@ -767,7 +828,10 @@ def _own_parts(variation: dict, task: dict, games: _Games) -> dict[tuple[str, st
     base = _stated_parts(task)
     defaults = games.defaults.get(task["game_type"], {})
     parts: dict[tuple[str, str], object] = {}
+    replaced = games.replaced_rules.get(task["game_type"], set()) if "answers" in variation else set()
     for part, value in _stated_parts(variation).items():
+        if part[0] == "rule" and part[1] in replaced:
+            continue
         if part[0] == "settings":
             parts[part] = value
             continue
@@ -782,6 +846,13 @@ def _same(a: object, b: object) -> bool:
     if isinstance(a, list) and isinstance(b, list) and all(isinstance(x, str) for x in a + b):
         return set(a) == set(b)
     return a == b
+
+
+def _part_lines(part: tuple[str, str], value: object, gt: str, task_names: dict[str, str]) -> list[str]:
+    """Return the bullets of one stated part: one for each answer of a list of answers, else one."""
+    if part[0] == "answers":
+        return [_answer_line(asked) for asked in value] or ["No answer is asked."]
+    return [_part_line(part, value, gt, task_names)]
 
 
 def _part_line(part: tuple[str, str], value: object, gt: str, task_names: dict[str, str]) -> str:
@@ -801,11 +872,11 @@ def _part_line(part: tuple[str, str], value: object, gt: str, task_names: dict[s
 
 
 def _ordered(parts, games: _Games, gt: str) -> list[tuple[str, str]]:
-    """Return part keys in page order: rules, motivators, facets, then the list parts.
+    """Return part keys in page order: rules, answers, motivators, facets, then the list parts.
 
     Within a kind, the order of the vocabulary files.
     """
-    rank = {"rule": 0, "motivator": 1, "facet": 2, "settings": 3, "phases": 4, "combined_with": 5}
+    rank = {"rule": 0, "answers": 1, "motivator": 2, "facet": 3, "settings": 4, "phases": 5, "combined_with": 6}
     within = {
         "rule": games.rule_order.get(gt, {}),
         "motivator": games.motivator_order,
@@ -818,10 +889,12 @@ def _effective_rules(record: dict, gt: str, games: _Games) -> dict[str, str]:
     """Return a record's value of every rule of its game type.
 
     A variation stores them all; for a base form, a rule it does not state takes the default.
+    A record that has a list of answers has no value of a rule that the list replaces.
     """
     rules = dict(games.defaults.get(gt, {}))
     rules.update(record.get("rules") or {})
-    return rules
+    replaced = games.replaced_rules.get(gt, set()) if "answers" in record else set()
+    return {rule: value for rule, value in rules.items() if rule not in replaced}
 
 
 def _task_section(task: dict, variations: list[dict], questions: _Questions, task_names: dict[str, str], games: _Games) -> str:
@@ -858,7 +931,7 @@ def _task_section(task: dict, variations: list[dict], questions: _Questions, tas
         if ("rule", rule) in base:
             lines.append(_part_line(("rule", rule), base[("rule", rule)], gt, task_names))
             continue
-        values = {values.get(rule, "none") for values in rule_values}
+        values = {values[rule] for values in rule_values if rule in values}
         if len(values) > 1:
             lines.append(f"{_capital(vocab_label(rule))}: {depends}")
         elif values != {"none"}:
@@ -872,7 +945,7 @@ def _task_section(task: dict, variations: list[dict], questions: _Questions, tas
             lines.append(f"{_capital(vocab_label(part[1]))}: {depends}")
     for part in _ordered(base, games, gt):
         if part[0] not in ("rule", "motivator"):
-            lines.append(_part_line(part, base[part], gt, task_names))
+            lines.extend(_part_lines(part, base[part], gt, task_names))
     if task.get("material"):
         lines.append(f"Material: {task['material']}")
     parts = [
@@ -927,7 +1000,8 @@ def _variations_section(
     if common:
         who = "Every variation listed here" if len(variations) > 1 else "The variation"
         parts.append(f"{who} also has, beyond the base form:\n\n")
-        parts.extend(f"- {_part_line(p, stated[0][p], gt, task_names)}\n" for p in _ordered(common, games, gt))
+        for p in _ordered(common, games, gt):
+            parts.extend(f"- {line}\n" for line in _part_lines(p, stated[0][p], gt, task_names))
         parts.append("\n")
 
     with_diffs = len(variations) > 1
@@ -954,8 +1028,8 @@ def _variations_section(
             bullets.append(f"Compares: {v['comparison']}")
         for part in differing:
             if part in s:
-                bullets.append(_part_line(part, s[part], gt, task_names))
-            elif part[0] == "rule":
+                bullets.extend(_part_lines(part, s[part], gt, task_names))
+            elif part[0] == "rule" and not ("answers" in v and part[1] in games.replaced_rules.get(gt, set())):
                 # The variation's answer is the default here; "none" says nothing.
                 default = games.defaults.get(gt, {}).get(part[1])
                 if default and default != "none":

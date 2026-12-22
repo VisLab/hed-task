@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Keles, U., Dubois, J., Le, K. J. M., Tyszka, J. M., Kahn, D. A., Reed, C. M., Chung, J. M., Mamelak, A. N., Adolphs, R., & Rutishauser, U. (2024). Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients. Scientific Data, 11, 214.",
     "doi": "10.1038/s41597-024-03029-1",
@@ -192,13 +192,6 @@
           ],
           "reasoning": "Within a run the movie is studied once and tested once. The second run repeats the whole game to measure test-retest reliability, not to learn the movie better, so it is recorded as a second run in the session rather than as repeated_lists. The movie is, however, seen a second time before the second test, and 11 of the 16 participants had already watched it twice in the fMRI session weeks before; see notes."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The confidence level is part of the six-point old/new answer itself; no separate judgment about memory (feeling of knowing, judgment of learning) is asked."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "inferred",
@@ -311,6 +304,76 @@
           "reasoning": "An old/new judgment given with confidence on a single six-point scale; confidence is a manipulation and a measure the catalog task already lists."
         }
       },
+      "answers": [
+        {
+          "answer": {
+            "value": "main_answer",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task",
+                "quote": "Participants identified each frame image as novel or familiar using a confidence rating scale from 1 (novel, not seen during movie watching, sure) through 3 (novel, but most unsure) and 4 (familiar, but most unsure) to 6 (familiar, seen during movie watching, sure)"
+              }
+            ],
+            "reasoning": "The old or new judgment of each frame is the test, the game's own answer in Study, then be tested. No other answer is asked."
+          },
+          "form": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task",
+                "quote": "Participants identified each frame image as novel or familiar using a confidence rating scale from 1 (novel, not seen during movie watching, sure) through 3 (novel, but most unsure) and 4 (familiar, but most unsure) to 6 (familiar, seen during movie watching, sure)"
+              }
+            ],
+            "reasoning": "The six ratings are ordered from surely new to surely seen."
+          },
+          "options": {
+            "value": "6",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task",
+                "quote": "Participants identified each frame image as novel or familiar using a confidence rating scale from 1 (novel, not seen during movie watching, sure) through 3 (novel, but most unsure) and 4 (familiar, but most unsure) to 6 (familiar, seen during movie watching, sure)"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task",
+                "quote": "Each run consisted of two phases: movie watching (both in the EMU and MRI scanner), followed by a recognition memory test in the EMU (Fig. 1b) and an attention test in the scanner."
+              }
+            ],
+            "reasoning": "The time is read against the movie, which is the studied material; the test follows after the movie has ended."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task",
+                "quote": "Participants were informed prior to the start of the movie watching phase that it would be followed by a memory or attention test."
+              }
+            ],
+            "reasoning": ""
+          },
+          "note": "One rating from 1 (new, sure) to 6 (seen in the movie, sure) holds both old or new and how sure the participant is, so there is no separate line for confidence."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -572,20 +635,6 @@
               "source": "paper",
               "where": "Methods, Task",
               "quote": "the set of 40 frames (20 novel and 20 familiar)"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "6",
-          "unit": "confidence ratings",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task",
-              "quote": "using a confidence rating scale from 1 (novel, not seen during movie watching, sure) through 3 (novel, but most unsure) and 4 (familiar, but most unsure) to 6 (familiar, seen during movie watching, sure)"
             }
           ],
           "reasoning": ""
@@ -938,13 +987,6 @@
           ],
           "reasoning": "The movie is watched once in a run and tested once; the second run repeats the whole game with the other seven questions, for test-retest."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is asked."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "inferred",
@@ -1042,6 +1084,81 @@
           "reasoning": "Each of seven questions about events in the movie has four answers to choose from. forced_choice is the nearest value: the alternatives are answers about events, not studied items. See not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "answer": {
+            "value": "main_answer",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task (fMRI part)",
+                "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
+              }
+            ],
+            "reasoning": "The questions about the movie are the test, the game's own answer in Study, then be tested. No other answer is asked."
+          },
+          "form": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task (fMRI part)",
+                "quote": "multiple-choice questions"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Task (fMRI part)",
+                "quote": "by selecting one of four answer options"
+              }
+            ],
+            "reasoning": "Each question gives the answers to pick from."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task (fMRI part)",
+                "quote": "by selecting one of four answer options"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task (fMRI part)",
+                "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie"
+              }
+            ],
+            "reasoning": ""
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task",
+                "quote": "Participants were informed prior to the start of the movie watching phase that it would be followed by a memory or attention test."
+              }
+            ],
+            "reasoning": "The sentence covers both kinds of session: the memory test in the EMU and the attention test in the scanner, which is these questions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1262,20 +1379,6 @@
               "source": "paper",
               "where": "Methods, Task",
               "quote": "For the first run, we used the seven odd-numbered questions from the original set. The second run utilized the remaining seven even-numbered questions."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "4",
-          "unit": "answer options per question",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task",
-              "quote": "by selecting one of four answer options"
             }
           ],
           "reasoning": ""

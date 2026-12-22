@@ -143,7 +143,7 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-cycles-learn-to-criterion"></span>`learn_to_criterion` | Study and test repeat until the player reaches a set level of performance. |
 | <span id="rule-study-then-test-cycles-repeated-lists"></span>`repeated_lists` | The same material is studied and tested again over several rounds. |
 
-<span id="rule-study-then-test-inserted-judgment"></span>**Is a judgment about one's own memory added?** Rule `inserted_judgment`, default `none`.
+<span id="rule-study-then-test-inserted-judgment"></span>**Is a judgment about one's own memory added?** Rule `inserted_judgment`, default `none`; being replaced by the list of answers.
 
 | Value | Definition |
 |---|---|
@@ -437,7 +437,7 @@ Rules of the game type `experience_passively`.
 | <span id="rule-experience-passively-instruction-attend-one-source"></span>`attend_one_source` | Several sources run at once and the player is told to attend to one of them - a talker, an ear, a place, an item - and to let the rest pass. |
 | <span id="rule-experience-passively-instruction-none"></span>`none` | The player is told to ignore what is presented or is given no instruction about it. |
 
-<span id="rule-experience-passively-report-after"></span>**Is anything asked afterwards?** Rule `report_after`, default `rating`.
+<span id="rule-experience-passively-report-after"></span>**Is anything asked afterwards?** Rule `report_after`, default `rating`; being replaced by the list of answers.
 
 | Value | Definition |
 |---|---|
@@ -865,7 +865,7 @@ the task in one paper gives their values.
 | <span id="setting-reward-magnitude"></span>`reward_magnitude` | Size of a reward, loss, endowment or stake. |
 | <span id="setting-block-duration"></span>`block_duration` | Length of a block or run. |
 | <span id="setting-set-size"></span>`set_size` | Number of items in a display, memory set or option set. |
-| <span id="setting-number-of-alternatives"></span>`number_of_alternatives` | Response options or choice alternatives. |
+| <span id="setting-number-of-alternatives"></span>`number_of_alternatives` | Response options or choice alternatives. (being replaced by the list of answers) |
 | <span id="setting-list-length"></span>`list_length` | Number of items in a studied list or sequence. |
 | <span id="setting-number-of-trials"></span>`number_of_trials` | Trials per block or in total. |
 | <span id="setting-target-probability"></span>`target_probability` | How often the target or rare item appears. |
@@ -900,6 +900,57 @@ the task in one paper gives their values.
 | <span id="setting-target-size"></span>`target_size` | The size of the target, or of the zone the player must stay within: a target width, a lane, a beam, a distance to keep. |
 | <span id="setting-information-completeness"></span>`information_completeness` | How much of the information the choice depends on the player is given: all of it, or a share (a part of the odds masked, one player not told the size of the pot). |
 | <span id="setting-movement-amplitude"></span>`movement_amplitude` | How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length. |
+
+## Answers
+
+The answers a task asks of the player, one entry for each answer. An entry says which answer the entry is, the form the answer is given in, how many categories or scale steps the answer is picked from, when the answer is asked, and whether the player was told beforehand that the answer would be asked. A job that a rule or a combined game already states - the judgment made at study, the answers of a combined game - is not repeated in the list.
+
+<span id="answer-answer"></span>**Which answer is this?** Key `answer`.
+
+| Value | Definition |
+|---|---|
+| <span id="answer-answer-main-answer"></span>`main_answer` | The game's own answer: the answer that the game type and its rules describe, such as the category in Respond under a rule, the recalled items in Study, then be tested, or the option picked in Choose for a payoff. What kind of answer the main answer is, is read from the game type and its rules. Every other label is written only for an answer beyond the game's own. |
+| <span id="answer-answer-own-state"></span>`own_state` | How the player is right now: mood, pain, craving, sleepiness, how hard the task felt, what the player was thinking. In: a mood rating after each block of pictures. Out: how pleasant a picture is, which is `opinion_of_item`. |
+| <span id="answer-answer-opinion-of-item"></span>`opinion_of_item` | What the player thinks of an item, with no correct answer: how much a picture is liked, how attractive a face is. In: a liking rating of each tune, asked after a memory test of the tunes. Out: how sad a tune made the player feel, which is `own_state`. |
+| <span id="answer-answer-expectation"></span>`expectation` | What the player expects to come next: whether a shock will follow the cue, which outcome a choice will bring. In: a rating on each trial of how likely the shock is. Out: how well the player expects to remember a word later, which is `prediction_of_own_memory`. |
+| <span id="answer-answer-confidence-in-own-answer"></span>`confidence_in_own_answer` | How sure the player is of the answer the player has just given. In: a confidence rating after each count of heartbeats. Out: a rating of how sure the player is that another player's answer was right, which is the main answer of that task. |
+| <span id="answer-answer-clarity-of-own-perception"></span>`clarity_of_own_perception` | How clearly the player saw, heard or felt the stimulus that the player has just answered about. In: a visibility rating after each masked target has been named. Out: a visibility rating that is the only answer of the trial, which is the main answer of that task. |
+| <span id="answer-answer-prediction-of-own-memory"></span>`prediction_of_own_memory` | How well the player expects to remember something later: a judgment of learning for each studied pair, a feeling of knowing for each answer that could not be recalled. Out: how sure the player is of an answer already given, which is `confidence_in_own_answer`. |
+| <span id="answer-answer-content-presented"></span>`content_presented` | What was shown or said: a question about a story, a description of a film. This label is for questions that are not the game's own answer, such as questions the player was not told about. Questions the player was told about are the main answer of Study, then be tested. |
+
+<span id="answer-form"></span>**In what form is the answer given?** Key `form`.
+
+| Value | Definition |
+|---|---|
+| <span id="answer-form-categories"></span>`categories` | The answer is one of a set of allowed answers that the player knows in full, however the answer is given - by key, by voice or by pointing: a key for each colour, a colour name said aloud, yes or no, old or new, one of four pictures, one of three options to bet on. Pressing for a target and not pressing otherwise is two categories; the rule `response_demand` says that one of the two is given by not pressing. A single key pressed to every stimulus, where only the time of the press is measured, is one category. |
+| <span id="answer-form-ordered-scale"></span>`ordered_scale` | The answer is one step on a scale of ordered steps, such as 1 to 9, or five faces from sad to happy. |
+| <span id="answer-form-continuous"></span>`continuous` | The answer is a place on a line, a time or an amount with no fixed steps: a slider position, the clock position in Intentional Binding, a key held for as long as an interval is judged to have lasted. |
+| <span id="answer-form-number"></span>`number` | The answer is a count or a figure that the player types or says, with no fixed set of allowed values: a count of heartbeats, the result of a sum. A count given by pressing one of four keys marked 1 to 4 is `categories`. |
+| <span id="answer-form-free-response"></span>`free_response` | The answer is words, a drawing or a movement with no fixed set to pick from: recalled words, the name of a pictured object, a description, a sequence of moves. |
+
+<span id="answer-options"></span>**How many categories or scale steps is the answer picked from?** Key `options`. How many categories or scale steps the answer is picked from. A whole number, written only when the form is `categories` or `ordered_scale`, and left out when the form of the task does not fix the number.
+
+<span id="answer-when"></span>**When is the answer asked?** Key `when`. The time is read against the material or the event that the answer is about.
+
+| Value | Definition |
+|---|---|
+| <span id="answer-when-answer-each-item"></span>`answer_each_item` | The answer is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. An answer about an answer just given, such as a confidence rating, is asked on each item when the rating follows each answer. |
+| <span id="answer-when-answer-later"></span>`answer_later` | The answer is asked after the material or the stretch of activity that the answer is about has ended: after a studied list, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is answered later, however short the delay and however many questions the test has. |
+| <span id="answer-when-answer-when-probed"></span>`answer_when_probed` | The answer is asked at moments during the run that the experimenter chooses, not on every item and not only at the end: a thought probe that stops the stream now and then. |
+
+<span id="answer-told"></span>**Was the player told beforehand that the answer would be asked?** Key `told`.
+
+| Value | Definition |
+|---|---|
+| <span id="answer-told-told-in-advance"></span>`told_in_advance` | The instructions given before the items said that this answer would be asked. An answer given on each item by keys or a scale that the player has to be taught before the first item is `told_in_advance` when the source describes the task, even if the source does not quote the instructions; in a paper model the basis is then `inferred`. |
+| <span id="answer-told-not-told-in-advance"></span>`not_told_in_advance` | The answer was asked without the instructions having mentioned the answer beforehand: a surprise memory test, a rating the instructions never mentioned. A rating asked after every block and never mentioned in the instructions is `not_told_in_advance` each time. |
+| <span id="answer-told-not-stated"></span>`not_stated` | The source does not say whether the player was told. Written in place of a guess, for an answer asked later or when probed. |
+
+**Which game types have a main answer?**
+
+- Always: <a href="#game-respond-to-rule">Respond under a rule</a>; <a href="#game-study-then-test">Study, then be tested</a>; <a href="#game-choose-for-payoff">Choose for a payoff</a>; <a href="#game-interact-with-agent">Play against another player</a>; <a href="#game-solve-problem">Solve a puzzle</a>; <a href="#game-answer-questionnaire">Answer a questionnaire</a>; <a href="#game-assess-own-state">Assess your own state</a>.
+- Sometimes: <a href="#game-monitor-self">Monitor yourself</a> (when the rule `answer_asked` is not `none`); <a href="#game-recall-from-life">Recall from life</a>.
+- Never: <a href="#game-experience-passively">Experience passively</a>; <a href="#game-undergo-conditioning">Undergo conditioning</a>; <a href="#game-regulate-own-state">Regulate your own state</a>; <a href="#game-hold-state">Hold a state</a>; <a href="#game-be-observed">Be observed</a>; <a href="#game-produce-movement">Make a movement</a>; <a href="#game-imagine-action">Imagine performing an action</a>; <a href="#game-keep-control">Keep control</a>; <a href="#game-navigate">Find the way</a>.
 
 ## Ways of combining games
 

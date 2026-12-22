@@ -6,7 +6,8 @@ Files written, all under docs/source/tasks/ (a generated path):
                     of the five parts of the model: the game types, the rules of each
                     game type with their defaults and values, the motivator questions,
                     the phases, and the eleven facets with their values, definitions and
-                    HED tags; then the settings and the ways of combining games
+                    HED tags; then the settings, the list of answers and the ways of
+                    combining games
 - by_facet.md       one section per facet, one line per value: the tasks whose base
                     form carries the value, then the variants that state it
 
@@ -55,6 +56,10 @@ def generate(docs_dir: Path, data_dir: Path, tasks: list[dict]) -> int:
     return 2
 
 
+# What a rule or setting flagged `replaced_by_answers` is shown with (provisional).
+_REPLACED = "being replaced by the list of answers"
+
+
 def _target(anchor: str, value: str) -> str:
     """Return a table cell that carries a value's anchor and shows the value."""
     return f'<span id="{anchor}"></span>`{value}`'
@@ -99,9 +104,10 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
         parts.append(f"### {g['name']}\n\n")
         parts.append(f"Rules of the game type `{g['game_type']}`.\n\n")
         for r in g["rules"]:
+            replaced = f"; {_REPLACED}" if r.get("replaced_by_answers") else ""
             parts.append(
                 f'<span id="{vocab_anchor("rule", g["game_type"], r["rule"])}"></span>'
-                f"**{r['question']}** Rule `{r['rule']}`, default `{r['default']}`.\n\n"
+                f"**{r['question']}** Rule `{r['rule']}`, default `{r['default']}`{replaced}.\n\n"
             )
             rows = [
                 [_target(vocab_anchor("rule", g["game_type"], r["rule"], v["value"]), v["value"]), cell(v["definition"])]
@@ -165,6 +171,7 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
             "Setting",
         )
     )
+    parts.append(_answers_section(games))
     parts.append(
         _simple_section(
             "Ways of combining games",
@@ -187,8 +194,51 @@ def _simple_section(heading: str, intro: str, items: list[dict], key: str, colum
         key: The key of an entry that holds its name; also the anchor kind.
         column: The header of the name column.
     """
-    rows = [[_target(vocab_anchor(key, i[key]), i[key]), cell(i["definition"])] for i in items]
+    rows = [
+        [
+            _target(vocab_anchor(key, i[key]), i[key]),
+            cell(i["definition"]) + (f" ({_REPLACED})" if i.get("replaced_by_answers") else ""),
+        ]
+        for i in items
+    ]
     return f"## {heading}\n\n{intro}\n\n" + table([column, "Definition"], rows) + "\n\n"
+
+
+def _answers_section(games: dict) -> str:
+    """Return the section on the list of answers: its parts with their values, then who has a main answer.
+
+    Parameters:
+        games: The loaded data/task_game_defs.json.
+    """
+    answers = games["answers"]
+    parts = [f"## Answers\n\n{answers['definition']}\n\n"]
+    for p in answers["parts"]:
+        text = " ".join(p[key] for key in ("definition", "note") if p.get(key))
+        parts.append(
+            f'<span id="{vocab_anchor("answer", p["part"])}"></span>**{p["question"]}** Key `{p["part"]}`.'
+            f"{' ' + text if text else ''}\n\n"
+        )
+        if p.get("values"):
+            rows = [
+                [_target(vocab_anchor("answer", p["part"], v["value"]), v["value"]), cell(v["definition"])]
+                for v in p["values"]
+            ]
+            parts.append(table(["Value", "Definition"], rows) + "\n\n")
+    names = {g["game_type"]: g["name"] for g in games["game_types"]}
+
+    def link(game_type: str) -> str:
+        return f'<a href="#{vocab_anchor("game", game_type)}">{names[game_type]}</a>'
+
+    main = answers["main_answer"]
+    sometimes = [
+        link(case["game_type"]) + (f" (when the rule `{case['rule']}` is not `{case['is_not']}`)" if case.get("rule") else "")
+        for case in main["sometimes"]
+    ]
+    parts.append("**Which game types have a main answer?**\n\n")
+    parts.append(f"- Always: {'; '.join(link(g) for g in main['always'])}.\n")
+    parts.append(f"- Sometimes: {'; '.join(sometimes)}.\n")
+    parts.append(f"- Never: {'; '.join(link(g) for g in main['never'])}.\n\n")
+    return "".join(parts)
 
 
 def _task_md(t: dict) -> str:

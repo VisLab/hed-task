@@ -48,8 +48,11 @@ class CatalogChecksTestCase(unittest.TestCase):
         self.assertEqual([n for n in notes if "is not answered" in n], [])
         for task in self.tasks:
             rules = set(self.vocab["game_types"][task["game_type"]])
+            replaced = self.vocab["replaced_rules"][task["game_type"]]
             for variation in task["variants"]:
-                self.assertEqual(set(variation.get("rules") or {}), rules, variation["variant_id"])
+                # a variation with a list of answers does not answer a rule the list replaces
+                expected = rules - replaced if "answers" in variation else rules
+                self.assertEqual(set(variation.get("rules") or {}), expected, variation["variant_id"])
 
     def test_a_rule_left_unanswered_is_a_note(self):
         task, variation = self.one_task()

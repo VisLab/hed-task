@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Task game definitions",
-  "description": "The vocabulary of the game model of tasks: game types with their rules, defaults and values, the motivator questions, phase names, the ways two games combine, and the settings studies vary.",
+  "description": "The vocabulary of the game model of tasks: game types with their rules, defaults and values, the motivator questions, phase names, the ways two games combine, the settings studies vary, and the list of the answers a task asks for.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -9,7 +9,8 @@
     "motivators",
     "phases",
     "combinations",
-    "settings"
+    "settings",
+    "answers"
   ],
   "properties": {
     "game_types": {
@@ -94,6 +95,10 @@
                       }
                     }
                   }
+                },
+                "replaced_by_answers": {
+                  "type": "boolean",
+                  "description": "True while the list of answers is replacing this name (provisional): a record with `answers` does not use the name."
                 }
               }
             }
@@ -213,6 +218,152 @@
           "definition": {
             "type": "string",
             "minLength": 1
+          },
+          "replaced_by_answers": {
+            "type": "boolean",
+            "description": "True while the list of answers is replacing this name (provisional): a record with `answers` does not use the name."
+          }
+        }
+      }
+    },
+    "answers": {
+      "type": "object",
+      "description": "The list of the answers a task asks of the player: the parts of an entry, their values, and which game types have a main answer.",
+      "additionalProperties": false,
+      "required": [
+        "definition",
+        "parts",
+        "main_answer"
+      ],
+      "properties": {
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "part",
+              "question"
+            ],
+            "description": "A part has a list of values, or a definition when the part has none.",
+            "oneOf": [
+              {
+                "required": [
+                  "values"
+                ]
+              },
+              {
+                "required": [
+                  "definition"
+                ]
+              }
+            ],
+            "properties": {
+              "part": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "definition": {
+                "type": "string",
+                "minLength": 1
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              },
+              "values": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "value",
+                    "definition"
+                  ],
+                  "properties": {
+                    "value": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_]*$"
+                    },
+                    "definition": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "main_answer": {
+          "type": "object",
+          "description": "Every game type under exactly one of the three keys.",
+          "additionalProperties": false,
+          "required": [
+            "always",
+            "sometimes",
+            "never"
+          ],
+          "properties": {
+            "always": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              }
+            },
+            "sometimes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "game_type"
+                ],
+                "description": "With `rule` and `is_not`: a main answer exactly when the rule has another value than `is_not`.",
+                "dependencies": {
+                  "rule": [
+                    "is_not"
+                  ],
+                  "is_not": [
+                    "rule"
+                  ]
+                },
+                "properties": {
+                  "game_type": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9_]*$"
+                  },
+                  "rule": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9_]*$"
+                  },
+                  "is_not": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9_]*$"
+                  }
+                }
+              }
+            },
+            "never": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              }
+            }
           }
         }
       }

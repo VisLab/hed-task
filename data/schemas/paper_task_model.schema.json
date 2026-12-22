@@ -406,12 +406,19 @@
         },
         "rules": {
           "type": "object",
-          "description": "One answer for every rule question of the game type, defaults included.",
+          "description": "One answer for every rule question of the game type, defaults included; a rule that the list of answers replaces is left out of an entry with `answers`.",
           "propertyNames": {
             "pattern": "^[a-z][a-z0-9_]*$"
           },
           "additionalProperties": {
             "$ref": "#/definitions/answer_one"
+          }
+        },
+        "answers": {
+          "type": "array",
+          "description": "The answers the task asks of the participant, one entry for each answer (provisional; template version 0.8). An entry without the key has not been filled. The values are those of the `answers` section of data/task_game_defs.json.",
+          "items": {
+            "$ref": "#/definitions/asked_answer"
           }
         },
         "motivators": {
@@ -658,7 +665,7 @@
             "properties": {
               "part": {
                 "type": "string",
-                "description": "Where the value would go: game_type, a rule, a motivator question, phases, a facet, settings, combined_with."
+                "description": "Where the value would go: game_type, a rule, a motivator question, phases, a facet, a part of an answer (`answer form`), settings, combined_with."
               },
               "proposed": {
                 "type": "string",
@@ -934,6 +941,44 @@
           }
         }
       ]
+    },
+    "asked_answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "answer",
+        "form",
+        "options",
+        "when",
+        "told",
+        "note"
+      ],
+      "properties": {
+        "answer": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "form": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "options": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/answer_one"
+            }
+          ],
+          "description": "The value is a string of digits; empty when the form has no options or the paper gives no number."
+        },
+        "when": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "told": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "note": {
+          "type": "string",
+          "description": "What the five parts cannot say, or empty."
+        }
+      }
     }
   }
 }

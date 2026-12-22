@@ -75,6 +75,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Objects in an unusual color against objects in their usual color.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
@@ -86,6 +87,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Incongruent words against congruent and neutral words.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
@@ -97,6 +99,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Number words that name another count against neutral words.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 4 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
@@ -106,6 +109,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Words related to the group's concern against neutral words.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-distractor">distractor</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
@@ -116,6 +120,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Emotional or threat-related words against neutral words.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-distractor">distractor</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
@@ -125,6 +130,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Face-word pairs naming different emotions against pairs naming the same emotion.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -136,6 +142,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Incongruent words against congruent and neutral words.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
@@ -145,6 +152,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Pairs in which size and value disagree against pairs in which they agree.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
@@ -154,6 +162,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Emotional pictures against neutral pictures.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-distractor">distractor</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
@@ -165,6 +174,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Pictures with a distractor word related in meaning or similar in sound against pictures with an unrelated word.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Naming](../processes/language_comprehension_and_production.md#hed-naming), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Language production](../processes/language_comprehension_and_production.md#hed-language-production), [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
@@ -174,6 +184,7 @@ Every variation listed here also has, beyond the base form:
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
@@ -183,6 +194,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Items whose meaning and position disagree against items in which they agree.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>
@@ -192,6 +204,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Masked emotional words against masked neutral words.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-distractor">preceding distractor</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>

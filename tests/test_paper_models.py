@@ -62,7 +62,8 @@ class TestTemplate(PaperModelTestCase):
             with self.subTest(game_type=game_type):
                 model = paper_models.new_model(self.vocab, game_type)
                 jsonschema.Draft7Validator(self.schema).validate(model)
-                self.assertEqual(set(model["tasks"][0]["rules"]), set(rules))
+                expected = set(rules) - self.vocab.replaced_rules[game_type]
+                self.assertEqual(set(model["tasks"][0]["rules"]), expected)
 
     def test_entry_from_a_catalog_task_does_not_differ_from_it(self):
         model = _filled_entry(self.vocab)

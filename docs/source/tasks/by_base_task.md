@@ -584,15 +584,15 @@ Base game `study_then_test[retention_interval=seconds,studied_material=sequence_
 
 ### [Metamemory Judgment](hedtsk_metamemory_judgment.md)
 
-Base game `study_then_test[inserted_judgment=after_failed_recall,studied_material=pairs]`. *Is a judgment about one's own memory added?* After failing to recall an item, the player rates the chance of recognizing it later (feeling of knowing). *What is studied?* Pairs of items to be linked.
+Base game `study_then_test[studied_material=pairs] & prediction_of_own_memory(answer_later)`. *What is studied?* Pairs of items to be linked. Also asks for: <a href="vocabulary.html#answer-answer-prediction-of-own-memory">prediction of own memory</a> (asked later).
 
 - <a href="hedtsk_metamemory_judgment.html#variation-paired-associate-feeling-of-knowing">Paired-Associate Feeling-of-Knowing</a>
 - <a href="hedtsk_metamemory_judgment.html#variation-semantic-general-knowledge-feeling-of-knowing">Semantic / General-Knowledge Feeling-of-Knowing</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a> (base: pairs)
-- <a href="hedtsk_metamemory_judgment.html#variation-tip-of-the-tongue-variant">Tip-of-the-Tongue Variant</a>
+- <a href="hedtsk_metamemory_judgment.html#variation-tip-of-the-tongue-variant">Tip-of-the-Tongue Variant</a> - another game: also asks for <a href="vocabulary.html#answer-answer-own-state">own state</a> (on each item)
 - <a href="hedtsk_metamemory_judgment.html#variation-feeling-of-knowing-with-feedback">Feeling-of-Knowing with Feedback</a>
-- <a href="hedtsk_metamemory_judgment.html#variation-paired-associate-judgment-of-learning">Paired-Associate Judgment of Learning</a> - another game: inserted judgment: <a href="vocabulary.html#rule-study-then-test-inserted-judgment-at-study">at study</a> (base: after failed recall)
-- <a href="hedtsk_metamemory_judgment.html#variation-aggregate-vs-item-by-item-judgments">Aggregate vs. Item-by-Item Judgments</a> - another game: inserted judgment: <a href="vocabulary.html#rule-study-then-test-inserted-judgment-at-study">at study</a> (base: after failed recall)
-- <a href="hedtsk_metamemory_judgment.html#variation-self-regulated-study-paradigm">Self-Regulated Study Paradigm</a> - another game: inserted judgment: <a href="vocabulary.html#rule-study-then-test-inserted-judgment-at-study">at study</a> (base: after failed recall)
+- <a href="hedtsk_metamemory_judgment.html#variation-paired-associate-judgment-of-learning">Paired-Associate Judgment of Learning</a> - another game: also asks for <a href="vocabulary.html#answer-answer-prediction-of-own-memory">prediction of own memory</a> (on each item); does not ask for <a href="vocabulary.html#answer-answer-prediction-of-own-memory">prediction of own memory</a> (asked later)
+- <a href="hedtsk_metamemory_judgment.html#variation-aggregate-vs-item-by-item-judgments">Aggregate vs. Item-by-Item Judgments</a>
+- <a href="hedtsk_metamemory_judgment.html#variation-self-regulated-study-paradigm">Self-Regulated Study Paradigm</a> - another game: also asks for <a href="vocabulary.html#answer-answer-prediction-of-own-memory">prediction of own memory</a> (on each item); does not ask for <a href="vocabulary.html#answer-answer-prediction-of-own-memory">prediction of own memory</a> (asked later)
 
 ### [Multiple Object Tracking](hedtsk_multiple_object_tracking.md)
 
@@ -1016,14 +1016,14 @@ The player takes in what is presented without making a conscious judgment or cho
 
 ### [Affective Picture Viewing](hedtsk_affective_picture_viewing.md)
 
-Base game `experience_passively[report_after=none]`. *Is anything asked afterwards?* Nothing is asked afterwards.
+Base game `experience_passively`. Every rule takes the default of the game type.
 
 - <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a>
 - <a href="hedtsk_affective_picture_viewing.html#variation-category-specific-selection">Category-Specific Selection</a>
 
 ### [Mismatch Negativity](hedtsk_mismatch_negativity.md)
 
-Base game `experience_passively[instruction=none,report_after=none] + experience_passively(throughout)`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it. *Is anything asked afterwards?* Nothing is asked afterwards.
+Base game `experience_passively[instruction=none] + experience_passively(throughout)`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it.
 
 - <a href="hedtsk_mismatch_negativity.html#variation-tone-mmn">Tone MMN</a>
 - <a href="hedtsk_mismatch_negativity.html#variation-location-spatial-mmn">Location/Spatial MMN</a>
@@ -1034,7 +1034,7 @@ Base game `experience_passively[instruction=none,report_after=none] + experience
 
 ### [Unexpected Event](hedtsk_unexpected_event.md)
 
-Base game `experience_passively[instruction=none,report_after=none]`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it. *Is anything asked afterwards?* Nothing is asked afterwards.
+Base game `experience_passively[instruction=none]`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it.
 
 - <a href="hedtsk_unexpected_event.html#variation-object-persistence">Object Persistence</a>
 - <a href="hedtsk_unexpected_event.html#variation-false-belief-looking-time">False Belief (Looking Time)</a>
@@ -1134,7 +1134,7 @@ Base game `monitor_self[answer_asked=count]`. *What answer about the signal is t
 
 - <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-counting-schandry">Heartbeat Counting (Schandry)</a>
 - <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-discrimination-whitehead">Heartbeat Discrimination (Whitehead)</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-compare-with-outside-signal">compare with outside signal</a> (base: count)
-- <a href="hedtsk_interoceptive_detection.html#variation-confidence-accuracy-paradigm">Confidence-Accuracy Paradigm</a>
+- <a href="hedtsk_interoceptive_detection.html#variation-confidence-accuracy-paradigm">Confidence-Accuracy Paradigm</a> - another game: also asks for <a href="vocabulary.html#answer-answer-confidence-in-own-answer">confidence in own answer</a> (on each item)
 - <a href="hedtsk_interoceptive_detection.html#variation-interoceptive-attention-manipulation">Interoceptive Attention Manipulation</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-none">none</a> (base: count)
 - <a href="hedtsk_interoceptive_detection.html#variation-respiratory-interoception-variant">Respiratory Interoception Variant</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-detect-change">detect change</a> (base: count)
 

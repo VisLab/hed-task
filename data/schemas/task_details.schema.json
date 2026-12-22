@@ -59,6 +59,9 @@
         "rules": {
           "$ref": "#/definitions/rules"
         },
+        "answers": {
+          "$ref": "#/definitions/answers"
+        },
         "motivators": {
           "$ref": "#/definitions/motivators"
         },
@@ -207,6 +210,9 @@
         },
         "rules": {
           "$ref": "#/definitions/rules"
+        },
+        "answers": {
+          "$ref": "#/definitions/answers"
         },
         "motivators": {
           "$ref": "#/definitions/motivators"
@@ -737,6 +743,49 @@
         "rationale": {
           "type": "string",
           "minLength": 1
+        }
+      }
+    },
+    "answers": {
+      "type": "array",
+      "description": "The answers the task asks of the player, one entry for each answer (provisional). A record without the key has not been filled; an empty list says that no answer is asked. The values are those of the `answers` section of data/task_game_defs.json.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "answer",
+          "form",
+          "when",
+          "told"
+        ],
+        "properties": {
+          "answer": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "description": "Which answer this is: main_answer, or the label of an answer beyond the game's own."
+          },
+          "form": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "options": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "How many categories or scale steps the answer is picked from; only with the forms categories and ordered_scale, and left out when the form of the task does not fix the number."
+          },
+          "when": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "told": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "description": "One sentence for what the other keys cannot say."
+          }
         }
       }
     }

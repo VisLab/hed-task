@@ -34167,6 +34167,14 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34213,6 +34221,14 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34260,6 +34276,15 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 4,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34307,6 +34332,14 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34356,6 +34389,14 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34402,6 +34443,14 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34459,6 +34508,14 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34506,6 +34563,15 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34552,6 +34618,14 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34598,6 +34672,14 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34645,6 +34727,14 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34694,6 +34784,14 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -34740,6 +34838,14 @@
           "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -44837,7 +44943,6 @@
         "comparison": "Recognition of unrecalled answers rated as likely to be recognized against those rated as unlikely.",
         "rules": {
           "cycles": "one",
-          "inserted_judgment": "after_failed_recall",
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "minutes",
@@ -44846,6 +44951,21 @@
           "study_job": "view",
           "test_form": "cued_recall"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_later",
+            "told": "told_in_advance"
+          },
+          {
+            "answer": "prediction_of_own_memory",
+            "form": "ordered_scale",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "Asked at the test, only for the pairs the participant could not recall."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -44880,7 +45000,6 @@
         "comparison": "Recognition of the answers to unanswered questions rated as likely to be recognized against those rated as unlikely.",
         "rules": {
           "cycles": "one",
-          "inserted_judgment": "after_failed_recall",
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "minutes",
@@ -44889,6 +45008,21 @@
           "study_job": "view",
           "test_form": "cued_recall"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_later",
+            "told": "told_in_advance"
+          },
+          {
+            "answer": "prediction_of_own_memory",
+            "form": "ordered_scale",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "Asked at the test, only for the questions the participant could not answer."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -44926,7 +45060,6 @@
         "comparison": "Recognition of unrecalled answers in a tip-of-the-tongue state, with partial information, against those not in that state.",
         "rules": {
           "cycles": "one",
-          "inserted_judgment": "after_failed_recall",
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "minutes",
@@ -44935,6 +45068,29 @@
           "study_job": "view",
           "test_form": "cued_recall"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_later",
+            "told": "told_in_advance"
+          },
+          {
+            "answer": "prediction_of_own_memory",
+            "form": "ordered_scale",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "Asked at the test, only for the pairs the participant could not recall."
+          },
+          {
+            "answer": "own_state",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Whether the missing word is on the tip of the tongue; asked at the test, only for the pairs the participant could not recall."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -44972,7 +45128,6 @@
         "comparison": "The accuracy of the ratings after feedback on recognition against before it.",
         "rules": {
           "cycles": "one",
-          "inserted_judgment": "after_failed_recall",
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "minutes",
@@ -44981,6 +45136,21 @@
           "study_job": "view",
           "test_form": "cued_recall"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_later",
+            "told": "told_in_advance"
+          },
+          {
+            "answer": "prediction_of_own_memory",
+            "form": "ordered_scale",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "Asked at the test, only for the pairs the participant could not recall."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45018,7 +45188,6 @@
         "comparison": "Recall of pairs rated as likely to be recalled against pairs rated as unlikely, for judgments made straight away against after a delay.",
         "rules": {
           "cycles": "one",
-          "inserted_judgment": "at_study",
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "minutes",
@@ -45027,6 +45196,21 @@
           "study_job": "view",
           "test_form": "cued_recall"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_later",
+            "told": "told_in_advance"
+          },
+          {
+            "answer": "prediction_of_own_memory",
+            "form": "continuous",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Asked at study, after each pair: the chance of later recall, from 0 to 100 percent."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45064,7 +45248,6 @@
         "comparison": "The predicted number of items recalled against the number actually recalled.",
         "rules": {
           "cycles": "one",
-          "inserted_judgment": "at_study",
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "minutes",
@@ -45073,6 +45256,21 @@
           "study_job": "view",
           "test_form": "cued_recall"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_later",
+            "told": "told_in_advance"
+          },
+          {
+            "answer": "prediction_of_own_memory",
+            "form": "number",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "Asked once, after the list has been studied: how many of the pairs the participant will recall. Some versions ask for a rating of each pair as well."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45113,7 +45311,6 @@
         "comparison": "Study time and recall for pairs rated as hard against pairs rated as easy.",
         "rules": {
           "cycles": "one",
-          "inserted_judgment": "at_study",
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "minutes",
@@ -45122,6 +45319,21 @@
           "study_job": "view",
           "test_form": "cued_recall"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_later",
+            "told": "told_in_advance"
+          },
+          {
+            "answer": "prediction_of_own_memory",
+            "form": "ordered_scale",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Asked at study, after each pair."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45624,6 +45836,14 @@
           "attention_on": "bodily_signal",
           "answer_asked": "count"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45655,6 +45875,15 @@
           "attention_on": "bodily_signal",
           "answer_asked": "compare_with_outside_signal"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45696,6 +45925,21 @@
           "attention_on": "bodily_signal",
           "answer_asked": "count"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          },
+          {
+            "answer": "confidence_in_own_answer",
+            "form": "continuous",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "A line from no confidence to full confidence in the best-known version; other versions use numbered steps."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45727,6 +45971,7 @@
           "attention_on": "bodily_signal",
           "answer_asked": "none"
         },
+        "answers": [],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45766,6 +46011,15 @@
           "attention_on": "bodily_signal",
           "answer_asked": "detect_change"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"

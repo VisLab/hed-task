@@ -280,6 +280,7 @@
           "rule": "inserted_judgment",
           "question": "Is a judgment about one's own memory added?",
           "default": "none",
+          "replaced_by_answers": true,
           "values": [
             {
               "value": "none",
@@ -1001,6 +1002,7 @@
           "rule": "report_after",
           "question": "Is anything asked afterwards?",
           "default": "rating",
+          "replaced_by_answers": true,
           "values": [
             {
               "value": "rating",
@@ -1518,7 +1520,8 @@
     },
     {
       "setting": "number_of_alternatives",
-      "definition": "Response options or choice alternatives."
+      "definition": "Response options or choice alternatives.",
+      "replaced_by_answers": true
     },
     {
       "setting": "list_length",
@@ -1656,5 +1659,148 @@
       "setting": "movement_amplitude",
       "definition": "How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length."
     }
-  ]
+  ],
+  "answers": {
+    "definition": "The answers a task asks of the player, one entry for each answer. An entry says which answer the entry is, the form the answer is given in, how many categories or scale steps the answer is picked from, when the answer is asked, and whether the player was told beforehand that the answer would be asked. A job that a rule or a combined game already states - the judgment made at study, the answers of a combined game - is not repeated in the list.",
+    "parts": [
+      {
+        "part": "answer",
+        "question": "Which answer is this?",
+        "values": [
+          {
+            "value": "main_answer",
+            "definition": "The game's own answer: the answer that the game type and its rules describe, such as the category in Respond under a rule, the recalled items in Study, then be tested, or the option picked in Choose for a payoff. What kind of answer the main answer is, is read from the game type and its rules. Every other label is written only for an answer beyond the game's own."
+          },
+          {
+            "value": "own_state",
+            "definition": "How the player is right now: mood, pain, craving, sleepiness, how hard the task felt, what the player was thinking. In: a mood rating after each block of pictures. Out: how pleasant a picture is, which is `opinion_of_item`."
+          },
+          {
+            "value": "opinion_of_item",
+            "definition": "What the player thinks of an item, with no correct answer: how much a picture is liked, how attractive a face is. In: a liking rating of each tune, asked after a memory test of the tunes. Out: how sad a tune made the player feel, which is `own_state`."
+          },
+          {
+            "value": "expectation",
+            "definition": "What the player expects to come next: whether a shock will follow the cue, which outcome a choice will bring. In: a rating on each trial of how likely the shock is. Out: how well the player expects to remember a word later, which is `prediction_of_own_memory`."
+          },
+          {
+            "value": "confidence_in_own_answer",
+            "definition": "How sure the player is of the answer the player has just given. In: a confidence rating after each count of heartbeats. Out: a rating of how sure the player is that another player's answer was right, which is the main answer of that task."
+          },
+          {
+            "value": "clarity_of_own_perception",
+            "definition": "How clearly the player saw, heard or felt the stimulus that the player has just answered about. In: a visibility rating after each masked target has been named. Out: a visibility rating that is the only answer of the trial, which is the main answer of that task."
+          },
+          {
+            "value": "prediction_of_own_memory",
+            "definition": "How well the player expects to remember something later: a judgment of learning for each studied pair, a feeling of knowing for each answer that could not be recalled. Out: how sure the player is of an answer already given, which is `confidence_in_own_answer`."
+          },
+          {
+            "value": "content_presented",
+            "definition": "What was shown or said: a question about a story, a description of a film. This label is for questions that are not the game's own answer, such as questions the player was not told about. Questions the player was told about are the main answer of Study, then be tested."
+          }
+        ]
+      },
+      {
+        "part": "form",
+        "question": "In what form is the answer given?",
+        "values": [
+          {
+            "value": "categories",
+            "definition": "The answer is one of a set of allowed answers that the player knows in full, however the answer is given - by key, by voice or by pointing: a key for each colour, a colour name said aloud, yes or no, old or new, one of four pictures, one of three options to bet on. Pressing for a target and not pressing otherwise is two categories; the rule `response_demand` says that one of the two is given by not pressing. A single key pressed to every stimulus, where only the time of the press is measured, is one category."
+          },
+          {
+            "value": "ordered_scale",
+            "definition": "The answer is one step on a scale of ordered steps, such as 1 to 9, or five faces from sad to happy."
+          },
+          {
+            "value": "continuous",
+            "definition": "The answer is a place on a line, a time or an amount with no fixed steps: a slider position, the clock position in Intentional Binding, a key held for as long as an interval is judged to have lasted."
+          },
+          {
+            "value": "number",
+            "definition": "The answer is a count or a figure that the player types or says, with no fixed set of allowed values: a count of heartbeats, the result of a sum. A count given by pressing one of four keys marked 1 to 4 is `categories`."
+          },
+          {
+            "value": "free_response",
+            "definition": "The answer is words, a drawing or a movement with no fixed set to pick from: recalled words, the name of a pictured object, a description, a sequence of moves."
+          }
+        ]
+      },
+      {
+        "part": "options",
+        "question": "How many categories or scale steps is the answer picked from?",
+        "definition": "How many categories or scale steps the answer is picked from. A whole number, written only when the form is `categories` or `ordered_scale`, and left out when the form of the task does not fix the number."
+      },
+      {
+        "part": "when",
+        "question": "When is the answer asked?",
+        "note": "The time is read against the material or the event that the answer is about.",
+        "values": [
+          {
+            "value": "answer_each_item",
+            "definition": "The answer is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. An answer about an answer just given, such as a confidence rating, is asked on each item when the rating follows each answer."
+          },
+          {
+            "value": "answer_later",
+            "definition": "The answer is asked after the material or the stretch of activity that the answer is about has ended: after a studied list, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is answered later, however short the delay and however many questions the test has."
+          },
+          {
+            "value": "answer_when_probed",
+            "definition": "The answer is asked at moments during the run that the experimenter chooses, not on every item and not only at the end: a thought probe that stops the stream now and then."
+          }
+        ]
+      },
+      {
+        "part": "told",
+        "question": "Was the player told beforehand that the answer would be asked?",
+        "values": [
+          {
+            "value": "told_in_advance",
+            "definition": "The instructions given before the items said that this answer would be asked. An answer given on each item by keys or a scale that the player has to be taught before the first item is `told_in_advance` when the source describes the task, even if the source does not quote the instructions; in a paper model the basis is then `inferred`."
+          },
+          {
+            "value": "not_told_in_advance",
+            "definition": "The answer was asked without the instructions having mentioned the answer beforehand: a surprise memory test, a rating the instructions never mentioned. A rating asked after every block and never mentioned in the instructions is `not_told_in_advance` each time."
+          },
+          {
+            "value": "not_stated",
+            "definition": "The source does not say whether the player was told. Written in place of a guess, for an answer asked later or when probed."
+          }
+        ]
+      }
+    ],
+    "main_answer": {
+      "always": [
+        "respond_to_rule",
+        "study_then_test",
+        "choose_for_payoff",
+        "interact_with_agent",
+        "solve_problem",
+        "answer_questionnaire",
+        "assess_own_state"
+      ],
+      "sometimes": [
+        {
+          "game_type": "monitor_self",
+          "rule": "answer_asked",
+          "is_not": "none"
+        },
+        {
+          "game_type": "recall_from_life"
+        }
+      ],
+      "never": [
+        "experience_passively",
+        "undergo_conditioning",
+        "regulate_own_state",
+        "hold_state",
+        "be_observed",
+        "produce_movement",
+        "imagine_action",
+        "keep_control",
+        "navigate"
+      ]
+    }
+  }
 }

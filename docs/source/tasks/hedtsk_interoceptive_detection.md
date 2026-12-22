@@ -61,6 +61,8 @@ The forms of the task that studies use, each described in full.
   - On each trial the participant counts their heartbeats over a timed interval, says how many they counted and rates how confident they are in the count.
   - - Compares: Confidence in each report against the accuracy of that report.
     - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-count">count</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a number, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-answer-confidence-in-own-answer">Confidence in own answer</a>: a place on a continuous scale, on each item; the player is told beforehand. A line from no confidence to full confidence in the best-known version; other versions use numbered steps.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
@@ -68,6 +70,7 @@ The forms of the task that studies use, each described in full.
   - Without feeling for a pulse, the participant silently counts their own heartbeats during timed intervals, such as 25, 35 and 45 seconds, and reports each count. The real heartbeats are recorded.
   - - Compares: Counted heartbeats against recorded heartbeats.
     - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-count">count</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a number, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
@@ -76,6 +79,7 @@ The forms of the task that studies use, each described in full.
   - Tones locked to each heartbeat, either at once or after a delay, are played, and the participant says whether the tones were in time with their heart.
   - - Compares: Tones in time with the heartbeat against delayed tones, in how often they are judged to be in time.
     - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-compare-with-outside-signal">compare with outside signal</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
@@ -84,6 +88,7 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-interoceptive-attention-manipulation"></span>Interoceptive Attention Manipulation
   - In alternating blocks the participant attends to their heartbeat or to an outside tone or display, while heart and brain responses are recorded.
   - - Compares: Heart and brain responses while attending to the heartbeat against while attending to an outside stimulus.
+    - No answer is asked.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
@@ -92,6 +97,7 @@ The forms of the task that studies use, each described in full.
   - The participant breathes through a mouthpiece and says on each breath whether an added resistance made it harder; the load is adjusted until the smallest one they can detect is found.
   - - Compares: Breaths with added resistance against breaths without, in the smallest detectable load.
     - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-detect-change">detect change</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>

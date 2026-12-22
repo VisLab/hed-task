@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen, J., & Cavanagh, J. F. (2023). Electrophysiological Markers of Aberrant Cue-Specific Exploration in Hazardous Drinkers. Computational Psychiatry, 7(1), 47-59.",
     "doi": "10.5334/cpsy.96",
@@ -213,6 +213,76 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "answer": {
+            "value": "main_answer",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "participants chose between three images that were probabilistically associated with a reward"
+              }
+            ],
+            "reasoning": "The option picked is the game's own answer in Choose for a payoff; the paper describes no other answer."
+          },
+          "form": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "participants had 1500 ms to select one of the images by pressing buttons corresponding to their locations"
+              }
+            ],
+            "reasoning": "The answer is one of the three pictures on the screen, given by the button for its place."
+          },
+          "options": {
+            "value": "3",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "participants chose between three images"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "ii) a choice event (3 targets presented in the upper, left, or right area pseudo-randomly assigned; participants had 1500 ms to select one of the images by pressing buttons corresponding to their locations)"
+              }
+            ],
+            "reasoning": "A choice is part of every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Participants were instructed to win as many points as possible by choosing the image that rewarded them most often."
+              }
+            ],
+            "reasoning": "The instructions the paper describes ask for the choice."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -470,20 +540,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "3",
-          "unit": "options",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "participants chose between three images"
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "number_of_trials",
           "value": "350",
@@ -1056,6 +1112,81 @@
           "reasoning": "Every picture is rated, so every stimulus is a target stimulus."
         }
       },
+      "answers": [
+        {
+          "answer": {
+            "value": "main_answer",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Beverage image set and participant ratings",
+                "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+              }
+            ],
+            "reasoning": "The rating is the only answer the task asks for and is what the rule asks (evaluate)."
+          },
+          "form": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Beverage image set and participant ratings",
+                "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+              }
+            ],
+            "reasoning": "The scale runs in numbered steps from 1 to 9."
+          },
+          "options": {
+            "value": "9",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Beverage image set and participant ratings",
+                "quote": "on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Beverage image set and participant ratings",
+                "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Beverage image set and participant ratings",
+                "quote": "Six images from each category were presented (a total of 36 images)."
+              }
+            ],
+            "reasoning": "The rating is of the image, so one rating goes with each image."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Beverage image set and participant ratings",
+                "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
+              }
+            ],
+            "reasoning": "The paper does not quote the instructions. A nine-point scale used on each picture has to be explained before the first picture."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1252,20 +1383,6 @@
               "source": "paper",
               "where": "Methods, Beverage image set and participant ratings",
               "quote": "Six images from each category were presented (a total of 36 images)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "9",
-          "unit": "rating scale points (1 very unpleasant to 9 very pleasant)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Beverage image set and participant ratings",
-              "quote": "on a scale from 1 (very unpleasant) to 9 (very pleasant)."
             }
           ],
           "reasoning": ""
