@@ -15,7 +15,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: Four cards show one side each, and a conditional rule (if P then Q) is stated. The participant selects which cards must be turned over to find out whether the rule is true.
 - Compares: Choices of cards that could show the rule false against choices of cards that could only confirm it.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
-- Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a>
+- What is produced: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one answer</a>
 - Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
 - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
 - What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-test-of-rule">test of rule</a>
@@ -49,6 +49,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 4 categories, on each item; the player is told beforehand. The participant may pick more than one of the four cards.
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>

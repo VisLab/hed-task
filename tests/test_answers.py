@@ -59,10 +59,10 @@ class TestVocabulary(unittest.TestCase):
         self.assertEqual(len(named), 18)
         self.assertEqual(sorted(named), sorted(g["game_type"] for g in self.games["game_types"]))
 
-    def test_three_names_are_flagged(self):
+    def test_four_names_are_flagged(self):
         rules = {r["rule"] for g in self.games["game_types"] for r in g["rules"] if r.get("replaced_by_answers")}
         settings = {s["setting"] for s in self.games["settings"] if s.get("replaced_by_answers")}
-        self.assertEqual((rules, settings), ({"report_after", "inserted_judgment"}, {"number_of_alternatives"}))
+        self.assertEqual((rules, settings), ({"report_after", "inserted_judgment", "answer_form"}, {"number_of_alternatives"}))
 
 
 class TestCatalogValidator(unittest.TestCase):
@@ -98,6 +98,20 @@ class TestCatalogValidator(unittest.TestCase):
         task, variation = self.one(FLANKER, [])
         del variation["answers"]
         self.assertEqual(self.check(task), ([], []))
+
+    def test_a_filled_solve_problem_record_says_what_is_produced_and_has_no_answer_form(self):
+        filled = [
+            variation
+            for task in self.tasks.values()
+            if task["game_type"] == "solve_problem"
+            for variation in task["variants"]
+            if "answers" in variation
+        ]
+        self.assertTrue(filled)
+        for variation in filled:
+            with self.subTest(variation=variation["variant_id"]):
+                self.assertIn("what_is_produced", variation["rules"])
+                self.assertNotIn("answer_form", variation["rules"])
 
     def test_unknown_values_are_problems(self):
         for part in ("answer", "form", "when", "told"):
@@ -329,7 +343,7 @@ class TestPages(PaperTestCase):
         section = page.split("## Answers\n")[1].split("\n## ")[0]
         self.assertIn('<span id="answer-form-ordered-scale"></span>`ordered_scale` | The answer is one step', section)
         self.assertIn("- Never: ", section)
-        self.assertEqual(page.count("being replaced by the list of answers"), 3)
+        self.assertEqual(page.count("being replaced by the list of answers"), 4)
         self.assertLess(page.index("## Settings"), page.index("## Answers"))
 
     def test_an_answer_line_is_in_plain_words(self):

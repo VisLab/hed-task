@@ -341,7 +341,15 @@ Rules of the game type `interact_with_agent`.
 
 Rules of the game type `solve_problem`.
 
-<span id="rule-solve-problem-answer-form"></span>**What does the player produce?** Rule `answer_form`, default `single_answer`.
+<span id="rule-solve-problem-what-is-produced"></span>**What does the player produce?** Rule `what_is_produced`, default `one_answer`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-solve-problem-what-is-produced-one-answer"></span>`one_answer` | One answer per problem: the word that links three words, the result of a sum, the piece that completes a matrix, where a character will look. The form of the answer - picked from options, a number, the player's own words - is in the list of answers. |
+| <span id="rule-solve-problem-what-is-produced-many-answers"></span>`many_answers` | As many different answers as possible within a limit (all the words that start with a letter). |
+| <span id="rule-solve-problem-what-is-produced-move-sequence"></span>`move_sequence` | A series of moves that changes the state of the problem toward a goal (moving discs between pegs). |
+
+<span id="rule-solve-problem-answer-form"></span>**What does the player produce?** Rule `answer_form`, default `single_answer`; being replaced by the list of answers.
 
 | Value | Definition |
 |---|---|

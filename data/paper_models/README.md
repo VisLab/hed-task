@@ -75,7 +75,7 @@ Everything in this section is provisional. `answers` holds one entry for each an
 
 A game with no answer of its own has no `main_answer` entry, and a task that asks for nothing has an empty list. A judgment that a rule or a combined game already states is not repeated. A part whose `fit` is `nearest` or `none` needs a `not_in_vocabulary` row whose `part` is `answer label` (for the part `answer`), `answer form`, `answer options`, `answer when` or `answer told`.
 
-The list replaces the rules `report_after` and `inserted_judgment` and the setting `number_of_alternatives`, which carry the flag `replaced_by_answers` in the vocabulary. A task entry with `answers` does not answer a flagged rule, and does not list the flagged setting beside a `main_answer`.
+The list replaces the rules `report_after`, `inserted_judgment` and `answer_form` (what the player produces is the rule `what_is_produced`) and the setting `number_of_alternatives`, which carry the flag `replaced_by_answers` in the vocabulary. A task entry with `answers` does not answer a flagged rule, and does not list the flagged setting beside a `main_answer`.
 
 Two template versions are accepted until every model has the list: a file is 0.8 when every one of its task entries has `answers`, and 0.7 when none has. An entry without the key has not been filled: it uses the flagged names as before, and its answers are not compared with the catalog's.
 

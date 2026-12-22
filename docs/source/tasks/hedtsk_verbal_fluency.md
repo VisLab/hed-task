@@ -15,7 +15,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: Participant produces items aloud, or draws them, under a constraint within a timed interval. An examiner records all responses.
 - Compares: Items produced under one kind of constraint against items produced under another.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
-- Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-many-answers">many answers</a>
+- What is produced: <a href="vocabulary.html#rule-solve-problem-what-is-produced-many-answers">many answers</a>
 - Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
 - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
 - What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-items-meeting-constraint">items meeting constraint</a>
@@ -56,6 +56,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand.
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
 
 ```{list-table}

@@ -25,7 +25,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
 - What: Depends on the variation
 - Real: Depends on the variation
-- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
+- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -79,6 +79,7 @@ Every variation listed here also has, beyond the base form:
   - Choosing or sampling an option costs key presses or a hard task, so exploring carries an effort cost on top of the usual exploration tradeoff.
   - - Compares: Choices of options that cost effort to sample against options that cost none.
     - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>
     - Also engages: [Effort allocation](../processes/reward_anticipation_and_motivation.md#hed-effort-allocation)
@@ -89,6 +90,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Choices that follow the cue's predicted best option against choices that ignore it.
     - Contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a>
     - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
     - Also engages: [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
@@ -96,6 +98,7 @@ Every variation listed here also has, beyond the base form:
   - Four options whose reward probabilities swap at unannounced points, so the participant has to notice that the best option has changed and find the new one.
   - - Compares: Choices before a swap against choices after it, as the new best option is found.
     - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 4 categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
     - Also engages: [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
@@ -103,12 +106,14 @@ Every variation listed here also has, beyond the base form:
   - Each option's reward probability or amount drifts slowly and randomly over the session, so the best option changes and the participant must keep checking the others.
   - - Compares: Choices that track the drifting best option against choices that stay with an option that is no longer best.
     - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-drifting">drifting</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
 * - <span id="variation-social-bandit"></span>Social Bandit
   - The choices or the outcomes of another player are shown before or alongside the participant's own choice.
   - - Compares: Choices made when another player's choices or outcomes are shown against choices made without them.
     - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
@@ -117,6 +122,7 @@ Every variation listed here also has, beyond the base form:
   - The participant repeatedly chooses among several options, such as slot machines, each paying out with a fixed probability that they must learn from the outcomes of their choices.
   - - Compares: Choices of the best-known option against choices of other options as payoffs are learned.
     - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
 ```

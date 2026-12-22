@@ -110,7 +110,7 @@ Every variation listed here also has, beyond the base form:
 ## Studies compared with this task
 
 - [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Image rating task: the variant "Pleasantness of the Picture"; 3 differences (draft model)
-- [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Emotion elicitation by film clips with ratings: the variant "Film Clip Rating"; 2 differences (draft model)
+- [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Emotion elicitation by film clips with ratings: new variant of the variant "Film Clip Rating"; 4 differences (draft model)
 
 ## Key references
 

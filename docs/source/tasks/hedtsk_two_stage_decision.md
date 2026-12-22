@@ -57,6 +57,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand. Two choices on each trial, the first between two options and the second between the two that the first leads to.
 - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 - What: <a href="vocabulary.html#motivator-what-money">money</a>
 - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>

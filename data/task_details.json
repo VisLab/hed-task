@@ -2281,6 +2281,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_risk"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -2328,6 +2337,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_risk"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -2379,6 +2397,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_risk"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -2429,6 +2456,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_risk"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -2479,6 +2515,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_risk"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -4583,6 +4628,15 @@
           "outcome_knowledge": "described",
           "tradeoff": "amount_vs_delay"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -4627,6 +4681,15 @@
           "outcome_knowledge": "described",
           "tradeoff": "amount_vs_delay"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -4670,6 +4733,15 @@
           "outcome_knowledge": "described",
           "tradeoff": "amount_vs_delay"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -4715,6 +4787,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_delay"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -4762,6 +4843,15 @@
           "outcome_knowledge": "described",
           "tradeoff": "amount_vs_delay"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -4806,6 +4896,15 @@
           "outcome_knowledge": "described",
           "tradeoff": "amount_vs_delay"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -5059,6 +5158,15 @@
           "outcome_knowledge": "described",
           "tradeoff": "amount_vs_risk"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -5652,6 +5760,14 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -5700,6 +5816,14 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -5748,6 +5872,14 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -5799,6 +5931,14 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -5848,6 +5988,15 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "One amount for each recipient."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -5896,6 +6045,14 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -5947,6 +6104,15 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Before giving an amount, the participant may decline to play."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -11197,11 +11363,19 @@
         "description": "A child is told or shown a story, with pictures or objects, in which a character puts an object in one place and leaves; the object is moved while the character is away, and the child is asked where the character will look for it.",
         "comparison": "Answers about where the character will look when the character's belief is false against when it is true.",
         "rules": {
-          "answer_form": "single_answer",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "mental_state"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "not_stated"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -11239,11 +11413,19 @@
         "description": "The false-belief story is given as text, speech or a cartoon strip, and the participant answers a question about what the character believes, instead of watching it acted out with props.",
         "comparison": "Answers about the character's belief when it is false against when it is true.",
         "rules": {
-          "answer_form": "single_answer",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "mental_state"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "not_stated"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -11280,11 +11462,19 @@
         "description": "Adults read or watch many short scenarios and answer each by pressing one of several keys, so response time as well as accuracy is measured.",
         "comparison": "Accuracy and response time for false-belief scenarios against true-belief scenarios.",
         "rules": {
-          "answer_form": "choose_among_options",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "mental_state"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -11322,11 +11512,20 @@
         "description": "The participant plays against a real opponent and wins by planting a false belief in the opponent, for example by pointing to the wrong hiding place, so the answer is a move in a game and not a report.",
         "comparison": "Moves that plant a false belief in the opponent against moves that do not.",
         "rules": {
-          "answer_form": "single_answer",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "mental_state"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The answer is a move against the opponent, such as pointing to the wrong hiding place."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -15086,6 +15285,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The response is made freely over a stretch of time, not once on each trial."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -15131,6 +15339,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The response is made freely over a stretch of time, not once on each trial."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -15179,6 +15396,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The response is made freely over a stretch of time, not once on each trial."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -15229,6 +15455,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The response is made freely over a stretch of time, not once on each trial."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -15280,6 +15515,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The response is made freely over a stretch of time, not once on each trial."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -15332,6 +15576,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The response is made freely over a stretch of time, not once on each trial."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -15619,6 +15872,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_risk"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 4,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -15666,6 +15928,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_risk"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 4,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -15713,6 +15984,14 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_risk"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -15764,6 +16043,15 @@
           "outcome_knowledge": "described",
           "tradeoff": "amount_vs_risk"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 4,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -19311,7 +19599,6 @@
     },
     "task_facets": {},
     "settings": [
-      "number_of_alternatives",
       "number_of_trials"
     ],
     "variants": [
@@ -19327,6 +19614,14 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "explore_vs_exploit"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -19374,6 +19669,14 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "explore_vs_exploit"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -19421,6 +19724,14 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "explore_vs_exploit"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -19471,6 +19782,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "explore_vs_exploit"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 4,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -19521,6 +19841,14 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "explore_vs_exploit"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -19574,6 +19902,14 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "explore_vs_exploit"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -27954,6 +28290,15 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -28002,6 +28347,15 @@
           "repetition": "iterated",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -28053,6 +28407,15 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -28101,6 +28464,14 @@
           "repetition": "one_shot",
           "transfer_transformation": "multiplied"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -28152,6 +28523,16 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "After the choices are shown, a player or an onlooker may also pay to reduce a defector's earnings."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -28203,6 +28584,15 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -28251,6 +28641,15 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -28302,6 +28701,14 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -28353,6 +28760,16 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 3,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Cooperate, defect or opt out."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -28640,6 +29057,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "probability_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -28677,6 +29103,14 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "rule_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -28717,6 +29151,14 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "rule_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -28760,6 +29202,16 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "probability_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "When learning is by watching, a category is asked for only in the test afterwards."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -28797,6 +29249,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "probability_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -28838,6 +29299,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "probability_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -29161,6 +29631,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "probability_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -29207,6 +29686,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "probability_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -31458,9 +31946,7 @@
       "comparison": "Items that combine more or harder rules against items with fewer or easier rules (an ability test: the score is compared across people)."
     },
     "game_type": "solve_problem",
-    "rules": {
-      "answer_form": "choose_among_options"
-    },
+    "rules": {},
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -31468,7 +31954,6 @@
     },
     "task_facets": {},
     "settings": [
-      "number_of_alternatives",
       "number_of_rules"
     ],
     "candidates": [
@@ -31482,11 +31967,19 @@
         "description": "Printed items of rising difficulty each show a 3x3 pattern with one cell missing. The participant chooses the piece that completes it from a set of alternatives and marks it on paper, with or without an overall time limit.",
         "comparison": "Correct answers on items that combine more rules against items with fewer, across people.",
         "rules": {
-          "answer_form": "choose_among_options",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "hidden_rule"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -31515,11 +32008,19 @@
         "description": "A shorter and easier set of 36 printed items with colored backgrounds, made for children, older adults and patients; the participant chooses the missing piece and marks it on paper.",
         "comparison": "Correct answers on harder items against easier items, across people.",
         "rules": {
-          "answer_form": "choose_among_options",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "hidden_rule"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -31553,11 +32054,19 @@
         "description": "The items are shown on a computer and the next item is chosen from the answers so far, so that fewer items are needed to find the participant's level; the participant picks the answer with a key.",
         "comparison": "Correct answers on harder items against easier items, with item difficulty adapted to each person.",
         "rules": {
-          "answer_form": "choose_among_options",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "hidden_rule"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -32200,11 +32709,19 @@
         "description": "Three words appear and the participant has a limited time to type or say a fourth word that goes with all three; the link may be a compound, a phrase or a relation of meaning.",
         "comparison": "Items whose answer is weakly linked to the three words against items whose answer is strongly linked.",
         "rules": {
-          "answer_form": "single_answer",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "linking_item"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -32234,11 +32751,19 @@
         "description": "Three words appear and the participant has a limited time to find the fourth word; here the answer always forms a compound word or phrase with each of the three words (pine, crab and sauce go with apple), never a link of meaning alone.",
         "comparison": "Compound items whose answer is weakly linked to the three words against compound items whose answer is strongly linked.",
         "rules": {
-          "answer_form": "single_answer",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "linking_item"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -32271,11 +32796,19 @@
         "description": "Three words appear with no time limit; the participant keeps working until they find the fourth word or give up, sometimes with a break before the unsolved items are tried again.",
         "comparison": "Items solved with no time limit against items solved under a time limit.",
         "rules": {
-          "answer_form": "single_answer",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "linking_item"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -38832,7 +39365,7 @@
     },
     "game_type": "solve_problem",
     "rules": {
-      "answer_form": "move_sequence",
+      "what_is_produced": "move_sequence",
       "what_is_worked_out": "plan_to_goal"
     },
     "motivators": {
@@ -38857,11 +39390,19 @@
         "description": "Colored beads stand on three pegs of different lengths, in a start arrangement, and a picture shows the goal arrangement. The participant moves one bead at a time, never more than a peg can hold, to reach the goal in as few moves as possible; problems need from 2 to 7 moves.",
         "comparison": "Problems that need more moves against problems that need fewer.",
         "rules": {
-          "answer_form": "move_sequence",
+          "what_is_produced": "move_sequence",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "plan_to_goal"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -38886,11 +39427,19 @@
         "description": "A computerized research version of the Tower of London in which the problems are chosen so that other features that make a problem hard are kept under control; the participant moves the beads with the mouse.",
         "comparison": "Problems that need more moves against problems that need fewer, with other difficulty features controlled.",
         "rules": {
-          "answer_form": "move_sequence",
+          "what_is_produced": "move_sequence",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "plan_to_goal"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -38919,11 +39468,19 @@
         "description": "The beads and pegs are shown on a screen and moved with the mouse instead of being handled; the problems themselves are the same as with the physical set.",
         "comparison": "Problems that need more moves against problems that need fewer, on a screen against with physical pieces.",
         "rules": {
-          "answer_form": "move_sequence",
+          "what_is_produced": "move_sequence",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "plan_to_goal"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -38952,11 +39509,19 @@
         "description": "A time limit for each problem, or an instruction to be fast, is added to the requirement to reach the goal in as few moves as possible.",
         "comparison": "Problems that need more moves against problems that need fewer, under time pressure.",
         "rules": {
-          "answer_form": "move_sequence",
+          "what_is_produced": "move_sequence",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "plan_to_goal"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -38984,11 +39549,19 @@
         "description": "Disks of different sizes are stacked on one of three pegs. The participant moves all of them to another peg, one at a time, without ever putting a larger disk on a smaller one, in as few moves as possible.",
         "comparison": "Puzzles with more disks, which need more moves, against puzzles with fewer disks.",
         "rules": {
-          "answer_form": "move_sequence",
+          "what_is_produced": "move_sequence",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "plan_to_goal"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -39724,6 +40297,15 @@
           "repetition": "one_shot",
           "transfer_transformation": "multiplied"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The investor says how much to send, and the trustee how much to send back."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -39772,6 +40354,14 @@
           "repetition": "iterated",
           "transfer_transformation": "multiplied"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -39823,6 +40413,15 @@
           "repetition": "one_shot",
           "transfer_transformation": "multiplied"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Before sending an amount, the investor picks a trustee."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -39874,6 +40473,14 @@
           "repetition": "one_shot",
           "transfer_transformation": "multiplied"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -39923,6 +40530,14 @@
           "repetition": "one_shot",
           "transfer_transformation": "multiplied"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -40241,6 +40856,16 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "explore_vs_exploit"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Two choices on each trial, the first between two options and the second between the two that the first leads to."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -40287,6 +40912,16 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "explore_vs_exploit"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Two choices on each trial, the first between two options and the second between the two that the first leads to."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -40337,6 +40972,16 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "explore_vs_exploit"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Two choices on each trial, the first between two options and the second between the two that the first leads to."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -40391,6 +41036,16 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "explore_vs_exploit"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Two choices on each trial, the first between two options and the second between the two that the first leads to."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -40713,6 +41368,16 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "This is the responder's answer; the proposer's answer is the amount offered."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -40761,6 +41426,16 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Asked for each possible offer before the real one is seen; in some studies the participant names the lowest acceptable offer instead."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -40809,6 +41484,16 @@
           "repetition": "iterated",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "This is the responder's answer; the proposer's answer is the amount offered."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -40860,6 +41545,15 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The onlooker says how much to pay to reduce the proposer's earnings."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -40911,6 +41605,15 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "This is a proposer's answer; the responder accepts one offer or none."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -40959,6 +41662,16 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "This is the responder's answer; the proposer's answer is the amount offered."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -41008,6 +41721,16 @@
           "repetition": "one_shot",
           "transfer_transformation": "none"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "This is the responder's answer; the proposer's answer is the amount offered."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -44175,7 +44898,6 @@
     },
     "game_type": "solve_problem",
     "rules": {
-      "answer_form": "choose_among_options",
       "what_is_worked_out": "test_of_rule"
     },
     "motivators": {
@@ -44198,11 +44920,21 @@
         "description": "Four cards show A, B, 2 and 7 on their visible side and the rule says: if a card has an A on one side, it has a 2 on the other. The participant says, or marks on paper, which cards must be turned over to test the rule.",
         "comparison": "Choices of the card that could break the rule (7) against choices of cards that could only confirm it (2).",
         "rules": {
-          "answer_form": "choose_among_options",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "test_of_rule"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 4,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The participant may pick more than one of the four cards."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -44231,11 +44963,21 @@
         "description": "The rule is an exchange of a benefit for a requirement, such as 'if you drink alcohol, you must be over 21', and the cards show people, with a drink on one side and an age on the other. The participant chooses which cards to turn over to find out whether someone is cheating.",
         "comparison": "Choices of cards that could show cheating against choices of cards that could not, for a rule framed as a social contract.",
         "rules": {
-          "answer_form": "choose_among_options",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "test_of_rule"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 4,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The participant may pick more than one of the four cards."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -44495,11 +45237,20 @@
         "description": "The experimenter says that the triple 2-4-6 fits a hidden rule. The participant writes down number triples of their own, is told whether each fits, and states the rule when sure of it.",
         "comparison": "Triples the participant expects to fit against triples expected not to fit.",
         "rules": {
-          "answer_form": "single_answer",
+          "what_is_produced": "one_answer",
           "attempts": "try_and_feedback",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "hidden_rule"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "This is the stated rule; each number triple proposed on the way is also written down."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45044,9 +45795,6 @@
     },
     "motivators": {},
     "task_facets": {},
-    "settings": [
-      "number_of_alternatives"
-    ],
     "candidates": [
       "cand_setting__criterion_run_length"
     ],
@@ -45063,6 +45811,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "rule_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 4,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45102,6 +45859,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "rule_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 4,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45141,6 +45907,14 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "rule_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45184,6 +45958,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "rule_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45228,6 +46011,14 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "rule_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45268,6 +46059,14 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "rule_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45310,6 +46109,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "probability_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -45367,6 +46175,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "rule_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -45427,6 +46244,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "probability_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -45486,6 +46312,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "probability_learning"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -45732,7 +46567,7 @@
     },
     "game_type": "solve_problem",
     "rules": {
-      "answer_form": "many_answers",
+      "what_is_produced": "many_answers",
       "what_is_worked_out": "items_meeting_constraint"
     },
     "motivators": {
@@ -45756,11 +46591,19 @@
         "description": "The examiner names a letter and the participant says as many different words starting with it as they can in a fixed time, usually a minute; the examiner records them.",
         "comparison": "Words produced for an easy starting letter against a hard one.",
         "rules": {
-          "answer_form": "many_answers",
+          "what_is_produced": "many_answers",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "items_meeting_constraint"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructed_emphasis"
@@ -45788,11 +46631,19 @@
         "description": "The examiner names a category, such as animals, and the participant says as many members of it as they can in a fixed time.",
         "comparison": "Words produced for a broad category against a narrow one.",
         "rules": {
-          "answer_form": "many_answers",
+          "what_is_produced": "many_answers",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "items_meeting_constraint"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructed_emphasis"
@@ -45820,11 +46671,19 @@
         "description": "The participant says as many verbs as they can, for things that people can do, in a fixed time.",
         "comparison": "Verbs produced for actions against words produced for a category.",
         "rules": {
-          "answer_form": "many_answers",
+          "what_is_produced": "many_answers",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "items_meeting_constraint"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructed_emphasis"
@@ -45852,11 +46711,19 @@
         "description": "The participant alternates between two categories, one word at a time, for a minute.",
         "comparison": "Words produced when alternating between two categories against producing from one category freely.",
         "rules": {
-          "answer_form": "many_answers",
+          "what_is_produced": "many_answers",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "items_meeting_constraint"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructed_emphasis"
@@ -45887,11 +46754,19 @@
         "description": "The participant draws as many different designs as possible in a fixed time on a grid of dots, joining the dots with a set number of lines, instead of saying words.",
         "comparison": "New designs drawn against repeated designs and rule breaks.",
         "rules": {
-          "answer_form": "many_answers",
+          "what_is_produced": "many_answers",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "items_meeting_constraint"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructed_emphasis"
@@ -47071,6 +47946,15 @@
           "outcome_knowledge": "described",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -47124,6 +48008,15 @@
           "outcome_knowledge": "described",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -47181,6 +48074,16 @@
           "outcome_knowledge": "described",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Accept or reject one offer, or choose between two offers."
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -47234,6 +48137,15 @@
           "outcome_knowledge": "described",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -47288,6 +48200,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -47344,6 +48265,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -47399,6 +48329,15 @@
           "outcome_knowledge": "experienced",
           "tradeoff": "amount_vs_effort"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "outcome"
@@ -53407,11 +54346,19 @@
         "description": "Arithmetic problems such as 47 + 38 appear one at a time. The participant works out each answer in their head and gives it, at their own pace.",
         "comparison": "Larger or harder problems against smaller or easier problems.",
         "rules": {
-          "answer_form": "single_answer",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "result_of_operations"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -53436,11 +54383,20 @@
         "description": "The participant is given a starting number and a step, for example 1,022 and 7, and counts down aloud by that step, as fast and as accurately as they can, for a block of time while an examiner notes the errors. Only the starting number is presented.",
         "comparison": "Counting down in hard steps (such as 7) against easy steps (such as 1 or 2).",
         "rules": {
-          "answer_form": "single_answer",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "held_in_mind",
           "what_is_worked_out": "result_of_operations"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Each result is said aloud as the participant counts down."
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -53468,11 +54424,20 @@
         "description": "A problem is shown together with an answer, such as 47 + 38 = 85, and the participant says whether the shown answer is right or wrong instead of producing it.",
         "comparison": "Problems shown with a true answer against problems shown with a false answer.",
         "rules": {
-          "answer_form": "choose_among_options",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "result_of_operations"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -53504,11 +54469,19 @@
         "description": "Problems are given under a tight time limit; the participant gets feedback on errors and is watched by an observer or shown how other people scored, in order to put them under stress.",
         "comparison": "Arithmetic under time pressure and evaluation against the same arithmetic without them.",
         "rules": {
-          "answer_form": "single_answer",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "result_of_operations"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"
@@ -53542,11 +54515,19 @@
         "description": "Each problem is read aloud to the participant, who works out the answer in their head and gives it, so the numbers have to be kept in mind while they are being calculated.",
         "comparison": "Larger or harder problems against smaller or easier ones, heard instead of seen.",
         "rules": {
-          "answer_form": "single_answer",
+          "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "held_in_mind",
           "what_is_worked_out": "result_of_operations"
         },
+        "answers": [
+          {
+            "answer": "main_answer",
+            "form": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
         "motivators": {
           "incentive": [
             "instructions_only"

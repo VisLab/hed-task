@@ -124,7 +124,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Face location memory test: new variant; 7 differences (draft model)
+- [Sterpenich et al. (2021)](../papers/sterpenich_2021_reward_biases_spontaneous.md), Face location memory test: new variant; 9 differences (draft model)
 
 ## Key references
 

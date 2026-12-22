@@ -32,6 +32,7 @@
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-players-acting">Who makes a move?</a> | `both` | `several` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-repetition">Is the game played once or repeatedly?</a> | `one_shot` | `iterated` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-transfer-transformation">Is what is sent changed on the way?</a> | `none` | `multiplied` |
+| Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-what-is-produced">What does the player produce?</a> | `one_answer` | `many_answers`, `move_sequence` |
 | Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-answer-form">What does the player produce?</a> | `single_answer` | `choose_among_options`, `move_sequence`, `many_answers`, `free_description` |
 | Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-attempts">Does the player get feedback on tries before the final answer?</a> | `single_attempt` | `try_and_feedback` |
 | Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-problem-in-view">Does the problem stay in front of the player?</a> | `stays_in_view` | `held_in_mind` |

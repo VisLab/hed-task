@@ -15,7 +15,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: Discs or balls stand on pegs in a start arrangement, and a goal arrangement is shown or stated. The participant moves them one at a time, under the puzzle's rules, to reach the goal in as few moves as possible.
 - Compares: Problems that need more moves against problems that need fewer.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
-- Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-move-sequence">move sequence</a>
+- What is produced: <a href="vocabulary.html#rule-solve-problem-what-is-produced-move-sequence">move sequence</a>
 - Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
 - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
 - What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-plan-to-goal">plan to goal</a>
@@ -53,6 +53,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand.
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
 

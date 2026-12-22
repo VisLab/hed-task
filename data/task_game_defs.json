@@ -753,9 +753,29 @@
       "boundary": "The answer has to be worked out; it cannot be read off the stimulus by a rule.",
       "rules": [
         {
+          "rule": "what_is_produced",
+          "question": "What does the player produce?",
+          "default": "one_answer",
+          "values": [
+            {
+              "value": "one_answer",
+              "definition": "One answer per problem: the word that links three words, the result of a sum, the piece that completes a matrix, where a character will look. The form of the answer - picked from options, a number, the player's own words - is in the list of answers."
+            },
+            {
+              "value": "many_answers",
+              "definition": "As many different answers as possible within a limit (all the words that start with a letter)."
+            },
+            {
+              "value": "move_sequence",
+              "definition": "A series of moves that changes the state of the problem toward a goal (moving discs between pegs)."
+            }
+          ]
+        },
+        {
           "rule": "answer_form",
           "question": "What does the player produce?",
           "default": "single_answer",
+          "replaced_by_answers": true,
           "values": [
             {
               "value": "single_answer",

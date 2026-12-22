@@ -15,7 +15,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: A rule is hidden and one example that fits it is given. The participant proposes items and is told after each whether it fits the rule. The participant states the rule.
 - Compares: Items the participant expects to fit against items expected not to fit, and their relation to finding the rule.
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
-- Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-single-answer">single answer</a>
+- What is produced: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one answer</a>
 - Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-try-and-feedback">try and feedback</a>
 - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
 - What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-hidden-rule">hidden rule</a>
@@ -46,6 +46,7 @@ The forms of the task that studies use, each described in full.
 
 The variation also has, beyond the base form:
 
+- <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand. This is the stated rule; each number triple proposed on the way is also written down.
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>

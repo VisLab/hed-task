@@ -69,6 +69,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-cause-outcome-prediction"></span>Cause-Outcome Prediction
   - Before each outcome is shown, the participant predicts whether it will occur and is then told what happened. Afterwards they also rate how strongly the cause produces the outcome.
   - - Compares: Predictions and ratings across conditions that differ in how often the outcome follows the cause.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
     - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-study-then-test">study then test</a> (A rating of how strongly the cause produces the outcome follows the predictions)
@@ -76,27 +77,32 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-feedback-vs-observation-learning"></span>Feedback vs. Observation Learning
   - In one version the participant predicts each outcome and is told whether it was right. In the other, each card set is shown together with its outcome and the participant only watches. Both versions are then tested without feedback.
   - - Compares: Test accuracy after learning by feedback against after learning by observation.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand. When learning is by watching, a category is asked for only in the test afterwards.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
 * - <span id="variation-information-integration-category-learning"></span>Information-Integration Category Learning
   - The stimuli are shapes that vary continuously on two or more dimensions, and the category depends on combining the dimensions in a way that cannot be put into a rule. The participant learns it from feedback.
   - - Compares: Learning of categories defined by combining dimensions against categories defined by a single dimension.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 * - <span id="variation-rule-based-category-learning-comparison"></span>Rule-Based Category Learning (comparison)
   - The stimuli are shapes that vary on several continuous dimensions, and the category is fixed by one dimension alone, so the participant can find the rule by testing hypotheses from the feedback.
   - - Compares: Learning of categories defined by a single dimension against categories defined by combining dimensions.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
     - Also engages: [Hypothesis testing](../processes/reasoning_and_problem_solving.md#hed-hypothesis-testing)
 * - <span id="variation-transfer-test-variants"></span>Transfer Test Variants
   - After learning, a test phase shows card combinations that were never seen in training, or the trained cards with their outcome links reversed.
   - - Compares: Accuracy on new or reversed combinations against trained combinations.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
 * - <span id="variation-weather-prediction"></span>Weather Prediction
   - Each trial shows one to three of four cards, and the participant predicts rain or sunshine and is told whether the prediction was right. Each card is linked to the outcome with a fixed probability, so no card set predicts the outcome perfectly.
   - - Compares: Accuracy for card sets that predict the outcome strongly against weakly, over the course of learning.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 ```

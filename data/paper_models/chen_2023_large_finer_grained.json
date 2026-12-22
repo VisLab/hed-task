@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Chen, J., Wang, X., Huang, C., Hu, X., Shen, X., & Zhang, D. (2023). A large finer-grained affective computing EEG dataset. Scientific Data, 10, 740.",
     "doi": "10.1038/s41597-023-02650-w",
@@ -267,6 +267,132 @@
           "reasoning": "Every clip is rated, so every stimulus is a target stimulus."
         }
       },
+      "answers": [
+        {
+          "answer": {
+            "value": "main_answer",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
+                "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+              }
+            ],
+            "reasoning": "The ratings of what the clip made the participant feel are the estimate that the rule asks for."
+          },
+          "form": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
+                "quote": "Subjects provided ratings on a continuous scale of 0"
+              }
+            ],
+            "reasoning": "Each item is rated on a continuous scale from 0 to 7."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
+                "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+              }
+            ],
+            "reasoning": "The ratings follow every clip."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
+                "quote": "The meaning of the 12 items was explained to the subjects before the experiment."
+              }
+            ],
+            "reasoning": "The items to rate were explained before the experiment."
+          },
+          "note": "Ten ratings after each clip: eight emotions, valence and arousal."
+        },
+        {
+          "answer": {
+            "value": "opinion_of_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
+                "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+              }
+            ],
+            "reasoning": "Liking is what the participant thinks of the clip, with no correct answer. Familiarity is about the clip as well and has no label of its own."
+          },
+          "form": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
+                "quote": "Subjects provided ratings on a continuous scale of 0"
+              }
+            ],
+            "reasoning": "Each item is rated on a continuous scale from 0 to 7."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
+                "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+              }
+            ],
+            "reasoning": "The ratings follow every clip."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
+                "quote": "The meaning of the 12 items was explained to the subjects before the experiment."
+              }
+            ],
+            "reasoning": "The items to rate were explained before the experiment."
+          },
+          "note": "Liking and familiarity of the clip."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -721,10 +847,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "variant",
+        "relation": "new_variant",
         "hedtsk_id": "hedtsk_affective_stimulus_rating",
         "hedvar_id": "hedvar_affective_stimulus_rating__film_clips",
-        "note": "Matched 2026-12-21 (provisional) to the Film Clip Rating form of the Affective Stimulus Rating Task, made that day for rated emotional material: the game is respond_to_rule with rule_asks estimate, a rating of the emotion each clip caused. From 2026-12-18 to 2026-12-21 the relation was new_task to hedtsk_affective_picture_viewing; before 2026-12-18 it was base_form of that task."
+        "note": "Matched 2026-12-21 (provisional) to the Film Clip Rating form of the Affective Stimulus Rating Task, made that day for rated emotional material: the game is respond_to_rule with rule_asks estimate, a rating of the emotion each clip caused. From 2026-12-18 to 2026-12-21 the relation was new_task to hedtsk_affective_picture_viewing; before 2026-12-18 it was base_form of that task. The relation is new_variant since 2026-12-22 (provisional): the participant also rates liking and familiarity of the clip, which the Film Clip Rating form does not ask."
       },
       "processes": [
         {
@@ -825,12 +951,12 @@
         "reasoning": "The participant completes arithmetic problems and accuracy is recorded, so an answer is worked out and checked. What the problems were and how the answer was given are not stated."
       },
       "rules": {
-        "answer_form": {
-          "value": "single_answer",
+        "what_is_produced": {
+          "value": "one_answer",
           "basis": "assumed",
           "fit": "exact",
           "evidence": [],
-          "reasoning": "The paper does not say how an answer was given; answering each problem is taken to be giving its result, the default."
+          "reasoning": "The paper does not say what an answer was; one result for each problem is taken, the default."
         },
         "attempts": {
           "value": "single_attempt",
@@ -872,6 +998,64 @@
           "reasoning": "Arithmetic problems: the result of operations the participant already knows."
         }
       },
+      "answers": [
+        {
+          "answer": {
+            "value": "main_answer",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
+                "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
+              }
+            ],
+            "reasoning": "The answer to each problem is the game's own answer; no other answer is described."
+          },
+          "form": {
+            "value": "number",
+            "basis": "assumed",
+            "fit": "exact",
+            "evidence": [],
+            "reasoning": "The paper does not say how an answer was given; answering each problem is taken to be giving its result."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
+                "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
+              }
+            ],
+            "reasoning": "Each problem is answered within 4 s or skipped."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
+                "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
+              }
+            ],
+            "reasoning": "A problem has to be answered within 4 s, so the participant had to know beforehand how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

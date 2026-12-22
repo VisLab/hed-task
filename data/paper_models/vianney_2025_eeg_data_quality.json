@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Vianney, J.-M., Swaminathan, S., Newson, J. J., Parameshwaran, D., Subramaniyam, N. P., Roy, S. S., Machunda, R., Sapuli, A., Pramanik, S., Kumar, J. V. A., Tiwari, P., Mathuram, G. N. M., Bembeleza, L. B., Laiser, J. P., Luhwago, W. J., Maduka, T. P., Mollel, J. O., Mollel, N. G., Mugizi, A. A., Mwamakula, I. L., Rweyemamu, R. E., Samweli, U. F., Simpito, J. I., Shirima, K. E., Anbalagan, A., Arumugam, S. K., Dhanapal, V., Gunasekaran, K., Kashyap, N., Kumar, D., Pandey, D., Pandey, P., Panneerselvam, A., Rai, S., Rajendran, P., Sekar, S., Sivalingam, O., Soni, P., Soni, P., & Thiagarajan, T. C. (2025). EEG Data Quality in Large-Scale Field Studies in India and Tanzania. eNeuro, 12(7), ENEURO.0006-25.2025.",
     "doi": "10.1523/ENEURO.0006-25.2025",
@@ -169,6 +169,7 @@
         "reasoning": "The participant is asked to sit quietly with the eyes closed or open for 3 minutes each, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold a state. The recording is instructed rest at a field site, not a ward recording without instruction, so it is not Be observed. No fixation mark is shown in the eyes-open part, so it is not Fixate either."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -583,8 +584,8 @@
         "reasoning": "The paper names the task only as Raven's progressive matrices. In that task the answer to each item has to be worked out by finding the rules of the pattern, which is Solve a puzzle, the game type of the catalog task. The paper does not describe the items or the answer format."
       },
       "rules": {
-        "answer_form": {
-          "value": "choose_among_options",
+        "what_is_produced": {
+          "value": "one_answer",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -594,7 +595,7 @@
               "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
             }
           ],
-          "reasoning": "The paper names only Raven's progressive matrices, whose items ask the participant to pick the missing piece from alternatives; the answer format itself is not described."
+          "reasoning": "Each item of Raven's progressive matrices has one answer, the missing piece."
         },
         "attempts": {
           "value": "single_attempt",
@@ -630,6 +631,70 @@
           "reasoning": "Each Raven's item is solved by finding the rules that change the pattern from cell to cell."
         }
       },
+      "answers": [
+        {
+          "answer": {
+            "value": "main_answer",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Field EEG protocol and data quality monitoring",
+                "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+              }
+            ],
+            "reasoning": "The piece picked for each item is the game's own answer; no other answer is described."
+          },
+          "form": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Field EEG protocol and data quality monitoring",
+                "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+              }
+            ],
+            "reasoning": "The paper names only Raven's progressive matrices, whose items ask the participant to pick the missing piece from alternatives; the answer format itself is not described."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": "The number of alternatives is not given."
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Field EEG protocol and data quality monitoring",
+                "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+              }
+            ],
+            "reasoning": "Each Raven's item is answered before the next."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Field EEG protocol and data quality monitoring",
+                "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
+              }
+            ],
+            "reasoning": "Picking the missing piece has to be explained before the first item; the paper does not describe the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

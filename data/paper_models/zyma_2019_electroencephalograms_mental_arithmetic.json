@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Zyma, I., Tukaev, S., Seleznov, I., Kiyono, K., Popov, A., Chernykh, M., & Shpenkov, O. (2019). Electroencephalograms during Mental Arithmetic Task Performance. Data, 4(1), 14.",
     "doi": "10.3390/data4010014",
@@ -134,8 +134,8 @@
         "reasoning": "Each result has to be worked out by calculation, and the final result is reported and scored against the correct value, so the job is to solve a problem. The counting is silent while it runs, but because the answer is reported and scored this is not Imagine performing an action, whose boundary sends reported and scored answers to Solve a puzzle."
       },
       "rules": {
-        "answer_form": {
-          "value": "single_answer",
+        "what_is_produced": {
+          "value": "one_answer",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
@@ -187,6 +187,64 @@
           "reasoning": "Repeated subtraction: the result of operations the participant already knows."
         }
       },
+      "answers": [
+        {
+          "answer": {
+            "value": "main_answer",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Section 3.3, Good/Bad Counters Selection",
+                "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
+              }
+            ],
+            "reasoning": "The number reached is the game's own answer; no other answer is described."
+          },
+          "form": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Section 3.3, Good/Bad Counters Selection",
+                "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
+              }
+            ],
+            "reasoning": "The participant reports the number reached."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Section 3.3, Good/Bad Counters Selection",
+                "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
+              }
+            ],
+            "reasoning": "The result is reported once, after the 4 min of silent subtraction."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [],
+            "reasoning": "The instructions the paper describes are about how to count; whether they said that the result would be asked for is not stated."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -671,6 +729,7 @@
         "reasoning": "Nothing is presented and nothing is reported; keeping still and relaxed with eyes closed is the whole job."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

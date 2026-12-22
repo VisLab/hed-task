@@ -86,6 +86,7 @@ Every variation listed here also has, beyond the base form:
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a number, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-iterated-pd-repeated-games"></span>Iterated PD (Repeated Games)
   - The same two players choose repeatedly and see each other's past choices after every round, so strategies that depend on the partner's earlier choices become possible.
@@ -94,6 +95,7 @@ Every variation listed here also has, beyond the base form:
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 * - <span id="variation-multiplayer-public-goods-version"></span>Multiplayer/Public Goods Version
@@ -104,6 +106,7 @@ Every variation listed here also has, beyond the base form:
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
     - Transfer transformation: <a href="vocabulary.html#rule-interact-with-agent-transfer-transformation-multiplied">multiplied</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a number, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-one-shot-prisoner-s-dilemma"></span>One-Shot Prisoner's Dilemma
   - Two players choose at the same time, without knowing the other's choice, whether to cooperate or defect, once. Mutual cooperation pays moderately, mutual defection pays little, and defecting against a cooperator pays the most.
@@ -112,6 +115,7 @@ Every variation listed here also has, beyond the base form:
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-optional-prisoner-s-dilemma"></span>Optional Prisoner's Dilemma
   - Each player may opt out for a guaranteed small payoff, and those who play make the usual choice between cooperating and defecting.
@@ -121,6 +125,7 @@ Every variation listed here also has, beyond the base form:
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 3 categories, on each item; the player is told beforehand. Cooperate, defect or opt out.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-pd-against-computer-opponents"></span>PD against Computer Opponents
   - The other player is a program that follows a fixed strategy, such as always cooperate, always defect or tit-for-tat, and the participant may or may not be told that it is a program.
@@ -129,6 +134,7 @@ Every variation listed here also has, beyond the base form:
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-computer">computer</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-pd-with-punishment-option"></span>PD with Punishment Option
   - After the choices are revealed, a player or an observing third party can pay from their own money to reduce a defector's earnings.
@@ -137,6 +143,7 @@ Every variation listed here also has, beyond the base form:
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand. After the choices are shown, a player or an onlooker may also pay to reduce a defector's earnings.
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
 * - <span id="variation-pd-with-reputation-information"></span>PD with Reputation Information
   - Before choosing, the participant is shown how often the current partner cooperated in earlier games with other people.
@@ -145,6 +152,7 @@ Every variation listed here also has, beyond the base form:
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-sequential-pd"></span>Sequential PD
   - One player chooses first, and the second player sees that choice before choosing to cooperate or defect.
@@ -153,6 +161,7 @@ Every variation listed here also has, beyond the base form:
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 ```
 

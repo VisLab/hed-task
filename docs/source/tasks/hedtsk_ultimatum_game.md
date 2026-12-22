@@ -81,6 +81,7 @@ Every variation listed here also has, beyond the base form:
     - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand. This is the responder's answer; the proposer's answer is the amount offered.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 * - <span id="variation-multi-round-ultimatum"></span>Multi-Round Ultimatum
@@ -89,6 +90,7 @@ Every variation listed here also has, beyond the base form:
     - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand. This is the responder's answer; the proposer's answer is the amount offered.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
@@ -98,6 +100,7 @@ Every variation listed here also has, beyond the base form:
     - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand. This is the responder's answer; the proposer's answer is the amount offered.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-proposer-competition"></span>Proposer Competition
@@ -106,6 +109,7 @@ Every variation listed here also has, beyond the base form:
     - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a number, on each item; the player is told beforehand. This is a proposer's answer; the responder accepts one offer or none.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-strategy-method"></span>Strategy Method
@@ -114,6 +118,7 @@ Every variation listed here also has, beyond the base form:
     - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand. Asked for each possible offer before the real one is seen; in some studies the participant names the lowest acceptable offer instead.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-third-party-punishment"></span>Third-Party Punishment
@@ -122,6 +127,7 @@ Every variation listed here also has, beyond the base form:
     - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a number, on each item; the player is told beforehand. The onlooker says how much to pay to reduce the proposer's earnings.
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-ultimatum-with-earned-vs-windfall-endowment"></span>Ultimatum with Earned vs. Windfall Endowment
@@ -130,6 +136,7 @@ Every variation listed here also has, beyond the base form:
     - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
     - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
     - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand. This is the responder's answer; the proposer's answer is the amount offered.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 ```

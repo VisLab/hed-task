@@ -80,6 +80,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Staying on a tree as it yields less against leaving for a new one.
     - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>
@@ -91,6 +92,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Choices of a harder n-back level against an easier one as the reward for the easier one changes.
     - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>
@@ -103,6 +105,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Choices of the option with more task switches against the option with fewer.
     - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
     - What: <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>
@@ -114,6 +117,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: The reward at which the hard and the easy option are chosen equally often, at each effort level.
     - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>
@@ -125,6 +129,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Willingness to squeeze harder for a larger reward against squeezing less for a smaller one.
     - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand. Accept or reject one offer, or choose between two offers.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>
@@ -136,6 +141,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Continued responding at higher response requirements against giving up at lower ones.
     - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>, <a href="vocabulary.html#motivator-what-food">food</a>, <a href="vocabulary.html#motivator-what-points">points</a>
@@ -147,6 +153,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Choices of the hard, larger-reward option against the easy, small-reward option as the reward and its probability change.
     - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - What: <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>

@@ -891,12 +891,12 @@ Base game `solve_problem[what_is_worked_out=mental_state]`. *What must the playe
 
 - <a href="hedtsk_false_belief.html#variation-unexpected-transfer-story">Unexpected-Transfer Story</a>
 - <a href="hedtsk_false_belief.html#variation-cartoon-story-vignette-tasks">Cartoon/Story Vignette Tasks</a>
-- <a href="hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a> - another game: answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a> (base: single answer)
+- <a href="hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a>
 - <a href="hedtsk_false_belief.html#variation-competitive-false-belief-deception">Competitive False Belief (Deception)</a> - another game: combined with <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (chained)
 
 ### [Matrix Reasoning](hedtsk_ravens_progressive_matrices.md)
 
-Base game `solve_problem[answer_form=choose_among_options]`. *What does the player produce?* The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer).
+Base game `solve_problem`. Every rule takes the default of the game type.
 
 - <a href="hedtsk_ravens_progressive_matrices.html#variation-standard-progressive-matrices">Standard Progressive Matrices</a>
 - <a href="hedtsk_ravens_progressive_matrices.html#variation-colored-progressive-matrices-cpm">Colored Progressive Matrices (CPM)</a>
@@ -908,7 +908,7 @@ Base game `solve_problem[what_is_worked_out=result_of_operations]`. *What must t
 
 - <a href="hedtsk_mental_arithmetic.html#variation-visual-mental-arithmetic">Visual Mental Arithmetic</a>
 - <a href="hedtsk_mental_arithmetic.html#variation-serial-subtraction">Serial Subtraction</a> - another game: problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-held-in-mind">held in mind</a> (base: stays in view)
-- <a href="hedtsk_mental_arithmetic.html#variation-answer-verification">Answer Verification</a> - another game: answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a> (base: single answer)
+- <a href="hedtsk_mental_arithmetic.html#variation-answer-verification">Answer Verification</a>
 - <a href="hedtsk_mental_arithmetic.html#variation-arithmetic-under-time-pressure-and-evaluation">Arithmetic under Time Pressure and Evaluation</a>
 - <a href="hedtsk_mental_arithmetic.html#variation-spoken-problems">Spoken Problems</a> - another game: problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-held-in-mind">held in mind</a> (base: stays in view)
 
@@ -928,7 +928,7 @@ Base game `solve_problem[attempts=try_and_feedback]`. *Does the player get feedb
 
 ### [Tower](hedtsk_tower.md)
 
-Base game `solve_problem[answer_form=move_sequence,what_is_worked_out=plan_to_goal]`. *What does the player produce?* A series of moves that changes the state of the problem toward a goal (moving discs between pegs). *What must the player find?* A path from a start state to a goal state under constraints on the moves, usually in as few moves as possible.
+Base game `solve_problem[what_is_produced=move_sequence,what_is_worked_out=plan_to_goal]`. *What does the player produce?* A series of moves that changes the state of the problem toward a goal (moving discs between pegs). *What must the player find?* A path from a start state to a goal state under constraints on the moves, usually in as few moves as possible.
 
 - <a href="hedtsk_tower.html#variation-tower-of-london">Tower of London</a>
 - <a href="hedtsk_tower.html#variation-tower-of-london-freiburg-tol-f">Tower of London - Freiburg (TOL-F)</a>
@@ -938,7 +938,7 @@ Base game `solve_problem[answer_form=move_sequence,what_is_worked_out=plan_to_go
 
 ### [Verbal Fluency](hedtsk_verbal_fluency.md)
 
-Base game `solve_problem[answer_form=many_answers,what_is_worked_out=items_meeting_constraint]`. *What does the player produce?* As many different answers as possible within a limit (all the words that start with a letter). *What must the player find?* Items that fit a given constraint (words that start with a letter, members of a category, designs on a grid).
+Base game `solve_problem[what_is_produced=many_answers,what_is_worked_out=items_meeting_constraint]`. *What does the player produce?* As many different answers as possible within a limit (all the words that start with a letter). *What must the player find?* Items that fit a given constraint (words that start with a letter, members of a category, designs on a grid).
 
 - <a href="hedtsk_verbal_fluency.html#variation-letter-fluency">Letter Fluency</a>
 - <a href="hedtsk_verbal_fluency.html#variation-semantic-category-fluency">Semantic / Category Fluency</a>
@@ -948,7 +948,7 @@ Base game `solve_problem[answer_form=many_answers,what_is_worked_out=items_meeti
 
 ### [Wason Selection](hedtsk_wason_selection.md)
 
-Base game `solve_problem[answer_form=choose_among_options,what_is_worked_out=test_of_rule]`. *What does the player produce?* The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer). *What must the player find?* Which evidence would show a stated rule true or false (which cards must be turned over).
+Base game `solve_problem[what_is_worked_out=test_of_rule]`. *What must the player find?* Which evidence would show a stated rule true or false (which cards must be turned over).
 
 - <a href="hedtsk_wason_selection.html#variation-abstract-selection">Abstract Selection</a>
 - <a href="hedtsk_wason_selection.html#variation-social-contract-versions">Social Contract Versions</a>
