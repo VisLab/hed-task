@@ -71,7 +71,7 @@ Every variation listed here also has, beyond the base form:
     Cognitive Atlas: [adaptive n-back task](https://www.cognitiveatlas.org/task/id/trm_56674133b666c)
   - Letters appear one at a time and the participant presses a key whenever a letter matches the one n back. Between blocks n goes up after a block done well and down after a block done poorly, to keep each participant near a set level of accuracy.
   - - Compares: Blocks at a level of n that follows the participant's performance against blocks at a fixed n.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -80,7 +80,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-auditory-n-back"></span>Auditory N-Back
   - Tones or spoken letters are heard one at a time. The participant presses a key whenever the current one is the same as the one n steps back.
   - - Compares: Sounds that match the one n back against sounds that do not.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -89,7 +89,8 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-dual-n-back"></span>Dual N-Back
   - On every trial a square appears at one of several places on a grid and a letter is spoken. The participant responds separately when the position is the one shown n trials back and when the letter is the one spoken n trials back.
   - - Compares: Positions and letters that match the item n back against those that do not, at different levels of n.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand. Two answers on each trial, one for the position and one for the letter.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. Whether the position matches the one shown n trials back.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. Whether the letter matches the one spoken n trials back.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -98,7 +99,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-emotional-n-back"></span>Emotional N-Back
   - Emotional faces or words appear one at a time. The participant presses a key whenever the current one matches the one n steps back, in who it is or in the expression it shows.
   - - Compares: Emotional faces or words that match the one n back against those that do not.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -111,7 +112,7 @@ Every variation listed here also has, beyond the base form:
     Cognitive Atlas: [object n-back](https://www.cognitiveatlas.org/task/id/trm_4ebd477ab5a11)
   - Unnameable patterns appear one at a time, so they cannot be rehearsed in words. The participant presses a key whenever the pattern matches the one n steps back.
   - - Compares: Patterns that match the one n back against patterns that do not.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -120,7 +121,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-identical-pairs-cpt"></span>Identical Pairs CPT
   - Digits or shapes appear one at a time. The participant presses a key whenever an item is identical to the one just before it, so each item is compared with the previous one.
   - - Compares: Items identical to the one before against items that differ from it.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -130,7 +131,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-letter-n-back"></span>Letter N-Back
   - Letters appear one at a time. The participant presses a key whenever the letter on the screen is the same as the one shown n letters earlier, for example two back, and does not respond otherwise.
   - - Compares: Letters that match the one n back against letters that do not, at different levels of n.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -141,7 +142,7 @@ Every variation listed here also has, beyond the base form:
     Cognitive Atlas: [spatial n-back task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949df1)
   - A square appears at one grid position after another. The participant presses a key whenever the square is at the same position as n steps earlier.
   - - Compares: Positions that match the one n back against positions that do not.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>

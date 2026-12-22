@@ -67,14 +67,7 @@
       "rules": {},
       "answers": [
         {
-          "answer": {
-            "value": "",
-            "basis": "",
-            "fit": "",
-            "evidence": [],
-            "reasoning": ""
-          },
-          "form": {
+          "game_answer": {
             "value": "",
             "basis": "",
             "fit": "",

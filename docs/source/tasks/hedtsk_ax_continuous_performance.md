@@ -54,7 +54,7 @@ The forms of the task that studies use, each described in full.
 
 The variation also has, beyond the base form:
 
-- <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>

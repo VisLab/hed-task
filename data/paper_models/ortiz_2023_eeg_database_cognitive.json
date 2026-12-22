@@ -885,20 +885,7 @@
       },
       "answers": [
         {
-          "answer": {
-            "value": "main_answer",
-            "basis": "inferred",
-            "fit": "exact",
-            "evidence": [
-              {
-                "source": "paper",
-                "where": "Methods, Experience protocol",
-                "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving. The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number (typically between 5 and 10, but it was adjusted for every subject). Instructions were also given by voice command."
-              }
-            ],
-            "reasoning": "The running result of the subtraction is the game's own answer, although the participant keeps the result to themselves."
-          },
-          "form": {
+          "game_answer": {
             "value": "number",
             "basis": "inferred",
             "fit": "exact",
@@ -909,7 +896,7 @@
                 "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving. The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number (typically between 5 and 10, but it was adjusted for every subject). Instructions were also given by voice command."
               }
             ],
-            "reasoning": "The form the count would have aloud; the count is silent and nothing in the paper says it was said, recorded or scored."
+            "reasoning": "The running result of the subtraction is the game's own answer, although the participant keeps the result to themselves. The form the count would have aloud; the count is silent and nothing in the paper says it was said, recorded or scored."
           },
           "options": {
             "value": "",

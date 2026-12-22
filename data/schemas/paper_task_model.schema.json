@@ -416,7 +416,7 @@
         },
         "answers": {
           "type": "array",
-          "description": "The answers the task asks of the participant, one entry for each answer (provisional; template version 0.8). An entry without the key has not been filled. The values are those of the `answers` section of data/task_game_defs.json.",
+          "description": "The answers the task asks of the participant, one line for each answer (the shape is decided, the values are provisional; template version 0.8). An entry without the key has not been filled. The values are those of the `answers` section of data/task_game_defs.json.",
           "items": {
             "$ref": "#/definitions/asked_answer"
           }
@@ -946,18 +946,34 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
-        "answer",
-        "form",
         "options",
         "when",
         "told",
         "note"
       ],
       "properties": {
-        "answer": {
+        "game_answer": {
           "$ref": "#/definitions/answer_one"
         },
-        "form": {
+        "own_state": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "opinion_of_item": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "expectation": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "confidence_in_own_answer": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "clarity_of_own_perception": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "prediction_of_own_memory": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "content_presented": {
           "$ref": "#/definitions/answer_one"
         },
         "options": {
@@ -976,9 +992,52 @@
         },
         "note": {
           "type": "string",
-          "description": "What the five parts cannot say, or empty."
+          "description": "What the other parts cannot say, or empty. With several game answers: which answer the line is."
         }
-      }
+      },
+      "description": "Exactly one of the label keys: the label says which answer the line is, and the value is the form of the answer.",
+      "oneOf": [
+        {
+          "required": [
+            "game_answer"
+          ]
+        },
+        {
+          "required": [
+            "own_state"
+          ]
+        },
+        {
+          "required": [
+            "opinion_of_item"
+          ]
+        },
+        {
+          "required": [
+            "expectation"
+          ]
+        },
+        {
+          "required": [
+            "confidence_in_own_answer"
+          ]
+        },
+        {
+          "required": [
+            "clarity_of_own_perception"
+          ]
+        },
+        {
+          "required": [
+            "prediction_of_own_memory"
+          ]
+        },
+        {
+          "required": [
+            "content_presented"
+          ]
+        }
+      ]
     }
   }
 }

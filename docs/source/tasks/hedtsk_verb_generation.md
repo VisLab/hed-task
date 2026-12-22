@@ -68,17 +68,17 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-covert-verb-generation"></span>Covert Verb Generation
   - The verb is thought of but not spoken, and a key press marks when it has come to mind, so that speech movements do not disturb recording in the scanner.
   - - Compares: Time to a thought verb for nouns with many competing associates against nouns with few.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand. The verb is not said aloud; a key press marks when the verb has come to mind.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The verb is not said aloud; a key press marks when the verb has come to mind.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
 * - <span id="variation-overt-verb-generation"></span>Overt Verb Generation
   - A concrete noun is shown or heard and the participant says aloud a verb that goes with it, such as 'hit' for 'hammer', as quickly as possible.
   - - Compares: Verbs for nouns with many competing associates against verbs for nouns with few, in speed and choice.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
 * - <span id="variation-written-verb-generation"></span>Written Verb Generation
   - The verb is typed or written instead of spoken.
   - - Compares: Written verbs for nouns with many competing associates against nouns with few.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
 ```
 

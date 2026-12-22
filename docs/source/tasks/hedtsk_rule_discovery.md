@@ -46,7 +46,8 @@ The forms of the task that studies use, each described in full.
 
 The variation also has, beyond the base form:
 
-- <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand. This is the stated rule; each number triple proposed on the way is also written down.
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. Each number triple the participant proposes to test a guess.
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The rule, stated when the participant is sure of it.
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>

@@ -911,22 +911,22 @@ the task in one paper gives their values.
 
 ## Answers
 
-The answers a task asks of the player, one entry for each answer. An entry says which answer the entry is, the form the answer is given in, how many categories or scale steps the answer is picked from, when the answer is asked, and whether the player was told beforehand that the answer would be asked. A job that a rule or a combined game already states - the judgment made at study, the answers of a combined game - is not repeated in the list.
+The answers a task asks of the player, one line for each answer. A line starts with the label of the answer as its key and the form the answer is given in as the value of that key, such as `game_answer`: `categories`. The label says which answer the line is. The other keys say how many categories or scale steps the answer is picked from, when the answer is asked, and whether the player was told beforehand that the answer would be asked. A job that a rule or a combined game already states - the judgment made at study, the answers of a combined game - is not repeated in the list.
 
-<span id="answer-answer"></span>**Which answer is this?** Key `answer`.
+<span id="answer-label"></span>**Which answer is this? The label is the key of the line, and the form is its value.**
 
 | Value | Definition |
 |---|---|
-| <span id="answer-answer-main-answer"></span>`main_answer` | The game's own answer: the answer that the game type and its rules describe, such as the category in Respond under a rule, the recalled items in Study, then be tested, or the option picked in Choose for a payoff. What kind of answer the main answer is, is read from the game type and its rules. Every other label is written only for an answer beyond the game's own. |
-| <span id="answer-answer-own-state"></span>`own_state` | How the player is right now: mood, pain, craving, sleepiness, how hard the task felt, what the player was thinking. In: a mood rating after each block of pictures. Out: how pleasant a picture is, which is `opinion_of_item`. |
-| <span id="answer-answer-opinion-of-item"></span>`opinion_of_item` | What the player thinks of an item, with no correct answer: how much a picture is liked, how attractive a face is. In: a liking rating of each tune, asked after a memory test of the tunes. Out: how sad a tune made the player feel, which is `own_state`. |
-| <span id="answer-answer-expectation"></span>`expectation` | What the player expects to come next: whether a shock will follow the cue, which outcome a choice will bring. In: a rating on each trial of how likely the shock is. Out: how well the player expects to remember a word later, which is `prediction_of_own_memory`. |
-| <span id="answer-answer-confidence-in-own-answer"></span>`confidence_in_own_answer` | How sure the player is of the answer the player has just given. In: a confidence rating after each count of heartbeats. Out: a rating of how sure the player is that another player's answer was right, which is the main answer of that task. |
-| <span id="answer-answer-clarity-of-own-perception"></span>`clarity_of_own_perception` | How clearly the player saw, heard or felt the stimulus that the player has just answered about. In: a visibility rating after each masked target has been named. Out: a visibility rating that is the only answer of the trial, which is the main answer of that task. |
-| <span id="answer-answer-prediction-of-own-memory"></span>`prediction_of_own_memory` | How well the player expects to remember something later: a judgment of learning for each studied pair, a feeling of knowing for each answer that could not be recalled. Out: how sure the player is of an answer already given, which is `confidence_in_own_answer`. |
-| <span id="answer-answer-content-presented"></span>`content_presented` | What was shown or said: a question about a story, a description of a film. This label is for questions that are not the game's own answer, such as questions the player was not told about. Questions the player was told about are the main answer of Study, then be tested. |
+| <span id="answer-label-game-answer"></span>`game_answer` | The game's own answer: the answer that the game type and its rules describe, such as the category in Respond under a rule, the recalled items in Study, then be tested, or the option picked in Choose for a payoff. What kind of answer the game answer is, is read from the game type and its rules. Every other label is written only for an answer beyond the game's own. |
+| <span id="answer-label-own-state"></span>`own_state` | How the player is right now: mood, pain, craving, sleepiness, how hard the task felt, what the player was thinking. In: a mood rating after each block of pictures. Out: how pleasant a picture is, which is `opinion_of_item`. |
+| <span id="answer-label-opinion-of-item"></span>`opinion_of_item` | What the player thinks of an item, with no correct answer: how much a picture is liked, how attractive a face is. In: a liking rating of each tune, asked after a memory test of the tunes. Out: how sad a tune made the player feel, which is `own_state`. |
+| <span id="answer-label-expectation"></span>`expectation` | What the player expects to come next: whether a shock will follow the cue, which outcome a choice will bring. In: a rating on each trial of how likely the shock is. Out: how well the player expects to remember a word later, which is `prediction_of_own_memory`. |
+| <span id="answer-label-confidence-in-own-answer"></span>`confidence_in_own_answer` | How sure the player is of the answer the player has just given. In: a confidence rating after each count of heartbeats. Out: a rating of how sure the player is that another player's answer was right, which is the game answer of that task. |
+| <span id="answer-label-clarity-of-own-perception"></span>`clarity_of_own_perception` | How clearly the player saw, heard or felt the stimulus that the player has just answered about. In: a visibility rating after each masked target has been named. Out: a visibility rating that is the only answer of the trial, which is the game answer of that task. |
+| <span id="answer-label-prediction-of-own-memory"></span>`prediction_of_own_memory` | How well the player expects to remember something later: a judgment of learning for each studied pair, a feeling of knowing for each answer that could not be recalled. Out: how sure the player is of an answer already given, which is `confidence_in_own_answer`. |
+| <span id="answer-label-content-presented"></span>`content_presented` | What was shown or said: a question about a story, a description of a film. This label is for questions that are not the game's own answer, such as questions the player was not told about. Questions the player was told about are the game answer of Study, then be tested. |
 
-<span id="answer-form"></span>**In what form is the answer given?** Key `form`.
+<span id="answer-form"></span>**In what form is the answer given?**
 
 | Value | Definition |
 |---|---|
@@ -954,7 +954,7 @@ The answers a task asks of the player, one entry for each answer. An entry says 
 | <span id="answer-told-not-told-in-advance"></span>`not_told_in_advance` | The answer was asked without the instructions having mentioned the answer beforehand: a surprise memory test, a rating the instructions never mentioned. A rating asked after every block and never mentioned in the instructions is `not_told_in_advance` each time. |
 | <span id="answer-told-not-stated"></span>`not_stated` | The source does not say whether the player was told. Written in place of a guess, for an answer asked later or when probed. |
 
-**Which game types have a main answer?**
+**Which game types have a game answer?**
 
 - Always: <a href="#game-respond-to-rule">Respond under a rule</a>; <a href="#game-study-then-test">Study, then be tested</a>; <a href="#game-choose-for-payoff">Choose for a payoff</a>; <a href="#game-interact-with-agent">Play against another player</a>; <a href="#game-solve-problem">Solve a puzzle</a>; <a href="#game-answer-questionnaire">Answer a questionnaire</a>; <a href="#game-assess-own-state">Assess your own state</a>.
 - Sometimes: <a href="#game-monitor-self">Monitor yourself</a> (when the rule `answer_asked` is not `none`); <a href="#game-recall-from-life">Recall from life</a>; <a href="#game-imagine-action">Imagine performing an action</a>.

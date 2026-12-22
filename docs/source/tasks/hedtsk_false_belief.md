@@ -69,7 +69,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-adult-false-belief-with-reaction-time"></span>Adult False Belief with Reaction Time
   - Adults read or watch many short scenarios and answer each by pressing one of several keys, so response time as well as accuracy is measured.
   - - Compares: Accuracy and response time for false-belief scenarios against true-belief scenarios.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -78,7 +78,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-cartoon-story-vignette-tasks"></span>Cartoon/Story Vignette Tasks
   - The false-belief story is given as text, speech or a cartoon strip, and the participant answers a question about what the character believes, instead of watching it acted out with props.
   - - Compares: Answers about the character's belief when it is false against when it is true.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; whether the player is told beforehand is not stated.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; whether the player is told beforehand is not stated.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -88,7 +88,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-competitive-false-belief-deception"></span>Competitive False Belief (Deception)
   - The participant plays against a real opponent and wins by planting a false belief in the opponent, for example by pointing to the wrong hiding place, so the answer is a move in a game and not a report.
   - - Compares: Moves that plant a false belief in the opponent against moves that do not.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand. The answer is a move against the opponent, such as pointing to the wrong hiding place.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The answer is a move against the opponent, such as pointing to the wrong hiding place.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
@@ -102,7 +102,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-unexpected-transfer-story"></span>Unexpected-Transfer Story
   - A child is told or shown a story, with pictures or objects, in which a character puts an object in one place and leaves; the object is moved while the character is away, and the child is asked where the character will look for it.
   - - Compares: Answers about where the character will look when the character's belief is false against when it is true.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; whether the player is told beforehand is not stated.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; whether the player is told beforehand is not stated.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>

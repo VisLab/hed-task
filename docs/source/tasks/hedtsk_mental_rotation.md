@@ -72,21 +72,21 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Judgments of items turned through a larger angle against items turned through a smaller angle.
     - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-body-part-rotation-hand-laterality"></span>Body Part Rotation (Hand Laterality)
   - A single picture of a hand in some orientation is classified as a left or a right hand, instead of two pictures being compared as same or mirrored.
   - - Compares: Judgments of hands turned through a larger angle against hands turned through a smaller angle.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-egocentric-vs-allocentric-rotation"></span>Egocentric vs. Allocentric Rotation
   - In one condition the participant imagines turning themselves to a new viewpoint and reports what they would see; in the other they imagine the object turning while they stay still.
   - - Compares: Judgments when imagining oneself turning against judgments when imagining the object turning.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Also engages: [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
@@ -94,7 +94,7 @@ Every variation listed here also has, beyond the base form:
   - While judging, the participant turns a handle or rotates a hand in the same or the opposite direction as the imagined rotation.
   - - Compares: Judgments when the hand turns the same way as the imagined rotation against when it turns the opposite way.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>
     - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-produce-movement">produce movement</a> (A hand movement is made while the rotation judgment is formed)
@@ -103,21 +103,21 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Judgments of figures turned through a larger angle against figures turned through a smaller angle.
     - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-paired-block-figure-rotation"></span>Paired Block-Figure Rotation
   - Two figures, usually 3D block shapes, are shown side by side at different orientations; the participant presses a key to say whether they are the same figure turned or mirror images of each other.
   - - Compares: Judgments of pairs turned through a larger angle against pairs turned through a smaller angle.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-virtual-reality-mental-rotation"></span>Virtual Reality Mental Rotation
   - The objects are shown in stereoscopic 3D through a head-mounted display and may be walked around or handled; the participant still judges whether they are the same or mirror images.
   - - Compares: Judgments of objects turned through a larger angle against objects turned through a smaller angle, seen in virtual reality.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-handheld-controller">handheld controller</a>
     - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>

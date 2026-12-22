@@ -62,7 +62,7 @@ The forms of the task that studies use, each described in full.
   - A problem is shown together with an answer, such as 47 + 38 = 85, and the participant says whether the shown answer is right or wrong instead of producing it.
   - - Compares: Problems shown with a true answer against problems shown with a false answer.
     - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -71,7 +71,7 @@ The forms of the task that studies use, each described in full.
   - Problems are given under a tight time limit; the participant gets feedback on errors and is watched by an observer or shown how other people scored, in order to put them under stress.
   - - Compares: Arithmetic under time pressure and evaluation against the same arithmetic without them.
     - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a number, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
@@ -82,7 +82,7 @@ The forms of the task that studies use, each described in full.
   - The participant is given a starting number and a step, for example 1,022 and 7, and counts down aloud by that step, as fast and as accurately as they can, for a block of time while an examiner notes the errors. Only the starting number is presented.
   - - Compares: Counting down in hard steps (such as 7) against easy steps (such as 1 or 2).
     - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-held-in-mind">held in mind</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a number, on each item; the player is told beforehand. Each result is said aloud as the participant counts down.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. Each result is said aloud as the participant counts down.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -91,7 +91,7 @@ The forms of the task that studies use, each described in full.
   - Each problem is read aloud to the participant, who works out the answer in their head and gives it, so the numbers have to be kept in mind while they are being calculated.
   - - Compares: Larger or harder problems against smaller or easier ones, heard instead of seen.
     - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-held-in-mind">held in mind</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a number, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
@@ -99,7 +99,7 @@ The forms of the task that studies use, each described in full.
   - Arithmetic problems such as 47 + 38 appear one at a time. The participant works out each answer in their head and gives it, at their own pace.
   - - Compares: Larger or harder problems against smaller or easier problems.
     - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a number, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>

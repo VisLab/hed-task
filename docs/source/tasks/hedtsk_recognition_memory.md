@@ -95,7 +95,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
     - Also engages: [Recollection](../processes/long_term_memory.md#hed-recollection), [Familiarity](../processes/long_term_memory.md#hed-familiarity), [Retrieval](../processes/long_term_memory.md#hed-retrieval), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
@@ -107,7 +107,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 3 categories, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
     - Also engages: [Face identity recognition](../processes/face_and_object_perception.md#hed-face-identity-recognition), [Face perception](../processes/face_and_object_perception.md#hed-face-perception), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception), [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
@@ -121,7 +121,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 3 categories, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
@@ -134,7 +134,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 3 categories, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory), [Familiarity](../processes/long_term_memory.md#hed-familiarity)
@@ -148,7 +148,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
     - Also engages: [Recollection](../processes/long_term_memory.md#hed-recollection), [Familiarity](../processes/long_term_memory.md#hed-familiarity), [Retrieval](../processes/long_term_memory.md#hed-retrieval), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
@@ -160,7 +160,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
     - Also engages: [Recollection](../processes/long_term_memory.md#hed-recollection), [Familiarity](../processes/long_term_memory.md#hed-familiarity), [Retrieval](../processes/long_term_memory.md#hed-retrieval), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
@@ -172,7 +172,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
     - Also engages: [Recollection](../processes/long_term_memory.md#hed-recollection), [Familiarity](../processes/long_term_memory.md#hed-familiarity), [Retrieval](../processes/long_term_memory.md#hed-retrieval), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
@@ -184,7 +184,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 3 categories, asked later; the player is not told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is not told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
@@ -197,7 +197,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 3 categories, asked later; the player is not told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is not told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory), [Familiarity](../processes/long_term_memory.md#hed-familiarity)
@@ -209,7 +209,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 3 categories, asked later; the player is not told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is not told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory), [Familiarity](../processes/long_term_memory.md#hed-familiarity)
@@ -221,7 +221,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 3 categories, asked later; the player is not told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is not told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory), [Familiarity](../processes/long_term_memory.md#hed-familiarity)
@@ -233,7 +233,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 3 categories, asked later; the player is not told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is not told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory), [Familiarity](../processes/long_term_memory.md#hed-familiarity), [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
@@ -245,7 +245,7 @@ Every variation listed here also has, beyond the base form:
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
     - Also engages: [Recollection](../processes/long_term_memory.md#hed-recollection), [Familiarity](../processes/long_term_memory.md#hed-familiarity), [Retrieval](../processes/long_term_memory.md#hed-retrieval), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)

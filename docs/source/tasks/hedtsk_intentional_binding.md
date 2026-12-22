@@ -71,7 +71,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-interval-estimation-method"></span>Interval Estimation Method
   - No clock is shown. After each key press and tone, the participant estimates or reproduces the time between them.
   - - Compares: The judged interval between a voluntary press and its tone against the interval actually used.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a place on a continuous scale, on each item; the player is told beforehand. The interval is estimated or reproduced.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a place on a continuous scale, on each item; the player is told beforehand. The interval is estimated or reproduced.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
@@ -80,7 +80,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-involuntary-action-control-tms"></span>Involuntary Action Control (TMS)
   - A magnetic pulse to motor cortex makes the participant's finger move, so the movement is not their decision, and a tone follows after a delay. They report the time of the movement or the tone.
   - - Compares: The judged timing of an involuntary movement and its tone against a voluntary one.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a place on a continuous scale, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a place on a continuous scale, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-neuromodulation">neuromodulation</a>
@@ -89,7 +89,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-libet-clock-intentional-binding"></span>Libet Clock Intentional Binding
   - A clock hand rotates on a screen. The participant presses a key whenever they choose, and a tone follows after a fixed delay of about a quarter of a second. In separate blocks they report where the clock hand was when they pressed or when they heard the tone.
   - - Compares: The judged time of the press and of the tone when the press caused the tone against when each occurs alone.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a place on a continuous scale, on each item; the player is told beforehand. The clock position of the action or of the sound, in separate blocks.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a place on a continuous scale, on each item; the player is told beforehand. The clock position of the action or of the sound, in separate blocks.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
@@ -98,7 +98,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-outcome-valence-manipulation"></span>Outcome Valence Manipulation
   - The key press produces a pleasant, an unpleasant or a neutral sound, or wins or loses money, and the participant judges the time of the press and of its outcome.
   - - Compares: The judged timing of the press and its outcome for pleasant, unpleasant and neutral outcomes.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a place on a continuous scale, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a place on a continuous scale, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-nothing">nothing</a>
@@ -112,7 +112,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-social-intentional-binding"></span>Social Intentional Binding
   - Another person presses the key, or two people act together, and the participant judges the time of that person's action and of the tone that follows, so the action is someone else's and not their own.
   - - Compares: The judged timing of an action and its tone when the participant's own action caused the tone against when another person's did.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a place on a continuous scale, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a place on a continuous scale, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>

@@ -72,33 +72,34 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-blocked-cyclic-naming"></span>Blocked-Cyclic Naming
   - A small set of pictures is named over and over in cycles, in blocks made of one category or of mixed categories, so that related names compete across trials.
   - - Compares: Naming in blocks of related pictures against blocks of unrelated pictures.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 * - <span id="variation-immediate-picture-naming"></span>Immediate Picture Naming
   - Line drawings or photographs of common objects appear one at a time and the participant names each one aloud as fast as possible.
   - - Compares: Naming of pictures that differ in object frequency, name agreement or visual complexity.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-naming-with-phonological-semantic-cues"></span>Naming with Phonological/Semantic Cues
   - When naming fails, a hint is given - the first sound of the name or a description of its meaning - and the participant tries again.
   - - Compares: Names retrieved after a sound hint against after a meaning hint.
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-object-action-naming"></span>Object + Action Naming
   - Pictures of actions are named with a verb and pictures of objects with a noun, in separate or mixed blocks.
   - - Compares: Naming of actions against naming of objects.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-tip-of-the-tongue-tot-paradigm"></span>Tip-of-the-Tongue (TOT) Paradigm
   - Rarely named items and famous faces are shown; when the name cannot be produced the participant reports whether they know it, have it on the tip of the tongue, or do not know it, with any partial information.
   - - Compares: Named items against items reported as on the tip of the tongue and items reported as not known.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand.
-    - <a href="vocabulary.html#answer-answer-own-state">Own state</a>: one of 3 categories, on each item; the player is told beforehand. Asked only when the name cannot be produced: known, on the tip of the tongue, or not known.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The name of the picture or the face.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. Any part of the name the participant can give, only when the name cannot be produced.
+    - <a href="vocabulary.html#answer-label-own-state">Own state</a>: one of 3 categories, on each item; the player is told beforehand. Asked only when the name cannot be produced: known, on the tip of the tongue, or not known.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Feeling of knowing](../processes/awareness_agency_and_metacognition.md#hed-feeling-of-knowing), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)

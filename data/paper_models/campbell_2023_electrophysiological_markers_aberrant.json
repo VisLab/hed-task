@@ -215,20 +215,7 @@
       },
       "answers": [
         {
-          "answer": {
-            "value": "main_answer",
-            "basis": "inferred",
-            "fit": "exact",
-            "evidence": [
-              {
-                "source": "paper",
-                "where": "Methods, Procedure",
-                "quote": "participants chose between three images that were probabilistically associated with a reward"
-              }
-            ],
-            "reasoning": "The option picked is the game's own answer in Choose for a payoff; the paper describes no other answer."
-          },
-          "form": {
+          "game_answer": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -236,10 +223,15 @@
               {
                 "source": "paper",
                 "where": "Methods, Procedure",
+                "quote": "participants chose between three images that were probabilistically associated with a reward"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
                 "quote": "participants had 1500 ms to select one of the images by pressing buttons corresponding to their locations"
               }
             ],
-            "reasoning": "The answer is one of the three pictures on the screen, given by the button for its place."
+            "reasoning": "The option picked is the game's own answer in Choose for a payoff; the paper describes no other answer. The answer is one of the three pictures on the screen, given by the button for its place."
           },
           "options": {
             "value": "3",
@@ -1114,20 +1106,7 @@
       },
       "answers": [
         {
-          "answer": {
-            "value": "main_answer",
-            "basis": "inferred",
-            "fit": "exact",
-            "evidence": [
-              {
-                "source": "paper",
-                "where": "Methods, Beverage image set and participant ratings",
-                "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
-              }
-            ],
-            "reasoning": "The rating is the only answer the task asks for and is what the rule asks (evaluate)."
-          },
-          "form": {
+          "game_answer": {
             "value": "ordered_scale",
             "basis": "stated",
             "fit": "exact",
@@ -1138,7 +1117,7 @@
                 "quote": "Participants rated how pleasant they felt the image was on a scale from 1 (very unpleasant) to 9 (very pleasant)."
               }
             ],
-            "reasoning": "The scale runs in numbered steps from 1 to 9."
+            "reasoning": "The rating is the only answer the task asks for and is what the rule asks (evaluate). The scale runs in numbered steps from 1 to 9."
           },
           "options": {
             "value": "9",

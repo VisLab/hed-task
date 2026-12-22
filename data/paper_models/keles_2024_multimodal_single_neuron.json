@@ -306,20 +306,7 @@
       },
       "answers": [
         {
-          "answer": {
-            "value": "main_answer",
-            "basis": "inferred",
-            "fit": "exact",
-            "evidence": [
-              {
-                "source": "paper",
-                "where": "Methods, Task",
-                "quote": "Participants identified each frame image as novel or familiar using a confidence rating scale from 1 (novel, not seen during movie watching, sure) through 3 (novel, but most unsure) and 4 (familiar, but most unsure) to 6 (familiar, seen during movie watching, sure)"
-              }
-            ],
-            "reasoning": "The old or new judgment of each frame is the test, the game's own answer in Study, then be tested. No other answer is asked."
-          },
-          "form": {
+          "game_answer": {
             "value": "ordered_scale",
             "basis": "stated",
             "fit": "exact",
@@ -330,7 +317,7 @@
                 "quote": "Participants identified each frame image as novel or familiar using a confidence rating scale from 1 (novel, not seen during movie watching, sure) through 3 (novel, but most unsure) and 4 (familiar, but most unsure) to 6 (familiar, seen during movie watching, sure)"
               }
             ],
-            "reasoning": "The six ratings are ordered from surely new to surely seen."
+            "reasoning": "The old or new judgment of each frame is the test, the game's own answer in Study, then be tested. No other answer is asked. The six ratings are ordered from surely new to surely seen."
           },
           "options": {
             "value": "6",
@@ -1086,24 +1073,16 @@
       },
       "answers": [
         {
-          "answer": {
-            "value": "main_answer",
-            "basis": "inferred",
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
             "fit": "exact",
             "evidence": [
               {
                 "source": "paper",
                 "where": "Methods, Task (fMRI part)",
                 "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
-              }
-            ],
-            "reasoning": "The questions about the movie are the test, the game's own answer in Study, then be tested. No other answer is asked."
-          },
-          "form": {
-            "value": "categories",
-            "basis": "stated",
-            "fit": "exact",
-            "evidence": [
+              },
               {
                 "source": "paper",
                 "where": "Methods, Task (fMRI part)",
@@ -1115,7 +1094,7 @@
                 "quote": "by selecting one of four answer options"
               }
             ],
-            "reasoning": "Each question gives the answers to pick from."
+            "reasoning": "The questions about the movie are the test, the game's own answer in Study, then be tested. No other answer is asked. Each question gives the answers to pick from."
           },
           "options": {
             "value": "4",

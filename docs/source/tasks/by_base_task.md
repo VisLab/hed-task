@@ -149,7 +149,7 @@ Base game `respond_to_rule[response_demand=withhold_on_some]`. *Must the player 
 - <a href="hedtsk_go_no_go.html#variation-reward-punishment-go-no-go">Reward/Punishment Go/No-Go</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a> (base: none)
 - <a href="hedtsk_go_no_go.html#variation-saccadic-go-no-go">Saccadic Go/No-Go</a>
 - <a href="hedtsk_go_no_go.html#variation-digit-sart">Digit SART</a>
-- <a href="hedtsk_go_no_go.html#variation-sart-with-thought-probes">SART with Thought Probes</a> - another game: also asks for <a href="vocabulary.html#answer-answer-own-state">own state</a> (when probed during the run)
+- <a href="hedtsk_go_no_go.html#variation-sart-with-thought-probes">SART with Thought Probes</a> - another game: also asks for <a href="vocabulary.html#answer-label-own-state">own state</a> (when probed during the run)
 - <a href="hedtsk_go_no_go.html#variation-perceptual-sart">Perceptual SART</a>
 - <a href="hedtsk_go_no_go.html#variation-sustained-attention-with-response-switching">Sustained Attention with Response Switching</a> - another game: rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a> (base: fixed)
 - <a href="hedtsk_go_no_go.html#variation-child-adapted-sart">Child-Adapted SART</a>
@@ -285,7 +285,7 @@ Base game `respond_to_rule[rule_asks=identify]`. *What does the rule ask about e
 - <a href="hedtsk_picture_naming.html#variation-immediate-picture-naming">Immediate Picture Naming</a>
 - <a href="hedtsk_picture_naming.html#variation-blocked-cyclic-naming">Blocked-Cyclic Naming</a>
 - <a href="hedtsk_picture_naming.html#variation-object-action-naming">Object + Action Naming</a>
-- <a href="hedtsk_picture_naming.html#variation-tip-of-the-tongue-tot-paradigm">Tip-of-the-Tongue (TOT) Paradigm</a> - another game: also asks for <a href="vocabulary.html#answer-answer-own-state">own state</a> (on each item)
+- <a href="hedtsk_picture_naming.html#variation-tip-of-the-tongue-tot-paradigm">Tip-of-the-Tongue (TOT) Paradigm</a> - another game: also asks for <a href="vocabulary.html#answer-label-own-state">own state</a> (on each item)
 - <a href="hedtsk_picture_naming.html#variation-naming-with-phonological-semantic-cues">Naming with Phonological/Semantic Cues</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a> (base: none)
 
 ### [Posner Spatial Cueing](hedtsk_posner_spatial_cueing.md)
@@ -584,15 +584,15 @@ Base game `study_then_test[retention_interval=seconds,studied_material=sequence_
 
 ### [Metamemory Judgment](hedtsk_metamemory_judgment.md)
 
-Base game `study_then_test[studied_material=pairs] & prediction_of_own_memory(answer_later)`. *What is studied?* Pairs of items to be linked. Also asks for: <a href="vocabulary.html#answer-answer-prediction-of-own-memory">prediction of own memory</a> (asked later).
+Base game `study_then_test[studied_material=pairs] & prediction_of_own_memory(answer_later)`. *What is studied?* Pairs of items to be linked. Also asks for: <a href="vocabulary.html#answer-label-prediction-of-own-memory">prediction of own memory</a> (asked later).
 
 - <a href="hedtsk_metamemory_judgment.html#variation-paired-associate-feeling-of-knowing">Paired-Associate Feeling-of-Knowing</a>
 - <a href="hedtsk_metamemory_judgment.html#variation-semantic-general-knowledge-feeling-of-knowing">Semantic / General-Knowledge Feeling-of-Knowing</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a> (base: pairs)
-- <a href="hedtsk_metamemory_judgment.html#variation-tip-of-the-tongue-variant">Tip-of-the-Tongue Variant</a> - another game: also asks for <a href="vocabulary.html#answer-answer-own-state">own state</a> (on each item)
+- <a href="hedtsk_metamemory_judgment.html#variation-tip-of-the-tongue-variant">Tip-of-the-Tongue Variant</a> - another game: also asks for <a href="vocabulary.html#answer-label-own-state">own state</a> (on each item)
 - <a href="hedtsk_metamemory_judgment.html#variation-feeling-of-knowing-with-feedback">Feeling-of-Knowing with Feedback</a>
-- <a href="hedtsk_metamemory_judgment.html#variation-paired-associate-judgment-of-learning">Paired-Associate Judgment of Learning</a> - another game: also asks for <a href="vocabulary.html#answer-answer-prediction-of-own-memory">prediction of own memory</a> (on each item); does not ask for <a href="vocabulary.html#answer-answer-prediction-of-own-memory">prediction of own memory</a> (asked later)
+- <a href="hedtsk_metamemory_judgment.html#variation-paired-associate-judgment-of-learning">Paired-Associate Judgment of Learning</a> - another game: also asks for <a href="vocabulary.html#answer-label-prediction-of-own-memory">prediction of own memory</a> (on each item); does not ask for <a href="vocabulary.html#answer-label-prediction-of-own-memory">prediction of own memory</a> (asked later)
 - <a href="hedtsk_metamemory_judgment.html#variation-aggregate-vs-item-by-item-judgments">Aggregate vs. Item-by-Item Judgments</a>
-- <a href="hedtsk_metamemory_judgment.html#variation-self-regulated-study-paradigm">Self-Regulated Study Paradigm</a> - another game: also asks for <a href="vocabulary.html#answer-answer-prediction-of-own-memory">prediction of own memory</a> (on each item); does not ask for <a href="vocabulary.html#answer-answer-prediction-of-own-memory">prediction of own memory</a> (asked later)
+- <a href="hedtsk_metamemory_judgment.html#variation-self-regulated-study-paradigm">Self-Regulated Study Paradigm</a> - another game: also asks for <a href="vocabulary.html#answer-label-prediction-of-own-memory">prediction of own memory</a> (on each item); does not ask for <a href="vocabulary.html#answer-label-prediction-of-own-memory">prediction of own memory</a> (asked later)
 
 ### [Multiple Object Tracking](hedtsk_multiple_object_tracking.md)
 
@@ -696,7 +696,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=old_new]`. *How 
 Base game `study_then_test[cycles=learn_to_criterion,studied_material=pairs]`. *How many study-test rounds?* Study and test repeat until the player reaches a set level of performance. *What is studied?* Pairs of items to be linked.
 
 - <a href="hedtsk_think_no_think.html#variation-word-pair-think-no-think">Word-Pair Think/No-Think</a>
-- <a href="hedtsk_think_no_think.html#variation-tnt-with-intrusion-reporting">TNT with Intrusion Reporting</a> - another game: also asks for <a href="vocabulary.html#answer-answer-own-state">own state</a> (on each item)
+- <a href="hedtsk_think_no_think.html#variation-tnt-with-intrusion-reporting">TNT with Intrusion Reporting</a> - another game: also asks for <a href="vocabulary.html#answer-label-own-state">own state</a> (on each item)
 - <a href="hedtsk_think_no_think.html#variation-emotional-tnt">Emotional TNT</a>
 
 ## Recall from life
@@ -1094,7 +1094,7 @@ The player is told to change a state of their own - to make a feeling weaker or 
 
 ### [Emotion Regulation](hedtsk_emotion_regulation.md)
 
-Base game `regulate_own_state & own_state(answer_each_item)`. Every rule takes the default of the game type. Also asks for: <a href="vocabulary.html#answer-answer-own-state">own state</a> (on each item).
+Base game `regulate_own_state & own_state(answer_each_item)`. Every rule takes the default of the game type. Also asks for: <a href="vocabulary.html#answer-label-own-state">own state</a> (on each item).
 
 - <a href="hedtsk_emotion_regulation.html#variation-cognitive-reappraisal">Cognitive Reappraisal</a>
 - <a href="hedtsk_emotion_regulation.html#variation-distraction-attentional-deployment">Distraction/Attentional Deployment</a> - another game: method: <a href="vocabulary.html#rule-regulate-own-state-method-distract">distract</a> (base: reinterpret); combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout)
@@ -1134,7 +1134,7 @@ Base game `monitor_self[answer_asked=count]`. *What answer about the signal is t
 
 - <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-counting-schandry">Heartbeat Counting (Schandry)</a>
 - <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-discrimination-whitehead">Heartbeat Discrimination (Whitehead)</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-compare-with-outside-signal">compare with outside signal</a> (base: count)
-- <a href="hedtsk_interoceptive_detection.html#variation-confidence-accuracy-paradigm">Confidence-Accuracy Paradigm</a> - another game: also asks for <a href="vocabulary.html#answer-answer-confidence-in-own-answer">confidence in own answer</a> (on each item)
+- <a href="hedtsk_interoceptive_detection.html#variation-confidence-accuracy-paradigm">Confidence-Accuracy Paradigm</a> - another game: also asks for <a href="vocabulary.html#answer-label-confidence-in-own-answer">confidence in own answer</a> (on each item)
 - <a href="hedtsk_interoceptive_detection.html#variation-interoceptive-attention-manipulation">Interoceptive Attention Manipulation</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-none">none</a> (base: count)
 - <a href="hedtsk_interoceptive_detection.html#variation-respiratory-interoception-variant">Respiratory Interoception Variant</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-detect-change">detect change</a> (base: count)
 

@@ -74,21 +74,21 @@ Every variation listed here also has, beyond the base form:
   - A row of five arrows is shown. The participant presses the key for the direction of the central arrow while the arrows on each side point the same way, point the other way, or are replaced by neutral marks.
   - - Compares: Flankers pointing the other way against flankers pointing the same way or neutral.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
 * - <span id="variation-color-flanker"></span>Color Flanker
   - A central colored patch is shown between flanking patches. The participant responds to the color of the central patch while the flanking patches show the same color or the color assigned to the other response.
   - - Compares: Flanking patches in the other response's color against flanking patches in the same color.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
 * - <span id="variation-combined-flanker-go-no-go"></span>Combined Flanker + Go/No-Go
   - A row of arrows is shown as in the arrow flanker, but on a minority of trials a feature of the display says that no response is to be made. Otherwise the participant responds to the central arrow and ignores the flankers.
   - - Compares: Trials on which the response is withheld, and trials with conflicting and with agreeing flankers on which it is made, against one another.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 3 categories, on each item; the player is told beforehand. Left, right, or no press.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, on each item; the player is told beforehand. Left, right, or no press.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
     - Also engages: [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
@@ -96,7 +96,7 @@ Every variation listed here also has, beyond the base form:
   - A face showing an emotion is shown together with a body posture or a scene that shows the same emotion or a different one. The participant names the emotion of the face by key press and ignores the posture or scene.
   - - Compares: Faces with a context showing a different emotion against faces with a context showing the same emotion.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -106,7 +106,7 @@ Every variation listed here also has, beyond the base form:
   - A central expressive face or picture is shown between flanking faces or pictures. The participant classifies the emotion of the central one while the flankers show the same emotion or a different one.
   - - Compares: Flankers showing a different emotion against flankers showing the same emotion.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -116,21 +116,21 @@ Every variation listed here also has, beyond the base form:
   - A colored shape appears at one side with flanking shapes around it. The participant responds to the color of the central shape and ignores both where it is and the flankers.
   - - Compares: Trials on which the location and the flankers conflict with the response against trials on which they agree with it.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-letter-flanker"></span>Letter Flanker
   - A row of letters is shown. The participant presses one key for the central letters assigned to it and the other key for the rest, while the flanking letters are assigned to the same key, to the other key, or to neither.
   - - Compares: Flanking letters assigned to the other key against flanking letters assigned to the same key or to neither.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
 * - <span id="variation-numerical-flanker"></span>Numerical Flanker
   - A central digit is shown between flanking digits. The participant decides whether the central digit is larger or smaller than 5 while the flanking digits fall on the same side of 5 or on the other.
   - - Compares: Flanking digits on the other side of 5 against flanking digits on the same side.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
 ```

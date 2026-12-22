@@ -205,7 +205,7 @@ def _simple_section(heading: str, intro: str, items: list[dict], key: str, colum
 
 
 def _answers_section(games: dict) -> str:
-    """Return the section on the list of answers: its parts with their values, then who has a main answer.
+    """Return the section on the list of answers: its parts with their values, then who has a game answer.
 
     Parameters:
         games: The loaded data/task_game_defs.json.
@@ -213,10 +213,11 @@ def _answers_section(games: dict) -> str:
     answers = games["answers"]
     parts = [f"## Answers\n\n{answers['definition']}\n\n"]
     for p in answers["parts"]:
+        # the label is itself a key and the form its value, so neither part has a key of its own
+        key = "" if p["part"] in ("label", "form") else f" Key `{p['part']}`."
         text = " ".join(p[key] for key in ("definition", "note") if p.get(key))
         parts.append(
-            f'<span id="{vocab_anchor("answer", p["part"])}"></span>**{p["question"]}** Key `{p["part"]}`.'
-            f"{' ' + text if text else ''}\n\n"
+            f'<span id="{vocab_anchor("answer", p["part"])}"></span>**{p["question"]}**{key}{" " + text if text else ""}\n\n'
         )
         if p.get("values"):
             rows = [
@@ -229,15 +230,15 @@ def _answers_section(games: dict) -> str:
     def link(game_type: str) -> str:
         return f'<a href="#{vocab_anchor("game", game_type)}">{names[game_type]}</a>'
 
-    main = answers["main_answer"]
+    who = answers["game_answer"]
     sometimes = [
         link(case["game_type"]) + (f" (when the rule `{case['rule']}` is not `{case['is_not']}`)" if case.get("rule") else "")
-        for case in main["sometimes"]
+        for case in who["sometimes"]
     ]
-    parts.append("**Which game types have a main answer?**\n\n")
-    parts.append(f"- Always: {'; '.join(link(g) for g in main['always'])}.\n")
+    parts.append("**Which game types have a game answer?**\n\n")
+    parts.append(f"- Always: {'; '.join(link(g) for g in who['always'])}.\n")
     parts.append(f"- Sometimes: {'; '.join(sometimes)}.\n")
-    parts.append(f"- Never: {'; '.join(link(g) for g in main['never'])}.\n\n")
+    parts.append(f"- Never: {'; '.join(link(g) for g in who['never'])}.\n\n")
     return "".join(parts)
 
 

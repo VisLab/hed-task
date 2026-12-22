@@ -309,12 +309,18 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "options": 9,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "Two ratings after each picture: how pleasant and how aroused the participant felt."
+            "note": "How pleasant the participant felt."
+          },
+          {
+            "game_answer": "ordered_scale",
+            "options": 9,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "How aroused the participant felt."
           }
         ],
         "motivators": {
@@ -361,8 +367,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -411,8 +416,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "One rating for each emotion on a list, or one of valence and one of arousal."
@@ -465,8 +469,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -517,8 +520,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -696,8 +698,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -750,8 +751,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -804,8 +804,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -862,8 +861,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -917,8 +915,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -978,8 +975,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -1037,8 +1033,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -1360,8 +1355,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "not_told_in_advance"
@@ -1406,8 +1400,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "not_told_in_advance"
           }
@@ -1455,8 +1448,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -1503,8 +1495,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "not_told_in_advance"
@@ -1803,8 +1794,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -1857,8 +1847,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -1917,8 +1906,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -1977,8 +1965,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -2283,8 +2270,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -2339,8 +2325,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -2399,8 +2384,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -2458,8 +2442,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -2517,8 +2500,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -2811,8 +2793,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -2860,8 +2841,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "In some versions the participant names the action instead of choosing from a list."
@@ -2910,8 +2890,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The participant reports whether a walker is present, or where the walker is."
@@ -2961,8 +2940,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -3011,8 +2989,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -3068,8 +3045,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -3468,8 +3444,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -3514,8 +3489,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -3563,8 +3537,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -3609,8 +3582,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "continuous",
+            "game_answer": "continuous",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -3918,8 +3890,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -3966,8 +3937,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -4016,8 +3986,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -4063,8 +4032,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -4123,8 +4091,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -4173,8 +4140,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -4486,8 +4452,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -4630,8 +4595,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -4683,8 +4647,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -4735,8 +4698,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -4789,8 +4751,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -4845,8 +4806,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -4898,8 +4858,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -5160,8 +5119,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -5304,8 +5262,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -5350,8 +5307,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -5396,8 +5352,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "In some versions the participant points to the remembered place instead of choosing between places."
@@ -5449,8 +5404,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -5762,8 +5716,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -5818,8 +5771,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -5874,8 +5826,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -5933,8 +5884,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -5990,8 +5940,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "One amount for each recipient."
@@ -6047,8 +5996,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -6106,11 +6054,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "categories",
+            "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "Before giving an amount, the participant may decline to play."
+            "note": "Whether to play, or to decline and keep a slightly smaller fixed amount."
+          },
+          {
+            "game_answer": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "How much of the sum to give, asked only of a participant who plays."
           }
         ],
         "motivators": {
@@ -6383,8 +6337,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -6432,8 +6385,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -6482,8 +6434,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -6534,8 +6485,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -6583,11 +6533,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance",
-            "note": "Some versions also ask where each digit appeared."
+            "note": "The digits, in order."
+          },
+          {
+            "game_answer": "free_response",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "Where each digit appeared; asked in some versions."
           }
         ],
         "motivators": {
@@ -6636,8 +6591,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -6689,8 +6643,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is a series of picks, given in order."
@@ -6742,8 +6695,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -6791,8 +6743,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 9,
             "when": "answer_later",
             "told": "told_in_advance",
@@ -6841,8 +6792,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is a series of picks, given in order."
@@ -6892,8 +6842,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is a series of picks, given in order."
@@ -6941,8 +6890,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is a series of picks, given in order."
@@ -6993,8 +6941,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is a series of picks, given in order."
@@ -7308,8 +7255,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 9,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -7355,8 +7301,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 9,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -7402,8 +7347,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 9,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -7452,8 +7396,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 9,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -7501,8 +7444,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 9,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -7733,8 +7675,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The test also asks for the items the participant was told to forget."
@@ -7780,8 +7721,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The test also asks for the items the participant was told to forget."
@@ -7827,8 +7767,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance",
@@ -7878,11 +7817,18 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
+            "options": 2,
             "when": "answer_later",
             "told": "told_in_advance",
-            "note": "The participant says whether each word was studied and also which cue or list the word came with; words to be forgotten are tested as well."
+            "note": "Whether each word was studied; words the participant was told to forget are tested as well."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "Which cue the word received, or which list the word came from."
           }
         ],
         "motivators": {
@@ -7928,8 +7874,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The test also asks for the items the participant was told to forget."
@@ -7979,8 +7924,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The test also asks for the items the participant was told to forget."
@@ -8030,8 +7974,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The test also asks for the items the participant was told to forget."
@@ -8288,8 +8231,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -8349,8 +8291,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -8407,8 +8348,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -8466,8 +8406,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "One key for any probe, or one of two keys for the form of the probe, depending on the condition."
@@ -8776,8 +8715,7 @@
         },
         "answers": [
           {
-            "answer": "own_state",
-            "form": "ordered_scale",
+            "own_state": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "How the participant feels after each picture or clip."
@@ -8821,8 +8759,7 @@
         },
         "answers": [
           {
-            "answer": "own_state",
-            "form": "ordered_scale",
+            "own_state": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "How the participant feels after each picture or clip."
@@ -8876,8 +8813,7 @@
         },
         "answers": [
           {
-            "answer": "own_state",
-            "form": "ordered_scale",
+            "own_state": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "How the participant feels after each picture or clip."
@@ -8922,8 +8858,7 @@
         },
         "answers": [
           {
-            "answer": "own_state",
-            "form": "ordered_scale",
+            "own_state": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "How the participant feels after each picture or clip."
@@ -8971,8 +8906,7 @@
         },
         "answers": [
           {
-            "answer": "own_state",
-            "form": "ordered_scale",
+            "own_state": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "How the participant feels after each picture or clip."
@@ -9291,8 +9225,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -9339,8 +9272,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -9387,8 +9319,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -9435,8 +9366,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -9493,8 +9423,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -9541,8 +9470,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_each_item",
             "told": "told_in_advance",
@@ -9593,8 +9521,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -9642,8 +9569,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -9984,8 +9910,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -10043,8 +9968,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -10102,8 +10026,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -10162,8 +10085,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -10225,8 +10147,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -10286,8 +10207,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -10348,8 +10268,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The participant says whether two faces show the same expression, or picks the face that matches a target face."
@@ -10410,11 +10329,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "continuous",
+            "game_answer": "continuous",
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "Two ratings of each face: how pleasant the face looks and how aroused."
+            "note": "How pleasant the face looks."
+          },
+          {
+            "game_answer": "continuous",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "How aroused the face looks."
           }
         ],
         "motivators": {
@@ -10475,8 +10399,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -10540,8 +10463,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -10608,8 +10530,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -10674,8 +10595,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -10742,8 +10662,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -11370,8 +11289,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "not_stated"
           }
@@ -11420,8 +11338,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "not_stated"
           }
@@ -11469,8 +11386,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -11519,8 +11435,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The answer is a move against the opponent, such as pointing to the wrong hiding place."
@@ -11848,8 +11763,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -12475,8 +12389,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -12524,8 +12437,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -12573,11 +12485,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "The recall of each list straight after its study."
+          },
+          {
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "not_told_in_advance",
-            "note": "Each list is also recalled straight after study."
+            "note": "The recall of every word from every list at the end of the session."
           }
         ],
         "motivators": {
@@ -12623,11 +12540,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance",
-            "note": "The participant also flags each word they believe was not in the list."
+            "note": "Every word that comes to mind."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "Whether the participant flags the word as one that was not in the list."
           }
         ],
         "motivators": {
@@ -12676,11 +12599,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance",
-            "note": "A recognition test follows the delayed recall."
+            "note": "The words recalled after each reading, after the second list and after the delay."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_later",
+            "told": "not_stated",
+            "note": "Yes or no to each word of a recognition list, after the delayed recall."
           }
         ],
         "motivators": {
@@ -12729,11 +12658,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance",
-            "note": "A recognition test follows the delayed recall, with a yes or no to each word."
+            "note": "The words recalled in the learning rounds and after the delay."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_later",
+            "told": "not_stated",
+            "note": "Yes or no to each word of the recognition list, after the delayed recall."
           }
         ],
         "motivators": {
@@ -12786,8 +12721,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -12838,8 +12772,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -13230,8 +13163,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -13283,8 +13215,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -13337,8 +13268,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -13396,8 +13326,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -13450,8 +13379,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -13503,8 +13431,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -13557,8 +13484,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -13623,8 +13549,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -13677,8 +13602,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -13733,15 +13657,13 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
           },
           {
-            "answer": "own_state",
-            "form": "categories",
+            "own_state": "categories",
             "when": "answer_when_probed",
             "told": "not_stated",
             "note": "What the participant was thinking just before the probe."
@@ -13796,8 +13718,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -13852,8 +13773,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -13908,8 +13828,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -13967,8 +13886,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -14024,8 +13942,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -14082,8 +13999,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -14689,8 +14605,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -14744,8 +14659,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -14796,8 +14710,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -14850,8 +14763,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -14908,8 +14820,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -14966,8 +14877,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -15287,8 +15197,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The response is made freely over a stretch of time, not once on each trial."
@@ -15341,8 +15250,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The response is made freely over a stretch of time, not once on each trial."
@@ -15398,8 +15306,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The response is made freely over a stretch of time, not once on each trial."
@@ -15457,8 +15364,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The response is made freely over a stretch of time, not once on each trial."
@@ -15517,8 +15423,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The response is made freely over a stretch of time, not once on each trial."
@@ -15578,8 +15483,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The response is made freely over a stretch of time, not once on each trial."
@@ -15874,8 +15778,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -15930,8 +15833,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -15986,8 +15888,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -16045,8 +15946,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -16392,8 +16292,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -16440,8 +16339,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -16491,8 +16389,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -16540,8 +16437,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -16879,8 +16775,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -16926,8 +16821,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -16975,8 +16869,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -17022,8 +16915,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -17069,8 +16961,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -17124,8 +17015,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -17174,8 +17064,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -18269,8 +18158,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -18332,8 +18220,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -18454,8 +18341,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "continuous",
+            "game_answer": "continuous",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "How hard the participant squeezes, or how many times the participant presses."
@@ -18522,8 +18408,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -18595,8 +18480,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -18671,8 +18555,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -18746,8 +18629,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -19616,8 +19498,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -19671,8 +19552,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -19726,8 +19606,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -19784,8 +19663,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -19843,8 +19721,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -19904,8 +19781,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -20188,8 +20064,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is several picks, one for each target."
@@ -20241,8 +20116,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -20295,8 +20169,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is several picks, one for each target."
@@ -20350,8 +20223,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -20403,8 +20275,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is several picks, one for each target."
@@ -20700,8 +20571,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -20751,8 +20621,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -20803,8 +20672,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -20862,8 +20730,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -20914,8 +20781,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -20965,8 +20831,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -21019,12 +20884,18 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "Two answers on each trial, one for the position and one for the letter."
+            "note": "Whether the position matches the one shown n trials back."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Whether the letter matches the one spoken n trials back."
           }
         ],
         "motivators": {
@@ -21075,8 +20946,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -21421,8 +21291,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -21468,8 +21337,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -21524,8 +21392,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -21574,8 +21441,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -21632,8 +21498,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -21683,8 +21548,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -22069,8 +21933,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -22111,8 +21974,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -22164,8 +22026,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -22218,8 +22079,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The rare tones are counted silently and the total is reported at the end."
@@ -22269,8 +22129,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -22324,8 +22183,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -22380,8 +22238,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -22440,8 +22297,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -22492,8 +22348,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -22538,8 +22393,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -22596,8 +22450,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -22653,8 +22506,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -22718,8 +22570,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -23235,8 +23086,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -23288,8 +23138,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -23341,8 +23190,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -23393,8 +23241,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -23446,8 +23293,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -23502,8 +23348,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -23559,8 +23404,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -23614,8 +23458,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_later",
             "told": "not_told_in_advance"
@@ -23669,8 +23512,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_later",
             "told": "not_told_in_advance"
@@ -23724,8 +23566,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -23779,8 +23620,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_later",
             "told": "not_told_in_advance"
@@ -23838,8 +23678,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_later",
             "told": "not_told_in_advance"
@@ -23894,8 +23733,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_later",
             "told": "not_told_in_advance"
@@ -24593,8 +24431,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is a series of picks, given in order."
@@ -24647,8 +24484,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -24704,8 +24540,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is a series of picks, given in order."
@@ -24761,8 +24596,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -24817,8 +24651,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is a series of picks, given in order."
@@ -25109,8 +24942,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -25154,8 +24986,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "In some versions the participant picks the name from a list."
@@ -25207,8 +25038,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The answer is a place when the object is the cue, and an object when the place is the cue."
@@ -25256,8 +25086,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -25300,8 +25129,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -25352,8 +25180,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -25397,8 +25224,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -25446,8 +25272,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "not_told_in_advance",
             "note": "In the comparison condition the participant is told to learn the pairs."
@@ -26467,8 +26292,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -26514,8 +26338,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -26560,8 +26383,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -26609,8 +26431,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "In some versions the participant says whether two words start with the same sound."
@@ -26656,8 +26477,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -26705,8 +26525,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -26754,8 +26573,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "In some versions the participant counts the sounds instead of saying each one."
@@ -26804,8 +26622,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -26856,8 +26673,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -26906,8 +26722,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The count is said or tapped."
@@ -27187,8 +27002,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -27233,8 +27047,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -27280,8 +27093,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -27329,14 +27141,19 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
-            "told": "told_in_advance"
+            "told": "told_in_advance",
+            "note": "The name of the picture or the face."
           },
           {
-            "answer": "own_state",
-            "form": "categories",
+            "game_answer": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Any part of the name the participant can give, only when the name cannot be produced."
+          },
+          {
+            "own_state": "categories",
             "options": 3,
             "when": "answer_each_item",
             "told": "told_in_advance",
@@ -27388,8 +27205,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -27674,8 +27490,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -27729,8 +27544,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -27784,8 +27598,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -27842,8 +27655,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -27903,8 +27715,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -27971,8 +27782,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "One key for any target, or one of two keys for the form of the target, depending on the condition."
@@ -28292,8 +28102,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -28349,8 +28158,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -28409,11 +28217,18 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
-            "told": "told_in_advance"
+            "told": "told_in_advance",
+            "note": "The first player's answer: cooperate or defect."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The second player's answer, once the first choice is shown: cooperate or defect."
           }
         ],
         "motivators": {
@@ -28466,8 +28281,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -28525,12 +28339,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "After the choices are shown, a player or an onlooker may also pay to reduce a defector's earnings."
+            "note": "Cooperate or defect."
+          },
+          {
+            "game_answer": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "How much to pay to reduce a defector's earnings, once the choices are shown; asked of a player or of an onlooker."
           }
         ],
         "motivators": {
@@ -28586,8 +28405,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -28643,8 +28461,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -28703,8 +28520,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -28762,8 +28578,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_each_item",
             "told": "told_in_advance",
@@ -29059,8 +28874,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -29105,8 +28919,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -29153,8 +28966,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -29204,8 +29016,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
@@ -29251,8 +29062,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -29301,8 +29111,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -29633,8 +29442,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -29688,8 +29496,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -30182,8 +29989,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -30240,8 +30046,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -30295,8 +30100,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -30363,8 +30167,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -30671,8 +30474,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -30721,8 +30523,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -30773,8 +30574,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -31543,8 +31343,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -31597,8 +31396,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -31653,8 +31451,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -31974,8 +31771,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -32015,8 +31811,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -32061,8 +31856,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -32337,8 +32131,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -32383,12 +32176,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_later",
             "told": "told_in_advance",
-            "note": "A question about the source of each item called old follows, such as which list or voice the item came from."
+            "note": "Remember, know or new, for each item."
+          },
+          {
+            "game_answer": "categories",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "Where an item called old came from, such as which list or voice."
           }
         ],
         "motivators": {
@@ -32436,8 +32234,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 3,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -32716,8 +32513,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -32758,8 +32554,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -32803,8 +32598,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -33129,8 +32923,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -33183,8 +32976,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -33240,8 +33032,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -33295,8 +33086,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -33351,8 +33141,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -33410,8 +33199,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -33468,8 +33256,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -33528,8 +33315,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -33590,8 +33376,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -33652,8 +33437,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -33707,8 +33491,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -33766,8 +33549,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -34301,8 +34083,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -34356,8 +34137,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -34412,8 +34192,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -34466,8 +34245,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -34521,8 +34299,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -34950,8 +34727,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -34997,8 +34773,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -35047,8 +34822,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -35095,8 +34869,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -35387,8 +35160,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -35434,8 +35206,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -35485,8 +35256,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -35539,8 +35309,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -35593,8 +35362,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -35651,8 +35419,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -35959,8 +35726,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -36005,8 +35771,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -36055,8 +35820,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -36107,8 +35871,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -36157,8 +35920,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -36207,8 +35969,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -36465,8 +36226,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -36515,8 +36275,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -36564,8 +36323,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -36620,8 +36378,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -36673,8 +36430,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -36723,8 +36479,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -37041,8 +36796,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -37095,8 +36849,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -37150,8 +36903,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -37206,8 +36958,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -37263,8 +37014,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -37317,8 +37067,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -37382,8 +37131,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -37437,8 +37185,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -37492,8 +37239,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -37546,8 +37292,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -37601,8 +37346,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -37658,8 +37402,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -37712,8 +37455,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -38234,8 +37976,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -38283,8 +38024,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -38334,8 +38074,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -38385,8 +38124,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -38437,8 +38175,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -38488,8 +38225,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -38539,8 +38275,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -38590,8 +38325,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -38647,8 +38381,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -38965,8 +38698,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -39011,14 +38743,12 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           },
           {
-            "answer": "own_state",
-            "form": "categories",
+            "own_state": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "Whether the partner came to mind, asked after each suppression trial."
@@ -39070,8 +38800,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -39397,8 +39126,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -39434,8 +39162,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -39475,8 +39202,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -39516,8 +39242,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -39556,8 +39281,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -39894,8 +39618,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The answer is a series of picks, given in order."
@@ -39941,8 +39664,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The answer is a sequence said aloud in order."
@@ -39991,8 +39713,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The answer is a series of picks, given in order."
@@ -40037,8 +39758,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The answer is a series of picks, given in order."
@@ -40299,11 +40019,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "The investor says how much to send, and the trustee how much to send back."
+            "note": "The investor's answer: how much to send."
+          },
+          {
+            "game_answer": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The trustee's answer: how much to send back."
           }
         ],
         "motivators": {
@@ -40356,8 +40081,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -40415,11 +40139,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "Before sending an amount, the investor picks a trustee."
+            "note": "Which trustee to play with."
+          },
+          {
+            "game_answer": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "How much to send to the chosen trustee."
           }
         ],
         "motivators": {
@@ -40475,10 +40204,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
-            "told": "told_in_advance"
+            "told": "told_in_advance",
+            "note": "The investor's answer: how much to send."
+          },
+          {
+            "game_answer": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The trustee's answer: how much to send back."
           }
         ],
         "motivators": {
@@ -40532,8 +40267,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -40858,12 +40592,18 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "Two choices on each trial, the first between two options and the second between the two that the first leads to."
+            "note": "The first choice of the trial, between two options."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The second choice of the trial, between the two options that the first choice leads to."
           }
         ],
         "motivators": {
@@ -40914,12 +40654,18 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "Two choices on each trial, the first between two options and the second between the two that the first leads to."
+            "note": "The first choice of the trial, between two options."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The second choice of the trial, between the two options that the first choice leads to."
           }
         ],
         "motivators": {
@@ -40974,12 +40720,18 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "Two choices on each trial, the first between two options and the second between the two that the first leads to."
+            "note": "The first choice of the trial, between two options."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The second choice of the trial, between the two options that the first choice leads to."
           }
         ],
         "motivators": {
@@ -41038,12 +40790,18 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "Two choices on each trial, the first between two options and the second between the two that the first leads to."
+            "note": "The first choice of the trial, between two options."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The second choice of the trial, between the two options that the first choice leads to."
           }
         ],
         "motivators": {
@@ -41370,12 +41128,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "This is the responder's answer; the proposer's answer is the amount offered."
+            "note": "The responder's answer: accept or reject the offer."
+          },
+          {
+            "game_answer": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The proposer's answer: how much of the sum to offer."
           }
         ],
         "motivators": {
@@ -41428,8 +41191,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
@@ -41486,12 +41248,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "This is the responder's answer; the proposer's answer is the amount offered."
+            "note": "The responder's answer: accept or reject the offer."
+          },
+          {
+            "game_answer": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The proposer's answer: how much of the sum to offer."
           }
         ],
         "motivators": {
@@ -41547,8 +41314,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The onlooker says how much to pay to reduce the proposer's earnings."
@@ -41607,11 +41373,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "This is a proposer's answer; the responder accepts one offer or none."
+            "note": "A proposer's answer: how much of the sum to offer."
+          },
+          {
+            "game_answer": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The responder's answer: accept one of the offers or none."
           }
         ],
         "motivators": {
@@ -41664,12 +41435,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "This is the responder's answer; the proposer's answer is the amount offered."
+            "note": "The responder's answer: accept or reject the offer."
+          },
+          {
+            "game_answer": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The proposer's answer: how much of the sum to offer."
           }
         ],
         "motivators": {
@@ -41723,12 +41499,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "This is the responder's answer; the proposer's answer is the amount offered."
+            "note": "The responder's answer: accept or reject the offer."
+          },
+          {
+            "game_answer": "number",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The proposer's answer: how much of the sum to offer."
           }
         ],
         "motivators": {
@@ -41988,8 +41769,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -42048,8 +41828,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -42108,8 +41887,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -42372,8 +42150,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -42418,8 +42195,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The verb is not said aloud; a key press marks when the verb has come to mind."
@@ -42465,8 +42241,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -43158,8 +42933,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -43210,8 +42984,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -43263,8 +43036,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -43316,8 +43088,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -43372,8 +43143,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The participant responds when the image breaks through, or says whether the image was there."
@@ -43427,8 +43197,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -43479,8 +43248,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -43539,8 +43307,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -43594,8 +43361,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -43652,8 +43418,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "In some versions the participant chooses what was said from given options."
@@ -43713,8 +43478,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -44286,8 +44050,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -44335,8 +44098,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -44385,8 +44147,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The answer is several picks, one for each target found."
@@ -44443,8 +44204,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 1,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -44494,8 +44254,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -44542,8 +44301,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -44593,8 +44351,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -44644,8 +44401,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -44927,8 +44683,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance",
@@ -44970,8 +44725,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance",
@@ -45244,11 +44998,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "This is the stated rule; each number triple proposed on the way is also written down."
+            "note": "Each number triple the participant proposes to test a guess."
+          },
+          {
+            "game_answer": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The rule, stated when the participant is sure of it."
           }
         ],
         "motivators": {
@@ -45378,8 +45137,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -45430,8 +45188,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -45481,8 +45238,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -45813,8 +45569,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -45861,8 +45616,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 4,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -45909,8 +45663,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -45960,8 +45713,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -46013,8 +45765,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -46061,8 +45812,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -46111,8 +45861,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -46177,8 +45926,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -46246,8 +45994,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -46314,8 +46061,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -46598,8 +46344,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -46638,8 +46383,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -46678,8 +46422,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -46718,8 +46461,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -46761,8 +46503,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -47049,8 +46790,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "told_in_advance"
@@ -47103,8 +46843,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -47381,12 +47120,18 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
-            "options": 3,
+            "game_answer": "categories",
+            "options": 2,
             "when": "answer_later",
             "told": "told_in_advance",
-            "note": "The participant answers new, or names one of the two voices."
+            "note": "Whether each word was studied."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "Which of the two voices said a word called old."
           }
         ],
         "motivators": {
@@ -47430,8 +47175,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -47478,8 +47222,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -47525,8 +47268,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "not_stated"
@@ -47576,8 +47318,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "not_stated"
@@ -47627,8 +47368,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_later",
             "told": "not_told_in_advance"
@@ -47948,8 +47688,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -48010,8 +47749,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -48076,8 +47814,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
@@ -48139,8 +47876,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -48202,8 +47938,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -48267,8 +48002,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -48331,8 +48065,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -48678,14 +48411,19 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
-            "told": "told_in_advance"
+            "told": "told_in_advance",
+            "note": "The second word of each pair, recalled from the first."
           },
           {
-            "answer": "prediction_of_own_memory",
-            "form": "ordered_scale",
+            "game_answer": "categories",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "The answer picked in the multiple-choice test, only for the pairs the participant could not recall."
+          },
+          {
+            "prediction_of_own_memory": "ordered_scale",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "Asked at the test, only for the pairs the participant could not recall."
@@ -48735,14 +48473,19 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
-            "told": "told_in_advance"
+            "told": "told_in_advance",
+            "note": "The answer to each question, given from memory."
           },
           {
-            "answer": "prediction_of_own_memory",
-            "form": "ordered_scale",
+            "game_answer": "categories",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "The answer picked in the multiple-choice test, only for the questions the participant could not answer."
+          },
+          {
+            "prediction_of_own_memory": "ordered_scale",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "Asked at the test, only for the questions the participant could not answer."
@@ -48795,21 +48538,31 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
-            "told": "told_in_advance"
+            "told": "told_in_advance",
+            "note": "The second word of each pair, recalled from the first."
           },
           {
-            "answer": "prediction_of_own_memory",
-            "form": "ordered_scale",
+            "game_answer": "free_response",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "Whatever the participant can report of a word that could not be recalled, such as its first letter."
+          },
+          {
+            "game_answer": "categories",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "The answer given in the recognition test."
+          },
+          {
+            "prediction_of_own_memory": "ordered_scale",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "Asked at the test, only for the pairs the participant could not recall."
           },
           {
-            "answer": "own_state",
-            "form": "categories",
+            "own_state": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
@@ -48863,14 +48616,19 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
-            "told": "told_in_advance"
+            "told": "told_in_advance",
+            "note": "The second word of each pair, recalled from the first."
           },
           {
-            "answer": "prediction_of_own_memory",
-            "form": "ordered_scale",
+            "game_answer": "categories",
+            "when": "answer_later",
+            "told": "told_in_advance",
+            "note": "The answer picked in the recognition test."
+          },
+          {
+            "prediction_of_own_memory": "ordered_scale",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "Asked at the test, only for the pairs the participant could not recall."
@@ -48923,14 +48681,12 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           },
           {
-            "answer": "prediction_of_own_memory",
-            "form": "continuous",
+            "prediction_of_own_memory": "continuous",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "Asked at study, after each pair: the chance of later recall, from 0 to 100 percent."
@@ -48983,14 +48739,12 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           },
           {
-            "answer": "prediction_of_own_memory",
-            "form": "number",
+            "prediction_of_own_memory": "number",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "Asked once, after the list has been studied: how many of the pairs the participant will recall. Some versions ask for a rating of each pair as well."
@@ -49046,14 +48800,12 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           },
           {
-            "answer": "prediction_of_own_memory",
-            "form": "ordered_scale",
+            "prediction_of_own_memory": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "Asked at study, after each pair."
@@ -49563,8 +49315,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -49602,8 +49353,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -49652,14 +49402,12 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           },
           {
-            "answer": "confidence_in_own_answer",
-            "form": "continuous",
+            "confidence_in_own_answer": "continuous",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "A line from no confidence to full confidence in the best-known version; other versions use numbered steps."
@@ -49738,8 +49486,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -50015,8 +49762,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "not_told_in_advance"
           }
@@ -50064,8 +49810,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "not_told_in_advance"
           }
@@ -50116,8 +49861,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_later",
             "told": "told_in_advance"
           }
@@ -50165,11 +49909,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
+            "options": 2,
             "when": "answer_later",
             "told": "not_told_in_advance",
-            "note": "The participant says whether each word was studied and which question the word was judged under."
+            "note": "Whether each word was studied."
+          },
+          {
+            "game_answer": "categories",
+            "when": "answer_later",
+            "told": "not_told_in_advance",
+            "note": "Which question the word was judged under."
           }
         ],
         "motivators": {
@@ -50480,11 +50230,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "The participant also dates each memory."
+            "note": "The memory, described aloud."
+          },
+          {
+            "game_answer": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The date of the memory."
           }
         ],
         "motivators": {
@@ -50521,8 +50276,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -50564,8 +50318,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -50606,8 +50359,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -50646,8 +50398,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -50946,8 +50697,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The participant describes the imagined event aloud."
@@ -51099,8 +50849,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "The rating says how strongly the cause produces the outcome."
@@ -51146,8 +50895,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The rating says how strongly the cause produces the outcome."
@@ -51196,8 +50944,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_later",
             "told": "told_in_advance",
             "note": "In the diagnostic condition the question is which cause lies behind the effect."
@@ -51513,10 +51260,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
-            "told": "told_in_advance"
+            "told": "told_in_advance",
+            "note": "How much the rubber hand feels like the participant's own."
+          },
+          {
+            "game_answer": "continuous",
+            "when": "answer_each_item",
+            "told": "not_stated",
+            "note": "Where the participant places the hidden hand."
           }
         ],
         "motivators": {
@@ -51560,8 +51313,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -51608,8 +51360,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -51659,8 +51410,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -51716,8 +51466,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -51765,8 +51514,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -51816,8 +51564,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -52103,8 +51850,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -52198,8 +51944,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -52248,8 +51993,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -52529,8 +52273,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "continuous",
+            "game_answer": "continuous",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The clock position of the action or of the sound, in separate blocks."
@@ -52580,8 +52323,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "continuous",
+            "game_answer": "continuous",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The interval is estimated or reproduced."
@@ -52631,8 +52373,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "continuous",
+            "game_answer": "continuous",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -52683,8 +52424,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "continuous",
+            "game_answer": "continuous",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -52742,8 +52482,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "continuous",
+            "game_answer": "continuous",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -53049,11 +52788,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "One or two letters are typed at the end of the stream."
+            "note": "Which letter the first target was."
+          },
+          {
+            "game_answer": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Which letter the second target was, in the streams that hold two."
           }
         ],
         "motivators": {
@@ -53097,8 +52841,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -53150,8 +52893,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -53197,8 +52939,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance",
@@ -53248,8 +52989,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "All items of the stream are reported."
@@ -53299,11 +53039,17 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "The first target is named, and the second is reported as present or absent."
+            "note": "The name of the first target."
+          },
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "Whether the second target was present."
           }
         ],
         "motivators": {
@@ -53350,8 +53096,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The second target is reported as present or absent, or is named, depending on the condition."
@@ -53398,11 +53143,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "Two targets are reported, one in each sense."
+            "note": "The first target, in one sense."
+          },
+          {
+            "game_answer": "categories",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The second target, in the other sense."
           }
         ],
         "motivators": {
@@ -53451,11 +53201,16 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "free_response",
+            "game_answer": "free_response",
             "when": "answer_each_item",
             "told": "told_in_advance",
-            "note": "Two targets, words or faces, are reported."
+            "note": "The first target, a word or a face."
+          },
+          {
+            "game_answer": "free_response",
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "The second target, a word or a face."
           }
         ],
         "motivators": {
@@ -54144,8 +53899,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The questionnaire sets the form; some ask for yes or no, or for an answer in words."
@@ -54183,8 +53937,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "ordered_scale",
+            "game_answer": "ordered_scale",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "The questionnaire sets the form; some ask for yes or no, or for an answer in words."
@@ -54353,8 +54106,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -54390,8 +54142,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance",
             "note": "Each result is said aloud as the participant counts down."
@@ -54431,8 +54182,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -54476,8 +54226,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -54522,8 +54271,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "number",
+            "game_answer": "number",
             "when": "answer_each_item",
             "told": "told_in_advance"
           }
@@ -55418,8 +55166,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -55472,8 +55219,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"
@@ -55526,8 +55272,7 @@
         },
         "answers": [
           {
-            "answer": "main_answer",
-            "form": "categories",
+            "game_answer": "categories",
             "options": 2,
             "when": "answer_each_item",
             "told": "told_in_advance"

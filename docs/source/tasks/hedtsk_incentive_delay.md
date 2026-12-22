@@ -73,7 +73,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-mid-with-drug-cues"></span>MID with Drug Cues
   - Money can be won or lost after a cue, but the cues or rewards are pictures of a substance and the participants are people who use that substance.
   - - Compares: Cues related to the substance against neutral cues, in response speed and brain activity.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a single category, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a single category, on each item; the player is told beforehand.
     - What: <a href="vocabulary.html#motivator-what-money">money</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
@@ -84,7 +84,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-mid-with-effort-component"></span>MID with Effort Component
   - Instead of one quick press the participant must squeeze a hand grip hard enough, or press a key many times, to earn the cued reward.
   - - Compares: Effort and speed for cued rewards against neutral cues, when the reward needs more than a single press.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a place on a continuous scale, on each item; the player is told beforehand. How hard the participant squeezes, or how many times the participant presses.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a place on a continuous scale, on each item; the player is told beforehand. How hard the participant squeezes, or how many times the participant presses.
     - What: <a href="vocabulary.html#motivator-what-money">money</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
@@ -96,7 +96,7 @@ Every variation listed here also has, beyond the base form:
     Cognitive Atlas: [monetary incentive delay task](https://www.cognitiveatlas.org/task/id/trm_4f23fc8c42d28)
   - On each trial a cue shows whether the participant can win money, avoid losing money, or neither. After a variable delay a target flashes briefly; a fast enough key press wins the money or avoids the loss, and the outcome is shown. The length of the target is adjusted so that the participant succeeds on about two thirds of trials.
   - - Compares: Cues for a possible money gain or loss against neutral cues, in response speed and brain activity.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a single category, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a single category, on each item; the player is told beforehand.
     - What: <a href="vocabulary.html#motivator-what-money">money</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
@@ -116,7 +116,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-sid-vs-mid-within-subjects"></span>SID vs. MID within-Subjects
   - Social and monetary trials are mixed in one session: the cue says whether a face or money is at stake, and a fast press on the target earns it.
   - - Compares: Cues for social reward against cues for money, and each against neutral cues.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a single category, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a single category, on each item; the player is told beforehand.
     - What: <a href="vocabulary.html#motivator-what-social">social</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
@@ -129,7 +129,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-sid-with-personalized-social-stimuli"></span>SID with Personalized Social Stimuli
   - A cue announces possible social feedback and a fast press on the target brings it; the faces that give the feedback are photographs of people the participant knows rather than strangers.
   - - Compares: Cues for feedback from familiar people against neutral cues.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a single category, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a single category, on each item; the player is told beforehand.
     - What: <a href="vocabulary.html#motivator-what-social">social</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
@@ -142,7 +142,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-sid-with-real-social-interaction"></span>SID with Real Social Interaction
   - After a cue and a fast press on the target, the social feedback is given live by an experimenter or confederate over a video link instead of by a stored photograph.
   - - Compares: Live social reward against neutral cues.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a single category, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a single category, on each item; the player is told beforehand.
     - What: <a href="vocabulary.html#motivator-what-social">social</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
@@ -155,7 +155,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-social-incentive-delay"></span>Social Incentive Delay
   - A cue shows a smiling face for a possible social reward, a frowning face for a possible social loss, or a neutral face or shape for nothing. After a short delay a target appears; a fast enough press brings positive social feedback, such as a smiling face with a thumbs-up, or avoids negative feedback.
   - - Compares: Cues for social reward or loss against neutral cues, in response speed and brain activity.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a single category, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a single category, on each item; the player is told beforehand.
     - What: <a href="vocabulary.html#motivator-what-social">social</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>

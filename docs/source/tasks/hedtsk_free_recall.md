@@ -83,7 +83,7 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
@@ -93,7 +93,8 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand. The participant also flags each word they believe was not in the list.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand. Every word that comes to mind.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand. Whether the participant flags the word as one that was not in the list.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
@@ -103,7 +104,8 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is not told beforehand. Each list is also recalled straight after study.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand. The recall of each list straight after its study.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is not told beforehand. The recall of every word from every list at the end of the session.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
@@ -113,7 +115,7 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
@@ -123,7 +125,7 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
@@ -135,7 +137,8 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand. A recognition test follows the delayed recall.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand. The words recalled after each reading, after the second list and after the delay.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; whether the player is told beforehand is not stated. Yes or no to each word of a recognition list, after the delayed recall.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
@@ -145,7 +148,8 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand. A recognition test follows the delayed recall, with a yes or no to each word.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand. The words recalled in the learning rounds and after the delay.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; whether the player is told beforehand is not stated. Yes or no to each word of the recognition list, after the delayed recall.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference), [Recognition](../processes/long_term_memory.md#hed-recognition)
@@ -155,7 +159,7 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)

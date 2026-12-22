@@ -269,20 +269,7 @@
       },
       "answers": [
         {
-          "answer": {
-            "value": "main_answer",
-            "basis": "inferred",
-            "fit": "exact",
-            "evidence": [
-              {
-                "source": "paper",
-                "where": "Methods, Stimuli and experiment procedure",
-                "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
-              }
-            ],
-            "reasoning": "The ratings of what the clip made the participant feel are the estimate that the rule asks for."
-          },
-          "form": {
+          "game_answer": {
             "value": "continuous",
             "basis": "stated",
             "fit": "exact",
@@ -290,10 +277,15 @@
               {
                 "source": "paper",
                 "where": "Methods, Stimuli and experiment procedure",
+                "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
                 "quote": "Subjects provided ratings on a continuous scale of 0"
               }
             ],
-            "reasoning": "Each item is rated on a continuous scale from 0 to 7."
+            "reasoning": "The ratings of what the clip made the participant feel are the estimate that the rule asks for. Each item is rated on a continuous scale from 0 to 7."
           },
           "options": {
             "value": "",
@@ -331,20 +323,7 @@
           "note": "Ten ratings after each clip: eight emotions, valence and arousal."
         },
         {
-          "answer": {
-            "value": "opinion_of_item",
-            "basis": "inferred",
-            "fit": "exact",
-            "evidence": [
-              {
-                "source": "paper",
-                "where": "Methods, Stimuli and experiment procedure",
-                "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
-              }
-            ],
-            "reasoning": "Liking is what the participant thinks of the clip, with no correct answer. Familiarity is about the clip as well and has no label of its own."
-          },
-          "form": {
+          "opinion_of_item": {
             "value": "continuous",
             "basis": "stated",
             "fit": "exact",
@@ -352,10 +331,15 @@
               {
                 "source": "paper",
                 "where": "Methods, Stimuli and experiment procedure",
+                "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and experiment procedure",
                 "quote": "Subjects provided ratings on a continuous scale of 0"
               }
             ],
-            "reasoning": "Each item is rated on a continuous scale from 0 to 7."
+            "reasoning": "Liking is what the participant thinks of the clip, with no correct answer. Familiarity is about the clip as well and has no label of its own. Each item is rated on a continuous scale from 0 to 7."
           },
           "options": {
             "value": "",
@@ -1000,9 +984,9 @@
       },
       "answers": [
         {
-          "answer": {
-            "value": "main_answer",
-            "basis": "inferred",
+          "game_answer": {
+            "value": "number",
+            "basis": "assumed",
             "fit": "exact",
             "evidence": [
               {
@@ -1011,14 +995,7 @@
                 "quote": "Between two blocks, subjects completed 20 arithmetic problems to minimize the influence of previous emotional states on the subsequent block"
               }
             ],
-            "reasoning": "The answer to each problem is the game's own answer; no other answer is described."
-          },
-          "form": {
-            "value": "number",
-            "basis": "assumed",
-            "fit": "exact",
-            "evidence": [],
-            "reasoning": "The paper does not say how an answer was given; answering each problem is taken to be giving its result."
+            "reasoning": "The answer to each problem is the game's own answer; no other answer is described. The paper does not say how an answer was given; answering each problem is taken to be giving its result."
           },
           "options": {
             "value": "",

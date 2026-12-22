@@ -748,23 +748,44 @@
     },
     "answers": {
       "type": "array",
-      "description": "The answers the task asks of the player, one entry for each answer (provisional). A record without the key has not been filled; an empty list says that no answer is asked. The values are those of the `answers` section of data/task_game_defs.json.",
+      "description": "The answers the task asks of the player, one line for each answer (the shape is decided, the values are provisional). A record without the key has not been filled; an empty list says that no answer is asked. The values are those of the `answers` section of data/task_game_defs.json.",
       "items": {
         "type": "object",
         "additionalProperties": false,
         "required": [
-          "answer",
-          "form",
           "when",
           "told"
         ],
         "properties": {
-          "answer": {
+          "game_answer": {
             "type": "string",
-            "pattern": "^[a-z][a-z0-9_]*$",
-            "description": "Which answer this is: main_answer, or the label of an answer beyond the game's own."
+            "pattern": "^[a-z][a-z0-9_]*$"
           },
-          "form": {
+          "own_state": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "opinion_of_item": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "expectation": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "confidence_in_own_answer": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "clarity_of_own_perception": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "prediction_of_own_memory": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "content_presented": {
             "type": "string",
             "pattern": "^[a-z][a-z0-9_]*$"
           },
@@ -786,7 +807,50 @@
             "minLength": 1,
             "description": "One sentence for what the other keys cannot say."
           }
-        }
+        },
+        "description": "Exactly one of the label keys: the label says which answer the line is, and the value is the form of the answer.",
+        "oneOf": [
+          {
+            "required": [
+              "game_answer"
+            ]
+          },
+          {
+            "required": [
+              "own_state"
+            ]
+          },
+          {
+            "required": [
+              "opinion_of_item"
+            ]
+          },
+          {
+            "required": [
+              "expectation"
+            ]
+          },
+          {
+            "required": [
+              "confidence_in_own_answer"
+            ]
+          },
+          {
+            "required": [
+              "clarity_of_own_perception"
+            ]
+          },
+          {
+            "required": [
+              "prediction_of_own_memory"
+            ]
+          },
+          {
+            "required": [
+              "content_presented"
+            ]
+          }
+        ]
       }
     }
   }

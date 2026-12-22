@@ -64,7 +64,7 @@ from generators.utils import (
     vocab_link,
     write_page,
 )
-from paper_models import Vocabulary, catalog_games, game_key, unmatched_answers
+from paper_models import Vocabulary, answer_label, catalog_games, game_key, unmatched_answers
 
 ATLAS_TASK_URL = "https://www.cognitiveatlas.org/task/id/"
 
@@ -760,25 +760,25 @@ def _answer_word(part: str, value: str) -> str:
 def _extra_answer(answer: tuple[str, str], linked: bool) -> str:
     """Return an extra answer of a game, (label, when), as "<label> (<when>)"."""
     label, when = answer
-    shown = vocab_link(label, vocab_anchor("answer", "answer", label)) if linked else vocab_label(label)
+    shown = vocab_link(label, vocab_anchor("answer", "label", label)) if linked else vocab_label(label)
     return f"{shown} ({_answer_word('when', when)})"
 
 
 def _answer_line(asked: dict) -> str:
-    """Return one entry of a list of answers in plain words.
+    """Return one line of a list of answers in plain words.
 
-    "Main answer: one of 4 categories, on each item; the player is told beforehand."
+    "Game answer: one of 4 categories, on each item; the player is told beforehand."
 
     Parameters:
-        asked: An entry of a catalog record's `answers`.
+        asked: A line of a catalog record's `answers`.
     """
-    form, options = _answer_word("form", asked["form"]), asked.get("options")
-    if options and asked["form"] == "categories":
+    label, options = answer_label(asked), asked.get("options")
+    form = _answer_word("form", asked[label])
+    if options and asked[label] == "categories":
         form = f"one of {options} categories" if options > 1 else "a single category"
     elif options:
         form = f"one step on a scale of {count_phrase(options, 'step')}"
-    label = _capital(vocab_label(asked["answer"]))
-    line = f'<a href="vocabulary.html#{vocab_anchor("answer", "answer", asked["answer"])}">{label}</a>: {form}, '
+    line = f'<a href="vocabulary.html#{vocab_anchor("answer", "label", label)}">{_capital(vocab_label(label))}</a>: {form}, '
     line += f"{_answer_word('when', asked['when'])}; {_answer_word('told', asked['told'])}."
     return line + (f" {asked['note']}" if asked.get("note") else "")
 

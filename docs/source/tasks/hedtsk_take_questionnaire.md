@@ -49,7 +49,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
-- <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one step on an ordered scale, on each item; the player is told beforehand. The questionnaire sets the form; some ask for yes or no, or for an answer in words.
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one step on an ordered scale, on each item; the player is told beforehand. The questionnaire sets the form; some ask for yes or no, or for an answer in words.
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 

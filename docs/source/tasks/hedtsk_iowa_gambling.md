@@ -75,26 +75,26 @@ Every variation listed here also has, beyond the base form:
   - A version for children, such as the Hungry Donkey or the Children's Gambling Task: the same kind of choice among options with good and bad long-run results, with a cartoon character, fewer trials and simpler feedback.
   - - Compares: Choices of the advantageous options against the disadvantageous ones, in children.
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
 * - <span id="variation-igt-with-explicit-probabilities"></span>IGT with Explicit Probabilities
   - The win and loss amounts and probabilities of each deck are stated before play, so the participant chooses among described options instead of learning them by drawing cards.
   - - Compares: Choices of the advantageous decks against the disadvantageous ones when the odds are stated.
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 4 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 4 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
 * - <span id="variation-soochow-gambling-sgt"></span>Soochow Gambling (SGT)
   - Four decks again, but the payoff schedule is arranged so that how often a deck wins is set against how much it wins overall: the decks that are best over time are not the ones that win most often.
   - - Compares: Choices of decks that are best overall against decks that win more often.
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 4 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 4 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
 * - <span id="variation-standard-igt"></span>Standard IGT
   - The participant draws cards one at a time from any of four decks to win as much money as they can. Each card gives a win and sometimes a loss; two decks give large wins but larger losses and lose money overall, and two give small wins and small losses and gain overall. Nothing is said about the decks, and over about 100 draws people learn to prefer the good ones.
   - - Compares: Choices of the advantageous decks against the disadvantageous decks, block by block.
     - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 4 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 4 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
 ```
 

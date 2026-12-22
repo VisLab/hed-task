@@ -68,7 +68,7 @@ RELATIONS = ("base_form", "variant", "new_variant", "new_task", "unclear")
 # Relations that name a catalog task and are compared with it.
 COMPARED_RELATIONS = ("base_form", "variant", "new_variant")
 # The parts of a difference line (from `_differences`) that are the participant's job.
-# Motivator and facet differences, and those of the main answer, are listed but are not part
+# Motivator and facet differences, and those of the game's own answers, are listed but are not part
 # of the job.
 JOB_PARTS = ("game_type", "rule ", "phases", "combined_with", "extra_answer ")
 # The parts that decide the relation: the job and - provisional since 2026-12-16 - the group
@@ -88,10 +88,12 @@ NOT_COMPARED_FACETS = PAPER_ONLY_FACETS
 # A rule answer left empty (no vocabulary value fits) in a game; it matches any value.
 UNKNOWN = "?"
 # The label of the game's own answer in a list of answers; every other label is an extra answer.
-MAIN_ANSWER = "main_answer"
-# The parts of one answer, in the order of the vocabulary. A not_in_vocabulary row names a
-# part as `answer <part>`, and the part `answer` itself as `answer label`.
-ANSWER_PARTS = ("answer", "form", "options", "when", "told")
+GAME_ANSWER = "game_answer"
+# The parts of one answer, in the order of the vocabulary. A line of the list has its label
+# as a key and its form as the value of that key; the other parts have keys of their own. A
+# not_in_vocabulary row names a part as `answer <part>`.
+ANSWER_PARTS = ("label", "form", "options", "when", "told")
+ANSWER_KEYS = ANSWER_PARTS[2:]
 # The forms of answer that are picked from a number of categories or steps.
 FORMS_WITH_OPTIONS = ("categories", "ordered_scale")
 
@@ -120,7 +122,7 @@ class Vocabulary:
         }
         self.replaced_settings = {s["setting"] for s in games["settings"] if s.get("replaced_by_answers")}
         self.answers = {p["part"]: {v["value"] for v in p.get("values", [])} for p in games["answers"]["parts"]}
-        self.main_answer = games["answers"]["main_answer"]
+        self.game_answer = games["answers"]["game_answer"]
         facets = load_json(data_dir / "task_facet_defs.json")["facets"]
         self.facets = {f["facet"]: {v["value"] for v in f["values"]} for f in facets}
         self.tasks = {t["hedtsk_id"]: t for t in load_json(data_dir / "task_details.json")}
@@ -188,14 +190,15 @@ def _statement() -> dict:
 
 
 def _asked_answer(stated: dict | None = None) -> dict:
-    """Return one entry of a list of answers: blank, or filled in from a catalog record's entry.
+    """Return one line of a list of answers: blank, or filled in from a catalog record's line.
 
     Parameters:
-        stated: An entry of `answers` of a catalog record, or None for a blank entry.
+        stated: A line of `answers` of a catalog record, or None for a blank line.
     """
     stated = stated or {}
-    entry = {part: _answer(str(stated.get(part, "")), "assumed" if part in stated else "") for part in ANSWER_PARTS}
-    return {**entry, "note": stated.get("note", "")}
+    keys = (answer_label(stated) or GAME_ANSWER, *ANSWER_KEYS)
+    line = {key: _answer(str(stated.get(key, "")), "assumed" if key in stated else "") for key in keys}
+    return {**line, "note": stated.get("note", "")}
 
 
 def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> dict:
@@ -286,31 +289,68 @@ def _blank(row: dict) -> bool:
     return not any(v.strip() if isinstance(v, str) else v for v in row.values())
 
 
+def answer_labels(asked: dict) -> list[str]:
+    """Return the keys of a line of a list of answers that stand where its label does.
+
+    Parameters:
+        asked: A line of `answers`, of a catalog record or of a paper model.
+
+    Returns:
+        Every key that is not one of the other parts: one label in a line of the right shape.
+    """
+    return [key for key in asked if key not in (*ANSWER_KEYS, "note")]
+
+
+def answer_label(asked: dict) -> str:
+    """Return the label of a line of a list of answers, or "" when the line has not exactly one."""
+    labels = answer_labels(asked)
+    return labels[0] if len(labels) == 1 else ""
+
+
+def answer_shape_problems(asked: dict, labels: set[str]) -> list[str]:
+    """Return what is wrong with the keys of a line of a list of answers (the shape is decided).
+
+    Parameters:
+        asked: A line of `answers`.
+        labels: The labels of the vocabulary.
+    """
+    keys = answer_labels(asked)
+    known = [key for key in keys if key in labels]
+    out = []
+    if len(known) != 1:
+        found = f"{len(known)} label keys ({', '.join(known)})" if known else "no label key"
+        out.append(f"has {found}; a line has one, its label, with the form as the value")
+    out.extend(f"has the unknown key {key!r}" for key in keys if key not in labels)
+    return out
+
+
 def _blank_answer(asked: dict) -> bool:
-    """Say whether an entry of a list of answers is one left blank from the template."""
+    """Say whether a line of a list of answers is one left blank from the template."""
     return not asked["note"].strip() and all(
-        _blank({**asked[part], "evidence": _evidence(asked[part])}) for part in ANSWER_PARTS
+        _blank({**asked[key], "evidence": _evidence(asked[key])}) for key in (*answer_labels(asked), *ANSWER_KEYS)
     )
 
 
 def given_answers(entry: dict) -> list[dict] | None:
-    """Return the list of answers of a paper model's task entry, blank entries left out.
+    """Return the list of answers of a paper model's task entry, blank lines left out.
 
     Parameters:
         entry: One task entry of a paper model.
 
     Returns:
-        The entries of `answers`, or None when the task entry has not been filled.
+        The lines of `answers`, or None when the task entry has not been filled.
     """
     if "answers" not in entry:
         return None
     return [asked for asked in entry["answers"] if not _blank_answer(asked)]
 
 
-def _bare_answers(entry: dict) -> list[dict] | None:
+def bare_answers(entry: dict) -> list[dict] | None:
     """Return the list of answers of a task entry as bare values, the shape of a catalog record."""
     given = given_answers(entry)
-    return None if given is None else [{part: asked[part]["value"] for part in ANSWER_PARTS} for asked in given]
+    if given is None:
+        return None
+    return [{key: part if key == "note" else part["value"] for key, part in asked.items()} for asked in given]
 
 
 def extra_answers(answers: list[dict] | None) -> list[tuple[str, str]] | None:
@@ -321,7 +361,7 @@ def extra_answers(answers: list[dict] | None) -> list[tuple[str, str]] | None:
     """
     if answers is None:
         return None
-    return sorted((a.get("answer") or UNKNOWN, a.get("when") or UNKNOWN) for a in answers if a.get("answer") != MAIN_ANSWER)
+    return sorted((answer_label(a) or UNKNOWN, a.get("when") or UNKNOWN) for a in answers if GAME_ANSWER not in a)
 
 
 def unmatched_answers(ours: list | None, theirs: list | None) -> tuple[list, list]:
@@ -353,54 +393,99 @@ def unmatched_answers(ours: list | None, theirs: list | None) -> tuple[list, lis
     return left, right
 
 
-def main_answer_differences(ours: list[dict] | None, theirs: list[dict] | None) -> dict[str, tuple[str, str]]:
-    """Return the parts on which two main answers differ: part -> (ours, theirs).
+def game_answer_lines(answers: list[dict] | None) -> list[tuple[str, str, str, str]]:
+    """Return (form, options, when, told) of each answer of the game's own, equal lines each time.
 
-    Compared only when both records have been filled. `options` is not compared when either
-    side gives no number. A main answer on one side only is the part `answer`.
+    Parameters:
+        answers: Answers as bare values, or None for a record that has not been filled.
+    """
+    lines = []
+    for a in answers or []:
+        if GAME_ANSWER in a:
+            lines.append(tuple(str(value or "") for value in (a[GAME_ANSWER], *(a.get(key) for key in ANSWER_KEYS))))
+    return lines
+
+
+def same_line(a: tuple, b: tuple) -> bool:
+    """Say whether two lines of `game_answer_lines` agree; an empty part matches any value."""
+    return all(x == y or not x or not y for x, y in zip(a, b, strict=True))
+
+
+def game_answer_differences(ours: list[dict] | None, theirs: list[dict] | None) -> dict[str, tuple[str, str]]:
+    """Return the parts on which two game answers differ: part -> (ours, theirs).
+
+    Compared only when both records have been filled and each has one line;
+    `unmatched_game_answers` compares the others. A part that either side
+    leaves empty, such as `options` with no number, is not compared.
 
     Parameters:
         ours: Answers as bare values, or None.
         theirs: The answers they are compared with, or None.
     """
-    if ours is None or theirs is None:
+    mine, other = game_answer_lines(ours), game_answer_lines(theirs)
+    if len(mine) != 1 or len(other) != 1:
         return {}
-    mine, other = (next((a for a in side if a.get("answer") == MAIN_ANSWER), None) for side in (ours, theirs))
-    if mine is None or other is None:
-        return {} if mine is other else {"answer": (MAIN_ANSWER if mine else "none", MAIN_ANSWER if other else "none")}
-    out = {}
-    for part in ANSWER_PARTS[1:]:
-        a, b = str(mine.get(part, "")), str(other.get(part, ""))
-        if a != b and a and (b or part != "options"):
-            out[part] = (a, b)
-    return out
+    parts = zip(ANSWER_PARTS[1:], mine[0], other[0], strict=True)
+    return {part: (a, b) for part, a, b in parts if a and b and a != b}
 
 
-def main_answer_notes(conventions: dict, game_type: str, rules: dict, answers: list[dict]) -> list[str]:
-    """Return what is unusual about the main answer of a filled record (provisional conventions).
+def unmatched_game_answers(ours: list[dict] | None, theirs: list[dict] | None) -> tuple[list, list]:
+    """Return the lines of the game's own answers that only one of two records has.
+
+    The lines are paired off one for one on (form, options, when, told), so a record that
+    asks for one rating differs from a record that asks for two of the same form
+    (provisional). Nothing is unmatched when either
+    record has not been filled, or when each has one line: `game_answer_differences`
+    compares those part by part.
 
     Parameters:
-        conventions: `answers.main_answer` of data/task_game_defs.json.
+        ours: Answers as bare values, or None.
+        theirs: The answers they are compared with, or None.
+
+    Returns:
+        (only ours, only theirs), as lines of `game_answer_lines`.
+    """
+    if ours is None or theirs is None:
+        return [], []
+    mine, other = game_answer_lines(ours), game_answer_lines(theirs)
+    if len(mine) == len(other) == 1:
+        return [], []
+    for match in (lambda a, b: a == b, same_line):
+        for a in list(mine):
+            b = next((b for b in other if match(a, b)), None)
+            if b is not None:
+                mine.remove(a)
+                other.remove(b)
+    return mine, other
+
+
+def game_answer_notes(conventions: dict, game_type: str, rules: dict, answers: list[dict]) -> list[str]:
+    """Return what is unusual about the game answers of a filled record (provisional conventions).
+
+    Parameters:
+        conventions: `answers.game_answer` of data/task_game_defs.json.
         game_type: The record's game type.
         rules: The record's rule answers, as bare values.
         answers: The record's answers, as bare values.
     """
-    n = sum(1 for a in answers if a.get("answer") == MAIN_ANSWER)
+    lines = [a for a in answers if GAME_ANSWER in a]
+    n = len(lines)
+    unnamed = sum(1 for a in lines if not (a.get("note") or "").strip())
     out = []
-    if n > 1:
-        out.append(f"answers: {n} entries are {MAIN_ANSWER}; a game has one")
+    if n > 1 and unnamed:
+        out.append(f"answers: {unnamed} of {n} {GAME_ANSWER} lines have no note that says which answer the line is")
     if n and game_type in conventions["never"]:
-        out.append(f"answers: a {MAIN_ANSWER} is listed, but the game type {game_type} has none")
+        out.append(f"answers: a {GAME_ANSWER} is listed, but the game type {game_type} has none")
     if not n and game_type in conventions["always"]:
-        out.append(f"answers: no {MAIN_ANSWER} is listed, but the game type {game_type} always has one")
+        out.append(f"answers: no {GAME_ANSWER} is listed, but the game type {game_type} always has one")
     for case in conventions["sometimes"]:
         value = rules.get(case.get("rule"))
         if case["game_type"] != game_type or not value:
             continue
         if n and value == case["is_not"]:
-            out.append(f"answers: a {MAIN_ANSWER} is listed, but the rule {case['rule']} is {value!r}")
+            out.append(f"answers: a {GAME_ANSWER} is listed, but the rule {case['rule']} is {value!r}")
         if not n and value != case["is_not"]:
-            out.append(f"answers: no {MAIN_ANSWER} is listed, but the rule {case['rule']} is {value!r}")
+            out.append(f"answers: no {GAME_ANSWER} is listed, but the rule {case['rule']} is {value!r}")
     return out
 
 
@@ -485,7 +570,7 @@ def _differences(entry: dict, form: dict, replaced: frozenset | set = frozenset(
     with fit `none` (no value fits, and the gap is named under not_in_vocabulary), and a rule
     that the list of answers replaces. The answers are compared only when both records have
     been filled: an extra answer on one side only is a difference of the job, a difference
-    in the main answer is not. Each line starts with its part; the lines for which
+    in the game's own answers is not. Each line starts with its part; the lines for which
     `decides_relation` is true decide the relation.
 
     Parameters:
@@ -501,9 +586,12 @@ def _differences(entry: dict, form: dict, replaced: frozenset | set = frozenset(
             continue
         if rule in form["rules"] and answer["value"] != form["rules"][rule]:
             out.append(f"rule {rule}: {answer['value']!r}, catalog {form['rules'][rule]!r}")
-    ours, theirs = _bare_answers(entry), form["answers"]
-    for part, (mine, other) in main_answer_differences(ours, theirs).items():
-        out.append(f"{MAIN_ANSWER} {part}: {mine!r}, catalog {other!r}")
+    ours, theirs = bare_answers(entry), form["answers"]
+    for part, (mine, other) in game_answer_differences(ours, theirs).items():
+        out.append(f"{GAME_ANSWER} {part}: {mine!r}, catalog {other!r}")
+    mine, other = unmatched_game_answers(ours, theirs)
+    out.extend(f"{GAME_ANSWER} {_line_words(line)}: asked, catalog 'not asked'" for line in mine)
+    out.extend(f"{GAME_ANSWER} {_line_words(line)}: not asked, catalog 'asked'" for line in other)
     ours, theirs = unmatched_answers(extra_answers(ours), extra_answers(theirs))
     out.extend(f"extra_answer {label}({when}): asked, catalog 'not asked'" for label, when in ours)
     out.extend(f"extra_answer {label}({when}): not asked, catalog 'asked'" for label, when in theirs)
@@ -524,6 +612,11 @@ def _differences(entry: dict, form: dict, replaced: frozenset | set = frozenset(
     if ours != theirs:
         out.append(f"combined_with: {sorted(ours)}, catalog {sorted(theirs)}")
     return out
+
+
+def _line_words(line: tuple) -> str:
+    """Return a line of `game_answer_lines` as "categories(2, answer_each_item, told_in_advance)"."""
+    return f"{line[0] or UNKNOWN}({', '.join(value for value in line[1:] if value)})"
 
 
 def is_job_difference(line: str) -> bool:
@@ -576,7 +669,7 @@ def game_of(
     dataset task). Rules not given take their default; a rule given with an empty value is
     UNKNOWN, which matches any value. Motivators are not part of the game (decision of
     2026-12-11, "Motivators do not change the relation"), and neither are the rules that the
-    list of answers replaces and the main answer (provisional). The extra answers are None,
+    list of answers replaces and the game's own answers (provisional). The extra answers are None,
     unknown, for a record whose answers have not been filled in.
 
     Parameters:
@@ -612,7 +705,7 @@ def game_key(vocab: Vocabulary, game: dict) -> str:
 
     The game type, then its non-default rule answers in alphabetical order in brackets,
     then its phases in braces, then each combined game with how it is combined, then each
-    answer beyond the main one with when it is asked:
+    answer beyond the game's own with when it is asked:
     `respond_to_rule[response_demand=withhold_on_some]`,
     `experience_passively[instruction=none] + experience_passively(throughout)`,
     `monitor_self[answer_asked=count] & confidence_in_own_answer(answer_each_item)`.
@@ -690,7 +783,7 @@ def entry_game(vocab: Vocabulary, entry: dict) -> dict | None:
         rules,
         entry["phases"]["value"],
         entry["combined_with"],
-        _bare_answers(entry),
+        bare_answers(entry),
     )
 
 
@@ -781,10 +874,14 @@ def _check_answers(
     parts = []
     for n, asked in enumerate(given, 1):
         name = f"{label}: answer {n}"
-        for part in ANSWER_PARTS:
-            answer = asked[part]
+        problems.extend(f"{name} {problem}" for problem in answer_shape_problems(asked, vocab.answers["label"]))
+        label_key = answer_label(asked)
+        for part in ANSWER_PARTS[1:] if label_key else ANSWER_KEYS:
+            answer = asked[label_key if part == "form" else part]
             parts.append(answer)
-            key = f"answer {'label' if part == 'answer' else part}"
+            key = f"answer {part}"
+            if part == "form" and _gap_named(entry, "answer label"):
+                key = "answer label"  # the pair of label and form has one fit, for both
             if part == "options":
                 if answer["value"] and not re.fullmatch(r"[1-9][0-9]*", answer["value"]):
                     problems.append(f"{name}: options {answer['value']!r} is not a whole number in digits")
@@ -797,20 +894,20 @@ def _check_answers(
                         f"under not_in_vocabulary with {key!r} in its part"
                     )
             _check_answer(f"{name}: {part}", key, answer, allowed, entry, sources, problems, notes)
-        form, options = asked["form"]["value"], asked["options"]["value"]
+        form, options = asked[label_key]["value"] if label_key else "", asked["options"]["value"]
         if options and form not in FORMS_WITH_OPTIONS:
             problems.append(f"{name}: options are given, but the form {form!r} has none")
         if form in FORMS_WITH_OPTIONS and not options:
             notes.append(f"{name}: options is empty; the form {form!r} has a number of them")
     game_type = entry["game_type"]["value"]
-    bare = _bare_answers(entry)
+    bare = bare_answers(entry)
     rules = {rule: answer["value"] for rule, answer in entry["rules"].items()}
     if game_type:
-        notes.extend(f"{label}: {note}" for note in main_answer_notes(vocab.main_answer, game_type, rules, bare))
-    if any(a["answer"] == MAIN_ANSWER for a in bare):
+        notes.extend(f"{label}: {note}" for note in game_answer_notes(vocab.game_answer, game_type, rules, bare))
+    if any(GAME_ANSWER in a for a in bare):
         for s in entry["settings"]:
             if s["setting"] in vocab.replaced_settings:
-                notes.append(f"{label}: setting {s['setting']} is listed beside a {MAIN_ANSWER}, whose options replace it")
+                notes.append(f"{label}: setting {s['setting']} is listed beside a {GAME_ANSWER}, whose options replace it")
     return parts
 
 

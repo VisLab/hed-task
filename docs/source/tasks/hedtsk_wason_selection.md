@@ -49,7 +49,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
-- <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 4 categories, on each item; the player is told beforehand. The participant may pick more than one of the four cards.
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 4 categories, on each item; the player is told beforehand. The participant may pick more than one of the four cards.
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>

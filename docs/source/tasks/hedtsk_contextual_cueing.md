@@ -68,7 +68,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-configuration-based-vs-association-based-cc"></span>Configuration-Based vs. Association-Based CC
   - The participant searches letter arrays for the target. In some displays the whole layout repeats; in others only the target's place together with a few of the items near it repeats and the rest of the display is new each time.
   - - Compares: Search when the whole layout repeats against search when only the target and its neighbours repeat, and against new layouts.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -76,7 +76,7 @@ Every variation listed here also has, beyond the base form:
   - The participant searches letter arrays for the target while a sound or a touch pattern plays. The same sound or pattern always goes with the same target place, and the participant is not told this.
   - - Compares: Search when the sound or touch pattern that goes with the target place plays against search with a new pattern.
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-vibration">vibration</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
@@ -84,28 +84,28 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-dynamic-contextual-cueing"></span>Dynamic Contextual Cueing
   - The search items move about the display. What comes back across blocks is the pattern of motion and the place where the target ends up, not a fixed layout.
   - - Compares: Search with a repeated motion pattern against search with a new one.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-letter-array-contextual-cueing"></span>Letter-Array Contextual Cueing
   - Each display is a set of L shapes with one T, tilted left or right, among them. The participant finds the T and presses the key for its tilt. Half of the layouts repeat across blocks with the T in the same place, and the others are new in each block.
   - - Compares: Repeated layouts against new layouts.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-semantic-contextual-cueing"></span>Semantic Contextual Cueing
   - The participant searches photographs of real scenes, each with a small target object placed in it, and responds to the target. The scenes come back across blocks.
   - - Compares: Search in scenes that repeat against search in new scenes.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-transfer-of-contextual-cueing"></span>Transfer of Contextual Cueing
   - After blocks in which some displays repeat, a test phase changes the repeated displays (the identities of the distractors, their number, or the target's place) and the participant searches them as before.
   - - Compares: Repeated displays that are altered in the test phase against repeated displays left unchanged.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>

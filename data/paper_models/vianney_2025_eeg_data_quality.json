@@ -633,20 +633,7 @@
       },
       "answers": [
         {
-          "answer": {
-            "value": "main_answer",
-            "basis": "inferred",
-            "fit": "exact",
-            "evidence": [
-              {
-                "source": "paper",
-                "where": "Methods, Field EEG protocol and data quality monitoring",
-                "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
-              }
-            ],
-            "reasoning": "The piece picked for each item is the game's own answer; no other answer is described."
-          },
-          "form": {
+          "game_answer": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -657,7 +644,7 @@
                 "quote": "In addition, all participants completed a Raven's progressive matrix task (TASK) (Raven, 2000)."
               }
             ],
-            "reasoning": "The paper names only Raven's progressive matrices, whose items ask the participant to pick the missing piece from alternatives; the answer format itself is not described."
+            "reasoning": "The piece picked for each item is the game's own answer; no other answer is described. The paper names only Raven's progressive matrices, whose items ask the participant to pick the missing piece from alternatives; the answer format itself is not described."
           },
           "options": {
             "value": "",

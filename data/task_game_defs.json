@@ -1681,15 +1681,15 @@
     }
   ],
   "answers": {
-    "definition": "The answers a task asks of the player, one entry for each answer. An entry says which answer the entry is, the form the answer is given in, how many categories or scale steps the answer is picked from, when the answer is asked, and whether the player was told beforehand that the answer would be asked. A job that a rule or a combined game already states - the judgment made at study, the answers of a combined game - is not repeated in the list.",
+    "definition": "The answers a task asks of the player, one line for each answer. A line starts with the label of the answer as its key and the form the answer is given in as the value of that key, such as `game_answer`: `categories`. The label says which answer the line is. The other keys say how many categories or scale steps the answer is picked from, when the answer is asked, and whether the player was told beforehand that the answer would be asked. A job that a rule or a combined game already states - the judgment made at study, the answers of a combined game - is not repeated in the list.",
     "parts": [
       {
-        "part": "answer",
-        "question": "Which answer is this?",
+        "part": "label",
+        "question": "Which answer is this? The label is the key of the line, and the form is its value.",
         "values": [
           {
-            "value": "main_answer",
-            "definition": "The game's own answer: the answer that the game type and its rules describe, such as the category in Respond under a rule, the recalled items in Study, then be tested, or the option picked in Choose for a payoff. What kind of answer the main answer is, is read from the game type and its rules. Every other label is written only for an answer beyond the game's own."
+            "value": "game_answer",
+            "definition": "The game's own answer: the answer that the game type and its rules describe, such as the category in Respond under a rule, the recalled items in Study, then be tested, or the option picked in Choose for a payoff. What kind of answer the game answer is, is read from the game type and its rules. Every other label is written only for an answer beyond the game's own."
           },
           {
             "value": "own_state",
@@ -1705,11 +1705,11 @@
           },
           {
             "value": "confidence_in_own_answer",
-            "definition": "How sure the player is of the answer the player has just given. In: a confidence rating after each count of heartbeats. Out: a rating of how sure the player is that another player's answer was right, which is the main answer of that task."
+            "definition": "How sure the player is of the answer the player has just given. In: a confidence rating after each count of heartbeats. Out: a rating of how sure the player is that another player's answer was right, which is the game answer of that task."
           },
           {
             "value": "clarity_of_own_perception",
-            "definition": "How clearly the player saw, heard or felt the stimulus that the player has just answered about. In: a visibility rating after each masked target has been named. Out: a visibility rating that is the only answer of the trial, which is the main answer of that task."
+            "definition": "How clearly the player saw, heard or felt the stimulus that the player has just answered about. In: a visibility rating after each masked target has been named. Out: a visibility rating that is the only answer of the trial, which is the game answer of that task."
           },
           {
             "value": "prediction_of_own_memory",
@@ -1717,7 +1717,7 @@
           },
           {
             "value": "content_presented",
-            "definition": "What was shown or said: a question about a story, a description of a film. This label is for questions that are not the game's own answer, such as questions the player was not told about. Questions the player was told about are the main answer of Study, then be tested."
+            "definition": "What was shown or said: a question about a story, a description of a film. This label is for questions that are not the game's own answer, such as questions the player was not told about. Questions the player was told about are the game answer of Study, then be tested."
           }
         ]
       },
@@ -1790,7 +1790,7 @@
         ]
       }
     ],
-    "main_answer": {
+    "game_answer": {
       "always": [
         "respond_to_rule",
         "study_then_test",

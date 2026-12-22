@@ -24,15 +24,27 @@ INTEROCEPTIVE = "hedtsk_interoceptive_detection"
 METAMEMORY = "hedtsk_metamemory_judgment"
 
 
-def catalog_answer(answer="main_answer", form="categories", when="answer_each_item", told="told_in_advance", **more):
-    """Return one entry of a catalog record's `answers`."""
-    return {"answer": answer, "form": form, "when": when, "told": told, **more}
+def catalog_answer(label="game_answer", form="categories", when="answer_each_item", told="told_in_advance", **more):
+    """Return one line of a catalog record's `answers`."""
+    return {label: form, "when": when, "told": told, **more}
 
 
-def paper_answer(answer="main_answer", form="categories", options="2", when="answer_each_item", told="told_in_advance"):
-    """Return one entry of a paper model's `answers`, every part assumed."""
-    values = {"answer": answer, "form": form, "options": options, "when": when, "told": told}
-    return {**{part: paper_models._answer(v, "assumed" if v else "") for part, v in values.items()}, "note": ""}
+def paper_answer(label="game_answer", form="categories", options="2", when="answer_each_item", told="told_in_advance"):
+    """Return one line of a paper model's `answers`, every part assumed."""
+    values = {label: form, "options": options, "when": when, "told": told}
+    return {**{key: paper_models._answer(v, "assumed" if v else "") for key, v in values.items()}, "note": ""}
+
+
+# Lines whose keys are not of the decided shape: one label as a key, the form as its value.
+REST = {"when": "answer_each_item", "told": "told_in_advance"}
+BAD_SHAPES = {
+    "the old keys": {"answer": "main_answer", "form": "categories", **REST},
+    "the key answer beside a label": {"game_answer": "categories", "answer": "game_answer", **REST},
+    "the key form beside a label": {"game_answer": "categories", "form": "categories", **REST},
+    "no label": dict(REST),
+    "two labels": {"game_answer": "categories", "own_state": "categories", **REST},
+    "the old label": {"main_answer": "categories", **REST},
+}
 
 
 class TestVocabulary(unittest.TestCase):
@@ -53,9 +65,19 @@ class TestVocabulary(unittest.TestCase):
             change(games)
             self.assertFalse(jsonschema.Draft7Validator(self.schema).is_valid(games))
 
-    def test_every_game_type_is_named_once_under_main_answer(self):
-        main = self.games["answers"]["main_answer"]
-        named = [*main["always"], *(case["game_type"] for case in main["sometimes"]), *main["never"]]
+    def test_the_schemas_name_the_labels_of_the_vocabulary(self):
+        labels = [v["value"] for v in self.games["answers"]["parts"][0]["values"]]
+        self.assertEqual(labels[0], paper_models.GAME_ANSWER)
+        for name, definition in (("task_details", "answers"), ("paper_task_model", "asked_answer")):
+            with self.subTest(schema=name):
+                line = load_json(DATA_DIR / "schemas" / f"{name}.schema.json")["definitions"][definition]
+                line = line.get("items", line)
+                self.assertEqual([key for key in line["properties"] if key not in (*paper_models.ANSWER_KEYS, "note")], labels)
+                self.assertEqual([case["required"] for case in line["oneOf"]], [[label] for label in labels])
+
+    def test_every_game_type_is_named_once_under_game_answer(self):
+        who = self.games["answers"]["game_answer"]
+        named = [*who["always"], *(case["game_type"] for case in who["sometimes"]), *who["never"]]
         self.assertEqual(len(named), 18)
         self.assertEqual(sorted(named), sorted(g["game_type"] for g in self.games["game_types"]))
 
@@ -114,21 +136,47 @@ class TestCatalogValidator(unittest.TestCase):
                 self.assertNotIn("answer_form", variation["rules"])
 
     def test_unknown_values_are_problems(self):
-        for part in ("answer", "form", "when", "told"):
+        for part in ("form", "when", "told"):
             with self.subTest(part=part):
                 problems, _notes = self.check(self.one(FLANKER, [catalog_answer(**{part: "no_such_value"})])[0])
                 self.assertTrue(any(f"unknown {part} 'no_such_value'" in p for p in problems), problems)
+
+    def test_a_line_of_another_shape_is_a_problem(self):
+        validator = jsonschema.Draft7Validator(
+            {**self.schema["definitions"]["answers"], "definitions": self.schema["definitions"]}
+        )
+        for name, line in BAD_SHAPES.items():
+            with self.subTest(shape=name):
+                problems, _notes = self.check(self.one(FLANKER, [line])[0])
+                self.assertTrue(any("label key" in p or "unknown key" in p for p in problems), problems)
+                self.assertFalse(validator.is_valid([line]))
+
+    def test_two_game_answers_are_accepted_and_each_needs_a_note(self):
+        first, second = catalog_answer(options=9, note="Pleasantness."), catalog_answer(options=9, note="Arousal.")
+        self.assertEqual(self.check(self.one(FLANKER, [first, second])[0]), ([], []))
+        del second["note"]
+        problems, notes = self.check(self.one(FLANKER, [first, second])[0])
+        self.assertEqual(problems, [])
+        self.assertEqual(len(notes), 1, notes)
+        self.assertIn("1 of 2 game_answer lines have no note", notes[0])
+
+    def test_no_line_of_the_catalog_has_the_old_shape(self):
+        labels = self.vocab["answers"]["label"]
+        lines = [a for t in self.tasks.values() for v in t["variants"] for a in v["answers"]]
+        self.assertTrue(lines)
+        self.assertEqual([a for a in lines if paper_models.answer_shape_problems(a, labels)], [])
+        self.assertEqual([a for a in lines if next(iter(a)) not in labels], [])
 
     def test_options_on_a_form_without_them_is_a_problem(self):
         problems, _notes = self.check(self.one(FLANKER, [catalog_answer(form="number", options=3)])[0])
         self.assertTrue(any("gives options" in p for p in problems), problems)
 
     def test_conventions_are_notes(self):
-        main = catalog_answer()
+        line = catalog_answer()
         cases = [
-            (FLANKER, [main, main], "2 entries are main_answer"),
-            (FLANKER, [], "no main_answer is listed"),
-            (PASSIVE, [main], "has none"),
+            (FLANKER, [line, line], "2 of 2 game_answer lines have no note"),
+            (FLANKER, [], "no game_answer is listed"),
+            (PASSIVE, [line], "has none"),
             (INTEROCEPTIVE, [], "the rule answer_asked is 'count'"),
         ]
         for hedtsk_id, answers, text in cases:
@@ -138,12 +186,12 @@ class TestCatalogValidator(unittest.TestCase):
                 self.assertEqual(len(notes), 1, notes)
                 self.assertIn(text, notes[0])
 
-    def test_a_main_answer_beside_answer_asked_none_is_a_note(self):
+    def test_a_game_answer_beside_answer_asked_none_is_a_note(self):
         task, variation = self.one(INTEROCEPTIVE, [catalog_answer()])
         variation["rules"]["answer_asked"] = "none"
         problems, notes = self.check(task)
         self.assertEqual(problems, [])
-        self.assertTrue(any("main_answer is listed, but the rule answer_asked is 'none'" in n for n in notes), notes)
+        self.assertTrue(any("game_answer is listed, but the rule answer_asked is 'none'" in n for n in notes), notes)
 
     def test_a_replaced_rule_still_answered_is_a_note_and_left_out_is_not(self):
         task, variation = self.one(PASSIVE, [])
@@ -154,14 +202,14 @@ class TestCatalogValidator(unittest.TestCase):
         self.assertEqual(len(notes), 1, notes)
         self.assertIn("rule report_after is still answered", notes[0])
 
-    def test_the_replaced_setting_beside_a_main_answer_is_a_note(self):
+    def test_the_replaced_setting_beside_a_game_answer_is_a_note(self):
         task, variation = self.one(FLANKER, [catalog_answer()])
         variation["settings"] = ["number_of_alternatives"]
         problems, notes = self.check(task)
         self.assertEqual(problems, [])
         self.assertTrue(any("setting number_of_alternatives" in n for n in notes), notes)
 
-    def test_the_schema_checks_the_shape_of_an_entry(self):
+    def test_the_schema_checks_the_other_keys_of_a_line(self):
         validator = jsonschema.Draft7Validator(
             {**self.schema["definitions"]["answers"], "definitions": self.schema["definitions"]}
         )
@@ -237,6 +285,12 @@ class TestPaperChecker(PaperTestCase):
         entry["rules"]["report_after"] = paper_models._answer("none", "assumed")
         self.assert_problem(model, "rule report_after is answered")
 
+    def test_a_line_of_another_shape_is_a_problem(self):
+        for name, line in BAD_SHAPES.items():
+            with self.subTest(shape=name):
+                parts = {key: paper_models._answer(value, "assumed") for key, value in {**line, "options": ""}.items()}
+                self.assert_problem(self.model(answers=[{**parts, "note": ""}])[0], "schema, at tasks/0/answers/0")
+
     def test_options_must_be_digits_on_a_form_that_has_them(self):
         self.assert_problem(self.model(answers=[paper_answer(form="number", options="3")])[0], "options are given")
         self.assert_problem(self.model(answers=[paper_answer(options="three")])[0], "not a whole number")
@@ -249,20 +303,21 @@ class TestPaperChecker(PaperTestCase):
         _problems, notes = self.check(self.model(answers=[paper_answer()])[0])
         _problems, without = self.check(self.model(answers=[])[0])
         count = [int(next(n for n in ns if "still `assumed`" in n).split(": ")[1].split()[0]) for ns in (notes, without)]
-        self.assertEqual(count[0] - count[1], 5)
+        self.assertEqual(count[0] - count[1], 4)
 
     def test_a_nearest_part_needs_a_row_that_names_that_part(self):
         model, entry = self.model(answers=[paper_answer()])
-        entry["answers"][0]["form"]["fit"] = "nearest"
+        entry["answers"][0]["game_answer"]["fit"] = "nearest"
         row = {"part": "answer when", "proposed": "x", "description": "x", "evidence": [], "reasoning": ""}
         entry["not_in_vocabulary"] = [row]
         self.assert_problem(model, "'answer form' in its part")
         row["part"] = "rule answer_form"
         self.assert_problem(model, "'answer form' in its part")
-        row["part"] = "answer form"
-        self.assertEqual(self.check(model)[0], [])
+        for part in ("answer form", "answer label"):
+            row["part"] = part
+            self.assertEqual(self.check(model)[0], [])
 
-    def test_a_blank_entry_is_skipped(self):
+    def test_a_blank_line_is_skipped(self):
         blank = load_json(DATA_DIR / "paper_models" / "template.json")["tasks"][0]["answers"]
         model, entry = self.model(answers=blank)
         self.assertEqual(len(entry["answers"]), 1)
@@ -274,27 +329,27 @@ class TestPaperChecker(PaperTestCase):
         entry["settings"][0].update(setting="number_of_alternatives", value="2", basis="assumed")
         problems, notes = self.check(model)
         self.assertEqual(problems, [])
-        self.assertTrue(any("2 entries are main_answer" in n for n in notes), notes)
+        self.assertTrue(any("2 of 2 game_answer lines have no note" in n for n in notes), notes)
         self.assertTrue(any("setting number_of_alternatives is listed" in n for n in notes), notes)
 
     def test_a_new_entry_takes_the_answers_of_a_filled_task(self):
         _model, entry = self.model(hedtsk_id=METAMEMORY)
         given = paper_models.given_answers(entry)
-        self.assertEqual([a["answer"]["value"] for a in given], ["main_answer", "prediction_of_own_memory"])
+        self.assertEqual([paper_models.answer_label(a) for a in given], ["game_answer"] * 2 + ["prediction_of_own_memory"])
         self.assertEqual(paper_models.catalog_differences(self.vocab, entry), [])
 
 
 class TestGameKey(PaperTestCase):
-    """Extra answers are part of the game; the main answer and the replaced rules are not."""
+    """Extra answers are part of the game; the game's own answers and the replaced rules are not."""
 
     def game(self, answers, game_type="respond_to_rule", rules=None):
         return paper_models.game_of(self.vocab, game_type, rules or {}, [], [], answers)
 
-    def test_an_extra_answer_is_in_the_key_and_the_main_answer_is_not(self):
+    def test_an_extra_answer_is_in_the_key_and_a_game_answer_is_not(self):
         extra = catalog_answer("confidence_in_own_answer", "continuous")
         key = paper_models.game_key(self.vocab, self.game([catalog_answer(), extra]))
         self.assertEqual(key, "respond_to_rule & confidence_in_own_answer(answer_each_item)")
-        for answers in (None, [], [catalog_answer()]):
+        for answers in (None, [], [catalog_answer()], [catalog_answer(), catalog_answer(form="number")]):
             self.assertEqual(paper_models.game_key(self.vocab, self.game(answers)), "respond_to_rule")
 
     def test_a_replaced_rule_is_not_in_the_game(self):
@@ -316,13 +371,32 @@ class TestGameKey(PaperTestCase):
         self.assertEqual(paper_models.unmatched_answers(unknown, both), ([], []))
         self.assertEqual(paper_models.unmatched_answers(unknown[:1], both), ([], [("own_state", "answer_later")]))
 
-    def test_an_extra_answer_decides_the_relation_and_the_main_answer_does_not(self):
+    def test_records_with_one_and_two_game_answers_are_compared_line_for_line(self):
+        one, other = catalog_answer(options=2), catalog_answer(form="number")
+        line = ("number", "", "answer_each_item", "told_in_advance")
+        self.assertEqual(paper_models.unmatched_game_answers([one], [one, other]), ([], [line]))
+        self.assertEqual(paper_models.unmatched_game_answers([other, one], [one]), ([line], []))
+        self.assertEqual(paper_models.unmatched_game_answers([other, one], [one, other]), ([], []))
+        self.assertEqual(paper_models.unmatched_game_answers([catalog_answer()], [one, other]), ([], [line]))
+        self.assertEqual(paper_models.unmatched_game_answers([one], []), ([("categories", "2", *line[2:])], []))
+        self.assertEqual(paper_models.unmatched_game_answers([one], None), ([], []))
+        self.assertEqual(paper_models.game_answer_differences([one], [one, other]), {})
+        # one line on each side is compared part by part
+        self.assertEqual(paper_models.unmatched_game_answers([one], [other]), ([], []))
+        self.assertEqual(paper_models.game_answer_differences([one], [other]), {"form": ("categories", "number")})
+        # equal lines count each time: one rating is not two ratings of the same form
+        self.assertEqual(paper_models.unmatched_game_answers([other], [other, other]), ([], [line]))
+        self.assertEqual(paper_models.unmatched_game_answers([other, other], [other, other]), ([], []))
+        self.assertEqual(paper_models.game_answer_differences([one], [other, other]), {})
+
+    def test_an_extra_answer_decides_the_relation_and_a_game_answer_does_not(self):
         _model, entry = self.model(hedtsk_id=METAMEMORY)
-        entry["answers"][0]["form"]["value"] = "categories"
+        recognized = entry["answers"].pop(1)
         differences = paper_models.catalog_differences(self.vocab, entry)
-        self.assertEqual(differences, ["main_answer form: 'categories', catalog 'free_response'"])
+        missing = "game_answer categories(answer_later, told_in_advance): not asked, catalog 'asked'"
+        self.assertEqual(differences, [missing])
         self.assertFalse(paper_models.decides_relation(differences[0]))
-        del entry["answers"][1]
+        entry["answers"] = [recognized]
         extra = paper_models.catalog_differences(self.vocab, entry)[1]
         self.assertTrue(extra.startswith("extra_answer prediction_of_own_memory(answer_later): not asked"))
         self.assertTrue(paper_models.decides_relation(extra))
@@ -348,7 +422,7 @@ class TestPages(PaperTestCase):
 
     def test_an_answer_line_is_in_plain_words(self):
         line = task_pages._answer_line(catalog_answer(options=4))
-        self.assertTrue(line.endswith(">Main answer</a>: one of 4 categories, on each item; the player is told beforehand."))
+        self.assertTrue(line.endswith(">Game answer</a>: one of 4 categories, on each item; the player is told beforehand."))
         line = task_pages._answer_line(
             catalog_answer("own_state", "ordered_scale", told="not_stated", options=7, note="Pain.")
         )
@@ -371,15 +445,18 @@ class TestPages(PaperTestCase):
 
     def test_a_paper_page_shows_an_answer_and_marks_a_difference(self):
         _model, entry = self.model(hedtsk_id=METAMEMORY)
-        entry["answers"][0]["form"]["value"] = "categories"
-        entry["answers"][1]["answer"]["value"] = "own_state"
+        entry["answers"][0]["game_answer"]["value"] = "number"
+        rating = entry["answers"].pop()
+        entry["answers"].append({"own_state": rating.pop("prediction_of_own_memory"), **rating})
         table = paper_pages._game_table(entry, self.vocab.catalog_form(METAMEMORY), self.game_defs, {})
         rows = [line for line in table.splitlines() if line.startswith("| Answer")]
-        form = next(r for r in rows if "Answer 1: *In what form" in r)
-        self.assertIn("free response (differs)", form)
-        self.assertIn("not asked (differs)", next(r for r in rows if "Answer 2: *Which answer" in r))
+        forms = [r for r in rows if "*In what form" in r]
+        self.assertEqual(["not asked (differs)" in r for r in forms], [True, False, True])
+        self.assertIn(">game answer</a>: *In what form", forms[0])
+        self.assertIn(">own state</a>: *In what form", forms[2])
         self.assertTrue(any(r.startswith("| Answer: prediction of own memory") for r in rows))
-        self.assertTrue(any(r.startswith("| Answer 2: note") for r in rows))
+        self.assertTrue(any(r.startswith("| Answer: game answer, free response, answer later") for r in rows))
+        self.assertTrue(any(r.startswith("| Answer 3, ") and "</a>: note |" in r for r in rows))
 
 
 if __name__ == "__main__":

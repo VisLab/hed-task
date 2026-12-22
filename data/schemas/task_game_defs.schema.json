@@ -228,12 +228,12 @@
     },
     "answers": {
       "type": "object",
-      "description": "The list of the answers a task asks of the player: the parts of an entry, their values, and which game types have a main answer.",
+      "description": "The list of the answers a task asks of the player: the parts of a line, their values, and which game types have a game answer.",
       "additionalProperties": false,
       "required": [
         "definition",
         "parts",
-        "main_answer"
+        "game_answer"
       ],
       "properties": {
         "definition": {
@@ -305,7 +305,7 @@
             }
           }
         },
-        "main_answer": {
+        "game_answer": {
           "type": "object",
           "description": "Every game type under exactly one of the three keys.",
           "additionalProperties": false,
@@ -331,7 +331,7 @@
                 "required": [
                   "game_type"
                 ],
-                "description": "With `rule` and `is_not`: a main answer exactly when the rule has another value than `is_not`.",
+                "description": "With `rule` and `is_not`: a game answer exactly when the rule has another value than `is_not`.",
                 "dependencies": {
                   "rule": [
                     "is_not"

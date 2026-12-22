@@ -68,11 +68,14 @@ from generators import (  # noqa: E402
 )
 from generators.utils import load_json, primary_category, primary_family, read_tsv  # noqa: E402
 from paper_models import (  # noqa: E402
+    ANSWER_KEYS,
     FORMS_WITH_OPTIONS,
-    MAIN_ANSWER,
+    GAME_ANSWER,
     PAPER_ONLY_FACETS,
     Vocabulary,
-    main_answer_notes,
+    answer_label,
+    answer_shape_problems,
+    game_answer_notes,
 )
 
 # Everything the generator owns, relative to docs/source/. Nothing outside this list is
@@ -197,7 +200,7 @@ def load_vocabularies(data_dir: Path, problems: list[str]) -> dict:
         -> {rule -> (default, set of values)}), `motivators` (question -> set of values),
         `required_motivators` (questions a task must answer), `phases`, `settings`, `how`
         and `candidates` (sets of names), `answers` (part of an answer -> set of values),
-        `main_answer` (which game types have a main answer), `replaced_rules` (game type ->
+        `game_answer` (which game types have a game answer), `replaced_rules` (game type ->
         the rules the list of answers replaces) and `replaced_settings`.
     """
     raw = {}
@@ -229,26 +232,26 @@ def load_vocabularies(data_dir: Path, problems: list[str]) -> dict:
         "how": {c["how"] for c in games["combinations"]},
         "candidates": {c["candidate_id"] for c in raw["vocabulary_candidates"]["candidates"]},
         "answers": {p["part"]: {v["value"] for v in p.get("values", [])} for p in games["answers"]["parts"]},
-        "main_answer": games["answers"]["main_answer"],
+        "game_answer": games["answers"]["game_answer"],
         "replaced_rules": {
             g["game_type"]: {r["rule"] for r in g.get("rules", []) if r.get("replaced_by_answers")}
             for g in games["game_types"]
         },
         "replaced_settings": {s["setting"] for s in games["settings"] if s.get("replaced_by_answers")},
     }
-    main = vocab["main_answer"]
-    named = collections.Counter([*main["always"], *(case["game_type"] for case in main["sometimes"]), *main["never"]])
+    who = vocab["game_answer"]
+    named = collections.Counter([*who["always"], *(case["game_type"] for case in who["sometimes"]), *who["never"]])
     for game_type in sorted(set(game_types) | set(named)):
         if game_type not in game_types:
-            problems.append(f"task_game_defs.json: answers.main_answer names unknown game type {game_type!r}")
+            problems.append(f"task_game_defs.json: answers.game_answer names unknown game type {game_type!r}")
         elif named[game_type] != 1:
             problems.append(
-                f"task_game_defs.json: answers.main_answer names {game_type!r} {named[game_type]} times; once is required"
+                f"task_game_defs.json: answers.game_answer names {game_type!r} {named[game_type]} times; once is required"
             )
-    for case in main["sometimes"]:
+    for case in who["sometimes"]:
         rule = case.get("rule")
         if rule and case["is_not"] not in game_types.get(case["game_type"], {}).get(rule, ("", set()))[1]:
-            problems.append(f"task_game_defs.json: answers.main_answer names {rule}={case['is_not']}, not in the vocabulary")
+            problems.append(f"task_game_defs.json: answers.game_answer names {rule}={case['is_not']}, not in the vocabulary")
     for label, items, key in (
         ("facet", raw["task_facet_defs"]["facets"], "facet"),
         ("game type", games["game_types"], "game_type"),
@@ -266,7 +269,7 @@ def _as_set(answer) -> set:
 
 
 def _check_answers(label: str, rec: dict, game_type: str | None, vocab: dict, problems: list[str], notes: list[str]) -> None:
-    """Check the list of answers of a filled record: its values, then the conventions.
+    """Check the list of answers of a filled record: its shape and values, then the conventions.
 
     Parameters:
         label: The record's name in messages.
@@ -278,20 +281,26 @@ def _check_answers(label: str, rec: dict, game_type: str | None, vocab: dict, pr
     """
     answers = rec["answers"]
     for i, asked in enumerate(answers, 1):
-        for part in ("answer", "form", "when", "told"):
-            if asked.get(part) not in vocab["answers"][part]:
-                problems.append(f"{label}: answer {i} has unknown {part} {asked.get(part)!r}")
-        if "options" in asked and asked.get("form") not in FORMS_WITH_OPTIONS:
-            problems.append(f"{label}: answer {i} gives options, but the form {asked.get('form')!r} has none")
+        shape = answer_shape_problems(asked, vocab["answers"]["label"])
+        problems.extend(f"{label}: answer {i} {problem}" for problem in shape)
+        form = asked.get(answer_label(asked))
+        stated = {part: asked.get(part) for part in ANSWER_KEYS if part != "options"}
+        if not shape:
+            stated = {"form": form, **stated}
+        for part, value in stated.items():
+            if value not in vocab["answers"][part]:
+                problems.append(f"{label}: answer {i} has unknown {part} {value!r}")
+        if "options" in asked and not shape and form not in FORMS_WITH_OPTIONS:
+            problems.append(f"{label}: answer {i} gives options, but the form {form!r} has none")
     if game_type is None:
         return
     rules = rec.get("rules") or {}
-    notes.extend(f"{label}: {note}" for note in main_answer_notes(vocab["main_answer"], game_type, rules, answers))
+    notes.extend(f"{label}: {note}" for note in game_answer_notes(vocab["game_answer"], game_type, rules, answers))
     for rule in sorted(vocab["replaced_rules"][game_type] & set(rules)):
         notes.append(f"{label}: rule {rule} is still answered, but the list of answers replaces it")
-    if any(asked.get("answer") == MAIN_ANSWER for asked in answers):
+    if any(GAME_ANSWER in asked for asked in answers):
         for setting in sorted(vocab["replaced_settings"] & set(rec.get("settings") or [])):
-            notes.append(f"{label}: setting {setting} is listed beside a {MAIN_ANSWER}, whose options replace it")
+            notes.append(f"{label}: setting {setting} is listed beside a {GAME_ANSWER}, whose options replace it")
 
 
 def _check_game_layer(

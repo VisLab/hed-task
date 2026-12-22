@@ -189,20 +189,7 @@
       },
       "answers": [
         {
-          "answer": {
-            "value": "main_answer",
-            "basis": "inferred",
-            "fit": "exact",
-            "evidence": [
-              {
-                "source": "paper",
-                "where": "Section 3.3, Good/Bad Counters Selection",
-                "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
-              }
-            ],
-            "reasoning": "The number reached is the game's own answer; no other answer is described."
-          },
-          "form": {
+          "game_answer": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -213,7 +200,7 @@
                 "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
               }
             ],
-            "reasoning": "The participant reports the number reached."
+            "reasoning": "The number reached is the game's own answer; no other answer is described. The participant reports the number reached."
           },
           "options": {
             "value": "",

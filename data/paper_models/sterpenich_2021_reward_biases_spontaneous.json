@@ -339,20 +339,7 @@
       },
       "answers": [
         {
-          "answer": {
-            "value": "main_answer",
-            "basis": "inferred",
-            "fit": "exact",
-            "evidence": [
-              {
-                "source": "paper",
-                "where": "Methods, Face game",
-                "quote": "In the face game, participants had to find one target face based on clues given, one by one, by a female presenter"
-              }
-            ],
-            "reasoning": "The face picked is the game's own answer."
-          },
-          "form": {
+          "game_answer": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -360,10 +347,15 @@
               {
                 "source": "paper",
                 "where": "Methods, Face game",
+                "quote": "In the face game, participants had to find one target face based on clues given, one by one, by a female presenter"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Face game",
                 "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
               }
             ],
-            "reasoning": "The answer is a click on one of the faces."
+            "reasoning": "The face picked is the game's own answer. The answer is a click on one of the faces."
           },
           "options": {
             "value": "18",
@@ -1703,20 +1695,7 @@
       },
       "answers": [
         {
-          "answer": {
-            "value": "main_answer",
-            "basis": "inferred",
-            "fit": "exact",
-            "evidence": [
-              {
-                "source": "paper",
-                "where": "Methods, Delayed memory tests",
-                "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
-              }
-            ],
-            "reasoning": "The place given to each face is the answer of the test."
-          },
-          "form": {
+          "game_answer": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1727,7 +1706,7 @@
                 "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
               }
             ],
-            "reasoning": "Each face is dragged to one of the empty rectangles."
+            "reasoning": "The place given to each face is the answer of the test. Each face is dragged to one of the empty rectangles."
           },
           "options": {
             "value": "18",

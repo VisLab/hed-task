@@ -72,17 +72,17 @@ Every variation listed here also has, beyond the base form:
     Cognitive Atlas: [motion discrimination task](https://www.cognitiveatlas.org/task/id/trm_553fc63a54ae6) (close match)
   - The shared motion can be in any one of four or more directions, and the participant indicates which, often by looking toward it.
   - - Compares: Choices among four or more directions against choices between two.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
 * - <span id="variation-pulse-paradigm"></span>Pulse Paradigm
   - The dots stay at zero or low coherence, and a brief burst of coherent motion lasting 100 ms is inserted at a chosen moment of the trial. The participant reports the direction of the motion.
   - - Compares: Pulses of coherent motion at different moments of a trial, in how far each sways the choice.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-two-direction-dot-motion"></span>Two-Direction Dot Motion
   - A field of dots is shown on the screen, some of which move together to one side and the others at random. The participant presses a key for the direction of the shared motion, one of two directions, as fast as they can.
   - - Compares: Fields with a larger share of dots moving together against fields with a smaller share.
-    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 

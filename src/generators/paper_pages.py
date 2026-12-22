@@ -44,15 +44,20 @@ from generators.utils import (
 from paper_models import (
     ALWAYS_COMPARED_FACETS,
     ANSWER_PARTS,
-    MAIN_ANSWER,
+    GAME_ANSWER,
     NOT_COMPARED_FACETS,
     Vocabulary,
+    answer_label,
+    bare_answers,
     catalog_differences,
     check_file,
     extra_answers,
+    game_answer_differences,
+    game_answer_lines,
     given_answers,
-    main_answer_differences,
+    same_line,
     unmatched_answers,
+    unmatched_game_answers,
 )
 
 _VOCAB = "../tasks/"  # from papers/ to the directory of tasks/vocabulary.md
@@ -273,7 +278,7 @@ def _counts(entry: dict) -> tuple[int, int, int, int]:
     """Return (answers given, answers assumed, answers not exact, vocabulary gaps) for one task entry."""
     answers = [entry["game_type"], entry["phases"], *entry["rules"].values()]
     answers += [*entry["motivators"].values(), *entry["task_facets"].values()]
-    answers += [asked[part] for asked in given_answers(entry) or [] for part in ANSWER_PARTS]
+    answers += [part for asked in given_answers(entry) or [] for key, part in asked.items() if key != "note"]
     given = [a for a in answers if a["basis"]]
     assumed = sum(1 for a in given if a["basis"] == "assumed")
     forced = sum(1 for a in answers if a["fit"] in ("nearest", "none"))
@@ -509,9 +514,10 @@ def _task_section(
 def _add_answers(entry: dict, form: dict | None, games: dict, add) -> None:
     """Add the rows of a task entry's list of answers to its game table.
 
-    One row for each part of each answer and one for its note. Beside a catalog form that
-    also has the list, the main answer is compared part by part, and an extra answer that
-    only one side asks for is marked. An entry that has not been filled adds no row.
+    One row for each part of each answer and one for its note; the label is in the name of
+    the rows. Beside a catalog form that also has the list, the game's own answer is compared
+    part by part when each side has one, and otherwise an answer that only one side asks for
+    is marked, as an extra answer is. An entry that has not been filled adds no row.
 
     Parameters:
         entry: One task entry of a paper model.
@@ -526,40 +532,50 @@ def _add_answers(entry: dict, form: dict | None, games: dict, add) -> None:
     if not given:
         add("Answers", "no answer is asked", "", blank, False)
     questions = {p["part"]: p["question"] for p in games["answers"]["parts"]}
-    bare = [{part: asked[part]["value"] for part in ANSWER_PARTS} for asked in given]
+    bare = bare_answers(entry)
     listed = form["answers"] if form is not None else None
-    main = next((a for a in listed or [] if a["answer"] == MAIN_ANSWER), None)
-    main_differs = main_answer_differences(bare, listed)
+    catalog = game_answer_lines(listed)
+    differing = game_answer_differences(bare, listed)
+    game_only, catalog_only = unmatched_game_answers(bare, listed)
     ours_only, theirs_only = unmatched_answers(extra_answers(bare), extra_answers(listed))
     for n, (asked, values) in enumerate(zip(given, bare, strict=True), 1):
-        is_main = values["answer"] == MAIN_ANSWER
-        extra = extra_answers([values])
-        ours_alone = bool(extra) and extra[0] in ours_only
-        if ours_alone:
-            ours_only.remove(extra[0])
-        for part in ANSWER_PARTS:
-            if part == "options" and not any(asked[part][k] for k in ("value", "basis", "fit", "reasoning")):
+        label = answer_label(asked)
+        beside = None  # the catalog's line for this answer, when it is one of the game's own
+        if label == GAME_ANSWER:
+            line = game_answer_lines([values])[0]
+            alone = line in game_only
+            beside = catalog[0] if differing else next((other for other in catalog if same_line(line, other)), None)
+        else:
+            extra = extra_answers([values])[0]
+            alone = extra in ours_only
+            if alone:
+                ours_only.remove(extra)
+        name = f"Answer {n}, {_links(label, lambda v: vocab_anchor('answer', 'label', v))}"
+        for i, part in enumerate(ANSWER_PARTS[1:]):
+            key = label if part == "form" else part
+            if part == "options" and not any(asked[key][k] for k in ("value", "basis", "fit", "reasoning")):
                 continue
             if part == "options":
-                ours = values[part] or "no number given"
+                ours = values[key] or "no number given"
             else:
-                ours = _links(values[part], lambda v, p=part: vocab_anchor("answer", p, v))
+                ours = _links(values[key], lambda v, p=part: vocab_anchor("answer", p, v))
             if listed is None:
                 theirs = "not filled in (not compared)"
-            elif is_main:
-                theirs = _plain(str(main[part])) if main and part in main else "none" if main is None else "open"
-            elif part == "answer":
-                theirs = "not asked" if ours_alone else "asked"
+            elif beside:
+                theirs = _plain(beside[i]) if beside[i] else "open"
+            elif part == "form":
+                theirs = "not asked" if alone else "asked"
             else:
                 theirs = "not compared"
-            differs = part in main_differs if is_main else ours_alone and part == "answer"
-            add(f"Answer {n}: *{questions[part]}*", ours, theirs, asked[part], differs)
+            differs = part in differing if beside else alone and part == "form"
+            add(f"{name}: *{questions[part]}*", ours, theirs, asked[key], differs)
         if asked["note"].strip():
-            add(f"Answer {n}: note", _text(asked["note"].strip()), "-", blank, False)
+            add(f"{name}: note", _text(asked["note"].strip()), "-", blank, False)
     for label, when in theirs_only:
         add(f"Answer: {vocab_label(label)}, {vocab_label(when)}", "not asked", "asked", blank, True)
-    if main and not any(a["answer"] == MAIN_ANSWER for a in bare):
-        add(f"Answer: {vocab_label(MAIN_ANSWER)}", "none", "asked", blank, True)
+    for line in catalog_only:
+        parts = ", ".join(vocab_label(value) for value in line if value)
+        add(f"Answer: {vocab_label(GAME_ANSWER)}, {parts}", "not asked", "asked", blank, True)
 
 
 def _game_table(entry: dict, form: dict | None, games: dict, sources: dict[str, dict]) -> str:
