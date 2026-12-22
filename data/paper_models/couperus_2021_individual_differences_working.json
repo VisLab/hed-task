@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Couperus, J. W., Lydic, K. O., Hollis, J. E., Roy, J. L., Lowe, A. R., Bukach, C. M., & Reed, C. L. (2021). Individual differences in working memory and the N2pc. Frontiers in Human Neuroscience, 15, 620413.",
     "doi": "10.3389/fnhum.2021.620413",
@@ -269,6 +269,83 @@
           "reasoning": "A pink and a blue square are in every display, so every display holds the target."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Tasks, Visual Search Task",
+                "quote": "All responses were made using the index ﬁnger (upper gap trials) and middle ﬁnger (lower gap trials) of their dominant hand on a Logitech Precision Game Pad."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Tasks, Visual Search Task",
+                "quote": "asked to indicate the location of the gap for the pink squares"
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Tasks, Visual Search Task",
+                "quote": "All responses were made using the index ﬁnger (upper gap trials) and middle ﬁnger (lower gap trials) of their dominant hand on a Logitech Precision Game Pad."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Tasks, Visual Search Task",
+                "quote": "asked to indicate the location of the gap for the pink squares"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Tasks, Visual Search Task",
+                "quote": "All responses were made using the index ﬁnger (upper gap trials) and middle ﬁnger (lower gap trials) of their dominant hand on a Logitech Precision Game Pad."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Tasks, Visual Search Task",
+                "quote": "asked to indicate the location of the gap for the pink squares"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Tasks, Visual Search Task",
+                "quote": "half of the participants asked to indicate the location of the gap for the pink squares in the ﬁrst half of the experiment and blue in the second half."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "For each task, the experimenter made sure the participant understood the instructions and then left the room while the task was performed."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

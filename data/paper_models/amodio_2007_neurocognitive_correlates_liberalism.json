@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Amodio, D. M., Jost, J. T., Master, S. L., & Yee, C. M. (2007). Neurocognitive correlates of liberalism and conservatism. Nature Neuroscience, 10(10), 1246-1247.",
     "doi": "10.1038/nn1979",
@@ -211,6 +211,78 @@
           "reasoning": "The press is called for on most trials; the rule definition puts Go/No-Go under frequent with withhold_on_some."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Supplementary Methods, Go/No-Go task",
+                "quote": "Half of the participants were instructed to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+              },
+              {
+                "source": "supplement",
+                "where": "Supplementary Methods, Go/No-Go task",
+                "quote": "to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Supplementary Methods, Go/No-Go task",
+                "quote": "Half of the participants were instructed to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+              },
+              {
+                "source": "supplement",
+                "where": "Supplementary Methods, Go/No-Go task",
+                "quote": "to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Supplementary Methods, Go/No-Go task",
+                "quote": "Half of the participants were instructed to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+              },
+              {
+                "source": "supplement",
+                "where": "Supplementary Methods, Go/No-Go task",
+                "quote": "to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Supplementary Methods, Go/No-Go task",
+                "quote": "Half of the participants were instructed to make a “Go” response when they saw “M” but to make no response when they saw “W”"
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -482,20 +554,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "1 (a single go response)",
-          "unit": "responses",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Supplementary Methods, Go/No-Go task",
-              "quote": "to make a “Go” response when they saw “M” but to make no response when they saw “W”"
-            }
-          ],
-          "reasoning": "There is one response, made or withheld."
         },
         {
           "setting": "number_of_distinct_items",

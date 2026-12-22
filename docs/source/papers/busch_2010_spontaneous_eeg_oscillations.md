@@ -8,7 +8,7 @@ Busch, N. A., &amp; VanRullen, R. (2010). Spontaneous EEG oscillations reveal pe
 
 **Paper:** DOI [10.1073/pnas.1004801107](https://doi.org/10.1073/pnas.1004801107); [full text read](https://doi.org/10.1073/pnas.1004801107)
 
-**Model file:** `data/paper_models/busch_2010_spontaneous_eeg_oscillations.json` (template version 0.7)
+**Model file:** `data/paper_models/busch_2010_spontaneous_eeg_oscillations.json` (template version 0.8)
 
 **Sources:**
 
@@ -35,7 +35,7 @@ At the start of each run a central arrow tells the participant to attend to the 
 
 **New variant of [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md).** A Posner detection task with a central arrow cue, but the cue is given once per run of nine trials, does not predict the target side (50% valid), the targets are held at each participant's 50% luminance threshold by staircases, and the measures are thresholds and hit rates rather than response times.
 
-The model differs from the base form on 4 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -56,6 +56,10 @@ and *no value fits* means the answer was left empty.
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | Materials and Methods, Stimuli and Procedure: "whenever they detected any stimulus, irrespective of the stimulus’ location."<br>The response rule (press for any light, at either side) never changes. The side to attend changes from run to run, which is a change of where attention goes, not of what is done with the stimuli. |
 | Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | inferred | Materials and Methods, Stimuli and Procedure: "The interstimulus intervals varied randomly from 1,500 to 1,900 ms."<br>Each flash is a trial, answered on its own, with 1.5 to 1.9 s between flashes; that is slower than one response per item. |
 | Rule: *How often does the target stimulus, the stimulus that calls for the main response, occur?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (default) | frequent | stated | Fig. 1 caption: "Each run of trials consisted of a symbolic cue followed by four targets at the cued location (attended), four targets at the uncued location (unattended), and one catch trial without a target in randomized order."<br>Eight of the nine trials of a run hold a target. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *In what form is the answer given?* | <a href="../tasks/vocabulary.html#answer-form-categories">categories</a> | categories | stated | Materials and Methods, Stimuli and Procedure: "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."<br>A press when a light is seen, no press otherwise. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *How many categories or scale steps is the answer picked from?* | **2** | 1 (differs) | stated | Materials and Methods, Stimuli and Procedure: "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location." |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *When is the answer asked?* | <a href="../tasks/vocabulary.html#answer-when-answer-each-item">answer each item</a> | answer each item | stated | Materials and Methods, Stimuli and Procedure: "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."<br>One answer is asked on every trial. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *Was the player told beforehand that the answer would be asked?* | <a href="../tasks/vocabulary.html#answer-told-told-in-advance">told in advance</a> | told in advance | stated | Materials and Methods, Stimuli and Procedure: "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."<br>The instructions say how to answer. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Materials and Methods, Subjects: "Seventeen participants volunteered after giving written informed"<br>Materials and Methods, Stimuli and Procedure: "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus"<br>Participants volunteered and nothing is won or lost. The instruction asks for speed, but there is no wrong key to trade speed against, and response times are not analysed; detection is the measure. So the instruction is read as the ordinary one, not an emphasis on speed over accuracy. |
 | Phases | none | none | inferred | The task has no learning and no separate phases; the paper describes only the runs of cued detection trials. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Abstract: "Subjects detected brief light flashes that were presented peripherally at locations that were either attended or unattended." |
@@ -144,8 +148,9 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Cued detection of threshold light flashes: 1 answers are still `assumed`
 - Cued detection of threshold light flashes: 1 answers use the nearest value
-- Cued detection of threshold light flashes: 4 differences from the base form of hedtsk_posner_spatial_cueing
+- Cued detection of threshold light flashes: 5 differences from the base form of hedtsk_posner_spatial_cueing
 - Cued detection of threshold light flashes:   rule response_demand: 'withhold_on_some', catalog 'always_respond'
+- Cued detection of threshold light flashes:   game_answer options: '2', catalog '1'
 - Cued detection of threshold light flashes:   facet stimulus_type: ['lights', 'symbols'], catalog ['shapes', 'symbols']
 - Cued detection of threshold light flashes:   facet trial_structure: ['adaptive_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
 - Cued detection of threshold light flashes:   combined_with: [], catalog [('hold_state', 'throughout')]

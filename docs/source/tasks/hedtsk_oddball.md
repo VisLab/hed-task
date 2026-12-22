@@ -238,7 +238,7 @@ The forms of the task that studies use, each described in full.
 - [Cavanagh and Castellanos (2016)](../papers/cavanagh_2016_identification_canonical_neural.md), Oddball task (exemplar task): the variant "Active Counting vs. Button-Press Response"; 3 differences (draft model)
 - [Cavanagh et al. (2019)](../papers/cavanagh_2019_erps_predict_symptomatic.md), Three-stimulus auditory oddball (dataset label ThreeStimAuditoryOddball): the variant "Active Counting vs. Button-Press Response"; 2 differences (draft model)
 - [Clark and Hillyard (1996)](../papers/clark_1996_spatial_selective_attention.md), Sustained spatial attention to one of two checkerboard locations, rare-target detection (attend-left and attend-right runs): new variant; 3 differences (draft model)
-- [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), P300 speller with four-letter and five-letter words (P3004L, P3005L): new variant; 5 differences (draft model)
+- [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), P300 speller with four-letter and five-letter words (P3004L, P3005L): new variant; 7 differences (draft model)
 - [Hajcak et al. (2005)](../papers/hajcak_2005_brain_potentials_associated.md), Visual oddball counting task (Experiment 2 control, footnote 2): the variant "Active Counting vs. Button-Press Response"; 4 differences (draft model)
 - [Huang et al. (2022)](../papers/huang_2022_m3cv_multi_subject.md), Visual oddball, counting red squares (dataset label p300): new variant; 5 differences (draft model)
 - [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Active visual oddball: new variant; 2 differences (draft model)

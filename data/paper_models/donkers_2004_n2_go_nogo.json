@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Donkers, F. C. L., & van Boxtel, G. J. M. (2004). The N2 in go/no-go tasks reflects conflict monitoring not response inhibition. Brain and Cognition, 56(2), 165-176.",
     "doi": "10.1016/j.bandc.2004.04.005",
@@ -270,6 +270,98 @@
           "reasoning": "The white go arrow, which calls for the normal response, is shown on 80% of the trials in one condition (`frequent`) and on 50% in the other (`balanced`). A rule takes one value, so `frequent` is given and the 50% condition is listed under manipulations; the go arrow is never the minority, so `rare` does not apply."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+              },
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "In the go/no-go task they had to produce a response to the go (white) stimuli and they had to withhold their response to the no-go (red) stimuli."
+              },
+              {
+                "source": "paper",
+                "where": "4. Discussion",
+                "quote": "Regarding possible differences in task requirement one could argue for instance that whereas the go/GO task is a 4-choice RT task"
+              }
+            ],
+            "reasoning": "The left or the right finger, or no press."
+          },
+          "options": {
+            "value": "3",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+              },
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "In the go/no-go task they had to produce a response to the go (white) stimuli and they had to withhold their response to the no-go (red) stimuli."
+              },
+              {
+                "source": "paper",
+                "where": "4. Discussion",
+                "quote": "Regarding possible differences in task requirement one could argue for instance that whereas the go/GO task is a 4-choice RT task"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+              },
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "In the go/no-go task they had to produce a response to the go (white) stimuli and they had to withhold their response to the no-go (red) stimuli."
+              },
+              {
+                "source": "paper",
+                "where": "4. Discussion",
+                "quote": "Regarding possible differences in task requirement one could argue for instance that whereas the go/GO task is a 4-choice RT task"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+              },
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "In the go/no-go task they had to produce a response to the go (white) stimuli and they had to withhold their response to the no-go (red) stimuli."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "Left, right, or no press."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -562,30 +654,6 @@
             }
           ],
           "reasoning": "The same 2% level is the force that defines response onset."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 responses (left or right index finger) and withholding",
-          "unit": "",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.3. Experimental design and procedure",
-              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
-            },
-            {
-              "source": "paper",
-              "where": "2.3. Experimental design and procedure",
-              "quote": "In the go/no-go task they had to produce a response to the go (white) stimuli and they had to withhold their response to the no-go (red) stimuli."
-            },
-            {
-              "source": "paper",
-              "where": "4. Discussion",
-              "quote": "Regarding possible differences in task requirement one could argue for instance that whereas the go/GO task is a 4-choice RT task"
-            }
-          ],
-          "reasoning": "The authors call the task 4-choice in the introduction and discuss in the Discussion whether it is better seen as a 2-choice-plus-no-go task; physically there are two responses and the option of not responding."
         },
         {
           "setting": "number_of_trials",
@@ -1134,6 +1202,98 @@
           "reasoning": "The white go arrow, which calls for the normal response, is shown on 80% of the trials in one condition (`frequent`) and on 50% in the other (`balanced`). A rule takes one value, so `frequent` is given and the 50% condition is listed under manipulations; the go arrow is never the minority, so `rare` does not apply."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "4. Discussion",
+                "quote": "Regarding possible differences in task requirement one could argue for instance that whereas the go/GO task is a 4-choice RT task"
+              },
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+              },
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "In the go/GO task the participants were also asked to generate a speeded response to go (white) stimuli but they were asked to respond with maximal force to so-called"
+              }
+            ],
+            "reasoning": "The left or the right finger, with normal or with maximal force."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "4. Discussion",
+                "quote": "Regarding possible differences in task requirement one could argue for instance that whereas the go/GO task is a 4-choice RT task"
+              },
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+              },
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "In the go/GO task the participants were also asked to generate a speeded response to go (white) stimuli but they were asked to respond with maximal force to so-called"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "4. Discussion",
+                "quote": "Regarding possible differences in task requirement one could argue for instance that whereas the go/GO task is a 4-choice RT task"
+              },
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+              },
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "In the go/GO task the participants were also asked to generate a speeded response to go (white) stimuli but they were asked to respond with maximal force to so-called"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
+              },
+              {
+                "source": "paper",
+                "where": "2.3. Experimental design and procedure",
+                "quote": "In the go/GO task the participants were also asked to generate a speeded response to go (white) stimuli but they were asked to respond with maximal force to so-called"
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "Left or right, each with normal or with maximal force."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1426,30 +1586,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "4 (left or right index finger, normal or maximal force)",
-          "unit": "",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "4. Discussion",
-              "quote": "Regarding possible differences in task requirement one could argue for instance that whereas the go/GO task is a 4-choice RT task"
-            },
-            {
-              "source": "paper",
-              "where": "2.3. Experimental design and procedure",
-              "quote": "were asked to produce speeded responses with the left or right index finger, according to the direction of the arrow presented on the monitor."
-            },
-            {
-              "source": "paper",
-              "where": "2.3. Experimental design and procedure",
-              "quote": "In the go/GO task the participants were also asked to generate a speeded response to go (white) stimuli but they were asked to respond with maximal force to so-called"
-            }
-          ],
-          "reasoning": "The authors call the go/GO task a 4-choice RT task."
         },
         {
           "setting": "number_of_trials",

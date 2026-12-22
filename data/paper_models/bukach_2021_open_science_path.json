@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Bukach, C. M., Bukach, N., Reed, C. L., & Couperus, J. W. (2021). Open science as a path to education of new psychophysiologists. International Journal of Psychophysiology, 165, 76-83.",
     "doi": "10.1016/j.ijpsycho.2021.04.001",
@@ -348,6 +348,83 @@
           "reasoning": "Every image calls for one of the two responses."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "erp_core_supplement",
+                "where": "Stimuli and Tasks, Face perception N170",
+                "quote": "Participants made a twoalternative buttonpress response on each trial to indicate whether the stimulus was an object (either face or car) or a texture (either scrambled face or scrambled car)."
+              },
+              {
+                "source": "sidecar_n170",
+                "where": "task-FacePerception_events.json, value, Levels",
+                "quote": "\"201\": \"Correct response\", \"202\": \"Incorrect response\""
+              }
+            ],
+            "reasoning": "One of two answers is given to every item. The answer is known from the ERP CORE supplement, which the dataset README names for the task design."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "erp_core_supplement",
+                "where": "Stimuli and Tasks, Face perception N170",
+                "quote": "Participants made a twoalternative buttonpress response on each trial to indicate whether the stimulus was an object (either face or car) or a texture (either scrambled face or scrambled car)."
+              },
+              {
+                "source": "sidecar_n170",
+                "where": "task-FacePerception_events.json, value, Levels",
+                "quote": "\"201\": \"Correct response\", \"202\": \"Incorrect response\""
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "erp_core_supplement",
+                "where": "Stimuli and Tasks, Face perception N170",
+                "quote": "Participants made a twoalternative buttonpress response on each trial to indicate whether the stimulus was an object (either face or car) or a texture (either scrambled face or scrambled car)."
+              },
+              {
+                "source": "sidecar_n170",
+                "where": "task-FacePerception_events.json, value, Levels",
+                "quote": "\"201\": \"Correct response\", \"202\": \"Incorrect response\""
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "erp_core_supplement",
+                "where": "Stimuli and Tasks, Face perception N170",
+                "quote": "Participants made a twoalternative buttonpress response on each trial to indicate whether the stimulus was an object (either face or car) or a texture (either scrambled face or scrambled car)."
+              },
+              {
+                "source": "sidecar_n170",
+                "where": "task-FacePerception_events.json, value, Levels",
+                "quote": "\"201\": \"Correct response\", \"202\": \"Incorrect response\""
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1013,6 +1090,83 @@
           "reasoning": "Every target word is answered."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "erp_core_supplement",
+                "where": "Stimuli and Tasks, Word pair judgment N400",
+                "quote": "Participants were instructed to press one button if the target word was semantically related to the prime word and another button if the words were unrelated."
+              },
+              {
+                "source": "sidecar_n400",
+                "where": "task-WordPR_events.json, value, Levels",
+                "quote": "\"201\": \"Correct Response\", \"202\": \"Incorrect Response\""
+              }
+            ],
+            "reasoning": "One of two answers is given to every item. The answer is known from the ERP CORE supplement, which the dataset README names for the task design."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "erp_core_supplement",
+                "where": "Stimuli and Tasks, Word pair judgment N400",
+                "quote": "Participants were instructed to press one button if the target word was semantically related to the prime word and another button if the words were unrelated."
+              },
+              {
+                "source": "sidecar_n400",
+                "where": "task-WordPR_events.json, value, Levels",
+                "quote": "\"201\": \"Correct Response\", \"202\": \"Incorrect Response\""
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "erp_core_supplement",
+                "where": "Stimuli and Tasks, Word pair judgment N400",
+                "quote": "Participants were instructed to press one button if the target word was semantically related to the prime word and another button if the words were unrelated."
+              },
+              {
+                "source": "sidecar_n400",
+                "where": "task-WordPR_events.json, value, Levels",
+                "quote": "\"201\": \"Correct Response\", \"202\": \"Incorrect Response\""
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "erp_core_supplement",
+                "where": "Stimuli and Tasks, Word pair judgment N400",
+                "quote": "Participants were instructed to press one button if the target word was semantically related to the prime word and another button if the words were unrelated."
+              },
+              {
+                "source": "sidecar_n400",
+                "where": "task-WordPR_events.json, value, Levels",
+                "quote": "\"201\": \"Correct Response\", \"202\": \"Incorrect Response\""
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

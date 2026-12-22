@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Folivi, F., Denaro, C. M., Hartley, A. A., Bukach, C. M., Couperus, J. W., & Reed, C. L. (2025). The cognitive instability aspect of impulsivity predicts the ERN: An ERP study. International Journal of Psychophysiology, 214, 113206.",
     "doi": "10.1016/j.ijpsycho.2025.113206",
@@ -259,6 +259,63 @@
           "reasoning": "Every array has a central target to answer."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "The participants pressed a left- or right-hand button corresponding to the target direction."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "The participants pressed a left- or right-hand button corresponding to the target direction."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "The participants pressed a left- or right-hand button corresponding to the target direction."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "The participants pressed a left- or right-hand button corresponding to the target direction."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

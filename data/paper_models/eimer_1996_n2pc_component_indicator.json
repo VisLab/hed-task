@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Eimer, M. (1996). The N2pc component as an indicator of attentional selectivity. Electroencephalography and Clinical Neurophysiology, 99(3), 225-234.",
     "doi": "10.1016/0013-4694(96)95711-9",
@@ -305,6 +305,68 @@
           "reasoning": "Every array holds a target that calls for a response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the form discrimination task, left- or right-hand button presses were required to the target stimuli M and W."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the form discrimination task, left- or right-hand button presses were required to the target stimuli M and W."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the form discrimination task, left- or right-hand button presses were required to the target stimuli M and W."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the form discrimination task, left- or right-hand button presses were required to the target stimuli M and W."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "Subjects were instructed to respond as quickly and accurately as possible and to maintain central eye fixation during the trials."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -574,20 +636,6 @@
             }
           ],
           "reasoning": "The size of each item, target included."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left or right button)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In the form discrimination task, left- or right-hand button presses were required to the target stimuli M and W."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "number_of_trials",
@@ -1039,6 +1087,68 @@
           "reasoning": "Every array holds a target that calls for a response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the color discrimination task, left- and right-hand button presses were required to blue and green squares."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the color discrimination task, left- and right-hand button presses were required to blue and green squares."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the color discrimination task, left- and right-hand button presses were required to blue and green squares."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the color discrimination task, left- and right-hand button presses were required to blue and green squares."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "Subjects were instructed to respond as quickly and accurately as possible and to maintain central eye fixation during the trials."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1304,20 +1414,6 @@
               "source": "paper",
               "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
               "quote": "each stimulus subtended a visual angle of about 0.8"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left or right button)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In the color discrimination task, left- and right-hand button presses were required to blue and green squares."
             }
           ],
           "reasoning": ""
@@ -1761,6 +1857,78 @@
           "reasoning": "Every array holds a target that calls for a response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the form discrimination task, left- or right-hand button presses were required to the target stimuli M and W."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, introduction",
+                "quote": "In all other respects, the procedure was identical to experiment 1."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item. The procedure is that of experiment 1."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the form discrimination task, left- or right-hand button presses were required to the target stimuli M and W."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, introduction",
+                "quote": "In all other respects, the procedure was identical to experiment 1."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the form discrimination task, left- or right-hand button presses were required to the target stimuli M and W."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, introduction",
+                "quote": "In all other respects, the procedure was identical to experiment 1."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, 3.1.2 Stimuli, apparatus, and procedure",
+                "quote": "Subjects were instructed to react in response to a target regardless of whether it was presented together with a distractor or in a target-only array."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2049,25 +2217,6 @@
             }
           ],
           "reasoning": "Stimuli identical to experiment 1."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left or right button)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In the form discrimination task, left- or right-hand button presses were required to the target stimuli M and W."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 2, introduction",
-              "quote": "In all other respects, the procedure was identical to experiment 1."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "number_of_trials",
@@ -2509,6 +2658,78 @@
           "reasoning": "Every array holds a target that calls for a response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the color discrimination task, left- and right-hand button presses were required to blue and green squares."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, introduction",
+                "quote": "In all other respects, the procedure was identical to experiment 1."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item. The procedure is that of experiment 1."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the color discrimination task, left- and right-hand button presses were required to blue and green squares."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, introduction",
+                "quote": "In all other respects, the procedure was identical to experiment 1."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "In the color discrimination task, left- and right-hand button presses were required to blue and green squares."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, introduction",
+                "quote": "In all other respects, the procedure was identical to experiment 1."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, 3.1.2 Stimuli, apparatus, and procedure",
+                "quote": "Subjects were instructed to react in response to a target regardless of whether it was presented together with a distractor or in a target-only array."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2796,25 +3017,6 @@
             }
           ],
           "reasoning": "Stimuli identical to experiment 1."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left or right button)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In the color discrimination task, left- and right-hand button presses were required to blue and green squares."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 2, introduction",
-              "quote": "In all other respects, the procedure was identical to experiment 1."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "number_of_trials",
@@ -3235,6 +3437,63 @@
           "reasoning": "Every array holds a location word, the target."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
+                "quote": "In half of these blocks (target content condition), subjects were instructed to respond with the hand indicated by the content of the location word (that is, LINKS required a left-hand button press and RECHTS a right-hand button press)."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
+                "quote": "In half of these blocks (target content condition), subjects were instructed to respond with the hand indicated by the content of the location word (that is, LINKS required a left-hand button press and RECHTS a right-hand button press)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
+                "quote": "In half of these blocks (target content condition), subjects were instructed to respond with the hand indicated by the content of the location word (that is, LINKS required a left-hand button press and RECHTS a right-hand button press)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
+                "quote": "In half of these blocks (target content condition), subjects were instructed to respond with the hand indicated by the content of the location word (that is, LINKS required a left-hand button press and RECHTS a right-hand button press)."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -3519,20 +3778,6 @@
               "source": "paper",
               "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
               "quote": "These two word strings subtended a visual angle of approximately 2.4 x 0.8"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left or right button)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
-              "quote": "In half of these blocks (target content condition), subjects were instructed to respond with the hand indicated by the content of the location word (that is, LINKS required a left-hand button press and RECHTS a right-hand button press)."
             }
           ],
           "reasoning": ""
@@ -3951,6 +4196,83 @@
           "reasoning": "Every array holds a location word, the target."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
+                "quote": "That is, the words LINKS and RECHTS presented at the left side required a left-hand reaction; when one of them appeared at the right side, a righthand button press was to be made."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
+                "quote": "In the other half of the blocks (target location condition), a response spatially compatible to the location of the target word was required regardless of its content."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
+                "quote": "That is, the words LINKS and RECHTS presented at the left side required a left-hand reaction; when one of them appeared at the right side, a righthand button press was to be made."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
+                "quote": "In the other half of the blocks (target location condition), a response spatially compatible to the location of the target word was required regardless of its content."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
+                "quote": "That is, the words LINKS and RECHTS presented at the left side required a left-hand reaction; when one of them appeared at the right side, a righthand button press was to be made."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
+                "quote": "In the other half of the blocks (target location condition), a response spatially compatible to the location of the target word was required regardless of its content."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
+                "quote": "In the other half of the blocks (target location condition), a response spatially compatible to the location of the target word was required regardless of its content."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
+                "quote": "Subjects were instructed to respond as quickly and accurately as possible and to maintain central eye fixation during the trials."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -4235,20 +4557,6 @@
               "source": "paper",
               "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
               "quote": "These two word strings subtended a visual angle of approximately 2.4 x 0.8"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left or right button)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 3, 4.1.2 Stimuli, apparatus, and procedure",
-              "quote": "That is, the words LINKS and RECHTS presented at the left side required a left-hand reaction; when one of them appeared at the right side, a righthand button press was to be made."
             }
           ],
           "reasoning": ""

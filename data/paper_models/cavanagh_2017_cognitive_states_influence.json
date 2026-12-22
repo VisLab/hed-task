@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Cavanagh, J. F., Mueller, A. A., Brown, D. R., Janowich, J. R., Story-Remer, J. H., Wegele, A., & Richardson, S. P. (2017). Cognitive states influence dopamine-driven aberrant learning in Parkinson's disease. Cortex, 90, 115-124.",
     "doi": "10.1016/j.cortex.2017.02.021",
@@ -442,6 +442,78 @@
           "reasoning": "Every stimulus calls for one of the two responses."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.2 Cost of conflict task",
+                "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.1 Experimental design",
+                "quote": "gamepad for two alternative forced choice selections."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item. The choices of the test phase are a combined game and get no line."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.2 Cost of conflict task",
+                "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.1 Experimental design",
+                "quote": "gamepad for two alternative forced choice selections."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.2 Cost of conflict task",
+                "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.1 Experimental design",
+                "quote": "gamepad for two alternative forced choice selections."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.2 Cost of conflict task",
+                "quote": "Participants were instructed to press the left gamepad button when the stimulus was yellow and the right button when it was blue."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -846,20 +918,6 @@
               "source": "paper",
               "where": "Materials and methods, 2.2 Cost of conflict task",
               "quote": "whereas stimuli B and C were equivalently reinforced at 50% rates each, the 'B' stimulus was reinforced on 100% of congruent trials and 0% of incongruent trials; whereas the 'C' stimulus was reinforced on 0% of the congruent trials and 100% of the incongruent trials."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "buttons",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.1 Experimental design",
-              "quote": "gamepad for two alternative forced choice selections."
             }
           ],
           "reasoning": ""
@@ -1404,6 +1462,83 @@
           "reasoning": "The shapes of a pair differ only in how often they pay."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.1 Experimental design",
+                "quote": "gamepad for two alternative forced choice selections."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.3 Value of volition task",
+                "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+              }
+            ],
+            "reasoning": "One of two shapes is picked on every trial. The Match trials are a combined game and get no line."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.1 Experimental design",
+                "quote": "gamepad for two alternative forced choice selections."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.3 Value of volition task",
+                "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.1 Experimental design",
+                "quote": "gamepad for two alternative forced choice selections."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.3 Value of volition task",
+                "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.1 Experimental design",
+                "quote": "gamepad for two alternative forced choice selections."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.3 Value of volition task",
+                "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": "The same choice is asked in training, with feedback, and in the test, without feedback."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1784,25 +1919,6 @@
               "source": "paper",
               "where": "Materials and methods, 2.3 Value of volition task",
               "quote": "During the testing phase all possible stimulus pairs were presented, with eight pairings of each yoked free-choice/nochoice set (i.e., Afc vs Anc) and four repetitions of all other pairings (i.e., Anc vs Bfc), leading to 128 test trials total (Fig. 1f)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "stimuli",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.1 Experimental design",
-              "quote": "gamepad for two alternative forced choice selections."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.3 Value of volition task",
-              "quote": "During the training phase the participants were presented with four stimulus pairs, where each stimulus was a colored shape associated with a different probabilistic chance of receiving reinforcing (green 1) or punishing (red 0) feedback."
             }
           ],
           "reasoning": ""

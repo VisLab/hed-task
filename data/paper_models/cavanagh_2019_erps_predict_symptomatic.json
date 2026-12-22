@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Cavanagh, J. F., Wilson, J. K., Rieger, R. E., Gill, D., Broadway, J. M., Story Remer, J. H., Fratzke, V., Mayer, A. R., & Quinn, D. K. (2019). ERPs predict symptomatic distress and recovery in sub-acute mild traumatic brain injury. Neuropsychologia, 132, 107125.",
     "doi": "10.1016/j.neuropsychologia.2019.107125",
@@ -411,6 +411,67 @@
           "reasoning": "Targets were 15% of trials."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.3 Auditory oddball task",
+                "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.4 EEG recording and preprocessing",
+                "quote": "There were no significant group differences in the number of oddball targets reported"
+              }
+            ],
+            "reasoning": "The total of a silent count, with no fixed set of values."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.3 Auditory oddball task",
+                "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.4 EEG recording and preprocessing",
+                "quote": "There were no significant group differences in the number of oddball targets reported"
+              }
+            ],
+            "reasoning": "No single sound is answered; the number of targets was reported, and the paper does not say after which stretch of sounds."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, 2.3 Auditory oddball task",
+                "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "A silent count of the high tones."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -972,7 +1033,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The novel sounds, the part of the task the P3a analysis rests on, are not a rule of the game: they show only in the stimulus types, the manipulation and the catalog variant, since competitor none is the closest answer for a distractor that favours no response. The model does not say how or when the count was reported.",
+      "game_model_limits": "The novel sounds, the part of the task the P3a analysis rests on, are not a rule of the game: they show only in the stimulus types, the manipulation and the catalog variant, since competitor none is the closest answer for a distractor that favours no response. The list of answers says only that the count is given later; how and when it was reported is not stated in the paper.",
       "notes": "Not stated in the paper: how many blocks there were, when and how the count was reported, whether practice was given, whether the 1000-1500 ms interval runs from sound onset or offset, and which kinds of IADS sound were used as novels (nonvocal_sounds is inferred from the dog-bark example). The supplement (Figs. S1-S3) was not available. The idea of novel non-target deviants as a rule is candidate cand_census__respond_under_a_rule__novel_deviants; it was not proposed here because the catalog variant already covers it. Dataset files against the paper: on003522 participants.tsv (lines 2-97) lists 96 participants, 44 in group 0 (mTBI), 27 in group 1 (Control) and 25 in group 2 (Chronic TBI), where the paper reports 38, 24 and 23 at session 1 (one chronic participant removed for the TOMM; other exclusions are not described). The on003522 README (line 3) and dataset title (dataset_description.json line 2) say rest data are included; the paper does not mention a rest recording. dataset_description.json line 4 gives PMID 31228481, which is probably this paper but no source says so, so pmid is left empty. No existing model in data/paper_models/ links on003522, on003523 or on005114 (grep, 2026-12-09). Timing: stimulus duration 200 ms; between stimuli 1000-1500 ms, random from a uniform distribution."
     },
     {
@@ -1005,6 +1066,7 @@
         "reasoning": "A rest recording in an EEG session is instructed rest, which is Hold a state. That an instruction was given, and whether eyes were open or closed, is not stated in the sources read."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

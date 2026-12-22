@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Busch, N. A., & VanRullen, R. (2010). Spontaneous EEG oscillations reveal periodic sampling of visual attention. Proceedings of the National Academy of Sciences of the United States of America, 107(37), 16048-16053.",
     "doi": "10.1073/pnas.1004801107",
@@ -210,6 +210,63 @@
           "reasoning": "Eight of the nine trials of a run hold a target."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli and Procedure",
+                "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."
+              }
+            ],
+            "reasoning": "A press when a light is seen, no press otherwise."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli and Procedure",
+                "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli and Procedure",
+                "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli and Procedure",
+                "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

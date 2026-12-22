@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Anderson, J. E., Carlton, L. B., Kura, S., O’Brien, W. J., Rogers, D., Rahimi, P., Farzam, P. Y., Zaman, M. H., Boas, D. A., & Yücel, M. A. (2025). High-density multidistance fNIRS enhances detection of brain activity during a word-color Stroop task. Neurophotonics, 12(3), 035010.",
     "doi": "10.1117/1.NPh.12.3.035010",
@@ -287,6 +287,77 @@
           "reasoning": "Every trial has a word that meets the rule and calls for the main response; there is no rare target."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.3.2 Paradigm",
+                "quote": "Press either the Left Arrow or Right Arrow to indicate which word matches its font color."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, 2.3.2 Paradigm",
+                "quote": "Press the Left Arrow, Up Arrow, or Right Arrow to indicate which word of the top row (left, middle, and right, respectively) describes the font color of the word below."
+              }
+            ],
+            "reasoning": "The participant picks one of the words on the screen by the key for its place."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.3.2 Paradigm",
+                "quote": "Press either the Left Arrow or Right Arrow to indicate which word matches its font color."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, 2.3.2 Paradigm",
+                "quote": "Press the Left Arrow, Up Arrow, or Right Arrow to indicate which word of the top row (left, middle, and right, respectively) describes the font color of the word below."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.3.2 Paradigm",
+                "quote": "Prior to a run, instructions for the congruent condition were provided on the screen and read aloud to the subject as follows"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, 2.3.2 Paradigm",
+                "quote": "Press either the Left Arrow or Right Arrow to indicate which word matches its font color."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, 2.3.2 Paradigm",
+                "quote": "Press the Left Arrow, Up Arrow, or Right Arrow to indicate which word of the top row (left, middle, and right, respectively) describes the font color of the word below."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "Two words to pick from in the congruent blocks, three in the incongruent blocks."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -541,25 +612,6 @@
               "source": "paper",
               "where": "Methods, 2.3.2 Paradigm",
               "quote": "A trial of the incongruent condition would display four words on a black background."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (congruent: left, right), 3 (incongruent: left, up, right)",
-          "unit": "arrow keys",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.3.2 Paradigm",
-              "quote": "Press either the Left Arrow or Right Arrow to indicate which word matches its font color."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, 2.3.2 Paradigm",
-              "quote": "Press the Left Arrow, Up Arrow, or Right Arrow to indicate which word of the top row (left, middle, and right, respectively) describes the font color of the word below."
             }
           ],
           "reasoning": ""

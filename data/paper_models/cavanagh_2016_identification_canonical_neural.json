@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Cavanagh, J. F., & Castellanos, J. (2016). Identification of canonical neural events during continuous gameplay of an 8-bit style video game. NeuroImage, 133, 1-13.",
     "doi": "10.1016/j.neuroimage.2016.02.075",
@@ -251,6 +251,67 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, Exemplar tasks",
+                "quote": "Participants were instructed to count the number of oddball images"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and methods, Exemplar tasks",
+                "quote": "There were no other instructions and no response requirements."
+              }
+            ],
+            "reasoning": "The total of a silent count, with no fixed set of values."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, Exemplar tasks",
+                "quote": "Participants were instructed to count the number of oddball images"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and methods, Exemplar tasks",
+                "quote": "There were no other instructions and no response requirements."
+              }
+            ],
+            "reasoning": "No single picture is answered, so the count can only be complete at the end."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, Exemplar tasks",
+                "quote": "Participants were instructed to count the number of oddball images"
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "A silent count of the enemy ships; the paper does not say whether the count was reported."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -768,6 +829,63 @@
           "reasoning": "The outcome is drawn at random without regard to the door, so nothing is traded against anything; none of the values applies. See not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, Exemplar tasks",
+                "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
+              }
+            ],
+            "reasoning": "One of two doors is picked on every trial."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, Exemplar tasks",
+                "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, Exemplar tasks",
+                "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and methods, Exemplar tasks",
+                "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1012,20 +1130,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "doors",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Exemplar tasks",
-              "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "number_of_trials",
           "value": "80 (40 wins, 40 losses)",
@@ -1354,6 +1458,7 @@
           "reasoning": "The scene holds enemies and walls to avoid or shoot and items to collect, all the time."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

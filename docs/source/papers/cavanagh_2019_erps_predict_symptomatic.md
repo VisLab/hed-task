@@ -10,7 +10,7 @@ Cavanagh, J. F., Wilson, J. K., Rieger, R. E., Gill, D., Broadway, J. M., Story 
 
 **Datasets:** NEMAR [on003522](https://nemar.org/dataexplorer/detail?dataset_id=on003522); OpenNeuro [ds003522](https://openneuro.org/datasets/ds003522); NEMAR [on003523](https://nemar.org/dataexplorer/detail?dataset_id=on003523); OpenNeuro [ds003523](https://openneuro.org/datasets/ds003523)
 
-**Model file:** `data/paper_models/cavanagh_2019_erps_predict_symptomatic.json` (template version 0.7)
+**Model file:** `data/paper_models/cavanagh_2019_erps_predict_symptomatic.json` (template version 0.8)
 
 **Sources:**
 
@@ -92,6 +92,10 @@ and *no value fits* means the answer was left empty.
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | Materials and methods, 2.3 Auditory oddball task: "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."<br>One instruction for the whole task; no change of rule is described. |
 | Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Materials and methods, 2.3 Auditory oddball task: "Participants completed 260 trials (184 standard, 38 targets, 38 novel) with a rest break between blocks."<br>Materials and methods, 2.3 Auditory oddball task: "A random inter-trial-interval was selected from a uniform distribution of"<br>The paper describes trials, each a 200-ms sound followed by a random 1000-1500 ms interval. |
 | Rule: *How often does the target stimulus, the stimulus that calls for the main response, occur?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a> | rare | stated | Materials and methods, 2.3 Auditory oddball task: "Standards were 440Hz sinusoidal tones (70% of trials), targets were 660 Hz sinusoidal tones (15% of trials) and novel distractors (15% of trials) were unique sections from a naturalistic sounds dataset (Bradley and Lang, 1999)."<br>Targets were 15% of trials. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *In what form is the answer given?* | <a href="../tasks/vocabulary.html#answer-form-number">number</a> | number | stated | Materials and methods, 2.3 Auditory oddball task: "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."<br>Materials and methods, 2.4 EEG recording and preprocessing: "There were no significant group differences in the number of oddball targets reported"<br>The total of a silent count, with no fixed set of values. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *When is the answer asked?* | <a href="../tasks/vocabulary.html#answer-when-answer-later">answer later</a> | answer later | inferred | Materials and methods, 2.3 Auditory oddball task: "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."<br>Materials and methods, 2.4 EEG recording and preprocessing: "There were no significant group differences in the number of oddball targets reported"<br>No single sound is answered; the number of targets was reported, and the paper does not say after which stretch of sounds. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *Was the player told beforehand that the answer would be asked?* | <a href="../tasks/vocabulary.html#answer-told-told-in-advance">told in advance</a> | told in advance | stated | Materials and methods, 2.3 Auditory oddball task: "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."<br>The instructions say how to answer. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: note | A silent count of the high tones. | - | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Materials and methods, 2.1 Experimental design: "Participants were paid $20, $25, or $30/hr for participation in each respective session."<br>The hourly payment is for taking part in the session, not earned by performance, so it is not a motivator; nothing else is won or lost. |
 | Phases | none | none | inferred | One run of trials split into blocks; no phase structure is described. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | auditory | stated | Materials and methods, 2.3 Auditory oddball task: "Sounds were played on stereo speakers." |
@@ -158,7 +162,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The novel sounds, the part of the task the P3a analysis rests on, are not a rule of the game: they show only in the stimulus types, the manipulation and the catalog variant, since competitor none is the closest answer for a distractor that favours no response. The model does not say how or when the count was reported.
+The novel sounds, the part of the task the P3a analysis rests on, are not a rule of the game: they show only in the stimulus types, the manipulation and the catalog variant, since competitor none is the closest answer for a distractor that favours no response. The list of answers says only that the count is given later; how and when it was reported is not stated in the paper.
 
 ### Notes
 
@@ -188,6 +192,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | README.md, line 3: "Rest data is also included." (source: dataset readme on003522)<br>dataset_description.json, line 2: ""Name": "EEG: Three-Stim Auditory Oddball and Rest in Acute and Chronic TBI"," (source: dataset description on003522)<br>A rest recording in an EEG session is instructed rest, which is Hold a state. That an instruction was given, and whether eyes were open or closed, is not stated in the sources read. |
+| Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost in a rest recording; the sources say nothing about it. |
 | Phases | none | none | assumed | No phases are described. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | assumed | README.md, line 3: "Rest data is also included." (source: dataset readme on003522)<br>A rest recording has no trials; the README gives no detail. |

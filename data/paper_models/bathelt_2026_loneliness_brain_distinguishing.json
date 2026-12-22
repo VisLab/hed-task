@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Bathelt, J., Dijk, C., & Otten, M. (2026). Loneliness in the Brain: Distinguishing Between Hypersensitivity and Hyperalertness. Preprint, Center for Open Science.",
     "doi": "10.31219/osf.io/j5v9b_v3",
@@ -301,6 +301,78 @@
           "reasoning": "The red cross appears on 10% of trials."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3 Stimulus material and experimental procedure",
+                "quote": "Participants ... were instructed to press the space bar as quickly as possible"
+              },
+              {
+                "source": "paper",
+                "where": "2.3 Stimulus material and experimental procedure",
+                "quote": "10% of trials, the fixation cross appeared red instead of white."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3 Stimulus material and experimental procedure",
+                "quote": "Participants ... were instructed to press the space bar as quickly as possible"
+              },
+              {
+                "source": "paper",
+                "where": "2.3 Stimulus material and experimental procedure",
+                "quote": "10% of trials, the fixation cross appeared red instead of white."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3 Stimulus material and experimental procedure",
+                "quote": "Participants ... were instructed to press the space bar as quickly as possible"
+              },
+              {
+                "source": "paper",
+                "where": "2.3 Stimulus material and experimental procedure",
+                "quote": "10% of trials, the fixation cross appeared red instead of white."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3 Stimulus material and experimental procedure",
+                "quote": "Participants ... were instructed to press the space bar as quickly as possible"
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

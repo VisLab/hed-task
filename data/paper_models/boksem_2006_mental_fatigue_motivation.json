@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Boksem, M. A. S., Meijman, T. F., & Lorist, M. M. (2006). Mental fatigue, motivation and action monitoring. Biological Psychology, 72(2), 123-132.",
     "doi": "10.1016/j.biopsycho.2005.08.007",
@@ -235,6 +235,68 @@
           "reasoning": "Every trial has a letter to answer."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.2 Stimuli",
+                "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.2 Stimuli",
+                "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.2 Stimuli",
+                "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.2 Stimuli",
+                "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, 2.3 Procedure",
+                "quote": "Before the start of the experiment, subjects were given written task instructions, where after they were trained in performing the task, for 15 min."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -565,20 +627,6 @@
             }
           ],
           "reasoning": "The extracted text reads 2.28; the 8 is the degree sign."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left or right index finger)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.2 Stimuli",
-              "quote": "Participants were instructed to make a left-hand button-press response if the stimulus was an H, and a right hand button-press response if the stimulus was an S."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "number_of_trials",

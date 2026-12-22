@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Dzianok, P., & Kublik, E. (2024). PEARL-Neuro Database: EEG, fMRI, health and lifestyle data of middle-aged people at risk of dementia. Scientific Data, 11(1), 276.",
     "doi": "10.1038/s41597-024-03106-5",
@@ -421,6 +421,83 @@
           "reasoning": "Every display calls for the main response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Multi-source interference task (MSIT)",
+                "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Multi-source interference task, list of possible trials",
+                "quote": "Low-demanding condition, congruent: 100, 020, 003."
+              }
+            ],
+            "reasoning": "One of three number keys, 1, 2 or 3, is pressed for every row."
+          },
+          "options": {
+            "value": "3",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Multi-source interference task (MSIT)",
+                "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Multi-source interference task, list of possible trials",
+                "quote": "Low-demanding condition, congruent: 100, 020, 003."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Multi-source interference task (MSIT)",
+                "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Multi-source interference task, list of possible trials",
+                "quote": "Low-demanding condition, congruent: 100, 020, 003."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Multi-source interference task (MSIT)",
+                "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Multi-source interference task, list of possible trials",
+                "quote": "Low-demanding condition, congruent: 100, 020, 003."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -684,25 +761,6 @@
             }
           ],
           "reasoning": "The number of trials per condition was balanced, so half the trials are congruent."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "3",
-          "unit": "response keys (digits 1, 2, 3)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Multi-source interference task (MSIT)",
-              "quote": "they have to identify the target, which is a unique digit, while ignoring distractors (two other, identical digits) by pressing the button corresponding to the digit value, and not its position"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Multi-source interference task, list of possible trials",
-              "quote": "Low-demanding condition, congruent: 100, 020, 003."
-            }
-          ],
-          "reasoning": "The target digit is 1, 2 or 3, each with its own key; the dataset sidecar lists responses 1, 2 and 3."
         },
         {
           "setting": "number_of_distinct_items",
@@ -1043,13 +1101,6 @@
           ],
           "reasoning": "Each memory set is studied once and followed by its three probes; the next trial has a new set. The three probes are one test of that set, so this stays one study-test round per set."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "stated",
@@ -1152,6 +1203,73 @@
           "reasoning": "For each probe the participant says whether it was in the string."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Sternberg memory task",
+                "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+              }
+            ],
+            "reasoning": "One key for a letter of the string and one for another letter."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Sternberg memory task",
+                "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Sternberg memory task",
+                "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Sternberg memory task",
+                "quote": "During the retention period, a ... sign was presented on the screen."
+              }
+            ],
+            "reasoning": "The probes come after the string has gone."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Sternberg memory task",
+                "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Task details",
+                "quote": "There was a short training session before the main experiment, during which the participants could familiarize themselves with the tasks. The training was repeated if the participants answered incorrectly until they understood the instructions."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "Three single letters follow each string, and each is answered."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1422,20 +1540,6 @@
               "source": "paper",
               "where": "Methods, Sternberg memory task",
               "quote": "The number of target (letter included in the memory set) and non-target (letter not included in the memory set) probes was balanced across the task."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "response keys (in the set, not in the set)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Sternberg memory task",
-              "quote": "In the case of our procedure, the individual was presented with the strings of letters and then with single-letter probes and needed to answer if the letter presented was included in the string (by pressing the right arrow key on the keyboard during the EEG or the first button on the response pad during fMRI), or not (by pressing the left arrow key on the keyboard during the EEG or middle button on the response pad during fMRI)."
             }
           ],
           "reasoning": ""
@@ -1742,6 +1846,7 @@
         "reasoning": "The participants were instructed to remain still and quiet with the eyes open or closed, and no task was given; keeping the instructed state is the whole job, which is Hold a state."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

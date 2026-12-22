@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Brandmeyer, T., & Delorme, A. (2020). Closed-Loop Frontal Midlineθ Neurofeedback: A Novel Approach for Training Focused-Attention Meditation. Frontiers in Human Neuroscience, 14, 246.",
     "doi": "10.3389/fnhum.2020.00246",
@@ -312,6 +312,7 @@
           "reasoning": "No answer about the breath is asked during or after a block; the silent counting of breaths is one of the strategies for keeping attention and is not reported."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1109,6 +1110,78 @@
           "reasoning": "The proportion of targets is not stated, but letters are drawn at random from four, so about one letter in four matches the letter n back: a minority of trials."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+                "quote": "Participants responded to each stimulus by pressing the spacebar with their right hand upon target presentation."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+                "quote": "In the 2-back condition, the target was any letter that had been presented two trials back, and in the 3-back condition, the target was any letter presented three trials back."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+                "quote": "Participants responded to each stimulus by pressing the spacebar with their right hand upon target presentation."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+                "quote": "In the 2-back condition, the target was any letter that had been presented two trials back, and in the 3-back condition, the target was any letter presented three trials back."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+                "quote": "Participants responded to each stimulus by pressing the spacebar with their right hand upon target presentation."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
+                "quote": "In the 2-back condition, the target was any letter that had been presented two trials back, and in the 3-back condition, the target was any letter presented three trials back."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Figure 4A caption",
+                "quote": "The red arrow indicates when the subject has been instructed to press the space key."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1725,6 +1798,63 @@
           "reasoning": "The main response is the press, and it is called for on every digit but 3, that is on about nine digits in ten; a withheld press is not a response. The vocabulary note on target_stimulus_rate codes Go/No-Go as frequent with response_demand withhold_on_some, which is this design. The rareness of the no-go digit is recorded under the setting target_probability. The catalog record of the SART has rare."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+                "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+                "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+                "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
+                "quote": "Participants were presented with a series of single numerical digits (randomly selected from 0 to 9 – the same digit could not be presented twice in a row), and instructed to press the spacebar for each digit, except for when presented with the digit 3."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2311,6 +2441,68 @@
           "reasoning": "Every figure calls for a classification."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+                "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+                "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+                "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+                "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
+                "quote": "Before each sequence of letters, instructions were shown on a computer screen indicating to participants whether they should respond to the presence of small (local condition) or large (global condition) letters."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2511,20 +2703,6 @@
               "source": "paper",
               "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
               "quote": "Participants performed a total of 200 trials in 4 sessions of 50 trials each."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (H, T)",
-          "unit": "keys",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
-              "quote": "We instructed participants to categorize specifically large letters or small letters and to press the letter H or T on the computer keyboard to indicate their choice."
             }
           ],
           "reasoning": ""

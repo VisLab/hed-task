@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Clark, V. P., & Hillyard, S. A. (1996). Spatial selective attention affects early extrastriate but not striate components of the visual evoked potential. Journal of Cognitive Neuroscience, 8(5), 387-402.",
     "doi": "10.1162/jocn.1996.8.5.387",
@@ -267,6 +267,63 @@
           "reasoning": "Targets are 10% of the flashes on each side, and only those on the attended side, 5% of all flashes, call for a press."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Prior to each 40 sec run, subjects were instructed to direct their attention (without moving their eyes) to either the right or left stimuli in the randomized sequence, and to detect and respond to infrequent targets at that location with a speeded button press."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Prior to each 40 sec run, subjects were instructed to direct their attention (without moving their eyes) to either the right or left stimuli in the randomized sequence, and to detect and respond to infrequent targets at that location with a speeded button press."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Prior to each 40 sec run, subjects were instructed to direct their attention (without moving their eyes) to either the right or left stimuli in the randomized sequence, and to detect and respond to infrequent targets at that location with a speeded button press."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Prior to each 40 sec run, subjects were instructed to direct their attention (without moving their eyes) to either the right or left stimuli in the randomized sequence, and to detect and respond to infrequent targets at that location with a speeded button press."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

@@ -130,7 +130,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Busch and VanRullen (2010)](../papers/busch_2010_spontaneous_eeg_oscillations.md), Cued detection of threshold light flashes: new variant; 4 differences (draft model)
+- [Busch and VanRullen (2010)](../papers/busch_2010_spontaneous_eeg_oscillations.md), Cued detection of threshold light flashes: new variant; 5 differences (draft model)
 
 ## Key references
 

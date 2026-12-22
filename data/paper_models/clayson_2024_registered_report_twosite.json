@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Clayson, P. E., Rocha, H. A., McDonald, J. B., Baldwin, S. A., & Larson, M. J. (2024). A registered report of a two-site study of variations of the flanker task: ERN experimental effects and data quality. Psychophysiology, 61(9), e14607.",
     "doi": "10.1111/psyp.14607",
@@ -247,6 +247,63 @@
           "reasoning": "Every array calls for the main response, the direction of the central arrow; there are no rare targets."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.1 Flanker task A",
+                "quote": "The participant responded by making a button press on the keyboard that corresponded to the direction of the target stimulus"
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.1 Flanker task A",
+                "quote": "The participant responded by making a button press on the keyboard that corresponded to the direction of the target stimulus"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.1 Flanker task A",
+                "quote": "The participant responded by making a button press on the keyboard that corresponded to the direction of the target stimulus"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.1 Flanker task A",
+                "quote": "Participants were instructed to respond as quickly and accurately as possible with a right-hand key press."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -512,20 +569,6 @@
             }
           ],
           "reasoning": "Each array is five arrows, of which the middle one is the target."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left, right)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.1 Flanker task A",
-              "quote": "The participant responded by making a button press on the keyboard that corresponded to the direction of the target stimulus"
-            }
-          ],
-          "reasoning": "One response for each direction of the central arrow."
         },
         {
           "setting": "block_duration",
@@ -930,6 +973,63 @@
           "reasoning": "Every array calls for the main response, the direction of the central arrow; there are no rare targets."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.2 Flanker task B",
+                "quote": "Participants were instructed to respond as quickly and accurately as possible by pressing a left (index finger) or right (middle finger) button press with their right hand."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.2 Flanker task B",
+                "quote": "Participants were instructed to respond as quickly and accurately as possible by pressing a left (index finger) or right (middle finger) button press with their right hand."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.2 Flanker task B",
+                "quote": "Participants were instructed to respond as quickly and accurately as possible by pressing a left (index finger) or right (middle finger) button press with their right hand."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.2 Flanker task B",
+                "quote": "Participants were instructed to respond as quickly and accurately as possible by pressing a left (index finger) or right (middle finger) button press with their right hand."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1192,20 +1292,6 @@
             }
           ],
           "reasoning": "Each array is five arrows, of which the middle one is the target."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left, right)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.2 Flanker task B",
-              "quote": "Participants were instructed to respond as quickly and accurately as possible by pressing a left (index finger) or right (middle finger) button press with their right hand."
-            }
-          ],
-          "reasoning": "One response for each direction of the central arrow."
         },
         {
           "setting": "performance_criterion",
@@ -1624,6 +1710,63 @@
           "reasoning": "Every array calls for the main response, the direction of the central arrow; there are no rare targets."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.3 Flanker task C",
+                "quote": "Participants were instructed to respond as quickly and accurately as possible with a right-hand button press; the index finger was used for a left response, and the middle finger was used for a right response."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.3 Flanker task C",
+                "quote": "Participants were instructed to respond as quickly and accurately as possible with a right-hand button press; the index finger was used for a left response, and the middle finger was used for a right response."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.3 Flanker task C",
+                "quote": "Participants were instructed to respond as quickly and accurately as possible with a right-hand button press; the index finger was used for a left response, and the middle finger was used for a right response."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.4.3 Flanker task C",
+                "quote": "Participants were instructed to respond as quickly and accurately as possible with a right-hand button press; the index finger was used for a left response, and the middle finger was used for a right response."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1886,20 +2029,6 @@
             }
           ],
           "reasoning": "Each array is five arrows, of which the middle one is the target."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left, right)",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.4.3 Flanker task C",
-              "quote": "Participants were instructed to respond as quickly and accurately as possible with a right-hand button press; the index finger was used for a left response, and the middle finger was used for a right response."
-            }
-          ],
-          "reasoning": "One response for each direction of the central arrow."
         },
         {
           "setting": "performance_criterion",

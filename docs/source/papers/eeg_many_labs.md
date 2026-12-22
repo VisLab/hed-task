@@ -639,7 +639,7 @@ Carretié, L., Hinojosa, J. A., Martín-Loeches, M., Mercado, F., & Tapia, M. (2
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: pictures; emotional aspect: emotional stimuli; social aspect: social stimuli; task io device: computer screen; trial structure: fixed time trials, interleaved trials
 - Not in the vocabulary (proposed): `stimulus_size` (setting stimulus_size)
-- Game model limits: The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). Respond under a rule has no rule for a report asked after the recording, so the ratings of the four pictures for valence, arousal, familiarity and complexity are said only in the procedure and the measurements.
+- Game model limits: The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). The ratings of the four pictures for valence, arousal, familiarity and complexity come after the recording has ended, so they are not in the list of answers; they are a part of the session, and in the procedure and the measurements.
 
 ## Seeing a masked or briefly shown target
 
@@ -689,7 +689,7 @@ Del Cul, A., Baillet, S., & Dehaene, S. (2007). Brain dynamics underlying the no
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: numbers, letters; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials
-- Game model limits: The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an extra answer of the main game, and the rules cannot say it, so the model does not say that the rating is graded in 21 steps or that it is also given on trials with no digit; both are only in the notes and the procedure.
+- Game model limits: The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an extra answer, in the list of answers. Its form is given as continuous; that the cursor has 21 positions, and that the rating is also given on trials with no digit, is only in the note of that line.
 
 ### Luck, Vogel and Shapiro (1996)
 
