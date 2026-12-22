@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Thapa, B. R., Boggess, J., & Bae, J. (2025). A large electroencephalogram database of freewill reaching and grasping tasks for brain machine interfaces. Scientific Data, 12, 1760.",
     "doi": "10.1038/s41597-025-06039-9",
@@ -169,6 +169,7 @@
           "reasoning": "The participant freely picks one of the four cups, with no cue and no payoff."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

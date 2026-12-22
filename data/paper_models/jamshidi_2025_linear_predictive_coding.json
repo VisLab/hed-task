@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Jamshidi, S., Espinoza, A. I., Heinzman, J. T., May, P., Uc, E. Y., Narayanan, N. S., & Dasgupta, S. (2025). Linear predictive coding electroencephalography algorithms predict mortality in Parkinson’s disease. Clinical Parkinsonism & Related Disorders, 13, 100409.",
     "doi": "10.1016/j.prdoa.2025.100409",
@@ -119,6 +119,7 @@
         "reasoning": "The paper and the dataset call the recording resting state, and the README says eyes open with no task; nothing is presented and nothing is answered, so keeping the resting state is the whole job, which is Hold a state. The patients were outpatients recorded for a research protocol, so this is instructed rest and not Be observed. No fixation mark is mentioned, so it is not Fixate."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Hatano, K., Kuroda, N., Uda, H., Sakakura, K., Cools, M. J., Luat, A. F., Osawa, S.-I., Nemoto, H., Ukishiro, K., Endo, H., Nakasato, N., Takayama, Y., Iijima, K., Iwasaki, M., & Asano, E. (2026). Internal and external validation of comprehensive high-frequency activity biomarkers for epilepsy surgery. Clinical Neurophysiology, 190, 2111981.",
     "doi": "10.1016/j.clinph.2026.2111981",
@@ -165,6 +165,7 @@
         "reasoning": "The recording is clinical extraoperative video-iEEG monitoring in which the patient sleeps; the paper describes no task, stimulus or instruction, and the non-REM sleep segment is picked from the record afterwards by the investigators. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

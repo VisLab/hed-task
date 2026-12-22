@@ -10,7 +10,7 @@ He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., &amp; Li, H. (202
 
 **Datasets:** NEMAR [nm000251](https://nemar.org/dataset/nm000251); Zenodo [14696348](https://doi.org/10.5281/zenodo.14696348)
 
-**Model file:** `data/paper_models/he_2025_vocalmind_stereotactic_eeg.json` (template version 0.7)
+**Model file:** `data/paper_models/he_2025_vocalmind_stereotactic_eeg.json` (template version 0.8)
 
 **Sources:**
 
@@ -59,6 +59,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-speech">speech</a> | inferred | The participant reads the displayed word or sentence aloud. |
 | Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a> | inferred | The word appearing, or the sentence turning green, is the signal to speak; the participant speaks slowly and clearly at his own speed. |
 | Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a> | inferred | The text shown on each trial says what to say. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | Nothing is won or lost, and no payment or reward is mentioned. The participant follows the displayed instruction for the vocalized mode. |
 | Phases | none | inferred | No phase is described. The recordings were used afterwards, offline, to train and test a decoder; no later phase uses a decoder while the participant plays, so calibration and closed_loop_use do not apply. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | Methods, Data Acquisition: "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."<br>The words and sentences are shown on the screen; nothing is presented by sound. |
@@ -151,6 +152,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-speech">speech</a> | inferred | The participant mouths the displayed word or sentence without sound; the value covers speech aloud or mouthed. |
 | Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a> | inferred | The word appearing, or the sentence turning green, is the signal to start; the participant mouths it at his own speed. |
 | Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a> | inferred | The text shown on each trial says what to mouth. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | Nothing is won or lost, and no payment or reward is mentioned. The participant follows the displayed instruction for the mimed mode. |
 | Phases | none | inferred | No phase is described. The recordings were used afterwards, offline, to train and test a decoder; no later phase uses a decoder while the participant plays, so calibration and closed_loop_use do not apply. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | Methods, Data Acquisition: "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."<br>The words and sentences are shown on the screen; nothing is presented by sound. |
@@ -238,6 +240,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-imagine-action">Imagine performing an action</a> | stated | Methods, Experiment Protocol: "Participants were instructed to imagine speaking the words or sentences without any overt articulation or sound productions."<br>Methods, Experiment Protocol: "Please imagine saying the words or sentences. Do not make any sound or actual orofacial movements; instead, imagine completing the speaking movement in your mind."<br>The participant imagines an action on a cue without doing it outwardly, nothing is produced or scored, and the measure is the recording made meanwhile. |
 | Rule: *What kind of action does the player imagine?* | <a href="../tasks/vocabulary.html#rule-imagine-action-imagined-action-speaking">speaking</a> | stated | Methods, Experiment Protocol: "Please imagine saying the words or sentences. Do not make any sound or actual orofacial movements; instead, imagine completing the speaking movement in your mind."<br>Background &amp; Summary: "In this dataset, we focus on the latter, also known as speech motor imagery."<br>The participant imagines saying the displayed word or sentence; the authors call it speech motor imagery. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | Nothing is won or lost, and no payment or reward is mentioned. The participant follows the displayed instruction for the imagined mode. |
 | Phases | none | inferred | No phase is described. The recordings were used afterwards, offline, to train and test a decoder; no later phase uses a decoder while the participant plays, so calibration and closed_loop_use do not apply. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | Methods, Data Acquisition: "Instructions were displayed on the computer screen, and both sEEG and audio signals were recorded simultaneously."<br>The words and sentences are shown on the screen; nothing is presented by sound. |

@@ -354,14 +354,17 @@ def bare_answers(entry: dict) -> list[dict] | None:
 
 
 def extra_answers(answers: list[dict] | None) -> list[tuple[str, str]] | None:
-    """Return (label, when) of each answer beyond the game's own, sorted; None when unknown.
+    """Return (label, when) of the answers beyond the game's own, each pair once, sorted; None when unknown.
+
+    Two scales of one label asked at the same time (valence and arousal as `own_state` after
+    each trial) are one kind of extra answer: they do not make a different game (provisional).
 
     Parameters:
         answers: Answers as bare values, or None for a record that has not been filled.
     """
     if answers is None:
         return None
-    return sorted((answer_label(a) or UNKNOWN, a.get("when") or UNKNOWN) for a in answers if GAME_ANSWER not in a)
+    return sorted({(answer_label(a) or UNKNOWN, a.get("when") or UNKNOWN) for a in answers if GAME_ANSWER not in a})
 
 
 def unmatched_answers(ours: list | None, theirs: list | None) -> tuple[list, list]:

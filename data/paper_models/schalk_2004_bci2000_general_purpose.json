@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Schalk, G., McFarland, D. J., Hinterberger, T., Birbaumer, N., & Wolpaw, J. R. (2004). BCI2000: A general-purpose brain-computer interface (BCI) system. IEEE Transactions on Biomedical Engineering, 51(6), 1034-1043.",
     "doi": "10.1109/TBME.2004.827072",
@@ -209,6 +209,7 @@
           "reasoning": "The side of the target picks the fist (left or right), or its place picks both fists or both feet (top or bottom)."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -729,6 +730,7 @@
           "reasoning": "The imagined action is opening and closing a fist, both fists or both feet."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1197,6 +1199,7 @@
         "reasoning": "Each baseline run has a set eye state and no target or task, so the participant holds an instructed state while the recording runs. The instruction itself is not given; that eyes were to be open in one run and closed in the other implies one was given."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

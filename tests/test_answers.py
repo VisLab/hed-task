@@ -371,6 +371,14 @@ class TestGameKey(PaperTestCase):
         self.assertEqual(paper_models.unmatched_answers(unknown, both), ([], []))
         self.assertEqual(paper_models.unmatched_answers(unknown[:1], both), ([], [("own_state", "answer_later")]))
 
+    def test_two_scales_of_one_extra_answer_are_one_kind_of_answer(self):
+        valence = catalog_answer("own_state", "ordered_scale", options=9, note="Valence.")
+        arousal = catalog_answer("own_state", "ordered_scale", options=9, note="Arousal.")
+        later = catalog_answer("own_state", "ordered_scale", when="answer_later")
+        self.assertEqual(paper_models.extra_answers([valence, arousal]), [("own_state", "answer_each_item")])
+        self.assertEqual(len(paper_models.extra_answers([valence, later])), 2)
+        self.assertEqual(paper_models.extra_answers([catalog_answer()]), [])
+
     def test_records_with_one_and_two_game_answers_are_compared_line_for_line(self):
         one, other = catalog_answer(options=2), catalog_answer(form="number")
         line = ("number", "", "answer_each_item", "told_in_advance")

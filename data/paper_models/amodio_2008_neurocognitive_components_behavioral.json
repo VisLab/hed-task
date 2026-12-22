@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Amodio, D. M., Master, S. L., Yee, C. M., & Taylor, S. E. (2008). Neurocognitive components of the behavioral inhibition and activation systems: Implications for theories of self-regulation. Psychophysiology, 45(1), 11-19.",
     "doi": "10.1111/j.1469-8986.2007.00609.x",
@@ -115,6 +115,7 @@
         "reasoning": "The participant only keeps the eyes open or closed while the EEG is recorded; nothing calls for a response."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -644,6 +645,63 @@
           "reasoning": "The go response is called for on 80% of trials; by the note to the rule, Go/No-Go is frequent with withhold_on_some."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Go/No-Go task",
+                "quote": "Half of the participants were instructed to make a ‘‘Go’’ response (button press on keyboard) when they saw ‘‘M’’ but to make no response when they saw"
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Go/No-Go task",
+                "quote": "Half of the participants were instructed to make a ‘‘Go’’ response (button press on keyboard) when they saw ‘‘M’’ but to make no response when they saw"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Go/No-Go task",
+                "quote": "Half of the participants were instructed to make a ‘‘Go’’ response (button press on keyboard) when they saw ‘‘M’’ but to make no response when they saw"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Go/No-Go task",
+                "quote": "Half of the participants were instructed to make a ‘‘Go’’ response (button press on keyboard) when they saw ‘‘M’’ but to make no response when they saw"
+              }
+            ],
+            "reasoning": "The participants were instructed when to press."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

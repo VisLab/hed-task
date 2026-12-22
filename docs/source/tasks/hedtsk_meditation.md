@@ -85,7 +85,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Meditation block (MED): the variant "Practitioner's Own Practice"; 0 differences (draft model)
+- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Meditation block (MED): new variant of the variant "Practitioner's Own Practice"; 1 difference (draft model)
 - [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Frontal midline theta neurofeedback with focused-attention meditation (real or sham feedback): new variant; 2 differences (draft model)
 
 ## Further references

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Alonso-Valerdi, L. M., Rosado-Aíza, J. P., Domínguez-Morales, F. J., Pech-Canul, T. Y., Vázquez-Rodríguez, P. G., Navas-Reascos, G., & Ibarra-Zárate, D. I. (2025). EEG data of museum visitors experiencing visual and audiovisual simulations of Edzná, an archaeological site in Mexico. Data in Brief, 61, 111855.",
     "doi": "10.1016/j.dib.2025.111855",
@@ -143,6 +143,7 @@
         "reasoning": "The paper calls the first recording the resting state and a one-minute baseline; nothing is presented and nothing is reported, so it is an instructed rest, which is Hold a state. The paper does not give the instruction itself; that the participant was asked to rest is inferred from the words resting state."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -437,7 +438,7 @@
             "quote": "an experience designed primarily for emotional engagement and aesthetic appreciation rather than task-oriented interaction"
           }
         ],
-        "reasoning": "The participant is exposed to the simulation and asked nothing while it runs; the measure is the EEG and the questionnaire rating that follows, which is Experience passively with a report after. Figure 5 calls each simulation a video of six minutes that every subject must watch, so the path through the site is set by the video and is not the participant's: it is not Find the way, and no goal or path is measured. The dataset README speaks of exploring the site and the paper's background of interacting with the exhibition, but nothing in the paper describes the participant moving through the world or acting in it; at most, a headset lets them look around."
+        "reasoning": "The participant is exposed to the simulation and asked nothing while it runs; the measure is the EEG and the questionnaire rating that follows, which is Experience passively with a rating afterwards, in the list of answers. The paper does not say that the rating was announced before the first video; if it was, the game would be another type. Figure 5 calls each simulation a video of six minutes that every subject must watch, so the path through the site is set by the video and is not the participant's: it is not Find the way, and no goal or path is measured. The dataset README speaks of exploring the site and the paper's background of interacting with the exhibition, but nothing in the paper describes the participant moving through the world or acting in it; at most, a headset lets them look around."
       },
       "rules": {
         "instruction": {
@@ -446,36 +447,85 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper gives no instruction for the simulation; being exposed to an experience meant for aesthetic appreciation is taken as attend."
-        },
-        "report_after": {
-          "value": "rating",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Specifications table, Data collection",
-              "quote": "Afterwards, participants were exposed to visual and audiovisual experiences of the archaeological site simulation. After each simulation, participants responded to the UEQ."
-            },
-            {
-              "source": "paper",
-              "where": "4.2 Questionnaires",
-              "quote": "The UEQ was applied twice, once after each simulation, AV or V."
-            },
-            {
-              "source": "paper",
-              "where": "Specifications table, Data collection",
-              "quote": "The items on the UEQ were presented as pairs of opposite terms"
-            },
-            {
-              "source": "paper",
-              "where": "Specifications table, Data collection",
-              "quote": "with responses rated on a 5-point Likert scale"
-            }
-          ],
-          "reasoning": "After each version the participant rates it on pairs of opposite adjectives on a 5-point scale (the stimulation and novelty items of the UEQ)."
         }
       },
+      "answers": [
+        {
+          "opinion_of_item": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Specifications table, Data collection",
+                "quote": "The items on the UEQ were presented as pairs of opposite terms"
+              },
+              {
+                "source": "paper",
+                "where": "Specifications table, Data collection",
+                "quote": "with responses rated on a 5-point Likert scale"
+              },
+              {
+                "source": "paper",
+                "where": "4.2 Questionnaires",
+                "quote": "The UEQ was applied twice, once after each simulation, AV or V."
+              }
+            ],
+            "reasoning": "Pairs of opposite adjectives, each rated on five steps. The items rate the simulation, not the participant's state, and the paper does not say that they were announced, so they are an answer beyond a game of watching."
+          },
+          "options": {
+            "value": "5",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Specifications table, Data collection",
+                "quote": "with responses rated on a 5-point Likert scale"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Specifications table, Data collection",
+                "quote": "Afterwards, participants were exposed to visual and audiovisual experiences of the archaeological site simulation. After each simulation, participants responded to the UEQ."
+              },
+              {
+                "source": "paper",
+                "where": "4.2 Questionnaires",
+                "quote": "The UEQ was applied twice, once after each simulation, AV or V."
+              }
+            ],
+            "reasoning": "The questionnaire follows the video it is about."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Specifications table, Data collection",
+                "quote": "Afterwards, participants were exposed to visual and audiovisual experiences of the archaeological site simulation. After each simulation, participants responded to the UEQ."
+              },
+              {
+                "source": "paper",
+                "where": "4.7 Experimental procedure",
+                "quote": "First, visitors at MARCO or MOSTLA were informed about the procedure"
+              }
+            ],
+            "reasoning": "The visitors were informed about the procedure, but the paper does not say that they were told of the questionnaire. Before the second video they had already filled it in once."
+          },
+          "note": "The items on how stimulating and how novel the simulation was (User Experience Questionnaire), after each of the two videos."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

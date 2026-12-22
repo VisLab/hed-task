@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Jacobsen, N. A., & Ferris, D. P. (2023). Electrocortical activity correlated with locomotor adaptation during split-belt treadmill walking. The Journal of Physiology, 601(17), 3921-3944.",
     "doi": "10.1113/JP284505",
@@ -218,6 +218,7 @@
           "reasoning": "The belts are split once, at a time the participant cannot predict, and stay split for 15 minutes: the gait is pushed off its usual symmetric pattern, the correction is a slow adaptation over hundreds of strides, and removing the split produces after-effects in the opposite direction. That is sustained_disturbance. disturbances describes pushes that come and go and are corrected each time; hold_steady fits the tied-belt walking before the split but not the condition the study is about."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

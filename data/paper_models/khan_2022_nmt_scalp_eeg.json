@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Khan, H. A., Ul Ain, R., Kamboh, A. M., Butt, H. T., Shafait, S., Alamgir, W., Stricker, D., & Shafait, F. (2022). The NMT scalp EEG dataset: An open-source annotated dataset of healthy and pathological EEG recordings for predictive modeling. Frontiers in Neuroscience, 15, 755817.",
     "doi": "10.3389/fnins.2021.755817",
@@ -166,6 +166,7 @@
         "reasoning": "The paper describes the recording only as a routine EEG session of spontaneous brain activity run by a technician in the hospital's EEG room; it gives no instruction, no stimulus and no response. Adults were asked to sleep well the night before and only children of 2 years or less were recorded asleep, which implies the others were recorded awake. An awake patient recorded with nothing to do is taken to be at instructed rest, which is Hold a state; that the patient was told to rest, keep still or close the eyes is assumed. If the recordings included the usual activation procedures of a clinical EEG (eyes opening and closing, hyperventilation, flashing light), the paper does not mention them."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -634,6 +635,7 @@
         "reasoning": "The paper says the recordings of children aged 2 years or less were made while they were asleep. A sleeping child is given nothing to do and nothing is presented; the recording is labelled afterwards by neurologists. That is Be observed."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

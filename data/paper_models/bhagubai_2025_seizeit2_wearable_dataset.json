@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Bhagubai, M., Chatzichristos, C., Swinnen, L., Macea, J., Zhang, J., Lagae, L., Jansen, K., Schulze-Bonhage, A., Sales, F., Mahler, B., Weber, Y., Van Paesschen, W., & De Vos, M. (2025). SeizeIT2: Wearable dataset of patients with focal epilepsy. Scientific Data, 12, 1228.",
     "doi": "10.1038/s41597-025-05580-x",
@@ -124,6 +124,7 @@
         "reasoning": "The patients undergo the standard monitoring of an epilepsy monitoring unit, a ward recording; the paper describes no instruction to keep a state and no stimulus, and the events of interest, the seizures, take their own course and are labelled afterwards by clinicians from the video and the scalp EEG. That is Be observed, the reading agreed for a ward recording with no instruction, rather than Hold a state, which needs an instructed state."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

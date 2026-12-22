@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Salter, S., Warren, R., Schlager, C., Spurr, A., Han, S., Bhasin, R., Cai, Y., Walkington, P., Bolarinwa, A., Wang, R., Danielson, N., Merel, J., Pnevmatikakis, E., & Marshall, J. (2024). emg2pose: A large and diverse benchmark for surface electromyographic hand pose estimation. Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track, 55703-55728.",
     "doi": "10.52202/079017-1770",
@@ -185,6 +185,7 @@
           "reasoning": "The gesture to make is shown as a movement in the video and copied, with verbal instructions from the research assistant; it is not named by a symbol or chosen by the participant."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -899,6 +900,7 @@
           "reasoning": "The movements are freeform and unprompted: the participant chooses them."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

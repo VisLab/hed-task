@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Stieger, J. R., Engel, S. A., & He, B. (2021). Continuous sensorimotor rhythm based brain computer interface learning in a large population. Scientific Data, 8, 98.",
     "doi": "10.1038/s41597-021-00883-1",
@@ -210,6 +210,7 @@
           "reasoning": "The participant imagines the left or the right hand opening and closing."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -847,6 +848,7 @@
           "reasoning": "The participant imagines both hands opening and closing; for the down direction the participant rests, which is the absence of imagery."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1484,6 +1486,7 @@
           "reasoning": "The participant imagines the left hand, the right hand or both hands opening and closing; for the down direction the participant rests, which is the absence of imagery."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

@@ -114,7 +114,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 4 differences (draft model)
+- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 7 differences (draft model)
 
 ## Key references
 

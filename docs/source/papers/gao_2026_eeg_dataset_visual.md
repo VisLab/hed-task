@@ -10,7 +10,7 @@ Gao, J., Liu, Y., Li, Z., Huang, K., Wang, F., Xu, J., Zhao, L., Li, T., &amp; F
 
 **Datasets:** NEMAR [nm000242](https://nemar.org/dataexplorer/detail?dataset_id=nm000242); Figshare [30227503](https://doi.org/10.6084/m9.figshare.30227503)
 
-**Model file:** `data/paper_models/gao_2026_eeg_dataset_visual.json` (template version 0.7)
+**Model file:** `data/paper_models/gao_2026_eeg_dataset_visual.json` (template version 0.8)
 
 **Sources:**
 
@@ -55,6 +55,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-imagine-action">Imagine performing an action</a> | stated | Methods, Experimental paradigm: "Then, the screen turned black, signaling the start of the VI task, during which participants performed mental imagery for 4 seconds."<br>On a cue the player imagines a picture and produces nothing outward; nothing is scored and the measure is the EEG recorded during the imagery period. That is Imagine performing an action. It is not Study, then be tested, because the memorized picture is never tested, and not Experience passively, because the main job is the imagery, not taking in what is shown. |
 | Rule: *What kind of action does the player imagine?* | <a href="../tasks/vocabulary.html#rule-imagine-action-imagined-action-thinking">thinking</a> | stated | Methods, Experimental paradigm: "This was followed by the random presentation of a task image for 4 seconds, during which participants were instructed to observe and memorize the image."<br>Methods, Experimental paradigm: "Then, the screen turned black, signaling the start of the VI task, during which participants performed mental imagery for 4 seconds."<br>What is imagined is the picture just seen, not a movement or speech; the value thinking covers imagining a picture. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | The paper mentions no reward, payment, score or feedback; the participant imagines because they were told to. Taken as instructions_only. |
 | Phases | none | inferred | Technical Validation: "To ensure fair and reproducible model evaluation, a within-subject, session-wise validation strategy was employed for all classification analyses."<br>Experimental Protocol, line 52: "**Mode**: offline" (source: dataset readme)<br>All decoding was done afterwards on the recorded data; no part of the session uses a decoder online, so there is neither a calibration phase feeding a later closed-loop phase nor closed-loop use. The paper does not use the word offline; the dataset README does. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | Methods, Experimental paradigm: "All cue were color images with a resolution of 440 × 330 pixels, displayed on a white background" |

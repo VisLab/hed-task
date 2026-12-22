@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Sakakura, K., Kuroda, N., Sonoda, M., Mitsuhashi, T., Firestone, E., Luat, A. F., Marupudi, N. I., Sood, S., & Asano, E. (2023). Developmental atlas of phase-amplitude coupling between physiologic high-frequency oscillations and slow waves. Nature Communications, 14, 6435.",
     "doi": "10.1038/s41467-023-42091-y",
@@ -130,6 +130,7 @@
         "reasoning": "The recording is clinical bedside monitoring in which the patient sleeps; the study gave no task before or after sleep, delivered no stimulus and gave no instruction to keep a state, and the slow-wave sleep epoch was picked from the record afterwards by visual inspection. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

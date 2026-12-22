@@ -10,7 +10,7 @@ Chenot, Q., Hamery, C., Truninger, M., Langer, N., De boissezon, X., &amp; Scann
 
 **Datasets:** NEMAR [on005305](https://nemar.org/dataexplorer/detail?dataset_id=on005305); OpenNeuro [ds005305](https://openneuro.org/datasets/ds005305)
 
-**Model file:** `data/paper_models/chenot_2024_investigating_relationship_resting.json` (template version 0.7)
+**Model file:** `data/paper_models/chenot_2024_investigating_relationship_resting.json` (template version 0.8)
 
 **Sources:**
 
@@ -75,6 +75,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | 2.3.1 Resting-state: "relax, refrain from moving, and let your mind wander while staying awake"<br>2.3.1 Resting-state: "Spontaneous brain activity was recorded during a RS."<br>2.3.1 Resting-state: "An auditory cue was used to announce the switching between eyes open and eyes closed."<br>The participant is told to relax, keep still and stay awake while spontaneous activity is recorded; nothing is presented to be judged and no response is scored. Keeping that state is the whole job, which is Hold a state. The sound that announces each switch of eye state tells the participant what state to hold next, not something to answer. No fixation mark is mentioned, so it is not Fixate. |
+| Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | 2.2.1 Overview: "Participants received a ﬁnancial compensation of 30 euros once they completed both sessions."<br>Nothing is won or lost during rest; the 30-euro compensation is payment for taking part, not a motivator, and the paper names no other reward. |
 | Phases | none | none | inferred | 2.3.1 Resting-state: "The task alternated between 30 sec of eyes open and 30 sec of eyes closed, ﬁve times each."<br>The recording is one run of alternating eye-state blocks with nothing else inside it; the eye-state blocks are a manipulation, not phases of a trial. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | open (not compared) | stated | 2.3.1 Resting-state: "An auditory cue was used to announce the switching between eyes open and eyes closed."<br>The only thing presented is the auditory cue that announces each switch between eyes open and eyes closed. |

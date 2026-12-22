@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Gao, J., Liu, Y., Li, Z., Huang, K., Wang, F., Xu, J., Zhao, L., Li, T., & Fu, Y. (2026). An EEG Dataset for Visual Imagery-Based Brain–Computer Interface. Scientific Data, 13, 194.",
     "doi": "10.1038/s41597-025-06512-5",
@@ -150,6 +150,7 @@
           "reasoning": "What is imagined is the picture just seen, not a movement or speech; the value thinking covers imagining a picture."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

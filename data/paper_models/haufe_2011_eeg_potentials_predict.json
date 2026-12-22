@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Haufe, S., Treder, M. S., Gugler, M. F., Sagebaum, M., Curio, G., & Blankertz, B. (2011). EEG potentials predict upcoming emergency brakings during simulated driving. Journal of Neural Engineering, 8(5), 056001.",
     "doi": "10.1088/1741-2560/8/5/056001",
@@ -178,6 +178,7 @@
           "reasoning": "The definition of moving_target names a lead vehicle kept at a fixed distance, which is this task. The sudden braking of the lead car is a change in the thing followed, not something that pushes the participant's own car off course, so disturbances was weighed and not chosen. The sharp curves and oncoming traffic make the drive demanding but are not things to collect or hit, so hazards_and_goals was not chosen either."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

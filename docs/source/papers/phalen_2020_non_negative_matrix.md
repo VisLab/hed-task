@@ -10,7 +10,7 @@ Phalen, H., Coffman, B. A., Ghuman, A., Sejdić, E., &amp; Salisbury, D. F. (202
 
 **Datasets:** NEMAR [on003944](https://nemar.org/dataexplorer/detail?dataset_id=on003944); OpenNeuro [ds003944](https://openneuro.org/datasets/ds003944)
 
-**Model file:** `data/paper_models/phalen_2020_non_negative_matrix.json` (template version 0.7)
+**Model file:** `data/paper_models/phalen_2020_non_negative_matrix.json` (template version 0.8)
 
 **Sources:**
 
@@ -53,6 +53,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Methods and Materials: "Five minutes of eyes open resting MEG data were collected in a magnetically shielded room."<br>Methods and Materials: "Subjects were instructed to fixate upon a central cross for the duration of the test."<br>The participant is instructed to rest with eyes open and keep the eyes on a central cross for five minutes, with nothing to respond to; an instructed rest is Hold a state. Following the batch rule, an eyes-open rest block with a fixation point is the Rest task, not Fixate, and keeping the eyes on the cross is said in the procedure rather than coded as a second game. |
+| Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Methods and Materials: "All subjects provided informed consent and were paid for participation."<br>Nothing is won or lost during the recording; the participant rests because instructed to. Payment for taking part is not a motivator. |
 | Phases | none | none | inferred | Methods and Materials: "Five minutes of eyes open resting MEG data were collected in a magnetically shielded room."<br>One unbroken block of rest; there are no phases. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | stated | Methods and Materials: "Five minutes of eyes open resting MEG data were collected in a magnetically shielded room."<br>Methods and Materials: "phase-locking between rest-state signals that lack event-initiated epochs."<br>Five minutes of continuous data with no trials or stimulus events; the analysis cuts it into 600-ms windows afterwards. |

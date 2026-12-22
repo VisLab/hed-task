@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Chowdhury, N. S., Bi, C., Furman, A. J., Chiang, A. K. I., Skippen, P., Si, E., Millard, S. K., Margerison, S. M., Spies, D., Keaser, M. L., Da Silva, J. T., Chen, S., Schabrun, S. M., & Seminowicz, D. A. (2025). Predicting individual pain sensitivity using a novel cortical biomarker signature. JAMA Neurology, 82(3), 237-246.",
     "doi": "10.1001/jamaneurol.2024.4857",
@@ -166,6 +166,7 @@
         "reasoning": "A 5-minute eyes-closed resting-state recording gives the participant nothing to respond to and nothing to report; keeping the resting state is the whole job, which is Hold a state. The paper does not give the instruction, but a resting-state recording with eyes closed is instructed rest, not Be observed, and with eyes closed there is no fixation mark."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

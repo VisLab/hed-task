@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., & Li, H. (2025). VocalMind: A Stereotactic EEG Dataset for Vocalized, Mimed, and Imagined Speech in Tonal Language. Scientific Data, 12, 657.",
     "doi": "10.1038/s41597-025-04741-2",
@@ -179,6 +179,7 @@
           "reasoning": "The text shown on each trial says what to say."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -780,6 +781,7 @@
           "reasoning": "The text shown on each trial says what to mouth."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1346,6 +1348,7 @@
           "reasoning": "The participant imagines saying the displayed word or sentence; the authors call it speech motor imagery."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

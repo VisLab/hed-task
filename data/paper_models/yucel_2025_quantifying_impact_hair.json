@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Y\u00fccel, M. A., Anderson, J. E., Rogers, D., Hajirahimi, P., Farzam, P., Gao, Y., Kaplan, R. I., Braun, E. J., Mukadam, N., Duwadi, S., Carlton, L., Beeler, D., Butler, L. K., Carpenter, E., Girnis, J., Wilson, J., Tripathi, V., Zhang, Y., Sorger, B., von L\u00fchmann, A., Somers, D. C., Cronin-Golomb, A., Kiran, S., Ellis, T. D., & Boas, D. A. (2025). Quantifying the impact of hair and skin characteristics on fNIRS signal quality for enhanced inclusivity. Nature Human Behaviour, 9(12), 2651-2668.",
     "doi": "10.1038/s41562-025-02274-7",
@@ -159,6 +159,7 @@
         "reasoning": "The participant is told to keep still and mentally idle; nothing is presented and nothing is reported, so the whole job is to hold an instructed state."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -616,6 +617,7 @@
           "reasoning": "The cue of each trial names the hand, left or right, in random order."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

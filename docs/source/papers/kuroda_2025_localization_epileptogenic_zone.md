@@ -10,7 +10,7 @@ Kuroda, N., Uda, H., Inoue, K., Kitazawa, Y., Osawa, S.-I., Nemoto, H., Ishida, 
 
 **Datasets:** NEMAR [on006107](https://nemar.org/dataexplorer/detail?dataset_id=on006107); OpenNeuro [ds006107](https://openneuro.org/datasets/ds006107)
 
-**Model file:** `data/paper_models/kuroda_2025_localization_epileptogenic_zone.json` (template version 0.7)
+**Model file:** `data/paper_models/kuroda_2025_localization_epileptogenic_zone.json` (template version 0.8)
 
 **Sources:**
 
@@ -51,6 +51,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-be-observed">Be observed</a> | inferred | Methods, Extraoperative iEEG Recording: "As part of our routine presurgical evaluation for patients with drug-resistant epilepsy, we placed platinum subdural electrodes (with a center-to-center distance of 1 cm)"<br>Methods, Extraoperative iEEG Recording: "We recorded video-iEEG signals for 2–7 days"<br>Methods, Computation of the Occurrence Rate of High-Frequency Oscillation: "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."<br>Discussion, limitations: "bedside during slow-wave sleep and did not analyze iEEG biomarkers obtained intraoperatively under general anesthesia"<br>The recording is clinical video-iEEG monitoring at the bedside during which the patient sleeps; the study delivered no stimulus and gave no instruction, and the slow-wave sleep segment was picked from the record afterwards. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a> | inferred | Methods, Computation of the Occurrence Rate of High-Frequency Oscillation: "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."<br>Discussion, limitations: "bedside during slow-wave sleep and did not analyze iEEG biomarkers obtained intraoperatively under general anesthesia"<br>The analysed data are from sleep during clinical monitoring; nothing is asked of the sleeping patient and nothing is won or lost, which is nothing_asked. |
 | Phases | none | inferred | The analysed segment is one continuous stretch of sleep; no phase of the vocabulary applies. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | inferred | Methods, Extraoperative iEEG Recording: "We recorded video-iEEG signals for 2–7 days"<br>Methods, Computation of the Occurrence Rate of High-Frequency Oscillation: "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."<br>The video-iEEG is recorded without break for days and the analysed 5 minutes are one continuous segment with no trials. |

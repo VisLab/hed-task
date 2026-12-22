@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Amorim, E., Zheng, W.-L., Ghassemi, M. M., Aghaeeaval, M., Kandhare, P., Karukonda, V., Lee, J. W., Herman, S. T., Sivaraju, A., Gaspard, N., Hofmeijer, J., van Putten, M. J. A. M., Sameni, R., Reyna, M. A., Clifford, G. D., & Westover, M. B. (2023). The International Cardiac Arrest Research (I-CARE) Consortium Electroencephalography Database. Critical Care Medicine, 51(12), 1802-1811.",
     "doi": "10.1097/CCM.0000000000006074",
@@ -124,6 +124,7 @@
         "reasoning": "The patients are comatose and are recorded during routine intensive care; the paper names no intervention, stimulus, task or instruction. Their state takes its own course and what happened (epileptiform activity, background continuity, outcome) is labelled afterwards from the record. That is Be observed: not Hold a state, which needs an instruction, and not Experience passively, since nothing is presented."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

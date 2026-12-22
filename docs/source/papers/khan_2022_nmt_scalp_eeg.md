@@ -10,7 +10,7 @@ Khan, H. A., Ul Ain, R., Kamboh, A. M., Butt, H. T., Shafait, S., Alamgir, W., S
 
 **Datasets:** NEMAR [nm000181](https://nemar.org/dataexplorer/detail?dataset_id=nm000181)
 
-**Model file:** `data/paper_models/khan_2022_nmt_scalp_eeg.json` (template version 0.7)
+**Model file:** `data/paper_models/khan_2022_nmt_scalp_eeg.json` (template version 0.8)
 
 **Sources:**
 
@@ -65,6 +65,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | assumed | Section 1, Introduction: "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."<br>Section 2.1, Data Collection Protocol: "All adult patients were advised to get a full night’s sleep before the recording session."<br>Section 2.1, Data Collection Protocol: "For children aged 2 years or less, recording sessions were conducted while they were asleep."<br>Section 2.1, Data Collection Protocol: "with 5 years of experience of managing the hospital’s EEG recording room."<br>The paper describes the recording only as a routine EEG session of spontaneous brain activity run by a technician in the hospital's EEG room; it gives no instruction, no stimulus and no response. Adults were asked to sleep well the night before and only children of 2 years or less were recorded asleep, which implies the others were recorded awake. An awake patient recorded with nothing to do is taken to be at instructed rest, which is Hold a state; that the patient was told to rest, keep still or close the eyes is assumed. If the recordings included the usual activation procedures of a clinical EEG (eyes opening and closing, hyperventilation, flashing light), the paper does not mention them. |
+| Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during a routine EEG and the paper mentions no reward; the patient is taken to do what the technician asks. |
 | Phases | none | none | assumed | The paper describes one continuous recording; no phases such as eyes-closed and eyes-open periods or activation procedures are mentioned. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Section 2.2, Data Statistics: "The average duration of each record is 15 min."<br>Section 1, Introduction: "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."<br>There are no trials: each recording is one continuous stretch of about 15 minutes of spontaneous activity. |
@@ -129,6 +130,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-be-observed">Be observed</a> | stated | Section 2.1, Data Collection Protocol: "For children aged 2 years or less, recording sessions were conducted while they were asleep."<br>Section 1, Introduction: "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."<br>The paper says the recordings of children aged 2 years or less were made while they were asleep. A sleeping child is given nothing to do and nothing is presented; the recording is labelled afterwards by neurologists. That is Be observed. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a> | inferred | Section 2.1, Data Collection Protocol: "For children aged 2 years or less, recording sessions were conducted while they were asleep."<br>The child is asleep, so nothing is asked of the child and there is nothing to try for. |
 | Phases | none | inferred | Section 2.1, Data Collection Protocol: "For children aged 2 years or less, recording sessions were conducted while they were asleep."<br>One continuous recording during sleep, with no phases. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | inferred | Section 2.2, Data Statistics: "The average duration of each record is 15 min."<br>There are no trials: the recording is one continuous stretch of sleep. |

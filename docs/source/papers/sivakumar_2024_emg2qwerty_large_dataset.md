@@ -10,7 +10,7 @@ Sivakumar, V., Seely, J., Du, A., Bittner, S. R., Berenzweig, A., Bolarinwa, A.,
 
 **Datasets:** NEMAR [nm000104](https://nemar.org/dataexplorer/detail?dataset_id=nm000104)
 
-**Model file:** `data/paper_models/sivakumar_2024_emg2qwerty_large_dataset.json` (template version 0.7)
+**Model file:** `data/paper_models/sivakumar_2024_emg2qwerty_large_dataset.json` (template version 0.8)
 
 **Sources:**
 
@@ -64,6 +64,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-sequence">sequence</a> | inferred | Section 4, Data Collection Setup: "A keylogger records the typed characters, together with key-down and key-up timestamps, as ground-truth."<br>Typing a text is an ordered series of different key presses, which the definition of sequence names. |
 | Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a> | inferred | Section 4, Data Collection Setup: "Session duration varied from 9.5 to 47.5 minutes depending on the typing speed of the participant"<br>Each prompt starts the typing of its text, and the participant types it at their own speed: the session length depends on the participant's typing speed, so the amount of text is set and the rate is not. No beat or instruction to type as fast as possible is mentioned. |
 | Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a> | stated | Section 4, Data Collection Setup: "During each session, the participant is prompted with a sequence of text that they type on an Apple Magic Keyboard (US English)."<br>The prompted text says which keys to press. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | inferred | Appendix A, Collection Process: "External participants were compensated pursuant to their agreement with their employer, a vendor company that Meta engaged to recruit and hire study participants."<br>Payment was for taking part, through the participants' employer, which is not a motivator; nothing is won or lost in the task, and no emphasis on speed or accuracy is mentioned. |
 | Phases | none | inferred | The collection is open loop: no decoder acts during typing, and no learning, test or calibration phase is described. Several sessions per participant are repeats of the same task. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | inferred | Section 4, Data Collection Setup: "During each session, the participant is prompted with a sequence of text that they type on an Apple Magic Keyboard (US English)."<br>value, Levels: ""prompt": "Text prompt displayed to participant"" (source: dataset sidecar)<br>The paper says only that the participant is prompted with text; a written text prompt is seen, and the events sidecar says the prompt is displayed. |

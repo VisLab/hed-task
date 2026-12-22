@@ -10,7 +10,7 @@ Verwoert, M., Ottenhoff, M. C., Goulis, S., Colon, A. J., Wagner, L., Tousseyn, 
 
 **Datasets:** NEMAR [nm000371](https://nemar.org/dataset/nm000371); OSF [nrgx6](https://doi.org/10.17605/OSF.IO/NRGX6)
 
-**Model file:** `data/paper_models/verwoert_2022_dataset_speech_production.json` (template version 0.7)
+**Model file:** `data/paper_models/verwoert_2022_dataset_speech_production.json` (template version 0.8)
 
 **Sources:**
 
@@ -54,6 +54,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-speech">speech</a> | inferred | Each word is read aloud once. |
 | Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a> | inferred | The word appearing is the signal to speak; the 2-s display is long enough for slow speakers and is in the settings. |
 | Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a> | inferred | The word shown says what to say. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | Nothing is won or lost, and no payment or reward is mentioned; the paper says only that participants joined voluntarily. |
 | Phases | none | inferred | No phase is described. The decoding was done offline after the recording; no decoder was used while the participant was reading, so calibration and closed_loop_use do not apply. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | stated | Methods, Experimental design: "In this study, participants were asked to read aloud words that were shown to them on a laptop screen (Fig. 1)." |

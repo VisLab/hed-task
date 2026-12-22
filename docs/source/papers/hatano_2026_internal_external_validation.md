@@ -10,7 +10,7 @@ Hatano, K., Kuroda, N., Uda, H., Sakakura, K., Cools, M. J., Luat, A. F., Osawa,
 
 **Datasets:** NEMAR [on007118](https://nemar.org/dataexplorer/detail?dataset_id=on007118); OpenNeuro [ds007118](https://openneuro.org/datasets/ds007118); NEMAR [on007119](https://nemar.org/dataexplorer/detail?dataset_id=on007119); OpenNeuro [ds007119](https://openneuro.org/datasets/ds007119); NEMAR [on007120](https://nemar.org/dataexplorer/detail?dataset_id=on007120); OpenNeuro [ds007120](https://openneuro.org/datasets/ds007120)
 
-**Model file:** `data/paper_models/hatano_2026_internal_external_validation.json` (template version 0.7)
+**Model file:** `data/paper_models/hatano_2026_internal_external_validation.json` (template version 0.8)
 
 **Sources:**
 
@@ -52,6 +52,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-be-observed">Be observed</a> | inferred | Methods 2.1, Participants: "interictal iEEG during nonREM sleep, recorded ≥ two hours apart from seizure events."<br>Methods 2.6, HFA characterization: "We extracted the earliest, least artifactual iEEG segment obtained during non-REM sleep, including stage 2 and slow-wave sleep, from each participant (20 min at Detroit Medical Center and 5 min in"<br>Methods 2.3, iEEG: "Extraoperative iEEG was recorded at a sampling rate of 1,000 Hz with a 0.016–300 Hz band-pass filter, along with simultaneous video recording, using a Neurofax Digital EEG system (Nihon Kohden, Tokyo, Japan)."<br>The recording is clinical extraoperative video-iEEG monitoring in which the patient sleeps; the paper describes no task, stimulus or instruction, and the non-REM sleep segment is picked from the record afterwards by the investigators. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a> | inferred | Methods 2.6, HFA characterization: "We extracted the earliest, least artifactual iEEG segment obtained during non-REM sleep, including stage 2 and slow-wave sleep, from each participant (20 min at Detroit Medical Center and 5 min in"<br>The patient is asleep and nothing is asked of them, so there is nothing to try for; the paper mentions no task or instruction. |
 | Phases | none | inferred | The analysed segment is one continuous stretch of sleep; no phase of the vocabulary applies. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | inferred | Methods 2.6, HFA characterization: "We extracted the earliest, least artifactual iEEG segment obtained during non-REM sleep, including stage 2 and slow-wave sleep, from each participant (20 min at Detroit Medical Center and 5 min in"<br>Discussion 4.8, Methodological limitations related to iEEG data sampling: "We analyzed only the first 5–20 min of non-REM sleep."<br>The analysed data are one continuous segment of 5 or 20 minutes of sleep per patient with no trials; HFA events are detected in it afterwards. |

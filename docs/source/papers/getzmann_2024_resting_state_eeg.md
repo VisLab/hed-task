@@ -10,7 +10,7 @@ Getzmann, S., Gajewski, P. D., Schneider, D., &amp; Wascher, E. (2024). Resting-
 
 **Datasets:** NEMAR [on005385](https://nemar.org/dataexplorer/detail?dataset_id=on005385); OpenNeuro [ds005385](https://openneuro.org/datasets/ds005385)
 
-**Model file:** `data/paper_models/getzmann_2024_resting_state_eeg.json` (template version 0.7)
+**Model file:** `data/paper_models/getzmann_2024_resting_state_eeg.json` (template version 0.8)
 
 **Sources:**
 
@@ -59,6 +59,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Methods, Task and procedure: "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."<br>Background &amp; Summary: "rs-EEG is measured during a state of rest, that is, while remaining still and relaxed, and without performing any assigned cognitive tasks."<br>README.md, Task details: "During the resting-state EEG measurement, the subjects should sit quietly and relaxed." (source: dataset readme)<br>The participant is recorded at rest with the eyes closed or open for 3 minutes each, with nothing to answer, and no stimulus described; keeping that state is the whole job, which is Hold a state. The paper describes rest as remaining still and relaxed without an assigned task, and the dataset README says the participants were to sit quietly and relaxed, so this is instructed rest, not Be observed. No fixation mark is mentioned, so it is not Fixate. |
+| Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during rest; the paper mentions no reward. |
 | Phases | none | none | inferred | Methods, Task and procedure: "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."<br>Each recording is one unbroken 3-minute block in one eye state, with no parts within it. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Methods, Task and procedure: "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."<br>Each eye state is one 3-minute recording with no trials. |

@@ -10,7 +10,7 @@ Jamshidi, S., Espinoza, A. I., Heinzman, J. T., May, P., Uc, E. Y., Narayanan, N
 
 **Datasets:** NEMAR [on007020](https://nemar.org/dataexplorer/detail?dataset_id=on007020); OpenNeuro [ds007020](https://openneuro.org/datasets/ds007020)
 
-**Model file:** `data/paper_models/jamshidi_2025_linear_predictive_coding.json` (template version 0.7)
+**Model file:** `data/paper_models/jamshidi_2025_linear_predictive_coding.json` (template version 0.8)
 
 **Sources:**
 
@@ -53,6 +53,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | 2.3. EEG data collection and preprocessing: "Resting-state EEG signals were recorded using a 64-channel actiCAP system, (Brain Products GmbH, Gilching, Germany), sampled at 500 Hz."<br>README.md, EEG Acquisition Details (line 13): "Recording type: Resting-state EEG (eyes open)" (source: dataset readme)<br>README.md, EEG Acquisition Details (line 18): "Recording condition: “task-rest” (no task)" (source: dataset readme)<br>The paper and the dataset call the recording resting state, and the README says eyes open with no task; nothing is presented and nothing is answered, so keeping the resting state is the whole job, which is Hold a state. The patients were outpatients recorded for a research protocol, so this is instructed rest and not Be observed. No fixation mark is mentioned, so it is not Fixate. |
+| Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during a rest recording; neither the paper nor the README mentions a reward. |
 | Phases | none | none | inferred | Abstract, Methods: "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."<br>Each patient gives one unbroken rest recording with no parts within it. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Abstract, Methods: "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."<br>2.2. Study design: "Truncation analysis was used to evaluate the robustness of the classifier under three levels of data length shortening (90 %, 66 %, or 50 %) at the end of the two minute data segments."<br>Each patient gives one continuous recording, of which a two-minute segment was analysed; there are no trials. |

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Cao, Z., Chuang, C.-H., King, J.-K., & Lin, C.-T. (2019). Multi-channel EEG recordings during a sustained-attention driving task. Scientific Data, 6, 19.",
     "doi": "10.1038/s41597-019-0027-4",
@@ -170,6 +170,7 @@
           "reasoning": "The car is pushed out of its lane at random intervals and the driver corrects; nothing else in the scene has to be dealt with."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Srisrisawang, N., & Müller-Putz, G. R. (2024). Simultaneous encoding of speed, distance, and direction in discrete reaching: an EEG study. Journal of Neural Engineering, 21(6), 066042.",
     "doi": "10.1088/1741-2552/ada0ea",
@@ -216,6 +216,7 @@
           "reasoning": "The moving cue shows the movement, its direction, extent and speed, and the participant then copies it."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

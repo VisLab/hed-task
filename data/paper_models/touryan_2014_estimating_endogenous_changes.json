@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Touryan, J., Apker, G., Lance, B. J., Kerick, S. E., Ries, A. J., & McDowell, K. (2014). Estimating endogenous changes in task performance from EEG. Frontiers in Neuroscience, 8, 155.",
     "doi": "10.3389/fnins.2014.00155",
@@ -259,6 +259,7 @@
           "reasoning": "Lateral perturbations at random intervals push the car off course and the participant corrects. There is no traffic or scenery, so nothing else has to be dealt with."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -800,6 +801,126 @@
           "reasoning": "The task is the calibration task with speed control added, so the random lateral perturbations remain; there is no traffic or scenery. Keeping the posted speed is also a set value to hold (hold_steady), but the rule takes one value and the perturbations are what is arranged to push the car off course. That the participant also controls speed is said by the rule controlled_dimensions."
         }
       },
+      "answers": [
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "assumed",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "Self-reports of fatigue were obtained using three different questionnaires"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              }
+            ],
+            "reasoning": "How tired the participant is at that moment. The paper names the questionnaire and does not describe its scale."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              }
+            ],
+            "reasoning": "The questionnaires come after each block of 10 minutes."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              },
+              {
+                "source": "paper",
+                "where": "Results, Subjective measures",
+                "quote": "In the beginning of the experiment, participants were informed how many blocks would be included in each task."
+              }
+            ],
+            "reasoning": "The participants were told how many blocks there would be; the paper does not say whether they were told of the questionnaires. They had filled them in once after the calibration drive."
+          },
+          "note": "Sleepiness (Karolinska Sleepiness Scale), after each block."
+        },
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "assumed",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "Self-reports of fatigue were obtained using three different questionnaires"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              }
+            ],
+            "reasoning": "How tired the participant is at that moment. The paper names the questionnaire and does not describe its scale."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              }
+            ],
+            "reasoning": "The questionnaires come after each block of 10 minutes."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              },
+              {
+                "source": "paper",
+                "where": "Results, Subjective measures",
+                "quote": "In the beginning of the experiment, participants were informed how many blocks would be included in each task."
+              }
+            ],
+            "reasoning": "The participants were told how many blocks there would be; the paper does not say whether they were told of the questionnaires. They had filled them in once after the calibration drive."
+          },
+          "note": "Fatigue (Task-Induced Fatigue Scale), after each block: boredom, visual fatigue, malaise and muscle fatigue."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1476,6 +1597,186 @@
           "reasoning": "Target probability is 0.01 to 0.11 per block."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, RSVP",
+                "quote": "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, RSVP",
+                "quote": "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, RSVP",
+                "quote": "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."
+              }
+            ],
+            "reasoning": "Each image of the stream is answered by a press or by none."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, RSVP",
+                "quote": "Before each block participants were instructed as to the class of target objects for that block. The target classes for this experiment were: stair, container, poster, chair, and door."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, RSVP",
+                "quote": "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."
+              }
+            ],
+            "reasoning": "The participants were instructed before each block."
+          },
+          "note": ""
+        },
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "assumed",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "Self-reports of fatigue were obtained using three different questionnaires"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              }
+            ],
+            "reasoning": "How tired the participant is at that moment. The paper names the questionnaire and does not describe its scale."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              }
+            ],
+            "reasoning": "The questionnaires come after each block of 10 minutes."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              },
+              {
+                "source": "paper",
+                "where": "Results, Subjective measures",
+                "quote": "In the beginning of the experiment, participants were informed how many blocks would be included in each task."
+              }
+            ],
+            "reasoning": "The participants were told how many blocks there would be; the paper does not say whether they were told of the questionnaires. They had filled them in once after the calibration drive."
+          },
+          "note": "Sleepiness (Karolinska Sleepiness Scale), after each block."
+        },
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "assumed",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "Self-reports of fatigue were obtained using three different questionnaires"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              }
+            ],
+            "reasoning": "How tired the participant is at that moment. The paper names the questionnaire and does not describe its scale."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              }
+            ],
+            "reasoning": "The questionnaires come after each block of 10 minutes."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Subjective measures",
+                "quote": "The TIFS and KSS were administered once after the calibration task, after each 10 min block in the driving and RSVP tasks, and once at the end of the experiment."
+              },
+              {
+                "source": "paper",
+                "where": "Results, Subjective measures",
+                "quote": "In the beginning of the experiment, participants were informed how many blocks would be included in each task."
+              }
+            ],
+            "reasoning": "The participants were told how many blocks there would be; the paper does not say whether they were told of the questionnaires. They had filled them in once after the calibration drive."
+          },
+          "note": "Fatigue (Task-Induced Fatigue Scale), after each block: boredom, visual fatigue, malaise and muscle fatigue."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
