@@ -54,6 +54,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 9 categories, on each item; the player is told beforehand.
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
 

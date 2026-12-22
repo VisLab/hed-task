@@ -54,6 +54,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- No answer is asked.
 - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 - What: <a href="vocabulary.html#motivator-what-points">points</a>
 - Real: <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>

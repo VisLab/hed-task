@@ -69,18 +69,21 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-adaptive-ospan"></span>Adaptive OSPAN
   - The participant checks equations and remembers letters as in the equation-letter form, but the number of pairs in a set rises after a correct recall and falls after an error, so that most trials are near the participant's limit.
   - - Compares: Sets sized by the participant's performance against a fixed series of set sizes.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
 * - <span id="variation-counting-span"></span>Counting Span
   - The participant counts the target shapes in each display and says the total. After a set of displays they recall the totals in order, so what is remembered is the answer to each counting job.
   - - Compares: Recall of the counts in order as the set grows, with each count produced by the processing job.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-equation-letter-span"></span>Equation-Letter Span
   - The participant sees a simple equation such as (2 x 3) + 1 = 8 and clicks whether it is true or false, and then sees a letter to remember. After a set of three to seven pairs they click the remembered letters in the order shown.
   - - Compares: Recall of the letters in order as the set grows, with an equation to check between the letters.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
@@ -89,6 +92,7 @@ Every variation listed here also has, beyond the base form:
     Cognitive Atlas: [reading span task](https://www.cognitiveatlas.org/task/id/trm_4c40d168898db)
   - The participant reads a sentence and judges whether it makes sense, and then sees a word or letter to remember. After a set of sentences they recall the words or letters in order.
   - - Compares: Recall in order as the set grows, with a sentence to judge between the items.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
@@ -96,6 +100,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-symmetry-span-symspan"></span>Symmetry Span (SYMSPAN)
   - The participant judges whether a pattern is symmetrical and then sees a position in a grid to remember. After a set of pairs they recall the positions in order.
   - - Compares: Recall of positions in order as the set grows, with a symmetry judgment between the positions.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>

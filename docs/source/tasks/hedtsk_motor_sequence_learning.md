@@ -54,6 +54,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- No answer is asked.
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 
 ```{list-table}

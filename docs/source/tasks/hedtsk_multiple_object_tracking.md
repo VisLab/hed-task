@@ -71,6 +71,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Tracking accuracy at different speeds, to find the fastest trackable speed.
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is several picks, one for each target.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stereoscopic-display">stereoscopic display</a>
@@ -80,6 +81,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Tracking accuracy with more target sounds against fewer.
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is several picks, one for each target.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
@@ -90,6 +92,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Accuracy with more targets against accuracy with fewer.
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is several picks, one for each target.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -99,6 +102,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Memory for the identity of tracked objects against memory for their positions.
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -108,6 +112,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Probes on target objects against probes on distractors.
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>

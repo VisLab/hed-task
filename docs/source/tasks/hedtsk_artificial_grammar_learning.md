@@ -65,6 +65,7 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-cross-modal-agl"></span>Cross-Modal AGL
   - The strings are made of sounds or touches, such as tones or syllables, instead of letters, or training is in one sense and the test in another. At test the participant judges whether each string follows the grammar.
   - - Compares: Judgments of grammatical against non-grammatical strings, within one sense and across senses.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, asked later; the player is not told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-syllables">syllables</a>, <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
@@ -73,6 +74,7 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-letter-string-agl"></span>Letter-String AGL
   - The participant studies a set of letter strings, such as MXRVXT, that were built by a hidden grammar, and is then told that they followed rules. At test they judge for each new string whether it follows the same rules.
   - - Compares: Judgments of new strings that follow the grammar against new strings that break it.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, asked later; the player is not told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -80,6 +82,7 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-sequential-agl"></span>Sequential AGL
   - Each string arrives one letter at a time at a set pace, and the participant responds to each letter or predicts the next, so what is learned is which letter may follow which.
   - - Compares: Responses to letters that the grammar allows against letters that it does not allow.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -87,6 +90,7 @@ The forms of the task that studies use, each described in full.
 * - <span id="variation-string-production"></span>String Production
   - After studying letter strings built by a hidden grammar, the participant writes or types new strings that they believe follow the same rules, instead of judging strings they are given.
   - - Compares: Produced strings that follow the grammar against produced strings that break it.
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is not told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>

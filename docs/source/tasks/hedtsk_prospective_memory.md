@@ -70,6 +70,7 @@ Every variation listed here also has, beyond the base form:
   - While rating or classifying a series of words, the participant must also make a different response whenever a particular cue word appears, or after a set time, without being reminded.
   - - Compares: Cue trials on which the intended response is made against those on which it is missed, and ongoing-task performance with the intention held against without it.
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
@@ -78,6 +79,7 @@ Every variation listed here also has, beyond the base form:
   - The participant is asked to do something at a certain time or place in daily life, or in a virtual town, over hours or days, with their ordinary activity as the ongoing task.
   - - Compares: Intended actions carried out against forgotten ones, in daily life or a virtual town.
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-hours-or-days">hours or days</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
     - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-real-world">real world</a>, <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
 ```

@@ -45,6 +45,7 @@ The forms of the task that studies use, each described in full.
 The variation also has, beyond the base form:
 
 - Imagined action: <a href="vocabulary.html#rule-imagine-action-imagined-action-thinking">thinking</a>
+- <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, on each item; the player is told beforehand. The participant describes the imagined event aloud.
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
 - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>

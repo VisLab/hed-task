@@ -24,7 +24,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: Depends on the variation
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-source-attribution">source attribution</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
+- Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -76,6 +76,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Items judged one way against items judged the other way, in how often the judgment is recalled correctly.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, asked later; the player is not told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-internal-source-monitoring"></span>Internal Source Monitoring
@@ -83,6 +84,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Items produced one way against items produced the other way, in how often the production is judged correctly.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, asked later; whether the player is told beforehand is not stated.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-reality-monitoring"></span>Reality Monitoring
@@ -90,6 +92,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Perceived items against self-generated items, in how often their origin is judged correctly.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, asked later; whether the player is told beforehand is not stated.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-spatial-source-monitoring"></span>Spatial Source Monitoring
@@ -97,6 +100,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Items placed at the correct position against items placed at the wrong one.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Also engages: [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
@@ -105,6 +109,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Items assigned to the correct list against items assigned to the wrong one.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-voice-source-memory"></span>Voice Source Memory
@@ -112,6 +117,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Words whose speaker is correctly named against words whose speaker is misattributed.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 3 categories, asked later; the player is told beforehand. The participant answers new, or names one of the two voices.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```

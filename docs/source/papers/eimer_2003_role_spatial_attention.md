@@ -37,7 +37,7 @@ Two identical faces appear briefly left and right of fixation, with two small li
 
 **New variant of [Face Processing Task](../tasks/hedtsk_face_processing.md).** The faces of six basic emotions from the Ekman and Friesen set are classified, but only as emotional or neutral, with one emotion per block against neutral faces and two irrelevant lines in every display. None of the catalog variants (dynamic, in context, matching, ratings) is this binary emotional-versus-neutral detection.
 
-The model differs from the base form on 5 answers; they are marked in the table below.
+The model differs from the base form on 6 answers; they are marked in the table below.
 
 ### Game model
 
@@ -52,7 +52,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What competes with the correct response?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default) | none | inferred | Method, Procedure: "Long and short lines, which were irrelevant in these blocks, appeared randomly and with equal probability to the left and right of fixation."<br>The lines in the display are irrelevant to the emotion judgment and are not mapped to the response keys in this half, so nothing in the display calls for the other response. The two faces are identical and placed symmetrically, so they favour neither hand. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | none | inferred | Nothing is shown before the display except the fixation cross, which is always present. |
 | Rule: *Is something held in mind to compare against?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default)** | held in mind (differs) | inferred | The answer depends only on the display in front of the participant. |
-| Rule: *Must the player ever hold back?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (default) | always respond | stated | Method, Procedure: "Participants were instructed to keep their gaze directed at the central fixation cross throughout each block and to respond as fast and accurately as possible on each trial."<br>A response is asked on every trial. |
+| Rule: *Must the player ever hold back?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (default)** | withhold on some (differs) | stated | Method, Procedure: "Participants were instructed to keep their gaze directed at the central fixation cross throughout each block and to respond as fast and accurately as possible on each trial."<br>A response is asked on every trial. |
 | Rule: *What does the rule ask about each stimulus?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (default)** | detect (differs) | stated | Method, Procedure: "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."<br>The face pair is placed in one of two categories, emotional or neutral. |
 | Rule: *Where does the rule come from?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a> (default) | instructed | stated | Method, Procedure: "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)." |
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | stated | Method, Procedure: "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."<br>The rule is the same for all 12 blocks of this half; the other rule belongs to the other half and is modeled as the other task. |
@@ -243,8 +243,9 @@ The point of this task is the faces it asks the participant to ignore: their emo
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Emotion task: 1 answers are still `assumed`
-- Emotion task: 5 differences from the base form of hedtsk_face_processing
+- Emotion task: 6 differences from the base form of hedtsk_face_processing
 - Emotion task:   rule reference: 'none', catalog 'held_in_mind'
+- Emotion task:   rule response_demand: 'always_respond', catalog 'withhold_on_some'
 - Emotion task:   rule rule_asks: 'classify', catalog 'detect'
 - Emotion task:   rule target_stimulus_rate: 'frequent', catalog 'rare'
 - Emotion task:   facet stimulus_type: ['faces', 'shapes'], catalog ['faces', 'pictures']

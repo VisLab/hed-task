@@ -69,23 +69,27 @@ Every variation listed here also has, beyond the base form:
   - After a pair of faces, one emotional and one neutral, a probe appears at the place of one of them. The participant does not say where it was: they either press one key as soon as the probe appears, or say which of two probe forms it was.
   - - Compares: Probes replacing the emotional face against probes replacing the neutral face, when the response is detecting or classifying the probe.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, on each item; the player is told beforehand. One key for any probe, or one of two keys for the form of the probe, depending on the condition.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 * - <span id="variation-face-dot-probe"></span>Face Dot-Probe
   - A threatening (or other emotional) face and a neutral face appear side by side for about half a second. A dot then appears where one of the faces was and the participant presses the key for the side on which it appeared.
   - - Compares: Probes replacing the emotional face against probes replacing the neutral face.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 * - <span id="variation-pictorial-dot-probe"></span>Pictorial Dot-Probe
   - An emotional and a neutral photograph of a scene or an object appear together briefly. A probe then appears where one of the photographs was and the participant presses the key for its side.
   - - Compares: Probes replacing the emotional photograph against probes replacing the neutral photograph.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
 * - <span id="variation-word-dot-probe"></span>Word Dot-Probe
   - A threat word and a neutral word appear together briefly. A probe then appears where one of the words was and the participant presses the key for the side on which it appeared.
   - - Compares: Probes replacing the threat word against probes replacing the neutral word.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
 ```
 

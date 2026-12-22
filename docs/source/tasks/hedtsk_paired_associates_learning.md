@@ -18,7 +18,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Cycles: Depends on the variation
 - Interval filler: Depends on the variation
 - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
-- Retention interval: Depends on the variation
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
 - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
 - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
 - Study job: Depends on the variation
@@ -73,8 +73,8 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Patterns placed correctly in stages with more patterns against stages with fewer.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: one of a set of categories, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
@@ -83,8 +83,8 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Recall of pairs whose members come through different senses against pairs whose members come through the same sense.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
@@ -94,8 +94,8 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Names recalled for faces under one condition against another, such as fewer against more pairs.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand. In some versions the participant picks the name from a list.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -108,8 +108,8 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Recall after incidental encoding with a surprise test against recall after intentional learning.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is not told beforehand. In the comparison condition the participant is told to learn the pairs.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -118,8 +118,8 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Pairs recalled in later rounds against earlier rounds.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -128,8 +128,8 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Recall of the position given the object against recall of the object given the position.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand. The answer is a place when the object is the cue, and an object when the place is the cue.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -139,8 +139,8 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Recall of a list after another list has used the same cues against recall of a list without one.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -150,8 +150,8 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Related word pairs against unrelated word pairs, in how many are recalled.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - <a href="vocabulary.html#answer-answer-main-answer">Main answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>

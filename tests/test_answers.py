@@ -18,8 +18,8 @@ from generators import paper_pages, task_pages, vocabulary_pages  # noqa: E402
 from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = ROOT / "data"
-PASSIVE = "hedtsk_affective_picture_viewing"  # experience_passively, not filled
-FLANKER = "hedtsk_eriksen_flanker"  # respond_to_rule, not filled
+PASSIVE = "hedtsk_affective_picture_viewing"  # experience_passively, asks for no answer
+FLANKER = "hedtsk_eriksen_flanker"  # respond_to_rule
 INTEROCEPTIVE = "hedtsk_interoceptive_detection"
 METAMEMORY = "hedtsk_metamemory_judgment"
 
@@ -75,15 +75,14 @@ class TestCatalogValidator(unittest.TestCase):
         cls.process_ids = {p["process_id"] for p in load_json(DATA_DIR / "process_details.json")["processes"]}
         cls.schema = load_json(DATA_DIR / "schemas" / "task_details.schema.json")
 
-    def one(self, hedtsk_id, answers, drop_replaced=True):
+    def one(self, hedtsk_id, answers):
         """Return a copy of a task with its first variation only, given `answers`."""
         task = copy.deepcopy(self.tasks[hedtsk_id])
         task["variants"] = task["variants"][:1]
         variation = task["variants"][0]
         variation["answers"] = answers
-        if drop_replaced:
-            for rule in self.vocab["replaced_rules"][task["game_type"]]:
-                variation["rules"].pop(rule, None)
+        for rule in self.vocab["replaced_rules"][task["game_type"]]:
+            variation["rules"].pop(rule, None)
         return task, variation
 
     def check(self, task):
@@ -133,11 +132,13 @@ class TestCatalogValidator(unittest.TestCase):
         self.assertTrue(any("main_answer is listed, but the rule answer_asked is 'none'" in n for n in notes), notes)
 
     def test_a_replaced_rule_still_answered_is_a_note_and_left_out_is_not(self):
-        problems, notes = self.check(self.one(PASSIVE, [], drop_replaced=False)[0])
+        task, variation = self.one(PASSIVE, [])
+        self.assertEqual(self.check(task), ([], []))
+        variation["rules"]["report_after"] = "none"
+        problems, notes = self.check(task)
         self.assertEqual(problems, [])
         self.assertEqual(len(notes), 1, notes)
         self.assertIn("rule report_after is still answered", notes[0])
-        self.assertEqual(self.check(self.one(PASSIVE, [])[0]), ([], []))
 
     def test_the_replaced_setting_beside_a_main_answer_is_a_note(self):
         task, variation = self.one(FLANKER, [catalog_answer()])
@@ -248,7 +249,8 @@ class TestPaperChecker(PaperTestCase):
         self.assertEqual(self.check(model)[0], [])
 
     def test_a_blank_entry_is_skipped(self):
-        model, entry = self.model()
+        blank = load_json(DATA_DIR / "paper_models" / "template.json")["tasks"][0]["answers"]
+        model, entry = self.model(answers=blank)
         self.assertEqual(len(entry["answers"]), 1)
         self.assertEqual(paper_models.given_answers(entry), [])
         self.assertEqual(self.check(model)[0], [])

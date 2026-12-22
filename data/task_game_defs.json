@@ -1788,6 +1788,9 @@
         },
         {
           "game_type": "recall_from_life"
+        },
+        {
+          "game_type": "imagine_action"
         }
       ],
       "never": [
@@ -1797,7 +1800,6 @@
         "hold_state",
         "be_observed",
         "produce_movement",
-        "imagine_action",
         "keep_control",
         "navigate"
       ]
