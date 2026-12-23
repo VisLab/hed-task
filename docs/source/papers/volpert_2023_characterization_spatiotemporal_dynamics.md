@@ -10,7 +10,7 @@ Volpert, V., Xu, B., Tchechmedjiev, A., Harispe, S., Aksenov, A., Mesnildrey, Q.
 
 **Datasets:** NEMAR [on004554](https://nemar.org/dataexplorer/detail?dataset_id=on004554); OpenNeuro [ds004554](https://openneuro.org/datasets/ds004554)
 
-**Model file:** `data/paper_models/volpert_2023_characterization_spatiotemporal_dynamics.json` (template version 0.7)
+**Model file:** `data/paper_models/volpert_2023_characterization_spatiotemporal_dynamics.json` (template version 0.8)
 
 **Sources:**
 
@@ -62,6 +62,10 @@ and *no value fits* means the answer was left empty.
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | Only one job, naming, is described for all 270 trials. |
 | Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Section 3.3, Optical flow patterns in EEG data: "The EEG data for all 16 subjects and 270 trials are included in the analyses." |
 | Rule: *How often does the target stimulus, the stimulus that calls for the main response, occur?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (default) | frequent | inferred | Every trial shows a picture to be named. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *In what form is the answer given?* | <a href="../tasks/vocabulary.html#answer-form-free-response">free response</a> | free response | stated | README.md, line 7: "Participants were required to name the pictures shown on a screen." (source: dataset readme)<br>Fig. 7 caption: "Denom ([1.5 s, 3 s]) – naming period."<br>The answer is said aloud in the participant's own words, with no set of words to pick from. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *When is the answer asked?* | <a href="../tasks/vocabulary.html#answer-when-answer-each-item">answer each item</a> | answer each item | stated | README.md, line 7: "Participants were required to name the pictures shown on a screen." (source: dataset readme)<br>Fig. 7 caption: "Denom ([1.5 s, 3 s]) – naming period."<br>One answer is asked on every trial. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *Was the player told beforehand that the answer would be asked?* | <a href="../tasks/vocabulary.html#answer-told-told-in-advance">told in advance</a> | told in advance | inferred | README.md, line 7: "Participants were required to name the pictures shown on a screen." (source: dataset readme)<br>Fig. 7 caption: "Denom ([1.5 s, 3 s]) – naming period."<br>The answer is asked aloud on every trial, so the participant knew of it; the paper does not quote the instructions. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: note | The name is said after a prompt 1.5 s after the picture appears. | - | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | The paper says nothing about payment, reward, feedback or an instruction to favour speed or accuracy. |
 | Phases | none | none | inferred | No learning, transfer or calibration phase is described; the three intervals of a trial (baseline, after the picture, naming) are parts of each trial, not phases of the game. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Appendix A.1, Data collection: "Pictures were shown on a screen."<br>The form of the naming prompt is not described, so it adds no modality. |

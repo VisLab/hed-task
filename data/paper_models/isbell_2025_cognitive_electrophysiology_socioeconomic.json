@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Isbell, E., Peters, A. N., Richardson, D. M., & Rodas De León, N. E. (2025). Cognitive Electrophysiology in Socioeconomic Context in Adulthood. Scientific Data, 12(1), 841.",
     "doi": "10.1038/s41597-025-05209-z",
@@ -310,15 +310,9 @@
             }
           ],
           "reasoning": "The participant is told to disregard the sounds; the vocabulary's `none` covers material the player is told to ignore."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The paper mentions no question about the tones or the cartoon after the task."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -990,6 +984,68 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Active visual oddball",
+                "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Active visual oddball",
+                "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Active visual oddball",
+                "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Active visual oddball",
+                "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks",
+                "quote": "We gave participants verbal instructions at the beginning of each task, which were followed by written instructions displayed on the screen."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1243,20 +1299,6 @@
               "source": "paper",
               "where": "Methods, EEG tasks, Active visual oddball",
               "quote": "On each trial, a single capitalized letter (A, B, C, D, or E) was presented."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "buttons",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Active visual oddball",
-              "quote": "Participants were instructed to indicate whether the stimulus presented was a target or non-target, using the “up” button press for targets and the “down” button press for non-targets, on the game controller."
             }
           ],
           "reasoning": ""
@@ -1682,6 +1724,68 @@
           "reasoning": "A blue and a pink square appear in every display, so the square of the target color is always there to be judged."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Simple visual search",
+                "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Simple visual search",
+                "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Simple visual search",
+                "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Simple visual search",
+                "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks",
+                "quote": "We gave participants verbal instructions at the beginning of each task, which were followed by written instructions displayed on the screen."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1960,20 +2064,6 @@
               "source": "paper",
               "where": "Methods, EEG tasks, Simple visual search",
               "quote": "The task consisted of 320 trials, divided into 8 blocks."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "buttons",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Simple visual search",
-              "quote": "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."
             }
           ],
           "reasoning": ""
@@ -2411,6 +2501,68 @@
           "reasoning": "Every array has a central arrowhead to answer."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Flanker",
+                "quote": "Participants were instructed to press a button with their left or right hand to match the target’s direction."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Flanker",
+                "quote": "Participants were instructed to press a button with their left or right hand to match the target’s direction."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Flanker",
+                "quote": "Participants were instructed to press a button with their left or right hand to match the target’s direction."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks, Flanker",
+                "quote": "Participants were instructed to press a button with their left or right hand to match the target’s direction."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, EEG tasks",
+                "quote": "We gave participants verbal instructions at the beginning of each task, which were followed by written instructions displayed on the screen."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

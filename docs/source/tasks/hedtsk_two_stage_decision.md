@@ -97,7 +97,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Two-world reward learning task (dataset label rew): new variant; 6 differences (draft model)
+- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Two-world reward learning task (dataset label rew): new variant; 7 differences (draft model)
 
 ## Key references
 

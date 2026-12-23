@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Singh, A., Cole, R. C., Espinoza, A. I., Wessel, J. R., Cavanagh, J. F., & Narayanan, N. S. (2023). Evoked mid-frontal activity predicts cognitive dysfunction in Parkinson’s disease. Journal of Neurology, Neurosurgery & Psychiatry, 94, 945-953.",
     "doi": "10.1136/jnnp-2022-330154",
@@ -339,6 +339,63 @@
           "reasoning": "Every stimulus calls for a response by its color."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Simon task",
+                "quote": "participants were instructed to press a left key when the stimulus was yellow or red, and a right key when it was cyan or blue."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Simon task",
+                "quote": "participants were instructed to press a left key when the stimulus was yellow or red, and a right key when it was cyan or blue."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Simon task",
+                "quote": "participants were instructed to press a left key when the stimulus was yellow or red, and a right key when it was cyan or blue."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Simon task",
+                "quote": "participants were instructed to press a left key when the stimulus was yellow or red, and a right key when it was cyan or blue."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -567,20 +624,6 @@
             }
           ],
           "reasoning": "120 congruent of 240 trials."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "keys",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Simon task",
-              "quote": "participants were instructed to press a left key when the stimulus was yellow or red, and a right key when it was cyan or blue."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "Four unique shapes in yellow, red, cyan or blue, shown on the left or the right of the screen.",
@@ -928,6 +971,63 @@
           "reasoning": "The stimulus that calls for the main response is the arrow, which comes on every trial. The rare events are the distractor sounds, whose share is the setting target_probability."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Oddball task",
+                "quote": "A white arrow appeared in the centre of a black screen, and the participant was required to press the key that corresponded with the direction of the arrow (‘q’ for left arrow, ‘p’ for right arrow) as quickly as possible."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Oddball task",
+                "quote": "A white arrow appeared in the centre of a black screen, and the participant was required to press the key that corresponded with the direction of the arrow (‘q’ for left arrow, ‘p’ for right arrow) as quickly as possible."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Oddball task",
+                "quote": "A white arrow appeared in the centre of a black screen, and the participant was required to press the key that corresponded with the direction of the arrow (‘q’ for left arrow, ‘p’ for right arrow) as quickly as possible."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Oddball task",
+                "quote": "A white arrow appeared in the centre of a black screen, and the participant was required to press the key that corresponded with the direction of the arrow (‘q’ for left arrow, ‘p’ for right arrow) as quickly as possible."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1164,20 +1264,6 @@
             }
           ],
           "reasoning": "The rare items are distractors, not targets; the setting gives how often the rare item appears."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "keys",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Oddball task",
-              "quote": "A white arrow appeared in the centre of a black screen, and the participant was required to press the key that corresponded with the direction of the arrow (‘q’ for left arrow, ‘p’ for right arrow) as quickly as possible."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "A white arrow pointing left or right on a black screen, preceded by a standard tone and visual cue, or by a novel sine-wave sound or a novel visual cue.",
@@ -1553,6 +1639,67 @@
           "reasoning": "The box that starts the interval comes on every trial."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Interval-timing task",
+                "quote": "Participants were instructed to press the keyboard space-b­ar at the start of when they judged the target interval to have elapsed (figure 1C)."
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "participants must estimate an interval of 7 s with a keypress."
+              }
+            ],
+            "reasoning": "The answer is the time of one press, with no fixed steps."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Interval-timing task",
+                "quote": "Participants were instructed to press the keyboard space-b­ar at the start of when they judged the target interval to have elapsed (figure 1C)."
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "participants must estimate an interval of 7 s with a keypress."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Interval-timing task",
+                "quote": "Participants were instructed to press the keyboard space-b­ar at the start of when they judged the target interval to have elapsed (figure 1C)."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "The time from the start of the box to the press."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2065,6 +2212,7 @@
         "reasoning": "Sitting at rest with eyes open, nothing presented and nothing to respond to, is Hold a state. The source is the dataset README only."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

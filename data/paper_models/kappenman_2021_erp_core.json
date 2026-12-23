@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Kappenman, E. S., Farrens, J. L., Zhang, W., Stewart, A. X., & Luck, S. J. (2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465.",
     "doi": "10.1016/j.neuroimage.2020.117465",
@@ -357,6 +357,83 @@
           "reasoning": "Every array has a central arrowhead to answer."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Flankers ERN and LRP",
+                "quote": "The central arrowhead was designated the target, and participants made either a left-hand or right-hand button press corresponding to the direction of the target."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "Participants indicated the direction of the central arrowhead on each trial with a left- or right-hand buttonpress."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Flankers ERN and LRP",
+                "quote": "The central arrowhead was designated the target, and participants made either a left-hand or right-hand button press corresponding to the direction of the target."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "Participants indicated the direction of the central arrowhead on each trial with a left- or right-hand buttonpress."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Flankers ERN and LRP",
+                "quote": "The central arrowhead was designated the target, and participants made either a left-hand or right-hand button press corresponding to the direction of the target."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "Participants indicated the direction of the central arrowhead on each trial with a left- or right-hand buttonpress."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, general methods",
+                "quote": "Verbal instructions were given to the participant before the start of each task, followed by written instructions presented on the video display during the task. Reminder instructions were presented after each break."
+              },
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Flankers ERN and LRP",
+                "quote": "The central arrowhead was designated the target, and participants made either a left-hand or right-hand button press corresponding to the direction of the target."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1208,6 +1285,83 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Active visual oddball P3",
+                "quote": "Participants pressed one button for targets and another button for non-targets."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "Participants responded whether the letter presented on each trial was the target or a non-target for that block."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Active visual oddball P3",
+                "quote": "Participants pressed one button for targets and another button for non-targets."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "Participants responded whether the letter presented on each trial was the target or a non-target for that block."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Active visual oddball P3",
+                "quote": "Participants pressed one button for targets and another button for non-targets."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "Participants responded whether the letter presented on each trial was the target or a non-target for that block."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, general methods",
+                "quote": "Verbal instructions were given to the participant before the start of each task, followed by written instructions presented on the video display during the task. Reminder instructions were presented after each break."
+              },
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Active visual oddball P3",
+                "quote": "Participants pressed one button for targets and another button for non-targets."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1862,15 +2016,9 @@
             }
           ],
           "reasoning": "The vocabulary's `none` covers being told to ignore the stimuli."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "Neither the paper nor the supplement mentions any question afterwards."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2600,6 +2748,83 @@
           "reasoning": "Every image calls for one of the two responses."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Face perception N170",
+                "quote": "Participants made a twoalternative buttonpress response on each trial to indicate whether the stimulus was an object (either face or car) or a texture (either scrambled face or scrambled car)."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "participants responded whether the stimulus was an “object” (face or car) or a “texture” (scrambled face or scrambled car)."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Face perception N170",
+                "quote": "Participants made a twoalternative buttonpress response on each trial to indicate whether the stimulus was an object (either face or car) or a texture (either scrambled face or scrambled car)."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "participants responded whether the stimulus was an “object” (face or car) or a “texture” (scrambled face or scrambled car)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Face perception N170",
+                "quote": "Participants made a twoalternative buttonpress response on each trial to indicate whether the stimulus was an object (either face or car) or a texture (either scrambled face or scrambled car)."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "participants responded whether the stimulus was an “object” (face or car) or a “texture” (scrambled face or scrambled car)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, general methods",
+                "quote": "Verbal instructions were given to the participant before the start of each task, followed by written instructions presented on the video display during the task. Reminder instructions were presented after each break."
+              },
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Face perception N170",
+                "quote": "Participants made a twoalternative buttonpress response on each trial to indicate whether the stimulus was an object (either face or car) or a texture (either scrambled face or scrambled car)."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -3357,6 +3582,83 @@
           "reasoning": "Every display holds a target square."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Simple visual search N2pc",
+                "quote": "Participants pressed a button to indicate the location of the gap in the target square using the index finger (top gap) and middle finger (bottom gap) of the dominant hand."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "responded on each trial whether the gap in the target color square was on the top or bottom."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Simple visual search N2pc",
+                "quote": "Participants pressed a button to indicate the location of the gap in the target square using the index finger (top gap) and middle finger (bottom gap) of the dominant hand."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "responded on each trial whether the gap in the target color square was on the top or bottom."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Simple visual search N2pc",
+                "quote": "Participants pressed a button to indicate the location of the gap in the target square using the index finger (top gap) and middle finger (bottom gap) of the dominant hand."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "responded on each trial whether the gap in the target color square was on the top or bottom."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, general methods",
+                "quote": "Verbal instructions were given to the participant before the start of each task, followed by written instructions presented on the video display during the task. Reminder instructions were presented after each break."
+              },
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Simple visual search N2pc",
+                "quote": "Participants pressed a button to indicate the location of the gap in the target square using the index finger (top gap) and middle finger (bottom gap) of the dominant hand."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -4261,6 +4563,83 @@
           "reasoning": "Every target word is answered."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Word pair judgment N400",
+                "quote": "Participants were instructed to press one button if the target word was semantically related to the prime word and another button if the words were unrelated."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "Participants responded whether the target word was semantically related or unrelated to the prime word."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Word pair judgment N400",
+                "quote": "Participants were instructed to press one button if the target word was semantically related to the prime word and another button if the words were unrelated."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "Participants responded whether the target word was semantically related or unrelated to the prime word."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Word pair judgment N400",
+                "quote": "Participants were instructed to press one button if the target word was semantically related to the prime word and another button if the words were unrelated."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Stimuli and Tasks",
+                "quote": "Participants responded whether the target word was semantically related or unrelated to the prime word."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, Word pair judgment N400",
+                "quote": "Participants were instructed to press one button if the target word was semantically related to the prime word and another button if the words were unrelated."
+              },
+              {
+                "source": "supplement",
+                "where": "Stimuli and Tasks, general methods",
+                "quote": "Verbal instructions were given to the participant before the start of each task, followed by written instructions presented on the video display during the task. Reminder instructions were presented after each break."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Kochi, R., Kanno, A., Uda, H., Hatano, K., Endo, H., Cools, M., Rothermel, R., Luat, A. F., & Asano, E. (2026). Whole-Brain Dynamic Causal Tractography Atlas of Auditory and Visual Speech Networks Derived From Intracranial Neurophysiologic Data. Neurology, 106(2), e214448.",
     "doi": "10.1212/WNL.0000000000214448",
@@ -270,6 +270,57 @@
           "reasoning": "Every item calls for the main response, a spoken name."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Tasks",
+                "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+              }
+            ],
+            "reasoning": "The answer is said aloud in the participant's own words, with no set of words to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Tasks",
+                "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Tasks",
+                "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
+              }
+            ],
+            "reasoning": "The answer is asked aloud on every trial, so the participant knew of it; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -867,6 +918,57 @@
           "reasoning": "Every item calls for the main response, a spoken name."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Tasks",
+                "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+              }
+            ],
+            "reasoning": "The answer is said aloud in the participant's own words, with no set of words to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Tasks",
+                "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Tasks",
+                "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
+              }
+            ],
+            "reasoning": "The answer is asked aloud on every trial, so the participant knew of it; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

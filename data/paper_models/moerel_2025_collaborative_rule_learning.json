@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., & Varlet, M. (2025). Collaborative rule learning promotes interbrain information alignment. PLoS Biology, 23(11), e3003479.",
     "doi": "10.1371/journal.pbio.3003479",
@@ -140,6 +140,73 @@
         "reasoning": "The partners jointly make an arbitrary grouping and must agree on it; nothing is paid and no grouping is correct. Play against another player needs a payoff that depends on the other player's move and a partner with a stake in the outcome; here there is no payoff at all, only an agreement to reach. Solve a puzzle needs an answer that has to be worked out, but any two of the four dimensions give a valid grouping, so there is nothing to solve beyond choosing. The other game types do not describe a joint choice. No game type covers two people cooperating to reach an agreement, so the value is left empty; see not_in_vocabulary."
       },
       "rules": {},
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
+              }
+            ],
+            "reasoning": "Each image is put in one of four labeled areas of the screen."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
+              },
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
+              }
+            ],
+            "reasoning": "The images are on the screen while they are sorted."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
+              },
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "Each of the 16 images is put in one of four groups; the two partners give one grouping, which both approve."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -342,20 +409,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "4",
-          "unit": "groups of 4 images",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "Sixteen grayscale images of lines that vary in four two-level dimensions (line thickness, wavy or straight, high or low contrast, circle or square outline), shown together on the screen with four areas labeled Group 1 to Group 4.",
@@ -542,7 +595,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The game type is empty, because no game type covers two people who reach an agreement together: nothing is paid and no grouping is correct (proposed value of the game type: agree_with_partner). With no game type there are no rule answers, so the model does not say that the partners drag 16 images into four groups of four, that this takes two of the four ways the images differ, and that both must approve the grouping; that is only in the procedure and the settings.",
+      "game_model_limits": "The game type is empty, because no game type covers two people who reach an agreement together: nothing is paid and no grouping is correct (proposed value of the game type: agree_with_partner). With no game type there are no rule answers. The list of answers says that the 16 images are put into four groups and that both partners approve the grouping, but not that each group holds four images or that this takes two of the four ways the images differ; that is only in the procedure and the settings.",
       "notes": "The paper does not say how long the sorting took, what the partners were told beyond the instruction to sort together, what pointing device moved the shared cursor, or whether the partners could see each other (they sat back to back). The EEG of this part was recorded but not analyzed."
     },
     {
@@ -703,6 +756,83 @@
           "reasoning": "Every trial calls for a categorization response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+              },
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "Both participants in the pair were asked to respond. Participants used 4 buttons on a QWERTY keyboard to respond, marked with white dots."
+              }
+            ],
+            "reasoning": "One of four groups is given to every image."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+              },
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "Both participants in the pair were asked to respond. Participants used 4 buttons on a QWERTY keyboard to respond, marked with white dots."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+              },
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "Both participants in the pair were asked to respond. Participants used 4 buttons on a QWERTY keyboard to respond, marked with white dots."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
+              },
+              {
+                "source": "paper",
+                "where": "Methods 4.3.1, Categorization task",
+                "quote": "Both participants in the pair were asked to respond. Participants used 4 buttons on a QWERTY keyboard to respond, marked with white dots."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -936,20 +1066,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "4",
-          "unit": "groups",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "set_size",
           "value": "16",
@@ -1465,6 +1581,57 @@
           "reasoning": "The paper does not call the targets rare; their rarity follows from the counts: one to three repeats in a stream of 164 to 172 images."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+                "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+              }
+            ],
+            "reasoning": "The total of a silent count, with no fixed set of values."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+                "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+              }
+            ],
+            "reasoning": "The count is reported after the stream it is about."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+                "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "A silent count of the images shown twice in a row, reported at the end of each stream."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

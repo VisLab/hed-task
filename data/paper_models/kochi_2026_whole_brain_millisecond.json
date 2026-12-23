@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Kochi, R., Kanno, A., Uda, H., Hatano, K., Sonoda, M., Endo, H., Cools, M., Rothermel, R., Luat, A. F., & Asano, E. (2026). Whole-brain millisecond-scale effective connectivity of auditory and visual naming. NeuroImage, 340, 122236.",
     "doi": "10.1016/j.neuroimage.2026.122236",
@@ -281,6 +281,57 @@
           "reasoning": "Every question calls for the main response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.5, Tasks",
+                "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+              }
+            ],
+            "reasoning": "The answer is said aloud in the participant's own words, with no set of words to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.5, Tasks",
+                "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.5, Tasks",
+                "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
+              }
+            ],
+            "reasoning": "The answer is asked aloud on every trial, so the participant knew of it; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -873,6 +924,57 @@
           "reasoning": "Every picture calls for the main response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.5, Tasks",
+                "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+              }
+            ],
+            "reasoning": "The answer is said aloud in the participant's own words, with no set of words to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.5, Tasks",
+                "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.5, Tasks",
+                "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
+              }
+            ],
+            "reasoning": "The answer is asked aloud on every trial, so the participant knew of it; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

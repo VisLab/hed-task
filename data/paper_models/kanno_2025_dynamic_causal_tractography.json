@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Kanno, A., Kochi, R., Sakakura, K., Kitazawa, Y., Uda, H., Ueda, R., Sonoda, M., Lee, M.-H., Jeong, J.-W., Rothermel, R., Luat, A. F., & Asano, E. (2025). Dynamic Causal Tractography Analysis of Auditory Descriptive Naming: An Intracranial Study of 106 Patients. NeuroImage, 317, 121319.",
     "doi": "10.1016/j.neuroimage.2025.121319",
@@ -259,6 +259,67 @@
           "reasoning": "Every question calls for the main response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.4, Auditory descriptive naming task",
+                "quote": "A series of questions were delivered via a speaker, and we instructed patients to overtly provide an answer (e.g., 'Bird' or 'Plane') for each question (e.g., 'What flies in the sky?')"
+              },
+              {
+                "source": "paper",
+                "where": "Methods 2.4, Auditory descriptive naming task",
+                "quote": "each question began with either 'what', 'where', 'when', or 'who' and was designed to elicit one- or two-word answers with nouns (Kambara et al., 2018)."
+              }
+            ],
+            "reasoning": "The answer is said aloud in the participant's own words, with no set of words to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.4, Auditory descriptive naming task",
+                "quote": "A series of questions were delivered via a speaker, and we instructed patients to overtly provide an answer (e.g., 'Bird' or 'Plane') for each question (e.g., 'What flies in the sky?')"
+              },
+              {
+                "source": "paper",
+                "where": "Methods 2.4, Auditory descriptive naming task",
+                "quote": "each question began with either 'what', 'where', 'when', or 'who' and was designed to elicit one- or two-word answers with nouns (Kambara et al., 2018)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.4, Auditory descriptive naming task",
+                "quote": "A series of questions were delivered via a speaker, and we instructed patients to overtly provide an answer (e.g., 'Bird' or 'Plane') for each question (e.g., 'What flies in the sky?')"
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -859,6 +920,62 @@
           "reasoning": "Every question calls for an answer."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.8, Electrical stimulation mapping",
+                "quote": "During each trial, patients were asked to answer auditory questions beginning with 'what', 'when', 'where', or 'who'."
+              }
+            ],
+            "reasoning": "The answer is said aloud in the participant's own words, with no set of words to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.8, Electrical stimulation mapping",
+                "quote": "During each trial, patients were asked to answer auditory questions beginning with 'what', 'when', 'where', or 'who'."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.8, Electrical stimulation mapping",
+                "quote": "During each trial, patients were asked to answer auditory questions beginning with 'what', 'when', 'where', or 'who'."
+              },
+              {
+                "source": "paper",
+                "where": "Methods 2.8, Electrical stimulation mapping",
+                "quote": "Before initiating electrical stimulation mapping, the neuropsychologist conducted a practice session to confirm that the patient could readily answer a given auditory question during the baseline period. Questions that could not be answered during this period were excluded from electrical stimulation mapping."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

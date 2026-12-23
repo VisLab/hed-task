@@ -75,7 +75,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FaceRecognition: unclear, compared with the base form; 1 difference (draft model)
+- [Wakeman and Henson (2015)](../papers/wakeman_2015_multimodal_faces.md), FaceRecognition: new task, compared with the base form; 1 difference (draft model)
 
 ## Further references
 

@@ -142,7 +142,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Miltner et al. (1999)](../papers/miltner_1999_coherence_gamma_band.md), Differential classical conditioning with colored room lights and painful shock: base form; 3 differences (draft model)
+- [Miltner et al. (1999)](../papers/miltner_1999_coherence_gamma_band.md), Differential classical conditioning with colored room lights and painful shock: new variant; 4 differences (draft model)
 - [Pavlov et al. (2026)](../papers/pavlov_2026_contingency_awareness_shapes.md), Semantic fear conditioning (dataset label conditioning): new variant; 6 differences (draft model)
 
 ## Key references

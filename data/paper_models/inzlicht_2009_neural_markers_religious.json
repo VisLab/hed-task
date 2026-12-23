@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Inzlicht, M., McGregor, I., Hirsh, J. B., & Nash, K. (2009). Neural markers of religious conviction. Psychological Science, 20(3), 385-392.",
     "doi": "10.1111/j.1467-9280.2009.02305.x",
@@ -253,6 +253,57 @@
           "reasoning": "Every word calls for a color response; there are no rare targets."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Study 1, Method, Stroop task",
+                "quote": "Participants were instructed to respond to each stimulus using a response box, pressing the colored button that corresponded to the font color of the stimulus word."
+              }
+            ],
+            "reasoning": "One of the colored buttons is pressed for every word; the paper does not say how many colors there were."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Study 1, Method, Stroop task",
+                "quote": "Participants were instructed to respond to each stimulus using a response box, pressing the colored button that corresponded to the font color of the stimulus word."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Study 1, Method, Stroop task",
+                "quote": "Participants were instructed to respond to each stimulus using a response box, pressing the colored button that corresponded to the font color of the stimulus word."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -917,6 +968,72 @@
           "reasoning": "Every word calls for a color response; there are no rare targets."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Study 1, Method, Stroop task",
+                "quote": "Participants were instructed to respond to each stimulus using a response box, pressing the colored button that corresponded to the font color of the stimulus word."
+              },
+              {
+                "source": "paper",
+                "where": "Study 2, Method, Measures and Recording",
+                "quote": "The EEG measurement parameters and Stroop task were the same as in Study 1 with the exception that the Stroop task consisted of 10 blocks containing 48 trials each (32 congruent and 16 incongruent) and the EEG used an average electrode reference."
+              }
+            ],
+            "reasoning": "One of the colored buttons is pressed for every word, as in Study 1; the paper does not say how many colors there were."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Study 1, Method, Stroop task",
+                "quote": "Participants were instructed to respond to each stimulus using a response box, pressing the colored button that corresponded to the font color of the stimulus word."
+              },
+              {
+                "source": "paper",
+                "where": "Study 2, Method, Measures and Recording",
+                "quote": "The EEG measurement parameters and Stroop task were the same as in Study 1 with the exception that the Stroop task consisted of 10 blocks containing 48 trials each (32 congruent and 16 incongruent) and the EEG used an average electrode reference."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Study 1, Method, Stroop task",
+                "quote": "Participants were instructed to respond to each stimulus using a response box, pressing the colored button that corresponded to the font color of the stimulus word."
+              },
+              {
+                "source": "paper",
+                "where": "Study 2, Method, Measures and Recording",
+                "quote": "The EEG measurement parameters and Stroop task were the same as in Study 1 with the exception that the Stroop task consisted of 10 blocks containing 48 trials each (32 congruent and 16 incongruent) and the EEG used an average electrode reference."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

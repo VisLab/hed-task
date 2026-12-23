@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Hajcak, G., & Foti, D. (2008). Errors are aversive: Defensive motivation and the error-related negativity. Psychological Science, 19(2), 103-108.",
     "doi": "not stated",
@@ -231,6 +231,63 @@
           "reasoning": "Every display calls for the main response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, task paragraph",
+                "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, task paragraph",
+                "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, task paragraph",
+                "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, task paragraph",
+                "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -518,20 +575,6 @@
               "source": "paper",
               "where": "Method, task paragraph",
               "quote": "All participants performed one practice block of 30 trials."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (left or right mouse button)",
-          "unit": "responses",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, task paragraph",
-              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
             }
           ],
           "reasoning": ""
@@ -1123,6 +1166,83 @@
           "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. Every display calls for the main response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Footnote 1",
+                "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+              },
+              {
+                "source": "paper",
+                "where": "Method, task paragraph",
+                "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item. The paper says the paradigm was that of the main experiment."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Footnote 1",
+                "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+              },
+              {
+                "source": "paper",
+                "where": "Method, task paragraph",
+                "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Footnote 1",
+                "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+              },
+              {
+                "source": "paper",
+                "where": "Method, task paragraph",
+                "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Footnote 1",
+                "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
+              },
+              {
+                "source": "paper",
+                "where": "Method, task paragraph",
+                "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1410,25 +1530,6 @@
               "source": "paper",
               "where": "Method, task paragraph",
               "quote": "All participants performed one practice block of 30 trials."
-            }
-          ],
-          "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (left or right mouse button)",
-          "unit": "responses",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Footnote 1",
-              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
-            },
-            {
-              "source": "paper",
-              "where": "Method, task paragraph",
-              "quote": "On each trial, five horizontally aligned arrowheads were presented, and participants had to respond to the direction of the central arrowhead by pressing the left or right mouse button."
             }
           ],
           "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes."

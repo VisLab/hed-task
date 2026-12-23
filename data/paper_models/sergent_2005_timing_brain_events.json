@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events underlying access to consciousness during the attentional blink. Nature Neuroscience, 8(10), 1391-1400.",
     "doi": "10.1038/nn1549",
@@ -102,7 +102,7 @@
             "quote": "In the dual-task condition only, once the participant had evaluated T2 visibility, they reported whether the central letters of T1 were ‘OO’ (T1 ¼ ‘XOOX’) or ‘XX’ (T1 ¼ ‘OXXO’)."
           }
         ],
-        "reasoning": "The question on the first target applies an instructed rule to what was just shown (are its central letters OO or XX) and its answer can be scored, so the game is Respond under a rule. The visibility rating of the second target, given on the same trial, is an extra answer of this game, not a second game, as in the model of Del Cul et al. (2007); the rating is described in the notes as Extra answer (clarity_of_own_perception)."
+        "reasoning": "The question on the first target applies an instructed rule to what was just shown (are its central letters OO or XX) and its answer can be scored, so the game is Respond under a rule. The visibility rating of the second target, given on the same trial, is an extra answer of this game, not a second game, as in the model of Del Cul et al. (2007); the rating is in the list of answers as clarity_of_own_perception."
       },
       "rules": {
         "competitor": {
@@ -183,7 +183,7 @@
               "quote": "In the dual-task condition only, once the participant had evaluated T2 visibility, they reported whether the central letters of T1 were ‘OO’ (T1 ¼ ‘XOOX’) or ‘XX’ (T1 ¼ ‘OXXO’)."
             }
           ],
-          "reasoning": "The first target is put into one of two categories by its central letters, OO or XX. The visibility rating of the second target is not a rule answer; the rating is an extra answer, described in the notes."
+          "reasoning": "The first target is put into one of two categories by its central letters, OO or XX. The visibility rating of the second target is not a rule answer; the rating is an extra answer, in the list of answers."
         },
         "rule_source": {
           "value": "instructed",
@@ -250,9 +250,135 @@
               "quote": "Each trial ended with a question on the visibility of T2 (Q2: visibility scale) using a cursor (small rectangle on the scale) and, in the dual-task condition, a question on T1 (Q1)."
             }
           ],
-          "reasoning": "The first target, the item the rule is about, is shown and asked about on every trial. The second target is present on 60% of the trials; its rating is an extra answer, described in the notes. The standard RSVP form is `rare` because its targets are a few items in a long stream."
+          "reasoning": "The first target, the item the rule is about, is shown and asked about on every trial. The second target is present on 60% of the trials; its rating is an extra answer, in the list of answers. The standard RSVP form is `rare` because its targets are a few items in a long stream."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "In the dual-task condition only, once the participant had evaluated T2 visibility, they reported whether the central letters of T1 were ‘OO’ (T1 ¼ ‘XOOX’) or ‘XX’ (T1 ¼ ‘OXXO’)."
+              }
+            ],
+            "reasoning": "The letters are OO or XX."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "In the dual-task condition only, once the participant had evaluated T2 visibility, they reported whether the central letters of T1 were ‘OO’ (T1 ¼ ‘XOOX’) or ‘XX’ (T1 ¼ ‘OXXO’)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "In the dual-task condition only, once the participant had evaluated T2 visibility, they reported whether the central letters of T1 were ‘OO’ (T1 ¼ ‘XOOX’) or ‘XX’ (T1 ¼ ‘OXXO’)."
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "Each trial ended with a question on the visibility of T2 (Q2: visibility scale) using a cursor (small rectangle on the scale) and, in the dual-task condition, a question on T1 (Q1)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "In the dual-task condition only, once the participant had evaluated T2 visibility, they reported whether the central letters of T1 were ‘OO’ (T1 ¼ ‘XOOX’) or ‘XX’ (T1 ¼ ‘OXXO’)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "In different blocks of trials, participants either performed only the subjective visibility rating on T2 (single task condition) or also performed a discrimination task on T1 (dual task condition)."
+              }
+            ],
+            "reasoning": "The question is asked on every trial of the condition, and the first string has to be attended for it; the paper does not quote the instructions."
+          },
+          "note": "Whether the middle letters of the first string were OO or XX, asked after the visibility rating."
+        },
+        {
+          "clarity_of_own_perception": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Bimodal distribution of conscious reports",
+                "quote": "The task on T2, performed shortly after T2 was presented, was to rate its visibility on a continuous scale (see Methods)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "In both conditions, the subjective visibility judgment was performed on a continuous scale presented 715 ms after T2 onset (that is, 500 ms after the offset of the last mask)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "The cursor, a vertical rectangle (1.21 Â 21), could take 21 contiguous positions on the scale by steps of 5% visibility."
+              }
+            ],
+            "reasoning": "The paper calls the scale continuous, and the participant sees a bar without steps. The cursor moves over it in steps of 5 percent, which would also allow an ordered scale of 21."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "Each trial ended with a question on the visibility of T2 (Q2: visibility scale) using a cursor (small rectangle on the scale) and, in the dual-task condition, a question on T1 (Q1)."
+              }
+            ],
+            "reasoning": "The rating is given on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "At the beginning of the experiment, participants were instructed to use the scale to rate the visibility of T2 as finely as possible without time pressure."
+              }
+            ],
+            "reasoning": "The instructions say how to use the scale."
+          },
+          "note": "How visible the number word was, on a bar with 21 cursor positions, also on trials with no number word."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -517,25 +643,6 @@
               "source": "paper",
               "where": "Methods, Design and procedure",
               "quote": "T1 was either ‘XOOX’ or ‘OXXO’."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "21 cursor positions in steps of 5% visibility; 2 for the T1 question (OO or XX)",
-          "unit": "positions",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "The cursor, a vertical rectangle (1.21 Â 21), could take 21 contiguous positions on the scale by steps of 5% visibility."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "In the dual-task condition only, once the participant had evaluated T2 visibility, they reported whether the central letters of T1 were ‘OO’ (T1 ¼ ‘XOOX’) or ‘XX’ (T1 ¼ ‘OXXO’)."
             }
           ],
           "reasoning": ""
@@ -977,8 +1084,8 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an extra answer of the main game, and the rules cannot say it, so the model does not say that the rating is graded in 21 steps or that the second target is absent on some trials; both are only in the notes, the procedure and the settings.",
-      "notes": "Not stated: how the next trial starts and the time between trials after the response; how SOA, T2 presence and T1 onset were ordered within a block; the number and length of blocks; what the short training held; whether the participants were told that T2 is sometimes absent; how the T1 answer was given; any payment. The extracted text renders the multiplication sign as a stray character, so the sizes '41 x 11' and '0.51 x 0.51' are probably 4 x 1 and 0.5 x 0.5 degrees of visual angle (the decimal points and degree signs are lost); the >= and < signs of the 50% criterion are rendered as Z and o. Trials with a wrong T1 answer were discarded from all analyses, and T2-absent trials rated above 50% from the ERP analysis. Supplementary material (a figure, a video and a table of results) was not available; it holds results, not methods. Timing: stimulus duration 43 ms (each of T1, T2 and the masks); between stimuli 43 ms (blank between T1 and its mask, and between T2 and each of its two masks); between stimuli 500 ms (from the offset of the last mask to the visibility scale; 715 from T2 onset); onset to onset 258 ms (short) or 688 (long), T1 to T2; between trials 516 or 860 ms of fixation before T1; the time from the response to the next fixation is not stated; response deadline none (no time pressure). Extra answer (clarity_of_own_perception): At the end of every trial, before the question on the first target, the participant rates how visible the second target was by moving a cursor along a horizontal bar of 21 positions labeled 'nothing' at left and 'maximal visibility' at right, without time pressure, also on trials where no second target was shown. The rating has no correct answer; it is the measure of interest of the study.",
+      "game_model_limits": "The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an extra answer, in the list of answers. Its form is given as continuous; that the cursor has 21 positions is only in the note of that line, and that the second target is absent on some trials is only in that note, the procedure and the settings.",
+      "notes": "Not stated: how the next trial starts and the time between trials after the response; how SOA, T2 presence and T1 onset were ordered within a block; the number and length of blocks; what the short training held; whether the participants were told that T2 is sometimes absent; how the T1 answer was given; any payment. The extracted text renders the multiplication sign as a stray character, so the sizes '41 x 11' and '0.51 x 0.51' are probably 4 x 1 and 0.5 x 0.5 degrees of visual angle (the decimal points and degree signs are lost); the >= and < signs of the 50% criterion are rendered as Z and o. Trials with a wrong T1 answer were discarded from all analyses, and T2-absent trials rated above 50% from the ERP analysis. Supplementary material (a figure, a video and a table of results) was not available; it holds results, not methods. Timing: stimulus duration 43 ms (each of T1, T2 and the masks); between stimuli 43 ms (blank between T1 and its mask, and between T2 and each of its two masks); between stimuli 500 ms (from the offset of the last mask to the visibility scale; 715 from T2 onset); onset to onset 258 ms (short) or 688 (long), T1 to T2; between trials 516 or 860 ms of fixation before T1; the time from the response to the next fixation is not stated; response deadline none (no time pressure). The visibility rating (in the list of answers as clarity_of_own_perception): At the end of every trial, before the question on the first target, the participant rates how visible the second target was by moving a cursor along a horizontal bar of 21 positions labeled 'nothing' at left and 'maximal visibility' at right, without time pressure, also on trials where no second target was shown. The rating has no correct answer; it is the measure of interest of the study.",
       "combined_with": []
     },
     {
@@ -1138,6 +1245,77 @@
           "reasoning": "The second target, the item that is rated, is shown on 60% of the trials and its absence is also rated; this is neither the usual case nor the exception."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Bimodal distribution of conscious reports",
+                "quote": "The task on T2, performed shortly after T2 was presented, was to rate its visibility on a continuous scale (see Methods)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "In both conditions, the subjective visibility judgment was performed on a continuous scale presented 715 ms after T2 onset (that is, 500 ms after the offset of the last mask)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "The cursor, a vertical rectangle (1.21 Â 21), could take 21 contiguous positions on the scale by steps of 5% visibility."
+              }
+            ],
+            "reasoning": "The paper calls the scale continuous, and the participant sees a bar without steps. The cursor moves over it in steps of 5 percent, which would also allow an ordered scale of 21. It is the only answer of the trial."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Bimodal distribution of conscious reports",
+                "quote": "The task on T2, performed shortly after T2 was presented, was to rate its visibility on a continuous scale (see Methods)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "In both conditions, the subjective visibility judgment was performed on a continuous scale presented 715 ms after T2 onset (that is, 500 ms after the offset of the last mask)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "The cursor, a vertical rectangle (1.21 Â 21), could take 21 contiguous positions on the scale by steps of 5% visibility."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Design and procedure",
+                "quote": "At the beginning of the experiment, participants were instructed to use the scale to rate the visibility of T2 as finely as possible without time pressure."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "How visible the number word was, on a bar with 21 cursor positions, also on trials with no number word."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1402,20 +1580,6 @@
               "source": "paper",
               "where": "Methods, Design and procedure",
               "quote": "T1 was either ‘XOOX’ or ‘OXXO’."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "21 cursor positions in steps of 5% visibility",
-          "unit": "positions",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Design and procedure",
-              "quote": "The cursor, a vertical rectangle (1.21 Â 21), could take 21 contiguous positions on the scale by steps of 5% visibility."
             }
           ],
           "reasoning": ""

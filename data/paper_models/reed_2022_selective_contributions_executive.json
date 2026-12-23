@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Reed, C. L., Siqi-Liu, A., Lydic, K., Lodge, M., Chitre, A., Denaro, C., Petropoulos, A., Joshi, J., Bukach, C. M., & Couperus, J. W. (2022). Selective contributions of executive function ability to the P3. International Journal of Psychophysiology, 176, 54-61.",
     "doi": "10.1016/j.ijpsycho.2022.03.004",
@@ -282,6 +282,83 @@
           "reasoning": "Eight targets and 32 non-targets in each block of 40."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+                "quote": "Participants pressed one button for the target stimulus and another button for non-target stimuli."
+              },
+              {
+                "source": "paper",
+                "where": "2.3.1 Visual oddball task",
+                "quote": "Participants classified each letter stimulus as a target or non-target by pressing a button with either the index or middle finger of their dominant hand."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+                "quote": "Participants pressed one button for the target stimulus and another button for non-target stimuli."
+              },
+              {
+                "source": "paper",
+                "where": "2.3.1 Visual oddball task",
+                "quote": "Participants classified each letter stimulus as a target or non-target by pressing a button with either the index or middle finger of their dominant hand."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+                "quote": "Participants pressed one button for the target stimulus and another button for non-target stimuli."
+              },
+              {
+                "source": "paper",
+                "where": "2.3.1 Visual oddball task",
+                "quote": "Participants classified each letter stimulus as a target or non-target by pressing a button with either the index or middle finger of their dominant hand."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+                "quote": "Participants pressed one button for the target stimulus and another button for non-target stimuli."
+              },
+              {
+                "source": "paper",
+                "where": "2.3.1 Visual oddball task",
+                "quote": "Participants classified each letter stimulus as a target or non-target by pressing a button with either the index or middle finger of their dominant hand."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

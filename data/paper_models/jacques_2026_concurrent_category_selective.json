@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Jacques, C., Jonas, J., Colnat-Coulbois, S., & Rossion, B. (2026). Concurrent category-selective neural activity across the ventral occipitotemporal cortex supports a nonhierarchical view of human visual recognition. eLife, 15, RP109640 (Reviewed Preprint v1).",
     "doi": "10.7554/eLife.109640.1",
@@ -149,7 +149,7 @@
           "reasoning": "Each moment of the cross is judged on its own: black or red."
         },
         "response_demand": {
-          "value": "always_respond",
+          "value": "withhold_on_some",
           "basis": "assumed",
           "fit": "exact",
           "evidence": [
@@ -159,7 +159,7 @@
               "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
             }
           ],
-          "reasoning": "The paper does not say how a detection was reported; a press for each color change is assumed."
+          "reasoning": "The paper does not say how a detection was reported; a press for each color change is assumed, and no press while the cross stays black, as in the catalog's Face Processing Task."
         },
         "rule_asks": {
           "value": "detect",
@@ -227,6 +227,63 @@
           "reasoning": "Brief changes of 500 ms in a 70 s sequence; how many is not stated."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "assumed",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+              }
+            ],
+            "reasoning": "A press for a color change and no press otherwise is assumed; the paper does not say how a detection was reported."
+          },
+          "options": {
+            "value": "2",
+            "basis": "assumed",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "The paper does not say how a color change was reported."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

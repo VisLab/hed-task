@@ -114,7 +114,7 @@ Every variation listed here also has, beyond the base form:
 - [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_millisecond.md), Auditory naming: base form; 4 differences (draft model)
 - [Kochi et al. (2026)](../papers/kochi_2026_whole_brain_millisecond.md), Picture naming: base form; 1 difference (draft model)
 - [Volpert et al. (2023)](../papers/volpert_2023_characterization_spatiotemporal_dynamics.md), Picture naming task (dataset label picturenaming): base form; 0 differences (draft model)
-- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Localizer: picture name identification (dataset label loc): base form; 7 differences (draft model)
+- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Localizer: picture name identification (dataset label loc): base form; 8 differences (draft model)
 
 ## Key references
 

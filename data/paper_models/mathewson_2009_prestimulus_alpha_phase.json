@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Mathewson, K. E., Gratton, G., Fabiani, M., Beck, D. M., & Ro, T. (2009). To see or not to see: Prestimulus alpha phase predicts visual awareness. The Journal of Neuroscience, 29(9), 2725-2732.",
     "doi": "10.1523/JNEUROSCI.3963-08.2009",
@@ -229,6 +229,83 @@
           "reasoning": "The target appears on three quarters of the trials (target-plus-mask and target-only) and a response is called for on all of them, so the target is not rare."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and procedures",
+                "quote": "Responses were made on an E-prime button box (1, detected; 5, undetected)"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and procedures",
+                "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and procedures",
+                "quote": "Responses were made on an E-prime button box (1, detected; 5, undetected)"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and procedures",
+                "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and procedures",
+                "quote": "Responses were made on an E-prime button box (1, detected; 5, undetected)"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and procedures",
+                "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and procedures",
+                "quote": "Subjects were given both visual and verbal instructions and performed a practice block consisting of 40 trials before the 16 experimental blocks began."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli and procedures",
+                "quote": "Subjects then had 1500 ms before the next trial began, during which a response was made to indicate whether or not they had seen the target."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -514,20 +591,6 @@
             }
           ],
           "reasoning": "The block length of 72 is broken by the figure caption in the extracted text; 16 x 72 = 1152 agrees with the 576 + 288 + 288 trials given."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (detected, undetected)",
-          "unit": "buttons",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and procedures",
-              "quote": "Responses were made on an E-prime button box (1, detected; 5, undetected)"
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "performance_criterion",

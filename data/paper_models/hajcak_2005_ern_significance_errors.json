@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Hajcak, G., Moser, J. S., Yeung, N., & Simons, R. F. (2005). On the ERN and the significance of errors. Psychophysiology, 42(2), 151-160.",
     "doi": "10.1111/j.1469-8986.2005.00270.x",
@@ -276,6 +276,63 @@
           "reasoning": "Every trial calls for the main response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Methods, Task",
+                "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Methods, Task",
+                "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Methods, Task",
+                "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Methods, Task",
+                "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -571,20 +628,6 @@
               "source": "paper",
               "where": "Experiment 1, Methods, Task",
               "quote": "Throughout the task, participants were shown sets of five arrowheads"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "mouse buttons",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Methods, Task",
-              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
             }
           ],
           "reasoning": ""
@@ -1130,6 +1173,83 @@
           "reasoning": "Every trial calls for the main response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task",
+                "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Methods, Task",
+                "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task",
+                "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Methods, Task",
+                "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task",
+                "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Methods, Task",
+                "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task",
+                "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Methods, Task",
+                "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1470,25 +1590,6 @@
               "source": "paper",
               "where": "Experiment 1, Methods, Task",
               "quote": "Throughout the task, participants were shown sets of five arrowheads"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "mouse buttons",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, Methods, Task",
-              "quote": "were instructed to press the left or right mouse button in accordance with the direction of the center arrowhead."
             }
           ],
           "reasoning": ""

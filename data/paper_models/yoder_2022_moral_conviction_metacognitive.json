@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Yoder, K. J., & Decety, J. (2022). Moral conviction and metacognitive ability shape multiple stages of information processing during social decision-making. Cortex, 151, 162-175.",
     "doi": "10.1016/j.cortex.2022.03.008",
@@ -278,6 +278,83 @@
           "reasoning": "Every photograph is rated, so every stimulus is a target stimulus."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.2.3, Sociopolitical judgment task",
+                "quote": "using a seven-point scale."
+              },
+              {
+                "source": "paper",
+                "where": "Methods 2.2.3, Sociopolitical judgment task",
+                "quote": "Lastly, participants indicated how much they supported those protesters"
+              }
+            ],
+            "reasoning": "Seven steps with words at both ends."
+          },
+          "options": {
+            "value": "7",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.2.3, Sociopolitical judgment task",
+                "quote": "using a seven-point scale."
+              },
+              {
+                "source": "paper",
+                "where": "Methods 2.2.3, Sociopolitical judgment task",
+                "quote": "Lastly, participants indicated how much they supported those protesters"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.2.3, Sociopolitical judgment task",
+                "quote": "using a seven-point scale."
+              },
+              {
+                "source": "paper",
+                "where": "Methods 2.2.3, Sociopolitical judgment task",
+                "quote": "Lastly, participants indicated how much they supported those protesters"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.2.3, Sociopolitical judgment task",
+                "quote": "using a seven-point scale."
+              },
+              {
+                "source": "paper",
+                "where": "Methods 2.2.3, Sociopolitical judgment task",
+                "quote": "Lastly, participants indicated how much they supported those protesters"
+              }
+            ],
+            "reasoning": "Three practice trials came first, and the scale has to be explained before it can be used."
+          },
+          "note": "How much the participant supports the protesters in the photograph."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -544,20 +621,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "7",
-          "unit": "points of the support rating scale",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.2.3, Sociopolitical judgment task",
-              "quote": "using a seven-point scale."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "number_of_trials",
           "value": "180 (6 runs of 30)",

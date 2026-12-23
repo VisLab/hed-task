@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherence of gamma-band EEG activity as a basis for associative learning. Nature, 397(6718), 434-436.",
     "doi": "10.1038/17126",
@@ -73,7 +73,7 @@
           "what": "colour-preference questionnaire (baseline)",
           "task_label": "",
           "catalog_task": "hedtsk_take_questionnaire",
-          "note": "Before acquisition; the later administrations are coded as report_after of the conditioning task."
+          "note": "Before acquisition; the later administrations are in the list of answers of the conditioning task."
         },
         {
           "what": "acquisition and extinction",
@@ -237,6 +237,63 @@
           "reasoning": "Every pulse is judged, so every stimulus is a target stimulus."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Training",
+                "quote": "Pain intensity was judged on a scale from 1 (not painful at all) to 12 (unbearably painful)."
+              }
+            ],
+            "reasoning": "Twelve numbered steps with words at both ends."
+          },
+          "options": {
+            "value": "12",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Training",
+                "quote": "Pain intensity was judged on a scale from 1 (not painful at all) to 12 (unbearably painful)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Training",
+                "quote": "Pain intensity was judged on a scale from 1 (not painful at all) to 12 (unbearably painful)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Training",
+                "quote": "Pain intensity was judged on a scale from 1 (not painful at all) to 12 (unbearably painful)."
+              }
+            ],
+            "reasoning": "The scale has to be explained before it can be used, so the participant knew of the rating."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -435,20 +492,6 @@
               "source": "paper",
               "where": "Methods, Training",
               "quote": "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "12",
-          "unit": "rating levels (1 not painful at all - 12 unbearably painful)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Training",
-              "quote": "Pain intensity was judged on a scale from 1 (not painful at all) to 12 (unbearably painful)."
             }
           ],
           "reasoning": ""
@@ -666,6 +709,62 @@
           "reasoning": "The paper says only that the subjects were informed about all aspects of the experiment; it does not say that they were told which colour goes with the shock. The default, not told, was taken."
         }
       },
+      "answers": [
+        {
+          "opinion_of_item": {
+            "value": "ordered_scale",
+            "basis": "assumed",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Preference for colours of CS+ and CS-",
+                "quote": "Data on colour preference were obtained by questionnaire for the two colours (red and green) assigned randomly to CS+ and CS- before, during, and at the end of acquisition and during and at the end of extinction."
+              }
+            ],
+            "reasoning": "How much the participant likes each colour of light, a rating with no correct answer. The paper calls it preference data from a questionnaire and does not describe the scale."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Preference for colours of CS+ and CS-",
+                "quote": "Data on colour preference were obtained by questionnaire for the two colours (red and green) assigned randomly to CS+ and CS- before, during, and at the end of acquisition and during and at the end of extinction."
+              }
+            ],
+            "reasoning": "The questionnaire comes during and at the end of each phase, after the lights it is about."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods",
+                "quote": "Before participation, subjects were informed about all aspects of the experiment in accordance with the Helsinki Convention on human experimentation, and all signed an informed consent."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Preference for colours of CS+ and CS-",
+                "quote": "Data on colour preference were obtained by questionnaire for the two colours (red and green) assigned randomly to CS+ and CS- before, during, and at the end of acquisition and during and at the end of extinction."
+              }
+            ],
+            "reasoning": "The participants were informed about the experiment; the paper does not say whether the questionnaire was named. They had filled it in once before acquisition."
+          },
+          "note": "How much the participant likes the two colours of light, asked during and at the end of acquisition and of extinction."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1279,10 +1378,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "base_form",
+        "relation": "new_variant",
         "hedtsk_id": "hedtsk_pavlovian_conditioning",
         "hedvar_id": "",
-        "note": "The procedure is the catalog's: a CS+ paired with shock, a CS- never paired, acquisition then extinction. What differs is the material and its delivery (coloured room light instead of a shape on a screen) and the added colour-preference ratings, not the procedure, so no new variant is proposed. The three computed differences are the stimulus type (lights for shapes), the device (no screen) and interleaved_trials, which every differential CS+/CS- design has and the catalog record leaves out."
+        "note": "The procedure is the catalog's: a CS+ paired with shock, a CS- never paired, acquisition then extinction. What differs is the material and its delivery (coloured room light instead of a shape on a screen) and the added colour-preference ratings, not the procedure. The relation is new_variant since 2026-12-22 (provisional; base_form before): the ratings are an answer the base form does not ask for. The three computed differences are the stimulus type (lights for shapes), the device (no screen) and interleaved_trials, which every differential CS+/CS- design has and the catalog record leaves out."
       },
       "processes": [
         {
@@ -1368,7 +1467,7 @@
         }
       ],
       "game_model_limits": "The model does not say how the colour-preference questionnaire is answered or when it is given within a phase.",
-      "notes": "One experiment; all subjects did both phases. Not stated: what the subjects were told about the colours and the shock (they were informed about all aspects of the experiment, which may include the contingency), the luminance of the lights, whether the 4-s intertrial interval runs from light offset, how and when within a phase the 'during' questionnaires were given, how the questionnaire was answered and what its items were, and whether there was practice or habituation. The colour-preference analysis reports F(1, 18) and F(4, 72), error degrees of freedom that imply 19 subjects, and the gamma-abundance test reports F(5, 55), which implies 12, against the 16 stated (the CNV tests, F(1, 15), fit 16). The shock hand is a between-subjects factor (8 per group), so each coherence map rests on 8 subjects. Timing: stimulus duration 3 s (each colored light, CS+ and CS-); stimulus duration 10 ms (the shock); onset to onset 3000 ms (light onset to shock onset); between trials 4 s. Answers asked besides the conditioning: a colour-preference questionnaire for the two colours (red and green) was filled in before, during and at the end of acquisition and during and at the end of extinction (the former report_after answer, rating)."
+      "notes": "One experiment; all subjects did both phases. Not stated: what the subjects were told about the colours and the shock (they were informed about all aspects of the experiment, which may include the contingency), the luminance of the lights, whether the 4-s intertrial interval runs from light offset, how and when within a phase the 'during' questionnaires were given, how the questionnaire was answered and what its items were, and whether there was practice or habituation. The colour-preference analysis reports F(1, 18) and F(4, 72), error degrees of freedom that imply 19 subjects, and the gamma-abundance test reports F(5, 55), which implies 12, against the 16 stated (the CNV tests, F(1, 15), fit 16). The shock hand is a between-subjects factor (8 per group), so each coherence map rests on 8 subjects. Timing: stimulus duration 3 s (each colored light, CS+ and CS-); stimulus duration 10 ms (the shock); onset to onset 3000 ms (light onset to shock onset); between trials 4 s. Answers asked besides the conditioning: a colour-preference questionnaire for the two colours (red and green) was filled in before, during and at the end of acquisition and during and at the end of extinction. The later ones are in the list of answers; the first is a part of the session."
     }
   ]
 }

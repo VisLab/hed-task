@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Wakeman, D. G., & Henson, R. N. (2015). A multi-subject, multi-modal human neuroimaging dataset. Scientific Data, 2, 150001.",
     "doi": "10.1038/sdata.2015.1",
@@ -281,6 +281,83 @@
           "reasoning": "Every image calls for the response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants were asked to press one of two keys with either their left or right index finger"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Their key-press was based on how symmetric they regarded each image"
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants were asked to press one of two keys with either their left or right index finger"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Their key-press was based on how symmetric they regarded each image"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants were asked to press one of two keys with either their left or right index finger"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Their key-press was based on how symmetric they regarded each image"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants were asked to press one of two keys with either their left or right index finger"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Their key-press was based on how symmetric they regarded each image"
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -517,20 +594,6 @@
               "source": "paper",
               "where": "Methods, M/EEG acquisition",
               "quote": "Following the practice, stimuli were presented in six, 7.5 min runs."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "keys",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "participants were asked to press one of two keys"
             }
           ],
           "reasoning": ""
@@ -988,6 +1051,63 @@
           "reasoning": "Every face is rated."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, M/EEG acquisition",
+                "quote": "used three buttons to indicate whether (1) they had not seen the face before the experiment, (2) the face looked familiar, but they could not remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job, a movie they were in, their name etc."
+              }
+            ],
+            "reasoning": "One of three buttons is pressed for every face."
+          },
+          "options": {
+            "value": "3",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, M/EEG acquisition",
+                "quote": "used three buttons to indicate whether (1) they had not seen the face before the experiment, (2) the face looked familiar, but they could not remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job, a movie they were in, their name etc."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, M/EEG acquisition",
+                "quote": "used three buttons to indicate whether (1) they had not seen the face before the experiment, (2) the face looked familiar, but they could not remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job, a movie they were in, their name etc."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, M/EEG acquisition",
+                "quote": "used three buttons to indicate whether (1) they had not seen the face before the experiment, (2) the face looked familiar, but they could not remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job, a movie they were in, their name etc."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": "Not seen before the experiment, looks familiar, or known."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1184,20 +1304,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "3",
-          "unit": "buttons",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, M/EEG acquisition",
-              "quote": "but now used three buttons to indicate whether"
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "The 150 famous and 150 nonfamous face photographs of the M/EEG session.",
@@ -1264,10 +1370,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "unclear",
+        "relation": "new_task",
         "hedtsk_id": "hedtsk_take_questionnaire",
         "hedvar_id": "",
-        "note": "No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (answer_questionnaire, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: experience_passively with report_after rating, folded into FacePerception, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. A reviewer might also choose new_task. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks classify; hedtsk_take_questionnaire is no longer of the same game type and is kept only so that differences are computed."
+        "note": "No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (answer_questionnaire, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: an extra answer of FacePerception, asked later, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. The relation is new_task since 2026-12-22 (provisional; unclear before), because no catalog task fits. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks classify; hedtsk_take_questionnaire is no longer of the same game type and is kept only so that differences are computed."
       },
       "processes": [
         {

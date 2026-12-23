@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Luck, S. J., Vogel, E. K., & Shapiro, K. L. (1996). Word meanings can be accessed but not reported during the attentional blink. Nature, 383(6601), 616-618.",
     "doi": "10.1038/383616a0",
@@ -227,6 +227,128 @@
           "reasoning": "Two of the 20 strings in a stream are targets."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+              }
+            ],
+            "reasoning": "The digit is odd or even."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+              }
+            ],
+            "reasoning": "Both answers are given at the end of every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+              },
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+              }
+            ],
+            "reasoning": "Two presses are asked at the end of every trial, each with its own meaning, which the participant has to be taught."
+          },
+          "note": "Whether the digit of the first target was odd or even."
+        },
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+              }
+            ],
+            "reasoning": "The word is related or unrelated."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+              }
+            ],
+            "reasoning": "Both answers are given at the end of every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
+              },
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+              }
+            ],
+            "reasoning": "Two presses are asked at the end of every trial, each with its own meaning, which the participant has to be taught."
+          },
+          "note": "Whether the red word was related in meaning to the context word."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -549,20 +671,6 @@
             }
           ],
           "reasoning": "The relatedness proportion: half the probe words were related to the context word."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 per response (odd or even; related or unrelated)",
-          "unit": "response options",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Main text, design paragraph (Fig. 1)",
-              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "number_of_trials",
@@ -954,7 +1062,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Each trial asks two questions, whether the digit string is odd or even and whether the red word is related in meaning to the first word, and the model's rule_asks can hold only one, so it gives compare for the word (proposed value of the rule rule_asks: question_per_target_kind). The position of the digit string in the stream, the 7th or the 10th of 20 strings, is only in the settings (proposed value of the setting serial_position).",
+      "game_model_limits": "Each trial asks two questions, whether the digit string is odd or even and whether the red word is related in meaning to the first word, and the model's rule_asks can hold only one, so it gives compare for the word (proposed value of the rule rule_asks: question_per_target_kind); the list of answers has a line for each question. The position of the digit string in the stream, the 7th or the 10th of 20 strings, is only in the settings (proposed value of the setting serial_position).",
       "notes": "The paper is a short letter; its Methods give only stimulus size, block structure and participants. Not stated: the instructions' wording, practice, the response device, whether responses were timed, the intertrial interval, how word pairs were chosen and how many there were, whether each word appeared once, the display and its refresh rate, payment, and any exclusion of participants or trials. The durations of the context word, blanks and response cue are read from the Fig. 1 timeline, whose numbers are only partly readable in the extracted text. The issue number 6601 of the citation is not in the extracted text; volume, pages, journal and date are. Timing: stimulus duration 1000 ms (context word); 1000 (response cue, uncertain); between stimuli 1000 ms (blank between context word and stream, uncertain)."
     },
     {
@@ -1124,6 +1232,83 @@
           "reasoning": "One of the 20 strings in a stream, the probe word, calls for the response; the digit string is ignored in this condition."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+              },
+              {
+                "source": "paper",
+                "where": "Methods",
+                "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+              }
+            ],
+            "reasoning": "The word is related or unrelated."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+              },
+              {
+                "source": "paper",
+                "where": "Methods",
+                "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+              },
+              {
+                "source": "paper",
+                "where": "Methods",
+                "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, design paragraph (Fig. 1)",
+                "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
+              },
+              {
+                "source": "paper",
+                "where": "Methods",
+                "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1446,20 +1631,6 @@
             }
           ],
           "reasoning": "The relatedness proportion: half the probe words were related to the context word."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 per response (related or unrelated)",
-          "unit": "response options",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Main text, design paragraph (Fig. 1)",
-              "quote": "These responses indicated whether the first target was an odd digit or an even digit and whether the probe word was semantically related or unrelated to the context word for that trial."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "number_of_trials",

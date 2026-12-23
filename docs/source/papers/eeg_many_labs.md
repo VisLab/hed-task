@@ -713,7 +713,7 @@ Luck, S. J., Vogel, E. K., & Shapiro, K. L. (1996). Word meanings can be accesse
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: words, letters, numbers, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, blocked trials, interleaved trials
 - Not in the vocabulary (proposed): `question_per_target_kind` (rule rule_asks); `serial_position` (setting serial_position)
-- Game model limits: Each trial asks two questions, whether the digit string is odd or even and whether the red word is related in meaning to the first word, and the model's rule_asks can hold only one, so it gives compare for the word (proposed value of the rule rule_asks: question_per_target_kind). The position of the digit string in the stream, the 7th or the 10th of 20 strings, is only in the settings (proposed value of the setting serial_position).
+- Game model limits: Each trial asks two questions, whether the digit string is odd or even and whether the red word is related in meaning to the first word, and the model's rule_asks can hold only one, so it gives compare for the word (proposed value of the rule rule_asks: question_per_target_kind); the list of answers has a line for each question. The position of the digit string in the stream, the 7th or the 10th of 20 strings, is only in the settings (proposed value of the setting serial_position).
 
 **Attentional blink task with semantic probe, control condition (ignore the first target)**
 
@@ -744,7 +744,7 @@ Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events under
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: rapid stream; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: words, letters, shapes; task io device: keys or buttons, computer screen; trial structure: self paced trials, blocked trials, interleaved trials
-- Game model limits: The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an extra answer of the main game, and the rules cannot say it, so the model does not say that the rating is graded in 21 steps or that the second target is absent on some trials; both are only in the notes, the procedure and the settings.
+- Game model limits: The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an extra answer, in the list of answers. Its form is given as continuous; that the cursor has 21 positions is only in the note of that line, and that the second target is absent on some trials is only in that note, the procedure and the settings.
 
 **Attentional blink with subjective visibility rating, single task (rate T2 only)**
 
@@ -839,7 +839,7 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 **Differential classical conditioning with colored room lights and painful shock**
 
 - Game type: Undergo conditioning
-- Catalog: base form of [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md)
+- Catalog: new variant of [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md)
 - Rules: what is paired: cue against control; link told: not told
 - Motivators: incentive: outcome; sign: loss; earned by: nothing; what: aversive; real: paid
 - Phases: acquisition, extinction

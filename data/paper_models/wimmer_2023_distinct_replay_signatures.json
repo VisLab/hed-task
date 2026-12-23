@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.8",
   "paper": {
     "citation": "Wimmer, G. E., Liu, Y., McNamee, D. C., & Dolan, R. J. (2023). Distinct replay signatures for prospective decision-making and memory preservation. Proceedings of the National Academy of Sciences, 120(6), e2205211120.",
     "doi": "10.1073/pnas.2205211120",
@@ -319,6 +319,63 @@
           "reasoning": "A name choice follows every picture, as the paper describes it."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2 MEG Procedure, Localizer",
+                "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+              }
+            ],
+            "reasoning": "One of two names is picked for every picture."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2 MEG Procedure, Localizer",
+                "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2 MEG Procedure, Localizer",
+                "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2 MEG Procedure, Localizer",
+                "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -547,20 +604,6 @@
             }
           ],
           "reasoning": "The eight start shapes were not shown in the localizer."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "names to choose from",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2 MEG Procedure, Localizer",
-              "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "The 12 pictures that make up the four paths of the two worlds of the MEG session, each shown many times, with two names to choose from after each.",
@@ -756,19 +799,6 @@
           ],
           "reasoning": "The same eight shape-path sequences are studied over two blocks and tested after each, so the same material is studied and tested twice (and again with new pictures in session 2)."
         },
-        "inserted_judgment": {
-          "value": "",
-          "basis": "stated",
-          "fit": "none",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Structure Learning Session 1",
-              "quote": "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"
-            }
-          ],
-          "reasoning": "After the three answers of a test trial the participant rates confidence in them on a four-point scale. The values say a judgment after failed recall or at study; a confidence rating of answers just given at test has no value. The gap is named in not_in_vocabulary."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "inferred",
@@ -886,6 +916,138 @@
           "reasoning": "Cued by a shape, the participant picks the first, second and third picture of its path, each from four alternatives drawn from the same position of the other paths."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "On a memory test trial, a single shape was presented on the left or right side of the screen. After the participant selected the shape, they were presented with four potential stimuli from the first state of each of the four paths. Participants selected the stimulus that came next using the 1 to 4 buttons. After framing the selected stimulus in blue for 0.25 s, this probe structure was repeated for the second and third states in the path."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "At each stage, one of the four stimuli was correct, while the other three stimuli came from the same state (first, second, or third) across the other three paths."
+              }
+            ],
+            "reasoning": "One of four pictures is picked at each step."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "On a memory test trial, a single shape was presented on the left or right side of the screen. After the participant selected the shape, they were presented with four potential stimuli from the first state of each of the four paths. Participants selected the stimulus that came next using the 1 to 4 buttons. After framing the selected stimulus in blue for 0.25 s, this probe structure was repeated for the second and third states in the path."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "At each stage, one of the four stimuli was correct, while the other three stimuli came from the same state (first, second, or third) across the other three paths."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "After each of the two structure learning blocks of 20 trials, participants completed eight memory test probe trials (SI Appendix, Fig. S1B). Each of the eight start shapes cued one probe trial."
+              }
+            ],
+            "reasoning": "The test comes after the material it is about."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "Participants were instructed to remember the complete sequence from the chosen shape through to the third path picture."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "This phase was composed of two blocks of 20 trials, with learning incentivized by rewarding performance on memory questions about the structure of the worlds. Trials started pseudorandomly in one of the four potential start states across the two worlds."
+              }
+            ],
+            "reasoning": "The participant was told to remember the sequences, and correct answers to the memory questions were rewarded."
+          },
+          "note": "Three picks for each test, one for each picture of the path."
+        },
+        {
+          "confidence_in_own_answer": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "“Guess (1) Low (2) Medium (3) Certain (4)”"
+              }
+            ],
+            "reasoning": "Four steps with a word at each."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "“Guess (1) Low (2) Medium (3) Certain (4)”"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"
+              }
+            ],
+            "reasoning": "One rating follows the three answers of each test."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Structure Learning Session 1",
+                "quote": "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"
+              }
+            ],
+            "reasoning": "The rating follows every test, on buttons the participant has to be taught."
+          },
+          "note": "One rating for the three picks of a test together."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1182,30 +1344,6 @@
             }
           ],
           "reasoning": "Two worlds, each with two pairs of start shapes and two paths of three pictures."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 shapes at each study choice; 4 pictures at each test step; 4 confidence levels",
-          "unit": "options",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Structure Learning Session 1",
-              "quote": "In each structure learning trial, after a planning period, participants made a choice between two shape options (shown randomly on the left and right of the screen). After this selection, the three following states in the path associated with that shape were presented sequentially."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Structure Learning Session 1",
-              "quote": "On a memory test trial, a single shape was presented on the left or right side of the screen. After the participant selected the shape, they were presented with four potential stimuli from the first state of each of the four paths. Participants selected the stimulus that came next using the 1 to 4 buttons. After framing the selected stimulus in blue for 0.25 s, this probe structure was repeated for the second and third states in the path."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Structure Learning Session 1",
-              "quote": "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "Two worlds, each with two pairs of start shapes that lead deterministically to the same two paths of three pictures; different pictures in session 1 and session 2.",
@@ -1472,19 +1610,6 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule inserted_judgment",
-          "proposed": "confidence_at_test",
-          "description": "After answering a test item or set of items, the player rates confidence in the answer. A class of retrospective judgments of one's own memory at test; it differs from after_failed_recall (a prediction about a later test) and at_study. It would take in recognition tasks with confidence ratings, such as old/new tests with a confidence scale. Same idea as candidate cand_report_on_self__inserted_judgment__confidence_at_test, which was raised for the game type report_on_self, since removed; by the provisional ruling of 2026-12-17 a confidence rating that follows another answer is an extra answer of the main game.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Structure Learning Session 1",
-              "quote": "After the response for the third path stimulus, participants were asked to rate their confidence in their set of answers according to the following scale and indicated button response"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "rule study_job",
           "proposed": "self_directed_study",
           "description": "The player chooses which item or sequence to study next, so the order and amount of study of each piece of material is set by the player, not the program. Other tasks in the class: self-regulated study where participants pick items to restudy (related to candidate cand_uncaptured__judgment_of_learning_task__self_regulated_study_paradigm) and active-learning exploration tasks. Here the player also presses a button for the side of each picture, an attention job that has no value of its own.",
@@ -1503,7 +1628,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "After the three answers of a test the participant rates confidence in them, and no value of the model says a rating of answers just given (proposed value of the rule inserted_judgment: confidence_at_test). On each study trial the participant also chooses which shape, and so which path, to see, and presses a button for the side of each picture, which the model can only say as viewing (proposed value of the rule study_job: self_directed_study).",
+      "game_model_limits": "On each study trial the participant chooses which shape, and so which path, to see, and presses a button for the side of each picture, which the model can only say as viewing (proposed value of the rule study_job: self_directed_study).",
       "notes": "The session 2 run is said to be the same as the session 1 run, with the new pictures from the localizer; the trial timing apart from the intertrial interval (planning period, picture durations, deadlines) is in the SI Appendix, which was not read. Whether the eight test trials after each block in session 2 used the same lures as in session 1 is not stated. Payment for memory is said for all sessions, but the exact amount per phase is not given. Dataset files that differ from the paper: task-struct_events.json lines 17-61 name columns episode, stimcue, stimprobe, categorycue, categoryprobe, episodeprobe, positioncue, positionprobe and afterbefore, all described as 'temp', and the file is byte-identical to task-rew_events.json and task-post_events.json; the paper's structure learning task has worlds, start states, shapes, paths and side presses, none of which these columns name, and has no reward or stakes, unlike the reward learning task whose sidecar is identical. Timing: between trials 4-6 s; stimulus duration 0.25 s (frame around the chosen test picture)."
     },
     {
@@ -1657,6 +1782,63 @@
           "reasoning": "The points of each path drift, so the player must keep tracking them and weigh trying the other path against staying with the better known one."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+                "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+              }
+            ],
+            "reasoning": "One of two shapes is picked on every trial. The memory tests are a combined game and get no line."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+                "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+                "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+                "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1948,20 +2130,6 @@
               "source": "paper",
               "where": "Methods, Session 1 Behavioral Procedure, Instructions",
               "quote": "above the shape options, which indicated whether the end reward points on this trial would be multiplied by 1 or by 5"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "shapes per choice",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
-              "quote": "In brief, they were first instructed that on each trial, they would face a choice between two different shape options. Each shape would lead to a different path made up of three sequentially presented images. Paths ended in reward points, which ranged from 0 to 9, and these reward points would drift over time."
             }
           ],
           "reasoning": ""
