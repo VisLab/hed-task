@@ -1061,6 +1061,7 @@ Base game `undergo_conditioning{acquisition,extinction}`. Every rule takes the d
 - <a href="hedtsk_pavlovian_conditioning.html#variation-generalization-gradient">Generalization Gradient</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-test">test</a>
 - <a href="hedtsk_pavlovian_conditioning.html#variation-instructed-vs-uninstructed">Instructed vs. Uninstructed</a> - another game: link told: <a href="vocabulary.html#rule-undergo-conditioning-link-told-told">told</a> (base: not told)
 - <a href="hedtsk_pavlovian_conditioning.html#variation-compound-cs-conditioning">Compound CS Conditioning</a> - another game: what is paired: <a href="vocabulary.html#rule-undergo-conditioning-what-is-paired-compound">compound</a> (base: cue against control)
+- <a href="hedtsk_pavlovian_conditioning.html#variation-appetitive-conditioning">Appetitive Conditioning</a>
 
 ## Find the way
 

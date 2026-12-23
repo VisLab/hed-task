@@ -25305,17 +25305,18 @@
       "Pavlovian Fear Conditioning Task",
       "Pavlovian Fear Conditioning"
     ],
-    "short_definition": "A neutral cue is paired with an unpleasant event; the response to it against a cue that is never paired shows fear learning, and later phases show its loss and return.",
-    "description": "A neutral cue, such as a tone, a picture or a room, is repeatedly followed by an unpleasant event, such as a mild shock or a loud noise, while a second cue never is. The participant is not asked to do anything about it; fear shows in skin conductance, startle, heart rate, ratings or brain activity. Later phases present the cue without the event and test what is left, so the task shows how fear is learned, lost and returns.",
+    "short_definition": "A neutral cue is paired with an unpleasant or a pleasant event; the response to it against a cue that is never paired shows what was learned, and later phases show its loss and return.",
+    "description": "A neutral cue, such as a tone, a picture or a room, is repeatedly followed by an event that comes whatever the participant does, while a second cue never is. The event is most often unpleasant, such as a mild shock or a loud noise, and it can be pleasant, such as food, drink or money. The participant is not asked to do anything about it; fear of the event or anticipation of it shows in skin conductance, startle, heart rate, ratings or brain activity. Later phases present the cue without the event and test what is left, so the task shows how the link between cue and event is learned, lost and returns.",
     "inclusion_test": {
       "procedure": [
-        "A neutral cue (CS+) is repeatedly paired with an unpleasant event (US, typically a mild shock or a loud noise).",
+        "A neutral cue (CS+) is repeatedly paired with an event that comes whatever the participant does (US): typically an unpleasant event, a mild shock or a loud noise, or else a pleasant event such as food, drink or money.",
         "Another cue (CS-) is never paired with it.",
         "Acquisition is usually followed by extinction (the CS+ presented without the US).",
-        "Optional: later phases test the retention of extinction, the return of fear after a change of setting or after unsignalled events, the effect of a reminder, or the spread of fear to similar cues."
+        "Optional: later phases test the retention of extinction, the return of the learned response after a change of setting or after unsignalled events, the effect of a reminder, or the spread of the learned response to similar cues."
       ],
       "manipulations": [
         "CS+/CS- discrimination",
+        "Valence of the event (unpleasant vs. pleasant)",
         "Reinforcement schedule (partial vs. 100%)",
         "Extinction timing",
         "reinstatement/renewal context",
@@ -25328,9 +25329,10 @@
         "Startle potentiation",
         "fMRI amygdala and vmPFC activation",
         "Fear ratings",
+        "Anticipation of a pleasant event (pupil dilation, ventral striatum activation, pleasantness ratings)",
         "Extinction learning curve"
       ],
-      "comparison": "Responses to the cue that predicts the unpleasant event against responses to a cue that does not."
+      "comparison": "Responses to the cue that predicts the event against responses to a cue that does not."
     },
     "game_type": "undergo_conditioning",
     "rules": {
@@ -25824,6 +25826,51 @@
         "candidates": [
           "cand_uncaptured__pavlovian_fear_conditioning_task__compound_cs_conditioning"
         ]
+      },
+      {
+        "variant_id": "hedvar_pavlovian_conditioning__appetitive_conditioning",
+        "name": "Appetitive Conditioning",
+        "description": "The event that follows the cue is pleasant instead of unpleasant: a sip of juice, a food, a pleasant smell or money. A second cue is never followed by it, and what is measured is anticipation of the event, not fear.",
+        "comparison": "Responses to the cue that is followed by the pleasant event against the cue that is not.",
+        "rules": {
+          "what_is_paired": "cue_against_control",
+          "link_told": "not_told"
+        },
+        "answers": [],
+        "motivators": {
+          "incentive": [
+            "outcome"
+          ],
+          "sign": "gain",
+          "earned_by": "nothing",
+          "what": [
+            "food"
+          ],
+          "real": [
+            "paid"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual",
+            "gustatory"
+          ],
+          "stimulus_type": [
+            "shapes",
+            "food"
+          ],
+          "task_io_device": [
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "phases": [
+          "acquisition",
+          "extinction"
+        ],
+        "material": "A neutral visual cue (CS+) paired with a pleasant event such as juice, food or money, and a second cue (CS-) that is never paired."
       }
     ],
     "source_task_numbers": [

@@ -5,15 +5,15 @@
 
 **Also known as:** Fear Conditioning, Classical Conditioning, FC, Pavlovian Fear Conditioning Task, Pavlovian Fear Conditioning
 
-A neutral cue, such as a tone, a picture or a room, is repeatedly followed by an unpleasant event, such as a mild shock or a loud noise, while a second cue never is. The participant is not asked to do anything about it; fear shows in skin conductance, startle, heart rate, ratings or brain activity. Later phases present the cue without the event and test what is left, so the task shows how fear is learned, lost and returns.
+A neutral cue, such as a tone, a picture or a room, is repeatedly followed by an event that comes whatever the participant does, while a second cue never is. The event is most often unpleasant, such as a mild shock or a loud noise, and it can be pleasant, such as food, drink or money. The participant is not asked to do anything about it; fear of the event or anticipation of it shows in skin conductance, startle, heart rate, ratings or brain activity. Later phases present the cue without the event and test what is left, so the task shows how the link between cue and event is learned, lost and returns.
 
 ## Base form
 
 What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
-- Does: A neutral cue (CS+) is repeatedly paired with an unpleasant event (US, typically a mild shock or a loud noise). Another cue (CS-) is never paired with it. Acquisition is usually followed by extinction (the CS+ presented without the US). Optional: later phases test the retention of extinction, the return of fear after a change of setting or after unsignalled events, the effect of a reminder, or the spread of fear to similar cues.
-- Compares: Responses to the cue that predicts the unpleasant event against responses to a cue that does not.
+- Does: A neutral cue (CS+) is repeatedly paired with an event that comes whatever the participant does (US): typically an unpleasant event, a mild shock or a loud noise, or else a pleasant event such as food, drink or money. Another cue (CS-) is never paired with it. Acquisition is usually followed by extinction (the CS+ presented without the US). Optional: later phases test the retention of extinction, the return of the learned response after a change of setting or after unsignalled events, the effect of a reminder, or the spread of the learned response to similar cues.
+- Compares: Responses to the cue that predicts the event against responses to a cue that does not.
 - Game type: <a href="vocabulary.html#game-undergo-conditioning">Undergo conditioning</a>
 - What is paired: <a href="vocabulary.html#rule-undergo-conditioning-what-is-paired-cue-against-control">cue against control</a>
 - Link told: <a href="vocabulary.html#rule-undergo-conditioning-link-told-not-told">not told</a>
@@ -29,6 +29,7 @@ one of the variables and records at least one of the measures below.
 
 - Varies:
   - CS+/CS- discrimination
+  - Valence of the event (unpleasant vs. pleasant)
   - Reinforcement schedule (partial vs. 100%)
   - Extinction timing
   - Reinstatement/renewal context
@@ -40,6 +41,7 @@ one of the variables and records at least one of the measures below.
   - Startle potentiation
   - FMRI amygdala and vmPFC activation
   - Fear ratings
+  - Anticipation of a pleasant event (pupil dilation, ventral striatum activation, pleasantness ratings)
   - Extinction learning curve
 
 ## Cognitive processes
@@ -62,7 +64,6 @@ Every variation listed here also has, beyond the base form:
 
 - No answer is asked.
 - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-- Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 
 ```{list-table}
@@ -72,12 +73,22 @@ Every variation listed here also has, beyond the base form:
 * - Variation
   - Description
   - Variation differences
+* - <span id="variation-appetitive-conditioning"></span>Appetitive Conditioning
+  - The event that follows the cue is pleasant instead of unpleasant: a sip of juice, a food, a pleasant smell or money. A second cue is never followed by it, and what is measured is anticipation of the event, not fear.
+  - - Compares: Responses to the cue that is followed by the pleasant event against the cue that is not.
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - What: <a href="vocabulary.html#motivator-what-food">food</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-gustatory">gustatory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-food">food</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
 * - <span id="variation-compound-cs-conditioning"></span>Compound CS Conditioning
   - Two cues, such as a light and a tone, are presented together before the shock, and are later tested alone and as a compound.
   - - Compares: Fear to each cue alone against fear to the two together.
     - What is paired: <a href="vocabulary.html#rule-undergo-conditioning-what-is-paired-compound">compound</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
@@ -87,6 +98,7 @@ Every variation listed here also has, beyond the base form:
     - What is paired: <a href="vocabulary.html#rule-undergo-conditioning-what-is-paired-setting">setting</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
 * - <span id="variation-differential-fear-conditioning"></span>Differential Fear Conditioning
@@ -94,6 +106,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Responses to the CS+ against the CS- during acquisition, and to the CS+ early against late in extinction.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
 * - <span id="variation-extinction-recall"></span>Extinction Recall
@@ -101,6 +114,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Fear to the extinguished cue at the later test against fear at the end of extinction.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
     - Also engages: [Consolidation](../processes/long_term_memory.md#hed-consolidation)
@@ -109,6 +123,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Fear to cues that differ from the paired cue by increasing amounts.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-test">test</a>
 * - <span id="variation-instructed-vs-uninstructed"></span>Instructed vs. Uninstructed
@@ -117,6 +132,7 @@ Every variation listed here also has, beyond the base form:
     - Link told: <a href="vocabulary.html#rule-undergo-conditioning-link-told-told">told</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
 * - <span id="variation-reconsolidation-paradigm"></span>Reconsolidation Paradigm
@@ -124,6 +140,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Fear after extinction that begins within the window after the reminder against extinction at other times.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
     - Also engages: [Reconsolidation](../processes/long_term_memory.md#hed-reconsolidation)
@@ -132,6 +149,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Fear to the cue after the unsignalled shocks against before them.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
 * - <span id="variation-renewal-context-change"></span>Renewal (Context Change)
@@ -139,6 +157,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Fear to the extinguished cue in the original or a new setting against in the setting where it was extinguished.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
 ```
