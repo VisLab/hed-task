@@ -9,7 +9,7 @@ Two stimuli are presented in quick succession, separated by a variable interval 
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: Two or more stimuli that each need a separate speeded response are presented in rapid succession, with a variable stimulus onset asynchrony (SOA). A response is required to every stimulus. Optional: thousands of trials are run across several sessions to see whether the slowing of the second response shrinks with practice.
@@ -84,6 +84,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Combined with: <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (Second speeded classification); <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (Third speeded classification)
 * - <span id="variation-visual-visual-prp"></span>Visual-Visual PRP
   - Both stimuli are visual and appear at different positions, for example a colored patch and then a letter, each needing its own speeded key press.
   - - Compares: Second responses at short intervals against second responses at long intervals, with both tasks visual.

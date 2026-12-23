@@ -941,10 +941,13 @@ def _task_section(task: dict, variations: list[dict], questions: _Questions, tas
             lines.extend(_part_lines(part, base[part], gt, task_names))
     if task.get("material"):
         lines.append(f"Material: {task['material']}")
+    # Settings of a variation stand beside those of the task and contradict nothing.
+    departs = any(p in base and p[0] != "settings" for s in stated for p in s)
+    what = "What every variation of the task has"
+    what += ", unless its row below gives another answer. " if departs else ". "
     parts = [
         "## Base form\n\n",
-        "What every variation of the task has. The terms of the game are defined in the\n"
-        "[game vocabulary](vocabulary.md).\n\n",
+        f"{what}The terms of the game are defined in the\n[game vocabulary](vocabulary.md).\n\n",
         "".join(f"- {line}\n" for line in lines),
         "\n",
     ]
@@ -971,8 +974,9 @@ def _variations_section(
     One sentence names what every variation has beyond the base form. The table then has
     one row per variation, in name order: its name, its description, and as bullets its
     comparison, its value of every part that differs between the variations, and the
-    processes it engages beyond the base form's. No identifier is shown; each row's anchor
-    is made from the variation's name.
+    processes it engages beyond the base form's. A part the base form states is in the row
+    only of a variation that answers it differently. No identifier is shown; each row's
+    anchor is made from the variation's name.
 
     Parameters:
         task: The task record.
@@ -985,8 +989,7 @@ def _variations_section(
     gt = task["game_type"]
     base = _stated_parts(task)
     stated = [_own_parts(v, task, games) for v in variations]
-    # a variation states settings only when they are its own, beside those of the task
-    keys = set().union(*stated) - (set(base) - {("settings", "")})
+    keys = set().union(*stated)
     common = {p for p in keys if all(p in s and _same(s[p], stated[0][p]) for s in stated)}
     differing = _ordered(keys - common, games, gt)
 
@@ -1023,8 +1026,9 @@ def _variations_section(
         for part in differing:
             if part in s:
                 bullets.extend(_part_lines(part, s[part], gt, task_names))
-            elif part[0] == "rule":
-                # The variation's answer is the default here; "none" says nothing.
+            elif part[0] == "rule" and part not in base:
+                # The variation's answer is the default here; "none" says nothing. Where the
+                # base form states the rule, the variation has the base form's answer.
                 default = games.defaults.get(gt, {}).get(part[1])
                 if default and default != "none":
                     bullets.append(_part_line(part, default, gt, task_names))

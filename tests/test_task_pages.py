@@ -68,6 +68,32 @@ class TaskPagesTestCase(unittest.TestCase):
         self.assertEqual(page.count("setting-session-duration"), 1)
         self.assertNotIn("setting-target-probability", page)
 
+    def test_a_variation_shows_an_answer_that_differs_from_one_the_base_form_states(self):
+        shown = 0
+        for task in self.tasks:
+            base = task_pages._stated_parts(task)
+            page = task_pages._variations_section(task, task["variants"], {}, {}, self.names, self.games)
+            for variation in task["variants"]:
+                row = page.split(f'<span id="{variation_anchor(variation["name"])}"></span>')[1].split("\n* - ")[0]
+                for part, value in task_pages._stated_parts(variation).items():
+                    if part[0] in ("settings", "answers") or part not in base or task_pages._same(value, base[part]):
+                        continue
+                    with self.subTest(task=task["hedtsk_id"], variation=variation["name"], part=part):
+                        self.assertIn(task_pages._part_line(part, value, task["game_type"], self.names), row)
+                        shown += 1
+        self.assertGreater(shown, 0)
+
+    def test_only_the_variation_that_departs_from_the_base_form_shows_the_rule(self):
+        task = self.by_id["hedtsk_dictator_game"]
+        page = task_pages._variations_section(task, task["variants"], {}, {}, self.names, self.games)
+        self.assertEqual(page.count("- Other player move: "), 1)
+        row = page.split(f'<span id="{variation_anchor("Double Dictator")}"></span>')[1].split("\n* - ")[0]
+        self.assertIn('other-player-move-same-choice">same choice</a>', row)
+        questions = task_pages._Questions(self.game_defs)
+        base_form = task_pages._task_section(task, task["variants"], questions, self.names, self.games)
+        self.assertIn("unless its row below gives another answer", base_form)
+        self.assertNotIn("unless its row below", self.pages[STROOP])
+
     def row(self, tid: str, name: str) -> str:
         """Return the table row of one variation on a task page."""
         return self.pages[tid].split(f'<span id="{variation_anchor(name)}"></span>')[1].split("* - ")[0]

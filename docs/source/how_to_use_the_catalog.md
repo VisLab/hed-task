@@ -38,7 +38,8 @@ Take the [Stroop Task](tasks/hedtsk_stroop.md) as the example.
 families it is filed under, the other names the literature uses for it, and a short
 description of the task.
 
-**Base form.** What every variation of the task has.
+**Base form.** What every variation of the task has, unless the row of a variation gives
+another answer.
 
 - *Does* and *Compares* say in plain words what the participant does and what is
   compared.

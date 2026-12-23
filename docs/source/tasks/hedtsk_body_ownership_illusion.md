@@ -9,7 +9,7 @@ The participant's own body part is hidden or cannot be seen, while an artificial
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: The participant's own body part is hidden, or cannot be seen, while a counterpart (an artificial or virtual body part, a mirror image or the other hand) is in a plausible position. Matching stimulation or movement is applied to both, in time (synchronous), with out-of-time (asynchronous) stimulation as the control. After each block the participant rates how much the counterpart felt like their own, or points to where their own hidden body part feels to be. Optional: after the illusion is induced the counterpart is threatened and the response to the threat is recorded.
@@ -69,6 +69,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-enfacement-illusion"></span>Enfacement Illusion
   - The participant's face is stroked while they watch a video of another person's face being stroked in time or out of time. Afterwards they judge pictures morphed between the two faces as self or other.
   - - Compares: Synchronous against asynchronous stroking, in how much of the other person's face is accepted as the participant's own.
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-tactile">tactile</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>, <a href="vocabulary.html#facet-stimulus-type-pressure">pressure</a>

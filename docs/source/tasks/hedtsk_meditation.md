@@ -9,7 +9,7 @@ The participant sits quietly, usually with eyes closed, for a block of several m
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: The participant sits still, usually with eyes closed, for a block of several minutes with no stimulus to process and no response to make. The instruction is to practice a form of meditation, with a chosen object of attention or with open awareness, and to return to it whenever attention wanders.
@@ -66,21 +66,26 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-guided-meditation"></span>Guided Meditation
   - Recorded spoken instructions lead the participant through the block, instead of a single instruction given before it.
   - - Compares: Guided meditation against rest or against unguided meditation.
+    - Attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-as-guided">as guided</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
 * - <span id="variation-loving-kindness-meditation"></span>Loving-Kindness Meditation
   - The participant brings to mind feelings of goodwill and compassion toward themselves and other people, instead of attending to the breath.
   - - Compares: Loving-kindness meditation against rest or against attending to the breath.
+    - Attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-feeling">feeling</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
 * - <span id="variation-mantra-meditation"></span>Mantra Meditation
   - The participant silently repeats a word or phrase and returns to it when attention wanders, instead of attending to the breath.
   - - Compares: Mantra meditation against rest or against attending to the breath.
+    - Attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-repeated-phrase">repeated phrase</a>
 * - <span id="variation-open-monitoring-meditation"></span>Open Monitoring Meditation
   - There is no single object of attention; the participant stays aware of whatever thoughts, sounds or sensations arise, without following any of them.
   - - Compares: Open-monitoring meditation against focused attention, rest or instructed mind wandering.
+    - Attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-whatever-arises">whatever arises</a>
 * - <span id="variation-practitioner-s-own-practice"></span>Practitioner's Own Practice
   - Long-term practitioners are asked to do the practice of their own tradition, so what is done in the block differs between people.
   - - Compares: Practitioners doing their own practice against novices or against rest.
+    - Attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-own-practice">own practice</a>
 ```
 
 ## Studies compared with this task

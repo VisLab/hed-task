@@ -9,7 +9,7 @@ Participants are presented with material chosen for its emotional content - colo
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: Emotional pictures, film clips or sounds are presented one at a time. After each item the participant gives a rating they were told about in advance: of the feeling the item caused, or of the item itself.
@@ -72,6 +72,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one step on an ordered scale, on each item; the player is told beforehand. One rating for each emotion on a list, or one of valence and one of arousal.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-video">video</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
 * - <span id="variation-iaps-picture-rating-sam"></span>IAPS Picture Rating (SAM)
   - The participant looks at each photograph from a validated set such as the International Affective Picture System for a few seconds, then rates on the Self-Assessment Manikin how unpleasant or pleasant and how calm or excited they felt while viewing it.
@@ -89,6 +90,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one step on an ordered scale, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-music">music</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
 * - <span id="variation-pleasantness-of-the-picture"></span>Pleasantness of the Picture
   - The participant rates how pleasant each picture is, not how they felt, for example from 1 (very unpleasant) to 9 (very pleasant).

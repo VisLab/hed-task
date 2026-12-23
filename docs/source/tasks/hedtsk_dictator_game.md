@@ -9,7 +9,7 @@ One player is given a sum of money and decides alone how much of it to give to o
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: A participant receives a sum of money and decides how to divide it between themselves and one or more others. The others cannot reject or change the division.
@@ -100,6 +100,7 @@ Every variation listed here also has, beyond the base form:
   - Both players are given a sum and each decides at the same time how much to give the other, so every participant is both giver and recipient.
   - - Compares: Amounts given when each player is also a recipient against amounts given by a single dictator.
     - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
+    - Other player move: <a href="vocabulary.html#rule-interact-with-agent-other-player-move-same-choice">same choice</a>
     - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>

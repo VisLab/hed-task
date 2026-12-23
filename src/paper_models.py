@@ -205,6 +205,11 @@ def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> di
     if form:
         game_type = form["game_type"]
     basis = "assumed" if game_type else ""
+    # One blank line to fill in, unless the catalog form has its lines or the game has no game
+    # answer: an empty list says that no answer is asked.
+    asked = form["answers"] if form else None
+    if asked is None:
+        asked = [] if game_type in vocab.game_answer["never"] else [None]
     rules = form["rules"] if form else {r: d for r, (d, _) in vocab.rules.get(game_type, {}).items()}
     settings = form["settings"] if form else []
     motivators = form["motivators"] if form else {}
@@ -216,7 +221,7 @@ def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> di
         "summary": "",
         "game_type": _answer(game_type, basis),
         "rules": {rule: _answer(value, "assumed") for rule, value in rules.items()},
-        "answers": [_asked_answer(a) for a in (form["answers"] if form else None) or [None]],
+        "answers": [_asked_answer(a) for a in asked],
         "motivators": {
             key: _answer(
                 motivators.get(key, "" if key in SINGLE_MOTIVATORS else []),

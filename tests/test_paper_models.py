@@ -53,6 +53,12 @@ class TestTemplate(PaperModelTestCase):
         jsonschema.Draft7Validator(self.schema).validate(model)
         self.assertEqual(model["template_version"], paper_models.TEMPLATE_VERSION)
 
+    def test_a_game_with_no_game_answer_starts_with_an_empty_list_of_answers(self):
+        entry = paper_models.new_model(self.vocab, game_type="hold_state")["tasks"][0]
+        self.assertEqual(entry["answers"], [])
+        entry = paper_models.new_model(self.vocab, game_type="respond_to_rule")["tasks"][0]
+        self.assertEqual(len(entry["answers"]), 1)
+
     def test_template_file_is_what_new_writes(self):
         on_disk = json.loads((MODELS_DIR / "template.json").read_text(encoding="utf-8"))
         self.assertEqual(on_disk, paper_models.new_model(self.vocab))

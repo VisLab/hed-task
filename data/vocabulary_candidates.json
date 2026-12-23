@@ -1664,97 +1664,97 @@
       "candidate_id": "cand_report_on_self__prompt__cue_word",
       "kind": "rule_value",
       "definition": "A cue word.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `recall_from_life`, whose player is given a cue, and the `stimulus_type` value `words` together say it.",
       "seen_in": [
         "Autobiographical Memory Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__prompt__heartbeat_locked_tones",
       "kind": "rule_value",
       "definition": "Heartbeat locked tones. For Heartbeat Detection Task / Heartbeat Discrimination (Whitehead).",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the `answer_asked` value `compare_with_outside_signal` of `monitor_self`, whose definition names a tone in time with the signal of the body, says it.",
       "seen_in": [
         "Heartbeat Detection Task :: Heartbeat Discrimination (Whitehead)"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__prompt__items",
       "kind": "rule_value",
       "definition": "Questionnaire items.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `answer_questionnaire` says it: the items of a set questionnaire are what its player is given.",
       "seen_in": [
         "Take Questionnaire Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__action_effect_interval",
       "kind": "rule_value",
       "definition": "Action effect interval. For Intentional Binding Task / Interval Estimation Method.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the `rule_asks` value `estimate` of `respond_to_rule`, whose definition names a duration, says it.",
       "seen_in": [
         "Intentional Binding Task :: Interval Estimation Method"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__imagined_future_event",
       "kind": "rule_value",
       "definition": "Imagined future event. For Autobiographical Memory Task / Future Episodic Simulation.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `imagine_action` with the `imagined_action` value `thinking`, whose definition names an event, says it; the form is now the Episodic Future Thinking Task.",
       "seen_in": [
         "Autobiographical Memory Task :: Future Episodic Simulation"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__internal_bodily_event",
       "kind": "rule_value",
       "definition": "A bodily event, such as heartbeats.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `monitor_self` with the `attention_on` value `bodily_signal` says it.",
       "seen_in": [
         "Heartbeat Detection Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__personal_memory",
       "kind": "rule_value",
       "definition": "A memory from the player's own life.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `recall_from_life` says it.",
       "seen_in": [
         "Autobiographical Memory Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__questionnaire_item",
       "kind": "rule_value",
       "definition": "An answer to a questionnaire item.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `answer_questionnaire` says it.",
       "seen_in": [
         "Take Questionnaire Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__time_of_observed_action",
@@ -1762,7 +1762,7 @@
       "definition": "Time of observed action. For Intentional Binding Task / Social Intentional Binding.",
       "status": "candidate",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "The game type `report_on_self` has left the vocabulary; the Intentional Binding Task is now `respond_to_rule`, where `rule_asks: estimate` says that a time is judged but nothing says that the action judged is another person's, so the candidate would be a value of a new rule there on whose action is judged.",
       "seen_in": [
         "Intentional Binding Task :: Social Intentional Binding"
       ],
@@ -1772,13 +1772,13 @@
       "candidate_id": "cand_report_on_self__report_of__time_of_own_action",
       "kind": "rule_value",
       "definition": "When the player acted, or when its effect came.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the `rule_asks` value `estimate` of `respond_to_rule`, whose definition names a time, says it.",
       "seen_in": [
         "Intentional Binding Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_respond_to_rule__competitor__contrasted",

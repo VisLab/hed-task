@@ -9,7 +9,7 @@ A neutral cue, such as a tone, a picture or a room, is repeatedly followed by an
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: A neutral cue (CS+) is repeatedly paired with an unpleasant event (US, typically a mild shock or a loud noise). Another cue (CS-) is never paired with it. Acquisition is usually followed by extinction (the CS+ presented without the US). Optional: later phases test the retention of extinction, the return of fear after a change of setting or after unsignalled events, the effect of a reminder, or the spread of fear to similar cues.
@@ -75,6 +75,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-compound-cs-conditioning"></span>Compound CS Conditioning
   - Two cues, such as a light and a tone, are presented together before the shock, and are later tested alone and as a compound.
   - - Compares: Fear to each cue alone against fear to the two together.
+    - What is paired: <a href="vocabulary.html#rule-undergo-conditioning-what-is-paired-compound">compound</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
@@ -83,6 +84,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-contextual-conditioning"></span>Contextual Conditioning
   - No single cue predicts the shock. It comes at unpredictable times in one of two settings, such as two pictured scenes, so the setting itself comes to signal it, and fear is measured in each setting.
   - - Compares: Fear in the setting where the shock can occur against the setting where it cannot.
+    - What is paired: <a href="vocabulary.html#rule-undergo-conditioning-what-is-paired-setting">setting</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
@@ -112,6 +114,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-instructed-vs-uninstructed"></span>Instructed vs. Uninstructed
   - Some participants are told in advance which cue will be followed by the shock, so the link is given in words, while others learn it only by experiencing the pairings.
   - - Compares: Fear to the cue in participants told the pairing against participants who learn it by experience.
+    - Link told: <a href="vocabulary.html#rule-undergo-conditioning-link-told-told">told</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>

@@ -9,7 +9,7 @@ On each trial the participant chooses or sorts and is told whether the choice wa
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: On each trial the participant chooses an item or sorts a card and receives feedback (right or wrong, or points). Once the right answer is learned, it changes: another item or value becomes right, or another feature decides. Responses after each change are compared with responses under the answer just learned.
@@ -85,6 +85,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-intra-extra-dimensional-set-shifting-ied"></span>Intra-/Extra-Dimensional Set Shifting (IED)
   - On a touch screen the participant sees two shapes or lines and learns from feedback which one is correct. After each learned stage the rule changes without warning, first within the same feature (another shape) and then to a different feature (lines instead of shapes).
   - - Compares: Shifts to a different feature against shifts within the same feature.
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
@@ -103,6 +104,8 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-multi-dimensional-reversal"></span>Multi-Dimensional Reversal
   - Stimuli differ on several features, of which only one predicts reward. A reversal can switch the rewarded value within that feature or move reward to a different feature altogether.
   - - Compares: Errors after a reversal within the rewarded feature against after a switch to another feature.
+    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
@@ -125,6 +128,9 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-pst-with-volatility"></span>PST with Volatility
   - The probabilities attached to the symbols change partway through training, so what was learned has to be revised.
   - - Compares: Choices before the probabilities change against choices after.
+    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
@@ -144,6 +150,9 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-reward-vs-punishment-reversal"></span>Reward vs. Punishment Reversal
   - Feedback is a win or no win in some blocks and a loss or no loss in others, and the better stimulus reverses during the session.
   - - Compares: Reversal errors in blocks with win feedback against blocks with loss feedback.
+    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
@@ -160,6 +169,9 @@ Every variation listed here also has, beyond the base form:
     Cognitive Atlas: [reversal learning task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d4e)
   - The participant learns by feedback which of two stimuli is rewarded. Once they reach a criterion the assignment is swapped without warning, and they must find the newly rewarded stimulus.
   - - Compares: Errors after the reversal, including choices of the stimulus that used to be rewarded, against errors before it.
+    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>

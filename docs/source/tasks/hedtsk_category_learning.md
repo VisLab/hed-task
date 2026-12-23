@@ -9,7 +9,7 @@ On each trial the participant sees one or more cues, such as cards or shapes, an
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: Participants see cues or stimuli and predict an outcome or category on each trial, with feedback. The link between cues and outcome is probabilistic or too complex for a simple rule, so learning is gradual, over many trials. Optional: a later test uses new or reversed combinations, without feedback.
@@ -83,12 +83,14 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-information-integration-category-learning"></span>Information-Integration Category Learning
   - The stimuli are shapes that vary continuously on two or more dimensions, and the category depends on combining the dimensions in a way that cannot be put into a rule. The participant learns it from feedback.
   - - Compares: Learning of categories defined by combining dimensions against categories defined by a single dimension.
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-rule-learning">rule learning</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 * - <span id="variation-rule-based-category-learning-comparison"></span>Rule-Based Category Learning (comparison)
   - The stimuli are shapes that vary on several continuous dimensions, and the category is fixed by one dimension alone, so the participant can find the rule by testing hypotheses from the feedback.
   - - Compares: Learning of categories defined by a single dimension against categories defined by combining dimensions.
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-rule-learning">rule learning</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
