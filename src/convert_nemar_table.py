@@ -184,7 +184,7 @@ def openneuro_doi(description: dict, openneuro_id: str) -> str | None:
     The DOI is read from ``SourceDatasets`` of dataset_description.json and must name the
     OpenNeuro dataset of the same number; it names one snapshot (``.v<version>``). The name
     of the OpenNeuro copy is not read: NEMAR has edited some titles, and OpenNeuro itself is
-    not read here (Kay, once, 2026-12-20).
+    not read here (once, 2026-12-20).
 
     Parameters:
         description: The dataset's dataset_description.json.

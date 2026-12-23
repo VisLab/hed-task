@@ -106,7 +106,7 @@
             "quote": "observers perform an orthogonal task, are unaware of the periodicity of face stimulation and unable to determine it due to the rapid base stimulation rate."
           }
         ],
-        "reasoning": "The participant's instructed job is to fixate the cross at the center of the images and detect its brief color changes. Watching for and picking out a change is responding to a rule, so the game is respond_to_rule; the stream of objects and faces, whose responses the study measures, is the watched material and not a game. Recoded 2026-12-21 from experience_passively with this job as a combined respond_to_rule game, by the decided rule that a participant told to watch and pick out certain things plays respond_to_rule and the watched material is not a game (MODEL.md; Kay, 2026-12-21)."
+        "reasoning": "The participant's instructed job is to fixate the cross at the center of the images and detect its brief color changes. Watching for and picking out a change is responding to a rule, so the game is respond_to_rule; the stream of objects and faces, whose responses the study measures, is the watched material and not a game. Recoded 2026-12-21 from experience_passively with this job as a combined respond_to_rule game, by the decided rule that a participant told to watch and pick out certain things plays respond_to_rule and the watched material is not a game (MODEL.md, 2026-12-21)."
       },
       "rules": {
         "competitor": {

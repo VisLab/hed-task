@@ -553,7 +553,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -570,7 +570,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -852,7 +852,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; produce_movement",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -880,7 +880,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; produce_movement",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -1133,12 +1133,12 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; study_then_test",
-              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (Kay, 'B+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (provisional, 2026-12-21)."
             },
             {
               "date": "2026-12-21",
               "was": "study_then_test",
-              "why": "after step 10 of the conversion: a stream in which each item is judged against an item a set number of steps back is respond_to_rule with the reference held in mind (Kay, 'A and R provisional', 2026-12-21)."
+              "why": "after step 10 of the conversion: a stream in which each item is judged against an item a set number of steps back is respond_to_rule with the reference held in mind (provisional, 2026-12-21)."
             }
           ]
         }
@@ -1183,7 +1183,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -1479,7 +1479,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -1496,7 +1496,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -1513,7 +1513,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         }
@@ -1640,7 +1640,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; experience_passively",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -1662,7 +1662,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -1690,7 +1690,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; experience_passively",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -1782,7 +1782,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -1805,7 +1805,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -2700,7 +2700,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -2717,7 +2717,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -3756,7 +3756,7 @@
             {
               "date": "2026-12-21",
               "was": "hold_state",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -3779,7 +3779,7 @@
             {
               "date": "2026-12-21",
               "was": "hold_state",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -4089,7 +4089,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; interact_with_agent",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -4115,12 +4115,12 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; interact_with_agent",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             },
             {
               "date": "2026-12-23",
               "was": "respond_to_rule; interact_with_agent",
-              "why": "the two players attend to the same target at once; they exchange nothing and neither has an outcome of their own, so the partner is not a second game (Kay's answers of 2026-12-23 on tasks with another person; call of the overseeing session)."
+              "why": "the two players attend to the same target at once; they exchange nothing and neither has an outcome of their own, so the partner is not a second game (provisional, 2026-12-23)."
             }
           ]
         }
@@ -5526,7 +5526,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; experience_passively",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -5554,7 +5554,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; experience_passively",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -5616,7 +5616,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; experience_passively",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -5644,7 +5644,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; experience_passively",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -6135,7 +6135,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; produce_movement",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -6157,7 +6157,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; produce_movement",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -6616,7 +6616,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -6636,7 +6636,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -6656,7 +6656,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -6676,7 +6676,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -6696,7 +6696,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -6716,7 +6716,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -6770,7 +6770,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -6790,7 +6790,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -6810,7 +6810,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -6830,7 +6830,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -6850,7 +6850,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -6870,7 +6870,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         }
@@ -6977,7 +6977,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; produce_movement",
-              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (provisional, 2026-12-21)."
             }
           ]
         }
@@ -7448,7 +7448,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; produce_movement",
-              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (provisional, 2026-12-21)."
             }
           ]
         }
@@ -8272,7 +8272,7 @@
             {
               "date": "2026-12-21",
               "was": "hold_state",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -8295,7 +8295,7 @@
             {
               "date": "2026-12-21",
               "was": "hold_state",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -8514,7 +8514,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         },
@@ -8538,7 +8538,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -8685,7 +8685,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; produce_movement",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The movement runs of imagerybasic are the task of motorbasic, so the two are merged."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. The movement runs of imagerybasic are the task of motorbasic, so the two are merged."
             }
           ]
         },
@@ -8706,7 +8706,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The movement runs of imagerybasic are the task of motorbasic, so the two are merged."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. The movement runs of imagerybasic are the task of motorbasic, so the two are merged."
             }
           ]
         },
@@ -10563,7 +10563,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; recall_from_life",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -10585,7 +10585,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; recall_from_life",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         }
@@ -10750,7 +10750,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -10775,7 +10775,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -10800,7 +10800,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -10825,7 +10825,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -10850,7 +10850,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -10875,7 +10875,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -10900,7 +10900,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -10925,7 +10925,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; imagine_action",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         }
@@ -19719,7 +19719,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -19736,7 +19736,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -20723,7 +20723,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 13 of the conversion: the participant is told to bring on an emotion of their own by imagining a scenario; regulate_own_state (Kay, 'B provisional', 2026-12-21, question 1 of step 13)."
+              "why": "step 13 of the conversion: the participant is told to bring on an emotion of their own by imagining a scenario; regulate_own_state (provisional, 2026-12-21)."
             }
           ]
         }
@@ -22277,7 +22277,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -22294,7 +22294,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -22311,7 +22311,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -22686,7 +22686,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; study_then_test",
-              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (Kay, 'B+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (provisional, 2026-12-21)."
             }
           ]
         }
@@ -23256,7 +23256,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -23612,7 +23612,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; experience_passively",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         },
@@ -23634,7 +23634,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; experience_passively",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -23683,7 +23683,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; experience_passively",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         },
@@ -23705,7 +23705,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; experience_passively",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -23749,7 +23749,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -23766,7 +23766,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -24152,7 +24152,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; experience_passively",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -24346,7 +24346,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -24363,7 +24363,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -24386,7 +24386,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -24402,7 +24402,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -25428,7 +25428,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         },
@@ -25454,7 +25454,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         },
@@ -25478,7 +25478,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         },
@@ -25502,7 +25502,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         },
@@ -25526,7 +25526,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -25601,7 +25601,7 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "hassall_2022_temporal_scaling_human.md:106 to :116: 18 production and 18 perception blocks of 10 trials in random order; before each block five isochronic tones give the target interval; production feedback is too early, too late or on time against a staircased window; perception asks whether the test interval (very early to very late) matched the target, with feedback; two points per correct response, minus one per error, paid at the end. Producing an interval and judging one are both respond_to_rule with rule_asks estimate (Kay's answer of 2026-12-21, \"A provisional\"), so the production and perception blocks do not differ in game and stay one task (hed-task MODEL.md:29).",
+          "notes": "hassall_2022_temporal_scaling_human.md:106 to :116: 18 production and 18 perception blocks of 10 trials in random order; before each block five isochronic tones give the target interval; production feedback is too early, too late or on time against a staircased window; perception asks whether the test interval (very early to very late) matched the target, with feedback; two points per correct response, minus one per error, paid at the end. Producing an interval and judging one are both respond_to_rule with rule_asks estimate (provisional, 2026-12-21), so the production and perception blocks do not differ in game and stay one task (hed-task MODEL.md:29).",
           "history": []
         }
       ],
@@ -25689,7 +25689,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; experience_passively",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -25954,7 +25954,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; experience_passively",
-              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (provisional, 2026-12-21)."
             }
           ]
         }
@@ -26044,7 +26044,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; experience_passively",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -26066,7 +26066,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; experience_passively",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         }
@@ -26423,7 +26423,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -27375,7 +27375,7 @@
             {
               "date": "2026-12-21",
               "was": "keep_control",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -27392,7 +27392,7 @@
             {
               "date": "2026-12-21",
               "was": "keep_control",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -27911,7 +27911,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -28288,7 +28288,7 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "README.md:3: participants browse supermarket brochures and are instructed to select the products they intend to buy. A pick by preference with no correct answer and nothing paid: rule_asks evaluate for now, the first case of the candidate value choose in hed-task data/vocabulary_candidates.json (Kay, 'D. provisional', 2026-12-21, question 4 of step 13).",
+          "notes": "README.md:3: participants browse supermarket brochures and are instructed to select the products they intend to buy. A pick by preference with no correct answer and nothing paid: rule_asks evaluate for now, the first case of the candidate value choose in hed-task data/vocabulary_candidates.json (provisional, 2026-12-21).",
           "history": []
         }
       ],
@@ -29036,7 +29036,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; respond_to_rule",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (provisional, 2026-12-21)."
             }
           ]
         },
@@ -29064,7 +29064,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; respond_to_rule",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (provisional, 2026-12-21)."
             }
           ]
         }
@@ -29859,7 +29859,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -29876,7 +29876,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -30987,7 +30987,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; hold_state",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
             }
           ]
         },
@@ -31012,7 +31012,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; hold_state",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
             }
           ]
         },
@@ -31037,7 +31037,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; hold_state",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
             }
           ]
         },
@@ -31062,7 +31062,7 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement; hold_state",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
             }
           ]
         },
@@ -31082,7 +31082,7 @@
             {
               "date": "2026-12-21",
               "was": "hold_state",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. The rest before the movement part is the task of Rest, so the five rests are merged into one task under all five names."
             }
           ]
         }
@@ -31493,7 +31493,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -31985,7 +31985,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; respond_to_rule",
-              "why": "step 10 of the conversion: a job the test does not need, done on some encoding trials, is a combined game interleaved (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: a job the test does not need, done on some encoding trials, is a combined game interleaved (provisional, 2026-12-21)."
             }
           ]
         }
@@ -34262,7 +34262,7 @@
             {
               "date": "2026-12-21",
               "was": "interact_with_agent; keep_control",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -34284,7 +34284,7 @@
             {
               "date": "2026-12-21",
               "was": "interact_with_agent; keep_control",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -34332,7 +34332,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; navigate",
-              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (Kay, 'B+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (provisional, 2026-12-21)."
             }
           ]
         }
@@ -34380,7 +34380,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; navigate",
-              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (Kay, 'B+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (provisional, 2026-12-21)."
             }
           ]
         }
@@ -34490,7 +34490,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             },
             {
               "date": "2026-12-21",
@@ -34512,12 +34512,12 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             },
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "step 13 of the conversion: the participant is told to bring on an emotion of their own by imagining a scenario; regulate_own_state (Kay, 'B provisional', 2026-12-21, question 1 of step 13)."
+              "why": "step 13 of the conversion: the participant is told to bring on an emotion of their own by imagining a scenario; regulate_own_state (provisional, 2026-12-21)."
             }
           ]
         }
@@ -35062,7 +35062,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -35189,7 +35189,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; experience_passively",
-              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (provisional, 2026-12-21)."
             }
           ]
         }
@@ -36276,7 +36276,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; respond_to_rule",
-              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (Kay, 'B+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: taking the material in and the way the test is answered are part of study_then_test, not combined games (provisional, 2026-12-21)."
             }
           ]
         }
@@ -36325,7 +36325,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule (Kay, 'C and R provisional', 2026-12-21); only one participant was, so split into a viewing task and a detection task."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule (provisional, 2026-12-21); only one participant was, so split into a viewing task and a detection task."
             }
           ]
         },
@@ -36347,7 +36347,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule (Kay, 'C and R provisional', 2026-12-21); only one participant was, so split into a viewing task and a detection task."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule (provisional, 2026-12-21); only one participant was, so split into a viewing task and a detection task."
             }
           ]
         }
@@ -37116,7 +37116,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -37133,12 +37133,12 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             },
             {
               "date": "2026-12-21",
               "was": "hold_state",
-              "why": "step 13 of the conversion: guided meditation is monitor_self (Kay, 'B provisional', 2026-12-21, question 2 of step 13)."
+              "why": "step 13 of the conversion: guided meditation is monitor_self (provisional, 2026-12-21)."
             }
           ]
         },
@@ -37155,7 +37155,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -37616,7 +37616,7 @@
             {
               "date": "2026-12-21",
               "was": "solve_problem",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -37633,7 +37633,7 @@
             {
               "date": "2026-12-21",
               "was": "solve_problem",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -37650,7 +37650,7 @@
             {
               "date": "2026-12-21",
               "was": "solve_problem",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -37793,7 +37793,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; respond_to_rule",
-              "why": "step 10 of the conversion: a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: a job the test does not need, done inside each trial, is a combined game inserted (provisional, 2026-12-21)."
             }
           ]
         }
@@ -37924,7 +37924,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; respond_to_rule",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (provisional, 2026-12-21)."
             }
           ]
         },
@@ -37956,7 +37956,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; respond_to_rule",
-              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where. a job the test does not need, done inside each trial, is a combined game inserted (provisional, 2026-12-21)."
             }
           ]
         }
@@ -38014,7 +38014,7 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "pohle_2025_expectation_effects_repetition.md:57 to :62: eight blocks of 24 trials, repetition probability 75% or 25% by block, the block type told beforehand; no response during the trials; the expectancy rating before each block and the pain ratings after it are extra answers. Not conditioning: the told block type only changes how likely a second stimulus is (Kay's answer of 2026-12-21, \"A provisional\"); the announced end-of-block ratings sit against hed-task MODEL.md:16.",
+          "notes": "pohle_2025_expectation_effects_repetition.md:57 to :62: eight blocks of 24 trials, repetition probability 75% or 25% by block, the block type told beforehand; no response during the trials; the expectancy rating before each block and the pain ratings after it are extra answers. Not conditioning: the told block type only changes how likely a second stimulus is (provisional, 2026-12-21); the announced end-of-block ratings sit against hed-task MODEL.md:16.",
           "history": []
         }
       ],
@@ -38428,7 +38428,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; produce_movement",
-              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (provisional, 2026-12-21)."
             }
           ]
         }
@@ -38502,7 +38502,7 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "README.md:6: run under threat of unpredictable shock; whether or how often shocks were given is not said, and no cue within the run predicts a shock. Threat of shock with no paired cue is not conditioning, so the task keeps the game of its control twin (Kay, 'A provisional', 2026-12-21, question 5 of step 13).",
+          "notes": "README.md:6: run under threat of unpredictable shock; whether or how often shocks were given is not said, and no cue within the run predicts a shock. Threat of shock with no paired cue is not conditioning, so the task keeps the game of its control twin (provisional, 2026-12-21).",
           "history": []
         },
         {
@@ -38528,7 +38528,7 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "README.md:6: run under threat of unpredictable shock; whether or how often shocks were given is not said, and no cue within the run predicts a shock. Threat of shock with no paired cue is not conditioning, so the task keeps the game of its control twin (Kay, 'A provisional', 2026-12-21, question 5 of step 13).",
+          "notes": "README.md:6: run under threat of unpredictable shock; whether or how often shocks were given is not said, and no cue within the run predicts a shock. Threat of shock with no paired cue is not conditioning, so the task keeps the game of its control twin (provisional, 2026-12-21).",
           "history": []
         },
         {
@@ -38562,7 +38562,7 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "README.md:6: run under threat of unpredictable shock; whether or how often shocks were given is not said, and no cue within the run predicts a shock. Threat of shock with no paired cue is not conditioning, so the task keeps the game of its control twin (Kay, 'A provisional', 2026-12-21, question 5 of step 13).",
+          "notes": "README.md:6: run under threat of unpredictable shock; whether or how often shocks were given is not said, and no cue within the run predicts a shock. Threat of shock with no paired cue is not conditioning, so the task keeps the game of its control twin (provisional, 2026-12-21).",
           "history": []
         }
       ],
@@ -38716,7 +38716,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -38733,7 +38733,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         },
@@ -38750,7 +38750,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule",
-              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+              "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
             }
           ]
         }
@@ -39211,7 +39211,7 @@
             {
               "date": "2026-12-21",
               "was": "respond_to_rule; experience_passively",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21). The pairs are learned incidentally; that learning is not a job."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21). The pairs are learned incidentally; that learning is not a job."
             }
           ]
         }
@@ -39759,7 +39759,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -39812,7 +39812,7 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:63, :93: in the control condition no feedback is given, but participants are still asked to keep their attention on the named sound, as in the feedback conditions; the earlier description (observing the room with no task) was wrong. aguilargonzales_2026_eeg_alpha_rhythm.md:77: a focus rating after every block, an extra answer (Kay's answer of 2026-12-21, \"A provisional\").",
+          "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:63, :93: in the control condition no feedback is given, but participants are still asked to keep their attention on the named sound, as in the feedback conditions; the earlier description (observing the room with no task) was wrong. aguilargonzales_2026_eeg_alpha_rhythm.md:77: a focus rating after every block, an extra answer (provisional, 2026-12-21).",
           "history": []
         },
         {
@@ -39825,12 +39825,12 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:93: at the start of each block a recorded voice tells the participant to focus attention on the sound of one object and ignore the others (Wells' attention training technique); aguilargonzales_2026_eeg_alpha_rhythm.md:85: participants are led to believe that their attention drives the brightness and volume of the objects, but the changes are scripted (sham feedback, the facet deception); aguilargonzales_2026_eeg_alpha_rhythm.md:77: after every block a rating of how focused the participant was (0 to 100), an extra answer. Coded experience_passively by Kay's answer of 2026-12-21 (\"A provisional\"); the announced rating sits against hed-task MODEL.md:16.",
+          "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:93: at the start of each block a recorded voice tells the participant to focus attention on the sound of one object and ignore the others (Wells' attention training technique); aguilargonzales_2026_eeg_alpha_rhythm.md:85: participants are led to believe that their attention drives the brightness and volume of the objects, but the changes are scripted (sham feedback, the facet deception); aguilargonzales_2026_eeg_alpha_rhythm.md:77: after every block a rating of how focused the participant was (0 to 100), an extra answer. Coded experience_passively by the provisional answer of 2026-12-21; the announced rating sits against hed-task MODEL.md:16.",
           "history": [
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "after step 13 of the conversion, from the paper: aguilargonzales_2026_eeg_alpha_rhythm.md:93, the participant keeps attention on the sound of one object while scripted feedback punishes lack of attention; Kay's answer of 2026-12-21, \"A provisional\": experience_passively, the focus rating an extra answer."
+              "why": "after step 13 of the conversion, from the paper: aguilargonzales_2026_eeg_alpha_rhythm.md:93, the participant keeps attention on the sound of one object while scripted feedback punishes lack of attention; the provisional answer of 2026-12-21: experience_passively, the focus rating an extra answer."
             }
           ]
         },
@@ -39844,12 +39844,12 @@
           "confidence": "high",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:93: at the start of each block a recorded voice tells the participant to focus attention on the sound of one object and ignore the others (Wells' attention training technique); aguilargonzales_2026_eeg_alpha_rhythm.md:85: participants are led to believe that their attention drives the brightness and volume of the objects, but the changes are scripted (sham feedback, the facet deception); aguilargonzales_2026_eeg_alpha_rhythm.md:77: after every block a rating of how focused the participant was (0 to 100), an extra answer. Coded experience_passively by Kay's answer of 2026-12-21 (\"A provisional\"); the announced rating sits against hed-task MODEL.md:16.",
+          "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:93: at the start of each block a recorded voice tells the participant to focus attention on the sound of one object and ignore the others (Wells' attention training technique); aguilargonzales_2026_eeg_alpha_rhythm.md:85: participants are led to believe that their attention drives the brightness and volume of the objects, but the changes are scripted (sham feedback, the facet deception); aguilargonzales_2026_eeg_alpha_rhythm.md:77: after every block a rating of how focused the participant was (0 to 100), an extra answer. Coded experience_passively by the provisional answer of 2026-12-21; the announced rating sits against hed-task MODEL.md:16.",
           "history": [
             {
               "date": "2026-12-21",
               "was": "imagine_action",
-              "why": "after step 13 of the conversion, from the paper: aguilargonzales_2026_eeg_alpha_rhythm.md:93, the participant keeps attention on the sound of one object while scripted feedback rewards attention; Kay's answer of 2026-12-21, \"A provisional\": experience_passively, the focus rating an extra answer."
+              "why": "after step 13 of the conversion, from the paper: aguilargonzales_2026_eeg_alpha_rhythm.md:93, the participant keeps attention on the sound of one object while scripted feedback rewards attention; the provisional answer of 2026-12-21: experience_passively, the focus rating an extra answer."
             }
           ]
         },
@@ -40488,7 +40488,7 @@
             {
               "date": "2026-12-21",
               "was": "study_then_test; respond_to_rule",
-              "why": "step 10 of the conversion: a job the test does not need, done inside each trial, is a combined game inserted (Kay, 'B+R provisional' and 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: a job the test does not need, done inside each trial, is a combined game inserted (provisional, 2026-12-21)."
             }
           ]
         }
@@ -42410,12 +42410,12 @@
             {
               "date": "2026-12-21",
               "was": "produce_movement",
-              "why": "step 13 of the conversion: the partner's live timing sets what the player does next and the two share the outcome, so interact_with_agent (Kay, 'A. provisional', 2026-12-21, question 3 of step 13)."
+              "why": "step 13 of the conversion: the partner's live timing sets what the player does next and the two share the outcome, so interact_with_agent (provisional, 2026-12-21)."
             },
             {
               "date": "2026-12-23",
               "was": "interact_with_agent",
-              "why": "coordinated action is the movement game played with a partner, not a game type (Kay, 'B provisional', 2026-12-23); interact_with_agent was renamed play_economic_game the same day and needs an outcome of each player's own."
+              "why": "coordinated action is the movement game played with a partner, not a game type (provisional, 2026-12-23); interact_with_agent was renamed play_economic_game the same day and needs an outcome of each player's own."
             }
           ]
         }
@@ -44396,7 +44396,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; experience_passively",
-              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (Kay, 'A+R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: the games are phases of every trial in one run, so one task with the other game inserted (provisional, 2026-12-21)."
             }
           ]
         },
@@ -44893,7 +44893,7 @@
           "confidence": "low",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "README.md:24 to :31: given fear-related word prompts, the participant selects a suggested word or types a new word of their own; no answer is correct. Producing an associated word is rule_asks generate, as the word generation of nm000290 (Kay, 'D. provisional', 2026-12-21, question 4 of step 13).",
+          "notes": "README.md:24 to :31: given fear-related word prompts, the participant selects a suggested word or types a new word of their own; no answer is correct. Producing an associated word is rule_asks generate, as the word generation of nm000290 (provisional, 2026-12-21).",
           "history": []
         }
       ],
@@ -44940,7 +44940,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -45320,7 +45320,7 @@
             {
               "date": "2026-12-21",
               "was": "experience_passively; respond_to_rule",
-              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (Kay, 'C and R provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: told to watch for and pick out certain things, so respond_to_rule; the watched material is not a game (provisional, 2026-12-21)."
             }
           ]
         }
@@ -45426,7 +45426,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; produce_movement",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         },
@@ -45448,7 +45448,7 @@
             {
               "date": "2026-12-21",
               "was": "imagine_action; produce_movement",
-              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (Kay, 'B provisional', 2026-12-21)."
+              "why": "step 10 of the conversion: trials of two or more games of equal standing are mixed or alternate in the same runs; one task per game, no main game picked (provisional, 2026-12-21)."
             }
           ]
         }

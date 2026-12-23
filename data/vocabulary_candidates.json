@@ -96,7 +96,7 @@
       "seen_in": [
         "Body Ownership Illusion Task"
       ],
-      "promote_when": "Kay or the NEMAR review settles which measure is primary."
+      "promote_when": "The NEMAR review or a ruling settles which measure is primary."
     },
     {
       "candidate_id": "cand_boundary__self_paced_reading",
@@ -108,7 +108,7 @@
       "seen_in": [
         "Self-Paced Reading Task"
       ],
-      "promote_when": "Kay or the NEMAR review settles which measure is primary."
+      "promote_when": "The NEMAR review or a ruling settles which measure is primary."
     },
     {
       "candidate_id": "cand_boundary__sentence_comprehension",
@@ -120,7 +120,7 @@
       "seen_in": [
         "Sentence Comprehension Task"
       ],
-      "promote_when": "Kay or the NEMAR review settles which measure is primary."
+      "promote_when": "The NEMAR review or a ruling settles which measure is primary."
     },
     {
       "candidate_id": "cand_what__competition",
@@ -1961,7 +1961,7 @@
       "definition": "Pick one or more of the items presented, by preference, where no answer is correct and nothing is paid (such as the products one intends to buy).",
       "status": "candidate",
       "issue": "single use",
-      "discussion": "Raised by Kay in step 13 of the datasets conversion (2026-12-21, 'D. provisional'): a pick by preference reads as a choice rather than an opinion. Until a second case, such a pick is coded evaluate, whose definition covers 'picking or ranking the preferred items among those presented'; if promoted, that wording moves out of evaluate and the tasks coded evaluate by picking are recoded. choose_for_payoff does not fit, because the options do not differ in what they pay.",
+      "discussion": "Raised in the datasets conversion (2026-12-21, provisional): a pick by preference reads as a choice rather than an opinion. Until a second case, such a pick is coded evaluate, whose definition covers 'picking or ranking the preferred items among those presented'; if promoted, that wording moves out of evaluate and the tasks coded evaluate by picking are recoded. choose_for_payoff does not fit, because the options do not differ in what they pay.",
       "seen_in": [
         "NEMAR on004588 (Neuma): selects the brochure products one intends to buy"
       ],

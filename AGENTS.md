@@ -30,6 +30,7 @@ Local development uses `pip`; GitHub Actions uses `uv`. Do not use `uv` locally 
 
 - **ASCII only** in prose, code, comments, and filenames: `-` not em or en dashes, `->` not arrows, `...` not an ellipsis character, straight quotes. Exception: genuine data - author names, dataset titles, recorded API responses - keeps whatever characters it actually contains.
 - **Sentence case for every markdown heading**: capitalize the first word and proper nouns or acronyms (HED, BIDS, JSON, AI) only. `## Task structure overview`, not `## Task Structure Overview`. This applies to generated pages too, so it is a property of the generator output.
+- **No name of the person who gave a ruling** in a record, a page, `MODEL.md` or a code comment: write the status and the date, `(provisional, 2026-12-21)`, with no name, no answer letter and no step label. Authors in citations and credits keep their names.
 - Google-style docstrings, with `Parameters:` rather than `Args:`.
 - `snake_case.py` for Python, `snake_case.md` or `.rst` for documentation.
 - Use `pathlib` and relative paths; never hardcode an absolute path.

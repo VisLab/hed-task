@@ -5,7 +5,7 @@
 (task-criteria-2)=
 # 2. Task naming rules
 
-Each task has a **canonical_name** (the name of the base task) and zero or more **aliases** (alternative names used in the literature). Each form of a task, a variation, has a **name** of its own. These rules are provisional (Kay, 2026-12-13).
+Each task has a **canonical_name** (the name of the base task) and zero or more **aliases** (alternative names used in the literature). Each form of a task, a variation, has a **name** of its own. These rules are provisional (2026-12-13).
 
 (task-criteria-2-1)=
 ## 2.1 Canonical task name rules
