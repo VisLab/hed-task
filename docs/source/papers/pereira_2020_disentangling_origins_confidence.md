@@ -65,7 +65,7 @@ Two boxes of dots flash for 60 ms on either side of a fixation cross and the par
 
 **New task; compared with [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md).** No catalog task judges which of two arrays holds more dots, and none adds a confidence rating to a perceptual choice. The nearest is the Random Dot Kinematogram Task: a speeded two-choice perceptual decision about a dot field, analyzed with an evidence-accumulation model. Its inclusion test needs moving dots with a coherence level, which this static numerosity display does not have, so the relation is new_task. The Sensory Masking Task (then the Visual Masking Task) was also considered; there the mask is placed to reduce the visibility of the target, while here it follows the response.
 
-The model differs from the base form on 11 answers; they are marked in the table below.
+The model differs from the base form on 10 answers; they are marked in the table below.
 
 ### Game model
 
@@ -288,7 +288,7 @@ The dot boxes flash as in the main task, but no choice is made at once: when a s
 
 **New task; compared with [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md).** Compared with the Random Dot Kinematogram Task for the same reason as the active condition; the catalog has no numerosity judgment and no choice given on a confidence scale.
 
-The model differs from the base form on 4 answers; they are marked in the table below.
+The model differs from the base form on 3 answers; they are marked in the table below.
 
 ### Game model
 
@@ -373,7 +373,7 @@ The paper gives this condition in two sentences and sends the reader to the SI a
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Active condition: numerosity judgment followed by a confidence rating (dataset task label main): 11 differences from the base form of hedtsk_random_dot_kinematogram
+- Active condition: numerosity judgment followed by a confidence rating (dataset task label main): 10 differences from the base form of hedtsk_random_dot_kinematogram
 - Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   rule competitor: 'none', catalog 'noise_or_mask'
 - Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   extra_answer confidence_in_own_answer(answer_each_item): asked, catalog 'not asked'
 - Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   motivator incentive: ['instructed_emphasis', 'outcome'], catalog ['instructions_only']
@@ -384,13 +384,11 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   facet stimulus_type: ['random_dots', 'tones'], catalog ['random_dots']
 - Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   facet trial_structure: ['adaptive_trials', 'blocked_trials', 'deadline_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
-- Active condition: numerosity judgment followed by a confidence rating (dataset task label main):   combined_with: [], catalog [('hold_state', 'throughout')]
 - Observation condition: confidence rating for an observed decision (dataset task label main): 1 answers are still `assumed`
 - Observation condition: confidence rating for an observed decision (dataset task label main): 1 differences from the base form of hedtsk_interoceptive_detection
 - Observation condition: confidence rating for an observed decision (dataset task label main):   game_type: 'respond_to_rule', catalog 'monitor_self'
 - Simultaneous choice and confidence condition (follow-up experiment 1): 12 answers are still `assumed`
-- Simultaneous choice and confidence condition (follow-up experiment 1): 4 differences from the base form of hedtsk_random_dot_kinematogram
+- Simultaneous choice and confidence condition (follow-up experiment 1): 3 differences from the base form of hedtsk_random_dot_kinematogram
 - Simultaneous choice and confidence condition (follow-up experiment 1):   rule competitor: 'none', catalog 'noise_or_mask'
 - Simultaneous choice and confidence condition (follow-up experiment 1):   game_answer form: 'continuous', catalog 'categories'
 - Simultaneous choice and confidence condition (follow-up experiment 1):   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Simultaneous choice and confidence condition (follow-up experiment 1):   combined_with: [], catalog [('hold_state', 'throughout')]

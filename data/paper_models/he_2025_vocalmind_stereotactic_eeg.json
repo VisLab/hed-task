@@ -154,7 +154,7 @@
             "quote": "A high-quality microphone, i.e. JABRA speakerphone, and an sEEG recording system are connected to the computer. The speech signals were sampled at 48kHz, and recorded via OBS Studio software."
           }
         ],
-        "reasoning": "The participant carries out a speech movement on a displayed text, and the movement itself is what is recorded and modeled: the audio of the spoken word or sentence is the target the decoder reconstructs. No choice is expressed and no answer is scored against a rule; reading aloud is not here a naming response timed or scored for accuracy, as in the Respond under a rule tasks of the catalog (Picture Naming)."
+        "reasoning": "The participant says a displayed text aloud. The display gives the words to say, so the cue names the movement and nothing has to be worked out: Make a movement, with speech as the movement (provisional ruling of 2026-12-23). In Picture Naming, which is Respond under a rule, the player has to work out what to say. The audio of the spoken word or sentence is recorded and is the target the decoder reconstructs."
       },
       "rules": {
         "movement": {

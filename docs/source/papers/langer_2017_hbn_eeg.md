@@ -175,10 +175,6 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 2 blocks of 64 | trials | stated | Paradigm #2, Stimuli &amp; Experimental Design: "The entire task was recorded in two blocks, each consisting of 64 trials and lasting ~3.6 min." |
 | <a href="../tasks/vocabulary.html#setting-eccentricity">eccentricity</a> | 5 | degrees of visual angle | stated | Paradigm #2, Stimuli &amp; Experimental Design: "at polar angles of 20° above (upper) and 45° below (lower) the horizontal meridian at an eccentricity of 5°" |
 
-### Combined games
-
-- hold state, throughout. The only instruction is to keep fixation on the central spot.
-
 ### Procedure, manipulations and measurements
 
 | Step | What happens | Basis | Evidence |
@@ -208,7 +204,7 @@ The source says who links the process to the task: the **authors** of the paper,
 | Process | Source | Evidence |
 |---|---|---|
 | [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception) | coder | Paradigm #2, Task Overview: "thereby providing insight into relative levels of excitability and inhibition in the human cortex."<br>The paradigm measures how strongly visual cortex responds to the flicker and how much the surround suppresses that response. |
-| [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention) | catalog | From the combined Fixate Task. |
+| [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention) | catalog | Fixation is held on the central spot throughout, as in the catalog's Fixate Task. |
 
 ### Participants and recording
 
@@ -347,10 +343,6 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 3.1 | min | stated | Paradigm #4, Stimuli &amp; Experimental Design: "each 3.1-minute block" |
 | <a href="../tasks/vocabulary.html#setting-presentation-rate">presentation rate</a> | 20 and 25 | Hz phase reversal | stated | Paradigm #4, Stimuli &amp; Experimental Design: "continuously phase-reversed at distinct rates of 20 and 25 Hz, respectively" |
 | <a href="../tasks/vocabulary.html#setting-stimulus-intensity">stimulus intensity</a> | 50 to 100 (target), 50 to 0 (other) | % contrast | stated | Paradigm #4, Stimuli &amp; Experimental Design: "At baseline (in between targets), both gratings had an equal contrast of 50%."<br>Paradigm #4, Stimuli &amp; Experimental Design: "one grating gradually increased to 100% and the other simultaneously decreased to 0%" |
-
-### Combined games
-
-- hold state, throughout. Participant Instructions: 'Fixate on the central dot.'
 
 ### Procedure, manipulations and measurements
 

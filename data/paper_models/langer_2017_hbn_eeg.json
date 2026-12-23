@@ -960,10 +960,10 @@
       "material": "Four peripheral vertical-grating disks (radius 2 degrees) at 5 degrees eccentricity, at polar angles of 20 degrees above and 45 degrees below the horizontal meridian, flickering at 25 Hz with the upper disks in opposite phase to the lower, with or without a full-contrast grating surround that is parallel or orthogonal to them, around a central fixation spot.",
       "combined_with": [
         {
-          "game_type": "hold_state",
+          "game_type": "",
           "task": "",
-          "how": "throughout",
-          "note": "The only instruction is to keep fixation on the central spot."
+          "how": "",
+          "note": ""
         }
       ],
       "procedure": [
@@ -1125,7 +1125,7 @@
           "process_id": "hed_sustained_attention",
           "source": "catalog",
           "evidence": [],
-          "reasoning": "From the combined Fixate Task."
+          "reasoning": "Fixation is held on the central spot throughout, as in the catalog's Fixate Task."
         }
       ],
       "participants": {
@@ -2065,10 +2065,10 @@
       "material": "Two overlaid gratings tilted left and right in an annulus around a central fixation dot, flickering at 20 and 25 Hz from a 50% contrast baseline; smiley and sad faces as feedback; a recorded warning voice.",
       "combined_with": [
         {
-          "game_type": "hold_state",
+          "game_type": "",
           "task": "",
-          "how": "throughout",
-          "note": "Participant Instructions: 'Fixate on the central dot.'"
+          "how": "",
+          "note": ""
         }
       ],
       "procedure": [

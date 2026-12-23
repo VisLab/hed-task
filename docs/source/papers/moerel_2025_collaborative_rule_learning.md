@@ -180,10 +180,6 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 32 per block, 20 blocks (640 in all; each image 40 times) | trials | stated | Methods 4.3.1, Categorization task: "The categorization task consisted of 20 blocks. At the start of each block, participants saw a reminder of the four groups of 4 they had made previously. A single block contained 32 trials, with 2 repeats of the 16 unique images."<br>640 is 20 x 32. |
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | under 3 | min between breaks | stated | Methods 4.3.1, Categorization task: "There were a total of 19 breaks, spaced every 32 trials, with less than 3 minutes between breaks." |
 
-### Combined games
-
-- hold state, throughout. Fixation on the central bullseye, instructed for the whole experiment (stated; see the first procedure step).
-
 ### Procedure, manipulations and measurements
 
 | Step | What happens | Basis | Evidence |
@@ -253,7 +249,7 @@ The 16 images flash one after another at two per second. Each partner silently c
 
 **New variant of [N-Back Task](../tasks/hedtsk_n_back.md).** A 1-back with abstract images in a rapid stream, where targets are counted silently and reported at the end of each stream instead of being answered one by one.
 
-The model differs from the base form on 8 answers; they are marked in the table below.
+The model differs from the base form on 7 answers; they are marked in the table below.
 
 ### Game model
 
@@ -298,10 +294,6 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 164-172 images per stream, 3 streams per test | image presentations | stated | Methods 4.3.2, Transfer task (pre- and post-test): "A single stream consisted of 164 to 172 image presentations, depending on the number of targets in the stream."<br>Methods 4.3.2, Transfer task (pre- and post-test): "There were three streams of images, and participants were offered breaks between each stream. The pre- and post-test took approximately 5 minutes each to complete" |
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | about 5 | min per test (pre-test or post-test) | stated | Methods 4.3.2, Transfer task (pre- and post-test): "There were three streams of images, and participants were offered breaks between each stream. The pre- and post-test took approximately 5 minutes each to complete" |
 | <a href="../tasks/vocabulary.html#setting-set-size">set size</a> | 16 | unique images | stated | Methods 4.3, Stimuli and experiment procedure: "consisted of 16 grayscale images varying on 4 dimensions (Fig 1B), with 2 levels per dimension: spatial frequency (thick vs. thin lines), pattern (wavy vs. straight lines), contrast (high vs. low), and general shape (circle vs. square)." |
-
-### Combined games
-
-- hold state, throughout. Fixation on the central bullseye, instructed for the whole experiment (stated; see the first procedure step).
 
 ### Procedure, manipulations and measurements
 
@@ -364,7 +356,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Categorization task, Part 2: categorize by the agreed groups: 1 answers have no value that fits
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): 1 answers are still `assumed`
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): 1 answers use the nearest value
-- Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): 8 differences from the base form of hedtsk_n_back
+- Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test): 7 differences from the base form of hedtsk_n_back
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   rule response_demand: 'covert_response', catalog 'withhold_on_some'
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   rule rule_asks: 'count', catalog 'compare'
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   rule temporal_structure: 'rapid_stream', catalog 'discrete_trials'
@@ -372,4 +364,3 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   game_answer when: 'answer_later', catalog 'answer_each_item'
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   facet stimulus_type: ['abstract_patterns'], catalog ['letters']
 - Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   facet task_io_device: ['computer_screen'], catalog ['computer_screen', 'keys_or_buttons']
-- Transfer task: count 1-back repeats in a rapid stream (pre-test and post-test):   combined_with: [('hold_state', 'throughout')], catalog []

@@ -92,10 +92,6 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | around 5 | min per run | stated | Methods, 2.3 Experimental paradigm: "One session comprised 19 runs, all lasting around 5 m." |
 | <a href="../tasks/vocabulary.html#setting-session-duration">session duration</a> | 4 sessions of 19 runs each | sessions | stated | Methods, 2.3 Experimental paradigm: "All 10 participants completed four equivalent experimental sessions"<br>Methods, 2.3 Experimental paradigm: "One session comprised 19 runs, all lasting around 5 m." |
 
-### Combined games
-
-- hold state, throughout. Gaze constantly at the central bull's eye present throughout the experiment; blink or move only in the response window after each stream.
-
 ### Procedure, manipulations and measurements
 
 | Step | What happens | Basis | Evidence |

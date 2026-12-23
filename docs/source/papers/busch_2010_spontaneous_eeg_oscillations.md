@@ -35,7 +35,7 @@ At the start of each run a central arrow tells the participant to attend to the 
 
 **New variant of [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md).** A Posner detection task with a central arrow cue, but the cue is given once per run of nine trials, does not predict the target side (50% valid), the targets are held at each participant's 50% luminance threshold by staircases, and the measures are thresholds and hit rates rather than response times.
 
-The model differs from the base form on 5 answers; they are marked in the table below.
+The model differs from the base form on 4 answers; they are marked in the table below.
 
 ### Game model
 
@@ -140,7 +140,7 @@ The arrow tells the participant to attend to the left or the right for a run of 
 
 ### Notes
 
-The Supporting Information (SI Materials and Methods, Figs. S1-S5) was not saved; it holds the ROC analysis, the circular-to-linear correlation and the phase-bin analyses, and may hold task details. The paper does not state: the number of runs or total trials, practice, the duration of the arrow cue and the time from cue to first target, the response window used to score a hit, viewing distance, whether fixation was checked (EOG was recorded for artifact rejection), whether participants were told the cue does not predict the target side, how the cued side was ordered across runs, the age range, or payment. The catalog's base form is combined with a fixation game; here keeping the eyes on the cross is an instruction, said in the procedure, as the brief requires. No dataset was used. Timing: stimulus duration 6 ms; between trials 1500-1900 ms, random.
+The Supporting Information (SI Materials and Methods, Figs. S1-S5) was not saved; it holds the ROC analysis, the circular-to-linear correlation and the phase-bin analyses, and may hold task details. The paper does not state: the number of runs or total trials, practice, the duration of the arrow cue and the time from cue to first target, the response window used to score a hit, viewing distance, whether fixation was checked (EOG was recorded for artifact rejection), whether participants were told the cue does not predict the target side, how the cued side was ordered across runs, the age range, or payment. Keeping the eyes on the cross is an instruction, said in the procedure; it is not a combined game (provisional ruling of 2026-12-23). No dataset was used. Timing: stimulus duration 6 ms; between trials 1500-1900 ms, random.
 
 ## Checker notes
 
@@ -148,9 +148,8 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Cued detection of threshold light flashes: 1 answers are still `assumed`
 - Cued detection of threshold light flashes: 1 answers use the nearest value
-- Cued detection of threshold light flashes: 5 differences from the base form of hedtsk_posner_spatial_cueing
+- Cued detection of threshold light flashes: 4 differences from the base form of hedtsk_posner_spatial_cueing
 - Cued detection of threshold light flashes:   rule response_demand: 'withhold_on_some', catalog 'always_respond'
 - Cued detection of threshold light flashes:   game_answer options: '2', catalog '1'
 - Cued detection of threshold light flashes:   facet stimulus_type: ['lights', 'symbols'], catalog ['shapes', 'symbols']
 - Cued detection of threshold light flashes:   facet trial_structure: ['adaptive_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Cued detection of threshold light flashes:   combined_with: [], catalog [('hold_state', 'throughout')]

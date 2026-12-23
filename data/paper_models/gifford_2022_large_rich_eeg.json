@@ -656,10 +656,10 @@
       "material": "Square photographs from the THINGS database of single objects on natural backgrounds, shown at 500 x 500 pixels and 7 degrees of visual angle: 16,540 training images (10 per object concept for 1654 concepts) and 200 test images (1 per concept for 200 other concepts), with the concepts of the two sets balanced over 27 higher-level categories; 10 images of Buzz Lightyear as targets; a bull's eye fixation target throughout.",
       "combined_with": [
         {
-          "game_type": "hold_state",
+          "game_type": "",
           "task": "",
-          "how": "throughout",
-          "note": "Gaze constantly at the central bull's eye present throughout the experiment; blink or move only in the response window after each stream."
+          "how": "",
+          "note": ""
         }
       ],
       "procedure": [

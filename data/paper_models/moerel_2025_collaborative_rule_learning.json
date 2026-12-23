@@ -1113,10 +1113,10 @@
       "material": "The same 16 grayscale line images as in Part 1, one at a time at fixation behind a bullseye, followed by a screen of four group numbers in a random order that maps them onto four keys.",
       "combined_with": [
         {
-          "game_type": "hold_state",
+          "game_type": "",
           "task": "",
-          "how": "throughout",
-          "note": "Fixation on the central bullseye, instructed for the whole experiment (stated; see the first procedure step)."
+          "how": "",
+          "note": ""
         }
       ],
       "procedure": [
@@ -1910,10 +1910,10 @@
       "material": "The same 16 grayscale line images as in the categorization task, shown one at a time at fixation in streams with one to three immediate repeats.",
       "combined_with": [
         {
-          "game_type": "hold_state",
+          "game_type": "",
           "task": "",
-          "how": "throughout",
-          "note": "Fixation on the central bullseye, instructed for the whole experiment (stated; see the first procedure step)."
+          "how": "",
+          "note": ""
         }
       ],
       "procedure": [

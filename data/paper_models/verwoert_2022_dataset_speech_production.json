@@ -111,7 +111,7 @@
             "quote": "Speech production is an intricate process involving a large number of muscles and cognitive processes."
           }
         ],
-        "reasoning": "The participant says each displayed word aloud, and the spoken word itself is what the study records and models: the audio is recorded with the brain activity and the decoder reconstructs its spectrogram. There is no choice to express, no time pressure (the 2-s window is set long so that slow speakers fit) and no naming latency or accuracy is measured or scored. The boundary of Make a movement fits: the movement, and the brain activity that goes with it, is what is measured. Respond under a rule with rule_asks identify, as in Picture Naming, would describe a task where the spoken name is a response scored against the stimulus; reading a printed word needs no retrieval of a name the stimulus does not already give, and nothing here is scored. This follows the coding of vocalized speech in he_2025_vocalmind_stereotactic_eeg.json."
+        "reasoning": "The participant says each displayed word aloud. The display gives the words to say, so the cue names the movement and nothing has to be worked out: Make a movement, with speech as the movement (provisional ruling of 2026-12-23). Respond under a rule with rule_asks identify, as in Picture Naming, is for a task where the player has to work out what to say, such as the name of a picture. The audio is recorded with the brain activity, the 2-s window is set long so that slow speakers fit, and nothing is timed or scored. This follows the coding of vocalized speech in he_2025_vocalmind_stereotactic_eeg.json."
       },
       "rules": {
         "movement": {

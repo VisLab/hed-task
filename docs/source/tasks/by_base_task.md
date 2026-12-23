@@ -43,7 +43,7 @@ Base game `respond_to_rule[rule_asks=describe]`. *What does the rule ask about e
 
 ### [Anti-Saccade](hedtsk_anti_saccade.md)
 
-Base game `respond_to_rule[response_demand=respond_opposite,rule_asks=localize] + hold_state(chained)`. *Must the player ever hold back?* The player responds away from the stimulus, such as looking to the side opposite it. *What does the rule ask about each stimulus?* Say where the stimulus is. Combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target until the peripheral target appears).
+Base game `respond_to_rule[response_demand=respond_opposite,rule_asks=localize]`. *Must the player ever hold back?* The player responds away from the stimulus, such as looking to the side opposite it. *What does the rule ask about each stimulus?* Say where the stimulus is.
 
 - <a href="hedtsk_anti_saccade.html#variation-dot-anti-saccade">Dot Anti-Saccade</a>
 - <a href="hedtsk_anti_saccade.html#variation-prosaccade-control-condition">Prosaccade (Control Condition)</a> - another game: response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: respond opposite)
@@ -55,7 +55,7 @@ Base game `respond_to_rule[response_demand=respond_opposite,rule_asks=localize] 
 
 ### [Attention Network](hedtsk_attention_network.md)
 
-Base game `respond_to_rule[competitor=neighbouring_items,cue=location_cue] + hold_state(throughout)`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *Does a cue come before the target?* A cue says where the target will appear. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
+Base game `respond_to_rule[competitor=neighbouring_items,cue=location_cue]`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *Does a cue come before the target?* A cue says where the target will appear.
 
 - <a href="hedtsk_attention_network.html#variation-arrow-ant">Arrow ANT</a>
 - <a href="hedtsk_attention_network.html#variation-ant-i-callejas-et-al">ANT-I (Callejas et al.)</a>
@@ -98,7 +98,7 @@ Base game `respond_to_rule[competitor=neighbouring_items,rule_source=hidden_regu
 
 ### [Dot-Probe](hedtsk_dot_probe.md)
 
-Base game `respond_to_rule[cue=location_cue,rule_asks=localize] + hold_state(throughout)`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say where the stimulus is. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
+Base game `respond_to_rule[cue=location_cue,rule_asks=localize]`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say where the stimulus is.
 
 - <a href="hedtsk_dot_probe.html#variation-face-dot-probe">Face Dot-Probe</a>
 - <a href="hedtsk_dot_probe.html#variation-word-dot-probe">Word Dot-Probe</a>
@@ -290,7 +290,7 @@ Base game `respond_to_rule[rule_asks=identify]`. *What does the rule ask about e
 
 ### [Posner Spatial Cueing](hedtsk_posner_spatial_cueing.md)
 
-Base game `respond_to_rule[cue=location_cue,rule_asks=detect] + hold_state(throughout)`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say whether a target is there. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
+Base game `respond_to_rule[cue=location_cue,rule_asks=detect]`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say whether a target is there.
 
 - <a href="hedtsk_posner_spatial_cueing.html#variation-peripheral-spatial-cueing">Peripheral Spatial Cueing</a>
 - <a href="hedtsk_posner_spatial_cueing.html#variation-double-cue-paradigm">Double-Cue Paradigm</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-alerting-cue">alerting cue</a> (base: location cue)
@@ -335,7 +335,7 @@ Base game `respond_to_rule[rule_asks=detect]`. *What does the rule ask about eac
 
 ### [Random Dot Kinematogram](hedtsk_random_dot_kinematogram.md)
 
-Base game `respond_to_rule[competitor=noise_or_mask] + hold_state(throughout)`. Same base game as [Useful Field of View Task](hedtsk_useful_field_of_view.md). *What competes with the correct response?* Noise or a mask degrades the target.
+Base game `respond_to_rule[competitor=noise_or_mask]`. Same base game as [Useful Field of View Task](hedtsk_useful_field_of_view.md). *What competes with the correct response?* Noise or a mask degrades the target.
 
 - <a href="hedtsk_random_dot_kinematogram.html#variation-two-direction-dot-motion">Two-Direction Dot Motion</a>
 - <a href="hedtsk_random_dot_kinematogram.html#variation-pulse-paradigm">Pulse Paradigm</a>
@@ -455,11 +455,11 @@ Base game `respond_to_rule[reference=held_in_mind,rule_asks=localize,temporal_st
 
 ### [Useful Field of View](hedtsk_useful_field_of_view.md)
 
-Base game `respond_to_rule[competitor=noise_or_mask] + hold_state(throughout)`. Same base game as [Random Dot Kinematogram Task](hedtsk_random_dot_kinematogram.md). *What competes with the correct response?* Noise or a mask degrades the target.
+Base game `respond_to_rule[competitor=noise_or_mask]`. Same base game as [Random Dot Kinematogram Task](hedtsk_random_dot_kinematogram.md). *What competes with the correct response?* Noise or a mask degrades the target.
 
 - <a href="hedtsk_useful_field_of_view.html#variation-subtest-1-processing-speed">Subtest 1: Processing Speed</a>
-- <a href="hedtsk_useful_field_of_view.html#variation-subtest-2-divided-attention">Subtest 2: Divided Attention</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without <a href="vocabulary.html#game-hold-state">hold state</a> (throughout)
-- <a href="hedtsk_useful_field_of_view.html#variation-subtest-3-selective-attention">Subtest 3: Selective Attention</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a> (base: noise or mask); combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without <a href="vocabulary.html#game-hold-state">hold state</a> (throughout)
+- <a href="hedtsk_useful_field_of_view.html#variation-subtest-2-divided-attention">Subtest 2: Divided Attention</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout)
+- <a href="hedtsk_useful_field_of_view.html#variation-subtest-3-selective-attention">Subtest 3: Selective Attention</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a> (base: noise or mask); combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout)
 
 ### [Verb Generation](hedtsk_verb_generation.md)
 
@@ -522,7 +522,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=same_changed]`. 
 
 ### [Delayed Match-to-Sample](hedtsk_delayed_match_to_sample.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Language Comprehension Task](hedtsk_language_comprehension.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
+Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Language Comprehension Task](hedtsk_language_comprehension.md), [Multiple Object Tracking Task](hedtsk_multiple_object_tracking.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
 
 - <a href="hedtsk_delayed_match_to_sample.html#variation-picture-dmts">Picture DMTS</a>
 - <a href="hedtsk_delayed_match_to_sample.html#variation-dmts-with-distraction-during-delay">DMTS with Distraction During Delay</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a> (base: nothing)
@@ -556,7 +556,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=free_recall]`. *
 
 ### [Language Comprehension](hedtsk_language_comprehension.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
+Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md), [Multiple Object Tracking Task](hedtsk_multiple_object_tracking.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
 
 - <a href="hedtsk_language_comprehension.html#variation-garden-path-reading">Garden-Path Reading</a>
 - <a href="hedtsk_language_comprehension.html#variation-eye-tracking-reading">Eye-Tracking Reading</a>
@@ -596,7 +596,7 @@ Base game `study_then_test[studied_material=pairs] & prediction_of_own_memory(an
 
 ### [Multiple Object Tracking](hedtsk_multiple_object_tracking.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=forced_choice] + hold_state(throughout)`. *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
+Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md), [Language Comprehension Task](hedtsk_language_comprehension.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
 
 - <a href="hedtsk_multiple_object_tracking.html#variation-classic-mot">Classic MOT</a>
 - <a href="hedtsk_multiple_object_tracking.html#variation-identity-mot-mit">Identity-MOT (MIT)</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a> (base: items); test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a> (base: forced choice)

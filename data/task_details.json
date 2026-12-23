@@ -672,13 +672,6 @@
     "settings": [
       "eccentricity"
     ],
-    "combined_with": [
-      {
-        "game_type": "hold_state",
-        "how": "chained",
-        "note": "Gaze is held on the fixation target until the peripheral target appears."
-      }
-    ],
     "variants": [
       {
         "variant_id": "hedvar_anti_saccade__original_form",
@@ -724,13 +717,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "chained",
-            "note": "Gaze is held on the fixation target until the peripheral target appears."
-          }
-        ],
         "material": "A central fixation point and a dot that appears suddenly in the left or right periphery."
       },
       {
@@ -777,13 +763,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "chained",
-            "note": "Gaze is held on the fixation target until the peripheral target appears."
-          }
-        ],
         "material": "A central fixation point and a dot that appears suddenly in the left or right periphery."
       },
       {
@@ -831,13 +810,6 @@
             "interleaved_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "chained",
-            "note": "Gaze is held on the fixation target until the peripheral target appears."
-          }
-        ],
         "material": "A fixation point whose color cues the rule, and a dot that appears in the periphery.",
         "hed_process_ids": [
           "hed_set_shifting"
@@ -888,13 +860,6 @@
             "blocked_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "chained",
-            "note": "Gaze is held on the fixation target until the peripheral target appears."
-          }
-        ],
         "material": "A central fixation point and a dot that appears in the periphery, in separate blocks for each rule."
       },
       {
@@ -945,13 +910,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "chained",
-            "note": "Gaze is held on the fixation target until the peripheral target appears."
-          }
-        ],
         "material": "Emotional and neutral faces or pictures that appear in the periphery.",
         "hed_process_ids": [
           "hed_attentional_capture"
@@ -1000,13 +958,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "chained",
-            "note": "Gaze is held on the fixation target until the peripheral target appears."
-          }
-        ],
         "material": "A central fixation point and a dot that disappears, with a delay before the signal to look.",
         "hed_process_ids": [
           "hed_spatial_working_memory"
@@ -1058,13 +1009,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "chained",
-            "note": "Gaze is held on the fixation target until the peripheral target appears."
-          }
-        ],
         "material": "A central fixation point and a dot that jumps or is followed by a second one.",
         "hed_process_ids": [
           "hed_motor_planning"
@@ -1768,13 +1712,6 @@
     "settings": [
       "proportion_congruent"
     ],
-    "combined_with": [
-      {
-        "game_type": "hold_state",
-        "how": "throughout",
-        "note": "Gaze is held on the fixation target while the main game is played."
-      }
-    ],
     "variants": [
       {
         "variant_id": "hedvar_attention_network__original_form",
@@ -1820,13 +1757,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "A central arrow between flanking arrows that point the same or the opposite way, preceded by no cue, a center cue, a double cue or a spatial cue."
       },
       {
@@ -1876,13 +1806,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Rows of arrows, a warning tone and a visual location cue, each present or absent on every trial.",
         "hed_process_ids": [
           "hed_auditory_perception"
@@ -1938,13 +1861,6 @@
             "children"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "A row of cartoon fish, the central one the target, with cues and trial feedback."
       },
       {
@@ -1999,13 +1915,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Rows of arrows with emotional pictures or faces as cues or as the items beside the target.",
         "hed_process_ids": [
           "hed_attentional_capture"
@@ -8205,13 +8114,6 @@
       ]
     },
     "task_facets": {},
-    "combined_with": [
-      {
-        "game_type": "hold_state",
-        "how": "throughout",
-        "note": "Gaze is held on the fixation target while the main game is played."
-      }
-    ],
     "variants": [
       {
         "variant_id": "hedvar_dot_probe__original_form",
@@ -8264,13 +8166,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Pairs of faces, one emotional and one neutral, followed by a dot at the place of one of them."
       },
       {
@@ -8321,13 +8216,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Pairs of words, one threatening and one neutral, followed by a probe at the place of one of them."
       },
       {
@@ -8379,13 +8267,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Pairs of photographs, one emotional and one neutral, followed by a probe at the place of one of them."
       },
       {
@@ -8439,13 +8320,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Pairs of faces, one emotional and one neutral, followed by one of two probe forms at the place of one of them."
       }
     ],
@@ -20034,13 +19908,6 @@
       "number_of_distractors",
       "number_of_targets"
     ],
-    "combined_with": [
-      {
-        "game_type": "hold_state",
-        "how": "throughout",
-        "note": "Gaze is held on the fixation target while the main game is played."
-      }
-    ],
     "candidates": [
       "cand_study_then_test__studied_material__moving_targets",
       "cand_study_then_test__interval_filler__active_tracking",
@@ -20090,13 +19957,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "8-16 identical circles, a few briefly flashed or colored as targets, that then move independently and randomly."
       },
       {
@@ -20143,13 +20003,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Moving objects, each with an identity (a letter, picture or color) bound to it."
       },
       {
@@ -20197,13 +20050,6 @@
             "adaptive_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Spheres moving in a simulated three-dimensional volume, a few marked as targets."
       },
       {
@@ -20249,13 +20095,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Moving identical objects, a few marked as targets, and one object highlighted as a probe."
       },
       {
@@ -20302,13 +20141,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Sounds that move around the listener in virtual auditory space, a few marked as targets.",
         "hed_process_ids": [
           "hed_auditory_perception"
@@ -27464,13 +27296,6 @@
     "settings": [
       "proportion_congruent"
     ],
-    "combined_with": [
-      {
-        "game_type": "hold_state",
-        "how": "throughout",
-        "note": "Gaze is held on the fixation target while the main game is played."
-      }
-    ],
     "variants": [
       {
         "variant_id": "hedvar_posner_spatial_cueing__original_form",
@@ -27517,13 +27342,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "A central fixation point with two marked peripheral locations, a cue (a peripheral flash) and a target at the cued or the other location."
       },
       {
@@ -27571,13 +27389,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Two marked locations that flash together as a cue, then a target in one of them."
       },
       {
@@ -27625,13 +27436,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "A cue naming a color or orientation, then a target with that feature or another.",
         "hed_process_ids": [
           "hed_feature_based_attention"
@@ -27682,13 +27486,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "Two elongated objects with a cue at one end of one, then a target at the same or another end.",
         "hed_process_ids": [
           "hed_object_based_attention"
@@ -27748,13 +27545,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "A sound from one side or a touch on one hand as the cue, then a visual target on either side.",
         "hed_process_ids": [
           "hed_auditory_perception",
@@ -27809,13 +27599,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "A cue at one place, then a target of one of two forms at the same or another place."
       }
     ],
@@ -31369,13 +31152,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "A field of moving dots, a variable proportion moving together in one direction and the rest at random."
       },
       {
@@ -31421,13 +31197,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "A field of dots at zero or low coherence with a brief 100 ms burst of coherent motion.",
         "candidates": [
           "cand_uncaptured__random_dot_kinematogram_task__pulse_paradigm"
@@ -31477,13 +31246,6 @@
             "fixed_time_trials"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "A field of dots in which the coherent motion goes in one of four or more directions."
       }
     ],
@@ -41801,13 +41563,6 @@
             "older_adults"
           ]
         },
-        "combined_with": [
-          {
-            "game_type": "hold_state",
-            "how": "throughout",
-            "note": "Gaze is held on the fixation target while the main game is played."
-          }
-        ],
         "material": "A brief central target, a car or a truck, followed by a mask."
       },
       {

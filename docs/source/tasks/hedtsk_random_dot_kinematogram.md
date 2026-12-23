@@ -58,7 +58,6 @@ Every variation listed here also has, beyond the base form:
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-random-dots">random dots</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played)
 
 ```{list-table}
 :widths: 20 40 40
@@ -88,8 +87,8 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Active condition: numerosity judgment followed by a confidence rating (dataset task label main): new task, compared with the base form; 11 differences (draft model)
-- [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Simultaneous choice and confidence condition (follow-up experiment 1): new task, compared with the base form; 4 differences (draft model)
+- [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Active condition: numerosity judgment followed by a confidence rating (dataset task label main): new task, compared with the base form; 10 differences (draft model)
+- [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Simultaneous choice and confidence condition (follow-up experiment 1): new task, compared with the base form; 3 differences (draft model)
 
 ## Key references
 
