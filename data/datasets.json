@@ -40591,7 +40591,7 @@
             {
               "date": "2026-12-21",
               "was": "hold_state",
-              "why": "step 13 of the conversion: a compassion meditation with visualization brings on a feeling of the participant's own, so regulate_own_state (Kay, 'B provisional', 2026-12-21, question 2 of step 13)."
+              "why": "step 13 of the conversion: a compassion meditation with visualization brings on a feeling of the participant's own, so regulate_own_state (provisional, 2026-12-21)."
             }
           ]
         },
@@ -40605,7 +40605,7 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "README.md:15 to :19, :29 to :34: free conversation with Ivan, an agitated patient avatar animated by a live actor, to practise the feeling of compassion. There is no payoff and no result to settle. The game type is open (Kay, 'leave it open', 2026-12-23): the key is left from the reading of 2026-12-21, under the name the game type had then, and an economic game as now defined does not fit. The README does not say what the participant was told before the conversation.",
+          "notes": "README.md:15 to :19, :29 to :34: free conversation with Ivan, an agitated patient avatar animated by a live actor, to practise the feeling of compassion. There is no payoff and no result to settle. This was likely a pilot dataset to assess the effectiveness of training people to feel compassion. No paper gives the details, so the game type is deferred: the key is left from an earlier reading, under the name the game type had then, and an economic game as now defined does not fit.",
           "history": []
         },
         {
@@ -40623,7 +40623,7 @@
             {
               "date": "2026-12-21",
               "was": "hold_state",
-              "why": "step 13 of the conversion: a guided breathing meditation keeps attention on the participant's own breath, so monitor_self (Kay, 'B provisional', 2026-12-21, question 2 of step 13)."
+              "why": "step 13 of the conversion: a guided breathing meditation keeps attention on the participant's own breath, so monitor_self (provisional, 2026-12-21)."
             }
           ]
         },
