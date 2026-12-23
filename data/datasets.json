@@ -27370,7 +27370,7 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Continuous rally play fits keep_control; play against a human could be read as play_economic_game.",
+          "notes": "Continuous rally play fits keep_control; play against a human is a contest of skill, which stays its ordinary game.",
           "history": [
             {
               "date": "2026-12-21",
@@ -34240,13 +34240,7 @@
       "tasks": [
         {
           "does": "Participants play a real multiplayer online battle arena (MOBA) video game against other players, steering a character continuously; kills, deaths, victory and defeat are marked.",
-          "game_type": "play_economic_game",
-          "combined_with": [
-            {
-              "game_type": "keep_control",
-              "how": "throughout"
-            }
-          ],
+          "game_type": "keep_control",
           "where": "the game recordings",
           "basis": "first_pass",
           "confidence": "medium",
@@ -34263,6 +34257,11 @@
               "date": "2026-12-21",
               "was": "interact_with_agent; keep_control",
               "why": "step 10 of the conversion: the note named a second job under the same label; sessions, runs, blocks or parts that differ in a game are separate tasks (provisional); split, each with its own does and where."
+            },
+            {
+              "date": "2026-12-23",
+              "was": "play_economic_game; keep_control",
+              "why": "a contest of skill is its ordinary game even when the opponents act on each other; an economic game is only one where the move the player chooses is what is measured (provisional, 2026-12-23)."
             }
           ]
         },

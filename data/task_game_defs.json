@@ -609,7 +609,7 @@
       "game_type": "play_economic_game",
       "name": "Play an economic game",
       "what_the_player_does": "Each player makes a move, and the moves set what each player gets.",
-      "boundary": "The other player, real or said to be real, has an outcome of their own at stake; a player who cannot answer the move, as the receiver in the Dictator Game, still has one. What is at stake may be money, points or a bare win. If the players settle one shared result and no player has an outcome of their own, the game is Decide together. A contest on an ordinary task, where the better performance wins, is that task with its motivators, not this game.",
+      "boundary": "The other player, real or said to be real, has an outcome of their own at stake; a player who cannot answer the move, as the receiver in the Dictator Game, still has one. What is at stake may be money, points or a bare win. If the players settle one shared result and no player has an outcome of their own, the game is Decide together. What is measured is the move a player chooses. A contest of skill, where the better performance wins, is its ordinary game with its motivators, not this game, even when the opponents act on each other.",
       "rules": [
         {
           "rule": "exit_option",
