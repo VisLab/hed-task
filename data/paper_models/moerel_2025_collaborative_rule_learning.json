@@ -112,9 +112,9 @@
       ],
       "summary": "The two partners see the same 16 striped images on their own screens and, talking freely and sharing one cursor, drag the images into four groups of four. To make the groups they must pick two of the four ways the images differ and ignore the other two; both must approve the grouping before going on.",
       "game_type": {
-        "value": "",
+        "value": "decide_together",
         "basis": "inferred",
-        "fit": "none",
+        "fit": "exact",
         "evidence": [
           {
             "source": "paper",
@@ -137,9 +137,72 @@
             "quote": "This means that the stimulus sorting rules were indeed arbitrary, in that different pairs of individuals derived different sets of rules during the communication phase."
           }
         ],
-        "reasoning": "The partners jointly make an arbitrary grouping and must agree on it; nothing is paid and no grouping is correct. Play against another player needs a payoff that depends on the other player's move and a partner with a stake in the outcome; here there is no payoff at all, only an agreement to reach. Solve a puzzle needs an answer that has to be worked out, but any two of the four dimensions give a valid grouping, so there is nothing to solve beyond choosing. The other game types do not describe a joint choice. No game type covers two people cooperating to reach an agreement, so the value is left empty; see not_in_vocabulary."
+        "reasoning": "The two partners settle one grouping of the 16 images between them, talking and moving the images on one shared display, and both must approve it: one result, settled in the exchange, so Decide together. No player has an outcome of their own - nothing is paid and the grouping belongs to the pair - so it is not Play an economic game. Nothing is fixed beforehand that the partner only times, so it is not Make a movement. Solve a puzzle needs an answer that has to be worked out, but any two of the four dimensions give a valid grouping, so there is nothing to solve beyond choosing."
       },
-      "rules": {},
+      "rules": {
+        "exchange": {
+          "value": "free_talk",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Participants were allowed to talk to each other during this part. They could both move the stimuli and were able to observe the movements of the other person as their computer screens showed identical displays."
+            }
+          ],
+          "reasoning": "The partners may talk throughout the sorting. They also move the same images on a shared display, but talk is allowed, so the exchange is not signals only."
+        },
+        "settled_by": {
+          "value": "all_approve",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
+            },
+            {
+              "source": "paper",
+              "where": "Results 2.1, Commonly agreed-upon rules and behavioral alignment",
+              "quote": "They saw identical screens and shared a cursor, which means they could both drag and drop the stimuli and observe the movements of the other participant. Both participants had to agree on the arbitrary rules before continuing the task."
+            }
+          ],
+          "reasoning": "Both partners must confirm the grouping before the task goes on; neither gives it alone."
+        },
+        "correct_result": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "To do this task, participants had to select two of the stimulus dimensions while ignoring the other two dimensions."
+            },
+            {
+              "source": "paper",
+              "where": "Results 2.1, Commonly agreed-upon rules and behavioral alignment",
+              "quote": "This means that the stimulus sorting rules were indeed arbitrary, in that different pairs of individuals derived different sets of rules during the communication phase."
+            }
+          ],
+          "reasoning": "Any two of the four dimensions give a valid grouping, and the pairs chose different ones; the grouping is not checked against a correct one. The paper does not say this in the instructions; the authors call the rules arbitrary. That the grouping must use two dimensions is in the procedure."
+        },
+        "partner": {
+          "value": "human",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3, Stimuli and experiment procedure",
+              "quote": "The two participants in the pair were seated back-to-back, each facing a computer screen showing the same visual input."
+            }
+          ],
+          "reasoning": "The other player is the second participant of the pair, in the same room."
+        }
+      },
       "answers": [
         {
           "game_answer": {
@@ -204,7 +267,7 @@
             ],
             "reasoning": "The instructions say how to answer."
           },
-          "note": "Each of the 16 images is put in one of four groups; the two partners give one grouping, which both approve."
+          "note": "Each of the 16 images is put in one of four groups; the two partners give one grouping."
         }
       ],
       "motivators": {
@@ -517,7 +580,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task has two people agree on a grouping together. Wisconsin Card Sorting also sorts cards by one of several dimensions, but there the rule is hidden and learned from feedback by one person."
+        "note": "No catalog task has two people agree on a grouping together, and no catalog task is of the game type decide_together. Wisconsin Card Sorting also sorts cards by one of several dimensions, but there the rule is hidden and learned from feedback by one person."
       },
       "processes": [
         {
@@ -577,26 +640,15 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "game_type",
+          "part": "",
           "name": "",
-          "proposed": "agree_with_partner",
-          "description": "Two or more players work together, usually talking, to produce one joint answer, choice or product that all must accept. Nothing is won or lost and no answer is correct; what is measured is what they agree on and how they reach it. Differs from Play against another player, where each player's payoff depends on the other's move.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "Participants were allowed to talk to each other during this part. They could both move the stimuli and were able to observe the movements of the other person as their computer screens showed identical displays."
-            },
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
-            }
-          ],
+          "proposed": "",
+          "description": "",
+          "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The game type is empty, because no game type covers two people who reach an agreement together: nothing is paid and no grouping is correct (proposed value of the game type: agree_with_partner). With no game type there are no rule answers. The list of answers says that the 16 images are put into four groups and that both partners approve the grouping, but not that each group holds four images or that this takes two of the four ways the images differ; that is only in the procedure and the settings.",
+      "game_model_limits": "The rules say that the partners talk freely, that both approve the grouping and that no grouping is correct, but not that the grouping is bound by a form: four groups of four, made by choosing two of the four ways the images differ; that is only in the procedure and the settings. The rules do not say that the partners also move the images on one shared display while they talk. The rules of Decide together are drawn from few tasks and are provisional.",
       "notes": "The paper does not say how long the sorting took, what the partners were told beyond the instruction to sort together, what pointing device moved the shared cursor, or whether the partners could see each other (they sat back to back). The EEG of this part was recorded but not analyzed."
     },
     {
@@ -626,7 +678,7 @@
             "quote": "Both participants in the pair were asked to respond. Participants used 4 buttons on a QWERTY keyboard to respond, marked with white dots."
           }
         ],
-        "reasoning": "Each partner applies the grouping rule to the image in front of them and responds; the answer depends only on the image and the rule. The partner does not change which answer is correct and nothing is paid, so it is not Play against another player; the cooperation is recorded in the social_aspect facet and the joint feedback."
+        "reasoning": "Each partner applies the grouping rule to the image in front of them and responds; the answer depends only on the image and the rule. The partner does not change which answer is correct and nothing is paid, so it is not Play an economic game; the cooperation is recorded in the social_aspect facet and the joint feedback."
       },
       "rules": {
         "competitor": {
@@ -695,9 +747,9 @@
           "reasoning": ""
         },
         "rule_source": {
-          "value": "",
+          "value": "chosen_by_player",
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -710,7 +762,7 @@
               "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
             }
           ],
-          "reasoning": "The rule is neither told to the players by the experimenter nor worked out from feedback: the two partners made it up themselves in Part 1 and agreed on it. instructed (the player is told the rule) is the closest value but does not mean this, so the value is left empty; see not_in_vocabulary."
+          "reasoning": "The rule is neither told to the players by the experimenter nor worked out from feedback: the two partners made it up themselves in Part 1 and agreed on it."
         },
         "rule_stability": {
           "value": "fixed",
@@ -1398,26 +1450,15 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule",
-          "name": "rule_source",
-          "proposed": "agreed_with_partner",
-          "description": "The rule was made up by the players themselves, together, before the task, and the task checks responses against it. Neither told by the experimenter nor learned from feedback.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
-            },
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
-            }
-          ],
+          "part": "",
+          "name": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rule is one the two partners made up together in Part 1, which is neither told by the experimenter nor learned from feedback, so the model gives no value for where the rule comes from (proposed value of the rule rule_source: agreed_with_partner). The key for each group changes on every trial, which delays the response, and that has no value in the vocabulary and is only in the procedure. The model also does not say that the feedback is for the pair.",
+      "game_model_limits": "The rule source says that the players made the rule up, but not that the two partners made it together in an earlier part, Part 1. The key for each group changes on every trial, which delays the response, and that has no value in the vocabulary and is only in the procedure. The model also does not say that the feedback is for the pair.",
       "notes": "Not stated: the instructions on speed or accuracy, any practice trials, and how often responses timed out. The per-trial random key mapping, which delays the motor response until after the analyzed 0-1000 ms window, has no rule in the vocabulary; it is described in the procedure. The intended role of the joint feedback as a reinforcer is not discussed. Timing: stimulus duration 100 ms; onset to onset 1000 ms (image onset to response-mapping screen); response deadline 1000 ms."
     },
     {

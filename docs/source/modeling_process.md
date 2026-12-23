@@ -41,7 +41,7 @@ as in a dual n-back, are one game, not two.
 
 ### 2. Choose the game type
 
-Read the "How to tell" sentence of each of the eighteen
+Read the "How to tell" sentence of each of the nineteen
 [game types](task_model.md#game-type) and choose the one that is true of the main game.
 The type follows from what the player does and what is scored, not from the construct
 the authors study. The questions that separate the types most often are these:
@@ -54,7 +54,8 @@ the authors study. The questions that separate the types most often are these:
   (Respond under a rule), by material the player studied earlier (Study, then be
   tested), or must it be worked out (Solve a puzzle)?
 - Is no option correct, and do the options differ in what they pay (Choose for a
-  payoff)? Does the payoff depend on another player (Play against another player)?
+  payoff)? Do the moves of the players set what each of them gets (Play an economic
+  game), or do two or more players settle one result between them (Decide together)?
 - Is the movement itself, or the path through a space, what is measured (Make a
   movement, Find the way)?
 

@@ -181,6 +181,10 @@
             {
               "value": "hidden_regularity",
               "definition": "A sequence or layout repeats and the player is not told."
+            },
+            {
+              "value": "chosen_by_player",
+              "definition": "The player, alone or with partners, makes up the rule."
             }
           ]
         },
@@ -602,10 +606,10 @@
       ]
     },
     {
-      "game_type": "interact_with_agent",
-      "name": "Play against another player",
-      "what_the_player_does": "The player makes a move whose payoff depends on what another player does.",
-      "boundary": "Another player, real or said to be real, has a stake in the outcome.",
+      "game_type": "play_economic_game",
+      "name": "Play an economic game",
+      "what_the_player_does": "Each player makes a move, and the moves set what each player gets.",
+      "boundary": "The other player, real or said to be real, has an outcome of their own at stake; a player who cannot answer the move, as the receiver in the Dictator Game, still has one. What is at stake may be money, points or a bare win. If the players settle one shared result and no player has an outcome of their own, the game is Decide together. A contest on an ordinary task, where the better performance wins, is that task with its motivators, not this game.",
       "rules": [
         {
           "rule": "exit_option",
@@ -717,6 +721,78 @@
             {
               "value": "multiplied",
               "definition": "What one player sends is multiplied before the other receives it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_type": "decide_together",
+      "name": "Decide together",
+      "what_the_player_does": "Two or more players settle one answer, choice or product between them by exchanging proposals, in talk or by signals.",
+      "boundary": "No player has an outcome of their own: the result belongs to all of them, and what the result is, is settled in the exchange. If each player's part is fixed beforehand by a score, a beat or a rule and the others only set the timing, the game is Make a movement. If the moves set a separate outcome for each player, the game is Play an economic game. A person who does not act back is material, not a partner. A task with content of its own that is answered jointly, such as a list a group recalls together, keeps its own game as the main game and has Decide together as a combined game.",
+      "rules": [
+        {
+          "rule": "exchange",
+          "question": "How do the players exchange proposals?",
+          "default": "free_talk",
+          "values": [
+            {
+              "value": "free_talk",
+              "definition": "The players talk freely."
+            },
+            {
+              "value": "signals_only",
+              "definition": "The players exchange gestures, marks or moves on a shared display, without talking."
+            }
+          ]
+        },
+        {
+          "rule": "settled_by",
+          "question": "How is the result settled?",
+          "default": "all_approve",
+          "values": [
+            {
+              "value": "all_approve",
+              "definition": "Every player must accept the result."
+            },
+            {
+              "value": "one_decides",
+              "definition": "One player gives the result after the exchange."
+            }
+          ]
+        },
+        {
+          "rule": "correct_result",
+          "question": "Is there a correct result?",
+          "default": "none",
+          "values": [
+            {
+              "value": "none",
+              "definition": "Any result the players accept is valid."
+            },
+            {
+              "value": "exists",
+              "definition": "The result can be right or wrong, as in a joint judgment of a stimulus or a joint solution of a problem."
+            }
+          ]
+        },
+        {
+          "rule": "partner",
+          "question": "Who are the other players?",
+          "default": "human",
+          "values": [
+            {
+              "value": "human",
+              "definition": "A person, real or said to be real."
+            },
+            {
+              "value": "computer",
+              "definition": "A computer, known by the player to be one."
+            },
+            {
+              "value": "group",
+              "definition": "A group of people."
             }
           ]
         }
@@ -880,6 +956,10 @@
             {
               "value": "externally_paced",
               "definition": "A beat, a moving belt or a running prompt sets the rate throughout."
+            },
+            {
+              "value": "partner_paced",
+              "definition": "A partner who moves at the same time sets the timing: each player fits the movement to the other's."
             },
             {
               "value": "fastest_possible",
@@ -1714,7 +1794,8 @@
         "respond_to_rule",
         "study_then_test",
         "choose_for_payoff",
-        "interact_with_agent",
+        "play_economic_game",
+        "decide_together",
         "solve_problem",
         "answer_questionnaire",
         "assess_own_state"

@@ -4096,12 +4096,6 @@
         {
           "does": "Plays Brain Invaders with a partner: symbols flash in groups of six and the two players attend to the target alien together to destroy it.",
           "game_type": "respond_to_rule",
-          "combined_with": [
-            {
-              "game_type": "interact_with_agent",
-              "how": "throughout"
-            }
-          ],
           "where": "the collaboration condition",
           "basis": "same_kind",
           "same_kind_as": {
@@ -4122,6 +4116,11 @@
               "date": "2026-12-21",
               "was": "respond_to_rule; interact_with_agent",
               "why": "step 10 of the conversion: sessions, runs, blocks or parts that differ in a game are separate tasks (Kay, 'B with D provisional'); split, each with its own does and where."
+            },
+            {
+              "date": "2026-12-23",
+              "was": "respond_to_rule; interact_with_agent",
+              "why": "the two players attend to the same target at once; they exchange nothing and neither has an outcome of their own, so the partner is not a second game (Kay's answers of 2026-12-23 on tasks with another person; call of the overseeing session)."
             }
           ]
         }
@@ -18545,7 +18544,7 @@
       "tasks": [
         {
           "does": "During DBS surgery the participant plays a social ultimatum game, accepting or rejecting monetary splits offered by other players.",
-          "game_type": "interact_with_agent",
+          "game_type": "play_economic_game",
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_ultimatum_game",
@@ -23873,7 +23872,7 @@
       "tasks": [
         {
           "does": "Plays the Ultimatum Game as responder (accept or reject offered splits) and as proposer (offer a split), three blocks of 30 rounds per role.",
-          "game_type": "interact_with_agent",
+          "game_type": "play_economic_game",
           "basis": "same_kind",
           "same_kind_as": {
             "hedtsk_id": "hedtsk_ultimatum_game",
@@ -27371,7 +27370,7 @@
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "Continuous rally play fits keep_control; play against a human could be read as interact_with_agent.",
+          "notes": "Continuous rally play fits keep_control; play against a human could be read as play_economic_game.",
           "history": [
             {
               "date": "2026-12-21",
@@ -34241,7 +34240,7 @@
       "tasks": [
         {
           "does": "Participants play a real multiplayer online battle arena (MOBA) video game against other players, steering a character continuously; kills, deaths, victory and defeat are marked.",
-          "game_type": "interact_with_agent",
+          "game_type": "play_economic_game",
           "combined_with": [
             {
               "game_type": "keep_control",
@@ -40598,7 +40597,7 @@
         },
         {
           "does": "In a VR clinic converses freely with Ivan, an agitated patient avatar voiced by a live actor, practising compassion.",
-          "game_type": "interact_with_agent",
+          "game_type": "play_economic_game",
           "author_task_names": [
             "ivan"
           ],
@@ -42401,17 +42400,22 @@
       "tasks": [
         {
           "does": "Two participants together play a duet or a constant-pitch sequence on electronic music boxes, keeping in time with each other, then each rates the sense of joint agency from 1 to 7.",
-          "game_type": "interact_with_agent",
+          "game_type": "produce_movement",
           "basis": "first_pass",
           "confidence": "medium",
           "read_from": "nemar_mirror_2026_10_13",
           "checked": false,
-          "notes": "README.md:73 to :156: 8 tone sequences (4 duets, 4 constant-pitch), 5 joint trials each; synchronization is measured as the asynchrony between the two players' notes; each player rates joint agency from 1 to 7 after every trial (an extra answer). There is no payoff; the stake is the shared performance.",
+          "notes": "README.md:73 to :156: 8 tone sequences (4 duets, 4 constant-pitch), 5 joint trials each; synchronization is measured as the asynchrony between the two players' notes; each player rates joint agency from 1 to 7 after every trial (an extra answer). Each player's part is fixed beforehand and the partner sets the timing (pacing partner_paced).",
           "history": [
             {
               "date": "2026-12-21",
               "was": "produce_movement",
               "why": "step 13 of the conversion: the partner's live timing sets what the player does next and the two share the outcome, so interact_with_agent (Kay, 'A. provisional', 2026-12-21, question 3 of step 13)."
+            },
+            {
+              "date": "2026-12-23",
+              "was": "interact_with_agent",
+              "why": "coordinated action is the movement game played with a partner, not a game type (Kay, 'B provisional', 2026-12-23); interact_with_agent was renamed play_economic_game the same day and needs an outcome of each player's own."
             }
           ]
         }
@@ -44478,7 +44482,7 @@
       "tasks": [
         {
           "does": "Plays a prisoner's dilemma in a group of three and decides whether to cooperate or defect.",
-          "game_type": "interact_with_agent",
+          "game_type": "play_economic_game",
           "author_task_names": [
             "pddecision"
           ],
@@ -44491,7 +44495,7 @@
         },
         {
           "does": "Sees the outcome of the prisoner's dilemma round played with two other players.",
-          "game_type": "interact_with_agent",
+          "game_type": "play_economic_game",
           "author_task_names": [
             "pdfeedback"
           ],

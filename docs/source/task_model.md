@@ -34,7 +34,7 @@ not say which mental processes the task engages, which is the job of
 
 | Part | The question it answers | How it is recorded |
 |---|---|---|
-| [Game type](#game-type) | What kind of game is the player playing? | One of eighteen types |
+| [Game type](#game-type) | What kind of game is the player playing? | One of nineteen types |
 | [Game rules](#game-rules) | How is this game played? | An answer to every rule question of the game type; a page shows only the answers that differ from the default |
 | [Game motivators](#game-motivators) | Why does the player try? | Answers to five questions, the same for every game type |
 | [Game phases](#game-phases) | Does the game have parts beyond its own structure? | A list of phase names, usually empty |
@@ -43,7 +43,7 @@ not say which mental processes the task engages, which is the job of
 (game-type)=
 ### Game type
 
-The game type says what the player is doing. There are eighteen, and every task has exactly
+The game type says what the player is doing. There are nineteen, and every task has exactly
 one. Each type has a sentence that tells it from the others, given in the "How to tell"
 column: a task is of that type when the sentence is true of it.
 

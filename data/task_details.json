@@ -5590,7 +5590,7 @@
       ],
       "comparison": "Amounts given when the recipient, the audience or the origin of the sum differ, against giving nothing."
     },
-    "game_type": "interact_with_agent",
+    "game_type": "play_economic_game",
     "rules": {
       "other_player_move": "none"
     },
@@ -11348,7 +11348,7 @@
         },
         "combined_with": [
           {
-            "game_type": "interact_with_agent",
+            "game_type": "play_economic_game",
             "how": "chained",
             "note": "The belief worked out decides the move against an opponent."
           }
@@ -27854,7 +27854,7 @@
       ],
       "comparison": "Cooperating against defecting, when the payoffs make defection individually tempting but mutual cooperation better for all."
     },
-    "game_type": "interact_with_agent",
+    "game_type": "play_economic_game",
     "motivators": {
       "incentive": [
         "outcome"
@@ -39746,7 +39746,7 @@
       ],
       "comparison": "Amounts sent, and returned, when the partner, the information about the partner or the number of rounds differ, against sending nothing."
     },
-    "game_type": "interact_with_agent",
+    "game_type": "play_economic_game",
     "rules": {
       "transfer_transformation": "multiplied"
     },
@@ -40855,7 +40855,7 @@
       ],
       "comparison": "Rejection of unfair offers against rejection of fair offers, or offers made under different conditions of partner, information or role."
     },
-    "game_type": "interact_with_agent",
+    "game_type": "play_economic_game",
     "rules": {
       "other_player_move": "accept_or_reject"
     },

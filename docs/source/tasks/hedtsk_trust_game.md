@@ -14,13 +14,13 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: An investor receives a sum of money and chooses how much to send to a trustee. The amount sent is multiplied, and the trustee decides how much to send back to the investor.
 - Compares: Amounts sent, and returned, when the partner, the information about the partner or the number of rounds differ, against sending nothing.
-- Game type: <a href="vocabulary.html#game-interact-with-agent">Play against another player</a>
-- Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-- Other player move: <a href="vocabulary.html#rule-interact-with-agent-other-player-move-same-choice">same choice</a>
-- Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
-- Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
+- Game type: <a href="vocabulary.html#game-play-economic-game">Play an economic game</a>
+- Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+- Other player move: <a href="vocabulary.html#rule-play-economic-game-other-player-move-same-choice">same choice</a>
+- Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+- Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
 - Repetition: Depends on the variation
-- Transfer transformation: <a href="vocabulary.html#rule-interact-with-agent-transfer-transformation-multiplied">multiplied</a>
+- Transfer transformation: <a href="vocabulary.html#rule-play-economic-game-transfer-transformation-multiplied">multiplied</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
 - Sign: Depends on the variation
 - Earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
@@ -78,35 +78,35 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-anonymous-vs-face-to-face"></span>Anonymous vs. Face-to-Face
   - Players either learn nothing about each other or meet, see a photograph or talk over video before playing.
   - - Compares: Amounts sent to anonymous partners against amounts sent to partners who were seen or met.
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. The investor's answer: how much to send.
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. The trustee's answer: how much to send back.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 * - <span id="variation-one-shot-trust-game"></span>One-Shot Trust Game
   - An investor is given a sum of money, sends any part of it to an anonymous trustee, and the amount sent is multiplied, typically tripled. The trustee then decides how much to send back. The game is played once.
   - - Compares: Amounts sent against keeping the whole sum, and amounts returned against keeping the whole multiplied amount.
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. The investor's answer: how much to send.
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. The trustee's answer: how much to send back.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-one-shot-vs-repeated"></span>One-Shot vs. Repeated
   - The exchange is repeated with the same partner over several rounds, with each return shown, instead of being played once with a stranger.
   - - Compares: Amounts sent as rounds proceed against amounts sent in a single one-shot exchange.
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-iterated">iterated</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 * - <span id="variation-partner-selection-trust-game"></span>Partner Selection Trust Game
   - The investor first chooses which of several possible trustees to play with, using information about them, and then plays the usual game with that trustee.
   - - Compares: Amounts sent to the trustee the investor chose against amounts sent to a trustee assigned at random.
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. Which trustee to play with.
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. How much to send to the chosen trustee.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-social-identity-manipulation"></span>Social Identity Manipulation
   - The investor is told that the trustee belongs to the investor's own group or to another group, and then plays the usual game.
   - - Compares: Amounts sent to trustees of the investor's own group against amounts sent to trustees of another group.
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
     - Also engages: [In-group/out-group processing](../processes/social_cognition_and_strategic_social_choice.md#hed-in-group-out-group-processing)

@@ -18,7 +18,8 @@ own anchor, which the task pages link to. The source files are
 | <span id="game-study-then-test"></span>`study_then_test` | Study, then be tested | The player takes material in, holds it over an interval, then shows what they kept. | There is material to keep and a later test of it, even when the interval is a second. |
 | <span id="game-recall-from-life"></span>`recall_from_life` | Recall from life | The player is given a cue and asked to remember an event or a fact from their own life; what they recall is described and scored, or held in mind while the recording runs. | The player remembers something from their own life, not something the experimenter gave them to learn. If the experimenter presented the material, even days earlier, the game is Study, then be tested. The answer is about the past; if the player is asked how they are right now, the game is Assess your own state. The player is asked to remember, not to imagine; if the player is asked to picture a future event or a fictitious one, the game is Imagine performing an action. |
 | <span id="game-choose-for-payoff"></span>`choose_for_payoff` | Choose for a payoff | The player picks an option, sees what it pays or whether it was right, and picks again. | No option is correct by instruction; the options differ in what they pay. |
-| <span id="game-interact-with-agent"></span>`interact_with_agent` | Play against another player | The player makes a move whose payoff depends on what another player does. | Another player, real or said to be real, has a stake in the outcome. |
+| <span id="game-play-economic-game"></span>`play_economic_game` | Play an economic game | Each player makes a move, and the moves set what each player gets. | The other player, real or said to be real, has an outcome of their own at stake; a player who cannot answer the move, as the receiver in the Dictator Game, still has one. What is at stake may be money, points or a bare win. If the players settle one shared result and no player has an outcome of their own, the game is Decide together. A contest on an ordinary task, where the better performance wins, is that task with its motivators, not this game. |
+| <span id="game-decide-together"></span>`decide_together` | Decide together | Two or more players settle one answer, choice or product between them by exchanging proposals, in talk or by signals. | No player has an outcome of their own: the result belongs to all of them, and what the result is, is settled in the exchange. If each player's part is fixed beforehand by a score, a beat or a rule and the others only set the timing, the game is Make a movement. If the moves set a separate outcome for each player, the game is Play an economic game. A person who does not act back is material, not a partner. A task with content of its own that is answered jointly, such as a list a group recalls together, keeps its own game as the main game and has Decide together as a combined game. |
 | <span id="game-solve-problem"></span>`solve_problem` | Solve a puzzle | The player works out an answer or a sequence of moves. | The answer has to be worked out; it cannot be read off the stimulus by a rule. |
 | <span id="game-produce-movement"></span>`produce_movement` | Make a movement | The player carries out or learns a movement pattern. | The movement is the point of the task, not a way to express a choice: the movement, or the brain activity that goes with it, is what is measured. |
 | <span id="game-imagine-action"></span>`imagine_action` | Imagine performing an action | On a cue, the player imagines performing an action - moving, speaking, or picturing a scene or an event - and makes no movement or sound. | The player imagines the action and makes no movement or sound; if the movement is really made, the game is Make a movement. The player imagines and does not work anything out; working out a sum or a count in the head is calculating, not imagining, and the game is Solve a puzzle. The player imagines on a cue each time; if one state is kept through the whole recording with no cues, the game is Hold a state. If the player is asked to describe or rate what the player imagined, the game is still Imagine performing an action, and the description or rating is recorded as an extra answer. |
@@ -105,6 +106,7 @@ Rules of the game type `respond_to_rule`.
 |---|---|
 | <span id="rule-respond-to-rule-rule-source-instructed"></span>`instructed` | The player is told the rule. |
 | <span id="rule-respond-to-rule-rule-source-hidden-regularity"></span>`hidden_regularity` | A sequence or layout repeats and the player is not told. |
+| <span id="rule-respond-to-rule-rule-source-chosen-by-player"></span>`chosen_by_player` | The player, alone or with partners, makes up the rule. |
 
 <span id="rule-respond-to-rule-rule-stability"></span>**Does the rule change during play?** Rule `rule_stability`, default `fixed`.
 
@@ -273,60 +275,93 @@ Rules of the game type `choose_for_payoff`.
 | <span id="rule-choose-for-payoff-tradeoff-amount-vs-delay"></span>`amount_vs_delay` | A bigger reward against a longer wait. |
 | <span id="rule-choose-for-payoff-tradeoff-rule-learning"></span>`rule_learning` | Finding out from feedback which features of the stimulus decide which option is right. |
 
-### Play against another player
+### Play an economic game
 
-Rules of the game type `interact_with_agent`.
+Rules of the game type `play_economic_game`.
 
-<span id="rule-interact-with-agent-exit-option"></span>**Can a player opt out?** Rule `exit_option`, default `none`.
-
-| Value | Definition |
-|---|---|
-| <span id="rule-interact-with-agent-exit-option-none"></span>`none` | The player cannot leave the game. |
-| <span id="rule-interact-with-agent-exit-option-available"></span>`available` | The player can leave the game, usually at a cost, without the other player learning of it. |
-
-<span id="rule-interact-with-agent-move-order"></span>**In what order?** Rule `move_order`, default `sequential`.
+<span id="rule-play-economic-game-exit-option"></span>**Can a player opt out?** Rule `exit_option`, default `none`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-interact-with-agent-move-order-sequential"></span>`sequential` | The players move in turn and the second sees the first move. |
-| <span id="rule-interact-with-agent-move-order-simultaneous"></span>`simultaneous` | The players move at the same time, without seeing the other's move. |
+| <span id="rule-play-economic-game-exit-option-none"></span>`none` | The player cannot leave the game. |
+| <span id="rule-play-economic-game-exit-option-available"></span>`available` | The player can leave the game, usually at a cost, without the other player learning of it. |
 
-<span id="rule-interact-with-agent-other-player-move"></span>**What does the other player decide?** Rule `other_player_move`, default `same_choice`.
-
-| Value | Definition |
-|---|---|
-| <span id="rule-interact-with-agent-other-player-move-same-choice"></span>`same_choice` | The other player makes the same kind of move as the first: cooperate or defect, an amount to give or to return, a hand in Rock-Paper-Scissors. |
-| <span id="rule-interact-with-agent-other-player-move-accept-or-reject"></span>`accept_or_reject` | The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing. |
-| <span id="rule-interact-with-agent-other-player-move-none"></span>`none` | The other player only receives and makes no move. |
-
-<span id="rule-interact-with-agent-partner"></span>**Who is the other player?** Rule `partner`, default `human`.
+<span id="rule-play-economic-game-move-order"></span>**In what order?** Rule `move_order`, default `sequential`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-interact-with-agent-partner-human"></span>`human` | A person, real or said to be real. |
-| <span id="rule-interact-with-agent-partner-computer"></span>`computer` | A computer, known by the player to be one. |
-| <span id="rule-interact-with-agent-partner-group"></span>`group` | A group of people. |
+| <span id="rule-play-economic-game-move-order-sequential"></span>`sequential` | The players move in turn and the second sees the first move. |
+| <span id="rule-play-economic-game-move-order-simultaneous"></span>`simultaneous` | The players move at the same time, without seeing the other's move. |
 
-<span id="rule-interact-with-agent-players-acting"></span>**Who makes a move?** Rule `players_acting`, default `both`.
-
-| Value | Definition |
-|---|---|
-| <span id="rule-interact-with-agent-players-acting-both"></span>`both` | Two players. |
-| <span id="rule-interact-with-agent-players-acting-several"></span>`several` | More than two players. |
-
-<span id="rule-interact-with-agent-repetition"></span>**Is the game played once or repeatedly?** Rule `repetition`, default `one_shot`.
+<span id="rule-play-economic-game-other-player-move"></span>**What does the other player decide?** Rule `other_player_move`, default `same_choice`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-interact-with-agent-repetition-one-shot"></span>`one_shot` | The game is played once with a given partner. |
-| <span id="rule-interact-with-agent-repetition-iterated"></span>`iterated` | The game is played repeatedly with the same partner. |
+| <span id="rule-play-economic-game-other-player-move-same-choice"></span>`same_choice` | The other player makes the same kind of move as the first: cooperate or defect, an amount to give or to return, a hand in Rock-Paper-Scissors. |
+| <span id="rule-play-economic-game-other-player-move-accept-or-reject"></span>`accept_or_reject` | The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing. |
+| <span id="rule-play-economic-game-other-player-move-none"></span>`none` | The other player only receives and makes no move. |
 
-<span id="rule-interact-with-agent-transfer-transformation"></span>**Is what is sent changed on the way?** Rule `transfer_transformation`, default `none`.
+<span id="rule-play-economic-game-partner"></span>**Who is the other player?** Rule `partner`, default `human`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-interact-with-agent-transfer-transformation-none"></span>`none` | What one player sends is what the other receives. |
-| <span id="rule-interact-with-agent-transfer-transformation-multiplied"></span>`multiplied` | What one player sends is multiplied before the other receives it. |
+| <span id="rule-play-economic-game-partner-human"></span>`human` | A person, real or said to be real. |
+| <span id="rule-play-economic-game-partner-computer"></span>`computer` | A computer, known by the player to be one. |
+| <span id="rule-play-economic-game-partner-group"></span>`group` | A group of people. |
+
+<span id="rule-play-economic-game-players-acting"></span>**Who makes a move?** Rule `players_acting`, default `both`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-economic-game-players-acting-both"></span>`both` | Two players. |
+| <span id="rule-play-economic-game-players-acting-several"></span>`several` | More than two players. |
+
+<span id="rule-play-economic-game-repetition"></span>**Is the game played once or repeatedly?** Rule `repetition`, default `one_shot`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-economic-game-repetition-one-shot"></span>`one_shot` | The game is played once with a given partner. |
+| <span id="rule-play-economic-game-repetition-iterated"></span>`iterated` | The game is played repeatedly with the same partner. |
+
+<span id="rule-play-economic-game-transfer-transformation"></span>**Is what is sent changed on the way?** Rule `transfer_transformation`, default `none`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-economic-game-transfer-transformation-none"></span>`none` | What one player sends is what the other receives. |
+| <span id="rule-play-economic-game-transfer-transformation-multiplied"></span>`multiplied` | What one player sends is multiplied before the other receives it. |
+
+### Decide together
+
+Rules of the game type `decide_together`.
+
+<span id="rule-decide-together-exchange"></span>**How do the players exchange proposals?** Rule `exchange`, default `free_talk`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-decide-together-exchange-free-talk"></span>`free_talk` | The players talk freely. |
+| <span id="rule-decide-together-exchange-signals-only"></span>`signals_only` | The players exchange gestures, marks or moves on a shared display, without talking. |
+
+<span id="rule-decide-together-settled-by"></span>**How is the result settled?** Rule `settled_by`, default `all_approve`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-decide-together-settled-by-all-approve"></span>`all_approve` | Every player must accept the result. |
+| <span id="rule-decide-together-settled-by-one-decides"></span>`one_decides` | One player gives the result after the exchange. |
+
+<span id="rule-decide-together-correct-result"></span>**Is there a correct result?** Rule `correct_result`, default `none`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-decide-together-correct-result-none"></span>`none` | Any result the players accept is valid. |
+| <span id="rule-decide-together-correct-result-exists"></span>`exists` | The result can be right or wrong, as in a joint judgment of a stimulus or a joint solution of a problem. |
+
+<span id="rule-decide-together-partner"></span>**Who are the other players?** Rule `partner`, default `human`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-decide-together-partner-human"></span>`human` | A person, real or said to be real. |
+| <span id="rule-decide-together-partner-computer"></span>`computer` | A computer, known by the player to be one. |
+| <span id="rule-decide-together-partner-group"></span>`group` | A group of people. |
 
 ### Solve a puzzle
 
@@ -391,6 +426,7 @@ Rules of the game type `produce_movement`.
 | <span id="rule-produce-movement-pacing-self-paced"></span>`self_paced` | The player decides when to move, with or without a time window in which the movement must start. |
 | <span id="rule-produce-movement-pacing-cued-start"></span>`cued_start` | A signal starts each movement or run of movements; the player makes it at their own speed. |
 | <span id="rule-produce-movement-pacing-externally-paced"></span>`externally_paced` | A beat, a moving belt or a running prompt sets the rate throughout. |
+| <span id="rule-produce-movement-pacing-partner-paced"></span>`partner_paced` | A partner who moves at the same time sets the timing: each player fits the movement to the other's. |
 | <span id="rule-produce-movement-pacing-fastest-possible"></span>`fastest_possible` | As fast as the player can. |
 
 <span id="rule-produce-movement-selection"></span>**What decides which movement or target?** Rule `selection`, default `fixed`.
@@ -927,7 +963,7 @@ The answers a task asks of the player, one line for each answer. A line starts w
 
 **Which game types have a game answer?**
 
-- Always: <a href="#game-respond-to-rule">Respond under a rule</a>; <a href="#game-study-then-test">Study, then be tested</a>; <a href="#game-choose-for-payoff">Choose for a payoff</a>; <a href="#game-interact-with-agent">Play against another player</a>; <a href="#game-solve-problem">Solve a puzzle</a>; <a href="#game-answer-questionnaire">Answer a questionnaire</a>; <a href="#game-assess-own-state">Assess your own state</a>.
+- Always: <a href="#game-respond-to-rule">Respond under a rule</a>; <a href="#game-study-then-test">Study, then be tested</a>; <a href="#game-choose-for-payoff">Choose for a payoff</a>; <a href="#game-play-economic-game">Play an economic game</a>; <a href="#game-decide-together">Decide together</a>; <a href="#game-solve-problem">Solve a puzzle</a>; <a href="#game-answer-questionnaire">Answer a questionnaire</a>; <a href="#game-assess-own-state">Assess your own state</a>.
 - Sometimes: <a href="#game-monitor-self">Monitor yourself</a> (when the rule `answer_asked` is not `none`); <a href="#game-recall-from-life">Recall from life</a>; <a href="#game-imagine-action">Imagine performing an action</a>.
 - Never: <a href="#game-experience-passively">Experience passively</a>; <a href="#game-undergo-conditioning">Undergo conditioning</a>; <a href="#game-regulate-own-state">Regulate your own state</a>; <a href="#game-hold-state">Hold a state</a>; <a href="#game-be-observed">Be observed</a>; <a href="#game-produce-movement">Make a movement</a>; <a href="#game-keep-control">Keep control</a>; <a href="#game-navigate">Find the way</a>.
 

@@ -829,57 +829,61 @@ Base game `choose_for_payoff[contingency_stability=drifting,option_set=two_stage
 - <a href="hedtsk_two_stage_decision.html#variation-devaluation-manipulation">Devaluation Manipulation</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-devaluation">devaluation</a>, <a href="vocabulary.html#phase-test">test</a>
 - <a href="hedtsk_two_stage_decision.html#variation-two-stage-with-instructed-knowledge">Two-Stage with Instructed Knowledge</a>
 
-## Play against another player
+## Play an economic game
 
-The player makes a move whose payoff depends on what another player does. Game type <a href="vocabulary.html#game-interact-with-agent">interact with agent</a>; 4 tasks.
+Each player makes a move, and the moves set what each player gets. Game type <a href="vocabulary.html#game-play-economic-game">play economic game</a>; 4 tasks.
 
 ### [Dictator Game](hedtsk_dictator_game.md)
 
-Base game `interact_with_agent[other_player_move=none]`. *What does the other player decide?* The other player only receives and makes no move.
+Base game `play_economic_game[other_player_move=none]`. *What does the other player decide?* The other player only receives and makes no move.
 
 - <a href="hedtsk_dictator_game.html#variation-anonymous-one-shot-dictator-game">Anonymous One-Shot Dictator Game</a>
-- <a href="hedtsk_dictator_game.html#variation-double-dictator">Double Dictator</a> - another game: move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a> (base: sequential); other player move: <a href="vocabulary.html#rule-interact-with-agent-other-player-move-same-choice">same choice</a> (base: none)
+- <a href="hedtsk_dictator_game.html#variation-double-dictator">Double Dictator</a> - another game: move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a> (base: sequential); other player move: <a href="vocabulary.html#rule-play-economic-game-other-player-move-same-choice">same choice</a> (base: none)
 - <a href="hedtsk_dictator_game.html#variation-earned-vs-windfall-endowment">Earned vs. Windfall Endowment</a>
 - <a href="hedtsk_dictator_game.html#variation-audience-observation-effects">Audience/Observation Effects</a>
-- <a href="hedtsk_dictator_game.html#variation-n-person-dictator">N-Person Dictator</a> - another game: partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a> (base: human)
+- <a href="hedtsk_dictator_game.html#variation-n-person-dictator">N-Person Dictator</a> - another game: partner: <a href="vocabulary.html#rule-play-economic-game-partner-group">group</a> (base: human)
 - <a href="hedtsk_dictator_game.html#variation-charitable-giving-dictator">Charitable Giving Dictator</a>
-- <a href="hedtsk_dictator_game.html#variation-exit-option">Exit Option</a> - another game: exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a> (base: none)
+- <a href="hedtsk_dictator_game.html#variation-exit-option">Exit Option</a> - another game: exit option: <a href="vocabulary.html#rule-play-economic-game-exit-option-available">available</a> (base: none)
 
 ### [Prisoner's Dilemma](hedtsk_prisoners_dilemma.md)
 
-Base game `interact_with_agent[move_order=simultaneous]`. *In what order?* The players move at the same time, without seeing the other's move.
+Base game `play_economic_game[move_order=simultaneous]`. *In what order?* The players move at the same time, without seeing the other's move.
 
 - <a href="hedtsk_prisoners_dilemma.html#variation-one-shot-prisoner-s-dilemma">One-Shot Prisoner&#x27;s Dilemma</a>
-- <a href="hedtsk_prisoners_dilemma.html#variation-iterated-pd-repeated-games">Iterated PD (Repeated Games)</a> - another game: repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a> (base: one shot)
-- <a href="hedtsk_prisoners_dilemma.html#variation-sequential-pd">Sequential PD</a> - another game: move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a> (base: simultaneous)
-- <a href="hedtsk_prisoners_dilemma.html#variation-multiplayer-public-goods-version">Multiplayer/Public Goods Version</a> - another game: partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a> (base: human); players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a> (base: both); transfer transformation: <a href="vocabulary.html#rule-interact-with-agent-transfer-transformation-multiplied">multiplied</a> (base: none)
+- <a href="hedtsk_prisoners_dilemma.html#variation-iterated-pd-repeated-games">Iterated PD (Repeated Games)</a> - another game: repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-iterated">iterated</a> (base: one shot)
+- <a href="hedtsk_prisoners_dilemma.html#variation-sequential-pd">Sequential PD</a> - another game: move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a> (base: simultaneous)
+- <a href="hedtsk_prisoners_dilemma.html#variation-multiplayer-public-goods-version">Multiplayer/Public Goods Version</a> - another game: partner: <a href="vocabulary.html#rule-play-economic-game-partner-group">group</a> (base: human); players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-several">several</a> (base: both); transfer transformation: <a href="vocabulary.html#rule-play-economic-game-transfer-transformation-multiplied">multiplied</a> (base: none)
 - <a href="hedtsk_prisoners_dilemma.html#variation-pd-with-punishment-option">PD with Punishment Option</a>
-- <a href="hedtsk_prisoners_dilemma.html#variation-pd-against-computer-opponents">PD against Computer Opponents</a> - another game: partner: <a href="vocabulary.html#rule-interact-with-agent-partner-computer">computer</a> (base: human)
+- <a href="hedtsk_prisoners_dilemma.html#variation-pd-against-computer-opponents">PD against Computer Opponents</a> - another game: partner: <a href="vocabulary.html#rule-play-economic-game-partner-computer">computer</a> (base: human)
 - <a href="hedtsk_prisoners_dilemma.html#variation-pd-with-reputation-information">PD with Reputation Information</a>
 - <a href="hedtsk_prisoners_dilemma.html#variation-continuous-pd">Continuous PD</a>
-- <a href="hedtsk_prisoners_dilemma.html#variation-optional-prisoner-s-dilemma">Optional Prisoner&#x27;s Dilemma</a> - another game: exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a> (base: none)
+- <a href="hedtsk_prisoners_dilemma.html#variation-optional-prisoner-s-dilemma">Optional Prisoner&#x27;s Dilemma</a> - another game: exit option: <a href="vocabulary.html#rule-play-economic-game-exit-option-available">available</a> (base: none)
 
 ### [Trust Game](hedtsk_trust_game.md)
 
-Base game `interact_with_agent[transfer_transformation=multiplied]`. *Is what is sent changed on the way?* What one player sends is multiplied before the other receives it.
+Base game `play_economic_game[transfer_transformation=multiplied]`. *Is what is sent changed on the way?* What one player sends is multiplied before the other receives it.
 
 - <a href="hedtsk_trust_game.html#variation-one-shot-trust-game">One-Shot Trust Game</a>
-- <a href="hedtsk_trust_game.html#variation-one-shot-vs-repeated">One-Shot vs. Repeated</a> - another game: repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a> (base: one shot)
+- <a href="hedtsk_trust_game.html#variation-one-shot-vs-repeated">One-Shot vs. Repeated</a> - another game: repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-iterated">iterated</a> (base: one shot)
 - <a href="hedtsk_trust_game.html#variation-partner-selection-trust-game">Partner Selection Trust Game</a>
 - <a href="hedtsk_trust_game.html#variation-anonymous-vs-face-to-face">Anonymous vs. Face-to-Face</a>
 - <a href="hedtsk_trust_game.html#variation-social-identity-manipulation">Social Identity Manipulation</a>
 
 ### [Ultimatum Game](hedtsk_ultimatum_game.md)
 
-Base game `interact_with_agent[other_player_move=accept_or_reject]`. *What does the other player decide?* The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing.
+Base game `play_economic_game[other_player_move=accept_or_reject]`. *What does the other player decide?* The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing.
 
 - <a href="hedtsk_ultimatum_game.html#variation-one-shot-ultimatum-game">One-Shot Ultimatum Game</a>
-- <a href="hedtsk_ultimatum_game.html#variation-strategy-method">Strategy Method</a> - another game: move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a> (base: sequential)
-- <a href="hedtsk_ultimatum_game.html#variation-multi-round-ultimatum">Multi-Round Ultimatum</a> - another game: repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a> (base: one shot)
-- <a href="hedtsk_ultimatum_game.html#variation-third-party-punishment">Third-Party Punishment</a> - another game: players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a> (base: both)
-- <a href="hedtsk_ultimatum_game.html#variation-proposer-competition">Proposer Competition</a> - another game: players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a> (base: both)
+- <a href="hedtsk_ultimatum_game.html#variation-strategy-method">Strategy Method</a> - another game: move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a> (base: sequential)
+- <a href="hedtsk_ultimatum_game.html#variation-multi-round-ultimatum">Multi-Round Ultimatum</a> - another game: repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-iterated">iterated</a> (base: one shot)
+- <a href="hedtsk_ultimatum_game.html#variation-third-party-punishment">Third-Party Punishment</a> - another game: players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-several">several</a> (base: both)
+- <a href="hedtsk_ultimatum_game.html#variation-proposer-competition">Proposer Competition</a> - another game: players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-several">several</a> (base: both)
 - <a href="hedtsk_ultimatum_game.html#variation-anonymous-vs-identified-partners">Anonymous vs. Identified Partners</a>
 - <a href="hedtsk_ultimatum_game.html#variation-ultimatum-with-earned-vs-windfall-endowment">Ultimatum with Earned vs. Windfall Endowment</a>
+
+## Decide together
+
+Two or more players settle one answer, choice or product between them by exchanging proposals, in talk or by signals. Game type <a href="vocabulary.html#game-decide-together">decide together</a>; 0 tasks.
 
 ## Solve a puzzle
 
@@ -892,7 +896,7 @@ Base game `solve_problem[what_is_worked_out=mental_state]`. *What must the playe
 - <a href="hedtsk_false_belief.html#variation-unexpected-transfer-story">Unexpected-Transfer Story</a>
 - <a href="hedtsk_false_belief.html#variation-cartoon-story-vignette-tasks">Cartoon/Story Vignette Tasks</a>
 - <a href="hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a>
-- <a href="hedtsk_false_belief.html#variation-competitive-false-belief-deception">Competitive False Belief (Deception)</a> - another game: combined with <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (chained)
+- <a href="hedtsk_false_belief.html#variation-competitive-false-belief-deception">Competitive False Belief (Deception)</a> - another game: combined with <a href="vocabulary.html#game-play-economic-game">play economic game</a> (chained)
 
 ### [Matrix Reasoning](hedtsk_ravens_progressive_matrices.md)
 

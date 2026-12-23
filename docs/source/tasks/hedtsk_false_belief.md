@@ -97,7 +97,7 @@ Every variation listed here also has, beyond the base form:
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
     - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
-    - Combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (The belief worked out decides the move against an opponent)
+    - Combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-play-economic-game">play economic game</a> (The belief worked out decides the move against an opponent)
     - Also engages: [Competition](../processes/social_cognition_and_strategic_social_choice.md#hed-competition)
 * - <span id="variation-unexpected-transfer-story"></span>Unexpected-Transfer Story
   - A child is told or shown a story, with pictures or objects, in which a character puts an object in one place and leaves; the object is moved while the character is away, and the child is asked where the character will look for it.
