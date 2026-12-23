@@ -10,7 +10,7 @@ Peterson, S. M., &amp; Ferris, D. P. (2018). Differentiation in theta and beta e
 
 **Datasets:** NEMAR [on003739](https://nemar.org/dataset/on003739); OpenNeuro [ds003739](https://openneuro.org/datasets/ds003739)
 
-**Model file:** `data/paper_models/peterson_2018_differentiation_theta_beta.json` (template version 0.8)
+**Model file:** `data/paper_models/peterson_2018_differentiation_theta_beta.json` (template version 0.9)
 
 **Sources:**
 

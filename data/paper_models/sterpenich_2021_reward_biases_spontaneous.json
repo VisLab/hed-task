@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Yang, H.-D., Van De Ville, D., & Schwartz, S. (2021). Reward biases spontaneous neural reactivation during sleep. Nature Communications, 12, 4162.",
     "doi": "10.1038/s41467-021-24357-5",
@@ -991,7 +991,7 @@
         "EEG (64-channel MRI-compatible cap, BrainAmp MR plus, 5000 Hz) with ECG, EOG and chin EMG, recorded simultaneously with fMRI"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The game type Solve a problem has no rule answers here, so the model does not say that the clues come one in each 60-s block, that the faces are hidden and are revealed one at a time with a torch moved by a trackball, or that the target is the presenter's own face and cannot be reached if the maze was won first; that is only in the procedure and the notes. The rigging is recorded only in the facet deception (result).",
+      "game_model_limits": "The rules of Solve a puzzle say that a hidden item is worked out by trying with feedback, but not that the clues come one in each 60-s block, that the faces are hidden and are revealed one at a time with a torch moved by a trackball, or that the target is the presenter's own face and cannot be reached if the maze was won first; that is only in the procedure and the notes. The rigging is recorded only in the facet deception (result).",
       "notes": "Not stated: the exact instructions, how the face chosen in a block is scored beyond the message, and what the participants were told about winning. The game is a cover for the reward manipulation: which game is won is effectively assigned (8 face winners and 10 maze winners among the 18 analysed). Supplementary Information holds the classifier details and Supplementary Fig. 2 the memory-test displays; it was not read. The dataset sidecar (task-game_run-1_events.json) has 11 trial_type levels (prepa_face, face_1, face_2, three rest_face parts, and the same for maze) and no level for the winning block, which the paper models as WIN-block and WIN-rest; the run-2 sidecar adds only that the win came at the end of run 2. The paper disagrees with itself on the target: the Results say it is one of the 18 faces, the Methods say it is the presenter's face and that the instructions never said it was one of the 18; the model follows the Methods. Timing: response deadline 15 s (after 40 s of exploration during which no face can be chosen); stimulus duration 5 s (feedback message)."
     },
     {
@@ -2110,7 +2110,8 @@
       "recording": [],
       "not_in_vocabulary": [
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "play_game",
           "description": "The material is taken in while playing a game with its own goal (here searching the faces for a target), and the test is about features of the game that were never set as material to learn (here where each face was).",
           "evidence": [
@@ -2881,6 +2882,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

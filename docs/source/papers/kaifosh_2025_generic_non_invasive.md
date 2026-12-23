@@ -10,7 +10,7 @@ Kaifosh, P., Reardon, T. R., &amp; CTRL-labs at Reality Labs. (2025). A generic 
 
 **Datasets:** NEMAR [nm000105](https://nemar.org/dataexplorer/detail?dataset_id=nm000105); NEMAR [nm000106](https://nemar.org/dataexplorer/detail?dataset_id=nm000106); NEMAR [nm000107](https://nemar.org/dataexplorer/detail?dataset_id=nm000107)
 
-**Model file:** `data/paper_models/kaifosh_2025_generic_non_invasive.json` (template version 0.8)
+**Model file:** `data/paper_models/kaifosh_2025_generic_non_invasive.json` (template version 0.9)
 
 **Sources:**
 
@@ -91,7 +91,7 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-number-of-alternatives">number of alternatives</a> | 9 | gestures | stated | Methods, Discrete-gesture corpus: "there were nine prompted gestures: index and middle finger presses and releases, thumb tap and thumb left/right/up/down swipes."<br>A press and its release are counted as two of the nine gestures. |
+| <a href="../tasks/vocabulary.html#setting-number-of-actions">number of actions</a> | 9 | gestures | stated | Methods, Discrete-gesture corpus: "there were nine prompted gestures: index and middle finger presses and releases, thumb tap and thumb left/right/up/down swipes."<br>A press and its release are counted as two of the nine gestures. |
 | <a href="../tasks/vocabulary.html#setting-list-length">list length</a> | 3-5 | gestures per self-paced sequence | stated | Methods, Discrete-gesture corpus: "the participants were asked to complete sequences of 3–5 gestures at their own pace." |
 | <a href="../tasks/vocabulary.html#setting-target-probability">target probability</a> | about 9-13% each, given that a gesture occurs; gestures in about 6% of samples | - | stated | Methods, Discrete-gesture corpus: "On average, gestures occur in around 6% of samples. The gestures were unevenly distributed, with thumb gestures being more frequent. Given that an event has occurred, individual gesture probabilities range from around 9% to 13%." |
 | <a href="../tasks/vocabulary.html#setting-session-duration">session duration</a> | 2-3 | h, including rests and briefing | stated | Methods, Collection at scale: "Study sessions lasted around 2–3 h (including rests and briefing)."<br>Said of all studies, not of this task alone. |

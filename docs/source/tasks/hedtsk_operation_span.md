@@ -25,7 +25,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-serial-recall">serial recall</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-set-size">set size</a>
-- Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An equation is verified between each item to be remembered)
+- Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered)
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.

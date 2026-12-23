@@ -10,7 +10,7 @@ Colyer, R. A., &amp; Kahana, M. J. (2025). Phase consistency dynamics of memory 
 
 **Datasets:** NEMAR [on004789](https://nemar.org/dataexplorer/detail?dataset_id=on004789); OpenNeuro [ds004789](https://openneuro.org/datasets/ds004789); NEMAR [on004809](https://nemar.org/dataexplorer/detail?dataset_id=on004809); OpenNeuro [ds004809](https://openneuro.org/datasets/ds004809)
 
-**Model file:** `data/paper_models/colyer_2025_phase_consistency_dynamics.json` (template version 0.8)
+**Model file:** `data/paper_models/colyer_2025_phase_consistency_dynamics.json` (template version 0.9)
 
 **Sources:**
 

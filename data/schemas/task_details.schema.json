@@ -180,7 +180,8 @@
       "additionalProperties": false,
       "required": [
         "variant_id",
-        "name"
+        "name",
+        "answers"
       ],
       "description": "A variation of the task: an attested form that whole studies use. The task record holds the base form, what defines the task; a variation states what it has beyond the base form and must not contradict it. A variation written in the older style states only what differs from the task record, in a note. A named edition that changes only its items, length or norms is not a variation but one of the task's aliases.",
       "properties": {
@@ -748,7 +749,7 @@
     },
     "answers": {
       "type": "array",
-      "description": "The answers the task asks of the player, one line for each answer (the shape is decided, the values are provisional). A record without the key has not been filled; an empty list says that no answer is asked. The values are those of the `answers` section of data/task_game_defs.json.",
+      "description": "The answers the task asks of the player, one line for each answer (the shape is decided, the values are provisional). Every variation has the list; an empty list says that no answer is asked. The values are those of the `answers` section of data/task_game_defs.json.",
       "items": {
         "type": "object",
         "additionalProperties": false,

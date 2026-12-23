@@ -10,7 +10,7 @@ Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S.,
 
 **Datasets:** NEMAR [nm000153](https://nemar.org/dataexplorer/detail?dataset_id=nm000153)
 
-**Model file:** `data/paper_models/langer_2017_hbn_eeg.json` (template version 0.8)
+**Model file:** `data/paper_models/langer_2017_hbn_eeg.json` (template version 0.9)
 
 **Sources:**
 

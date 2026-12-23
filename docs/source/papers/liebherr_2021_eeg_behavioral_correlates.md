@@ -10,7 +10,7 @@ Liebherr, M., Corcoran, A. W., Alday, P. M., Coussens, S., Bellan, V., Howlett, 
 
 **Datasets:** NEMAR [on003620](https://nemar.org/dataexplorer/detail?dataset_id=on003620); OpenNeuro [ds003620](https://openneuro.org/datasets/ds003620)
 
-**Model file:** `data/paper_models/liebherr_2021_eeg_behavioral_correlates.json` (template version 0.8)
+**Model file:** `data/paper_models/liebherr_2021_eeg_behavioral_correlates.json` (template version 0.9)
 
 **Sources:**
 
@@ -254,7 +254,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The rule answers of Experience passively say only that nothing is asked, so the model does not say that the notes form an oddball series, with frequent and rare ones; that is only in the settings and the manipulations. Walking around the field and following a map across the campus are combined games with no rule answers, so how they are done is left to the procedure; one entry covers all three places.
+The rule of Experience passively says only that the player is given nothing to do with what is presented, and the list of answers that nothing is asked, so the model does not say that the notes form an oddball series, with frequent and rare ones; that is only in the settings and the manipulations. Walking around the field and following a map across the campus are combined games with no rule answers, so how they are done is left to the procedure; one entry covers all three places.
 
 ### Notes
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Dzianok, P., & Kublik, E. (2024). PEARL-Neuro Database: EEG, fMRI, health and lifestyle data of middle-aged people at risk of dementia. Scientific Data, 11(1), 276.",
     "doi": "10.1038/s41597-024-03106-5",
@@ -1037,7 +1037,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule competitor",
+          "part": "rule",
+          "name": "competitor",
           "proposed": "several_competitors",
           "description": "Two or more of the listed kinds of competitor act on the same trial, so the correct response is opposed from more than one source at once: here the flanking items (neighbouring_items) and the target's own position (the Simon-type irrelevant_dimension). Another task in the class: the catalog's Hybrid Simon-Flanker variant, and a Stroop display placed at a response-incompatible location. No candidate in data/vocabulary_candidates.json is the same idea; cand_respond_to_rule__competitor__contrasted is about a competitor present in some conditions and absent in others.",
           "evidence": [
@@ -2209,6 +2210,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

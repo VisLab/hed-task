@@ -10,7 +10,7 @@ Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen
 
 **Datasets:** NEMAR [on004595](https://nemar.org/dataexplorer/detail?dataset_id=on004595); OpenNeuro [ds004595](https://openneuro.org/datasets/ds004595); NEMAR [on005907](https://nemar.org/dataexplorer/detail?dataset_id=on005907); OpenNeuro [ds005907](https://openneuro.org/datasets/ds005907)
 
-**Model file:** `data/paper_models/campbell_2023_electrophysiological_markers_aberrant.json` (template version 0.8)
+**Model file:** `data/paper_models/campbell_2023_electrophysiological_markers_aberrant.json` (template version 0.9)
 
 **Sources:**
 

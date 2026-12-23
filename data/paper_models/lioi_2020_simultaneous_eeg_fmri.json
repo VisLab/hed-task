@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Lioi, G., Cury, C., Perronnet, L., Mano, M., Bannier, E., Lécuyer, A., & Barillot, C. (2020). Simultaneous EEG-fMRI during a neurofeedback task, a brain imaging dataset for multimodal data integration. Scientific Data, 7, 173.",
     "doi": "10.1038/s41597-020-0498-3",
@@ -661,6 +661,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1354,6 +1355,7 @@
       "not_in_vocabulary": [
         {
           "part": "phases",
+          "name": "",
           "proposed": "pre_test",
           "description": "A run of the task before training, without the training condition, that is the baseline for a later test; it is not used to set anything up, so it is not calibration.",
           "evidence": [

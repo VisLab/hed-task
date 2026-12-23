@@ -10,7 +10,7 @@ Pavlov, Y. G., Menger, N. S., Keil, A., &amp; Kotchoubey, B. (2026). Contingency
 
 **Datasets:** NEMAR [on005410](https://nemar.org/dataexplorer/detail?dataset_id=on005410); OpenNeuro [ds005410](https://openneuro.org/datasets/ds005410)
 
-**Model file:** `data/paper_models/pavlov_2026_contingency_awareness_shapes.json` (template version 0.8)
+**Model file:** `data/paper_models/pavlov_2026_contingency_awareness_shapes.json` (template version 0.9)
 
 **Sources:**
 
@@ -140,7 +140,7 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | phases | `preexposure` | A phase in which the cues, alone or in their pairings with one another, are presented without the aversive outcome (here every trial still ends with the neutral sound) before that outcome is introduced, so that what is learned about them then can shape the conditioning that follows. With it this task would be preexposure then acquisition, the aversive relation being learned and measured in the phase the paper calls test. Another task in the class: the pre-exposure phase of latent inhibition, or phase 1 of sensory preconditioning. No candidate in vocabulary_candidates.json is the same idea. | Fig. 1 caption: "During the acquisition phase, only CS− sequences were delivered to decrease the complexity of the paradigm and to facilitate learning while keeping the expected number of unaware participants high"<br>Stimuli and procedure Task: "This reversed pairing was always followed by a loud noise (US+)." |
-| rule cue_configuration | `cue_configuration (values single_cue, compound, configural)` | A rule of experience_passively saying how the cues that predict the outcome are built: one cue; a compound of cues that predicts as a whole; or a configuration in which no element predicts on its own and only the combination does (here each word category and each hand is followed by the noise on half the test trials, and only the mismatched combination predicts it). Negative patterning and biconditional discrimination are other tasks in the class. Related to the candidate cand_uncaptured__pavlovian_fear_conditioning_task__compound_cs_conditioning, which names compound CSs but not the configural case. | Stimuli and procedure Task: "In the other 110 trials, the semantic category + side rule was violated, meaning that categories were followed by a reversed tactile stimulus assignment (e.g. animal words followed by a right-hand vibration instead of a left-hand vibration)."<br>Stimuli and procedure Task: "there were 110 trials in the CS+ condition (55 featuring left-hand side vibrations and 55 featuring right-hand side vibrations)" |
+| rule cue_configuration | `cue_configuration (values single_cue, compound, configural)` | A rule of undergo_conditioning saying how the cues that predict the outcome are built: one cue; a compound of cues that predicts as a whole; or a configuration in which no element predicts on its own and only the combination does (here each word category and each hand is followed by the noise on half the test trials, and only the mismatched combination predicts it). Negative patterning and biconditional discrimination are other tasks in the class. Related to the candidate cand_uncaptured__pavlovian_fear_conditioning_task__compound_cs_conditioning, which names compound CSs but not the configural case. | Stimuli and procedure Task: "In the other 110 trials, the semantic category + side rule was violated, meaning that categories were followed by a reversed tactile stimulus assignment (e.g. animal words followed by a right-hand vibration instead of a left-hand vibration)."<br>Stimuli and procedure Task: "there were 110 trials in the CS+ condition (55 featuring left-hand side vibrations and 55 featuring right-hand side vibrations)" |
 
 ### Game model limits
 
@@ -154,6 +154,7 @@ The participant has nothing to do but listen with eyes closed and feel the vibra
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
+- Semantic fear conditioning (dataset label conditioning): not_in_vocabulary name 'cue_configuration' is not a rule of undergo_conditioning
 - Semantic fear conditioning (dataset label conditioning): 1 answers use the nearest value
 - Semantic fear conditioning (dataset label conditioning): 6 differences from the base form of hedtsk_pavlovian_conditioning
 - Semantic fear conditioning (dataset label conditioning):   rule what_is_paired: 'compound', catalog 'cue_against_control'

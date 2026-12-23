@@ -112,6 +112,7 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-noise">noise</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+    - Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention), [Perceptual decision making](../processes/perceptual_decision_making_evidence_accumulation.md#hed-perceptual-decision-making)
 * - <span id="variation-metacontrast-masking"></span>Metacontrast Masking
   - A brief shape is shown at the edge of visibility and is followed by a mask that sits beside it without overlapping it. The participant presses a key to say whether the shape was seen.
@@ -166,6 +167,7 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-noise">noise</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+    - Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention), [Perceptual decision making](../processes/perceptual_decision_making_evidence_accumulation.md#hed-perceptual-decision-making)
 * - <span id="variation-speech-in-noise"></span>Speech-in-noise
   - The participant listens to spoken words or sentences played in noise and says or chooses what was said. The noise level is varied to find the loudest noise in which the speech is still understood.
@@ -177,6 +179,7 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-noise">noise</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+    - Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention), [Perceptual decision making](../processes/perceptual_decision_making_evidence_accumulation.md#hed-perceptual-decision-making), [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
 * - <span id="variation-tms-evoked-phosphene-detection"></span>TMS-Evoked Phosphene Detection
   - A magnetic pulse over the visual cortex makes a spot of light appear, although nothing is shown to the eye and there is no mask. The participant presses a key to say whether they saw it.

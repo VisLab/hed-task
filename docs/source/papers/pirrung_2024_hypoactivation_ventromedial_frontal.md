@@ -10,7 +10,7 @@ Pirrung, C. J. H., Singh, G., Hogeveen, J., Quinn, D., &amp; Cavanagh, J. F. (20
 
 **Datasets:** NEMAR [on005356](https://nemar.org/dataexplorer/detail?dataset_id=on005356); OpenNeuro [ds005356](https://openneuro.org/datasets/ds005356)
 
-**Model file:** `data/paper_models/pirrung_2024_hypoactivation_ventromedial_frontal.json` (template version 0.8)
+**Model file:** `data/paper_models/pirrung_2024_hypoactivation_ventromedial_frontal.json` (template version 0.9)
 
 **Sources:**
 

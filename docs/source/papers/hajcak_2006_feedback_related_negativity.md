@@ -8,7 +8,7 @@ Hajcak, G., Moser, J. S., Holroyd, C. B., &amp; Simons, R. F. (2006). The feedba
 
 **Paper:** DOI [10.1016/j.biopsycho.2005.04.001](https://doi.org/10.1016/j.biopsycho.2005.04.001); [full text read](https://doi.org/10.1016/j.biopsycho.2005.04.001)
 
-**Model file:** `data/paper_models/hajcak_2006_feedback_related_negativity.json` (template version 0.8)
+**Model file:** `data/paper_models/hajcak_2006_feedback_related_negativity.json` (template version 0.9)
 
 **Sources:**
 

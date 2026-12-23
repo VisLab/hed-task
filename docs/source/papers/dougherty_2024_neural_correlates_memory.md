@@ -10,7 +10,7 @@ Dougherty, M. R., Chang, W., Rudoler, J. H., Katerman, B. S., Halpern, D. J., Br
 
 **Datasets:** NEMAR [on004706](https://nemar.org/dataexplorer/detail?dataset_id=on004706); OpenNeuro [ds004706](https://openneuro.org/datasets/ds004706)
 
-**Model file:** `data/paper_models/dougherty_2024_neural_correlates_memory.json` (template version 0.8)
+**Model file:** `data/paper_models/dougherty_2024_neural_correlates_memory.json` (template version 0.9)
 
 **Sources:**
 

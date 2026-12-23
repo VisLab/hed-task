@@ -95,6 +95,7 @@ Every variation listed here also has, beyond the base form:
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-conners-cpt-3"></span>Conners' CPT-3
   - Letters appear one at a time at a pace that changes between blocks. The participant presses a key for every letter except X and holds back for X. This is a commercial test.
@@ -106,6 +107,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-cued-go-no-go"></span>Cued Go/No-Go
   - Before each letter a cue says whether a go or a no-go item is likely; the participant then presses for go items and holds back for no-go items.
@@ -131,6 +133,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-emotional-go-no-go"></span>Emotional Go/No-Go
   - Faces or emotional words appear one at a time; the participant presses for items of one emotion and holds back for items of another, and the assignment is reversed in other blocks.
@@ -166,6 +169,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-letter-go-no-go"></span>Letter Go/No-Go
   - Letters appear one at a time; the participant presses a key quickly for every letter except one rarer letter, the no-go item, for which they hold back. Go items are typically 70 to 80 percent of trials.
@@ -199,6 +203,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-probabilistic-go-no-go"></span>Probabilistic Go/No-Go
   - Letters appear one at a time; the participant presses for go items and holds back for no-go items, and the proportion of go items is set per block, from 50 to 90 percent.
@@ -261,6 +266,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-sustained-attention-with-response-switching"></span>Sustained Attention with Response Switching
   - The rule for the key press changes from time to time during the run, so the participant follows the current rule while still holding back for the rare item.
@@ -272,6 +278,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring), [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
 ```
 

@@ -10,7 +10,7 @@ Yücel, M. A., Aasted, C. M., Petkov, M. P., Borsook, D., Boas, D. A., &amp; Bec
 
 **Datasets:** NEMAR [on005776](https://nemar.org/dataexplorer/detail?dataset_id=on005776); OpenNeuro [ds005776](https://openneuro.org/datasets/ds005776)
 
-**Model file:** `data/paper_models/yucel_2015_specificity_hemodynamic_brain.json` (template version 0.8)
+**Model file:** `data/paper_models/yucel_2015_specificity_hemodynamic_brain.json` (template version 0.9)
 
 **Sources:**
 

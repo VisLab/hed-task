@@ -8,7 +8,7 @@ Busch, N. A., &amp; VanRullen, R. (2010). Spontaneous EEG oscillations reveal pe
 
 **Paper:** DOI [10.1073/pnas.1004801107](https://doi.org/10.1073/pnas.1004801107); [full text read](https://doi.org/10.1073/pnas.1004801107)
 
-**Model file:** `data/paper_models/busch_2010_spontaneous_eeg_oscillations.json` (template version 0.8)
+**Model file:** `data/paper_models/busch_2010_spontaneous_eeg_oscillations.json` (template version 0.9)
 
 **Sources:**
 

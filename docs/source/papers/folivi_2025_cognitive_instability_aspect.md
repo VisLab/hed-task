@@ -10,7 +10,7 @@ Folivi, F., Denaro, C. M., Hartley, A. A., Bukach, C. M., Couperus, J. W., &amp;
 
 **Datasets:** NEMAR [on007139](https://nemar.org/dataexplorer/detail?dataset_id=on007139); OpenNeuro [ds007139](https://openneuro.org/datasets/ds007139)
 
-**Model file:** `data/paper_models/folivi_2025_cognitive_instability_aspect.json` (template version 0.8)
+**Model file:** `data/paper_models/folivi_2025_cognitive_instability_aspect.json` (template version 0.9)
 
 **Sources:**
 

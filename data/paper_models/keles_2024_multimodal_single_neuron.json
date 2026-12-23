@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Keles, U., Dubois, J., Le, K. J. M., Tyszka, J. M., Kahn, D. A., Reed, C. M., Chung, J. M., Mamelak, A. N., Adolphs, R., & Rutishauser, U. (2024). Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients. Scientific Data, 11, 214.",
     "doi": "10.1038/s41597-024-03029-1",
@@ -239,7 +239,7 @@
               "quote": "Note that there was a variable delay between the end of the movie and the start of the recognition trials"
             }
           ],
-          "reasoning": "The test follows an 8-min movie after a variable delay, so the frames are held for up to several minutes or more. The test is announced, so surprise does not apply."
+          "reasoning": "The test follows an 8-min movie after a variable delay, so the frames are held for up to several minutes or more. That the test is announced is said in the list of answers."
         },
         "studied_material": {
           "value": "items",
@@ -916,7 +916,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule studied_material",
+          "part": "rule",
+          "name": "studied_material",
           "proposed": "continuous_episode",
           "description": "One continuous audio-visual episode, such as a film or a story, is studied as a whole, and the test probes parts of it (here still frames). items describes the probes, not the studied material.",
           "evidence": [
@@ -1011,7 +1012,7 @@
               "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
             }
           ],
-          "reasoning": "The movie lasts 8 minutes and the questions come at its end, so the material is held for minutes. The test is announced, so surprise does not apply."
+          "reasoning": "The movie lasts 8 minutes and the questions come at its end, so the material is held for minutes. That the test is announced is said in the list of answers."
         },
         "studied_material": {
           "value": "items",
@@ -1521,7 +1522,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule studied_material",
+          "part": "rule",
+          "name": "studied_material",
           "proposed": "continuous_episode",
           "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
           "evidence": [
@@ -1534,7 +1536,8 @@
           "reasoning": "One 8-minute movie is watched as a whole and asked about."
         },
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "content_question",
           "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
           "evidence": [

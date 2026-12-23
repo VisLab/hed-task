@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Busch, N. A., & VanRullen, R. (2010). Spontaneous EEG oscillations reveal periodic sampling of visual attention. Proceedings of the National Academy of Sciences of the United States of America, 107(37), 16048-16053.",
     "doi": "10.1073/pnas.1004801107",
@@ -873,7 +873,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule cue",
+          "part": "rule",
+          "name": "cue",
           "proposed": "attend_instruction_cue",
           "description": "A cue that tells the player where (or to what) to direct attention for the coming trial or run, without saying where or what the target will be: targets come equally at the cued and the uncued place and all must be reported. Differs from location_cue, which says where the target will appear. Another task in the class: dichotic listening with an instruction to attend one ear while targets in both ears are reported. No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [

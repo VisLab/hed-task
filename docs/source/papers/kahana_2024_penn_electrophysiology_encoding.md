@@ -10,7 +10,7 @@ Kahana, M. J., Lohnas, L. J., Healey, M. K., Aka, A., Broitman, A. W., Crutchley
 
 **Datasets:** NEMAR [on004395](https://nemar.org/dataexplorer/detail?dataset_id=on004395); OpenNeuro [ds004395](https://openneuro.org/datasets/ds004395)
 
-**Model file:** `data/paper_models/kahana_2024_penn_electrophysiology_encoding.json` (template version 0.8)
+**Model file:** `data/paper_models/kahana_2024_penn_electrophysiology_encoding.json` (template version 0.9)
 
 **Sources:**
 

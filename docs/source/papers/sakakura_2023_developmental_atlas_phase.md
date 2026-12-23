@@ -10,7 +10,7 @@ Sakakura, K., Kuroda, N., Sonoda, M., Mitsuhashi, T., Firestone, E., Luat, A. F.
 
 **Datasets:** NEMAR [on004551](https://nemar.org/dataexplorer/detail?dataset_id=on004551); OpenNeuro [ds004551](https://openneuro.org/datasets/ds004551)
 
-**Model file:** `data/paper_models/sakakura_2023_developmental_atlas_phase.json` (template version 0.8)
+**Model file:** `data/paper_models/sakakura_2023_developmental_atlas_phase.json` (template version 0.9)
 
 **Sources:**
 

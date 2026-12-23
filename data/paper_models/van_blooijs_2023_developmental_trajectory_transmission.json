@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "van Blooijs, D., van den Boom, M. A., van der Aar, J. F., Huiskamp, G. M., Castegnaro, G., Demuru, M., Zweiphenning, W. J. E. M., van Eijsden, P., Miller, K. J., Leijten, F. S. S., & Hermes, D. (2023). Developmental trajectory of transmission speed in the human brain. Nature Neuroscience, 26(4), 537-541.",
     "doi": "10.1038/s41593-023-01272-0",
@@ -668,13 +668,14 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Experience passively with no instruction and no report after says only that something is delivered and nothing is asked; that the stimulus bypasses the senses and goes straight to the cortex is said only by the stimulus type and the device. The model does not say that the site of stimulation steps across the implanted grid pair by pair under a clinical plan; that is only in the procedure and the settings.",
+      "game_model_limits": "Experience passively with no instruction and an empty list of answers says only that something is delivered and nothing is asked; that the stimulus bypasses the senses and goes straight to the cortex is said only by the stimulus type and the device. The model does not say that the site of stimulation steps across the implanted grid pair by pair under a clinical plan; that is only in the procedure and the settings.",
       "notes": "Not stated in the paper: what the patients were told, whether they were awake or asleep during stimulation, whether they reported sensations, how many electrode pairs were stimulated per patient, the order of the pairs, how long the stimulation session lasted, and on which day of monitoring it took place (the dataset README says runs are named by day and start time). The ten pulses of a pair are given as one run (implied by the alternation of polarity after five pulses). The age groups the paper names include middle age 49-64 years, although the oldest patient is 51. The supplementary information (figures and Supplementary Table 2) was not read; the methods are in the main text. Dataset files against the paper: participants.tsv agrees (74 patients, 38 female, ages 4-51, median 17). The README gives the analysis code as mnl_ccepAge (README.md line 36), where the paper gives mnl_ccepBids. The README acknowledgements (README.md line 39) list R. van Griethuysen and leave out R. van Regteren, where the paper's acknowledgements list R. van Regteren and not R. van Griethuysen. Neither touches the task. No events sidecar is in the local mirror. Timing: stimulus duration 1 ms (pulse width, monophasic)."
     }
   ]

@@ -8,7 +8,7 @@ Vogel, E. K., &amp; Machizawa, M. G. (2004). Neural activity predicts individual
 
 **Paper:** DOI [10.1038/nature02447](https://doi.org/10.1038/nature02447); [full text read](https://doi.org/10.1038/nature02447)
 
-**Model file:** `data/paper_models/vogel_2004_neural_activity_predicts.json` (template version 0.8)
+**Model file:** `data/paper_models/vogel_2004_neural_activity_predicts.json` (template version 0.9)
 
 **Sources:**
 

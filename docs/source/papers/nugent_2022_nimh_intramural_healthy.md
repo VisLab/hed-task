@@ -10,7 +10,7 @@ Nugent, A. C., Thomas, A. G., Mahoney, M., Gibbons, A., Smith, J. T., Charles, A
 
 **Datasets:** NEMAR [on005752](https://nemar.org/dataexplorer/detail?dataset_id=on005752); OpenNeuro [ds005752](https://openneuro.org/datasets/ds005752)
 
-**Model file:** `data/paper_models/nugent_2022_nimh_intramural_healthy.json` (template version 0.8)
+**Model file:** `data/paper_models/nugent_2022_nimh_intramural_healthy.json` (template version 0.9)
 
 **Sources:**
 

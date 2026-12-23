@@ -10,7 +10,7 @@ Reed, C. L., Siqi-Liu, A., Lydic, K., Lodge, M., Chitre, A., Denaro, C., Petropo
 
 **Datasets:** NEMAR [on007056](https://nemar.org/dataexplorer/detail?dataset_id=on007056); OpenNeuro [ds007056](https://openneuro.org/datasets/ds007056)
 
-**Model file:** `data/paper_models/reed_2022_selective_contributions_executive.json` (template version 0.8)
+**Model file:** `data/paper_models/reed_2022_selective_contributions_executive.json` (template version 0.9)
 
 **Sources:**
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Couperus, J. W., Lydic, K. O., Hollis, J. E., Roy, J. L., Lowe, A. R., Bukach, C. M., & Reed, C. L. (2021). Individual differences in working memory and the N2pc. Frontiers in Human Neuroscience, 15, 620413.",
     "doi": "10.3389/fnhum.2021.620413",
@@ -903,7 +903,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule competitor",
+          "part": "rule",
+          "name": "competitor",
           "proposed": "salient_distractor",
           "description": "A distractor elsewhere in the display, as salient as the target (here the square of the other pop-out color, always in the opposite visual field), carries the response feature too and calls for a different response on some trials. Defined by a competing item that stands out like the target but is not next to it, as against neighbouring_items (flankers next to the target). The ERP CORE N2pc task in the Kappenman et al. (2021) paper model proposes the same value; no candidate in data/vocabulary_candidates.json names it.",
           "evidence": [

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Carretié, L., Hinojosa, J. A., Martín-Loeches, M., Mercado, F., & Tapia, M. (2004). Automatic attention to emotional stimuli: Neural correlates. Human Brain Mapping, 22(4), 290-299.",
     "doi": "10.1002/hbm.20037",
@@ -950,7 +950,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "setting stimulus_size",
+          "part": "setting",
+          "name": "stimulus_size",
           "proposed": "stimulus_size",
           "description": "The size of a presented stimulus, as a visual angle or a physical extent: the height and width of a picture, the size of the letters of a flanker display, the diameter of a grating. Distinct from target_size, which is the size of a target to reach or a zone to stay in, and from eccentricity, which is where the stimulus is. No candidate in data/vocabulary_candidates.json names it.",
           "evidence": [

@@ -10,7 +10,7 @@ van Blooijs, D., van den Boom, M. A., van der Aar, J. F., Huiskamp, G. M., Caste
 
 **Datasets:** NEMAR [on004080](https://nemar.org/dataexplorer/detail?dataset_id=on004080); OpenNeuro [ds004080](https://openneuro.org/datasets/ds004080)
 
-**Model file:** `data/paper_models/van_blooijs_2023_developmental_trajectory_transmission.json` (template version 0.8)
+**Model file:** `data/paper_models/van_blooijs_2023_developmental_trajectory_transmission.json` (template version 0.9)
 
 **Sources:**
 
@@ -102,7 +102,7 @@ and *no value fits* means the answer was left empty.
 
 ### Game model limits
 
-Experience passively with no instruction and no report after says only that something is delivered and nothing is asked; that the stimulus bypasses the senses and goes straight to the cortex is said only by the stimulus type and the device. The model does not say that the site of stimulation steps across the implanted grid pair by pair under a clinical plan; that is only in the procedure and the settings.
+Experience passively with no instruction and an empty list of answers says only that something is delivered and nothing is asked; that the stimulus bypasses the senses and goes straight to the cortex is said only by the stimulus type and the device. The model does not say that the site of stimulation steps across the implanted grid pair by pair under a clinical plan; that is only in the procedure and the settings.
 
 ### Notes
 

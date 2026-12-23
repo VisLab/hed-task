@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Chowdhury, N. S., Bi, C., Furman, A. J., Chiang, A. K. I., Skippen, P., Si, E., Millard, S. K., Margerison, S. M., Spies, D., Keaser, M. L., Da Silva, J. T., Chen, S., Schabrun, S. M., & Seminowicz, D. A. (2025). Predicting individual pain sensitivity using a novel cortical biomarker signature. JAMA Neurology, 82(3), 237-246.",
     "doi": "10.1001/jamaneurol.2024.4857",
@@ -567,7 +567,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet participant_state",
+          "part": "facet",
+          "name": "participant_state",
           "proposed": "induced_bodily_condition",
           "description": "The participant is recorded while under a bodily condition that the experimenter induced before the task and that lasts through it: a prolonged pain from an injection, as here, the effect of a drug or of sleep deprivation, fatigue after exercise. The class is the induced condition, not pain alone; a resting EEG after a night of sleep deprivation would also fall in it. No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [

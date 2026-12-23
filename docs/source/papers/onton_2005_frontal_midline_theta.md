@@ -10,7 +10,7 @@ Onton, J., Delorme, A., &amp; Makeig, S. (2005). Frontal midline EEG dynamics du
 
 **Datasets:** NEMAR [on004117](https://nemar.org/dataexplorer/detail?dataset_id=on004117); OpenNeuro [ds004117](https://openneuro.org/datasets/ds004117)
 
-**Model file:** `data/paper_models/onton_2005_frontal_midline_theta.json` (template version 0.8)
+**Model file:** `data/paper_models/onton_2005_frontal_midline_theta.json` (template version 0.9)
 
 **Sources:**
 

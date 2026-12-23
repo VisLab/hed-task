@@ -10,7 +10,7 @@ Duan, W., Xu, Z., Chen, D., Wang, J., Liu, J., Tan, Z., Xiao, X., Lv, P., Wang, 
 
 **Datasets:** NEMAR [nm000374](https://nemar.org/dataexplorer/detail?dataset_id=nm000374); Zenodo [14885382](https://doi.org/10.5281/zenodo.14885382)
 
-**Model file:** `data/paper_models/duan_2025_electrophysiological_signatures_underlying.json` (template version 0.8)
+**Model file:** `data/paper_models/duan_2025_electrophysiological_signatures_underlying.json` (template version 0.9)
 
 **Sources:**
 

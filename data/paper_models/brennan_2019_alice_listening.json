@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Brennan, J. R., & Hale, J. T. (2019). Hierarchical structure guides rapid linguistic predictions during naturalistic listening. PLoS ONE, 14(1), e0207741.",
     "doi": "10.1371/journal.pone.0207741",
@@ -706,7 +706,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "answer label",
+          "part": "answer",
+          "name": "label",
           "proposed": "comprehension_check",
           "description": "The list of answers says that questions about the content are asked, not what they are for. Here the comprehension questions are a screening check that excludes participants (at least 5 of 8 correct), not a measure analysed with the EEG.",
           "evidence": [

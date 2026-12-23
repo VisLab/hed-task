@@ -10,7 +10,7 @@ Touryan, J., Apker, G., Lance, B. J., Kerick, S. E., Ries, A. J., &amp; McDowell
 
 **Datasets:** NEMAR [on004118](https://nemar.org/dataexplorer/detail?dataset_id=on004118); OpenNeuro [ds004118](https://openneuro.org/datasets/ds004118); NEMAR [on004120](https://nemar.org/dataexplorer/detail?dataset_id=on004120); OpenNeuro [ds004120](https://openneuro.org/datasets/ds004120)
 
-**Model file:** `data/paper_models/touryan_2014_estimating_endogenous_changes.json` (template version 0.8)
+**Model file:** `data/paper_models/touryan_2014_estimating_endogenous_changes.json` (template version 0.9)
 
 **Sources:**
 
@@ -250,7 +250,7 @@ Colour photographs of indoor and outdoor scenes flash one after another at the s
 
 **New variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md).** The nearest variants are Rapid Scene Categorization (scenes, detect a target category) and RSVP Image Triage (BCI) (no button press). This is image triage with a button press on every target, in long 10-minute blocks with a different target class and target probability in each block, run to produce time-on-task decrements. Not an attentional-blink stream: there is no second target.
 
-The model differs from the base form on 6 answers; they are marked in the table below.
+The model differs from the base form on 7 answers; they are marked in the table below.
 
 ### Game model
 
@@ -265,7 +265,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What competes with the correct response?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default)** | neighbouring items (differs) | inferred | Methods, RSVP: "The images were presented at 5 Hz (200 ms per image)"<br>The paper does not treat the images around a target as competing with it, and there is one target at a time; the catalog codes RSVP as neighbouring_items for attentional-blink streams, where a first target competes with a second. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | none | inferred | Methods, RSVP: "Before each block participants were instructed as to the class of target objects for that block. The target classes for this experiment were: stair, container, poster, chair, and door."<br>The target class is given once before each block, not before each image; the 'blink' screen is not a cue for a target. |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | none | inferred | Methods, RSVP: "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."<br>Each image is judged against the target class, which is the rule itself, not against an earlier item. |
-| Rule: *Must the player ever hold back?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (default) | always respond | inferred | Methods, RSVP: "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."<br>A press is called for on every target; the non-target images are the background stream at five per second, not no-go trials, and there is no signal to stop. |
+| Rule: *Must the player ever hold back?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>** | always respond (differs) | inferred | Methods, RSVP: "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."<br>A press is called for on every target and on nothing else: the participant does nothing to the other images of the stream. There is no signal to stop. |
 | Rule: *What does the rule ask about each stimulus?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>** | identify (differs) | stated | Methods, RSVP: "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."<br>Press when an object of the target class is there. |
 | Rule: *Where does the rule come from?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a> (default) | instructed | stated | Methods, RSVP: "Before each block participants were instructed as to the class of target objects for that block. The target classes for this experiment were: stair, container, poster, chair, and door." |
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | Methods, RSVP: "Before each block participants were instructed as to the class of target objects for that block. The target classes for this experiment were: stair, container, poster, chair, and door."<br>Within a block the target class stays the same. It changes between blocks with an instruction before each block; that change is recorded as a manipulation, not as switching on cue during play. |
@@ -362,8 +362,9 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - RSVP image triage task: answer 2: options is empty; the form 'ordered_scale' has a number of them
 - RSVP image triage task: answer 3: options is empty; the form 'ordered_scale' has a number of them
 - RSVP image triage task: 3 answers are still `assumed`
-- RSVP image triage task: 6 differences from the base form of hedtsk_rapid_serial_visual_presentation
+- RSVP image triage task: 7 differences from the base form of hedtsk_rapid_serial_visual_presentation
 - RSVP image triage task:   rule competitor: 'none', catalog 'neighbouring_items'
+- RSVP image triage task:   rule response_demand: 'withhold_on_some', catalog 'always_respond'
 - RSVP image triage task:   rule rule_asks: 'detect', catalog 'identify'
 - RSVP image triage task:   game_answer categories(answer_each_item, told_in_advance): not asked, catalog 'asked'
 - RSVP image triage task:   extra_answer own_state(answer_later): asked, catalog 'not asked'

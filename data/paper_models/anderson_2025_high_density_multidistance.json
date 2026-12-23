@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Anderson, J. E., Carlton, L. B., Kura, S., O’Brien, W. J., Rogers, D., Rahimi, P., Farzam, P. Y., Zaman, M. H., Boas, D. A., & Yücel, M. A. (2025). High-density multidistance fNIRS enhances detection of brain activity during a word-color Stroop task. Neurophotonics, 12(3), 035010.",
     "doi": "10.1117/1.NPh.12.3.035010",
@@ -898,7 +898,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule rule_asks",
+          "part": "rule",
+          "name": "rule_asks",
           "proposed": "choose_matching_option",
           "description": "Several items are shown together and the player picks the one that meets the rule (names a given color, matches a sample, differs from the others), answering with the key or touch for its position, so the answer is not tied to a fixed key per category. Here the participant picks which of two words is printed in its own color, or which of three option words names the print color of a fourth. Another task in the class: a respond-under-a-rule match-to-sample with choices, or an odd-one-out display. No candidate in data/vocabulary_candidates.json is the same idea; cand_solve_problem__answer_form__choose_option is the nearest, but for puzzles.",
           "evidence": [

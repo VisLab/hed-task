@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherence of gamma-band EEG activity as a basis for associative learning. Nature, 397(6718), 434-436.",
     "doi": "10.1038/17126",
@@ -632,7 +632,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet trial_structure",
+          "part": "facet",
+          "name": "trial_structure",
           "proposed": "graded_intensity_series",
           "description": "Stimulus intensity is stepped in fixed order in one direction per series (ascending or descending), each stimulus judged, until or through a criterion level; the method of limits. It differs from adaptive_trials, where each step depends on the last response (staircase). Another task in the class: an audiometric hearing threshold by ascending and descending tone series. The paper model yucel_2015_specificity_hemodynamic_brain has the same idea as ascending_series; no candidate in data/vocabulary_candidates.json names it.",
           "evidence": [
@@ -1460,6 +1461,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

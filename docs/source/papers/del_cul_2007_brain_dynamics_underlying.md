@@ -8,7 +8,7 @@ Del Cul, A., Baillet, S., &amp; Dehaene, S. (2007). Brain dynamics underlying th
 
 **Paper:** DOI [10.1371/journal.pbio.0050260](https://doi.org/10.1371/journal.pbio.0050260); [full text read](https://doi.org/10.1371/journal.pbio.0050260)
 
-**Model file:** `data/paper_models/del_cul_2007_brain_dynamics_underlying.json` (template version 0.8)
+**Model file:** `data/paper_models/del_cul_2007_brain_dynamics_underlying.json` (template version 0.9)
 
 **Sources:**
 

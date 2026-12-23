@@ -10,7 +10,7 @@ Anderson, J. E., Carlton, L. B., Kura, S., O’Brien, W. J., Rogers, D., Rahimi,
 
 **Datasets:** NEMAR [on006459](https://nemar.org/dataexplorer/detail?dataset_id=on006459); OpenNeuro [ds006459](https://openneuro.org/datasets/ds006459); NEMAR [on006460](https://nemar.org/dataexplorer/detail?dataset_id=on006460); OpenNeuro [ds006460](https://openneuro.org/datasets/ds006460)
 
-**Model file:** `data/paper_models/anderson_2025_high_density_multidistance.json` (template version 0.8)
+**Model file:** `data/paper_models/anderson_2025_high_density_multidistance.json` (template version 0.9)
 
 **Sources:**
 

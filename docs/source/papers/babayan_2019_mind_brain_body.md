@@ -10,7 +10,7 @@ Babayan, A., Erbey, M., Kumral, D., Reinelt, J. D., Reiter, A. M. F., Röbbig, J
 
 **Datasets:** NEMAR [nm000179](https://nemar.org/dataexplorer/detail?dataset_id=nm000179)
 
-**Model file:** `data/paper_models/babayan_2019_mind_brain_body.json` (template version 0.8)
+**Model file:** `data/paper_models/babayan_2019_mind_brain_body.json` (template version 0.9)
 
 **Sources:**
 

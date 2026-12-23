@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S., Petroni, A., Cohen, S., Marcelle, E. T., Parra, L. C., Milham, M. P., & Kelly, S. P. (2017). A resource for assessing information processing in the developing brain using EEG and eye tracking. Scientific Data, 4, 170040.",
     "doi": "10.1038/sdata.2017.40",
@@ -2270,7 +2270,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule rule_asks",
+          "part": "rule",
+          "name": "rule_asks",
           "proposed": "detect_and_classify",
           "description": "The player must notice when a change happens in a continuous display and say which of two changes it was, in one response; neither detect nor classify alone says both.",
           "evidence": [
@@ -2283,7 +2284,8 @@
           "reasoning": ""
         },
         {
-          "part": "facet feedback",
+          "part": "facet",
+          "name": "feedback",
           "proposed": "streak_warning",
           "description": "A message given only after a run of errors or misses (here three misses in a row), separate from feedback on each trial.",
           "evidence": [

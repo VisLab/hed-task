@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Vianney, J.-M., Swaminathan, S., Newson, J. J., Parameshwaran, D., Subramaniyam, N. P., Roy, S. S., Machunda, R., Sapuli, A., Pramanik, S., Kumar, J. V. A., Tiwari, P., Mathuram, G. N. M., Bembeleza, L. B., Laiser, J. P., Luhwago, W. J., Maduka, T. P., Mollel, J. O., Mollel, N. G., Mugizi, A. A., Mwamakula, I. L., Rweyemamu, R. E., Samweli, U. F., Simpito, J. I., Shirima, K. E., Anbalagan, A., Arumugam, S. K., Dhanapal, V., Gunasekaran, K., Kashyap, N., Kumar, D., Pandey, D., Pandey, P., Panneerselvam, A., Rai, S., Rajendran, P., Sekar, S., Sivalingam, O., Soni, P., Soni, P., & Thiagarajan, T. C. (2025). EEG Data Quality in Large-Scale Field Studies in India and Tanzania. eNeuro, 12(7), ENEURO.0006-25.2025.",
     "doi": "10.1523/ENEURO.0006-25.2025",
@@ -538,7 +538,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet experimental_environment",
+          "part": "facet",
+          "name": "experimental_environment",
           "proposed": "field_site",
           "description": "The recording is taken to the participants by a mobile team and made wherever they are found - offices, schools, homes, village or open-air sites - instead of in a laboratory. Defined by the uncontrolled, non-laboratory place of recording, indoors or out; outdoors covers only the open-air part and real_world is for tasks that are themselves everyday activities. Another task in this class: a resting EEG or an auditory oddball recorded in participants' homes or schools with a portable system. No candidate in data/vocabulary_candidates.json is the same idea; the paper model gregory_2021_eeg_alpha_theta proposes the related value online for tasks done over the internet.",
           "evidence": [
@@ -1014,7 +1015,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet experimental_environment",
+          "part": "facet",
+          "name": "experimental_environment",
           "proposed": "field_site",
           "description": "The recording is taken to the participants by a mobile team and made wherever they are found - offices, schools, homes, village or open-air sites - instead of in a laboratory. Defined by the uncontrolled, non-laboratory place of recording, indoors or out; outdoors covers only the open-air part and real_world is for tasks that are themselves everyday activities. Another task in this class: a resting EEG or an auditory oddball recorded in participants' homes or schools with a portable system. No candidate in data/vocabulary_candidates.json is the same idea; the paper model gregory_2021_eeg_alpha_theta proposes the related value online for tasks done over the internet.",
           "evidence": [
@@ -1027,7 +1029,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Solve a puzzle has no rule questions, so the model does not say how the items were built or answered. The recordings were made at field sites (offices, schools, open air), for which the vocabulary has only outdoors, so experimental_environment is nearest (proposed value field_site).",
+      "game_model_limits": "The rules and the list of answers say that a hidden rule is worked out and one option picked, but not how the items were built. The recordings were made at field sites (offices, schools, open air), for which the vocabulary has only outdoors, so experimental_environment is nearest (proposed value field_site).",
       "notes": "The paper does not say which version of the matrices was used, how many items, how many options, whether there was a time limit, on what device the items were shown and answered, what instructions were given, or where the task fell relative to the rest recordings. No Raven's score is reported. The dataset label pc is explained nowhere: the README, dataset_description.json, participants.json and CHANGES of on007358 do not mention it, and the local mirror holds no task sidecar or events file (the repository listing in nemar-metadata shows one events file per recording, but every one, pc included, holds only the header row onset, duration, trial_type); the link of pc to this task is inferred from there being three labels and three recordings in the paper. The dataset participants.tsv lists Tanzanian participants older than the oldest group in the paper's peak alpha analysis (Fig. 5 ends at 65-74): 19 rows in the age group 75-84 and one 85+ (participants.tsv line 1762); the paper gives no upper age limit, so this is a difference of detail, not a contradiction."
     }
   ]

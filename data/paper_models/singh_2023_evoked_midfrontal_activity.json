@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Singh, A., Cole, R. C., Espinoza, A. I., Wessel, J. R., Cavanagh, J. F., & Narayanan, N. S. (2023). Evoked mid-frontal activity predicts cognitive dysfunction in Parkinson’s disease. Journal of Neurology, Neurosurgery & Psychiatry, 94, 945-953.",
     "doi": "10.1136/jnnp-2022-330154",
@@ -799,6 +799,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1450,7 +1451,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule competitor",
+          "part": "rule",
+          "name": "competitor",
           "proposed": "rare_irrelevant_distractor",
           "description": "A rare, task-irrelevant event, often in another sense, comes before or with the target and draws attention away from the task without favouring either response: the novel sounds of a cross-modal oddball distraction task, or a deviant sound in an auditory-visual distraction paradigm with a visual categorization. Defined by attention capture rather than response competition. Same idea as candidate cand_census__respond_under_a_rule__novel_deviants (novel non-target deviants present or absent).",
           "evidence": [
@@ -2153,7 +2155,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule cue",
+          "part": "rule",
+          "name": "cue",
           "proposed": "parameter_cue",
           "description": "A cue before the target says which value of the one instructed response to produce - which interval to time, which force level to reach - without changing the rule. Example outside this paper: a cue for the force level in a grip task.",
           "evidence": [
@@ -2171,7 +2174,8 @@
           "reasoning": ""
         },
         {
-          "part": "setting target_interval",
+          "part": "setting",
+          "name": "target_interval",
           "proposed": "target_duration",
           "description": "The duration the participant is to produce, reproduce or judge: the 3-s and 7-s intervals of a peak interval task, the standard of a temporal bisection task. No setting of the vocabulary gives a duration that is the content of the response.",
           "evidence": [
@@ -2446,6 +2450,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

@@ -10,7 +10,7 @@ Redwan, S. M., Uddin, M. P., Ulhaq, A., Sharif, M. I., &amp; Krishnamoorthy, G. 
 
 **Datasets:** NEMAR [on003944](https://nemar.org/dataexplorer/detail?dataset_id=on003944); OpenNeuro [ds003944](https://openneuro.org/datasets/ds003944)
 
-**Model file:** `data/paper_models/redwan_2024_power_spectral_density.json` (template version 0.8)
+**Model file:** `data/paper_models/redwan_2024_power_spectral_density.json` (template version 0.9)
 
 **Sources:**
 

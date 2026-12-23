@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Ortiz, M., de la Ossa, L., Juan, J., Iáñez, E., Torricelli, D., Tornero, J., & Azorín, J. M. (2023). An EEG database for the cognitive assessment of motor imagery during walking with a lower-limb exoskeleton. Scientific Data, 10, 343.",
     "doi": "10.1038/s41597-023-02243-7",
@@ -776,7 +776,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule imagined_action",
+          "part": "rule",
+          "name": "imagined_action",
           "proposed": "moving_while_moved",
           "description": "The player imagines, and attends to the feel of, a movement that a device is moving their body through at the same time, such as the steps of a fully assisting exoskeleton. Differs from moving, where the movement is imagined without happening, and from Make a movement, where the player makes it.",
           "evidence": [
@@ -789,7 +790,8 @@
           "reasoning": ""
         },
         {
-          "part": "facet trial_structure",
+          "part": "facet",
+          "name": "trial_structure",
           "proposed": "event_marked_periods",
           "description": "Each analysed task period is labelled by an experimenter at events seen in the movement (here the exoskeleton stepping onto and nearing the end of a ramp), so its length follows the speed of the device that moves the participant. Neither fixed_time_trials nor self_paced_trials.",
           "evidence": [
@@ -1391,7 +1393,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet trial_structure",
+          "part": "facet",
+          "name": "trial_structure",
           "proposed": "event_marked_periods",
           "description": "Each analysed task period is labelled by an experimenter at events seen in the movement (here the exoskeleton stepping onto and nearing the end of a ramp), so its length follows the speed of the device that moves the participant.",
           "evidence": [
@@ -1404,7 +1407,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule what_is_produced",
+          "part": "rule",
+          "name": "what_is_produced",
           "proposed": "none_given",
           "description": "The player works the problem out but gives no answer, and nothing is scored; the working serves as a mental state held while something else is recorded. Another task in the class: silent counting or mental rehearsal during a recording.",
           "evidence": [

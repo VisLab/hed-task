@@ -10,7 +10,7 @@ Miltiadous, A., Tzimourta, K. D., Afrantou, T., Ioannidis, P., Grigoriadis, N., 
 
 **Datasets:** NEMAR [on004504](https://nemar.org/dataexplorer/detail?dataset_id=on004504); OpenNeuro [ds004504](https://openneuro.org/datasets/ds004504)
 
-**Model file:** `data/paper_models/miltiadous_2023_dataset_scalp_eeg.json` (template version 0.8)
+**Model file:** `data/paper_models/miltiadous_2023_dataset_scalp_eeg.json` (template version 0.9)
 
 **Sources:**
 

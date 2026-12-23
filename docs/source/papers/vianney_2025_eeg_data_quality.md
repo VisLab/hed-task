@@ -10,7 +10,7 @@ Vianney, J.-M., Swaminathan, S., Newson, J. J., Parameshwaran, D., Subramaniyam,
 
 **Datasets:** NEMAR [on007358](https://nemar.org/dataexplorer/detail?dataset_id=on007358); OpenNeuro [ds007358](https://openneuro.org/datasets/ds007358)
 
-**Model file:** `data/paper_models/vianney_2025_eeg_data_quality.json` (template version 0.8)
+**Model file:** `data/paper_models/vianney_2025_eeg_data_quality.json` (template version 0.9)
 
 **Sources:**
 
@@ -216,7 +216,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-Solve a puzzle has no rule questions, so the model does not say how the items were built or answered. The recordings were made at field sites (offices, schools, open air), for which the vocabulary has only outdoors, so experimental_environment is nearest (proposed value field_site).
+The rules and the list of answers say that a hidden rule is worked out and one option picked, but not how the items were built. The recordings were made at field sites (offices, schools, open air), for which the vocabulary has only outdoors, so experimental_environment is nearest (proposed value field_site).
 
 ### Notes
 

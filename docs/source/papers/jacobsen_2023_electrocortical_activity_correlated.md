@@ -10,7 +10,7 @@ Jacobsen, N. A., &amp; Ferris, D. P. (2023). Electrocortical activity correlated
 
 **Datasets:** NEMAR [on004475](https://nemar.org/dataset/on004475); OpenNeuro [ds004475](https://doi.org/10.18112/openneuro.ds004475.v1.0.0)
 
-**Model file:** `data/paper_models/jacobsen_2023_electrocortical_activity_correlated.json` (template version 0.8)
+**Model file:** `data/paper_models/jacobsen_2023_electrocortical_activity_correlated.json` (template version 0.9)
 
 **Sources:**
 

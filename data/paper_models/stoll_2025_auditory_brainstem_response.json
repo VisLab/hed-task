@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Stoll, T. J., Vandjelovic, N. D., Polonenko, M. J., Li, N. R. S., Lee, A. K. C., & Maddox, R. K. (2025). The auditory brainstem response to natural speech is not affected by selective attention. PLoS Biology, 23(10), e3003407.",
     "doi": "10.1371/journal.pbio.3003407",
@@ -957,7 +957,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule studied_material",
+          "part": "rule",
+          "name": "studied_material",
           "proposed": "continuous_episode",
           "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
           "evidence": [
@@ -970,7 +971,8 @@
           "reasoning": "Stretches of continuous audiobook speech are heard as a whole."
         },
         {
-          "part": "rule study_instruction",
+          "part": "rule",
+          "name": "study_instruction",
           "proposed": "attend_cued_source",
           "description": "The player is cued on each trial to take in only one of several sources heard or shown at the same time (one talker of two, one story of two), and the later test is about that source only; study_instruction has no value for taking in one source out of several.",
           "evidence": [
@@ -983,7 +985,8 @@
           "reasoning": "On each trial the participant is told which of two stories to follow."
         },
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "content_question",
           "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
           "evidence": [
@@ -1738,7 +1741,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule studied_material",
+          "part": "rule",
+          "name": "studied_material",
           "proposed": "continuous_episode",
           "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
           "evidence": [
@@ -1751,7 +1755,8 @@
           "reasoning": "Stretches of continuous audiobook speech are heard as a whole."
         },
         {
-          "part": "rule study_instruction",
+          "part": "rule",
+          "name": "study_instruction",
           "proposed": "attend_cued_source",
           "description": "The player is cued on each trial to take in only one of several sources heard or shown at the same time (one talker of two, one story of two), and the later test is about that source only; study_instruction has no value for taking in one source out of several.",
           "evidence": [
@@ -1764,7 +1769,8 @@
           "reasoning": "On each trial the participant is told which of two stories to follow."
         },
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "content_question",
           "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
           "evidence": [
@@ -2224,6 +2230,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

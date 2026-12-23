@@ -10,7 +10,7 @@ Cavanagh, J. F., Bismark, A. W., Frank, M. J., &amp; Allen, J. J. B. (2019). Mul
 
 **Datasets:** NEMAR [on003474](https://nemar.org/dataexplorer/detail?dataset_id=on003474); OpenNeuro [ds003474](https://openneuro.org/datasets/ds003474); NEMAR [on003478](https://nemar.org/dataexplorer/detail?dataset_id=on003478); OpenNeuro [ds003478](https://openneuro.org/datasets/ds003478)
 
-**Model file:** `data/paper_models/cavanagh_2019_multiple_dissociations_comorbid.json` (template version 0.8)
+**Model file:** `data/paper_models/cavanagh_2019_multiple_dissociations_comorbid.json` (template version 0.9)
 
 **Sources:**
 

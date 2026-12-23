@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Cavanagh, J. F., & Castellanos, J. (2016). Identification of canonical neural events during continuous gameplay of an 8-bit style video game. NeuroImage, 133, 1-13.",
     "doi": "10.1016/j.neuroimage.2016.02.075",
@@ -724,6 +724,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1349,7 +1350,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule option_set",
+          "part": "rule",
+          "name": "option_set",
           "proposed": "two_equivalent_options",
           "description": "Two options whose outcomes are hidden and drawn from one random sequence whatever is chosen, so no option can be learned to be better (doors or card guessing tasks). k_hidden_outcome assumes the options' payoffs differ and are learned.",
           "evidence": [
@@ -1362,7 +1364,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule tradeoff",
+          "part": "rule",
+          "name": "tradeoff",
           "proposed": "none_outcome_random",
           "description": "Nothing is traded: the outcome does not depend on the choice. Used to elicit win and loss feedback rather than to study a decision.",
           "evidence": [

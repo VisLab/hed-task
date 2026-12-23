@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Zhao, X., Zhou, J., Zhang, L., Zhuang, Y., Duan, H., Wei, S., Yao, S., Lu, X., Bi, Y., & Hu, L. (2025). A comprehensive EEG dataset of laser-evoked potentials for pain research. Scientific Data, 12, 1536.",
     "doi": "10.1038/s41597-025-05900-1",
@@ -1085,7 +1085,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no task in which a painful or other somatic stimulus is delivered and rated trial by trial. The nearest in shape is Affective Picture Viewing (Experience passively with a rating afterwards), whose material is pictures. Recoded 2026-12-18 from experience_passively with report_after rating to respond_to_rule with rule_asks estimate (provisional); the relation is still new_task."
+        "note": "The catalog has no task in which a painful or other somatic stimulus is delivered and rated trial by trial. The nearest in shape is Affective Picture Viewing (Experience passively, with no answer asked), whose material is pictures. Recoded 2026-12-18 from experience_passively with report_after rating to respond_to_rule with rule_asks estimate (provisional); the relation is still new_task."
       },
       "processes": [
         {
@@ -1113,6 +1113,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

@@ -56,10 +56,6 @@ def generate(docs_dir: Path, data_dir: Path, tasks: list[dict]) -> int:
     return 2
 
 
-# What a rule or setting flagged `replaced_by_answers` is shown with (provisional).
-_REPLACED = "being replaced by the list of answers"
-
-
 def _target(anchor: str, value: str) -> str:
     """Return a table cell that carries a value's anchor and shows the value."""
     return f'<span id="{anchor}"></span>`{value}`'
@@ -104,10 +100,9 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
         parts.append(f"### {g['name']}\n\n")
         parts.append(f"Rules of the game type `{g['game_type']}`.\n\n")
         for r in g["rules"]:
-            replaced = f"; {_REPLACED}" if r.get("replaced_by_answers") else ""
             parts.append(
                 f'<span id="{vocab_anchor("rule", g["game_type"], r["rule"])}"></span>'
-                f"**{r['question']}** Rule `{r['rule']}`, default `{r['default']}`{replaced}.\n\n"
+                f"**{r['question']}** Rule `{r['rule']}`, default `{r['default']}`.\n\n"
             )
             rows = [
                 [_target(vocab_anchor("rule", g["game_type"], r["rule"], v["value"]), v["value"]), cell(v["definition"])]
@@ -197,7 +192,7 @@ def _simple_section(heading: str, intro: str, items: list[dict], key: str, colum
     rows = [
         [
             _target(vocab_anchor(key, i[key]), i[key]),
-            cell(i["definition"]) + (f" ({_REPLACED})" if i.get("replaced_by_answers") else ""),
+            cell(i["definition"]),
         ]
         for i in items
     ]

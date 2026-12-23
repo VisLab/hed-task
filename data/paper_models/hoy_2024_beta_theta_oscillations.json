@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Hoy, C. W., de Hemptinne, C., Wang, S. S., Harmer, C. J., Apps, M. A. J., Husain, M., Starr, P. A., & Little, S. (2024). Beta and theta oscillations track effort and previous reward in the human basal ganglia and prefrontal cortex during decision making. Proceedings of the National Academy of Sciences, 121(31), e2322869121.",
     "doi": "10.1073/pnas.2322869121",
@@ -932,7 +932,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule option_set",
+          "part": "rule",
+          "name": "option_set",
           "proposed": "one_offer_accept_or_reject",
           "description": "Each trial presents one option with its payoff and cost stated, and the player accepts it or turns it down for a fixed default that is the same on every trial (usually nothing). It differs from two_described, where two options are both described and compared. Another task in this class: a mixed-gamble task where each 50/50 gamble is accepted or rejected (as in Tom et al. 2007). No candidate in data/vocabulary_candidates.json is the same idea; cand_interact_with_agent__second_mover_options__accept_reject is an accept-or-reject move in a game against another player, a different game type.",
           "evidence": [
@@ -946,6 +947,7 @@
         },
         {
           "part": "combined_with",
+          "name": "",
           "proposed": "deferred_on_sample",
           "description": "The second game is played after all trials of the main game are over, on a random draw of the main game's trials: the options chosen then are carried out or settled. chained says the outcome of each trial starts the next game at once. Another task in this class: a cognitive effort discounting task in which the n-back level chosen on some randomly drawn trials is done at the end (an example from general knowledge of that literature, not checked against a paper). No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [

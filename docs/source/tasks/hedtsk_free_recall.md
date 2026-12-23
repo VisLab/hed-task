@@ -128,6 +128,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
 * - <span id="variation-ravlt"></span>RAVLT
 
@@ -141,6 +142,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; whether the player is told beforehand is not stated. Yes or no to each word of a recognition list, after the delayed recall.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
 * - <span id="variation-recognition-trial"></span>Recognition Trial
   - After the learning rounds and the delayed recall of a 15-word list, the examiner reads a list that mixes words from the first list, words from the interfering list and new words, and the participant says yes or no to each.
@@ -152,6 +154,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; whether the player is told beforehand is not stated. Yes or no to each word of the recognition list, after the delayed recall.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference), [Recognition](../processes/long_term_memory.md#hed-recognition)
 * - <span id="variation-shortened-ravlt"></span>Shortened RAVLT
   - An examiner reads a shorter word list, or reads it fewer times, with free recall after each reading, then an interfering list and a delayed recall.
@@ -162,6 +165,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
 ```
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Chen, J., Wang, X., Huang, C., Hu, X., Shen, X., & Zhang, D. (2023). A large finer-grained affective computing EEG dataset. Scientific Data, 10, 740.",
     "doi": "10.1038/s41597-023-02650-w",
@@ -896,13 +896,14 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rule answers give one judgment for each clip. They do not say that 12 ratings follow each clip, that ten of the ratings are of what the participant felt (eight emotions, valence, arousal) and two are about the clip (liking, familiarity), or that the clip lasts about a minute and is rated only after its end; that is only in the summary, the procedure and the measurements.",
+      "game_model_limits": "The rules give one judgment for each clip. That ten ratings of what the participant felt (eight emotions, valence, arousal) and two about the clip (liking, familiarity) follow each clip is in the notes of the list of answers. That the clip lasts about a minute and is rated only after its end is only in the summary, the procedure and the measurements.",
       "notes": "Not stated in the paper: the wording of the instructions for watching, how the ratings were given (mouse, keyboard or other device), how long the rating took, whether the participant started the next trial after the 30-s minimum rest, and any payment. The list of clips, their sources and durations is in Supplementary Table S1, which was not read; the dataset README gives per-category durations. The relation to the catalog is a judgment: film-clip emotion induction could also be argued as a new task, since the catalog task is defined on still pictures. Dataset files that differ from the paper: (1) README.md line 11 says each clip lasted 'typically 30-60 seconds'; the paper gives 34 to 129 s with a mean of about 66 s (and README.md lines 15-23 list per-category durations up to 129 s). (2) README.md lines 51, 61 and 73 and dataset_description.json line 7 give the authors as Yisi Liu, Olga Sourina and Minh Khoa Nguyen and the citation as Scientific Data 10(1), 809; the paper (same DOI) is by Chen, Wang, Huang, Hu, Shen and Zhang, Scientific Data 10:740. (3) README.md line 78 and .nemar/metadata.json line 6 say the EEG system was Biosemi; the paper says a wireless NeuSen.W32 system by Neuracle. (4) README.md line 77 (and participants.tsv) give a mean age of 22.94; the paper and README.md line 11 say 23.2. (5) README.md line 28 calls trigger 100 'Task/block start' and line 32 lists 201/202 block boundary markers; the paper's Table 2 has 100 as the start of the experiment and no 201 or 202. Timing: stimulus duration 34-129 s (mean about 66) per clip; between trials between two clips: the 12 ratings (duration not stated), at least 30 s of rest, and a 5 s fixation cross s."
     },
     {
@@ -1374,7 +1375,7 @@
         "EEG (32 channels, wireless NeuSen.W32, sampled at 250 or 1000 Hz)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The game type Solve a problem has no rule answers here, so the model does not say that 20 problems come one after another between blocks of film clips, or that a problem not finished within 4 s is skipped; that is only in the procedure and the settings.",
+      "game_model_limits": "The rules of Solve a puzzle say that the result of an operation is worked out, but not that 20 problems come one after another between blocks of film clips, or that a problem not finished within 4 s is skipped; that is only in the procedure and the settings.",
       "notes": "Not stated in the paper: the kind of problems (operation, size of numbers), how they were shown, how the answer was given, whether there was feedback, and whether 'completed' means answered correctly or answered at all. Whether a set of 20 problems came between every pair of blocks (six sets) is inferred from 'between two blocks'. The paper describes the data but reports no results for this task. Dataset files that differ from the paper: (1) README.md line 11 says each clip lasted 'typically 30-60 seconds'; the paper gives 34 to 129 s with a mean of about 66 s (and README.md lines 15-23 list per-category durations up to 129 s). (2) README.md lines 51, 61 and 73 and dataset_description.json line 7 give the authors as Yisi Liu, Olga Sourina and Minh Khoa Nguyen and the citation as Scientific Data 10(1), 809; the paper (same DOI) is by Chen, Wang, Huang, Hu, Shen and Zhang, Scientific Data 10:740. (3) README.md line 78 and .nemar/metadata.json line 6 say the EEG system was Biosemi; the paper says a wireless NeuSen.W32 system by Neuracle. (4) README.md line 77 (and participants.tsv) give a mean age of 22.94; the paper and README.md line 11 say 23.2. (5) README.md line 28 calls trigger 100 'Task/block start' and line 32 lists 201/202 block boundary markers; the paper's Table 2 has 100 as the start of the experiment and no 201 or 202. Timing: response deadline 4 s."
     }
   ]

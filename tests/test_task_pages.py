@@ -1,5 +1,6 @@
 """Tests of the task pages and the two task listings of src/generators/task_pages.py."""
 
+import copy
 import sys
 import tempfile
 import unittest
@@ -56,6 +57,16 @@ class TaskPagesTestCase(unittest.TestCase):
                     tasks_dir, task, fam, families, processes, {}, {}, {}, cls.game_defs, cls.names, [], cls.games, DATASETS
                 )
                 cls.pages[tid] = (tasks_dir / f"{tid}.md").read_text(encoding="utf-8")
+
+    def test_a_variation_shows_its_own_settings_beside_those_of_the_task(self):
+        task = copy.deepcopy(self.by_id[AX_CPT])
+        task["settings"] = ["target_probability"]
+        for variation in task["variants"]:
+            variation.pop("settings", None)
+        task["variants"][0]["settings"] = ["session_duration"]
+        page = task_pages._variations_section(task, task["variants"], {}, {}, self.names, self.games)
+        self.assertEqual(page.count("setting-session-duration"), 1)
+        self.assertNotIn("setting-target-probability", page)
 
     def row(self, tid: str, name: str) -> str:
         """Return the table row of one variation on a task page."""

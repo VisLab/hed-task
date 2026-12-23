@@ -24,7 +24,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -86,6 +85,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-prediction-of-own-memory">Prediction of own memory</a>: a number, asked later; the player is told beforehand. Asked once, after the list has been studied: how many of the pairs the participant will recall. Some versions ask for a rating of each pair as well.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
     - Also engages: [Judgment of learning](../processes/awareness_agency_and_metacognition.md#hed-judgment-of-learning), [Metacognitive control](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-control), [Encoding](../processes/long_term_memory.md#hed-encoding)
 * - <span id="variation-feeling-of-knowing-with-feedback"></span>Feeling-of-Knowing with Feedback
   - Participants study word pairs, try to recall them, and rate how likely they are to recognize each answer they cannot recall. After each recognition test they are told whether they were right, and the task goes on with more items.
@@ -116,6 +116,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-prediction-of-own-memory">Prediction of own memory</a>: a place on a continuous scale, on each item; the player is told beforehand. Asked at study, after each pair: the chance of later recall, from 0 to 100 percent.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
     - Also engages: [Judgment of learning](../processes/awareness_agency_and_metacognition.md#hed-judgment-of-learning), [Metacognitive control](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-control), [Encoding](../processes/long_term_memory.md#hed-encoding)
 * - <span id="variation-self-regulated-study-paradigm"></span>Self-Regulated Study Paradigm
   - Participants study word pairs and rate how well they will remember each one. They then choose which pairs to study again, or how long to spend on each, before a recall test.
@@ -125,6 +126,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-prediction-of-own-memory">Prediction of own memory</a>: one step on an ordered scale, on each item; the player is told beforehand. Asked at study, after each pair.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
     - Also engages: [Judgment of learning](../processes/awareness_agency_and_metacognition.md#hed-judgment-of-learning), [Metacognitive control](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-control), [Encoding](../processes/long_term_memory.md#hed-encoding)
 * - <span id="variation-semantic-general-knowledge-feeling-of-knowing"></span>Semantic / General-Knowledge Feeling-of-Knowing
   - The participant answers general-knowledge questions from memory, with no study phase. For each question they cannot answer, they rate how likely they are to recognize the answer, and a multiple-choice test follows.

@@ -10,10 +10,9 @@
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-temporal-structure">How is play laid out in time?</a> | `discrete_trials` | `continuous`, `rapid_stream` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate">How often does the target stimulus, the stimulus that calls for the main response, occur?</a> | `frequent` | `balanced`, `rare` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-cycles">How many study-test rounds?</a> | `one` | `learn_to_criterion`, `repeated_lists` |
-| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-inserted-judgment">Is a judgment about one's own memory added?</a> | `none` | `after_failed_recall`, `at_study` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-interval-filler">What fills the interval?</a> | `nothing` | `distraction`, `interference_list`, `sleep` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-and-test">Are study and test separate?</a> | `separate` | `merged` |
-| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-retention-interval">How long is it held?</a> | `minutes` | `seconds`, `surprise`, `hours_or_days` |
+| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-retention-interval">How long is it held?</a> | `minutes` | `seconds`, `hours_or_days` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-studied-material">What is studied?</a> | `items` | `pairs`, `sequence_order`, `items_with_context` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-instruction">What is the player told to remember?</a> | `remember_all` | `remember_or_forget_by_cue` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-job">What does the player do while studying?</a> | `view` | `incidental_judgment`, `self_reference_judgment` |
@@ -33,7 +32,6 @@
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-repetition">Is the game played once or repeatedly?</a> | `one_shot` | `iterated` |
 | Play against another player | <a href="tasks/vocabulary.html#rule-interact-with-agent-transfer-transformation">Is what is sent changed on the way?</a> | `none` | `multiplied` |
 | Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-what-is-produced">What does the player produce?</a> | `one_answer` | `many_answers`, `move_sequence` |
-| Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-answer-form">What does the player produce?</a> | `single_answer` | `choose_among_options`, `move_sequence`, `many_answers`, `free_description` |
 | Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-attempts">Does the player get feedback on tries before the final answer?</a> | `single_attempt` | `try_and_feedback` |
 | Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-problem-in-view">Does the problem stay in front of the player?</a> | `stays_in_view` | `held_in_mind` |
 | Solve a puzzle | <a href="tasks/vocabulary.html#rule-solve-problem-what-is-worked-out">What must the player find?</a> | `hidden_rule` | `test_of_rule`, `plan_to_goal`, `result_of_operations`, `linking_item`, `items_meeting_constraint`, `mental_state`, `hidden_item` |
@@ -42,7 +40,6 @@
 | Make a movement | <a href="tasks/vocabulary.html#rule-produce-movement-selection">What decides which movement or target?</a> | `fixed` | `cued`, `free_choice`, `demonstrated` |
 | Imagine performing an action | <a href="tasks/vocabulary.html#rule-imagine-action-imagined-action">What kind of action does the player imagine?</a> | `moving` | `speaking`, `thinking` |
 | Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-instruction">What is the player told to do while it runs?</a> | `attend` | `attend_one_source`, `none` |
-| Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-report-after">Is anything asked afterwards?</a> | `rating` | `comprehension_question`, `none`, `judgment`, `free_description` |
 | Undergo conditioning | <a href="tasks/vocabulary.html#rule-undergo-conditioning-what-is-paired">What goes with the event?</a> | `cue_against_control` | `one_cue`, `setting`, `compound` |
 | Undergo conditioning | <a href="tasks/vocabulary.html#rule-undergo-conditioning-link-told">Is the player told which cue is followed by the event?</a> | `not_told` | `told` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-thing">What does the player keep under control?</a> | `vehicle` | `own_body`, `cursor`, `game_character` |

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Bhagubai, M., Chatzichristos, C., Swinnen, L., Macea, J., Zhang, J., Lagae, L., Jansen, K., Schulze-Bonhage, A., Sales, F., Mahler, B., Weber, Y., Van Paesschen, W., & De Vos, M. (2025). SeizeIT2: Wearable dataset of patients with focal epilepsy. Scientific Data, 12, 1228.",
     "doi": "10.1038/s41597-025-05580-x",
@@ -567,7 +567,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet task_io_device",
+          "part": "facet",
+          "name": "task_io_device",
           "proposed": "video_camera",
           "description": "A camera that films the participant so that what they visibly do can be scored afterwards by an observer: the video of video-EEG monitoring, a sleep or intensive-care recording, an infant's looking or a child's play coded from film. Defined by recording visible behaviour for later scoring, as against motion_capture, which measures the positions of the limbs or body. No candidate in data/vocabulary_candidates.json names it.",
           "evidence": [

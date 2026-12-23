@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Guttmann-Flury, E., Sheng, X., & Zhu, X. (2025). Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms. Scientific Data, 12, 587.",
     "doi": "10.1038/s41597-025-04861-9",
@@ -440,7 +440,7 @@
           "reasoning": ""
         },
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2",
           "unit": "hands (left, right)",
           "basis": "stated",
@@ -730,6 +730,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1059,7 +1060,7 @@
           "reasoning": ""
         },
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2",
           "unit": "hands (left, right)",
           "basis": "stated",
@@ -1377,6 +1378,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2115,6 +2117,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2982,6 +2985,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

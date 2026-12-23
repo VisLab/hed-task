@@ -10,7 +10,7 @@ He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., &amp; Li, H. (202
 
 **Datasets:** NEMAR [nm000251](https://nemar.org/dataset/nm000251); Zenodo [14696348](https://doi.org/10.5281/zenodo.14696348)
 
-**Model file:** `data/paper_models/he_2025_vocalmind_stereotactic_eeg.json` (template version 0.8)
+**Model file:** `data/paper_models/he_2025_vocalmind_stereotactic_eeg.json` (template version 0.9)
 
 **Sources:**
 
@@ -227,7 +227,7 @@ A Mandarin word or sentence appears on the screen and the participant imagines s
 
 ### Relation to the catalog
 
-**New task.** The catalog has no imagery task of any kind; the game type Imagine performing an action has no catalog task yet. The motor imagery paradigm of Lee et al. 2019 (lee_2019_openbmi_bci.json) is the nearest modeled task, with imagined_action moving instead of speaking.
+**New task.** The catalog has no task of imagined speech; its two tasks of the game type Imagine performing an action are the Motor Imagery Task and the Episodic Future Thinking Task. The motor imagery paradigm of Lee et al. 2019 (lee_2019_openbmi_bci.json) is the nearest modeled task, with imagined_action moving instead of speaking.
 
 ### Game model
 

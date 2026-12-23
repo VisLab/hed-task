@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Jamshidi, S., Espinoza, A. I., Heinzman, J. T., May, P., Uc, E. Y., Narayanan, N. S., & Dasgupta, S. (2025). Linear predictive coding electroencephalography algorithms predict mortality in Parkinson’s disease. Clinical Parkinsonism & Related Disorders, 13, 100409.",
     "doi": "10.1016/j.prdoa.2025.100409",
@@ -522,6 +522,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

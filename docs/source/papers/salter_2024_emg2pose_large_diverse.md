@@ -10,7 +10,7 @@ Salter, S., Warren, R., Schlager, C., Spurr, A., Han, S., Bhasin, R., Cai, Y., W
 
 **Datasets:** NEMAR [nm000281](https://nemar.org/dataexplorer/detail?dataset_id=nm000281)
 
-**Model file:** `data/paper_models/salter_2024_emg2pose_large_diverse.json` (template version 0.8)
+**Model file:** `data/paper_models/salter_2024_emg2pose_large_diverse.json` (template version 0.9)
 
 **Sources:**
 
@@ -73,7 +73,7 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-number-of-alternatives">number of alternatives</a> | 3-5 | gestures per stage | stated | Section 3.2, Dataset: "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"<br>The gestures of one stage, made in random order. |
+| <a href="../tasks/vocabulary.html#setting-number-of-actions">number of actions</a> | 3-5 | gestures per stage | stated | Section 3.2, Dataset: "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"<br>The gestures of one stage, made in random order. |
 | <a href="../tasks/vocabulary.html#setting-number-of-distinct-items">number of distinct items</a> | 50 | gesture categories in the whole protocol (Table 1); the paper does not say how many belong to freeform stages | stated | Table 1<br>Section 2, Related work: "In Table 1, # gestures represents the number of pose classification categories."<br>The demonstrated movements are drawn from the gestures; Table 1 gives 50 for this dataset. The 29 stages are the blocks of the design and are listed under manipulations. |
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 45-60 | s per gesture stage | stated | Appendix B.2.1, Data Collection Protocol: "Stages lasted 45 to 60s, while freeform stages lasted 60 to 120s."<br>Section 3.2, Dataset: "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"<br>Appendix A, Collection Process: "Participants followed a standardized data collection protocol across a diverse set of 30-120 s stages in which participants were prompted to perform a mix of 3-5 gestures."<br>Appendix B.2.1 gives 45-60 s for gesture stages; Section 3.2 gives 45-120 s and Appendix A 30-120 s for all stages. |
 | <a href="../tasks/vocabulary.html#setting-number-of-repetitions">number of repetitions</a> | 2 | repetitions of each group of stages, each with a new band placement | stated | Appendix B.2.1, Data Collection Protocol: "Data collection was divided into 4 different sessions (band placements). Participants performed two repetitions of two different groups of prompted stages." |

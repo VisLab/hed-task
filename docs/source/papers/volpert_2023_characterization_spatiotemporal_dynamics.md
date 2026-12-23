@@ -10,7 +10,7 @@ Volpert, V., Xu, B., Tchechmedjiev, A., Harispe, S., Aksenov, A., Mesnildrey, Q.
 
 **Datasets:** NEMAR [on004554](https://nemar.org/dataexplorer/detail?dataset_id=on004554); OpenNeuro [ds004554](https://openneuro.org/datasets/ds004554)
 
-**Model file:** `data/paper_models/volpert_2023_characterization_spatiotemporal_dynamics.json` (template version 0.8)
+**Model file:** `data/paper_models/volpert_2023_characterization_spatiotemporal_dynamics.json` (template version 0.9)
 
 **Sources:**
 

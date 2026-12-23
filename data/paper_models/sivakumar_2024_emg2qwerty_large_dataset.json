@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Sivakumar, V., Seely, J., Du, A., Bittner, S. R., Berenzweig, A., Bolarinwa, A., Gramfort, A., & Mandel, M. I. (2024). emg2qwerty: A large dataset with baselines for touch typing using surface electromyography. Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track.",
     "doi": "10.52202/079017-2899",
@@ -637,6 +637,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

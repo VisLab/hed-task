@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Pirrung, C. J. H., Singh, G., Hogeveen, J., Quinn, D., & Cavanagh, J. F. (2025). Hypoactivation of ventromedial frontal cortex in major depressive disorder: An MEG study of the Reward Positivity. Biological Psychiatry: Cognitive Neuroscience and Neuroimaging, 10(7), 750-758.",
     "doi": "10.1016/j.bpsc.2024.11.002",
@@ -1009,6 +1009,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

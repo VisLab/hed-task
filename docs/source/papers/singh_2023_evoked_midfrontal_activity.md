@@ -10,7 +10,7 @@ Singh, A., Cole, R. C., Espinoza, A. I., Wessel, J. R., Cavanagh, J. F., &amp; N
 
 **Datasets:** NEMAR [on004574](https://nemar.org/dataexplorer/detail?dataset_id=on004574); OpenNeuro [ds004574](https://openneuro.org/datasets/ds004574); NEMAR [on004579](https://nemar.org/dataexplorer/detail?dataset_id=on004579); OpenNeuro [ds004579](https://openneuro.org/datasets/ds004579); NEMAR [on004580](https://nemar.org/dataexplorer/detail?dataset_id=on004580); OpenNeuro [ds004580](https://openneuro.org/datasets/ds004580); NEMAR [on004584](https://nemar.org/dataexplorer/detail?dataset_id=on004584); OpenNeuro [ds004584](https://openneuro.org/datasets/ds004584)
 
-**Model file:** `data/paper_models/singh_2023_evoked_midfrontal_activity.json` (template version 0.8)
+**Model file:** `data/paper_models/singh_2023_evoked_midfrontal_activity.json` (template version 0.9)
 
 **Sources:**
 
@@ -428,6 +428,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Cross-modal oddball distractor task (dataset label Oddball):   rule rule_asks: 'classify', catalog 'detect'
 - Cross-modal oddball distractor task (dataset label Oddball):   rule target_stimulus_rate: 'frequent', catalog 'rare'
 - Cross-modal oddball distractor task (dataset label Oddball):   facet trial_structure: ['interleaved_trials'], catalog ['fixed_time_trials']
+- Peak interval-timing task (dataset label IntervalTiming): not_in_vocabulary name 'target_interval' is not a name the vocabulary has for the part setting
 - Peak interval-timing task (dataset label IntervalTiming): 2 answers are still `assumed`
 - Peak interval-timing task (dataset label IntervalTiming): 1 answers use the nearest value
 - Eyes-open rest (dataset label Rest): 2 answers are still `assumed`

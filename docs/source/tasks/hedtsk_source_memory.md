@@ -15,7 +15,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: Items are studied under two or more sources (a voice, a place, a list, a way of encoding). At test, participants recognize studied items and judge the source in which each was studied.
 - Compares: Memory for the source of a studied item against memory for the item itself, and one kind of source against another.
 - Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
-- Cycles: Depends on the variation
+- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
 - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
 - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
@@ -74,7 +74,6 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-encoding-task-source-monitoring"></span>Encoding Task Source Monitoring
   - Each item is studied under one of two judgments, such as pleasantness or letter count, and the participant later says which judgment was made on it.
   - - Compares: Items judged one way against items judged the other way, in how often the judgment is recalled correctly.
-    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is not told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
@@ -82,7 +81,6 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-internal-source-monitoring"></span>Internal Source Monitoring
   - Every item is produced by the participant in one of two ways - said aloud or only thought, written or only imagined - and the participant later says which way each was produced.
   - - Compares: Items produced one way against items produced the other way, in how often the production is judged correctly.
-    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; whether the player is told beforehand is not stated.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
@@ -90,7 +88,6 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-reality-monitoring"></span>Reality Monitoring
   - Some items are seen or heard and others are made up by the participant, for example by completing a word from a stem. Later the participant says for each item which it was.
   - - Compares: Perceived items against self-generated items, in how often their origin is judged correctly.
-    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; whether the player is told beforehand is not stated.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
@@ -98,7 +95,6 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-spatial-source-monitoring"></span>Spatial Source Monitoring
   - Each item is studied at one of several positions on the screen, or in one of several places, and the participant later says where it was.
   - - Compares: Items placed at the correct position against items placed at the wrong one.
-    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
@@ -107,7 +103,6 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-temporal-source-monitoring"></span>Temporal Source Monitoring
   - Items are studied in two or more separate lists or sessions, and the participant later says which list or session each item came from.
   - - Compares: Items assigned to the correct list against items assigned to the wrong one.
-    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
@@ -115,7 +110,6 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-voice-source-memory"></span>Voice Source Memory
   - Words are presented in a male or a female voice. At test each word is shown, and the participant says whether it was studied and, if so, which voice said it.
   - - Compares: Words whose speaker is correctly named against words whose speaker is misattributed.
-    - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand. Whether each word was studied.
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand. Which of the two voices said a word called old.

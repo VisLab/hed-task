@@ -10,7 +10,7 @@ Kochi, R., Kanno, A., Uda, H., Hatano, K., Endo, H., Cools, M., Rothermel, R., L
 
 **Datasets:** NEMAR [on006233](https://nemar.org/dataexplorer/detail?dataset_id=on006233); OpenNeuro [ds006233](https://openneuro.org/datasets/ds006233)
 
-**Model file:** `data/paper_models/kochi_2026_whole_brain_dynamic.json` (template version 0.8)
+**Model file:** `data/paper_models/kochi_2026_whole_brain_dynamic.json` (template version 0.9)
 
 **Sources:**
 

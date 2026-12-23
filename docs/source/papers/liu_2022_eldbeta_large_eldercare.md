@@ -10,7 +10,7 @@ Liu, B., Wang, Y., Gao, X., &amp; Chen, X. (2022). eldBETA: A Large Eldercare-or
 
 **Datasets:** NEMAR [nm000130](https://nemar.org/dataexplorer/detail?dataset_id=nm000130); Figshare [10.6084/m9.figshare.18032669](https://doi.org/10.6084/m9.figshare.18032669)
 
-**Model file:** `data/paper_models/liu_2022_eldbeta_large_eldercare.json` (template version 0.8)
+**Model file:** `data/paper_models/liu_2022_eldbeta_large_eldercare.json` (template version 0.9)
 
 **Sources:**
 
@@ -145,4 +145,5 @@ The paper does not give the viewing distance, the background color, whether the 
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
+- SSVEP-BCI speller (dataset label ssvep): not_in_vocabulary name 'stimulus_phase' is not a name the vocabulary has for the part setting
 - SSVEP-BCI speller (dataset label ssvep): 1 answers are still `assumed`

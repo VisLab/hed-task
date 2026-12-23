@@ -10,7 +10,7 @@ Combrisson, E., Basanisi, R., Gueguen, M. C., Rheims, S., Kahane, P., Bastin, J.
 
 **Datasets:** NEMAR [nm000375](https://nemar.org/dataexplorer/detail?dataset_id=nm000375); Dryad [10.5061/dryad.jdfn2z3k4](https://doi.org/10.5061/dryad.jdfn2z3k4)
 
-**Model file:** `data/paper_models/combrisson_2024_neural_interactions_human.json` (template version 0.8)
+**Model file:** `data/paper_models/combrisson_2024_neural_interactions_human.json` (template version 0.9)
 
 **Sources:**
 

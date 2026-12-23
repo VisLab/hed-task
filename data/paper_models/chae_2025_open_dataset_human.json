@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Chae, V. J., Grootswagers, T., Bode, S., & Feuerriegel, D. (2026). An open dataset of human electroencephalographic and behavioural responses to food images. Scientific Data, 13, 1562.",
     "doi": "10.1038/s41597-026-07920-x",
@@ -203,7 +203,7 @@
             "quote": "For each participant, we split the trials according to the participants’ responses during the food categorisation task on healthiness and tastiness trials (Healthy versus Not-Healthy, Tasty versus Not-Tasty)."
           }
         ],
-        "reasoning": "The participant is told, on every trial, to say yes or no to a prompt about the food just shown: healthy, tasty, or one they would like to eat. The participant applies an instructed judgment to each stimulus, which is Respond under a rule. The answer is the participant's own opinion of the food and no answer is scored as correct, so the rule asks the participant to evaluate. The yes/no form is a two-way opinion and not a point on a scale, which fits the value evaluate only roughly (reported in the recoding note, provisional). The earlier choice, report_on_self, is being removed."
+        "reasoning": "The participant is told, on every trial, to say yes or no to a prompt about the food just shown: healthy, tasty, or one they would like to eat. The participant applies an instructed judgment to each stimulus, which is Respond under a rule. The answer is the participant's own opinion of the food and no answer is scored as correct, so the rule asks the participant to evaluate. The yes/no form is a two-way opinion and not a point on a scale, which fits the value evaluate only roughly (reported in the recoding note, provisional). The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -2245,7 +2245,7 @@
             "quote": "followed by a feedback screen showing the food image that they had selected."
           }
         ],
-        "reasoning": "On every trial the participant is shown two foods and presses a key for the one they would prefer to eat. The pair on the screen is the stimulus and the instructed choice is applied to it on each trial, so the game is Respond under a rule. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for a payoff was rejected because nothing pays: the paper describes no food given or anything won, and the screen after the choice only shows the chosen food again. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for a payoff. The earlier choice, report_on_self, is being removed. The Chen 2022 paper model codes its food choice task the same way."
+        "reasoning": "On every trial the participant is shown two foods and presses a key for the one they would prefer to eat. The pair on the screen is the stimulus and the instructed choice is applied to it on each trial, so the game is Respond under a rule. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for a payoff was rejected because nothing pays: the paper describes no food given or anything won, and the screen after the choice only shows the chosen food again. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for a payoff. The earlier choice, report_on_self, has been removed. The Chen 2022 paper model codes its food choice task the same way."
       },
       "rules": {
         "competitor": {

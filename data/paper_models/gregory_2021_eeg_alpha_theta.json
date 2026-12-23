@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Gregory, S. E. A., Wang, H., & Kessler, K. (2022). EEG alpha and theta signatures of socially and non-socially cued working memory in virtual reality. Social Cognitive and Affective Neuroscience, 17(6), 531-540.",
     "doi": "10.1093/scan/nsab123",
@@ -1207,7 +1207,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "feature_question",
           "description": "A question names one studied item and asks about one of its features or states (was the cup full, was the teapot cracked), answered yes or no. Differs from old_new (the item is known to have been studied), from cued_recall (nothing is produced) and from source_attribution (the question is about a feature of the item itself, not the context it was studied in).",
           "evidence": [
@@ -1220,7 +1221,8 @@
           "reasoning": "test_form takes one value, so a trial with two tests of different forms cannot be said either; the value same_changed covers the first test only."
         },
         {
-          "part": "rule study_cue",
+          "part": "rule",
+          "name": "study_cue",
           "proposed": "study_cue: none | location_cue",
           "description": "Study, then be tested has no rule for a cue before the study display. Here a directional cue (an avatar's gaze, a pointing stick), which the participant is told is uninformative and to ignore, turns to one side before the items appear on that side or the other; its validity is the main manipulation. respond_to_rule has cue: location_cue, but that game type does not apply. A new rule for study_then_test with the value location_cue (validity carried by the setting proportion_congruent) would say it.",
           "evidence": [
@@ -1767,7 +1769,8 @@
       "recording": [],
       "not_in_vocabulary": [
         {
-          "part": "facet experimental_environment",
+          "part": "facet",
+          "name": "experimental_environment",
           "proposed": "online",
           "description": "The participant does the task over the internet on their own device, wherever they are, without an experimenter present. None of virtual_world, augmented_reality, real_world or outdoors applies, and the ordinary lab default is not true.",
           "evidence": [
@@ -1780,7 +1783,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule study_cue",
+          "part": "rule",
+          "name": "study_cue",
           "proposed": "study_cue: none | location_cue",
           "description": "Study, then be tested has no rule for a cue before the study display. Here, as in Experiment 1, an avatar's gaze or a stick turns to one side before the items appear on that side or the other, and the validity of the cue is the main manipulation.",
           "evidence": [

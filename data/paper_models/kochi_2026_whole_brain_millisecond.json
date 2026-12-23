@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Kochi, R., Kanno, A., Uda, H., Hatano, K., Sonoda, M., Endo, H., Cools, M., Rothermel, R., Luat, A. F., & Asano, E. (2026). Whole-brain millisecond-scale effective connectivity of auditory and visual naming. NeuroImage, 340, 122236.",
     "doi": "10.1016/j.neuroimage.2026.122236",
@@ -768,6 +768,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1427,6 +1428,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

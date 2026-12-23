@@ -10,7 +10,7 @@ Sivakumar, V., Seely, J., Du, A., Bittner, S. R., Berenzweig, A., Bolarinwa, A.,
 
 **Datasets:** NEMAR [nm000104](https://nemar.org/dataexplorer/detail?dataset_id=nm000104)
 
-**Model file:** `data/paper_models/sivakumar_2024_emg2qwerty_large_dataset.json` (template version 0.8)
+**Model file:** `data/paper_models/sivakumar_2024_emg2qwerty_large_dataset.json` (template version 0.9)
 
 **Sources:**
 

@@ -8,7 +8,7 @@ Amodio, D. M., Master, S. L., Yee, C. M., &amp; Taylor, S. E. (2008). Neurocogni
 
 **Paper:** DOI [10.1111/j.1469-8986.2007.00609.x](https://doi.org/10.1111/j.1469-8986.2007.00609.x); [full text read](https://doi.org/10.1111/j.1469-8986.2007.00609.x)
 
-**Model file:** `data/paper_models/amodio_2008_neurocognitive_components_behavioral.json` (template version 0.8)
+**Model file:** `data/paper_models/amodio_2008_neurocognitive_components_behavioral.json` (template version 0.9)
 
 **Sources:**
 

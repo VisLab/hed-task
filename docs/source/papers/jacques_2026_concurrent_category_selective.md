@@ -10,7 +10,7 @@ Jacques, C., Jonas, J., Colnat-Coulbois, S., &amp; Rossion, B. (2026). Concurren
 
 **Datasets:** NEMAR [nm000487](https://nemar.org/dataexplorer/detail?dataset_id=nm000487); OSF [2qzym](https://osf.io/2qzym/)
 
-**Model file:** `data/paper_models/jacques_2026_concurrent_category_selective.json` (template version 0.8)
+**Model file:** `data/paper_models/jacques_2026_concurrent_category_selective.json` (template version 0.9)
 
 **Sources:**
 

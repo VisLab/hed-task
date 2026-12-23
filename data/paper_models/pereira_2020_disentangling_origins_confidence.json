@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Pereira, M., Faivre, N., Iturrate, I., Wirthlin, M., Serafini, L., Martin, S., Desvachez, A., Blanke, O., Van De Ville, D., & Millán, J. d. R. (2020). Disentangling the origins of confidence in speeded perceptual judgments through multimodal imaging. Proceedings of the National Academy of Sciences, 117(15), 8382-8390.",
     "doi": "10.1073/pnas.1918335117",
@@ -1203,6 +1203,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1245,7 +1246,7 @@
             "quote": "After a period of time corresponding to 2 s from stimulus onset, a visual analog scale appeared instead of the mask, and participants were asked to use it to report how confident they were about their own first-order response (active condition) or about the observed firstorder response (observation condition)."
           }
         ],
-        "reasoning": "On every trial the participant watches the dot boxes and the hand over one of them, said to be a computer's choice, and stops a moving cursor on a scale at how likely it is that the hand chose the box with more dots. The display and the hand are the stimulus and the instructed judgment is applied to it, so the game is Respond under a rule. The judgment is a magnitude (how likely the hand's choice was right) of something that was presented and whose correctness can be checked, so the rule asks the participant to estimate (provisional rulings of 2026-12-17); the likelihood is that of another agent's answer, which is the one point where the ruling fits less well. Experience passively with a rating afterwards was considered and rejected: the rating is the one response the participant is told to give. The earlier choice, report_on_self, is being removed."
+        "reasoning": "On every trial the participant watches the dot boxes and the hand over one of them, said to be a computer's choice, and stops a moving cursor on a scale at how likely it is that the hand chose the box with more dots. The display and the hand are the stimulus and the instructed judgment is applied to it, so the game is Respond under a rule. The judgment is a magnitude (how likely the hand's choice was right) of something that was presented and whose correctness can be checked, so the rule asks the participant to estimate (provisional rulings of 2026-12-17); the likelihood is that of another agent's answer, which is the one point where the ruling fits less well. Experience passively with a rating afterwards was considered and rejected: the rating is the one response the participant is told to give. The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -2003,6 +2004,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2485,6 +2487,7 @@
       "not_in_vocabulary": [
         {
           "part": "combined_with",
+          "name": "",
           "proposed": "how: same_response",
           "description": "A second game whose answer is given in the same response as the main game's, so the two cannot be separated in time: one position on a scale gives both the choice and the confidence in it. The same class covers an old/new recognition answer given on a sure-new to sure-old scale (Keles 2024 in this folder). Differs from inserted, where the second report is a separate response.",
           "evidence": [

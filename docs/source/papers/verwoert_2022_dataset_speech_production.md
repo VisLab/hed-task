@@ -10,7 +10,7 @@ Verwoert, M., Ottenhoff, M. C., Goulis, S., Colon, A. J., Wagner, L., Tousseyn, 
 
 **Datasets:** NEMAR [nm000371](https://nemar.org/dataset/nm000371); OSF [nrgx6](https://doi.org/10.17605/OSF.IO/NRGX6)
 
-**Model file:** `data/paper_models/verwoert_2022_dataset_speech_production.json` (template version 0.8)
+**Model file:** `data/paper_models/verwoert_2022_dataset_speech_production.json` (template version 0.9)
 
 **Sources:**
 

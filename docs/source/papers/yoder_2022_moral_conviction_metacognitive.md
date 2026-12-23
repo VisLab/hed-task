@@ -10,7 +10,7 @@ Yoder, K. J., &amp; Decety, J. (2022). Moral conviction and metacognitive abilit
 
 **Datasets:** NEMAR [on004067](https://nemar.org/dataexplorer/detail?dataset_id=on004067); OpenNeuro [ds004067](https://openneuro.org/datasets/ds004067)
 
-**Model file:** `data/paper_models/yoder_2022_moral_conviction_metacognitive.json` (template version 0.8)
+**Model file:** `data/paper_models/yoder_2022_moral_conviction_metacognitive.json` (template version 0.9)
 
 **Sources:**
 
@@ -59,7 +59,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | inferred | Methods 2.2.3, Sociopolitical judgment task: "Lastly, participants indicated how much they supported those protesters"<br>Methods 2.2.3, Sociopolitical judgment task: "using a seven-point scale."<br>Methods 2.2.3, Sociopolitical judgment task: "On a third screen, participants were shown a photo taken from a protest."<br>On every trial the participant is shown a photograph of protesters and rates on a seven-point scale how much they support those protesters. The photograph is the stimulus and the instructed judgment is applied to it on each trial, so the game is Respond under a rule. The rating is the participant's opinion of the people shown and no rating is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17). The paper analyses the change against the participant's earlier survey rating, but what the participant does decides the game, not the construct studied. The earlier choice, report_on_self, is being removed. |
+| Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | inferred | Methods 2.2.3, Sociopolitical judgment task: "Lastly, participants indicated how much they supported those protesters"<br>Methods 2.2.3, Sociopolitical judgment task: "using a seven-point scale."<br>Methods 2.2.3, Sociopolitical judgment task: "On a third screen, participants were shown a photo taken from a protest."<br>On every trial the participant is shown a photograph of protesters and rates on a seven-point scale how much they support those protesters. The photograph is the stimulus and the instructed judgment is applied to it on each trial, so the game is Respond under a rule. The rating is the participant's opinion of the people shown and no rating is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17). The paper analyses the change against the participant's earlier survey rating, but what the participant does decides the game, not the construct studied. The earlier choice, report_on_self, has been removed. |
 | Rule: *What competes with the correct response?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-none">none</a> (default) | inferred | Methods 2.2.3, Sociopolitical judgment task: "Next, a pie chart appeared informing the participants what percentage of University of Chicago students supported the issue."<br>Nothing in the display calls for a different answer. The consensus pie chart is information that the study manipulates (see manipulations); it does not call for a response of its own. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | inferred | Methods 2.2.3, Sociopolitical judgment task: "Next, a pie chart appeared informing the participants what percentage of University of Chicago students supported the issue."<br>The issue name and the pie chart come before the photograph, but they say neither where, when nor which rule to apply; they are material of the trial, described in the procedure. |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | inferred | Methods 2.2.3, Sociopolitical judgment task: "Lastly, participants indicated how much they supported those protesters"<br>The rating is an opinion of the protesters; nothing is held for comparison during the trial. |
@@ -147,7 +147,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-Report on oneself has no rule questions, so the structure of each trial (issue, consensus chart, photograph, rating) and the social-influence design are said only in the procedure and the manipulations. The pie chart of social consensus has no stimulus type (proposed: data_graphics), and the made-up consensus figures, relabeled photographs and the statement that the protests became violent fit no value of deception (proposed: information).
+The rules of Respond under a rule do not say how a trial is built (issue, consensus chart, photograph, rating) or that the design is one of social influence; that is only in the procedure and the manipulations. The pie chart of social consensus has no stimulus type (proposed: data_graphics), and the made-up consensus figures, relabeled photographs and the statement that the protests became violent fit no value of deception (proposed: information).
 
 ### Notes
 

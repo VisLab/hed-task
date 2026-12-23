@@ -10,7 +10,7 @@ Dzianok, P., &amp; Kublik, E. (2024). PEARL-Neuro Database: EEG, fMRI, health an
 
 **Datasets:** NEMAR [on004796](https://nemar.org/dataexplorer/detail?dataset_id=on004796); OpenNeuro [ds004796](https://openneuro.org/datasets/ds004796)
 
-**Model file:** `data/paper_models/dzianok_2024_pearl_neuro_database.json` (template version 0.8)
+**Model file:** `data/paper_models/dzianok_2024_pearl_neuro_database.json` (template version 0.9)
 
 **Sources:**
 

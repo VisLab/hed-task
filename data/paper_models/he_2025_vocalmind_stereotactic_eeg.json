@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., & Li, H. (2025). VocalMind: A Stereotactic EEG Dataset for Vocalized, Mimed, and Imagined Speech in Tonal Language. Scientific Data, 12, 657.",
     "doi": "10.1038/s41597-025-04741-2",
@@ -710,6 +710,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1290,6 +1291,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1819,7 +1821,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no imagery task of any kind; the game type Imagine performing an action has no catalog task yet. The motor imagery paradigm of Lee et al. 2019 (lee_2019_openbmi_bci.json) is the nearest modeled task, with imagined_action moving instead of speaking."
+        "note": "The catalog has no task of imagined speech; its two tasks of the game type Imagine performing an action are the Motor Imagery Task and the Episodic Future Thinking Task. The motor imagery paradigm of Lee et al. 2019 (lee_2019_openbmi_bci.json) is the nearest modeled task, with imagined_action moving instead of speaking."
       },
       "processes": [
         {

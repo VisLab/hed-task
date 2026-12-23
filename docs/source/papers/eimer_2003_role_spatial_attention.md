@@ -8,7 +8,7 @@ Eimer, M., Holmes, A., &amp; McGlone, F. P. (2003). The role of spatial attentio
 
 **Paper:** DOI [10.3758/CABN.3.2.97](https://doi.org/10.3758/CABN.3.2.97); [full text read](https://doi.org/10.3758/CABN.3.2.97)
 
-**Model file:** `data/paper_models/eimer_2003_role_spatial_attention.json` (template version 0.8)
+**Model file:** `data/paper_models/eimer_2003_role_spatial_attention.json` (template version 0.9)
 
 **Sources:**
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Braboszcz, C., Cahn, B. R., Levy, J., Fernandez, M., & Delorme, A. (2017). Increased gamma brainwave amplitude compared to control in three different meditation traditions. PLoS ONE, 12(1), e0170647.",
     "doi": "10.1371/journal.pone.0170647",
@@ -199,7 +199,7 @@
             "quote": "During the meditation condition, control subjects were instructed to remain aware of their breath for the duration of the recording period."
           }
         ],
-        "reasoning": "The participant is told where to keep attention: on the breath for the first 10 minutes, then on the practice of their own tradition for the next 10; the control group keeps attention on the breath throughout. Nothing is presented and nothing is answered during the block. Attention kept on a signal of the participant's own body or mind, with no answer asked, is Monitor yourself (provisional ruling of 2026-12-17); hold_state with a directed attention instruction is being removed. The ratings come right after the block, in a questionnaire about it, and are extra answers."
+        "reasoning": "The participant is told where to keep attention: on the breath for the first 10 minutes, then on the practice of their own tradition for the next 10; the control group keeps attention on the breath throughout. Nothing is presented and nothing is answered during the block. Attention kept on a signal of the participant's own body or mind, with no answer asked, is Monitor yourself (provisional ruling of 2026-12-17); hold_state with a directed attention instruction has been removed. The ratings come right after the block, in a questionnaire about it, and are extra answers."
       },
       "rules": {
         "attention_on": {
@@ -940,7 +940,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet population",
+          "part": "facet",
+          "name": "population",
           "proposed": "expert_practitioners",
           "description": "A version run with people selected for long practice of a skill, here thousands of hours of meditation in a named tradition, compared with novices of the same age. The population facet has only age, clinical and language groups.",
           "evidence": [
@@ -958,7 +959,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The model does not say that the participants are long-term practitioners of a named tradition, with thousands of hours of practice, compared with controls who have none; adults is only the nearest age value (a proposed population value, expert_practitioners). Hold a state has no rule answers, so the switch after 10 minutes from the breath to the practice of the participant's own tradition is only in the procedure and the phases.",
+      "game_model_limits": "The model does not say that the participants are long-term practitioners of a named tradition, with thousands of hours of practice, compared with controls who have none; adults is only the nearest age value (a proposed population value, expert_practitioners). The rules of Monitor yourself do not say that attention goes after 10 minutes from the breath to the practice of the participant's own tradition; that is only in the procedure and the phases.",
       "notes": "The paper does not give the exact instructions for the tradition-specific meditation, the age range, or what was said over the intercom beyond its content. Whether participants were told to keep still or to stay awake is not stated. The dataset README describes the session as four blocks with a breath counting meditation first, where the paper describes two 20-minute blocks with breath focus (noticing the breath, not counting) in the first 10 minutes; the paper is followed. The dataset lists 98 participants, including 4 in a group labeled tm that the paper does not mention; the paper analyzes 64."
     },
     {
@@ -993,7 +994,7 @@
             "quote": "They were given a list of potential events to remember before the recording session as examples (the list involved daily childhood life, travels, etc.)."
           }
         ],
-        "reasoning": "The participant is told to remember events from their own life, from childhood to the recent past, for the whole block; nothing is said or reported while the recording runs. Remembering an event of the participant's own life is Recall from life (provisional ruling of 2026-12-17), and the game type allows the memory to be held in mind while the recording runs. The paper reads the block as a control state of mind wandering, but what the participant is told to do decides the game; the hint that this is Monitor yourself was set aside because the participant is not told to attend to a signal and bring attention back, but to remember events. The earlier choice, hold_state with a directed attention instruction, is being removed."
+        "reasoning": "The participant is told to remember events from their own life, from childhood to the recent past, for the whole block; nothing is said or reported while the recording runs. Remembering an event of the participant's own life is Recall from life (provisional ruling of 2026-12-17), and the game type allows the memory to be held in mind while the recording runs. The paper reads the block as a control state of mind wandering, but what the participant is told to do decides the game; the hint that this is Monitor yourself was set aside because the participant is not told to attend to a signal and bring attention back, but to remember events. The earlier choice, hold_state with a directed attention instruction, has been removed."
       },
       "rules": {
         "what_is_recalled": {
@@ -1616,7 +1617,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet population",
+          "part": "facet",
+          "name": "population",
           "proposed": "expert_practitioners",
           "description": "A version run with people selected for long practice of a skill, here thousands of hours of meditation in a named tradition, compared with novices of the same age. The population facet has only age, clinical and language groups.",
           "evidence": [
@@ -1634,7 +1636,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The model does not say that the participants are long-term practitioners of a meditation tradition, with thousands of hours of practice, compared with controls who have none; adults is only the nearest age value (a proposed population value, expert_practitioners). Hold a state has no rule answers, so the instruction to recall non-emotional events of one's own life for the whole block is only in the procedure.",
+      "game_model_limits": "The model does not say that the participants are long-term practitioners of a meditation tradition, with thousands of hours of practice, compared with controls who have none; adults is only the nearest age value (a proposed population value, expert_practitioners). The rules of Recall from life do not say that the events recalled are non-emotional or that recalling fills the whole block; that is only in the procedure.",
       "notes": "The paper does not give the full list of example events, whether participants were told to keep still or stay awake, or whether compliance was checked other than by the thought-density rating afterwards. The dataset README calls this a thinking block in which participants are instructed to think actively, and describes it as two blocks interleaved with two meditation blocks; the paper describes one 20-minute block with a reminder after 10 minutes, and is followed."
     }
   ]

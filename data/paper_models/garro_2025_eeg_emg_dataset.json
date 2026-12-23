@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Garro, F., Fenoglio, E., Ceroni, I., Forsiuk, I., Canepa, M., Mozzon, M., Bruschi, A., Zippo, F., Laffranchi, M., De Michieli, L., Buccelli, S., Chiappalone, M., & Semprini, M. (2025). An EEG-EMG dataset from a standardized reaching task for biomarker research in upper limb assessment. Scientific Data, 12(1), 831.",
     "doi": "10.1038/s41597-025-05042-4",
@@ -128,7 +128,7 @@
             "quote": "This work describes a dataset containing high-density EEG (hd-EEG) and surface electromiography (sEMG) to capture neuromechanical responses during a reaching task with and without the assistance of an upper-limb exoskeleton."
           }
         ],
-        "reasoning": "The participant really makes an arm movement, and the movement and the EEG and EMG that go with it are what is measured; there is no choice and no rule to apply beyond reaching for the lit target, so it is not Respond under a rule. The target stays in place and is reached once per trial, with no continuing control of something that drifts, so it is not Keep control. Make a movement has no rule questions; what the movement is, what paces it and how the target is chosen are named under not_in_vocabulary."
+        "reasoning": "The participant really makes an arm movement, and the movement and the EEG and EMG that go with it are what is measured; there is no choice and no rule to apply beyond reaching for the lit target, so it is not Respond under a rule. The target stays in place and is reached once per trial, with no continuing control of something that drifts, so it is not Keep control. What the movement is, what paces it and how the target is chosen are the rules of Make a movement."
       },
       "rules": {
         "movement": {
@@ -696,6 +696,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

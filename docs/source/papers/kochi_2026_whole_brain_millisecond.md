@@ -10,7 +10,7 @@ Kochi, R., Kanno, A., Uda, H., Hatano, K., Sonoda, M., Endo, H., Cools, M., Roth
 
 **Datasets:** NEMAR [on006910](https://nemar.org/dataexplorer/detail?dataset_id=on006910); OpenNeuro [ds006910](https://openneuro.org/datasets/ds006910); NEMAR [on006914](https://nemar.org/dataexplorer/detail?dataset_id=on006914); OpenNeuro [ds006914](https://openneuro.org/datasets/ds006914)
 
-**Model file:** `data/paper_models/kochi_2026_whole_brain_millisecond.json` (template version 0.8)
+**Model file:** `data/paper_models/kochi_2026_whole_brain_millisecond.json` (template version 0.9)
 
 **Sources:**
 

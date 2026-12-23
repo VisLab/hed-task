@@ -110,6 +110,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+    - Settings: <a href="vocabulary.html#setting-set-size">set size</a>
     - Also engages: [Face identity recognition](../processes/face_and_object_perception.md#hed-face-identity-recognition), [Face perception](../processes/face_and_object_perception.md#hed-face-perception), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception), [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
 * - <span id="variation-cfmt-faces"></span>CFMT-Faces
 
@@ -125,6 +126,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+    - Settings: <a href="vocabulary.html#setting-set-size">set size</a>
     - Also engages: [Face identity recognition](../processes/face_and_object_perception.md#hed-face-identity-recognition), [Face perception](../processes/face_and_object_perception.md#hed-face-perception), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 * - <span id="variation-continuous-mst"></span>Continuous MST
   - Pictures appear in one continuous stream, and as each appears the participant says whether it is new, a repeat of an earlier picture, or similar to an earlier picture.
@@ -137,6 +139,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory), [Familiarity](../processes/long_term_memory.md#hed-familiarity)
 * - <span id="variation-continuous-recognition"></span>Continuous Recognition
 
@@ -188,6 +191,7 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory), [Familiarity](../processes/long_term_memory.md#hed-familiarity), [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
 * - <span id="variation-object-mst"></span>Object MST
   - Pictures of everyday objects are shown one at a time and the participant makes a quick judgment about each, not knowing that a memory test will follow. At test objects appear that are repeated, new, or similar to an earlier object, and the participant presses a key for old, similar or new.
@@ -200,6 +204,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is not told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory), [Familiarity](../processes/long_term_memory.md#hed-familiarity)
 * - <span id="variation-scene-mst"></span>Scene MST
   - Pictures of indoor and outdoor scenes are studied, and at test each scene is judged as old, new or a slightly altered version of a studied scene.
@@ -212,6 +217,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is not told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory), [Familiarity](../processes/long_term_memory.md#hed-familiarity)
 * - <span id="variation-short-delay-vs-long-delay-mst"></span>Short-Delay vs. Long-Delay MST
   - Pictures of objects are studied, and the old, similar or new judgment is made either straight away or hours to a day later.
@@ -224,6 +230,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is not told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory), [Familiarity](../processes/long_term_memory.md#hed-familiarity)
 * - <span id="variation-spatial-mst"></span>Spatial MST
   - Objects are shown at positions on the screen. At test each object appears at the same position, at a slightly shifted one, or at a new one, and the participant says which.
@@ -236,6 +243,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is not told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation), [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion), [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory), [Familiarity](../processes/long_term_memory.md#hed-familiarity), [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
 * - <span id="variation-word-old-new-recognition"></span>Word Old/New Recognition
   - A list of words is shown one at a time. At test the studied words are mixed with new words, and the participant presses a key to say whether each word is old or new.

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Wimmer, G. E., Liu, Y., McNamee, D. C., & Dolan, R. J. (2023). Distinct replay signatures for prospective decision-making and memory preservation. Proceedings of the National Academy of Sciences, 120(6), e2205211120.",
     "doi": "10.1073/pnas.2205211120",
@@ -1610,7 +1610,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "self_directed_study",
           "description": "The player chooses which item or sequence to study next, so the order and amount of study of each piece of material is set by the player, not the program. Other tasks in the class: self-regulated study where participants pick items to restudy (related to candidate cand_uncaptured__judgment_of_learning_task__self_regulated_study_paradigm) and active-learning exploration tasks. Here the player also presses a button for the side of each picture, an attention job that has no value of its own.",
           "evidence": [
@@ -2529,7 +2530,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule contingency_cue",
+          "part": "rule",
+          "name": "contingency_cue",
           "proposed": "stakes_cue",
           "description": "A cue on each trial says how much the outcome of this trial is worth, scaling every option alike, without saying which option pays more. A class of incentive cues in choice tasks: any choose-for-payoff task with high- and low-stakes trials signalled in advance. Respond under a rule has the same idea as cue incentive_cue.",
           "evidence": [
@@ -2542,7 +2544,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule option_set",
+          "part": "rule",
+          "name": "option_set",
           "proposed": "options_through_state_transitions",
           "description": "Options that lead, through a known structure of intermediate states, to the states where payoffs are found, so that what is learned about a state's payoff applies to every option that reaches it. The class covers the two-step task (probabilistic transitions to a second choice; candidates cand_choose_for_payoff__option_set__two_stage and cand_choose_for_payoff__option_set__multi_stage) and deterministic forms like this one, where two pairs of shapes in each world converge on the same paths and no second choice is made.",
           "evidence": [
@@ -2565,7 +2568,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule outcome_knowledge",
+          "part": "rule",
+          "name": "outcome_knowledge",
           "proposed": "structure_told_payoffs_experienced",
           "description": "The player is told, or taught before play, how options lead to outcomes, and learns what the outcomes pay by choosing. Same idea as candidate cand_choose_for_payoff__outcome_knowledge__mixed (raised for the Two-Stage with Instructed Knowledge variant).",
           "evidence": [

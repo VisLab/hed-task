@@ -10,7 +10,7 @@ Clayson, P. E., Mcdonald, J. B., Park, B., Holbrook, A., Baldwin, S. A., Riesel,
 
 **Datasets:** NEMAR [on004602](https://nemar.org/dataset/on004602); OpenNeuro [ds004602](https://openneuro.org/datasets/ds004602)
 
-**Model file:** `data/paper_models/clayson_2023_registered_replication_report.json` (template version 0.8)
+**Model file:** `data/paper_models/clayson_2023_registered_replication_report.json` (template version 0.9)
 
 **Sources:**
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Onton, J., Delorme, A., & Makeig, S. (2005). Frontal midline EEG dynamics during working memory. NeuroImage, 27(2), 341-356.",
     "doi": "10.1016/j.neuroimage.2005.04.014",
@@ -781,7 +781,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule study_instruction",
+          "part": "rule",
+          "name": "study_instruction",
           "proposed": "remember_cued_subset",
           "description": "A cue given before or with the material says which part of it to remember - by place (a side, a location) or by a feature (a color) - and the rest is to be ignored: here the color of each letter says, as it appears, whether it is to be memorized or ignored. Defined by the selection of a subset at study, as against a remember/forget cue after the item (directed forgetting). The Vogel and Machizawa (2004) paper model proposes the same value for a side cued by an arrow.",
           "evidence": [

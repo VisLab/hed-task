@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Chen, K., Wang, R., Huang, J., Gao, F., Yuan, Z., Qi, Y., & Wu, H. (2022). A resource for assessing dynamic binary choices in the adult brain using EEG and mouse-tracking. Scientific Data, 9, 416.",
     "doi": "10.1038/s41597-022-01538-5",
@@ -130,7 +130,7 @@
             "quote": "In the third rating, participants were asked to judge how much they wanted to eat the target food after the experiment"
           }
         ],
-        "reasoning": "The participant is shown a food picture and rates it on a five-point scale for how much they like it, how healthy it is and how much they want to eat it after the experiment. The pictures are stimuli presented one at a time, each with an instructed judgment, which is Respond under a rule. The rating is the participant's opinion of the item and no rating is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17). The earlier choice, report_on_self, is being removed."
+        "reasoning": "The participant is shown a food picture and rates it on a five-point scale for how much they like it, how healthy it is and how much they want to eat it after the experiment. The pictures are stimuli presented one at a time, each with an instructed judgment, which is Respond under a rule. The rating is the participant's opinion of the item and no rating is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17). The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -780,6 +780,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -816,7 +817,7 @@
             "quote": "A food preference task based on mouse-tracking."
           }
         ],
-        "reasoning": "On every trial the participant is shown two foods and moves the mouse to the one they prefer and clicks it. The pair is the stimulus and the instructed choice is applied to it, so the game is Respond under a rule. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for a payoff was rejected because nothing pays: the paper describes no outcome shown, won or delivered, and the options are pictures of foods, not statements of what they pay. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for a payoff. Keep control with challenge reach_target was weighed and rejected: the mouse path expresses the choice and nothing makes steering hard. The earlier choice, report_on_self, is being removed."
+        "reasoning": "On every trial the participant is shown two foods and moves the mouse to the one they prefer and clicks it. The pair is the stimulus and the instructed choice is applied to it, so the game is Respond under a rule. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for a payoff was rejected because nothing pays: the paper describes no outcome shown, won or delivered, and the options are pictures of foods, not statements of what they pay. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for a payoff. Keep control with challenge reach_target was weighed and rejected: the mouse path expresses the choice and nothing makes steering hard. The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -2145,6 +2146,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2896,6 +2898,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -3234,6 +3237,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

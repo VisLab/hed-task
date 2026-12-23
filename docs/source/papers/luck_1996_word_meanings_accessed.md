@@ -8,7 +8,7 @@ Luck, S. J., Vogel, E. K., &amp; Shapiro, K. L. (1996). Word meanings can be acc
 
 **Paper:** DOI [10.1038/383616a0](https://doi.org/10.1038/383616a0); [full text read](https://doi.org/10.1038/383616a0)
 
-**Model file:** `data/paper_models/luck_1996_word_meanings_accessed.json` (template version 0.8)
+**Model file:** `data/paper_models/luck_1996_word_meanings_accessed.json` (template version 0.9)
 
 **Sources:**
 
@@ -274,6 +274,7 @@ The paper is a short letter; its Methods give only stimulus size, block structur
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
+- Attentional blink task with semantic probe, experimental condition (report both targets): not_in_vocabulary name 'serial_position' is not a name the vocabulary has for the part setting
 - Attentional blink task with semantic probe, experimental condition (report both targets): 2 answers are still `assumed`
 - Attentional blink task with semantic probe, experimental condition (report both targets): 1 answers use the nearest value
 - Attentional blink task with semantic probe, experimental condition (report both targets): 4 differences from the base form of hedtsk_rapid_serial_visual_presentation
@@ -281,6 +282,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Attentional blink task with semantic probe, experimental condition (report both targets):   rule rule_asks: 'compare', catalog 'identify'
 - Attentional blink task with semantic probe, experimental condition (report both targets):   facet stimulus_type: ['letters', 'numbers', 'symbols', 'words'], catalog ['letters', 'numbers']
 - Attentional blink task with semantic probe, experimental condition (report both targets):   facet trial_structure: ['blocked_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
+- Attentional blink task with semantic probe, control condition (ignore the first target): not_in_vocabulary name 'serial_position' is not a name the vocabulary has for the part setting
 - Attentional blink task with semantic probe, control condition (ignore the first target): 2 answers are still `assumed`
 - Attentional blink task with semantic probe, control condition (ignore the first target): 5 differences from the base form of hedtsk_rapid_serial_visual_presentation
 - Attentional blink task with semantic probe, control condition (ignore the first target):   rule reference: 'held_in_mind', catalog 'none'

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Y\u00fccel, M. A., Anderson, J. E., Rogers, D., Hajirahimi, P., Farzam, P., Gao, Y., Kaplan, R. I., Braun, E. J., Mukadam, N., Duwadi, S., Carlton, L., Beeler, D., Butler, L. K., Carpenter, E., Girnis, J., Wilson, J., Tripathi, V., Zhang, Y., Sorger, B., von L\u00fchmann, A., Somers, D. C., Cronin-Golomb, A., Kiran, S., Ellis, T. D., & Boas, D. A. (2025). Quantifying the impact of hair and skin characteristics on fNIRS signal quality for enhanced inclusivity. Nature Human Behaviour, 9(12), 2651-2668.",
     "doi": "10.1038/s41562-025-02274-7",
@@ -518,6 +518,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -842,7 +843,7 @@
           "reasoning": ""
         },
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2",
           "unit": "hands (left, right)",
           "basis": "stated",
@@ -1044,6 +1045,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

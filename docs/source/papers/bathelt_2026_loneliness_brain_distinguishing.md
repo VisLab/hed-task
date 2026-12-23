@@ -10,7 +10,7 @@ Bathelt, J., Dijk, C., &amp; Otten, M. (2026). Loneliness in the Brain: Distingu
 
 **Datasets:** NEMAR [on007827](https://nemar.org/dataexplorer/detail?dataset_id=on007827); OpenNeuro [ds007827](https://openneuro.org/datasets/ds007827); NEMAR [on004802](https://nemar.org/dataexplorer/detail?dataset_id=on004802); OpenNeuro [ds004802](https://openneuro.org/datasets/ds004802)
 
-**Model file:** `data/paper_models/bathelt_2026_loneliness_brain_distinguishing.json` (template version 0.8)
+**Model file:** `data/paper_models/bathelt_2026_loneliness_brain_distinguishing.json` (template version 0.9)
 
 **Sources:**
 
@@ -153,5 +153,6 @@ Version: the file is the Stage 2 version of a registered report with tracked cha
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
+- Roving oddball task with angry and happy faces (dataset labels RovingOddball, roddball): not_in_vocabulary name 'standard_train_length' is not a name the vocabulary has for the part setting
 - Roving oddball task with angry and happy faces (dataset labels RovingOddball, roddball): 1 differences from the base form of hedtsk_oddball
 - Roving oddball task with angry and happy faces (dataset labels RovingOddball, roddball):   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']

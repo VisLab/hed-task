@@ -8,7 +8,7 @@ Clark, V. P., &amp; Hillyard, S. A. (1996). Spatial selective attention affects 
 
 **Paper:** DOI [10.1162/jocn.1996.8.5.387](https://doi.org/10.1162/jocn.1996.8.5.387); [full text read](https://doi.org/10.1162/jocn.1996.8.5.387)
 
-**Model file:** `data/paper_models/clark_1996_spatial_selective_attention.json` (template version 0.8)
+**Model file:** `data/paper_models/clark_1996_spatial_selective_attention.json` (template version 0.9)
 
 **Sources:**
 
@@ -158,6 +158,7 @@ Not stated in the paper: the target radius and check size in numbers, the number
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
+- Sustained spatial attention to one of two checkerboard locations, rare-target detection (attend-left and attend-right runs): not_in_vocabulary name 'stimulus_size' is not a name the vocabulary has for the part setting
 - Sustained spatial attention to one of two checkerboard locations, rare-target detection (attend-left and attend-right runs): 1 answers are still `assumed`
 - Sustained spatial attention to one of two checkerboard locations, rare-target detection (attend-left and attend-right runs): 1 answers use the nearest value
 - Sustained spatial attention to one of two checkerboard locations, rare-target detection (attend-left and attend-right runs): 3 differences from the base form of hedtsk_oddball

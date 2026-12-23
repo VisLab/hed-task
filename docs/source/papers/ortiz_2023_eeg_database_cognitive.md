@@ -10,7 +10,7 @@ Ortiz, M., de la Ossa, L., Juan, J., Iáñez, E., Torricelli, D., Tornero, J., &
 
 **Datasets:** NEMAR [nm000320](https://nemar.org/dataset/nm000320); figshare [10.6084/m9.figshare.21185362](https://doi.org/10.6084/m9.figshare.21185362)
 
-**Model file:** `data/paper_models/ortiz_2023_eeg_database_cognitive.json` (template version 0.8)
+**Model file:** `data/paper_models/ortiz_2023_eeg_database_cognitive.json` (template version 0.9)
 
 **Sources:**
 

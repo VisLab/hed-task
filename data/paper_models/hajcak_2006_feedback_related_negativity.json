@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Hajcak, G., Moser, J. S., Holroyd, C. B., & Simons, R. F. (2006). The feedback-related negativity reflects the binary evaluation of good versus bad outcomes. Biological Psychology, 71(2), 148-154.",
     "doi": "10.1016/j.biopsycho.2005.04.001",
@@ -915,7 +915,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule option_set",
+          "part": "rule",
+          "name": "option_set",
           "proposed": "equivalent_options",
           "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four or five doors; the doors and balloons of hajcak_2005_brain_potentials_associated fall in it under the same name). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -933,7 +934,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule tradeoff",
+          "part": "rule",
+          "name": "tradeoff",
           "proposed": "none_outcome_random",
           "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of hajcak_2005_brain_potentials_associated; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -1773,7 +1775,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule option_set",
+          "part": "rule",
+          "name": "option_set",
           "proposed": "equivalent_options",
           "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four or five doors; the doors and balloons of hajcak_2005_brain_potentials_associated fall in it under the same name). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -1791,7 +1794,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule tradeoff",
+          "part": "rule",
+          "name": "tradeoff",
           "proposed": "none_outcome_random",
           "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of hajcak_2005_brain_potentials_associated; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [

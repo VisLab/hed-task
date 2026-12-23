@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Boksem, M. A. S., Meijman, T. F., & Lorist, M. M. (2006). Mental fatigue, motivation and action monitoring. Biological Psychology, 72(2), 123-132.",
     "doi": "10.1016/j.biopsycho.2005.08.007",
@@ -1177,7 +1177,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule cue",
+          "part": "rule",
+          "name": "cue",
           "proposed": "response_cue",
           "description": "A cue before the target says which response (hand, finger, direction of movement) the coming target will probably call for, with a stated validity. It differs from feature_cue, which gives a feature of the target, and from location_cue, which says where the target will be. Another task in the class: the movement precuing task of Rosenbaum, where a precue gives the arm, direction or extent of the coming response. No candidate in the register.",
           "evidence": [
@@ -1195,7 +1196,8 @@
           "reasoning": ""
         },
         {
-          "part": "motivator what",
+          "part": "motivator",
+          "name": "what",
           "proposed": "competition",
           "description": "The player plays against others' performance: the outcome goes to those who rank best, or the player's score is compared with other players'. Here the money goes only to the best performers and the comparison is stressed. Register candidate cand_what__competition is the same idea; another task in the class is any game with a leaderboard.",
           "evidence": [
@@ -1214,6 +1216,7 @@
         },
         {
           "part": "phases",
+          "name": "",
           "proposed": "stakes_change",
           "description": "A later part of a task in which the same game goes on under a new incentive: an outcome is added, removed or changed partway through, and performance before and after is compared. Here a reward for the best performers is announced after 2 h. Another task in the class: a block design in which unrewarded baseline blocks are followed by rewarded blocks of the same task. No candidate in the register.",
           "evidence": [

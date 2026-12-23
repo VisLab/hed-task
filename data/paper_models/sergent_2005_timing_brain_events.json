@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events underlying access to consciousness during the attentional blink. Nature Neuroscience, 8(10), 1391-1400.",
     "doi": "10.1038/nn1549",
@@ -1078,6 +1078,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1109,7 +1110,7 @@
             "quote": "The task on T2, performed shortly after T2 was presented, was to rate its visibility on a continuous scale (see Methods)."
           }
         ],
-        "reasoning": "The only response is a rating, on a continuous scale, of how visible the second target was. The participant is told to rate the visibility of T2 as finely as possible, and the second target, shown briefly and masked, is the stimulus, so the game is Respond under a rule with rule_asks estimate (provisional rulings of 2026-12-17: a rating of how visible a target was, given as the only answer of a trial, is an estimate). The rating is of the participant's own perception as well as of the stimulus, so assess_own_state was the other candidate. The earlier choice, report_on_self, is being removed."
+        "reasoning": "The only response is a rating, on a continuous scale, of how visible the second target was. The participant is told to rate the visibility of T2 as finely as possible, and the second target, shown briefly and masked, is the stimulus, so the game is Respond under a rule with rule_asks estimate (provisional rulings of 2026-12-17: a rating of how visible a target was, given as the only answer of a trial, is an estimate). The rating is of the participant's own perception as well as of the stimulus, so assess_own_state was the other candidate. The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -1935,6 +1936,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

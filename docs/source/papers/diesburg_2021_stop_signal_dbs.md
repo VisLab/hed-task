@@ -10,7 +10,7 @@ Diesburg, D. A., Greenlee, J. D. W., &amp; Wessel, J. R. (2021). Cortico-subcort
 
 **Datasets:** NEMAR [nm000465](https://nemar.org/dataexplorer/detail?dataset_id=nm000465)
 
-**Model file:** `data/paper_models/diesburg_2021_stop_signal_dbs.json` (template version 0.8)
+**Model file:** `data/paper_models/diesburg_2021_stop_signal_dbs.json` (template version 0.9)
 
 **Sources:**
 

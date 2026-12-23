@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Brandmeyer, T., & Delorme, A. (2020). Closed-Loop Frontal Midlineθ Neurofeedback: A Novel Approach for Training Focused-Attention Meditation. Frontiers in Human Neuroscience, 14, 246.",
     "doi": "10.3389/fnhum.2020.00246",
@@ -277,7 +277,7 @@
             "quote": "Subjects were also instructed to bring their attention back to their breath (implementing their preferred strategy) in a non-judgmental manner if and when they noticed their mind-wandering, and to use whichever strategy felt most effective in the moment."
           }
         ],
-        "reasoning": "The participant is told to keep attention on the breath for each 5-minute block and to bring attention back whenever the mind wanders. Attention kept on a signal of the participant's own body, with no answer asked, is Monitor yourself (provisional ruling of 2026-12-17); hold_state with a directed attention instruction is being removed. The square that shows the theta feedback is not a second job: it calls for no discrete response and stays coded under the feedback facet, the closed_loop_use phase and the brain_computer_interface device, as before. If the feedback were coded as a combined game, the entry would have a second game; that is not done here (reported in the recoding note)."
+        "reasoning": "The participant is told to keep attention on the breath for each 5-minute block and to bring attention back whenever the mind wanders. Attention kept on a signal of the participant's own body, with no answer asked, is Monitor yourself (provisional ruling of 2026-12-17); hold_state with a directed attention instruction has been removed. The square that shows the theta feedback is not a second job: it calls for no discrete response and stays coded under the feedback facet, the closed_loop_use phase and the brain_computer_interface device, as before. If the feedback were coded as a combined game, the entry would have a second game; that is not done here (reported in the recoding note)."
       },
       "rules": {
         "attention_on": {
@@ -937,7 +937,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet trial_structure",
+          "part": "facet",
+          "name": "trial_structure",
           "proposed": "adaptive_feedback_range",
           "description": "The mapping from the recorded signal to the feedback display is rescaled continually to the participant's recent range, so doing better makes full feedback harder to reach. adaptive_trials says difficulty follows performance but speaks of trials and staircases.",
           "evidence": [
@@ -950,7 +951,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The square's color follows the participant's own theta, and the range that maps theta to color is rescaled all the time, so doing better makes full blue harder to reach, and the range carries over from block to block. The model gives only the nearest value, adaptive trials, which speaks of trials and staircases and not of a continuous recording (a proposed trial structure value, adaptive_feedback_range). Hold a state has no rule answers, so the three breath strategies are only in the procedure.",
+      "game_model_limits": "The square's color follows the participant's own theta, and the range that maps theta to color is rescaled all the time, so doing better makes full blue harder to reach, and the range carries over from block to block. The model gives only the nearest value, adaptive trials, which speaks of trials and staircases and not of a continuous recording (a proposed trial structure value, adaptive_feedback_range). The rules of Monitor yourself do not say that there are three breath strategies; that is only in the procedure.",
       "notes": "Not stated: whether the eyes were open (inferred, since the square is watched); what the participant was told to do during the start and end baselines (the paper calls them resting EEG) and how long the end baseline lasted; whether the sham group was told anything different. The paper is inconsistent on three points: the breaks between blocks are 2-3 min in the Methods and the Discussion but 2-6 min in the Figure 1 caption; the Methods give three breath strategies, while the Discussion adds a relaxed visual focus of attention on the square; and the Methods text says the square ran from light blue to black while the display paragraph gives black to saturated blue (RGB #0000FF). The feedback band is also given two ways: the Methods compute theta power at 4, 5 and 6 Hz, while the Discussion says the feedback was based on a 4-7 Hz average; the procedure keeps the Methods value. The Experimental Protocol says the breaks between blocks were there to assess the comparability of the groups in motivation, commitment and perceived training difficulty, but no such assessment is described, and the Discussion says motivation was not evaluated quantitatively; no session part is added for it. The paper reports a bug that broke the continuity of the ASR filter between data chunks during real-time feedback. A supplementary video of a feedback block exists and was not seen. The dataset (on004350) holds only the executive tasks, not the training sessions. No dataset file contradicts the paper on this task."
     },
     {

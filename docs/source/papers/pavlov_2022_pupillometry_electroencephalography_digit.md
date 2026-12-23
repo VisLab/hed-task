@@ -10,7 +10,7 @@ Pavlov, Y. G., Kasanov, D., Kosachenko, A. I., Kotyusov, A. I., &amp; Busch, N. 
 
 **Datasets:** NEMAR [on003838](https://nemar.org/dataexplorer/detail?dataset_id=on003838); OpenNeuro [ds003838](https://openneuro.org/datasets/ds003838)
 
-**Model file:** `data/paper_models/pavlov_2022_pupillometry_electroencephalography_digit.json` (template version 0.8)
+**Model file:** `data/paper_models/pavlov_2022_pupillometry_electroencephalography_digit.json` (template version 0.9)
 
 **Sources:**
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Vogel, E. K., & Machizawa, M. G. (2004). Neural activity predicts individual differences in visual working memory capacity. Nature, 428(6984), 748-751.",
     "doi": "10.1038/nature02447",
@@ -844,7 +844,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule studied_material",
+          "part": "rule",
+          "name": "studied_material",
           "proposed": "sample_array",
           "description": "A display of several items at their places, held as a whole to be compared with a later display; a change can be at any place. Same idea as register candidate cand_study_then_test__studied_material__sample_array (seen in the Change Detection Task). Another task in the class: delayed match-to-sample with a multi-item spatial sample.",
           "evidence": [
@@ -857,7 +858,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule study_instruction",
+          "part": "rule",
+          "name": "study_instruction",
           "proposed": "remember_cued_subset",
           "description": "A cue given before or with the material says which part of it to remember - by place (a side, a location) or by a feature (a color) - and the rest is to be ignored. Defined by the selection of a subset at study, as against a remember/forget cue after the item. Other tasks in the class: Change Detection with Filtering (remember the red bars), the color-cued memorize/ignore letters of the modified Sternberg task (the Onton et al. 2005 paper model proposes the same value). No candidate in the register is the same idea.",
           "evidence": [

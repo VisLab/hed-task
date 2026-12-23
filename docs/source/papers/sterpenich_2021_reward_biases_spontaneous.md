@@ -10,7 +10,7 @@ Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Y
 
 **Datasets:** NEMAR [on003574](https://nemar.org/dataexplorer/detail?dataset_id=on003574); OpenNeuro [ds003574](https://openneuro.org/datasets/ds003574/versions/1.0.2)
 
-**Model file:** `data/paper_models/sterpenich_2021_reward_biases_spontaneous.json` (template version 0.8)
+**Model file:** `data/paper_models/sterpenich_2021_reward_biases_spontaneous.json` (template version 0.9)
 
 **Sources:**
 
@@ -159,7 +159,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The game type Solve a problem has no rule answers here, so the model does not say that the clues come one in each 60-s block, that the faces are hidden and are revealed one at a time with a torch moved by a trackball, or that the target is the presenter's own face and cannot be reached if the maze was won first; that is only in the procedure and the notes. The rigging is recorded only in the facet deception (result).
+The rules of Solve a puzzle say that a hidden item is worked out by trying with feedback, but not that the clues come one in each 60-s block, that the faces are hidden and are revealed one at a time with a torch moved by a trackball, or that the target is the presenter's own face and cannot be reached if the maze was won first; that is only in the procedure and the notes. The rigging is recorded only in the facet deception (result).
 
 ### Notes
 

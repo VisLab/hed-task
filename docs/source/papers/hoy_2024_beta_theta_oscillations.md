@@ -10,7 +10,7 @@ Hoy, C. W., de Hemptinne, C., Wang, S. S., Harmer, C. J., Apps, M. A. J., Husain
 
 **Datasets:** NEMAR [nm000476](https://nemar.org/dataexplorer/detail?dataset_id=nm000476); OSF [jq6z4](https://doi.org/10.17605/OSF.IO/JQ6Z4)
 
-**Model file:** `data/paper_models/hoy_2024_beta_theta_oscillations.json` (template version 0.8)
+**Model file:** `data/paper_models/hoy_2024_beta_theta_oscillations.json` (template version 0.9)
 
 **Sources:**
 

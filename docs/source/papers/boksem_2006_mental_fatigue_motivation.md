@@ -8,7 +8,7 @@ Boksem, M. A. S., Meijman, T. F., &amp; Lorist, M. M. (2006). Mental fatigue, mo
 
 **Paper:** DOI [10.1016/j.biopsycho.2005.08.007](https://doi.org/10.1016/j.biopsycho.2005.08.007); [full text read](https://doi.org/10.1016/j.biopsycho.2005.08.007)
 
-**Model file:** `data/paper_models/boksem_2006_mental_fatigue_motivation.json` (template version 0.8)
+**Model file:** `data/paper_models/boksem_2006_mental_fatigue_motivation.json` (template version 0.9)
 
 **Sources:**
 

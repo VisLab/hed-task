@@ -10,7 +10,7 @@ Phalen, H., Coffman, B. A., Ghuman, A., Sejdić, E., &amp; Salisbury, D. F. (202
 
 **Datasets:** NEMAR [on003944](https://nemar.org/dataexplorer/detail?dataset_id=on003944); OpenNeuro [ds003944](https://openneuro.org/datasets/ds003944)
 
-**Model file:** `data/paper_models/phalen_2020_non_negative_matrix.json` (template version 0.8)
+**Model file:** `data/paper_models/phalen_2020_non_negative_matrix.json` (template version 0.9)
 
 **Sources:**
 

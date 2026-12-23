@@ -17,7 +17,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Game type: <a href="vocabulary.html#game-imagine-action">Imagine performing an action</a>
 - Imagined action: <a href="vocabulary.html#rule-imagine-action-imagined-action-moving">moving</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>
+- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-number-of-actions">number of actions</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.

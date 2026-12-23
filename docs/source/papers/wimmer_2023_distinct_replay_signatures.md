@@ -10,7 +10,7 @@ Wimmer, G. E., Liu, Y., McNamee, D. C., &amp; Dolan, R. J. (2023). Distinct repl
 
 **Datasets:** NEMAR [on004398](https://nemar.org/dataexplorer/detail?dataset_id=on004398); OpenNeuro [ds004398](https://openneuro.org/datasets/ds004398)
 
-**Model file:** `data/paper_models/wimmer_2023_distinct_replay_signatures.json` (template version 0.8)
+**Model file:** `data/paper_models/wimmer_2023_distinct_replay_signatures.json` (template version 0.9)
 
 **Sources:**
 

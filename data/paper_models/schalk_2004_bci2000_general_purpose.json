@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Schalk, G., McFarland, D. J., Hinterberger, T., Birbaumer, N., & Wolpaw, J. R. (2004). BCI2000: A general-purpose brain-computer interface (BCI) system. IEEE Transactions on Biomedical Engineering, 51(6), 1034-1043.",
     "doi": "10.1109/TBME.2004.827072",
@@ -414,7 +414,7 @@
       },
       "settings": [
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2 per run (left or right fist in Task 1 and Task 2; both fists or both feet in Task 3 and Task 4)",
           "unit": "targets",
           "basis": "stated",
@@ -935,7 +935,7 @@
       },
       "settings": [
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2 per run (left or right fist in Task 1 and Task 2; both fists or both feet in Task 3 and Task 4)",
           "unit": "targets",
           "basis": "stated",

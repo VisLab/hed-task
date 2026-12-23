@@ -10,7 +10,7 @@ Khan, H. A., Ul Ain, R., Kamboh, A. M., Butt, H. T., Shafait, S., Alamgir, W., S
 
 **Datasets:** NEMAR [nm000181](https://nemar.org/dataexplorer/detail?dataset_id=nm000181)
 
-**Model file:** `data/paper_models/khan_2022_nmt_scalp_eeg.json` (template version 0.8)
+**Model file:** `data/paper_models/khan_2022_nmt_scalp_eeg.json` (template version 0.9)
 
 **Sources:**
 

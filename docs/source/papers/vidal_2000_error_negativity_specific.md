@@ -8,7 +8,7 @@ Vidal, F., Hasbroucq, T., Grapperon, J., &amp; Bonnet, M. (2000). Is the ‘erro
 
 **Paper:** DOI [10.1016/S0301-0511(99)00032-0](https://doi.org/10.1016/S0301-0511(99)00032-0); [full text read](https://doi.org/10.1016/S0301-0511(99)00032-0)
 
-**Model file:** `data/paper_models/vidal_2000_error_negativity_specific.json` (template version 0.8)
+**Model file:** `data/paper_models/vidal_2000_error_negativity_specific.json` (template version 0.9)
 
 **Sources:**
 

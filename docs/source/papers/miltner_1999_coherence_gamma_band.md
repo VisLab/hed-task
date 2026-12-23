@@ -8,7 +8,7 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., &amp; Taub, E. (1999). Cohe
 
 **Paper:** DOI [10.1038/17126](https://doi.org/10.1038/17126); [full text read](https://doi.org/10.1038/17126)
 
-**Model file:** `data/paper_models/miltner_1999_coherence_gamma_band.json` (template version 0.8)
+**Model file:** `data/paper_models/miltner_1999_coherence_gamma_band.json` (template version 0.9)
 
 **Sources:**
 

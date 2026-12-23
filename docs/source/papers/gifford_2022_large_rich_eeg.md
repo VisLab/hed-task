@@ -10,7 +10,7 @@ Gifford, A. T., Dwivedi, K., Roig, G., &amp; Cichy, R. M. (2022). A large and ri
 
 **Datasets:** NEMAR [nm000232](https://nemar.org/dataset/nm000232); OSF [3jk45](https://osf.io/3jk45/)
 
-**Model file:** `data/paper_models/gifford_2022_large_rich_eeg.json` (template version 0.8)
+**Model file:** `data/paper_models/gifford_2022_large_rich_eeg.json` (template version 0.9)
 
 **Sources:**
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Moerel, D., Grootswagers, T., Chin, J. L. L., Ciardo, F., Nijhuis, P., Quek, G. L., Smit, S., & Varlet, M. (2025). Neural decoding of competitive decision-making in Rock-Paper-Scissors. Social Cognitive and Affective Neuroscience, 20(1), nsaf101.",
     "doi": "10.1093/scan/nsaf101",
@@ -807,7 +807,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule payoff_structure",
+          "part": "rule",
+          "name": "payoff_structure",
           "proposed": "zero_sum",
           "description": "A rule question for interact_with_agent on how the players' payoffs are related. Here one player's win is the other's loss (a pure competition, with three moves in a cycle), as against the mixed motives of the Prisoner's Dilemma or the shared payoff of a cooperative game. The present rules (exit, move order, partner, players, repetition, transfer) cannot tell Rock-Paper-Scissors from an iterated simultaneous Prisoner's Dilemma.",
           "evidence": [

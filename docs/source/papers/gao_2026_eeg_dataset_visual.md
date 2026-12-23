@@ -10,7 +10,7 @@ Gao, J., Liu, Y., Li, Z., Huang, K., Wang, F., Xu, J., Zhao, L., Li, T., &amp; F
 
 **Datasets:** NEMAR [nm000242](https://nemar.org/dataexplorer/detail?dataset_id=nm000242); Figshare [30227503](https://doi.org/10.6084/m9.figshare.30227503)
 
-**Model file:** `data/paper_models/gao_2026_eeg_dataset_visual.json` (template version 0.8)
+**Model file:** `data/paper_models/gao_2026_eeg_dataset_visual.json` (template version 0.9)
 
 **Sources:**
 
@@ -42,7 +42,7 @@ After a fixation cross, a color picture (a geometric figure, an animal or an eve
 
 ### Relation to the catalog
 
-**New task.** The catalog has no imagery task of any kind (game type imagine_action has no catalog task). This is cued visual imagery of a just-seen picture, recorded offline for decoding.
+**New task.** The catalog has no task of visual imagery; its two tasks of the game type imagine_action are the Motor Imagery Task and the Episodic Future Thinking Task. This is cued visual imagery of a just-seen picture, recorded offline for decoding.
 
 ### Game model
 
@@ -71,7 +71,7 @@ and *no value fits* means the answer was left empty.
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | per session: 120 figure, 120 animal, 160 object (400); each image 40 times; blocks of 30 or 40 trials | trials | stated | Methods, Experimental paradigm: "In the figure and animal categories, each image was presented 40 times, yielding a total of 120 trials per category."<br>Methods, Experimental paradigm: "each VI block consisted of either 30 or 40 trials. Specifically, the figure imagery task included 120 trials in total, the animal imagery task included 120 trials, and the object imagery task consisted of 160 trials."<br>That each object image is also shown 40 times follows from 160 trials over four objects. |
-| <a href="../tasks/vocabulary.html#setting-number-of-alternatives">number of alternatives</a> | 3 (figures), 3 (animals), 4 (objects); 10 in all | images to imagine | stated | Methods, Experimental paradigm: "The figures consisted of images of a circle, a square, and a pentagram; the animal category included images of a dog, a fish, and a bird; and the object category contained images of a cup, a chair, a watch, and a pair of scissors." |
+| <a href="../tasks/vocabulary.html#setting-number-of-actions">number of actions</a> | 3 (figures), 3 (animals), 4 (objects); 10 in all | images to imagine | stated | Methods, Experimental paradigm: "The figures consisted of images of a circle, a square, and a pentagram; the animal category included images of a dog, a fish, and a bird; and the object category contained images of a cup, a chair, a watch, and a pair of scissors." |
 | <a href="../tasks/vocabulary.html#setting-session-duration">session duration</a> | 37 to 56 min per category recording (four blocks); three per session, two sessions per participant | min | inferred | Methods, Experimental paradigm: "Each recording session lasted between 37 and 56 minutes and comprised four VI blocks for each task category. Flexible rest periods of 2 to 4 minutes were provided between blocks"<br>Methods, Experimental paradigm: "Each trial lasted 17 seconds"<br>Methods, Experimental paradigm: "the figure imagery task included 120 trials in total, the animal imagery task included 120 trials, and the object imagery task consisted of 160 trials."<br>Methods, Participants: "Each participant completed two independent EEG recording sessions using the same VI paradigm"<br>All 12 blocks cannot fit in 37 to 56 min: 400 trials of 17 s are about 113 min, and with 11 rests of 2 to 4 min about 135 to 157 min. One category of four blocks fits: 120 trials of 17 s are 34 min and 160 trials are 45 min, plus three rests of 2 to 4 min, about 40 to 46 min and 51 to 57 min. So the stated duration is read as that of one category's recording, with three such recordings per session; the dataset README's three runs per session agrees. |
 
 ### Procedure, manipulations and measurements

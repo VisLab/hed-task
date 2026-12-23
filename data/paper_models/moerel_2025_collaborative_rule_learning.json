@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., & Varlet, M. (2025). Collaborative rule learning promotes interbrain information alignment. PLoS Biology, 23(11), e3003479.",
     "doi": "10.1371/journal.pbio.3003479",
@@ -578,6 +578,7 @@
       "not_in_vocabulary": [
         {
           "part": "game_type",
+          "name": "",
           "proposed": "agree_with_partner",
           "description": "Two or more players work together, usually talking, to produce one joint answer, choice or product that all must accept. Nothing is won or lost and no answer is correct; what is measured is what they agree on and how they reach it. Differs from Play against another player, where each player's payoff depends on the other's move.",
           "evidence": [
@@ -1397,7 +1398,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule rule_source",
+          "part": "rule",
+          "name": "rule_source",
           "proposed": "agreed_with_partner",
           "description": "The rule was made up by the players themselves, together, before the task, and the task checks responses against it. Neither told by the experimenter nor learned from feedback.",
           "evidence": [
@@ -2100,7 +2102,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet social_aspect",
+          "part": "facet",
+          "name": "social_aspect",
           "proposed": "partner_present",
           "description": "Another participant is in the room and does the same task at the same time, but the two do not interact during it.",
           "evidence": [

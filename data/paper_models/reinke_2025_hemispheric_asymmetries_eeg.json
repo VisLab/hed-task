@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Reinke, P., Deneke, L., & Ocklenburg, S. (2026). Hemispheric asymmetries in the EEG: Is there an association between N1 lateralization and alpha asymmetry? Laterality: Asymmetries of Brain, Behaviour, and Cognition, 31(1), 40-89. Published online 27 November 2025.",
     "doi": "10.1080/1357650X.2025.2591660",
@@ -605,6 +605,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1362,6 +1363,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2144,6 +2146,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2967,6 +2970,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -3724,6 +3728,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Gramann, K., Hohlefeld, F. U., Gehrke, L., & Klug, M. (2021). Human cortical dynamics during full-body heading changes. Scientific Reports, 11, 18186.",
     "doi": "10.1038/s41598-021-97749-8",
@@ -886,7 +886,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule studied_material",
+          "part": "rule",
+          "name": "studied_material",
           "proposed": "heading",
           "description": "The material kept is the player's own facing direction in space, a single orientation, not an item, pair, sequence or item in context.",
           "evidence": [
@@ -899,7 +900,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "reproduction",
           "description": "The player reproduces the kept quantity by acting it out (here turning back to a heading), and the answer is scored by its continuous error, not as right or wrong.",
           "evidence": [
@@ -912,7 +914,8 @@
           "reasoning": "The orientation after the backward rotation is compared with the start orientation."
         },
         {
-          "part": "rule interval_filler",
+          "part": "rule",
+          "name": "interval_filler",
           "proposed": "self_motion",
           "description": "The interval is filled by a movement of the player away from the kept position or heading, which must be tracked to undo it at test. Neither unfilled nor an unrelated distraction.",
           "evidence": [

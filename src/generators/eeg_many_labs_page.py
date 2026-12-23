@@ -19,6 +19,7 @@ import sys
 from pathlib import Path
 
 from generators.utils import load_json, table, task_link, vocab_label, write_page
+from paper_models import gap_words
 
 DATA_FILE = "eeg_many_labs.json"
 PAGE = "eeg_many_labs.md"
@@ -260,7 +261,11 @@ def _task_lines(entry: dict, earlier: dict | None, names: dict[str, dict]) -> li
     ]
     if combined:
         lines.append("- Combined with: " + "; ".join(combined))
-    gaps = [f"`{row['proposed']}` ({row['part']})" for row in entry.get("not_in_vocabulary", []) if row.get("proposed")]
+    gaps = [
+        f"`{row['proposed']}` ({gap_words(row['part'], row['name'])})"
+        for row in entry.get("not_in_vocabulary", [])
+        if row.get("proposed")
+    ]
     if gaps:
         lines.append("- Not in the vocabulary (proposed): " + "; ".join(gaps))
     if entry.get("game_model_limits"):

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Kappenman, E. S., Farrens, J. L., Zhang, W., Stewart, A. X., & Luck, S. J. (2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465.",
     "doi": "10.1016/j.neuroimage.2020.117465",
@@ -1085,6 +1085,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2574,7 +2575,7 @@
         "EOG"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The rule answers of Experience passively say only that nothing is asked, so the model does not say that the tones form an oddball series, with frequent standards and a rare, quieter deviant; that is only in the settings and the manipulations. Watching the silent film is a second game run throughout, and that the tones are the stream to be ignored is only in its note.",
+      "game_model_limits": "The rule of Experience passively says only that the player is given nothing to do with what is presented, and the list of answers that nothing is asked, so the model does not say that the tones form an oddball series, with frequent standards and a rare, quieter deviant; that is only in the settings and the manipulations. Watching the silent film is a second game run throughout, and that the tones are the stream to be ignored is only in its note.",
       "notes": "Not stated in the paper or the supplement: any check that the film was watched and any question afterwards. The supplement shows the film in the center of the video display (5 x 5 degrees) and puts the speakers 195 cm in front of the participant, 90 cm to either side of the midline. The catalog links `hed_pitch_perception`, left out here because the deviant differs in loudness, not pitch. The paper does not name the process the MMN reflects. The sketch's proposal of a new `instruction` value for 'ignore' is not needed: `none` is defined to cover it. Timing: stimulus duration 100 ms, including 5 ms rise and fall; between stimuli 450-550 ms."
     },
     {
@@ -3387,6 +3388,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -4347,7 +4349,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule competitor",
+          "part": "rule",
+          "name": "competitor",
           "proposed": "salient_distractor",
           "description": "A distractor elsewhere in the display, as salient as the target (here a square of the other pop-out color, in the opposite visual field), carries the response feature too and calls for a different response on some trials. `neighbouring_items` is for items next to the target, as in a flanker display.",
           "evidence": [
@@ -5240,6 +5243,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

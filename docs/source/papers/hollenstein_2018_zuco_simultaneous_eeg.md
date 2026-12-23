@@ -10,7 +10,7 @@ Hollenstein, N., Rotsztejn, J., Troendle, M., Pedroni, A., Zhang, C., &amp; Lang
 
 **Datasets:** NEMAR [nm000278](https://doi.org/10.82901/nemar.nm000278); OSF [q3zws](https://doi.org/10.17605/OSF.IO/Q3ZWS)
 
-**Model file:** `data/paper_models/hollenstein_2018_zuco_simultaneous_eeg.json` (template version 0.8)
+**Model file:** `data/paper_models/hollenstein_2018_zuco_simultaneous_eeg.json` (template version 0.9)
 
 **Sources:**
 

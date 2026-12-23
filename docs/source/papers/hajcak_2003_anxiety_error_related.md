@@ -8,7 +8,7 @@ Hajcak, G., McDonald, N., &amp; Simons, R. F. (2003). Anxiety and error-related 
 
 **Paper:** DOI [10.1016/S0301-0511(03)00103-0](https://doi.org/10.1016/S0301-0511(03)00103-0); [full text read](https://doi.org/10.1016/S0301-0511(03)00103-0)
 
-**Model file:** `data/paper_models/hajcak_2003_anxiety_error_related.json` (template version 0.8)
+**Model file:** `data/paper_models/hajcak_2003_anxiety_error_related.json` (template version 0.9)
 
 **Sources:**
 

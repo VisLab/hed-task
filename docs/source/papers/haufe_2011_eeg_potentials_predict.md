@@ -10,7 +10,7 @@ Haufe, S., Treder, M. S., Gugler, M. F., Sagebaum, M., Curio, G., &amp; Blankert
 
 **Datasets:** NEMAR [nm000243](https://nemar.org/dataexplorer/detail?dataset_id=nm000243); BNCI Horizon BNCI2016-002
 
-**Model file:** `data/paper_models/haufe_2011_eeg_potentials_predict.json` (template version 0.8)
+**Model file:** `data/paper_models/haufe_2011_eeg_potentials_predict.json` (template version 0.9)
 
 **Sources:**
 

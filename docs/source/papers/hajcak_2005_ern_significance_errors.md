@@ -8,7 +8,7 @@ Hajcak, G., Moser, J. S., Yeung, N., &amp; Simons, R. F. (2005). On the ERN and 
 
 **Paper:** DOI [10.1111/j.1469-8986.2005.00270.x](https://doi.org/10.1111/j.1469-8986.2005.00270.x); [full text read](https://doi.org/10.1111/j.1469-8986.2005.00270.x)
 
-**Model file:** `data/paper_models/hajcak_2005_ern_significance_errors.json` (template version 0.8)
+**Model file:** `data/paper_models/hajcak_2005_ern_significance_errors.json` (template version 0.9)
 
 **Sources:**
 

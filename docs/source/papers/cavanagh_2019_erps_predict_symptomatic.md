@@ -10,7 +10,7 @@ Cavanagh, J. F., Wilson, J. K., Rieger, R. E., Gill, D., Broadway, J. M., Story 
 
 **Datasets:** NEMAR [on003522](https://nemar.org/dataexplorer/detail?dataset_id=on003522); OpenNeuro [ds003522](https://openneuro.org/datasets/ds003522); NEMAR [on003523](https://nemar.org/dataexplorer/detail?dataset_id=on003523); OpenNeuro [ds003523](https://openneuro.org/datasets/ds003523)
 
-**Model file:** `data/paper_models/cavanagh_2019_erps_predict_symptomatic.json` (template version 0.8)
+**Model file:** `data/paper_models/cavanagh_2019_erps_predict_symptomatic.json` (template version 0.9)
 
 **Sources:**
 

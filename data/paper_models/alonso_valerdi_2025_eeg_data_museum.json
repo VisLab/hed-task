@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Alonso-Valerdi, L. M., Rosado-Aíza, J. P., Domínguez-Morales, F. J., Pech-Canul, T. Y., Vázquez-Rodríguez, P. G., Navas-Reascos, G., & Ibarra-Zárate, D. I. (2025). EEG data of museum visitors experiencing visual and audiovisual simulations of Edzná, an archaeological site in Mexico. Data in Brief, 61, 111855.",
     "doi": "10.1016/j.dib.2025.111855",
@@ -1001,7 +1001,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet experimental_environment",
+          "part": "facet",
+          "name": "experimental_environment",
           "proposed": "presented_virtual_world",
           "description": "A computer-generated or 360-degree recorded world shown around the participant along a path the program sets, so that the participant is carried through it and can only look around, as against virtual_world, which the participant moves through or acts in. Defined by the participant having no control over the movement through the world. Another task in it: a passive virtual-reality ride or fly-through used to study presence or motion sickness. No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [

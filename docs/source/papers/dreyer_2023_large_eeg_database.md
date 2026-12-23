@@ -10,7 +10,7 @@ Dreyer, P., Roc, A., Pillette, L., Rimbert, S., &amp; Lotte, F. (2023). A large 
 
 **Datasets:** NEMAR [nm000250](https://nemar.org/dataexplorer/detail?dataset_id=nm000250); Zenodo [10.5281/zenodo.8089820](https://doi.org/10.5281/zenodo.8089820)
 
-**Model file:** `data/paper_models/dreyer_2023_large_eeg_database.json` (template version 0.8)
+**Model file:** `data/paper_models/dreyer_2023_large_eeg_database.json` (template version 0.9)
 
 **Sources:**
 
@@ -169,7 +169,7 @@ and *no value fits* means the answer was left empty.
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-display-update-interval">display update interval</a> | 1/16 (16 Hz), each update from a 1 s sliding window | s | stated | Methods, Run procedure: "The feedback lasted for 3.75 s and was updated at 16 Hz, using a 1 s sliding window." |
-| <a href="../tasks/vocabulary.html#setting-number-of-alternatives">number of alternatives</a> | 2 | hands (left, right) | stated | Methods, Protocol: "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements." |
+| <a href="../tasks/vocabulary.html#setting-number-of-actions">number of actions</a> | 2 | hands (left, right) | stated | Methods, Protocol: "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements." |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 40 per run (20 per hand); 6 runs, 240 in all (80 calibration, 160 feedback) | trials | stated | Methods, Run procedure: "During each run, participants performed 40 trials (20 per MI-task, presented in a random order) each trial lasting 8 s."<br>Methods, Protocol: "Participants had to complete six runs (7-minutes each) during which they had to learn to perform the two MI-BCI tasks (imagine right or left hand movements)." |
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 7 | min per run | stated | Methods, Protocol: "Participants had to complete six runs (7-minutes each) during which they had to learn to perform the two MI-BCI tasks (imagine right or left hand movements)." |
 | <a href="../tasks/vocabulary.html#setting-session-duration">session duration</a> | about 60 min for the six runs with breaks; about 2 h for the whole session | min; h | stated | Methods, Protocol: "The demonstration was followed by the MI-BCI session itself, which lasted around 60 min, including breaks between the runs."<br>Methods, Protocol: "Each participant attended one single session that lasted around 2 hours." |

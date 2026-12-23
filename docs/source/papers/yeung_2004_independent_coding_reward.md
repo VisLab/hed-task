@@ -8,7 +8,7 @@ Yeung, N., &amp; Sanfey, A. G. (2004). Independent coding of reward magnitude an
 
 **Paper:** DOI [10.1523/JNEUROSCI.4537-03.2004](https://doi.org/10.1523/JNEUROSCI.4537-03.2004); [full text read](https://doi.org/10.1523/JNEUROSCI.4537-03.2004)
 
-**Model file:** `data/paper_models/yeung_2004_independent_coding_reward.json` (template version 0.8)
+**Model file:** `data/paper_models/yeung_2004_independent_coding_reward.json` (template version 0.9)
 
 **Sources:**
 
@@ -150,6 +150,7 @@ Not stated in the paper: any practice, the full instructions (only one quoted se
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
+- Gambling game with two colored cards (chosen and alternative outcomes): not_in_vocabulary name 'expected_value' is not a name the vocabulary has for the part setting
 - Gambling game with two colored cards (chosen and alternative outcomes): 1 answers use the nearest value
 - Gambling game with two colored cards (chosen and alternative outcomes): 4 differences from the base form of hedtsk_iowa_gambling
 - Gambling game with two colored cards (chosen and alternative outcomes):   game_answer options: '2', catalog '4'

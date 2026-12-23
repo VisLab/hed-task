@@ -10,7 +10,7 @@ Jamshidi, S., Espinoza, A. I., Heinzman, J. T., May, P., Uc, E. Y., Narayanan, N
 
 **Datasets:** NEMAR [on007020](https://nemar.org/dataexplorer/detail?dataset_id=on007020); OpenNeuro [ds007020](https://openneuro.org/datasets/ds007020)
 
-**Model file:** `data/paper_models/jamshidi_2025_linear_predictive_coding.json` (template version 0.8)
+**Model file:** `data/paper_models/jamshidi_2025_linear_predictive_coding.json` (template version 0.9)
 
 **Sources:**
 

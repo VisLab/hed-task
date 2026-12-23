@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Jacobsen, N. A., & Ferris, D. P. (2023). Electrocortical activity correlated with locomotor adaptation during split-belt treadmill walking. The Journal of Physiology, 601(17), 3921-3944.",
     "doi": "10.1113/JP284505",
@@ -775,6 +775,7 @@
       "not_in_vocabulary": [
         {
           "part": "phases",
+          "name": "",
           "proposed": "baseline, adaptation, washout",
           "description": "The phases of a motor adaptation design: baseline (the unperturbed condition before the change), adaptation (the lasting change is in force and the movement is relearned) and washout or de-adaptation (the change is removed and the after-effects are measured as they fade).",
           "evidence": [

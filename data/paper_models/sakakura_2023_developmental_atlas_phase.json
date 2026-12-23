@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Sakakura, K., Kuroda, N., Sonoda, M., Mitsuhashi, T., Firestone, E., Luat, A. F., Marupudi, N. I., Sood, S., & Asano, E. (2023). Developmental atlas of phase-amplitude coupling between physiologic high-frequency oscillations and slow waves. Nature Communications, 14, 6435.",
     "doi": "10.1038/s41467-023-42091-y",
@@ -526,6 +526,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

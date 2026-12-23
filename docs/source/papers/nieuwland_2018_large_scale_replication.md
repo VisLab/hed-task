@@ -10,7 +10,7 @@ Nieuwland, M. S., Politzer-Ahles, S., Heyselaar, E., Segaert, K., Darley, E., Ka
 
 **Datasets:** NEMAR [nm000228](https://nemar.org/dataexplorer/detail?dataset_id=nm000228)
 
-**Model file:** `data/paper_models/nieuwland_2018_large_scale_replication.json` (template version 0.8)
+**Model file:** `data/paper_models/nieuwland_2018_large_scale_replication.json` (template version 0.9)
 
 **Sources:**
 

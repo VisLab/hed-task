@@ -10,7 +10,7 @@ Reinke, P., Deneke, L., &amp; Ocklenburg, S. (2026). Hemispheric asymmetries in 
 
 **Datasets:** NEMAR [on007172](https://nemar.org/dataexplorer/detail?dataset_id=on007172); OpenNeuro [ds007172](https://openneuro.org/datasets/ds007172)
 
-**Model file:** `data/paper_models/reinke_2025_hemispheric_asymmetries_eeg.json` (template version 0.8)
+**Model file:** `data/paper_models/reinke_2025_hemispheric_asymmetries_eeg.json` (template version 0.9)
 
 **Sources:**
 

@@ -10,7 +10,7 @@ Clayson, P. E., Rocha, H. A., McDonald, J. B., Baldwin, S. A., &amp; Larson, M. 
 
 **Datasets:** NEMAR [on004883](https://nemar.org/dataexplorer/detail?dataset_id=on004883); OpenNeuro [ds004883](https://openneuro.org/datasets/ds004883)
 
-**Model file:** `data/paper_models/clayson_2024_registered_report_twosite.json` (template version 0.8)
+**Model file:** `data/paper_models/clayson_2024_registered_report_twosite.json` (template version 0.9)
 
 **Sources:**
 

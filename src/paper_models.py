@@ -55,10 +55,7 @@ import dataset_records  # noqa: E402
 from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = _HERE.parent / "data"
-TEMPLATE_VERSION = "0.8"
-# The version of a file whose task entries have no list of answers yet (provisional: both
-# versions pass until every model has the list).
-UNFILLED_TEMPLATE_VERSION = "0.7"
+TEMPLATE_VERSION = "0.9"
 BASES = ("stated", "inferred", "assumed")
 FITS = ("exact", "nearest", "none")
 # Source kinds whose quotations `check --texts` looks up, with the suffix of the text file.
@@ -90,12 +87,15 @@ UNKNOWN = "?"
 # The label of the game's own answer in a list of answers; every other label is an extra answer.
 GAME_ANSWER = "game_answer"
 # The parts of one answer, in the order of the vocabulary. A line of the list has its label
-# as a key and its form as the value of that key; the other parts have keys of their own. A
-# not_in_vocabulary row names a part as `answer <part>`.
+# as a key and its form as the value of that key; the other parts have keys of their own.
 ANSWER_PARTS = ("label", "form", "options", "when", "told")
 ANSWER_KEYS = ANSWER_PARTS[2:]
 # The forms of answer that are picked from a number of categories or steps.
 FORMS_WITH_OPTIONS = ("categories", "ordered_scale")
+# What the `part` of a not_in_vocabulary row may be. The first five also need a `name`: the rule,
+# setting, facet or motivator question, or the part of an answer, that the proposal is for.
+NAMED_GAP_PARTS = ("rule", "setting", "facet", "motivator", "answer")
+GAP_PARTS = (*NAMED_GAP_PARTS, "game_type", "phases", "combined_with")
 
 
 class Vocabulary:
@@ -116,11 +116,6 @@ class Vocabulary:
         self.phases = {p["phase"] for p in games["phases"]}
         self.settings = {s["setting"] for s in games["settings"]}
         self.how = {c["how"] for c in games["combinations"]}
-        # The names the list of answers replaces (provisional): no part of a game.
-        self.replaced_rules = {
-            g["game_type"]: {r["rule"] for r in g["rules"] if r.get("replaced_by_answers")} for g in games["game_types"]
-        }
-        self.replaced_settings = {s["setting"] for s in games["settings"] if s.get("replaced_by_answers")}
         self.answers = {p["part"]: {v["value"] for v in p.get("values", [])} for p in games["answers"]["parts"]}
         self.game_answer = games["answers"]["game_answer"]
         facets = load_json(data_dir / "task_facet_defs.json")["facets"]
@@ -137,8 +132,8 @@ class Vocabulary:
         is returned empty, which `game_of` reads as UNKNOWN. A base form stores only the
         answers that define the task; the rules it does not state are filled with their
         defaults, so that the result can be compared with a paper's model answer by answer.
-        `answers` is the record's list of answers, or None when the record has not been
-        filled; a filled record has no rule that the list replaces, unless it states one.
+        `answers` is the record's list of answers, or None for a base form with no
+        original-form record: a task record does not say which answers are asked.
 
         Parameters:
             hedtsk_id: The catalog task.
@@ -160,9 +155,6 @@ class Vocabulary:
             stated = variant.get("rules") or {}
             rules = {rule: stated.get(rule, "") for rule in self.rules[game_type]}
             rules.update({rule: value for rule, value in stated.items() if rule not in rules})
-        if "answers" in record:
-            replaced = self.replaced_rules[game_type] - set(record.get("rules") or {})
-            rules = {rule: value for rule, value in rules.items() if rule not in replaced}
         return {
             "game_type": game_type,
             "rules": rules,
@@ -214,8 +206,7 @@ def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> di
         game_type = form["game_type"]
     basis = "assumed" if game_type else ""
     rules = form["rules"] if form else {r: d for r, (d, _) in vocab.rules.get(game_type, {}).items()}
-    replaced = vocab.replaced_rules.get(game_type, set())
-    settings = [s for s in (form["settings"] if form else []) if s not in vocab.replaced_settings]
+    settings = form["settings"] if form else []
     motivators = form["motivators"] if form else {}
     facets = form["task_facets"] if form else {}
     entry = {
@@ -224,7 +215,7 @@ def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> di
         "dataset_tasks": [{"dataset_id": "", "author_task_name": "", "note": ""}],
         "summary": "",
         "game_type": _answer(game_type, basis),
-        "rules": {rule: _answer(value, "assumed") for rule, value in rules.items() if rule not in replaced},
+        "rules": {rule: _answer(value, "assumed") for rule, value in rules.items()},
         "answers": [_asked_answer(a) for a in (form["answers"] if form else None) or [None]],
         "motivators": {
             key: _answer(
@@ -248,7 +239,7 @@ def new_model(vocab: Vocabulary, game_type: str = "", hedtsk_id: str = "") -> di
         "processes": [{"process_id": "", "source": "", "evidence": [], "reasoning": ""}],
         "participants": {"n": None, "description": ""},
         "recording": [],
-        "not_in_vocabulary": [{"part": "", "proposed": "", "description": "", "evidence": [], "reasoning": ""}],
+        "not_in_vocabulary": [{"part": "", "name": "", "proposed": "", "description": "", "evidence": [], "reasoning": ""}],
         "game_model_limits": "",
         "notes": "",
     }
@@ -331,26 +322,18 @@ def _blank_answer(asked: dict) -> bool:
     )
 
 
-def given_answers(entry: dict) -> list[dict] | None:
+def given_answers(entry: dict) -> list[dict]:
     """Return the list of answers of a paper model's task entry, blank lines left out.
 
     Parameters:
         entry: One task entry of a paper model.
-
-    Returns:
-        The lines of `answers`, or None when the task entry has not been filled.
     """
-    if "answers" not in entry:
-        return None
     return [asked for asked in entry["answers"] if not _blank_answer(asked)]
 
 
-def bare_answers(entry: dict) -> list[dict] | None:
+def bare_answers(entry: dict) -> list[dict]:
     """Return the list of answers of a task entry as bare values, the shape of a catalog record."""
-    given = given_answers(entry)
-    if given is None:
-        return None
-    return [{key: part if key == "note" else part["value"] for key, part in asked.items()} for asked in given]
+    return [{key: part if key == "note" else part["value"] for key, part in asked.items()} for asked in given_answers(entry)]
 
 
 def extra_answers(answers: list[dict] | None) -> list[tuple[str, str]] | None:
@@ -360,7 +343,7 @@ def extra_answers(answers: list[dict] | None) -> list[tuple[str, str]] | None:
     each trial) are one kind of extra answer: they do not make a different game (provisional).
 
     Parameters:
-        answers: Answers as bare values, or None for a record that has not been filled.
+        answers: Answers as bare values, or None for a base form that does not say.
     """
     if answers is None:
         return None
@@ -370,8 +353,8 @@ def extra_answers(answers: list[dict] | None) -> list[tuple[str, str]] | None:
 def unmatched_answers(ours: list | None, theirs: list | None) -> tuple[list, list]:
     """Return the extra answers that only one of two games has.
 
-    Nothing is unmatched when either list is None: a record that has not been filled does
-    not say which answers are asked. UNKNOWN in an answer matches any label or time.
+    Nothing is unmatched when either list is None: a base form with no original-form record
+    does not say which answers are asked. UNKNOWN in an answer matches any label or time.
 
     Parameters:
         ours: Extra answers from `extra_answers`.
@@ -400,7 +383,7 @@ def game_answer_lines(answers: list[dict] | None) -> list[tuple[str, str, str, s
     """Return (form, options, when, told) of each answer of the game's own, equal lines each time.
 
     Parameters:
-        answers: Answers as bare values, or None for a record that has not been filled.
+        answers: Answers as bare values, or None for a base form that does not say.
     """
     lines = []
     for a in answers or []:
@@ -417,7 +400,7 @@ def same_line(a: tuple, b: tuple) -> bool:
 def game_answer_differences(ours: list[dict] | None, theirs: list[dict] | None) -> dict[str, tuple[str, str]]:
     """Return the parts on which two game answers differ: part -> (ours, theirs).
 
-    Compared only when both records have been filled and each has one line;
+    Compared only when both records have a list and each has one line;
     `unmatched_game_answers` compares the others. A part that either side
     leaves empty, such as `options` with no number, is not compared.
 
@@ -437,9 +420,8 @@ def unmatched_game_answers(ours: list[dict] | None, theirs: list[dict] | None) -
 
     The lines are paired off one for one on (form, options, when, told), so a record that
     asks for one rating differs from a record that asks for two of the same form
-    (provisional). Nothing is unmatched when either
-    record has not been filled, or when each has one line: `game_answer_differences`
-    compares those part by part.
+    (provisional). Nothing is unmatched when either record has no list, or when each has one
+    line: `game_answer_differences` compares those part by part.
 
     Parameters:
         ours: Answers as bare values, or None.
@@ -463,7 +445,7 @@ def unmatched_game_answers(ours: list[dict] | None, theirs: list[dict] | None) -
 
 
 def game_answer_notes(conventions: dict, game_type: str, rules: dict, answers: list[dict]) -> list[str]:
-    """Return what is unusual about the game answers of a filled record (provisional conventions).
+    """Return what is unusual about the game answers of a record (provisional conventions).
 
     Parameters:
         conventions: `answers.game_answer` of data/task_game_defs.json.
@@ -513,24 +495,64 @@ def _check_evidence(label: str, item: dict, sources: dict[str, str], problems: l
             problems.append(f"{label}: an evidence entry has neither `where` nor `quote`")
 
 
-def _gap_named(entry: dict, key: str) -> bool:
+def _gap_named(entry: dict, part: str, name: str = "") -> bool:
     """Say whether a not_in_vocabulary row of an entry names a part of the model.
 
     Parameters:
         entry: One task entry of a paper model.
-        key: The rule, facet or motivator question, `game_type` or `phases`, or a part of an
-            answer in two words (`answer form`), which must stand together in the row.
+        part: One of `GAP_PARTS`.
+        name: The rule, setting, facet, motivator question or part of an answer, or "" for a
+            part that needs no name.
     """
     return any(
-        f" {key} " in f" {' '.join(re.findall(r'[a-z0-9_]+', row['part']))} "
-        and (row["proposed"].strip() or row["description"].strip())
+        (row["part"], row["name"]) == (part, name) and (row["proposed"].strip() or row["description"].strip())
         for row in entry["not_in_vocabulary"]
     )
 
 
+def gap_words(part: str, name: str) -> str:
+    """Return the part and the name of a not_in_vocabulary row joined for the reader: "rule cue"."""
+    return f"{part} {name}".strip()
+
+
+def _check_gap_row(vocab: Vocabulary, game_type: str, row: dict, label: str, problems: list[str], notes: list[str]) -> None:
+    """Check what a not_in_vocabulary row says it is for: its `part` and its `name`.
+
+    A name the vocabulary does not have is a note, because a proposal may be for a new rule
+    or setting.
+
+    Parameters:
+        vocab: The vocabulary.
+        game_type: The entry's game type, or "".
+        row: The row; one left blank from the template is skipped.
+        label: What to call the entry in messages.
+        problems: The list problems are added to.
+        notes: The list notes are added to.
+    """
+    if _blank(row):
+        return
+    part, name = row["part"], row["name"]
+    if part not in GAP_PARTS:
+        problems.append(f"{label}: not_in_vocabulary part {part!r} is not one of {', '.join(GAP_PARTS)}")
+        return
+    if re.search(r"\s", name):
+        problems.append(f"{label}: not_in_vocabulary name {name!r} has a blank; a name is an underscore slug")
+        return
+    known = {
+        "rule": vocab.rules.get(game_type, {}),
+        "setting": vocab.settings,
+        "facet": vocab.facets,
+        "motivator": vocab.motivators,
+        "answer": ANSWER_PARTS,
+    }.get(part, ("",))
+    if name not in known:
+        where = f"a {part} of {game_type}" if part == "rule" else f"a name the vocabulary has for the part {part}"
+        notes.append(f"{label}: not_in_vocabulary name {name!r} is not {where}")
+
+
 def _check_answer(
     label: str,
-    key: str,
+    gap: tuple[str, ...],
     answer: dict,
     allowed: set[str],
     entry: dict,
@@ -542,7 +564,8 @@ def _check_answer(
 
     Parameters:
         label: What to call the answer in messages.
-        key: The part of the model it answers, as a not_in_vocabulary row would name it.
+        gap: The part of the model it answers, as the `part` and the `name` of a
+            not_in_vocabulary row; the part alone where it needs no name.
         answer: The answer.
         allowed: The vocabulary values the answer may take.
         entry: The task entry, for its not_in_vocabulary rows.
@@ -558,34 +581,38 @@ def _check_answer(
         problems.append(f"{label}: an answer with a basis needs a fit (`exact`, `nearest` or `none`)")
     if answer["fit"] == "none" and _as_set(answer["value"]):
         problems.append(f"{label}: fit is `none` but a value is given; empty the value or use `nearest`")
-    if answer["fit"] in ("nearest", "none") and not _gap_named(entry, key):
-        problems.append(f"{label}: fit is {answer['fit']!r}; name the gap under not_in_vocabulary with {key!r} in its part")
+    if answer["fit"] in ("nearest", "none") and not _gap_named(entry, *gap):
+        problems.append(f"{label}: fit is {answer['fit']!r}; name the gap under not_in_vocabulary, {_gap_row(*gap)}")
     _check_evidence(label, answer, sources, problems)
     if answer["basis"] == "stated" and not _evidence(answer):
         notes.append(f"{label}: basis is `stated` but no evidence is given")
 
 
-def _differences(entry: dict, form: dict, replaced: frozenset | set = frozenset()) -> list[str]:
+def _gap_row(part: str, name: str = "") -> str:
+    """Return how a message asks for a not_in_vocabulary row: "part 'rule', name 'cue'"."""
+    return f"part {part!r}" + (f", name {name!r}" if name else "")
+
+
+def _differences(entry: dict, form: dict) -> list[str]:
     """Return the parts on which a paper's task differs from a catalog form.
 
     Not compared: the facets in `NOT_COMPARED_FACETS`, a facet the catalog form leaves
     unset (it may be anything; not so for `ALWAYS_COMPARED_FACETS`), and a rule left empty
-    with fit `none` (no value fits, and the gap is named under not_in_vocabulary), and a rule
-    that the list of answers replaces. The answers are compared only when both records have
-    been filled: an extra answer on one side only is a difference of the job, a difference
-    in the game's own answers is not. Each line starts with its part; the lines for which
-    `decides_relation` is true decide the relation.
+    with fit `none` (no value fits, and the gap is named under not_in_vocabulary). An extra
+    answer on one side only is a difference of the job, a difference in the game's own
+    answers is not; a base form with no original-form record has no list to compare. Each
+    line starts with its part; the lines for which `decides_relation` is true decide the
+    relation.
 
     Parameters:
         entry: One task entry of a paper model.
         form: The catalog form from `Vocabulary.catalog_form`.
-        replaced: The rules of the game type that the list of answers replaces.
     """
     out = []
     if entry["game_type"]["value"] != form["game_type"]:
         return [f"game_type: {entry['game_type']['value']!r}, catalog {form['game_type']!r}"]
     for rule, answer in entry["rules"].items():
-        if rule in replaced or (not answer["value"] and answer["fit"] == "none"):
+        if not answer["value"] and answer["fit"] == "none":
             continue
         if rule in form["rules"] and answer["value"] != form["rules"][rule]:
             out.append(f"rule {rule}: {answer['value']!r}, catalog {form['rules'][rule]!r}")
@@ -655,7 +682,7 @@ def catalog_differences(vocab: Vocabulary, entry: dict) -> list[str] | None:
     if match["hedvar_id"] and _record(task, match["hedvar_id"]) is None:
         return None
     form = vocab.catalog_form(match["hedtsk_id"], match["hedvar_id"])
-    return _differences(entry, form, vocab.replaced_rules[form["game_type"]])
+    return _differences(entry, form)
 
 
 def game_of(
@@ -671,9 +698,8 @@ def game_of(
     The game is what a task is identified by at every level (catalog task, paper task,
     dataset task). Rules not given take their default; a rule given with an empty value is
     UNKNOWN, which matches any value. Motivators are not part of the game (decision of
-    2026-12-11, "Motivators do not change the relation"), and neither are the rules that the
-    list of answers replaces and the game's own answers (provisional). The extra answers are None,
-    unknown, for a record whose answers have not been filled in.
+    2026-12-11, "Motivators do not change the relation"), and neither are the game's own answers
+    (provisional). The extra answers are None, unknown, for a base form that has no list.
 
     Parameters:
         vocab: The vocabulary.
@@ -681,13 +707,11 @@ def game_of(
         rules: Rule answers, as bare values.
         phases: Phase names, in order.
         combined_with: Combined games, each with `task` or `game_type` and `how`.
-        answers: The record's answers as bare values, or None when it has not been filled.
+        answers: The record's answers as bare values, or None when it has no list.
     """
-    replaced = vocab.replaced_rules.get(game_type, set())
-    full = {rule: default for rule, (default, _) in vocab.rules.get(game_type, {}).items() if rule not in replaced}
+    full = {rule: default for rule, (default, _) in vocab.rules.get(game_type, {}).items()}
     for rule, value in (rules or {}).items():
-        if rule not in replaced:
-            full[rule] = value if value else UNKNOWN
+        full[rule] = value if value else UNKNOWN
     # a list, not a set: a game combined twice (a triple task) differs from one combined once
     combined = sorted(
         (c.get("task") or c.get("game_type"), c.get("how") or "")
@@ -712,8 +736,8 @@ def game_key(vocab: Vocabulary, game: dict) -> str:
     `respond_to_rule[response_demand=withhold_on_some]`,
     `experience_passively[instruction=none] + experience_passively(throughout)`,
     `monitor_self[answer_asked=count] & confidence_in_own_answer(answer_each_item)`.
-    Equal games have equal keys. The key of a record whose answers have not been filled in
-    says nothing about extra answers.
+    Equal games have equal keys. The key of a base form that has no list of answers says
+    nothing about extra answers.
 
     Parameters:
         vocab: The vocabulary.
@@ -736,7 +760,7 @@ def game_key(vocab: Vocabulary, game: dict) -> str:
 def game_differences(game: dict, other: dict) -> list[str]:
     """Return the parts on which one game differs from another; UNKNOWN matches anything.
 
-    The extra answers are compared only when both games come from filled records.
+    The extra answers are compared only when both games come from records with a list.
 
     Parameters:
         game: A game from `game_of`.
@@ -852,7 +876,7 @@ def _proposed_game_type(entry: dict) -> str:
         entry: One task entry of a paper model.
     """
     for row in entry["not_in_vocabulary"]:
-        if row["part"].strip() == "game_type" and row["proposed"].strip() and row["description"].strip():
+        if row["part"] == "game_type" and row["proposed"].strip() and row["description"].strip():
             return row["proposed"].strip()
     return ""
 
@@ -860,11 +884,11 @@ def _proposed_game_type(entry: dict) -> str:
 def _check_answers(
     vocab: Vocabulary, entry: dict, label: str, sources: dict[str, str], problems: list[str], notes: list[str]
 ) -> list[dict]:
-    """Check the list of answers of a filled task entry, and what goes with it.
+    """Check the list of answers of a task entry, and what goes with it.
 
     Parameters:
         vocab: The vocabulary.
-        entry: The task entry, with `answers`.
+        entry: The task entry.
         label: What to call the entry in messages.
         sources: Source id -> kind, from the file's `sources`.
         problems: The list problems are added to.
@@ -882,9 +906,9 @@ def _check_answers(
         for part in ANSWER_PARTS[1:] if label_key else ANSWER_KEYS:
             answer = asked[label_key if part == "form" else part]
             parts.append(answer)
-            key = f"answer {part}"
-            if part == "form" and _gap_named(entry, "answer label"):
-                key = "answer label"  # the pair of label and form has one fit, for both
+            gap = ("answer", part)
+            if part == "form" and _gap_named(entry, "answer", "label"):
+                gap = ("answer", "label")  # the pair of label and form has one fit, for both
             if part == "options":
                 if answer["value"] and not re.fullmatch(r"[1-9][0-9]*", answer["value"]):
                     problems.append(f"{name}: options {answer['value']!r} is not a whole number in digits")
@@ -894,9 +918,9 @@ def _check_answers(
                 if not answer["value"] and answer["fit"] != "none":
                     problems.append(
                         f"{name}: {part} is not answered; give a value, or set its fit to `none` and name the gap "
-                        f"under not_in_vocabulary with {key!r} in its part"
+                        f"under not_in_vocabulary, {_gap_row(*gap)}"
                     )
-            _check_answer(f"{name}: {part}", key, answer, allowed, entry, sources, problems, notes)
+            _check_answer(f"{name}: {part}", gap, answer, allowed, entry, sources, problems, notes)
         form, options = asked[label_key]["value"] if label_key else "", asked["options"]["value"]
         if options and form not in FORMS_WITH_OPTIONS:
             problems.append(f"{name}: options are given, but the form {form!r} has none")
@@ -907,10 +931,6 @@ def _check_answers(
     rules = {rule: answer["value"] for rule, answer in entry["rules"].items()}
     if game_type:
         notes.extend(f"{label}: {note}" for note in game_answer_notes(vocab.game_answer, game_type, rules, bare))
-    if any(GAME_ANSWER in a for a in bare):
-        for s in entry["settings"]:
-            if s["setting"] in vocab.replaced_settings:
-                notes.append(f"{label}: setting {s['setting']} is listed beside a {GAME_ANSWER}, whose options replace it")
     return parts
 
 
@@ -929,7 +949,8 @@ def check_entry(vocab: Vocabulary, entry: dict, label: str, sources: dict[str, s
     problems: list[str] = []
     notes: list[str] = []
     game_type = entry["game_type"]["value"]
-    filled = "answers" in entry
+    if "answers" not in entry:
+        return [f"{label}: answers is missing; list every answer the task asks for, or none as []"], notes
     if game_type and game_type not in vocab.game_types:
         return [f"{label}: game_type {game_type!r} is not in the vocabulary"], notes
     if not game_type:
@@ -948,46 +969,44 @@ def check_entry(vocab: Vocabulary, entry: dict, label: str, sources: dict[str, s
             problems.append(f"{label}: relation {relation!r} needs a game type; use `new_task` or `unclear`")
     else:
         _check_answer(
-            f"{label}: game_type", "game_type", entry["game_type"], set(vocab.game_types), entry, sources, problems, notes
+            f"{label}: game_type", ("game_type",), entry["game_type"], set(vocab.game_types), entry, sources, problems, notes
         )
         rules = vocab.rules[game_type]
-        replaced = vocab.replaced_rules[game_type] if filled else set()
-        for rule in sorted(set(rules) - set(entry["rules"]) - replaced):
+        for rule in sorted(set(rules) - set(entry["rules"])):
             problems.append(f"{label}: rule {rule} of {game_type} is not answered")
         for rule, answer in entry["rules"].items():
             if rule not in rules:
                 problems.append(f"{label}: {rule!r} is not a rule of {game_type}")
-                continue
-            if rule in replaced:
-                problems.append(f"{label}: rule {rule} is answered, but the list of answers replaces it")
                 continue
             if not answer["value"] and answer["fit"] != "none":
                 problems.append(
                     f"{label}: rule {rule} has no answer; give one, or set its fit to `none` and name the gap "
                     "under not_in_vocabulary"
                 )
-            _check_answer(f"{label}: rule {rule}", rule, answer, rules[rule][1], entry, sources, problems, notes)
+            _check_answer(f"{label}: rule {rule}", ("rule", rule), answer, rules[rule][1], entry, sources, problems, notes)
 
-    asked_parts = _check_answers(vocab, entry, label, sources, problems, notes) if filled else []
+    asked_parts = _check_answers(vocab, entry, label, sources, problems, notes)
 
     for key, answer in entry["motivators"].items():
         if key not in vocab.motivators:
             problems.append(f"{label}: {key!r} is not a motivator question")
             continue
-        _check_answer(f"{label}: motivator {key}", key, answer, vocab.motivators[key], entry, sources, problems, notes)
+        gap = ("motivator", key)
+        _check_answer(f"{label}: motivator {key}", gap, answer, vocab.motivators[key], entry, sources, problems, notes)
     if not _as_set(entry["motivators"].get("incentive", {}).get("value")):
         problems.append(f"{label}: motivator incentive is not answered")
 
-    _check_answer(f"{label}: phases", "phases", entry["phases"], vocab.phases, entry, sources, problems, notes)
+    _check_answer(f"{label}: phases", ("phases",), entry["phases"], vocab.phases, entry, sources, problems, notes)
     for facet, answer in entry["task_facets"].items():
         if facet not in vocab.facets:
             problems.append(f"{label}: {facet!r} is not a facet")
             continue
-        _check_answer(f"{label}: facet {facet}", facet, answer, vocab.facets[facet], entry, sources, problems, notes)
+        gap = ("facet", facet)
+        _check_answer(f"{label}: facet {facet}", gap, answer, vocab.facets[facet], entry, sources, problems, notes)
 
     no_basis = 0
     for s in entry["settings"]:
-        if s["setting"] and s["setting"] not in vocab.settings and not _gap_named(entry, s["setting"]):
+        if s["setting"] and s["setting"] not in vocab.settings and not _gap_named(entry, "setting", s["setting"]):
             notes.append(f"{label}: setting {s['setting']!r} is not in the vocabulary; list it under not_in_vocabulary")
         _check_evidence(f"{label}: setting {s['setting']}", s, sources, problems)
         no_basis += bool(s["setting"] and not s["basis"])
@@ -997,8 +1016,11 @@ def check_entry(vocab: Vocabulary, entry: dict, label: str, sources: dict[str, s
             no_basis += bool(item["text"].strip() and not item["basis"])
     if no_basis:
         notes.append(f"{label}: {no_basis} settings, steps, manipulations or measurements have no basis")
-    for row in (*entry["processes"], *entry["not_in_vocabulary"]):
-        _check_evidence(f"{label}: {row.get('process_id') or row.get('part') or 'row'}", row, sources, problems)
+    for row in entry["not_in_vocabulary"]:
+        _check_gap_row(vocab, game_type, row, label, problems, notes)
+        _check_evidence(f"{label}: {gap_words(row['part'], row['name']) or 'row'}", row, sources, problems)
+    for row in entry["processes"]:
+        _check_evidence(f"{label}: {row['process_id'] or 'row'}", row, sources, problems)
     for c in entry["combined_with"]:
         if not any(c.values()):
             continue  # a blank row left from the template
@@ -1084,7 +1106,7 @@ def _check_match_ids(label, entry, task, vocab, game_type, problems, notes) -> N
     if not ok or not game_type:
         return
     form = vocab.catalog_form(tid, hedvar_id)
-    diffs = _differences(entry, form, vocab.replaced_rules[form["game_type"]])
+    diffs = _differences(entry, form)
     against = hedvar_id or f"the base form of {tid}"
     notes.append(f"{label}: {len(diffs)} differences from {against}")
     notes.extend(f"{label}:   {d}" for d in diffs)
@@ -1169,21 +1191,13 @@ def check_quotations(model: dict, stem: str, texts: Path) -> list[str]:
 
 
 def _check_version(model: dict) -> list[str]:
-    """Check that a file's template version says whether its task entries have `answers`.
-
-    A file is of version 0.8 when every task entry has the list and of 0.7 when none has
-    (provisional: both pass until every model has been filled).
+    """Check that a file is of the present template version, the only one accepted.
 
     Parameters:
         model: The content of one paper model file.
     """
-    filled = [("answers" in entry) for entry in model["tasks"]]
-    if any(filled) and not all(filled):
-        return [f"answers: {sum(filled)} of {len(filled)} task entries have the list; all of them or none must"]
-    expected = TEMPLATE_VERSION if all(filled) else UNFILLED_TEMPLATE_VERSION
-    if model["template_version"] != expected:
-        state = "every task entry has" if all(filled) else "no task entry has"
-        return [f"template_version is {model['template_version']!r}, but {state} `answers`; it must be {expected!r}"]
+    if model["template_version"] != TEMPLATE_VERSION:
+        return [f"template_version is {model['template_version']!r}; it must be {TEMPLATE_VERSION!r}"]
     return []
 
 

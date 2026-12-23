@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Accou, B., Bollens, L., Gillis, M., Verheijen, W., Van hamme, H., & Francart, T. (2024). SparrKULee: A Speech-Evoked Auditory Response Repository from KU Leuven, Containing the EEG of 85 Participants. Data, 9, 94.",
     "doi": "10.3390/data9080094",
@@ -289,7 +289,7 @@
               "quote": "After each trial, a question about the stimulus content was asked to determine attention to and comprehension of all audio stimuli."
             }
           ],
-          "reasoning": "The material is a recording of about 15 minutes and the question comes after it, so what is asked about was heard over minutes. The test is announced (see game_type), so surprise does not apply."
+          "reasoning": "The material is a recording of about 15 minutes and the question comes after it, so what is asked about was heard over minutes. That the test is announced (see game_type) is said in the list of answers."
         },
         "studied_material": {
           "value": "items",
@@ -1115,7 +1115,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule studied_material",
+          "part": "rule",
+          "name": "studied_material",
           "proposed": "continuous_episode",
           "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
           "evidence": [
@@ -1128,7 +1129,8 @@
           "reasoning": "The recordings are continuous speech of about 15 minutes each, heard as a whole."
         },
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "content_question",
           "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
           "evidence": [

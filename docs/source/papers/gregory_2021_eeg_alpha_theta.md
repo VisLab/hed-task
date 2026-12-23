@@ -10,7 +10,7 @@ Gregory, S. E. A., Wang, H., &amp; Kessler, K. (2022). EEG alpha and theta signa
 
 **Datasets:** NEMAR [on003702](https://nemar.org/dataexplorer/detail?dataset_id=on003702); OpenNeuro [ds003702](https://openneuro.org/datasets/ds003702)
 
-**Model file:** `data/paper_models/gregory_2021_eeg_alpha_theta.json` (template version 0.8)
+**Model file:** `data/paper_models/gregory_2021_eeg_alpha_theta.json` (template version 0.9)
 
 **Sources:**
 
@@ -282,6 +282,7 @@ The supplement, which holds the methods of Experiment 2, was not read; only two 
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
+- Socially and non-socially cued working memory task in virtual reality: not_in_vocabulary name 'study_cue' is not a rule of study_then_test
 - Socially and non-socially cued working memory task in virtual reality: 1 answers use the nearest value
 - Socially and non-socially cued working memory task in virtual reality: 5 differences from the base form of hedtsk_change_detection
 - Socially and non-socially cued working memory task in virtual reality:   rule studied_material: 'items_with_context', catalog 'items'
@@ -289,6 +290,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Socially and non-socially cued working memory task in virtual reality:   facet stimulus_type: ['faces', 'pictures', 'scenes', 'text'], catalog ['shapes']
 - Socially and non-socially cued working memory task in virtual reality:   facet task_io_device: ['handheld_controller', 'immersive_display'], catalog ['computer_screen', 'keys_or_buttons']
 - Socially and non-socially cued working memory task in virtual reality:   facet trial_structure: ['blocked_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
+- Socially and non-socially cued item-presence memory task (online): not_in_vocabulary name 'study_cue' is not a rule of study_then_test
 - Socially and non-socially cued item-presence memory task (online): 10 answers are still `assumed`
 - Socially and non-socially cued item-presence memory task (online): 1 answers have no value that fits
 - Socially and non-socially cued item-presence memory task (online): 2 differences from the base form of hedtsk_sternberg_item_recognition

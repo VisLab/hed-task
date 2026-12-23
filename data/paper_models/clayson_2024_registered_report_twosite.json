@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Clayson, P. E., Rocha, H. A., McDonald, J. B., Baldwin, S. A., & Larson, M. J. (2024). A registered report of a two-site study of variations of the flanker task: ERN experimental effects and data quality. Psychophysiology, 61(9), e14607.",
     "doi": "10.1111/psyp.14607",
@@ -851,6 +851,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1588,6 +1589,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2325,6 +2327,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

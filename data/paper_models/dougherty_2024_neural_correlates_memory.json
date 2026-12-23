@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Dougherty, M. R., Chang, W., Rudoler, J. H., Katerman, B. S., Halpern, D. J., Bruska, J. P., Diamond, N. B., & Kahana, M. J. (2024). Neural correlates of memory in a naturalistic spatiotemporal context. Journal of Experimental Psychology: Learning, Memory, and Cognition, 50(9), 1404-1420.",
     "doi": "10.1037/xlm0001341",
@@ -1883,7 +1883,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule interval_filler",
+          "part": "rule",
+          "name": "interval_filler",
           "proposed": "earlier_test",
           "description": "The interval before the test holds an earlier test of the same material (here a free recall), which is neither unrelated distraction nor a new list.",
           "evidence": [
@@ -2497,6 +2498,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Kuroda, N., Uda, H., Inoue, K., Kitazawa, Y., Osawa, S.-I., Nemoto, H., Ishida, M., Ukishiro, K., Luat, A. F., Endo, H., Nakasato, N., & Asano, E. (2025). Localization of the Epileptogenic Zone Using Neural Spatial Volatility in Epilepsy Surgery. Neurology, 105(4), e213906.",
     "doi": "10.1212/WNL.0000000000213906",
@@ -554,6 +554,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

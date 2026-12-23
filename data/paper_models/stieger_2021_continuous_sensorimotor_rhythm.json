@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Stieger, J. R., Engel, S. A., & He, B. (2021). Continuous sensorimotor rhythm based brain computer interface learning in a large population. Scientific Data, 8, 98.",
     "doi": "10.1038/s41597-021-00883-1",
@@ -471,7 +471,7 @@
       },
       "settings": [
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2 (left, right)",
           "unit": "possible targets",
           "basis": "inferred",
@@ -1109,7 +1109,7 @@
       },
       "settings": [
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2 (up, down)",
           "unit": "possible targets",
           "basis": "inferred",
@@ -1747,7 +1747,7 @@
       },
       "settings": [
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "4 (left, right, up, down)",
           "unit": "possible targets",
           "basis": "inferred",

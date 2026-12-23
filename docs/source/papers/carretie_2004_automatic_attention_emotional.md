@@ -8,7 +8,7 @@ Carretié, L., Hinojosa, J. A., Martín-Loeches, M., Mercado, F., &amp; Tapia, M
 
 **Paper:** DOI [10.1002/hbm.20037](https://doi.org/10.1002/hbm.20037); [full text read](https://doi.org/10.1002/hbm.20037)
 
-**Model file:** `data/paper_models/carretie_2004_automatic_attention_emotional.json` (template version 0.8)
+**Model file:** `data/paper_models/carretie_2004_automatic_attention_emotional.json` (template version 0.9)
 
 **Sources:**
 
@@ -142,6 +142,7 @@ Not stated in the paper: the exact instructions (in particular whether participa
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
+- Visual passive oddball with emotional deviant pictures and a frame-color counting task: not_in_vocabulary name 'stimulus_size' is not a name the vocabulary has for the part setting
 - Visual passive oddball with emotional deviant pictures and a frame-color counting task: 1 answers are still `assumed`
 - Visual passive oddball with emotional deviant pictures and a frame-color counting task: 1 differences from the base form of hedtsk_mismatch_negativity
 - Visual passive oddball with emotional deviant pictures and a frame-color counting task:   game_type: 'respond_to_rule', catalog 'experience_passively'

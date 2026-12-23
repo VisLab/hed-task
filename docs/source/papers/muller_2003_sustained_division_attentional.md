@@ -8,7 +8,7 @@ Müller, M. M., Malinowski, P., Gruber, T., &amp; Hillyard, S. A. (2003). Sustai
 
 **Paper:** DOI [10.1038/nature01812](https://doi.org/10.1038/nature01812); [full text read](https://doi.org/10.1038/nature01812)
 
-**Model file:** `data/paper_models/muller_2003_sustained_division_attentional.json` (template version 0.8)
+**Model file:** `data/paper_models/muller_2003_sustained_division_attentional.json` (template version 0.9)
 
 **Sources:**
 
@@ -148,6 +148,7 @@ Not stated in the paper: participants' ages, sex and handedness; the other four 
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
+- Divided spatial attention to two of four symbol streams (SSVEP): not_in_vocabulary name 'stimulus_size' is not a name the vocabulary has for the part setting
 - Divided spatial attention to two of four symbol streams (SSVEP): 3 answers are still `assumed`
 - Divided spatial attention to two of four symbol streams (SSVEP): 5 differences from the base form of hedtsk_rapid_serial_visual_presentation
 - Divided spatial attention to two of four symbol streams (SSVEP):   rule response_demand: 'withhold_on_some', catalog 'always_respond'

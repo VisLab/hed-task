@@ -10,7 +10,7 @@ Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Faz
 
 **Datasets:** NEMAR [nm000338](https://nemar.org/dataexplorer/detail?dataset_id=nm000338); GigaDB [100542](https://doi.org/10.5524/100542)
 
-**Model file:** `data/paper_models/lee_2019_openbmi_bci.json` (template version 0.8)
+**Model file:** `data/paper_models/lee_2019_openbmi_bci.json` (template version 0.9)
 
 **Sources:**
 
@@ -81,7 +81,7 @@ and *no value fits* means the answer was left empty.
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 100 per run (50 left, 50 right); offline and online run in each of two sessions | trials | inferred | Experimental procedure, MI paradigm: "each phase had 100 trials with balanced right and left hand imagery tasks"<br>Introduction: "in multiple sessions (two sessions on different days)"<br>Balanced is read as 50 left and 50 right. The training and test phases are one run each; two sessions on different days follow from the introduction. |
-| <a href="../tasks/vocabulary.html#setting-number-of-alternatives">number of alternatives</a> | 2 | imagined hands | stated | Experimental procedure, MI paradigm: "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue" |
+| <a href="../tasks/vocabulary.html#setting-number-of-actions">number of actions</a> | 2 | imagined hands | stated | Experimental procedure, MI paradigm: "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue" |
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 22 | min (each run, offline and online) | stated | Table 3, rows Motor-imagery task in offline phase and Motor-imagery task in online phase (22 min each) |
 | <a href="../tasks/vocabulary.html#setting-session-duration">session duration</a> | 205 min; two sessions on different days | min | stated | Table 3, row Total (205 min)<br>Introduction: "in multiple sessions (two sessions on different days)" |
 

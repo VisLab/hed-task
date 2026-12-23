@@ -10,7 +10,7 @@ Chenot, Q., Hamery, C., Truninger, M., Langer, N., De boissezon, X., &amp; Scann
 
 **Datasets:** NEMAR [on005305](https://nemar.org/dataexplorer/detail?dataset_id=on005305); OpenNeuro [ds005305](https://openneuro.org/datasets/ds005305)
 
-**Model file:** `data/paper_models/chenot_2024_investigating_relationship_resting.json` (template version 0.8)
+**Model file:** `data/paper_models/chenot_2024_investigating_relationship_resting.json` (template version 0.9)
 
 **Sources:**
 

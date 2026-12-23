@@ -10,7 +10,7 @@ Cavanagh, J. F., Mueller, A. A., Brown, D. R., Janowich, J. R., Story-Remer, J. 
 
 **Datasets:** NEMAR [on003506](https://nemar.org/dataexplorer/detail?dataset_id=on003506); OpenNeuro [ds003506](https://openneuro.org/datasets/ds003506); NEMAR [on003509](https://nemar.org/dataexplorer/detail?dataset_id=on003509); OpenNeuro [ds003509](https://openneuro.org/datasets/ds003509)
 
-**Model file:** `data/paper_models/cavanagh_2017_cognitive_states_influence.json` (template version 0.8)
+**Model file:** `data/paper_models/cavanagh_2017_cognitive_states_influence.json` (template version 0.9)
 
 **Sources:**
 

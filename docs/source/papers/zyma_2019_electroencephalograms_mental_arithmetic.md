@@ -10,7 +10,7 @@ Zyma, I., Tukaev, S., Seleznov, I., Kiyono, K., Popov, A., Chernykh, M., &amp; S
 
 **Datasets:** NEMAR [nm000109](https://nemar.org/dataset/nm000109); PhysioNet [eegmat](https://physionet.org/content/eegmat/1.0.0/)
 
-**Model file:** `data/paper_models/zyma_2019_electroencephalograms_mental_arithmetic.json` (template version 0.8)
+**Model file:** `data/paper_models/zyma_2019_electroencephalograms_mental_arithmetic.json` (template version 0.9)
 
 **Sources:**
 
@@ -123,7 +123,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The game type Solve a problem has no rule answers here, so the model does not say that a 4-digit number and a 2-digit number are told once, that the second is subtracted from the running result for 4 minutes at the participant's own pace, or that only the final result is reported; that is only in the procedure and the settings.
+The rules of Solve a puzzle say that the result of an operation is worked out in the head, but not that a 4-digit number and a 2-digit number are told once, or that the second is subtracted from the running result for 4 minutes at the participant's own pace; that is only in the procedure and the settings. The list of answers says that one number is given afterwards.
 
 ### Notes
 

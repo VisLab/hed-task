@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Touryan, J., Apker, G., Lance, B. J., Kerick, S. E., Ries, A. J., & McDowell, K. (2014). Estimating endogenous changes in task performance from EEG. Frontiers in Neuroscience, 8, 155.",
     "doi": "10.3389/fnins.2014.00155",
@@ -700,7 +700,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet feedback",
+          "part": "facet",
+          "name": "feedback",
           "proposed": "limit_warning",
           "description": "A signal given only when control crosses a limit, such as rumble-strip noise when a simulated vehicle leaves the road. It is not right-or-wrong after each trial, not a score after a run, and not a display updated all the time.",
           "evidence": [
@@ -1444,7 +1445,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet feedback",
+          "part": "facet",
+          "name": "feedback",
           "proposed": "limit_warning",
           "description": "A signal given only when control crosses a limit, such as rumble-strip noise when a simulated vehicle leaves the road. It is not right-or-wrong after each trial, not a score after a run, and not a display updated all the time.",
           "evidence": [
@@ -1519,7 +1521,7 @@
           "reasoning": "Each image is judged against the target class, which is the rule itself, not against an earlier item."
         },
         "response_demand": {
-          "value": "always_respond",
+          "value": "withhold_on_some",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -1529,7 +1531,7 @@
               "quote": "During the RSVP, participants were instructed to press a button only when they saw an object from the current target class."
             }
           ],
-          "reasoning": "A press is called for on every target; the non-target images are the background stream at five per second, not no-go trials, and there is no signal to stop."
+          "reasoning": "A press is called for on every target and on nothing else: the participant does nothing to the other images of the stream. There is no signal to stop."
         },
         "rule_asks": {
           "value": "detect",
@@ -2323,6 +2325,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

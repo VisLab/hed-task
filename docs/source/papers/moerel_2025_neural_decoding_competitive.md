@@ -10,7 +10,7 @@ Moerel, D., Grootswagers, T., Chin, J. L. L., Ciardo, F., Nijhuis, P., Quek, G. 
 
 **Datasets:** NEMAR [on006761](https://nemar.org/dataexplorer/detail?dataset_id=on006761); OpenNeuro [ds006761](https://openneuro.org/datasets/ds006761)
 
-**Model file:** `data/paper_models/moerel_2025_neural_decoding_competitive.json` (template version 0.8)
+**Model file:** `data/paper_models/moerel_2025_neural_decoding_competitive.json` (template version 0.9)
 
 **Sources:**
 
@@ -141,3 +141,8 @@ The rule answers do not say that one player's win is the other's loss, with thre
 
 Not stated in the paper: the instructions beyond the rules display and the on-screen prompts (in particular whether players were told to try to win or to be unpredictable), whether winning earned anything beyond the fixed $60 payment, practice games, whether the players met or knew who their opponent was, whether a running score was shown, the interval between games and any pause between blocks, and how player 1 and player 2 were assigned. The figure references in the Methods are off by one panel (the rules are in Fig. 1a, the trial overview in Fig. 1b). The dataset README gives the experiment length as 1 hour against the paper's 45 minutes; the local mirror holds no events sidecar, so the dataset adds nothing on the task. The paper names no supplement; the OSF repository with the code was not read. Timing: stimulus duration 2 s (Decision screen); 1 (Feedback screen); response deadline 2 s.
 
+## Checker notes
+
+What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
+
+- Rock-Paper-Scissors game: not_in_vocabulary name 'payoff_structure' is not a rule of interact_with_agent

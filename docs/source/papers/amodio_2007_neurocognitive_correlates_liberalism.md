@@ -8,7 +8,7 @@ Amodio, D. M., Jost, J. T., Master, S. L., &amp; Yee, C. M. (2007). Neurocogniti
 
 **Paper:** DOI [10.1038/nn1979](https://doi.org/10.1038/nn1979); [full text read](https://doi.org/10.1038/nn1979)
 
-**Model file:** `data/paper_models/amodio_2007_neurocognitive_correlates_liberalism.json` (template version 0.8)
+**Model file:** `data/paper_models/amodio_2007_neurocognitive_correlates_liberalism.json` (template version 0.9)
 
 **Sources:**
 

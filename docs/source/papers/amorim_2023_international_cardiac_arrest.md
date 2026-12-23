@@ -10,7 +10,7 @@ Amorim, E., Zheng, W.-L., Ghassemi, M. M., Aghaeeaval, M., Kandhare, P., Karukon
 
 **Datasets:** NEMAR [nm000289](https://nemar.org/dataexplorer/detail?dataset_id=nm000289); PhysioNet [i-care](https://physionet.org/content/i-care/2.1/)
 
-**Model file:** `data/paper_models/amorim_2023_international_cardiac_arrest.json` (template version 0.8)
+**Model file:** `data/paper_models/amorim_2023_international_cardiac_arrest.json` (template version 0.9)
 
 **Sources:**
 

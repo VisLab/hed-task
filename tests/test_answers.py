@@ -22,6 +22,7 @@ PASSIVE = "hedtsk_affective_picture_viewing"  # experience_passively, asks for n
 FLANKER = "hedtsk_eriksen_flanker"  # respond_to_rule
 INTEROCEPTIVE = "hedtsk_interoceptive_detection"
 METAMEMORY = "hedtsk_metamemory_judgment"
+TOWER = "hedtsk_tower"  # solve_problem
 
 
 def catalog_answer(label="game_answer", form="categories", when="answer_each_item", told="told_in_advance", **more):
@@ -81,10 +82,13 @@ class TestVocabulary(unittest.TestCase):
         self.assertEqual(len(named), 18)
         self.assertEqual(sorted(named), sorted(g["game_type"] for g in self.games["game_types"]))
 
-    def test_four_names_are_flagged(self):
-        rules = {r["rule"] for g in self.games["game_types"] for r in g["rules"] if r.get("replaced_by_answers")}
-        settings = {s["setting"] for s in self.games["settings"] if s.get("replaced_by_answers")}
-        self.assertEqual((rules, settings), ({"report_after", "inserted_judgment", "answer_form"}, {"number_of_alternatives"}))
+    def test_the_names_the_list_replaced_are_not_in_the_vocabulary(self):
+        rules = {r["rule"]: r for g in self.games["game_types"] for r in g["rules"]}
+        self.assertEqual({"report_after", "inserted_judgment", "answer_form"} & set(rules), set())
+        self.assertNotIn("surprise", [v["value"] for v in rules["retention_interval"]["values"]])
+        settings = {s["setting"] for s in self.games["settings"]}
+        self.assertNotIn("number_of_alternatives", settings)
+        self.assertIn("number_of_actions", settings)
 
 
 class TestCatalogValidator(unittest.TestCase):
@@ -103,8 +107,6 @@ class TestCatalogValidator(unittest.TestCase):
         task["variants"] = task["variants"][:1]
         variation = task["variants"][0]
         variation["answers"] = answers
-        for rule in self.vocab["replaced_rules"][task["game_type"]]:
-            variation["rules"].pop(rule, None)
         return task, variation
 
     def check(self, task):
@@ -116,24 +118,18 @@ class TestCatalogValidator(unittest.TestCase):
     def test_a_filled_variation_gives_nothing(self):
         self.assertEqual(self.check(self.one(FLANKER, [catalog_answer(options=2)])[0]), ([], []))
 
-    def test_an_unfilled_variation_gives_nothing(self):
-        task, variation = self.one(FLANKER, [])
-        del variation["answers"]
+    def test_a_variation_without_answers_is_a_problem(self):
+        task, variation = self.one(PASSIVE, [])
+        validator = jsonschema.Draft7Validator(
+            {**self.schema["definitions"]["variant"], "definitions": self.schema["definitions"]}
+        )
         self.assertEqual(self.check(task), ([], []))
-
-    def test_a_filled_solve_problem_record_says_what_is_produced_and_has_no_answer_form(self):
-        filled = [
-            variation
-            for task in self.tasks.values()
-            if task["game_type"] == "solve_problem"
-            for variation in task["variants"]
-            if "answers" in variation
-        ]
-        self.assertTrue(filled)
-        for variation in filled:
-            with self.subTest(variation=variation["variant_id"]):
-                self.assertIn("what_is_produced", variation["rules"])
-                self.assertNotIn("answer_form", variation["rules"])
+        self.assertTrue(validator.is_valid(variation))
+        del variation["answers"]
+        problems, _notes = self.check(task)
+        self.assertEqual(len(problems), 1, problems)
+        self.assertIn("answers is missing", problems[0])
+        self.assertFalse(validator.is_valid(variation))
 
     def test_unknown_values_are_problems(self):
         for part in ("form", "when", "told"):
@@ -193,21 +189,22 @@ class TestCatalogValidator(unittest.TestCase):
         self.assertEqual(problems, [])
         self.assertTrue(any("game_answer is listed, but the rule answer_asked is 'none'" in n for n in notes), notes)
 
-    def test_a_replaced_rule_still_answered_is_a_note_and_left_out_is_not(self):
-        task, variation = self.one(PASSIVE, [])
-        self.assertEqual(self.check(task), ([], []))
-        variation["rules"]["report_after"] = "none"
-        problems, notes = self.check(task)
-        self.assertEqual(problems, [])
-        self.assertEqual(len(notes), 1, notes)
-        self.assertIn("rule report_after is still answered", notes[0])
-
-    def test_the_replaced_setting_beside_a_game_answer_is_a_note(self):
+    def test_a_name_the_list_replaced_is_a_problem(self):
+        for hedtsk_id, rule, value, text in (
+            (PASSIVE, "report_after", "none", "rule 'report_after' does not belong"),
+            (METAMEMORY, "inserted_judgment", "none", "rule 'inserted_judgment' does not belong"),
+            (METAMEMORY, "retention_interval", "surprise", "unknown value 'surprise'"),
+            (TOWER, "answer_form", "single_answer", "rule 'answer_form' does not belong"),
+        ):
+            with self.subTest(rule=rule):
+                task, variation = self.one(hedtsk_id, [])
+                variation["rules"][rule] = value
+                problems, _notes = self.check(task)
+                self.assertEqual(len(problems), 1, problems)
+                self.assertIn(text, problems[0])
         task, variation = self.one(FLANKER, [catalog_answer()])
         variation["settings"] = ["number_of_alternatives"]
-        problems, notes = self.check(task)
-        self.assertEqual(problems, [])
-        self.assertTrue(any("setting number_of_alternatives" in n for n in notes), notes)
+        self.assertIn("unknown setting 'number_of_alternatives'", self.check(task)[0][0])
 
     def test_the_schema_checks_the_other_keys_of_a_line(self):
         validator = jsonschema.Draft7Validator(
@@ -250,40 +247,66 @@ class PaperTestCase(unittest.TestCase):
 
 
 class TestPaperChecker(PaperTestCase):
-    """The checker on files of both template versions."""
+    """The checker on the list of answers and on the rows of not_in_vocabulary."""
 
-    def unfill(self, entry):
-        """Turn an entry into one of version 0.7."""
-        del entry["answers"]
-        for rule in self.vocab.replaced_rules[entry["game_type"]["value"]]:
-            entry["rules"][rule] = paper_models._answer("none", "assumed")
-
-    def test_a_filled_file_is_version_0_8(self):
+    def test_only_the_present_version_is_accepted(self):
         model, _entry = self.model(answers=[paper_answer()])
-        self.assertEqual(model["template_version"], "0.8")
+        self.assertEqual(model["template_version"], "0.9")
         self.assertEqual(self.check(model)[0], [])
-        model["template_version"] = "0.7"
-        self.assert_problem(model, "it must be '0.8'")
+        for version in ("0.7", "0.8"):
+            model["template_version"] = version
+            self.assert_problem(model, "it must be '0.9'")
 
-    def test_an_unfilled_file_is_version_0_7(self):
-        model, entry = self.model(hedtsk_id=PASSIVE)
-        self.unfill(entry)
-        self.assert_problem(model, "it must be '0.7'")
-        model["template_version"] = "0.7"
-        self.assertEqual(self.check(model)[0], [])
-
-    def test_a_mixed_file_is_a_problem(self):
-        model, entry = self.model(answers=[paper_answer()])
-        other = copy.deepcopy(entry)
-        del other["answers"]
-        model["tasks"].append(other)
-        self.assert_problem(model, "1 of 2 task entries have the list")
-
-    def test_a_replaced_rule_answered_is_a_problem_and_left_out_is_not(self):
+    def test_an_entry_without_answers_is_a_problem(self):
         model, entry = self.model(hedtsk_id=PASSIVE, answers=[])
         self.assertEqual(self.check(model)[0], [])
+        del entry["answers"]
+        self.assert_problem(model, "'answers' is a required property")
+        problems, _notes = paper_models.check_entry(self.vocab, entry, "the task", {})
+        self.assertEqual(len(problems), 1, problems)
+        self.assertIn("answers is missing", problems[0])
+
+    def test_a_name_the_list_replaced_is_a_problem_or_unknown(self):
+        model, entry = self.model(hedtsk_id=PASSIVE, answers=[])
         entry["rules"]["report_after"] = paper_models._answer("none", "assumed")
-        self.assert_problem(model, "rule report_after is answered")
+        self.assert_problem(model, "'report_after' is not a rule of experience_passively")
+        del entry["rules"]["report_after"]
+        entry["settings"][0].update(setting="number_of_alternatives", value="2", basis="assumed")
+        problems, notes = self.check(model)
+        self.assertEqual(problems, [])
+        self.assertTrue(any("setting 'number_of_alternatives' is not in the vocabulary" in n for n in notes), notes)
+
+    def gap_row(self, part, name):
+        return {"part": part, "name": name, "proposed": "x", "description": "x", "evidence": [], "reasoning": ""}
+
+    def test_a_gap_row_names_a_part_of_the_closed_list_and_a_slug(self):
+        properties = self.schema["definitions"]["task"]["properties"]["not_in_vocabulary"]["items"]["properties"]
+        self.assertEqual(properties["part"]["enum"], ["", *paper_models.GAP_PARTS])
+        model, entry = self.model(answers=[paper_answer()])
+        for part, name in (("rule cue", ""), ("cue", "cue"), ("rule", "a new rule")):
+            with self.subTest(part=part, name=name):
+                row = self.gap_row(part, name)
+                entry["not_in_vocabulary"] = [row]
+                self.assert_problem(model, "schema, at tasks/0/not_in_vocabulary/0")
+                problems = []
+                paper_models._check_gap_row(self.vocab, "respond_to_rule", row, "the task", problems, [])
+                self.assertEqual(len(problems), 1, problems)
+
+    def test_a_gap_name_the_vocabulary_lacks_is_a_note(self):
+        model, entry = self.model(answers=[paper_answer()])
+        for part, name, noted in (
+            ("rule", "cue", False),
+            ("rule", "movement", True),  # a rule of another game type
+            ("setting", "stimulus_size", True),
+            ("answer", "when", False),
+            ("phases", "", False),
+            ("facet", "", True),
+        ):
+            with self.subTest(part=part, name=name):
+                entry["not_in_vocabulary"] = [self.gap_row(part, name)]
+                problems, notes = self.check(model)
+                self.assertEqual(problems, [])
+                self.assertEqual(any("not_in_vocabulary name" in n for n in notes), noted, notes)
 
     def test_a_line_of_another_shape_is_a_problem(self):
         for name, line in BAD_SHAPES.items():
@@ -308,13 +331,11 @@ class TestPaperChecker(PaperTestCase):
     def test_a_nearest_part_needs_a_row_that_names_that_part(self):
         model, entry = self.model(answers=[paper_answer()])
         entry["answers"][0]["game_answer"]["fit"] = "nearest"
-        row = {"part": "answer when", "proposed": "x", "description": "x", "evidence": [], "reasoning": ""}
-        entry["not_in_vocabulary"] = [row]
-        self.assert_problem(model, "'answer form' in its part")
-        row["part"] = "rule answer_form"
-        self.assert_problem(model, "'answer form' in its part")
-        for part in ("answer form", "answer label"):
-            row["part"] = part
+        for part, name in (("answer", "when"), ("rule", "form")):
+            entry["not_in_vocabulary"] = [self.gap_row(part, name)]
+            self.assert_problem(model, "part 'answer', name 'form'")
+        for name in ("form", "label"):
+            entry["not_in_vocabulary"] = [self.gap_row("answer", name)]
             self.assertEqual(self.check(model)[0], [])
 
     def test_a_blank_line_is_skipped(self):
@@ -324,13 +345,11 @@ class TestPaperChecker(PaperTestCase):
         self.assertEqual(paper_models.given_answers(entry), [])
         self.assertEqual(self.check(model)[0], [])
 
-    def test_the_conventions_and_the_replaced_setting_are_notes(self):
-        model, entry = self.model(answers=[paper_answer(), paper_answer()])
-        entry["settings"][0].update(setting="number_of_alternatives", value="2", basis="assumed")
+    def test_the_conventions_are_notes(self):
+        model, _entry = self.model(answers=[paper_answer(), paper_answer()])
         problems, notes = self.check(model)
         self.assertEqual(problems, [])
         self.assertTrue(any("2 of 2 game_answer lines have no note" in n for n in notes), notes)
-        self.assertTrue(any("setting number_of_alternatives is listed" in n for n in notes), notes)
 
     def test_a_new_entry_takes_the_answers_of_a_filled_task(self):
         _model, entry = self.model(hedtsk_id=METAMEMORY)
@@ -340,7 +359,7 @@ class TestPaperChecker(PaperTestCase):
 
 
 class TestGameKey(PaperTestCase):
-    """Extra answers are part of the game; the game's own answers and the replaced rules are not."""
+    """Extra answers are part of the game; the game's own answers are not."""
 
     def game(self, answers, game_type="respond_to_rule", rules=None):
         return paper_models.game_of(self.vocab, game_type, rules or {}, [], [], answers)
@@ -352,16 +371,11 @@ class TestGameKey(PaperTestCase):
         for answers in (None, [], [catalog_answer()], [catalog_answer(), catalog_answer(form="number")]):
             self.assertEqual(paper_models.game_key(self.vocab, self.game(answers)), "respond_to_rule")
 
-    def test_a_replaced_rule_is_not_in_the_game(self):
-        game = self.game(None, "experience_passively", {"report_after": "none"})
-        self.assertNotIn("report_after", game["rules"])
-        self.assertEqual(paper_models.game_key(self.vocab, game), "experience_passively")
-
-    def test_an_unfilled_record_is_not_compared_on_extra_answers(self):
+    def test_a_base_form_with_no_list_is_not_compared_on_extra_answers(self):
         extra = catalog_answer("confidence_in_own_answer", "continuous")
-        filled = self.game([catalog_answer(), extra])
-        self.assertEqual(paper_models.game_differences(filled, self.game(None)), [])
-        differences = paper_models.game_differences(filled, self.game([catalog_answer()]))
+        game = self.game([catalog_answer(), extra])
+        self.assertEqual(paper_models.game_differences(game, self.game(None)), [])
+        differences = paper_models.game_differences(game, self.game([catalog_answer()]))
         self.assertEqual(len(differences), 1)
         self.assertTrue(differences[0].startswith("extra_answers"))
 
@@ -408,8 +422,6 @@ class TestGameKey(PaperTestCase):
         extra = paper_models.catalog_differences(self.vocab, entry)[1]
         self.assertTrue(extra.startswith("extra_answer prediction_of_own_memory(answer_later): not asked"))
         self.assertTrue(paper_models.decides_relation(extra))
-        del entry["answers"]
-        self.assertEqual(paper_models.catalog_differences(self.vocab, entry), [])
 
 
 class TestPages(PaperTestCase):
@@ -425,7 +437,7 @@ class TestPages(PaperTestCase):
         section = page.split("## Answers\n")[1].split("\n## ")[0]
         self.assertIn('<span id="answer-form-ordered-scale"></span>`ordered_scale` | The answer is one step', section)
         self.assertIn("- Never: ", section)
-        self.assertEqual(page.count("being replaced by the list of answers"), 4)
+        self.assertEqual(page.count("**What does the player produce?**"), 1)
         self.assertLess(page.index("## Settings"), page.index("## Answers"))
 
     def test_an_answer_line_is_in_plain_words(self):

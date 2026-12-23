@@ -24410,7 +24410,7 @@
       {
         "game_type": "respond_to_rule",
         "how": "interleaved",
-        "note": "An equation is verified between each item to be remembered."
+        "note": "A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered."
       }
     ],
     "variants": [
@@ -24462,7 +24462,7 @@
           {
             "game_type": "respond_to_rule",
             "how": "interleaved",
-            "note": "An equation is verified between each item to be remembered."
+            "note": "A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered."
           }
         ],
         "material": "Simple math equations to verify, such as (2 x 3) + 1 = 8, each followed by a letter to remember."
@@ -24515,7 +24515,7 @@
           {
             "game_type": "respond_to_rule",
             "how": "interleaved",
-            "note": "An equation is verified between each item to be remembered."
+            "note": "A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered."
           }
         ],
         "material": "Sentences to judge, each followed by a word or letter to remember.",
@@ -24571,7 +24571,7 @@
           {
             "game_type": "respond_to_rule",
             "how": "interleaved",
-            "note": "An equation is verified between each item to be remembered."
+            "note": "A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered."
           }
         ],
         "material": "Patterns to judge for symmetry, each followed by a position in a grid to remember.",
@@ -24626,7 +24626,7 @@
           {
             "game_type": "respond_to_rule",
             "how": "interleaved",
-            "note": "An equation is verified between each item to be remembered."
+            "note": "A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered."
           }
         ],
         "material": "Displays of shapes to count, the totals being what must be remembered.",
@@ -24682,7 +24682,7 @@
           {
             "game_type": "respond_to_rule",
             "how": "interleaved",
-            "note": "An equation is verified between each item to be remembered."
+            "note": "A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered."
           }
         ],
         "material": "Simple math equations to verify, each followed by a letter to remember, in sets that change size."
@@ -30842,7 +30842,7 @@
       ]
     },
     "settings": [
-      "number_of_alternatives",
+      "set_size",
       "number_of_targets"
     ],
     "candidates": [
@@ -47211,7 +47211,7 @@
         "description": "Items are studied in two or more separate lists or sessions, and the participant later says which list or session each item came from.",
         "comparison": "Items assigned to the correct list against items assigned to the wrong one.",
         "rules": {
-          "cycles": "repeated_lists",
+          "cycles": "one",
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "minutes",
@@ -48390,9 +48390,6 @@
       ]
     },
     "task_facets": {},
-    "settings": [
-      "number_of_alternatives"
-    ],
     "variants": [
       {
         "variant_id": "hedvar_metamemory_judgment__original_form",
@@ -54629,7 +54626,7 @@
     "task_facets": {},
     "settings": [
       "number_of_trials",
-      "number_of_alternatives"
+      "number_of_actions"
     ],
     "variants": [
       {

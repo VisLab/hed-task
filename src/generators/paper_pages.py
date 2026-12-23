@@ -54,6 +54,7 @@ from paper_models import (
     extra_answers,
     game_answer_differences,
     game_answer_lines,
+    gap_words,
     given_answers,
     same_line,
     unmatched_answers,
@@ -260,7 +261,7 @@ def _relation_text(match: dict, vocab: Vocabulary, linked: bool = True) -> str:
 
 def _proposed_game_type(entry: dict) -> str:
     for row in entry["not_in_vocabulary"]:
-        if row["part"].strip() == "game_type" and row["proposed"].strip():
+        if row["part"] == "game_type" and row["proposed"].strip():
             return row["proposed"].strip()
     return ""
 
@@ -278,7 +279,7 @@ def _counts(entry: dict) -> tuple[int, int, int, int]:
     """Return (answers given, answers assumed, answers not exact, vocabulary gaps) for one task entry."""
     answers = [entry["game_type"], entry["phases"], *entry["rules"].values()]
     answers += [*entry["motivators"].values(), *entry["task_facets"].values()]
-    answers += [part for asked in given_answers(entry) or [] for key, part in asked.items() if key != "note"]
+    answers += [part for asked in given_answers(entry) for key, part in asked.items() if key != "note"]
     given = [a for a in answers if a["basis"]]
     assumed = sum(1 for a in given if a["basis"] == "assumed")
     forced = sum(1 for a in answers if a["fit"] in ("nearest", "none"))
@@ -495,7 +496,7 @@ def _task_section(
         parts.append("### What the vocabulary could not say\n\n")
         rows = [
             [
-                _text(g["part"]),
+                _text(gap_words(g["part"], g["name"])),
                 f"`{g['proposed']}`" if g["proposed"] else "-",
                 _text(g["description"]),
                 _evidence_cell(g, sources),
@@ -517,7 +518,7 @@ def _add_answers(entry: dict, form: dict | None, games: dict, add) -> None:
     One row for each part of each answer and one for its note; the label is in the name of
     the rows. Beside a catalog form that also has the list, the game's own answer is compared
     part by part when each side has one, and otherwise an answer that only one side asks for
-    is marked, as an extra answer is. An entry that has not been filled adds no row.
+    is marked, as an extra answer is.
 
     Parameters:
         entry: One task entry of a paper model.
@@ -526,8 +527,6 @@ def _add_answers(entry: dict, form: dict | None, games: dict, add) -> None:
         add: The function of `_game_table` that adds a row.
     """
     given = given_answers(entry)
-    if given is None:
-        return
     blank = {"basis": "", "fit": "", "evidence": [], "reasoning": ""}
     if not given:
         add("Answers", "no answer is asked", "", blank, False)
@@ -560,7 +559,7 @@ def _add_answers(entry: dict, form: dict | None, games: dict, add) -> None:
             else:
                 ours = _links(values[key], lambda v, p=part: vocab_anchor("answer", p, v))
             if listed is None:
-                theirs = "not filled in (not compared)"
+                theirs = "not stated (not compared)"
             elif beside:
                 theirs = _plain(beside[i]) if beside[i] else "open"
             elif part == "form":
@@ -603,24 +602,18 @@ def _game_table(entry: dict, form: dict | None, games: dict, sources: dict[str, 
         "Game type", _game_type_cell(entry, games), theirs_gt, entry["game_type"], form is not None and form["game_type"] != gt
     )
 
-    replaced = {rule for rule, r in rule_defs.items() if r.get("replaced_by_answers")}
     for rule, answer in entry["rules"].items():
-        if rule in replaced and "answers" in entry:
-            continue
         question = rule_defs.get(rule, {}).get("question", vocab_label(rule))
         theirs = form["rules"].get(rule) if form is not None else None
         ours = _links(answer["value"], lambda v, r=rule: vocab_anchor("rule", gt, r, v))
         if rule_defs.get(rule, {}).get("default") == answer["value"]:
             ours += " (default)"
-        # not compared: an answer no value fits, and a rule the list of answers replaces
-        not_compared = rule in replaced or (not answer["value"] and answer["fit"] == "none")
-        catalog = _plain(theirs)
-        if rule in replaced and form is not None and answer["value"] and theirs != answer["value"]:
-            catalog = f"{catalog} (not compared)" if theirs else "not compared"
+        # an answer no value fits is not compared
+        not_compared = not answer["value"] and answer["fit"] == "none"
         add(
             f"Rule: *{question}*",
             ours,
-            catalog,
+            _plain(theirs),
             answer,
             form is not None and not not_compared and theirs != answer["value"],
         )
@@ -751,10 +744,10 @@ def _gaps_page(models: list[dict]) -> str:
             for row in entry["not_in_vocabulary"]:
                 if not any(row.values()):
                     continue
-                kind = row["part"].split()[0] if row["part"].strip() else "other"
+                kind = row["part"] or "other"
                 by_part.setdefault(kind, []).append(
                     [
-                        _text(row["part"]),
+                        _text(gap_words(row["part"], row["name"])),
                         f"`{row['proposed']}`" if row["proposed"] else "-",
                         _text(row["description"]),
                         f"[{m['title']}]({m['stem']}.md), {cell(entry['task_label'])}",

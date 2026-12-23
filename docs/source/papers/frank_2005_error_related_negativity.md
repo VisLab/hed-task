@@ -8,7 +8,7 @@ Frank, M. J., Woroch, B. S., &amp; Curran, T. (2005). Error-related negativity p
 
 **Paper:** DOI [10.1016/j.neuron.2005.06.020](https://doi.org/10.1016/j.neuron.2005.06.020); [full text read](https://doi.org/10.1016/j.neuron.2005.06.020)
 
-**Model file:** `data/paper_models/frank_2005_error_related_negativity.json` (template version 0.8)
+**Model file:** `data/paper_models/frank_2005_error_related_negativity.json` (template version 0.9)
 
 **Sources:**
 

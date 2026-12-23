@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Clark, V. P., & Hillyard, S. A. (1996). Spatial selective attention affects early extrastriate but not striate components of the visual evoked potential. Journal of Cognitive Neuroscience, 8(5), 387-402.",
     "doi": "10.1162/jocn.1996.8.5.387",
@@ -1076,7 +1076,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule competitor",
+          "part": "rule",
+          "name": "competitor",
           "proposed": "ignored_channel_items",
           "description": "Items of the same kind as the attended ones arrive through a channel the player is told to ignore (a location, an ear, a stream), and the targets in that channel must not be answered; here the flashes, targets included, at the unattended location. The class is defined by a to-be-ignored channel of the same material, as against neighbouring_items, which are next to the target at the same moment. Another member is dichotic listening with targets in the ignored ear. The register has no candidate that is the same idea; the Mueller 2003 paper model coded its ignored streams as neighbouring_items.",
           "evidence": [
@@ -1089,7 +1090,8 @@
           "reasoning": ""
         },
         {
-          "part": "setting stimulus_size",
+          "part": "setting",
+          "name": "stimulus_size",
           "proposed": "stimulus_size",
           "description": "Size of a shown stimulus, usually in degrees of visual angle: here a checkerboard 2.3 degrees across with 35-arcmin checks. target_size is the size of a zone the player must hit or stay within, not of a displayed item. Letter size in a reading task would fall in it. The Mueller 2003 paper model proposed the same setting; no register candidate found.",
           "evidence": [

@@ -10,7 +10,7 @@ Pavlov, Y. G., &amp; Kotchoubey, B. (2020). The electrophysiological underpinnin
 
 **Datasets:** NEMAR [on003655](https://nemar.org/dataexplorer/detail?dataset_id=on003655); OpenNeuro [ds003655](https://openneuro.org/datasets/ds003655)
 
-**Model file:** `data/paper_models/pavlov_2020_electrophysiological_underpinnings_variation.json` (template version 0.8)
+**Model file:** `data/paper_models/pavlov_2020_electrophysiological_underpinnings_variation.json` (template version 0.9)
 
 **Sources:**
 

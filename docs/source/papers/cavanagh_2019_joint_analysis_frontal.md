@@ -10,7 +10,7 @@ Cavanagh, J. F., Rieger, R. E., Wilson, J. K., Gill, D., Fullerton, L., Brandt, 
 
 **Datasets:** NEMAR [on005114](https://nemar.org/dataexplorer/detail?dataset_id=on005114); OpenNeuro [ds005114](https://openneuro.org/datasets/ds005114)
 
-**Model file:** `data/paper_models/cavanagh_2019_joint_analysis_frontal.json` (template version 0.8)
+**Model file:** `data/paper_models/cavanagh_2019_joint_analysis_frontal.json` (template version 0.9)
 
 **Sources:**
 

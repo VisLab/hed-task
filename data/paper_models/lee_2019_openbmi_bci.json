@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Fazli, S., & Lee, S.-W. (2019). EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy. GigaScience, 8(5), giz002.",
     "doi": "10.1093/gigascience/giz002",
@@ -449,7 +449,7 @@
           "reasoning": "Balanced is read as 50 left and 50 right. The training and test phases are one run each; two sessions on different days follow from the introduction."
         },
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2",
           "unit": "imagined hands",
           "basis": "stated",
@@ -1636,6 +1636,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

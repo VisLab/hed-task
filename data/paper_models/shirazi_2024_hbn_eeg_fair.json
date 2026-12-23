@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Shirazi, S. Y., Franco, A., Scopel Hoffmann, M., Esper, N. B., Truong, D., Delorme, A., Milham, M. P., & Makeig, S. (2024). HBN-EEG: The FAIR implementation of the Healthy Brain Network (HBN) electroencephalography dataset. bioRxiv.",
     "doi": "10.1101/2024.10.03.615261",
@@ -2816,7 +2816,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule rule_asks",
+          "part": "rule",
+          "name": "rule_asks",
           "proposed": "detect_and_classify",
           "description": "The player must notice when a target event happens in an ongoing display and say which of several kinds it was, in one response. Defined by detection and classification fused in a single answer; a continuous random-dot display whose coherent motion starts unannounced and is reported by direction would also fall here. No candidate in data/vocabulary_candidates.json matches.",
           "evidence": [
@@ -2829,7 +2830,8 @@
           "reasoning": ""
         },
         {
-          "part": "facet feedback",
+          "part": "facet",
+          "name": "feedback",
           "proposed": "streak_warning",
           "description": "A message given only after a run of errors or misses, separate from feedback on each trial: here a voice after three misses in a row; a vigilance task that warns after several lapses would also fall here.",
           "evidence": [
@@ -4297,7 +4299,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet stimulus_type",
+          "part": "facet",
+          "name": "stimulus_type",
           "proposed": "meaningless_figures",
           "description": "Small sign-like figures drawn to carry no meaning, used as items to compare, match or code: the figures of WISC Symbol Search or the glyphs of Digit Symbol Substitution. They differ from symbols, which are signs with a meaning (arrows, plus signs), from shapes, which are named geometric forms, and from abstract_patterns, which are textures and gratings rather than discrete figures.",
           "evidence": [

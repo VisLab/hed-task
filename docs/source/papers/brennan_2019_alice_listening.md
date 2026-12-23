@@ -10,7 +10,7 @@ Brennan, J. R., &amp; Hale, J. T. (2019). Hierarchical structure guides rapid li
 
 **Datasets:** NEMAR [nm000180](https://nemar.org/dataexplorer/detail?dataset_id=nm000180)
 
-**Model file:** `data/paper_models/brennan_2019_alice_listening.json` (template version 0.8)
+**Model file:** `data/paper_models/brennan_2019_alice_listening.json` (template version 0.9)
 
 **Sources:**
 

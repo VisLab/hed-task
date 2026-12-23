@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Bathelt, J., Dijk, C., & Otten, M. (2026). Loneliness in the Brain: Distinguishing Between Hypersensitivity and Hyperalertness. Preprint, Center for Open Science.",
     "doi": "10.31219/osf.io/j5v9b_v3",
@@ -1055,7 +1055,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "setting standard_train_length",
+          "part": "setting",
+          "name": "standard_train_length",
           "proposed": "standard_train_length",
           "description": "How many times one stimulus is repeated before the stream moves to a new stimulus that becomes the next standard; defines the class of roving-standard and repetition-suppression streams, where the variable is the number of preceding repetitions rather than deviant probability. Here 6 to 10 repeats of one face picture; another task in the class is the roving-standard mismatch negativity with tones. Same idea as candidate cand_uncaptured__mismatch_negativity_task__roving_standard_mmn. The model uses number_of_repetitions, defined for repeating a list or sequence, as the nearest setting.",
           "evidence": [

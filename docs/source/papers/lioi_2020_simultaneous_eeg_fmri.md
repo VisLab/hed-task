@@ -10,7 +10,7 @@ Lioi, G., Cury, C., Perronnet, L., Mano, M., Bannier, E., Lécuyer, A., &amp; Ba
 
 **Datasets:** NEMAR [on002336](https://nemar.org/dataexplorer/detail?dataset_id=on002336); OpenNeuro [ds002336](https://openneuro.org/datasets/ds002336); NEMAR [on002338](https://nemar.org/dataexplorer/detail?dataset_id=on002338); OpenNeuro [ds002338](https://openneuro.org/datasets/ds002338)
 
-**Model file:** `data/paper_models/lioi_2020_simultaneous_eeg_fmri.json` (template version 0.8)
+**Model file:** `data/paper_models/lioi_2020_simultaneous_eeg_fmri.json` (template version 0.9)
 
 **Sources:**
 

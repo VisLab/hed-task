@@ -10,7 +10,7 @@ Bukach, C. M., Bukach, N., Reed, C. L., &amp; Couperus, J. W. (2021). Open scien
 
 **Datasets:** NEMAR [on007096](https://nemar.org/dataexplorer/detail?dataset_id=on007096); OpenNeuro [ds007096](https://openneuro.org/datasets/ds007096); NEMAR [on007052](https://nemar.org/dataexplorer/detail?dataset_id=on007052); OpenNeuro [ds007052](https://openneuro.org/datasets/ds007052)
 
-**Model file:** `data/paper_models/bukach_2021_open_science_path.json` (template version 0.8)
+**Model file:** `data/paper_models/bukach_2021_open_science_path.json` (template version 0.9)
 
 **Sources:**
 
@@ -134,7 +134,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The participant judges every image as an object (face or car) or a texture (scrambled), which makes it a game of Respond under a rule, while the catalog task it is a variant of codes passive viewing, so the game types differ. The face against car contrast, the comparison the N170 rests on, is irrelevant to the judgment and appears only in the stimulus categories.
+The participant judges every image as an object (face or car) or a texture (scrambled), while the base form of the catalog task it is a variant of asks for a press only when an image repeats. The face against car contrast, the comparison the N170 rests on, is irrelevant to the judgment and appears only in the stimulus categories.
 
 ### Notes
 

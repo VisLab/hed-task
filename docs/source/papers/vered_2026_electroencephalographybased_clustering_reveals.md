@@ -10,7 +10,7 @@ Vered, D., Katzir, Z., Grosbard, I. D., Thaler, A., &amp; Maidan, I. (2026). Ele
 
 **Datasets:** NEMAR [on007526](https://nemar.org/dataset/on007526); OpenNeuro [ds007526](https://doi.org/10.18112/openneuro.ds007526.v1.0.0)
 
-**Model file:** `data/paper_models/vered_2026_electroencephalographybased_clustering_reveals.json` (template version 0.8)
+**Model file:** `data/paper_models/vered_2026_electroencephalographybased_clustering_reveals.json` (template version 0.9)
 
 **Sources:**
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Vidal, F., Hasbroucq, T., Grapperon, J., & Bonnet, M. (2000). Is the \u2018error negativity\u2019 specific to errors? Biological Psychology, 51(2-3), 109-128.",
     "doi": "10.1016/S0301-0511(99)00032-0",
@@ -1075,6 +1075,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1838,6 +1839,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2585,6 +2587,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

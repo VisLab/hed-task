@@ -8,7 +8,7 @@ Eimer, M. (1996). The N2pc component as an indicator of attentional selectivity.
 
 **Paper:** DOI [10.1016/0013-4694(96)95711-9](https://doi.org/10.1016/0013-4694(96)95711-9); [full text read](https://doi.org/10.1016/0013-4694(96)95711-9)
 
-**Model file:** `data/paper_models/eimer_1996_n2pc_component_indicator.json` (template version 0.8)
+**Model file:** `data/paper_models/eimer_1996_n2pc_component_indicator.json` (template version 0.9)
 
 **Sources:**
 

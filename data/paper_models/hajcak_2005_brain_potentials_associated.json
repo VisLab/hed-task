@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Hajcak, G., Holroyd, C. B., Moser, J. S., & Simons, R. F. (2005). Brain potentials associated with expected and unexpected good and bad outcomes. Psychophysiology, 42(2), 161-170.",
     "doi": "10.1111/j.1469-8986.2005.00278.x",
@@ -962,7 +962,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule option_set",
+          "part": "rule",
+          "name": "option_set",
           "proposed": "equivalent_options",
           "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four doors or four balloons; the two doors of cavanagh_2016_identification_canonical_neural, where the row was proposed as two_equivalent_options, fall in the same class). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -980,7 +981,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule tradeoff",
+          "part": "rule",
+          "name": "tradeoff",
           "proposed": "none_outcome_random",
           "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of cavanagh_2016_identification_canonical_neural; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -1810,7 +1812,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule option_set",
+          "part": "rule",
+          "name": "option_set",
           "proposed": "equivalent_options",
           "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four doors or four balloons; the two doors of cavanagh_2016_identification_canonical_neural, where the row was proposed as two_equivalent_options, fall in the same class). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -1828,7 +1831,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule tradeoff",
+          "part": "rule",
+          "name": "tradeoff",
           "proposed": "none_outcome_random",
           "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of cavanagh_2016_identification_canonical_neural; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -1846,7 +1850,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule contingency_stability",
+          "part": "rule",
+          "name": "contingency_stability",
           "proposed": "changes_between_blocks",
           "description": "The class: what the options pay (here the reward rate) is fixed within a block and set to a new level at block boundaries, without the player being told; the levels are the conditions of the design. Another member: the high- and low-reward blocks of the gambling task of Holroyd et al. (2003), or stable and volatile blocks of a bandit. Different from reversal (options swap) and drifting (gradual change). No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -1864,7 +1869,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule outcome_knowledge",
+          "part": "rule",
+          "name": "outcome_knowledge",
           "proposed": "mixed",
           "description": "The player is told part of what the options pay (the amount, and a story of one prize in four) and learns the rest (the actual reward rate of the block) by choosing. This is candidate cand_choose_for_payoff__outcome_knowledge__mixed, seen there in the Two-Stage with Instructed Knowledge variant.",
           "evidence": [

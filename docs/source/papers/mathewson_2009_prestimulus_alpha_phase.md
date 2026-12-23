@@ -8,7 +8,7 @@ Mathewson, K. E., Gratton, G., Fabiani, M., Beck, D. M., &amp; Ro, T. (2009). To
 
 **Paper:** DOI [10.1523/JNEUROSCI.3963-08.2009](https://doi.org/10.1523/JNEUROSCI.3963-08.2009); [full text read](https://doi.org/10.1523/JNEUROSCI.3963-08.2009)
 
-**Model file:** `data/paper_models/mathewson_2009_prestimulus_alpha_phase.json` (template version 0.8)
+**Model file:** `data/paper_models/mathewson_2009_prestimulus_alpha_phase.json` (template version 0.9)
 
 **Sources:**
 

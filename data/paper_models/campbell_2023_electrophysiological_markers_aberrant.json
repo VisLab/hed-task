@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen, J., & Cavanagh, J. F. (2023). Electrophysiological Markers of Aberrant Cue-Specific Exploration in Hazardous Drinkers. Computational Psychiatry, 7(1), 47-59.",
     "doi": "10.5334/cpsy.96",
@@ -918,7 +918,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule contingency_stability",
+          "part": "rule",
+          "name": "contingency_stability",
           "proposed": "novel_option_insertion",
           "description": "Every few trials one option is taken out and a never-seen option with a newly drawn payoff takes its place; each option keeps its payoff while it is in the set. The new option has the most uncertain value, which forces a choice between exploring it and exploiting a familiar option.",
           "evidence": [
@@ -931,7 +932,8 @@
           "reasoning": ""
         },
         {
-          "part": "facet emotional_aspect",
+          "part": "facet",
+          "name": "emotional_aspect",
           "proposed": "substance_cues",
           "description": "Stimuli chosen because they are cues of a substance or behaviour that some participants are addicted to or use heavily (here alcoholic drinks, against non-alcoholic drinks), for their motivational significance rather than for an emotion. A neighbouring facet value would also serve addiction cue-reactivity tasks.",
           "evidence": [
@@ -1488,6 +1490,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

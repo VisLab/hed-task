@@ -10,7 +10,7 @@ Kanno, A., Kochi, R., Sakakura, K., Kitazawa, Y., Uda, H., Ueda, R., Sonoda, M.,
 
 **Datasets:** NEMAR [on005545](https://nemar.org/dataexplorer/detail?dataset_id=on005545); OpenNeuro [ds005545](https://openneuro.org/datasets/ds005545)
 
-**Model file:** `data/paper_models/kanno_2025_dynamic_causal_tractography.json` (template version 0.8)
+**Model file:** `data/paper_models/kanno_2025_dynamic_causal_tractography.json` (template version 0.9)
 
 **Sources:**
 

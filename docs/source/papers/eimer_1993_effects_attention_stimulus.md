@@ -8,7 +8,7 @@ Eimer, M. (1993). Effects of attention and stimulus probability on ERPs in a Go/
 
 **Paper:** DOI [10.1016/0301-0511(93)90009-W](https://doi.org/10.1016/0301-0511(93)90009-W); [full text read](https://doi.org/10.1016/0301-0511(93)90009-W)
 
-**Model file:** `data/paper_models/eimer_1993_effects_attention_stimulus.json` (template version 0.8)
+**Model file:** `data/paper_models/eimer_1993_effects_attention_stimulus.json` (template version 0.9)
 
 **Sources:**
 

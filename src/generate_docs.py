@@ -70,7 +70,6 @@ from generators.utils import load_json, primary_category, primary_family, read_t
 from paper_models import (  # noqa: E402
     ANSWER_KEYS,
     FORMS_WITH_OPTIONS,
-    GAME_ANSWER,
     PAPER_ONLY_FACETS,
     Vocabulary,
     answer_label,
@@ -198,10 +197,9 @@ def load_vocabularies(data_dir: Path, problems: list[str]) -> dict:
     Returns:
         A dict of lookup tables: `facets` (facet -> set of values), `game_types` (game type
         -> {rule -> (default, set of values)}), `motivators` (question -> set of values),
-        `required_motivators` (questions a task must answer), `phases`, `settings`, `how`
-        and `candidates` (sets of names), `answers` (part of an answer -> set of values),
-        `game_answer` (which game types have a game answer), `replaced_rules` (game type ->
-        the rules the list of answers replaces) and `replaced_settings`.
+        `required_motivators` (questions a task must answer), `phases`, `settings`, `how`,
+        `candidates` (sets of names), `answers` (part of an answer -> set of values),
+        and `game_answer` (which game types have a game answer).
     """
     raw = {}
     for name in _VOCABULARY_FILES:
@@ -233,11 +231,6 @@ def load_vocabularies(data_dir: Path, problems: list[str]) -> dict:
         "candidates": {c["candidate_id"] for c in raw["vocabulary_candidates"]["candidates"]},
         "answers": {p["part"]: {v["value"] for v in p.get("values", [])} for p in games["answers"]["parts"]},
         "game_answer": games["answers"]["game_answer"],
-        "replaced_rules": {
-            g["game_type"]: {r["rule"] for r in g.get("rules", []) if r.get("replaced_by_answers")}
-            for g in games["game_types"]
-        },
-        "replaced_settings": {s["setting"] for s in games["settings"] if s.get("replaced_by_answers")},
     }
     who = vocab["game_answer"]
     named = collections.Counter([*who["always"], *(case["game_type"] for case in who["sometimes"]), *who["never"]])
@@ -269,7 +262,7 @@ def _as_set(answer) -> set:
 
 
 def _check_answers(label: str, rec: dict, game_type: str | None, vocab: dict, problems: list[str], notes: list[str]) -> None:
-    """Check the list of answers of a filled record: its shape and values, then the conventions.
+    """Check the list of answers of a record: its shape and values, then the conventions.
 
     Parameters:
         label: The record's name in messages.
@@ -296,11 +289,6 @@ def _check_answers(label: str, rec: dict, game_type: str | None, vocab: dict, pr
         return
     rules = rec.get("rules") or {}
     notes.extend(f"{label}: {note}" for note in game_answer_notes(vocab["game_answer"], game_type, rules, answers))
-    for rule in sorted(vocab["replaced_rules"][game_type] & set(rules)):
-        notes.append(f"{label}: rule {rule} is still answered, but the list of answers replaces it")
-    if any(GAME_ANSWER in asked for asked in answers):
-        for setting in sorted(vocab["replaced_settings"] & set(rec.get("settings") or [])):
-            notes.append(f"{label}: setting {setting} is listed beside a {GAME_ANSWER}, whose options replace it")
 
 
 def _check_game_layer(
@@ -331,9 +319,8 @@ def _check_game_layer(
             the answers that define the task. A variant stores every answer of its own:
             an answer to every rule of the game type, and the motivator answers and facet
             lists that hold for it. Two notes follow from that: a variant that leaves a
-            rule unanswered (a rule that the list of answers replaces excepted, once the
-            variant has `answers`), and a variant whose answer differs from one its base
-            form states.
+            rule unanswered, and a variant whose answer differs from one its base form
+            states. A variant without `answers` is a problem.
         notes: The list to append notes to; None when notes are not wanted.
     """
     notes = notes if notes is not None else []
@@ -375,13 +362,14 @@ def _check_game_layer(
                 elif base is not None and rule in std_rules and value != std_rules[rule]:
                     notes.append(f"{label}: rule {rule} is {value!r}, but the base form states {std_rules[rule]!r}")
     if base is not None and game_type is not None:
-        replaced = vocab["replaced_rules"][game_type] if "answers" in rec else set()
         for rule in vocab["game_types"][game_type]:
-            if rule not in rules and rule not in replaced:
+            if rule not in rules:
                 notes.append(f"{label}: rule {rule} is not answered; a variation stores an answer to every rule")
 
     if "answers" in rec:
         _check_answers(label, rec, game_type, vocab, problems, notes)
+    elif base is not None:
+        problems.append(f"{label}: answers is missing; a variation lists every answer it asks for, or none as []")
 
     for question, answer in (rec.get("motivators") or {}).items():
         if question not in vocab["motivators"]:

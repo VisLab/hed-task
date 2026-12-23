@@ -10,7 +10,7 @@ Chowdhury, N. S., Bi, C., Furman, A. J., Chiang, A. K. I., Skippen, P., Si, E., 
 
 **Datasets:** NEMAR [on005486](https://nemar.org/dataexplorer/detail?dataset_id=on005486); OpenNeuro [ds005486](https://openneuro.org/datasets/ds005486)
 
-**Model file:** `data/paper_models/chowdhury_2025_predicting_individual_pain.json` (template version 0.8)
+**Model file:** `data/paper_models/chowdhury_2025_predicting_individual_pain.json` (template version 0.9)
 
 **Sources:**
 

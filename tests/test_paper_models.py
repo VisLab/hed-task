@@ -62,7 +62,7 @@ class TestTemplate(PaperModelTestCase):
             with self.subTest(game_type=game_type):
                 model = paper_models.new_model(self.vocab, game_type)
                 jsonschema.Draft7Validator(self.schema).validate(model)
-                expected = set(rules) - self.vocab.replaced_rules[game_type]
+                expected = set(rules)
                 self.assertEqual(set(model["tasks"][0]["rules"]), expected)
 
     def test_entry_from_a_catalog_task_does_not_differ_from_it(self):
@@ -274,7 +274,7 @@ class TestChecker(PaperModelTestCase):
         problems, _notes = self.check(self.model)
         self.assertTrue(any("name the gap" in p for p in problems))
         self.entry["not_in_vocabulary"] = [
-            {"part": f"rule {self.rule}", "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
+            {"part": "rule", "name": self.rule, "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
         ]
         problems, notes = self.check(self.model)
         self.assertEqual(problems, [])
@@ -293,7 +293,7 @@ class TestChecker(PaperModelTestCase):
         self.assertFalse(any("game_model_limits" in n for n in notes))
         self.entry["rules"][self.rule]["fit"] = "nearest"
         self.entry["not_in_vocabulary"] = [
-            {"part": f"rule {self.rule}", "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
+            {"part": "rule", "name": self.rule, "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
         ]
         _problems, notes = self.check(self.model)
         self.assertTrue(any("game_model_limits is empty" in n for n in notes))
@@ -307,7 +307,7 @@ class TestChecker(PaperModelTestCase):
         self.assertTrue(any("has no answer" in p for p in problems))
         self.entry["rules"][self.rule]["fit"] = "none"
         self.entry["not_in_vocabulary"] = [
-            {"part": f"rule {self.rule}", "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
+            {"part": "rule", "name": self.rule, "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
         ]
         problems, _notes = self.check(self.model)
         self.assertEqual(problems, [])
@@ -315,7 +315,7 @@ class TestChecker(PaperModelTestCase):
     def test_fit_none_with_a_value_is_a_problem(self):
         self.entry["rules"][self.rule]["fit"] = "none"
         self.entry["not_in_vocabulary"] = [
-            {"part": f"rule {self.rule}", "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
+            {"part": "rule", "name": self.rule, "proposed": "a_new_value", "description": "x", "evidence": [], "reasoning": ""}
         ]
         problems, _notes = self.check(self.model)
         self.assertTrue(any("fit is `none` but a value is given" in p for p in problems))
@@ -328,7 +328,14 @@ class TestChecker(PaperModelTestCase):
         problems, _notes = self.check(model)
         self.assertTrue(any("game_type is empty" in p for p in problems))
         model["tasks"][0]["not_in_vocabulary"] = [
-            {"part": "game_type", "proposed": "imagine_action", "description": "x", "evidence": [], "reasoning": ""}
+            {
+                "part": "game_type",
+                "name": "",
+                "proposed": "imagine_action",
+                "description": "x",
+                "evidence": [],
+                "reasoning": "",
+            }
         ]
         problems, _notes = self.check(model)
         self.assertEqual(problems, [])

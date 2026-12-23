@@ -10,7 +10,7 @@ Couperus, J. W., Lydic, K. O., Hollis, J. E., Roy, J. L., Lowe, A. R., Bukach, C
 
 **Datasets:** NEMAR [on007137](https://nemar.org/dataexplorer/detail?dataset_id=on007137); OpenNeuro [ds007137](https://openneuro.org/datasets/ds007137)
 
-**Model file:** `data/paper_models/couperus_2021_individual_differences_working.json` (template version 0.8)
+**Model file:** `data/paper_models/couperus_2021_individual_differences_working.json` (template version 0.9)
 
 **Sources:**
 

@@ -8,7 +8,7 @@ Donkers, F. C. L., &amp; van Boxtel, G. J. M. (2004). The N2 in go/no-go tasks r
 
 **Paper:** DOI [10.1016/j.bandc.2004.04.005](https://doi.org/10.1016/j.bandc.2004.04.005); [full text read](https://doi.org/10.1016/j.bandc.2004.04.005)
 
-**Model file:** `data/paper_models/donkers_2004_n2_go_nogo.json` (template version 0.8)
+**Model file:** `data/paper_models/donkers_2004_n2_go_nogo.json` (template version 0.9)
 
 **Sources:**
 

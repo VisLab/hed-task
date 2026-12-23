@@ -10,7 +10,7 @@ Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., &amp; Varlet, M. (2025). Co
 
 **Datasets:** NEMAR [on006802](https://nemar.org/dataexplorer/detail?dataset_id=on006802); OpenNeuro [ds006802](https://openneuro.org/datasets/ds006802)
 
-**Model file:** `data/paper_models/moerel_2025_collaborative_rule_learning.json` (template version 0.8)
+**Model file:** `data/paper_models/moerel_2025_collaborative_rule_learning.json` (template version 0.9)
 
 **Sources:**
 

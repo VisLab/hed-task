@@ -143,14 +143,6 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-cycles-learn-to-criterion"></span>`learn_to_criterion` | Study and test repeat until the player reaches a set level of performance. |
 | <span id="rule-study-then-test-cycles-repeated-lists"></span>`repeated_lists` | The same material is studied and tested again over several rounds. |
 
-<span id="rule-study-then-test-inserted-judgment"></span>**Is a judgment about one's own memory added?** Rule `inserted_judgment`, default `none`; being replaced by the list of answers.
-
-| Value | Definition |
-|---|---|
-| <span id="rule-study-then-test-inserted-judgment-none"></span>`none` | No judgment about the player's own memory is asked for. |
-| <span id="rule-study-then-test-inserted-judgment-after-failed-recall"></span>`after_failed_recall` | After failing to recall an item, the player rates the chance of recognizing it later (feeling of knowing). |
-| <span id="rule-study-then-test-inserted-judgment-at-study"></span>`at_study` | While studying, the player predicts how well each item will be remembered (judgment of learning). |
-
 <span id="rule-study-then-test-interval-filler"></span>**What fills the interval?** Rule `interval_filler`, default `nothing`.
 
 | Value | Definition |
@@ -173,7 +165,6 @@ Rules of the game type `study_then_test`.
 |---|---|
 | <span id="rule-study-then-test-retention-interval-minutes"></span>`minutes` | The material is held for minutes. |
 | <span id="rule-study-then-test-retention-interval-seconds"></span>`seconds` | The material is held for seconds. |
-| <span id="rule-study-then-test-retention-interval-surprise"></span>`surprise` | The test comes unannounced; the player did not know the material would be tested. |
 | <span id="rule-study-then-test-retention-interval-hours-or-days"></span>`hours_or_days` | The material is held for hours or days. |
 
 <span id="rule-study-then-test-studied-material"></span>**What is studied?** Rule `studied_material`, default `items`.
@@ -349,16 +340,6 @@ Rules of the game type `solve_problem`.
 | <span id="rule-solve-problem-what-is-produced-many-answers"></span>`many_answers` | As many different answers as possible within a limit (all the words that start with a letter). |
 | <span id="rule-solve-problem-what-is-produced-move-sequence"></span>`move_sequence` | A series of moves that changes the state of the problem toward a goal (moving discs between pegs). |
 
-<span id="rule-solve-problem-answer-form"></span>**What does the player produce?** Rule `answer_form`, default `single_answer`; being replaced by the list of answers.
-
-| Value | Definition |
-|---|---|
-| <span id="rule-solve-problem-answer-form-single-answer"></span>`single_answer` | One answer per problem, given by the player (the word that links three words, the result of a sum, where a character will look). |
-| <span id="rule-solve-problem-answer-form-choose-among-options"></span>`choose_among_options` | The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer). |
-| <span id="rule-solve-problem-answer-form-move-sequence"></span>`move_sequence` | A series of moves that changes the state of the problem toward a goal (moving discs between pegs). |
-| <span id="rule-solve-problem-answer-form-many-answers"></span>`many_answers` | As many different answers as possible within a limit (all the words that start with a letter). |
-| <span id="rule-solve-problem-answer-form-free-description"></span>`free_description` | The answer is given in the player's own words, not chosen from given options, and is scored afterwards. |
-
 <span id="rule-solve-problem-attempts"></span>**Does the player get feedback on tries before the final answer?** Rule `attempts`, default `single_attempt`.
 
 | Value | Definition |
@@ -444,16 +425,6 @@ Rules of the game type `experience_passively`.
 | <span id="rule-experience-passively-instruction-attend"></span>`attend` | The player is told to attend to what is presented; covers 'simply view' and 'listen'. |
 | <span id="rule-experience-passively-instruction-attend-one-source"></span>`attend_one_source` | Several sources run at once and the player is told to attend to one of them - a talker, an ear, a place, an item - and to let the rest pass. |
 | <span id="rule-experience-passively-instruction-none"></span>`none` | The player is told to ignore what is presented or is given no instruction about it. |
-
-<span id="rule-experience-passively-report-after"></span>**Is anything asked afterwards?** Rule `report_after`, default `rating`; being replaced by the list of answers.
-
-| Value | Definition |
-|---|---|
-| <span id="rule-experience-passively-report-after-rating"></span>`rating` | A rating, such as of fear, expectancy or pleasantness. |
-| <span id="rule-experience-passively-report-after-comprehension-question"></span>`comprehension_question` | A question about what was read or heard. |
-| <span id="rule-experience-passively-report-after-none"></span>`none` | Nothing is asked afterwards. |
-| <span id="rule-experience-passively-report-after-judgment"></span>`judgment` | A judgment about the content, such as how strongly one thing causes another. |
-| <span id="rule-experience-passively-report-after-free-description"></span>`free_description` | The answer is given in the player's own words, not chosen from given options or placed on a scale, and is scored afterwards. |
 
 ### Undergo conditioning
 
@@ -873,7 +844,7 @@ the task in one paper gives their values.
 | <span id="setting-reward-magnitude"></span>`reward_magnitude` | Size of a reward, loss, endowment or stake. |
 | <span id="setting-block-duration"></span>`block_duration` | Length of a block or run. |
 | <span id="setting-set-size"></span>`set_size` | Number of items in a display, memory set or option set. |
-| <span id="setting-number-of-alternatives"></span>`number_of_alternatives` | Response options or choice alternatives. (being replaced by the list of answers) |
+| <span id="setting-number-of-actions"></span>`number_of_actions` | Number of different actions the task asks the player to make or to imagine, such as the two hands of a motor imagery task or the gestures of a movement task. For a game with a game answer, the number of options is in the list of answers. |
 | <span id="setting-list-length"></span>`list_length` | Number of items in a studied list or sequence. |
 | <span id="setting-number-of-trials"></span>`number_of_trials` | Trials per block or in total. |
 | <span id="setting-target-probability"></span>`target_probability` | How often the target or rare item appears. |

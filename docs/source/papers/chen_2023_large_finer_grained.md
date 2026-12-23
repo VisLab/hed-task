@@ -10,7 +10,7 @@ Chen, J., Wang, X., Huang, C., Hu, X., Shen, X., &amp; Zhang, D. (2023). A large
 
 **Datasets:** NEMAR [nm000112](https://nemar.org/dataexplorer/detail?dataset_id=nm000112); Synapse [syn50614194](https://doi.org/10.7303/syn50614194)
 
-**Model file:** `data/paper_models/chen_2023_large_finer_grained.json` (template version 0.8)
+**Model file:** `data/paper_models/chen_2023_large_finer_grained.json` (template version 0.9)
 
 **Sources:**
 
@@ -135,7 +135,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The rule answers give one judgment for each clip. They do not say that 12 ratings follow each clip, that ten of the ratings are of what the participant felt (eight emotions, valence, arousal) and two are about the clip (liking, familiarity), or that the clip lasts about a minute and is rated only after its end; that is only in the summary, the procedure and the measurements.
+The rules give one judgment for each clip. That ten ratings of what the participant felt (eight emotions, valence, arousal) and two about the clip (liking, familiarity) follow each clip is in the notes of the list of answers. That the clip lasts about a minute and is rated only after its end is only in the summary, the procedure and the measurements.
 
 ### Notes
 
@@ -222,7 +222,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The game type Solve a problem has no rule answers here, so the model does not say that 20 problems come one after another between blocks of film clips, or that a problem not finished within 4 s is skipped; that is only in the procedure and the settings.
+The rules of Solve a puzzle say that the result of an operation is worked out, but not that 20 problems come one after another between blocks of film clips, or that a problem not finished within 4 s is skipped; that is only in the procedure and the settings.
 
 ### Notes
 

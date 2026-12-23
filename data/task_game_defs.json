@@ -277,26 +277,6 @@
           ]
         },
         {
-          "rule": "inserted_judgment",
-          "question": "Is a judgment about one's own memory added?",
-          "default": "none",
-          "replaced_by_answers": true,
-          "values": [
-            {
-              "value": "none",
-              "definition": "No judgment about the player's own memory is asked for."
-            },
-            {
-              "value": "after_failed_recall",
-              "definition": "After failing to recall an item, the player rates the chance of recognizing it later (feeling of knowing)."
-            },
-            {
-              "value": "at_study",
-              "definition": "While studying, the player predicts how well each item will be remembered (judgment of learning)."
-            }
-          ]
-        },
-        {
           "rule": "interval_filler",
           "question": "What fills the interval?",
           "default": "nothing",
@@ -346,10 +326,6 @@
             {
               "value": "seconds",
               "definition": "The material is held for seconds."
-            },
-            {
-              "value": "surprise",
-              "definition": "The test comes unannounced; the player did not know the material would be tested."
             },
             {
               "value": "hours_or_days",
@@ -772,34 +748,6 @@
           ]
         },
         {
-          "rule": "answer_form",
-          "question": "What does the player produce?",
-          "default": "single_answer",
-          "replaced_by_answers": true,
-          "values": [
-            {
-              "value": "single_answer",
-              "definition": "One answer per problem, given by the player (the word that links three words, the result of a sum, where a character will look)."
-            },
-            {
-              "value": "choose_among_options",
-              "definition": "The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer)."
-            },
-            {
-              "value": "move_sequence",
-              "definition": "A series of moves that changes the state of the problem toward a goal (moving discs between pegs)."
-            },
-            {
-              "value": "many_answers",
-              "definition": "As many different answers as possible within a limit (all the words that start with a letter)."
-            },
-            {
-              "value": "free_description",
-              "definition": "The answer is given in the player's own words, not chosen from given options, and is scored afterwards."
-            }
-          ]
-        },
-        {
           "rule": "attempts",
           "question": "Does the player get feedback on tries before the final answer?",
           "default": "single_attempt",
@@ -1015,34 +963,6 @@
             {
               "value": "none",
               "definition": "The player is told to ignore what is presented or is given no instruction about it."
-            }
-          ]
-        },
-        {
-          "rule": "report_after",
-          "question": "Is anything asked afterwards?",
-          "default": "rating",
-          "replaced_by_answers": true,
-          "values": [
-            {
-              "value": "rating",
-              "definition": "A rating, such as of fear, expectancy or pleasantness."
-            },
-            {
-              "value": "comprehension_question",
-              "definition": "A question about what was read or heard."
-            },
-            {
-              "value": "none",
-              "definition": "Nothing is asked afterwards."
-            },
-            {
-              "value": "judgment",
-              "definition": "A judgment about the content, such as how strongly one thing causes another."
-            },
-            {
-              "value": "free_description",
-              "definition": "The answer is given in the player's own words, not chosen from given options or placed on a scale, and is scored afterwards."
             }
           ]
         }
@@ -1539,9 +1459,8 @@
       "definition": "Number of items in a display, memory set or option set."
     },
     {
-      "setting": "number_of_alternatives",
-      "definition": "Response options or choice alternatives.",
-      "replaced_by_answers": true
+      "setting": "number_of_actions",
+      "definition": "Number of different actions the task asks the player to make or to imagine, such as the two hands of a motor imagery task or the gestures of a movement task. For a game with a game answer, the number of options is in the list of answers."
     },
     {
       "setting": "list_length",

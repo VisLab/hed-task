@@ -606,7 +606,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=forced_choice] +
 
 ### [Operation Span](hedtsk_operation_span.md)
 
-Base game `study_then_test[interval_filler=distraction,retention_interval=seconds,studied_material=sequence_order,test_form=serial_recall] + respond_to_rule(interleaved)`. *What fills the interval?* An unrelated job fills the interval. *How long is it held?* The material is held for seconds. *What is studied?* A sequence whose order must be kept. *What form does the test take?* Recall in the order of presentation. Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An equation is verified between each item to be remembered).
+Base game `study_then_test[interval_filler=distraction,retention_interval=seconds,studied_material=sequence_order,test_form=serial_recall] + respond_to_rule(interleaved)`. *What fills the interval?* An unrelated job fills the interval. *How long is it held?* The material is held for seconds. *What is studied?* A sequence whose order must be kept. *What form does the test take?* Recall in the order of presentation. Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered).
 
 - <a href="hedtsk_operation_span.html#variation-equation-letter-span">Equation-Letter Span</a>
 - <a href="hedtsk_operation_span.html#variation-reading-span-rspan">Reading Span (RSPAN)</a>
@@ -675,7 +675,7 @@ Base game `study_then_test[studied_material=items_with_context,test_form=source_
 
 - <a href="hedtsk_source_memory.html#variation-voice-source-memory">Voice Source Memory</a>
 - <a href="hedtsk_source_memory.html#variation-spatial-source-monitoring">Spatial Source Monitoring</a>
-- <a href="hedtsk_source_memory.html#variation-temporal-source-monitoring">Temporal Source Monitoring</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one)
+- <a href="hedtsk_source_memory.html#variation-temporal-source-monitoring">Temporal Source Monitoring</a>
 - <a href="hedtsk_source_memory.html#variation-reality-monitoring">Reality Monitoring</a>
 - <a href="hedtsk_source_memory.html#variation-internal-source-monitoring">Internal Source Monitoring</a>
 - <a href="hedtsk_source_memory.html#variation-encoding-task-source-monitoring">Encoding Task Source Monitoring</a> - another game: study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a> (base: view)

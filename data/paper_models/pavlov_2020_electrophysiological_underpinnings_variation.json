@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Pavlov, Y. G., & Kotchoubey, B. (2020). The electrophysiological underpinnings of variation in verbal working memory capacity. Scientific Reports, 10, 16090.",
     "doi": "10.1038/s41598-020-72940-5",
@@ -862,7 +862,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "item_in_context_match",
           "description": "A single probe pairs a studied item with a context - its serial position, its location, its color - and the player says whether the pairing matches what was held. Every probe item was studied, so it is not old_new; only one pairing is judged, so it is not serial_recall or a whole-display same_changed. A probe asking whether a shown object was at a marked location in an array falls in the same class. cand_uncaptured__change_detection_task__single_probe_change_detection is related (a single probed item at its original location) but keeps same_changed for visual arrays.",
           "evidence": [
@@ -1673,7 +1674,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "transform_held_material",
           "description": "The player changes the studied material by a stated rule - reorders, reverses, sorts or computes with it - and holds the result for the test, instead of holding it as presented. Defined by a transformation of the held material that the test then checks. Backward digit span and letter-number sequencing (hedtsk_memory_span) fall in it. No candidate in data/vocabulary_candidates.json is the same idea; cand_study_then_test__interval_filler__active_tracking (keeping what is held up to date) is about updating with new input, not transforming what is held.",
           "evidence": [
@@ -1686,7 +1688,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "item_in_context_match",
           "description": "A single probe pairs a studied item with a context - its serial position, its location, its color - and the player says whether the pairing matches what was held. Every probe item was studied, so it is not old_new; only one pairing is judged, so it is not serial_recall or a whole-display same_changed. A probe asking whether a shown object was at a marked location in an array falls in the same class. cand_uncaptured__change_detection_task__single_probe_change_detection is related (a single probed item at its original location) but keeps same_changed for visual arrays.",
           "evidence": [

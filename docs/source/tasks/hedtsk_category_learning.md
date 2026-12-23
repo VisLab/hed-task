@@ -72,6 +72,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
     - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-study-then-test">study then test</a> (A rating of how strongly the cause produces the outcome follows the predictions)
     - Also engages: [Causal reasoning](../processes/reasoning_and_problem_solving.md#hed-causal-reasoning), [Probability judgment](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-probability-judgment)
 * - <span id="variation-feedback-vs-observation-learning"></span>Feedback vs. Observation Learning

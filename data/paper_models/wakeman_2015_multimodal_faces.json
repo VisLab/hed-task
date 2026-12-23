@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Wakeman, D. G., & Henson, R. N. (2015). A multi-subject, multi-modal human neuroimaging dataset. Scientific Data, 2, 150001.",
     "doi": "10.1038/sdata.2015.1",
@@ -879,6 +879,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -920,7 +921,7 @@
             "quote": "remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job,"
           }
         ],
-        "reasoning": "After the recording each of the 300 faces is shown again and the participant presses one of three buttons to say whether they had not seen the face before the experiment, it looks familiar, or they know the person. The face is the stimulus and the instructed three-way judgment is applied to it, so the game is Respond under a rule with rule_asks classify (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond under a rule). The boundary of that game type says the answer depends only on the stimulus and the rule, not on earlier material; here it depends on what the participant knew of the person before, so recall_from_life was weighed, but nothing in the paper describes a recall. answer_questionnaire was rejected because the items are shown as trials. The earlier choice, report_on_self, is being removed."
+        "reasoning": "After the recording each of the 300 faces is shown again and the participant presses one of three buttons to say whether they had not seen the face before the experiment, it looks familiar, or they know the person. The face is the stimulus and the instructed three-way judgment is applied to it, so the game is Respond under a rule with rule_asks classify (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond under a rule). The boundary of that game type says the answer depends only on the stimulus and the rule, not on earlier material; here it depends on what the participant knew of the person before, so recall_from_life was weighed, but nothing in the paper describes a recall. answer_questionnaire was rejected because the items are shown as trials. The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -1428,6 +1429,7 @@
       "not_in_vocabulary": [
         {
           "part": "combined_with",
+          "name": "",
           "proposed": "trained_by_earlier_task",
           "description": "An earlier task of the session presents or trains the material that this task uses. Here every face classified was shown twice in the six runs of FacePerception, so the first task in a sense trains the second. The values of how two games are combined (in_quick_succession, throughout, interleaved, inserted, chained) describe two games played together or one game feeding its outcome to the next, not one task that prepares the material of a later task.",
           "evidence": [
@@ -1446,7 +1448,7 @@
         }
       ],
       "game_model_limits": "The rule answers do not say that all 300 faces were shown twice in the six runs of FacePerception earlier in the session, so that the first task in a sense trains this one: a face the participant never saw before the study is no longer new when the face is classified here. The tie between the two tasks is only in the session and the notes.",
-      "notes": "Tie to FacePerception (provisional ruling of 2026-12-18): the first task in a sense trains this one. All 300 faces were shown twice in the six runs of FacePerception, so the answers here depend in part on what was shown there; the game type stays respond_to_rule with classify and the two tasks stay two entries. The sketch modeled this as study_then_test with a surprise retention interval. The paper's wording overturns that: level 1 is 'they had not seen the face before the experiment', so the rating is about knowing the person before the study, not about seeing the face in the session; every face rated had been seen twice in the session. Not stated in the paper: whether the participants were told about the rating in advance, its timing and display, payment. Methods, M/EEG acquisition: 'On average across participants, 73% of famous faces were given a rating of 2–3, and 86% of nonfamous faces were given a rating of 1.' The ratings 'were not used in the current validation'."
+      "notes": "Tie to FacePerception (provisional ruling of 2026-12-18): the first task in a sense trains this one. All 300 faces were shown twice in the six runs of FacePerception, so the answers here depend in part on what was shown there; the game type stays respond_to_rule with classify and the two tasks stay two entries. The sketch modeled this as study_then_test with a test that was not announced. The paper's wording overturns that: level 1 is 'they had not seen the face before the experiment', so the rating is about knowing the person before the study, not about seeing the face in the session; every face rated had been seen twice in the session. Not stated in the paper: whether the participants were told about the rating in advance, its timing and display, payment. Methods, M/EEG acquisition: 'On average across participants, 73% of famous faces were given a rating of 2–3, and 86% of nonfamous faces were given a rating of 1.' The ratings 'were not used in the current validation'."
     }
   ]
 }

@@ -148,6 +148,7 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-spatial-separation">spatial separation</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
     - Also engages: [Masking](../processes/awareness_agency_and_metacognition.md#hed-masking), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception), [Perceptual awareness](../processes/awareness_agency_and_metacognition.md#hed-perceptual-awareness), [Attentional awareness](../processes/awareness_agency_and_metacognition.md#hed-attentional-awareness)
 * - <span id="variation-picture-word-priming"></span>Picture-Word Priming
   - A picture is shown and then a word or nonword, or the reverse, and the participant decides whether the word is real; picture and word are related in meaning or unrelated.

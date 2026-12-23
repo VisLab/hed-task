@@ -10,7 +10,7 @@ Alonso-Valerdi, L. M., Rosado-Aíza, J. P., Domínguez-Morales, F. J., Pech-Canu
 
 **Datasets:** NEMAR [on005628](https://nemar.org/dataexplorer/detail?dataset_id=on005628); OpenNeuro [ds005628](https://openneuro.org/datasets/ds005628)
 
-**Model file:** `data/paper_models/alonso_valerdi_2025_eeg_data_museum.json` (template version 0.8)
+**Model file:** `data/paper_models/alonso_valerdi_2025_eeg_data_museum.json` (template version 0.9)
 
 **Sources:**
 

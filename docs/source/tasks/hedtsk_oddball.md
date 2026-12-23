@@ -95,6 +95,7 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 * - <span id="variation-cpt-with-emotional-distractors"></span>CPT with Emotional Distractors
   - The participant detects a rare target letter in a stream of letters. Emotional pictures or faces appear in the background or between the letters and are to be ignored.
@@ -110,6 +111,7 @@ The forms of the task that studies use, each described in full.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
 * - <span id="variation-cross-modal-oddball"></span>Cross-Modal Oddball
   - The common and the rare events come in different senses, for example tones common and flashes rare, or the stream mixes tones and shapes. The participant presses a key for the rare events in either sense.
@@ -157,6 +159,7 @@ The forms of the task that studies use, each described in full.
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
 * - <span id="variation-mackworth-clock"></span>Mackworth Clock
   - A clock hand advances in regular steps and sometimes takes a double step. The participant presses a key only for the double step.
@@ -169,6 +172,7 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+    - Settings: <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
 * - <span id="variation-roving-paradigm"></span>Roving Paradigm
   - A tone is repeated several times and is then replaced by a different tone, which is repeated in its turn and becomes the new standard. The participant detects the change from the tone before.
@@ -217,6 +221,7 @@ The forms of the task that studies use, each described in full.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Settings: <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
 * - <span id="variation-visual-oddball"></span>Visual Oddball
   - Shapes or letters appear one at a time on a screen, one kind on most trials and another kind on a minority. The participant presses a key for the rare kind.

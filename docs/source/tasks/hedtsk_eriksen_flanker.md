@@ -101,6 +101,7 @@ Every variation listed here also has, beyond the base form:
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
     - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition), [Face perception](../processes/face_and_object_perception.md#hed-face-perception), [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 * - <span id="variation-emotional-flanker"></span>Emotional Flanker
   - A central expressive face or picture is shown between flanking faces or pictures. The participant classifies the emotion of the central one while the flankers show the same emotion or a different one.
@@ -119,6 +120,7 @@ Every variation listed here also has, beyond the base form:
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-eccentricity">eccentricity</a>
 * - <span id="variation-letter-flanker"></span>Letter Flanker
   - A row of letters is shown. The participant presses one key for the central letters assigned to it and the other key for the rest, while the flanking letters are assigned to the same key, to the other key, or to neither.
   - - Compares: Flanking letters assigned to the other key against flanking letters assigned to the same key or to neither.

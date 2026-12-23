@@ -8,7 +8,7 @@ Hajcak, G., Holroyd, C. B., Moser, J. S., &amp; Simons, R. F. (2005). Brain pote
 
 **Paper:** DOI [10.1111/j.1469-8986.2005.00278.x](https://doi.org/10.1111/j.1469-8986.2005.00278.x); [full text read](https://doi.org/10.1111/j.1469-8986.2005.00278.x)
 
-**Model file:** `data/paper_models/hajcak_2005_brain_potentials_associated.json` (template version 0.8)
+**Model file:** `data/paper_models/hajcak_2005_brain_potentials_associated.json` (template version 0.9)
 
 **Sources:**
 

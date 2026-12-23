@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Cavanagh, J. F., Rieger, R. E., Wilson, J. K., Gill, D., Fullerton, L., Brandt, E., & Mayer, A. R. (2020). Joint analysis of frontal theta synchrony and white matter following mild traumatic brain injury. Brain Imaging and Behavior, 14, 2210-2223.",
     "doi": "10.1007/s11682-019-00171-y",
@@ -1119,7 +1119,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule competitor",
+          "part": "rule",
+          "name": "competitor",
           "proposed": "prepotent_response",
           "description": "A response made habitual by how often it is given in the task competes with the correct one: the class is defined by a competitor that the trial frequencies build up, not by anything in the display. Here the right press of the frequent A-X sequence competes on A-Y and B-X trials; the letter AX-CPT has the same competitor, and so does a stop or go/no-go task in which frequent go trials build up the press. No candidate in data/vocabulary_candidates.json covers it.",
           "evidence": [

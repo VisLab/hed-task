@@ -340,6 +340,7 @@
         "summary",
         "game_type",
         "rules",
+        "answers",
         "motivators",
         "phases",
         "task_facets",
@@ -416,7 +417,7 @@
         },
         "answers": {
           "type": "array",
-          "description": "The answers the task asks of the participant, one line for each answer (the shape is decided, the values are provisional; template version 0.8). An entry without the key has not been filled. The values are those of the `answers` section of data/task_game_defs.json.",
+          "description": "The answers the task asks of the participant, one line for each answer (the shape is decided, the values are provisional). An empty list says that no answer is asked. The values are those of the `answers` section of data/task_game_defs.json.",
           "items": {
             "$ref": "#/definitions/asked_answer"
           }
@@ -657,6 +658,7 @@
             "additionalProperties": false,
             "required": [
               "part",
+              "name",
               "proposed",
               "description",
               "evidence",
@@ -665,7 +667,23 @@
             "properties": {
               "part": {
                 "type": "string",
-                "description": "Where the value would go: game_type, a rule, a motivator question, phases, a facet, a part of an answer (`answer form`), settings, combined_with."
+                "description": "Where the value would go. A rule, a setting, a facet, a motivator question and a part of an answer are named by `name`.",
+                "enum": [
+                  "",
+                  "rule",
+                  "setting",
+                  "facet",
+                  "motivator",
+                  "answer",
+                  "game_type",
+                  "phases",
+                  "combined_with"
+                ]
+              },
+              "name": {
+                "type": "string",
+                "description": "The rule, setting, facet, motivator question or part of an answer (label, form, options, when, told) the proposal is for. Empty for the other parts.",
+                "pattern": "^([a-z][a-z0-9_]*)?$"
               },
               "proposed": {
                 "type": "string",

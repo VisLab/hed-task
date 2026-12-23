@@ -594,7 +594,6 @@ class _Games:
             for r in g.get("rules", [])
             for v in r.get("values", [])
         }
-        self.replaced_rules = vocab.replaced_rules
         self.defaults = {gt: {rule: d for rule, (d, _) in rules.items()} for gt, rules in vocab.rules.items()}
         self.base_ids = {rid for rid in self.games if rid.startswith("hedtsk_")}
         # The order of the vocabulary files, in which a page lists rules, motivators and facets.
@@ -817,8 +816,7 @@ def _own_parts(variation: dict, task: dict, games: _Games) -> dict[tuple[str, st
 
     A variation stores every answer of its own. A page shows an answer only where it is
     not the base form's - or, for a rule the base form leaves open, not the default of the
-    game type. Settings are stated by a variation only when it has its own. A rule that the
-    list of answers replaces is left out of a variation that has the list.
+    game type. Settings are stated by a variation only when it has its own.
 
     Parameters:
         variation: The variation record.
@@ -828,10 +826,7 @@ def _own_parts(variation: dict, task: dict, games: _Games) -> dict[tuple[str, st
     base = _stated_parts(task)
     defaults = games.defaults.get(task["game_type"], {})
     parts: dict[tuple[str, str], object] = {}
-    replaced = games.replaced_rules.get(task["game_type"], set()) if "answers" in variation else set()
     for part, value in _stated_parts(variation).items():
-        if part[0] == "rule" and part[1] in replaced:
-            continue
         if part[0] == "settings":
             parts[part] = value
             continue
@@ -889,12 +884,10 @@ def _effective_rules(record: dict, gt: str, games: _Games) -> dict[str, str]:
     """Return a record's value of every rule of its game type.
 
     A variation stores them all; for a base form, a rule it does not state takes the default.
-    A record that has a list of answers has no value of a rule that the list replaces.
     """
     rules = dict(games.defaults.get(gt, {}))
     rules.update(record.get("rules") or {})
-    replaced = games.replaced_rules.get(gt, set()) if "answers" in record else set()
-    return {rule: value for rule, value in rules.items() if rule not in replaced}
+    return rules
 
 
 def _task_section(task: dict, variations: list[dict], questions: _Questions, task_names: dict[str, str], games: _Games) -> str:
@@ -992,7 +985,8 @@ def _variations_section(
     gt = task["game_type"]
     base = _stated_parts(task)
     stated = [_own_parts(v, task, games) for v in variations]
-    keys = set().union(*stated) - set(base)
+    # a variation states settings only when they are its own, beside those of the task
+    keys = set().union(*stated) - (set(base) - {("settings", "")})
     common = {p for p in keys if all(p in s and _same(s[p], stated[0][p]) for s in stated)}
     differing = _ordered(keys - common, games, gt)
 
@@ -1029,7 +1023,7 @@ def _variations_section(
         for part in differing:
             if part in s:
                 bullets.extend(_part_lines(part, s[part], gt, task_names))
-            elif part[0] == "rule" and not ("answers" in v and part[1] in games.replaced_rules.get(gt, set())):
+            elif part[0] == "rule":
                 # The variation's answer is the default here; "none" says nothing.
                 default = games.defaults.get(gt, {}).get(part[1])
                 if default and default != "none":

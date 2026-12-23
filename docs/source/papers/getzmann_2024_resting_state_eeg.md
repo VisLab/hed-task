@@ -10,7 +10,7 @@ Getzmann, S., Gajewski, P. D., Schneider, D., &amp; Wascher, E. (2024). Resting-
 
 **Datasets:** NEMAR [on005385](https://nemar.org/dataexplorer/detail?dataset_id=on005385); OpenNeuro [ds005385](https://openneuro.org/datasets/ds005385)
 
-**Model file:** `data/paper_models/getzmann_2024_resting_state_eeg.json` (template version 0.8)
+**Model file:** `data/paper_models/getzmann_2024_resting_state_eeg.json` (template version 0.9)
 
 **Sources:**
 

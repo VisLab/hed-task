@@ -10,7 +10,7 @@ Huang, G., Hu, Z., Chen, W., Zhang, S., Liang, Z., Li, L., Zhang, L., &amp; Zhan
 
 **Datasets:** NEMAR [nm000166](https://nemar.org/dataset/nm000166)
 
-**Model file:** `data/paper_models/huang_2022_m3cv_multi_subject.json` (template version 0.8)
+**Model file:** `data/paper_models/huang_2022_m3cv_multi_subject.json` (template version 0.9)
 
 **Sources:**
 

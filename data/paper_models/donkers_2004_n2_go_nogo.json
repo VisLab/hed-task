@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Donkers, F. C. L., & van Boxtel, G. J. M. (2004). The N2 in go/no-go tasks reflects conflict monitoring not response inhibition. Brain and Cognition, 56(2), 165-176.",
     "doi": "10.1016/j.bandc.2004.04.005",
@@ -1016,7 +1016,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet task_io_device",
+          "part": "facet",
+          "name": "task_io_device",
           "proposed": "force_sensor",
           "description": "A sensor that measures how hard the participant presses, pulls or squeezes, with little or no movement, so that the force itself is the response: a zero-displacement force key under a finger (here), a hand-grip dynamometer, an isometric handle. It would take in grip_force_device. Another task in the class: an isometric force-tracking or force-production task in which a finger press must match a target force. No candidate in data/vocabulary_candidates.json is this idea (cand_census__choose_for_a_payoff__effort_type lists grip_force as a kind of effort, not a device).",
           "evidence": [
@@ -1034,7 +1035,8 @@
           "reasoning": ""
         },
         {
-          "part": "facet stimulus_type",
+          "part": "facet",
+          "name": "stimulus_type",
           "proposed": "data_displays",
           "description": "A plot, chart, bar or gauge drawn from numbers, shown to the participant as information: here the force of the participant's own response plotted against time after each correct trial. Other tasks in the class: a bar showing accumulated earnings, a chart of past outcomes in a forecasting task. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -1981,7 +1983,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet task_io_device",
+          "part": "facet",
+          "name": "task_io_device",
           "proposed": "force_sensor",
           "description": "A sensor that measures how hard the participant presses, pulls or squeezes, with little or no movement, so that the force itself is the response: a zero-displacement force key under a finger (here), a hand-grip dynamometer, an isometric handle. It would take in grip_force_device. Another task in the class: an isometric force-tracking or force-production task in which a finger press must match a target force. No candidate in data/vocabulary_candidates.json is this idea (cand_census__choose_for_a_payoff__effort_type lists grip_force as a kind of effort, not a device).",
           "evidence": [
@@ -1999,7 +2002,8 @@
           "reasoning": ""
         },
         {
-          "part": "facet stimulus_type",
+          "part": "facet",
+          "name": "stimulus_type",
           "proposed": "data_displays",
           "description": "A plot, chart, bar or gauge drawn from numbers, shown to the participant as information: here the force of the participant's own response plotted against time after each correct trial. Other tasks in the class: a bar showing accumulated earnings, a chart of past outcomes in a forecasting task. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [

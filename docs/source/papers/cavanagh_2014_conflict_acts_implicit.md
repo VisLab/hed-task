@@ -10,7 +10,7 @@ Cavanagh, J. F., Masters, S. E., Bath, K., &amp; Frank, M. J. (2014). Conflict a
 
 **Datasets:** NEMAR [on003518](https://nemar.org/dataexplorer/detail?dataset_id=on003518); OpenNeuro [ds003518](https://openneuro.org/datasets/ds003518); NEMAR [on004532](https://nemar.org/dataexplorer/detail?dataset_id=on004532); OpenNeuro [ds004532](https://openneuro.org/datasets/ds004532)
 
-**Model file:** `data/paper_models/cavanagh_2014_conflict_acts_implicit.json` (template version 0.8)
+**Model file:** `data/paper_models/cavanagh_2014_conflict_acts_implicit.json` (template version 0.9)
 
 **Sources:**
 

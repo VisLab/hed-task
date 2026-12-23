@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Luck, S. J., Vogel, E. K., & Shapiro, K. L. (1996). Word meanings can be accessed but not reported during the attentional blink. Nature, 383(6601), 616-618.",
     "doi": "10.1038/383616a0",
@@ -1036,7 +1036,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule rule_asks",
+          "part": "rule",
+          "name": "rule_asks",
           "proposed": "question_per_target_kind",
           "description": "One trial holds two or more kinds of target, each with its own fixed question, and the kind of item says which question applies: here the digit string is classified (odd or even) and the red word is compared with the context word (related or unrelated), both answered at the end of the stream. rule_asks takes one value, so one of the questions is lost. The class: tasks where several targets in one trial or stream are each judged by a different rule that does not change during play. Another task in it: the catalog's RSVP with Task Switch variant (name the first target, say whether the second was present), which the catalog codes with rule_stability switches_on_cue. No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [
@@ -1049,7 +1050,8 @@
           "reasoning": ""
         },
         {
-          "part": "setting serial_position",
+          "part": "setting",
+          "name": "serial_position",
           "proposed": "serial_position",
           "description": "The position of an item within a stream, list or sequence, as the design sets it: here the first target is the 7th or 10th of 20 strings. Distinct from lag, which counts the items between two related events. Another task in the class: a serial-position probe in a memory list (the probe item taken from position 1, 3 or 5), or an oddball placed at a set position in a train. No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [
@@ -1938,7 +1940,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "setting serial_position",
+          "part": "setting",
+          "name": "serial_position",
           "proposed": "serial_position",
           "description": "The position of an item within a stream, list or sequence, as the design sets it: here the first target is the 7th or 10th of 20 strings. Distinct from lag, which counts the items between two related events. Another task in the class: a serial-position probe in a memory list (the probe item taken from position 1, 3 or 5), or an oddball placed at a set position in a train. No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [

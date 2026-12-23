@@ -10,7 +10,7 @@ Hassall, C. D., Hunt, L. T., &amp; Holroyd, C. B. (2022). Task-level value affec
 
 **Datasets:** NEMAR [on004147](https://nemar.org/dataexplorer/detail?dataset_id=on004147); OpenNeuro [ds004147](https://openneuro.org/datasets/ds004147)
 
-**Model file:** `data/paper_models/hassall_2022_task_level_value.json` (template version 0.8)
+**Model file:** `data/paper_models/hassall_2022_task_level_value.json` (template version 0.9)
 
 **Sources:**
 

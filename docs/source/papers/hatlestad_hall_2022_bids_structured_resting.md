@@ -10,7 +10,7 @@ Hatlestad-Hall, C., Rygvold, T. W., &amp; Andersson, S. (2022). BIDS-structured 
 
 **Datasets:** NEMAR [on003775](https://nemar.org/dataexplorer/detail?dataset_id=on003775); OpenNeuro [ds003775](https://openneuro.org/datasets/ds003775)
 
-**Model file:** `data/paper_models/hatlestad_hall_2022_bids_structured_resting.json` (template version 0.8)
+**Model file:** `data/paper_models/hatlestad_hall_2022_bids_structured_resting.json` (template version 0.9)
 
 **Sources:**
 

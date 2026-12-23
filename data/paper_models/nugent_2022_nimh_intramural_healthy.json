@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Nugent, A. C., Thomas, A. G., Mahoney, M., Gibbons, A., Smith, J. T., Charles, A. J., Shaw, J. S., Stout, J. D., Namyst, A. M., Basavaraj, A., Earl, E., Riddle, T., Snow, J., Japee, S., Pavletic, A. J., Sinclair, S., Roopchansingh, V., Bandettini, P. A., & Chung, J. (2022). The NIMH intramural healthy volunteer dataset: A comprehensive MEG, MRI, and behavioral resource. Scientific Data, 9, 518.",
     "doi": "10.1038/s41597-022-01623-9",
@@ -1252,7 +1252,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "match_on_attribute",
           "description": "Pick, from a set of alternatives, the one that shares a stated attribute with the studied item - its emotion, its category, its colour - where the alternatives need not include the studied item itself. Defined by matching on an attribute across different items, as against picking the studied item back (forced_choice). A delayed conceptual match-to-sample, in which a picture is matched to another member of its category, would fall in it. No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [
@@ -3790,6 +3791,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

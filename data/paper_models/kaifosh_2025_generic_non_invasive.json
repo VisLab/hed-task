@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Kaifosh, P., Reardon, T. R., & CTRL-labs at Reality Labs. (2025). A generic non-invasive neuromotor interface for human-computer interaction. Nature, 645, 702-711.",
     "doi": "10.1038/s41586-025-09255-w",
@@ -459,7 +459,7 @@
       },
       "settings": [
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "9",
           "unit": "gestures",
           "basis": "stated",
@@ -733,6 +733,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1245,6 +1246,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1879,6 +1881,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Kahana, M. J., Lohnas, L. J., Healey, M. K., Aka, A., Broitman, A. W., Crutchley, P., Crutchley, E., Alm, K. H., Katerman, B. S., Miller, N. E., Kuhn, J. R., Li, Y., Long, N. M., Miller, J., Paron, M. D., Pazdera, J. K., Pedisich, I., Rudoler, J. H., & Weidemann, C. T. (2024). The Penn Electrophysiology of Encoding and Retrieval Study. Journal of Experimental Psychology: Learning, Memory, and Cognition, 50(9), 1421-1443.",
     "doi": "10.1037/xlm0001319",
@@ -1173,7 +1173,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "orienting_judgment",
           "description": "The player judges each item for a stated property (size, animacy, pleasantness) while knowing that a memory test will follow: an item-by-item judgment under intentional learning. incidental_judgment requires that no test is expected, and view allows no other job. A levels-of-processing study with intentional learning instructions would also fall here. No candidate in data/vocabulary_candidates.json says this.",
           "evidence": [
@@ -1814,7 +1815,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "orienting_judgment",
           "description": "The player judges each item for a stated property (size, animacy, pleasantness) while knowing that a memory test will follow: an item-by-item judgment under intentional learning. incidental_judgment requires that no test is expected, and view allows no other job. A levels-of-processing study with intentional learning instructions would also fall here. No candidate in data/vocabulary_candidates.json says this.",
           "evidence": [
@@ -2538,7 +2540,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "orienting_judgment",
           "description": "The player judges each item for a stated property (size, animacy, pleasantness) while knowing that a memory test will follow: an item-by-item judgment under intentional learning. incidental_judgment requires that no test is expected, and view allows no other job. A levels-of-processing study with intentional learning instructions would also fall here. No candidate in data/vocabulary_candidates.json says this.",
           "evidence": [
@@ -4106,7 +4109,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet trial_structure",
+          "part": "facet",
+          "name": "trial_structure",
           "proposed": "response_paced_trials",
           "description": "Trials whose next event waits for a response that may come only after a minimum delay, while the stimulus timing is fixed: neither fixed_time_trials (the program sets the pace) nor self_paced_trials (the run waits for the participant) alone. A delayed naming task with a go signal and a self-timed response falls here too.",
           "evidence": [
@@ -4765,7 +4769,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule cycles",
+          "part": "rule",
+          "name": "cycles",
           "proposed": "tested_again",
           "description": "Each set of material is studied once and tested more than once without being studied again: an immediate test after each list and a later test of all lists (final free recall, an end-of-session recognition test), or several recall tests of one list in succession (the optional procedure of the catalog's free recall task). one says studied once and tested once; repeated_lists says studied again. Here every word was said in the immediate recall trials before the long-delay recall.",
           "evidence": [
@@ -4783,7 +4788,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule study_instruction",
+          "part": "rule",
+          "name": "study_instruction",
           "proposed": "no_instruction_to_remember",
           "description": "The player is not told to remember the material at all, because the later test is unannounced (incidental learning); remember_all says the opposite. Any surprise memory test after an orienting task falls here, for example a surprise recognition test after a size judgment task.",
           "evidence": [
@@ -4801,7 +4807,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "incidental_production",
           "description": "The player does a production job with each item other than judging it - reads it aloud, copies it, names it - without knowing a test will come. incidental_judgment covers only judgments. Incidental study by reading words aloud in a production effect study falls here too.",
           "evidence": [
@@ -4819,7 +4826,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "externalized_free_recall",
           "description": "Free recall in which the player says every word that comes to mind, including ones believed wrong. Candidate cand_study_then_test__test_form__externalized_free_recall in data/vocabulary_candidates.json; the catalog variant Externalized Free Recall and PEERS Experiment 3 use it too.",
           "evidence": [

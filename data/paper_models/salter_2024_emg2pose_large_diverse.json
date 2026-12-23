@@ -1,5 +1,5 @@
 {
-  "template_version": "0.8",
+  "template_version": "0.9",
   "paper": {
     "citation": "Salter, S., Warren, R., Schlager, C., Spurr, A., Han, S., Bhasin, R., Cai, Y., Walkington, P., Bolarinwa, A., Wang, R., Danielson, N., Merel, J., Pnevmatikakis, E., & Marshall, J. (2024). emg2pose: A large and diverse benchmark for surface electromyographic hand pose estimation. Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track, 55703-55728.",
     "doi": "10.52202/079017-1770",
@@ -404,7 +404,7 @@
       },
       "settings": [
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "3-5",
           "unit": "gestures per stage",
           "basis": "stated",
@@ -804,7 +804,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule movement",
+          "part": "rule",
+          "name": "movement",
           "proposed": "",
           "description": "A protocol whose stages mix kinds of movement - forms taken from a set (pinches, swipes, hand shapes), ordered series (counting up and down), handling of objects, contact between the hands and mimed drawing - all called gestures by the paper. The rule takes one value, so gesture_or_posture, the kind most stages hold, is given as the nearest.",
           "evidence": [
@@ -1343,7 +1344,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule movement",
+          "part": "rule",
+          "name": "movement",
           "proposed": "unconstrained_movement",
           "description": "Movement whose form the player chooses within a broad instruction (move the fingers or hands freely), made to sample the range of movement rather than to produce a set form. Another task in the class: a spontaneous or free-movement block in a motor decoding corpus, or improvised dance. No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [

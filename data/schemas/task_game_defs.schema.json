@@ -95,10 +95,6 @@
                       }
                     }
                   }
-                },
-                "replaced_by_answers": {
-                  "type": "boolean",
-                  "description": "True while the list of answers is replacing this name (provisional): a record with `answers` does not use the name."
                 }
               }
             }
@@ -218,10 +214,6 @@
           "definition": {
             "type": "string",
             "minLength": 1
-          },
-          "replaced_by_answers": {
-            "type": "boolean",
-            "description": "True while the list of answers is replacing this name (provisional): a record with `answers` does not use the name."
           }
         }
       }

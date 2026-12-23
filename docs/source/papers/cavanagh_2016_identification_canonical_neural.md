@@ -10,7 +10,7 @@ Cavanagh, J. F., &amp; Castellanos, J. (2016). Identification of canonical neura
 
 **Datasets:** NEMAR [on003517](https://nemar.org/dataexplorer/detail?dataset_id=on003517); OpenNeuro [ds003517](https://openneuro.org/datasets/ds003517)
 
-**Model file:** `data/paper_models/cavanagh_2016_identification_canonical_neural.json` (template version 0.8)
+**Model file:** `data/paper_models/cavanagh_2016_identification_canonical_neural.json` (template version 0.9)
 
 **Sources:**
 

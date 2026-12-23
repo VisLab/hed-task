@@ -10,7 +10,7 @@ Denaro, C. M., Hartley, A. A., Couperus, J. W., Bukach, C. M., &amp; Reed, C. L.
 
 **Datasets:** NEMAR [on007069](https://nemar.org/dataexplorer/detail?dataset_id=on007069); OpenNeuro [ds007069](https://openneuro.org/datasets/ds007069)
 
-**Model file:** `data/paper_models/denaro_2025_procrastination_anxiety_aspects.json` (template version 0.8)
+**Model file:** `data/paper_models/denaro_2025_procrastination_anxiety_aspects.json` (template version 0.9)
 
 **Sources:**
 
@@ -116,7 +116,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The rule answers of Experience passively say only that nothing is asked, so the model does not say that the tones form an oddball series with frequent louder standards and a rare quieter deviant; that is only in the settings and the manipulations. Watching the silent video is a second game run throughout, and that the tones are the measured stream in the background is only in its note.
+The rule of Experience passively says only that the player is given nothing to do with what is presented, and the list of answers that nothing is asked, so the model does not say that the tones form an oddball series with frequent louder standards and a rare quieter deviant; that is only in the settings and the manipulations. Watching the silent video is a second game run throughout, and that the tones are the measured stream in the background is only in its note.
 
 ### Notes
 

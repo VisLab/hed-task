@@ -10,7 +10,7 @@ Yücel, M. A., Anderson, J. E., Rogers, D., Hajirahimi, P., Farzam, P., Gao, Y.,
 
 **Datasets:** NEMAR [on006377](https://nemar.org/dataexplorer/detail?dataset_id=on006377); OpenNeuro [ds006377](https://openneuro.org/datasets/ds006377)
 
-**Model file:** `data/paper_models/yucel_2025_quantifying_impact_hair.json` (template version 0.8)
+**Model file:** `data/paper_models/yucel_2025_quantifying_impact_hair.json` (template version 0.9)
 
 **Sources:**
 
@@ -155,7 +155,7 @@ and *no value fits* means the answer was left empty.
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 30 (15 left hand, 15 right hand) | trials per run | stated | Methods, Experimental paradigms: "Each run consisted of 15 trials for both the left-hand and right-hand ball-squeezing conditions, presented in a fully randomized order." |
-| <a href="../tasks/vocabulary.html#setting-number-of-alternatives">number of alternatives</a> | 2 | hands (left, right) | stated | Methods, Experimental paradigms: "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal." |
+| <a href="../tasks/vocabulary.html#setting-number-of-actions">number of actions</a> | 2 | hands (left, right) | stated | Methods, Experimental paradigms: "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal." |
 | <a href="../tasks/vocabulary.html#setting-movement-rate">movement rate</a> | self-selected | squeezes per second, not given | stated | Methods, Experimental paradigms: "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal." |
 | <a href="../tasks/vocabulary.html#setting-block-duration">block duration</a> | 6 | min (one run) | stated | Methods, Experimental paradigms: "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task." |
 

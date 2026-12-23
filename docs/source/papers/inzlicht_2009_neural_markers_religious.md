@@ -8,7 +8,7 @@ Inzlicht, M., McGregor, I., Hirsh, J. B., &amp; Nash, K. (2009). Neural markers 
 
 **Paper:** DOI [10.1111/j.1467-9280.2009.02305.x](https://doi.org/10.1111/j.1467-9280.2009.02305.x); [full text read](https://doi.org/10.1111/j.1467-9280.2009.02305.x)
 
-**Model file:** `data/paper_models/inzlicht_2009_neural_markers_religious.json` (template version 0.8)
+**Model file:** `data/paper_models/inzlicht_2009_neural_markers_religious.json` (template version 0.9)
 
 **Sources:**
 
