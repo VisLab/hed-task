@@ -18142,62 +18142,6 @@
         ]
       },
       {
-        "variant_id": "hedvar_incentive_delay__passive_mid",
-        "name": "Passive MID",
-        "description": "The participant sees the cues and the outcomes but presses nothing; wins and losses follow a preset schedule.",
-        "comparison": "Brain responses to cues that precede a possible gain or loss against neutral cues, with no response.",
-        "rules": {
-          "competitor": "none",
-          "cue": "incentive_cue",
-          "reference": "none",
-          "response_demand": "always_respond",
-          "rule_asks": "detect",
-          "rule_source": "instructed",
-          "rule_stability": "fixed",
-          "temporal_structure": "discrete_trials",
-          "target_stimulus_rate": "frequent"
-        },
-        "answers": [],
-        "motivators": {
-          "incentive": [
-            "outcome"
-          ],
-          "sign": "both",
-          "earned_by": "performance",
-          "what": [
-            "money"
-          ],
-          "real": [
-            "paid"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "value_amounts",
-            "shapes"
-          ],
-          "task_io_device": [
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ],
-          "feedback": [
-            "trial_feedback"
-          ]
-        },
-        "material": "A cue signalling a possible money gain, a possible loss or nothing, and the outcome, which follows a preset schedule.",
-        "hed_process_ids": [
-          "hed_response_execution"
-        ],
-        "candidates": [
-          "cand_uncaptured__monetary_incentive_delay_task__passive_mid"
-        ]
-      },
-      {
         "variant_id": "hedvar_incentive_delay__mid_with_effort_component",
         "name": "MID with Effort Component",
         "description": "Instead of one quick press the participant must squeeze a hand grip hard enough, or press a key many times, to earn the cued reward.",

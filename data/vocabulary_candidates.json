@@ -3610,9 +3610,9 @@
       "candidate_id": "cand_uncaptured__monetary_incentive_delay_task__passive_mid",
       "kind": "uncaptured_difference",
       "definition": "With no response the task leaves respond_to_rule altogether and becomes experience_passively (stream cue_outcome_pairings, instruction none, phases single, report_after none); a form change is not a rule setting.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "single use",
-      "discussion": "The cue and outcome are shown but the participant presses nothing, with wins and losses following a preset schedule.",
+      "discussion": "Rejected on 2026-12-23: the form Passive MID was removed from the catalog. No reference, paper model, dataset or Cognitive Atlas entry stood behind it, and a form with no response does not play the game of the Incentive Delay Task; cues followed by money whatever the participant does would be a form of the Pavlovian Conditioning Task. The form was described so: the cue and outcome are shown but the participant presses nothing, with wins and losses following a preset schedule.",
       "seen_in": [
         "Monetary Incentive Delay Task :: Passive MID"
       ],

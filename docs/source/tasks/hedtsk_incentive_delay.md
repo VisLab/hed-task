@@ -103,16 +103,6 @@ Every variation listed here also has, beyond the base form:
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
     - Also engages: [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
-* - <span id="variation-passive-mid"></span>Passive MID
-  - The participant sees the cues and the outcomes but presses nothing; wins and losses follow a preset schedule.
-  - - Compares: Brain responses to cues that precede a possible gain or loss against neutral cues, with no response.
-    - No answer is asked.
-    - What: <a href="vocabulary.html#motivator-what-money">money</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
 * - <span id="variation-sid-vs-mid-within-subjects"></span>SID vs. MID within-Subjects
   - Social and monetary trials are mixed in one session: the cue says whether a face or money is at stake, and a fast press on the target earns it.
   - - Compares: Cues for social reward against cues for money, and each against neutral cues.

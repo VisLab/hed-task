@@ -1,6 +1,6 @@
 # Tasks and variants alphabetically
 
-All 101 tasks and 570 variants in name order, one sentence each. A
+All 101 tasks and 569 variants in name order, one sentence each. A
 variant links to its row on its task's page. [Tasks by base task](by_base_task.md) lists
 the same variants under their task, and [Tasks by family](tasks_by_family.md) groups the
 tasks by family.
@@ -468,7 +468,6 @@ tasks by family.
 - <a href="hedtsk_biological_motion_perception.html#variation-partial-occluded-displays">Partial/Occluded Displays</a>, variant of [Biological Motion Perception Task](hedtsk_biological_motion_perception.md): Only some of the joint dots are shown, or parts of the figure pass behind an invisible occluder, and the participant judges the incomplete display.
 - <a href="hedtsk_virtual_radial_arm_maze.html#variation-partially-baited-maze-4-of-8">Partially Baited Maze (4 of 8)</a>, variant of [Radial Arm Maze Task](hedtsk_virtual_radial_arm_maze.md): Only the same four arms are ever baited, so the participant must learn across trials which arms are worth entering as well as remember which arms were already visited in the trial.
 - <a href="hedtsk_trust_game.html#variation-partner-selection-trust-game">Partner Selection Trust Game</a>, variant of [Trust Game Task](hedtsk_trust_game.md): The investor first chooses which of several possible trustees to play with, using information about them, and then plays the usual game with that trustee.
-- <a href="hedtsk_incentive_delay.html#variation-passive-mid">Passive MID</a>, variant of [Incentive Delay Task](hedtsk_incentive_delay.md): The participant sees the cues and the outcomes but presses nothing; wins and losses follow a preset schedule.
 - <a href="hedtsk_virtual_morris_water_maze.html#variation-path-integration-tasks">Path Integration Tasks</a>, variant of [Place Navigation Task](hedtsk_virtual_morris_water_maze.md): After moving along a path, the landmarks vanish or the scene goes dark, and the participant must return to, or point to, the start using only their own movement.
 - <a href="hedtsk_sensory_masking.html#variation-pattern-masking-at-threshold">Pattern Masking at Threshold</a>, variant of [Sensory Masking Task](hedtsk_sensory_masking.md): A brief target is shown near the threshold of visibility, and a dense pattern that covers the same place is shown just before or after it.
 - [Pavlovian Conditioning Task](hedtsk_pavlovian_conditioning.md): A neutral cue is paired with an unpleasant or a pleasant event; the response to it against a cue that is never paired shows what was learned, and later phases show its loss and return.

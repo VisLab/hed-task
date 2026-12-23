@@ -183,7 +183,6 @@ Base game `respond_to_rule[cue=incentive_cue,rule_asks=detect]`. *Does a cue com
 
 - <a href="hedtsk_incentive_delay.html#variation-monetary-incentive-delay">Monetary Incentive Delay</a>
 - <a href="hedtsk_incentive_delay.html#variation-mid-with-drug-cues">MID with Drug Cues</a>
-- <a href="hedtsk_incentive_delay.html#variation-passive-mid">Passive MID</a>
 - <a href="hedtsk_incentive_delay.html#variation-mid-with-effort-component">MID with Effort Component</a>
 - <a href="hedtsk_incentive_delay.html#variation-social-incentive-delay">Social Incentive Delay</a>
 - <a href="hedtsk_incentive_delay.html#variation-sid-with-personalized-social-stimuli">SID with Personalized Social Stimuli</a>
