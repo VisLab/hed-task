@@ -8,6 +8,10 @@ This page states what the HED task model is today. Every statement is tagged dec
 - **provisional** - the working choice. Apply it, say "provisional" wherever you pass it on, and report every case where it gives a result that looks wrong or forced. It is not checked as an error and not stated on the site as a rule. The reason after it says what it rests on; a case outside that reason is a case to report.
 - **open** - not answered. Do not pick an answer; leave things as they are and report the case.
 
+## What the model is for
+
+- **provisional** - The model exists to compare tasks. Tasks are compared by what the participant does, by how the task affects the participant's state, and by the cognitive processes the task is thought to engage. The first two can be read from the task itself; the processes are a hypothesis that rests on them. A code is right when tasks that share it ask the participant to do the same thing and put the participant in the same kind of state: a researcher pooling data would treat them as the same task for the participant. When a rule and this test disagree, follow the rule and report the case. (Since 2026-12-23. The test is a judgment that two readers can answer differently, so the rules keep the codes consistent and the reported cases show which rule to change.)
+
 ## The game model
 
 - **decided** - Every task is modeled as a game: a game type, rules, motivators, phases and facets, plus settings, material and combined games.
