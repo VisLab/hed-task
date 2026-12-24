@@ -39,7 +39,7 @@ what the task was called, and a task that has no standard name can still be desc
 Every task is modeled as a **game** that the participant, the player, is asked to play.
 A game is described by five things.
 
-| Part | The question it answers | Example: the Stroop Color-Word Task |
+| Part | The question it answers | Example: Color-Word Stroop, a form of the Stroop Task |
 |---|---|---|
 | Game type | What kind of game is the player playing? | Respond under a rule |
 | Game rules | How is this game played? | An irrelevant dimension, the word, competes with the correct response |
@@ -47,7 +47,7 @@ A game is described by five things.
 | Game phases | Does the game have parts beyond its own structure? | None |
 | Game facets | How is the game delivered? | Visual words on a computer screen, answered aloud into a microphone, in fixed-time trials |
 
-There are nineteen game types. Each game type has its own rule questions, and every rule
+There are twenty game types. Each game type has its own rule questions, and every rule
 has a default answer, the usual way that game is played; a page shows only the answers
 that differ from it. The motivators,
 phases and facets are the same questions for every game type. Every answer comes from
@@ -56,7 +56,7 @@ HED tags.
 
 A model also names the settings a study chooses (a retention interval, a set size),
 describes the material in a sentence, and records any second game played with the
-first, such as fixation held throughout. [The task model](task_model.md) gives all of
+first, such as an equation verified between the items of a memory list. [The task model](task_model.md) gives all of
 this in full, with worked examples.
 
 ## The cognitive process model in brief
@@ -66,8 +66,8 @@ such as response inhibition, working memory updating or reward anticipation. The
 process model is a list of {{ n_processes }} standard processes in {{ n_categories }}
 categories, each with a definition and references.
 
-A task is **linked** to the processes it is hypothesized to engage: the Stroop
-Color-Word Task to interference control, selective attention, conflict monitoring and
+A task is **linked** to the processes it is hypothesized to engage: the Color-Word
+Stroop form of the Stroop Task to interference control, selective attention, conflict monitoring and
 three more. A link is a hypothesis recorded from the literature, not a measurement.
 The two models answer different questions about a task, what the participant does and
 what that is thought to engage, and they are kept apart so that the first does not
@@ -76,7 +76,7 @@ depend on the second. [The cognitive process model](process_model.md) gives the 
 ## The task catalog
 
 The models are developed on a **task catalog** of {{ n_tasks }} traditional tasks: the
-named paradigms of the field, such as the Stroop Color-Word Task, the N-Back Task and
+named paradigms of the field, such as the Stroop Task, the N-Back Task and
 the Iowa Gambling Task. Each task in the catalog has
 
 - a canonical name, its aliases, a definition and a description;

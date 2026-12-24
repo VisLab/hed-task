@@ -40,4 +40,4 @@ When the literature uses the same noun for both a phenomenon and the process pro
 (process-criteria-1-4)=
 ## 1.4 Modality-abstract vs. modality-specific
 
-Processes at the process level are modality-abstract when the same mechanism operates across modalities. Masking is a single process row (modality-abstract); the Auditory Masking Task and Visual Masking Task carry the modality distinction on the task side. The same pattern applies to priming and similar constructs: one process row, multiple task rows.
+Processes at the process level are modality-abstract when the same mechanism operates across modalities. Masking is a single process row (modality-abstract); the Sensory Masking Task carries the modality distinction on the task side, in its facets and variations. The same pattern applies to priming and similar constructs: one process row, multiple task rows.

@@ -45,8 +45,8 @@ many labs, and is linked to the processes it engages.
 Fixation is used in two ways: as a block of its own, usually a baseline, and as a job
 held throughout another task, as in spatial cueing, where attention moves while the
 eyes stay on the cross. A fixation block is the Fixation Cross Block form of the Rest
-Task; fixation held throughout another task is recorded in that task as the same game,
-holding a state, combined `throughout`.
+Task; fixation held throughout another task is not recorded as a game of its own: it
+is part of how that task is delivered, and the task's description says so.
 
 The exclusion of self-report instruments stands. What the Catalog admits is the act of
 answering the questionnaire; the instrument is a parameter of that task, as a stimulus

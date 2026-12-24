@@ -1086,7 +1086,11 @@ Base game `navigate`. Same base game as [Place Navigation Task](hedtsk_virtual_m
 
 ## Keep control
 
-The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change. Game type <a href="vocabulary.html#game-keep-control">keep control</a>; 0 tasks.
+The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, their own balance - as conditions change. Game type <a href="vocabulary.html#game-keep-control">keep control</a>; 0 tasks.
+
+## Play an action game or sport
+
+The player plays a fast game or sport in which things happen without a break and the player must see, decide and act at once: steering a character while hitting and avoiding things in a video game, or returning the ball in a racket sport. Game type <a href="vocabulary.html#game-play-action-game">play action game</a>; 0 tasks.
 
 ## Assess your own state
 

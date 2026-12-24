@@ -32,8 +32,9 @@ participant was shown, told and asked to do, which for a paper is its methods se
 
 List the jobs the participant is given. A paper often has several tasks, and each is
 modeled separately. Within one task there is usually one job, and sometimes a second:
-keeping the eyes on a fixation point, counting backwards during a retention interval,
-verifying an equation between the items of a memory list.
+counting backwards during a retention interval, verifying an equation between the items
+of a memory list. Keeping the eyes on a fixation point while the main game is played is
+not recorded as a second job: it is part of how the main game is delivered.
 
 The **main game** is the job the task's measure comes from. A second job is a
 **combined game**, recorded with the main one in step 6. Two streams of the same game,
@@ -41,15 +42,21 @@ as in a dual n-back, are one game, not two.
 
 ### 2. Choose the game type
 
-Read the "How to tell" sentence of each of the nineteen
+Read the "How to tell" sentence of each of the twenty
 [game types](task_model.md#game-type) and choose the one that is true of the main game.
 The type follows from what the player does and what is scored, not from the construct
 the authors study. The questions that separate the types most often are these:
 
-- Is any answer scored against a correct one? If not, the game is Experience passively,
-  Undergo conditioning, Recall from life, Assess your own state, Regulate your own state,
-  Answer a questionnaire, Hold a state, Monitor yourself, Be observed, or Imagine
-  performing an action.
+- Is any answer scored against a correct one? If not, and nothing the player does is
+  measured against a target, the game is Experience passively, Undergo conditioning,
+  Recall from life, Assess your own state, Regulate your own state, Answer a
+  questionnaire, Hold a state, Monitor yourself, Be observed, or Imagine performing an
+  action. Monitor yourself is among them even when a count of the player's own
+  heartbeats is compared with a recording: the player attends to a signal of their own,
+  not to something presented. If no option is correct but what the player gets counts, it is one of the games
+  of the third question. A game with no answer whose performance is measured (Make a
+  movement, Find the way, Keep control, Play an action game or sport) is told apart by
+  the last two questions.
 - Is the correct answer fixed by a rule and the stimulus in front of the player
   (Respond under a rule), by material the player studied earlier (Study, then be
   tested), or must it be worked out (Solve a puzzle)?
@@ -58,6 +65,9 @@ the authors study. The questions that separate the types most often are these:
   game), or do two or more players settle one result between them (Decide together)?
 - Is the movement itself, or the path through a space, what is measured (Make a
   movement, Find the way)?
+- Is one thing kept on course and that is the measure (Keep control), or is a fast game
+  or sport played as a whole, with several jobs going together (Play an action game or
+  sport)?
 
 ### 3. Answer the game rules
 

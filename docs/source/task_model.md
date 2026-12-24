@@ -19,11 +19,15 @@ material and equipment. That is also what a game is. Describing a task as a game
 the same plain questions of every task: what kind of game is it, how is it played, why
 does the player try, does it come in parts, and how is it delivered.
 
-The answers come from closed lists, so they can be compared. The Stroop Color-Word Task
-and the Eriksen Flanker Task turn out to be the same kind of game, with one rule
-answered differently. Two experiments that both call themselves "Stroop" turn out to
+The answers come from closed lists, so they can be compared. The Stroop Task and the
+Eriksen Flanker Task turn out to be the same kind of game, with one rule answered
+differently. Two experiments that both call themselves "Stroop" turn out to
 differ in how the answer is given. A task with no standard name can still be described
 completely. None of this can be read from a task name.
+
+The model exists to compare tasks: by what the participant does, and by how the task
+affects the participant's state. Both can be read from the task itself. The cognitive
+processes a task is thought to engage are hypotheses that rest on those two.
 
 The model describes the task as designed: what the participant is asked to do. It does
 not describe the events of any one run, which is what HED annotation does, and it does
@@ -34,7 +38,7 @@ not say which mental processes the task engages, which is the job of
 
 | Part | The question it answers | How it is recorded |
 |---|---|---|
-| [Game type](#game-type) | What kind of game is the player playing? | One of nineteen types |
+| [Game type](#game-type) | What kind of game is the player playing? | One of twenty types |
 | [Game rules](#game-rules) | How is this game played? | An answer to every rule question of the game type; a page shows only the answers that differ from the default |
 | [Game motivators](#game-motivators) | Why does the player try? | Answers to five questions, the same for every game type |
 | [Game phases](#game-phases) | Does the game have parts beyond its own structure? | A list of phase names, usually empty |
@@ -43,7 +47,7 @@ not say which mental processes the task engages, which is the job of
 (game-type)=
 ### Game type
 
-The game type says what the player is doing. There are nineteen, and every task has exactly
+The game type says what the player is doing. There are twenty, and every task has exactly
 one. Each type has a sentence that tells it from the others, given in the "How to tell"
 column: a task is of that type when the sentence is true of it.
 
@@ -53,9 +57,9 @@ column: a task is of that type when the sentence is true of it.
 The type is decided by what the player does and what is measured, not by the construct
 the task is meant to study. The N-Back Task is used to study working memory, but the
 player answers each item under a rule (does it match the one n back?), so it is a game
-of responding under a rule, with a rule saying that something is held in mind. The Digit
-Span Task also studies working memory, and it is a game of studying and then being
-tested.
+of responding under a rule, with a rule saying that something is held in mind. The Memory
+Span Task, with digit span among its forms, also studies working memory, and it is a game
+of studying and then being tested.
 
 (game-rules)=
 ### Game rules
@@ -74,21 +78,24 @@ rule questions yet. Few tasks in the catalog are of those types,
 and a rule question is added only when it separates tasks that are actually there. As
 more tasks are modeled those types are expected to gain rules.
 
-Three game types, Imagine performing an action, Keep control and Be observed, have no
-task in the catalog yet. The first two were added for tasks modeled from papers - motor
-imagery and imagined speech for the first; driving, balance and video games for the
-second - which the traditional tasks of the catalog do not include. Be observed was
-added for recordings found in datasets in which the person is given nothing to do:
-sleep, seizure monitoring and other clinical recordings.
+Five game types, Keep control, Play an action game or sport, Decide together, Assess
+your own state and Be observed, have no task in the catalog yet. The first three were
+added for tasks modeled from papers and datasets - driving and balance for the first;
+video games and table tennis for the second; players who settle one result between them
+for the third - which the traditional tasks of the catalog do not include. Assess your own
+state was added for reports of the player's own state, such as ongoing pain or mood. Be
+observed was added for recordings found in datasets in which the person is given nothing
+to do: sleep, seizure monitoring and other clinical recordings.
 
-Three tasks of one game type, respond under a rule, show how rules separate tasks:
+Three tasks of one game type, respond under a rule, show how rules separate tasks, each
+in the form in which it was first published:
 
-- The **Stroop Color-Word Task** states one rule. *What competes with the correct
-  response?* An `irrelevant_dimension`: the word, which the player must ignore.
-- The **Eriksen Flanker Task** states the same rule with another answer:
-  `neighbouring_items`, the flankers.
-- The **Go/No-Go Task** leaves that rule at its default, `none`, and states a different
-  one. *Must the player ever hold back?* `withhold_on_some`.
+- **Color-Word Stroop**, of the Stroop Task, states one rule. *What competes with the
+  correct response?* An `irrelevant_dimension`: the word, which the player must ignore.
+- **Arrow Flanker**, of the Eriksen Flanker Task, states the same rule with another
+  answer: `neighbouring_items`, the flankers.
+- **Letter Go/No-Go**, of the Go/No-Go Task, leaves that rule at its default, `none`, and
+  states a different one. *Must the player ever hold back?* `withhold_on_some`.
 
 (game-motivators)=
 ### Game motivators
@@ -106,10 +113,11 @@ The first question, `incentive`, has four answers:
   tasks. The ordinary instruction "as fast and as accurately as you can" is this value,
   and so is a task that only tells the player whether each response was right.
 - `outcome` - something is gained, lost or delivered in the game. The other four
-  questions then tell the cases apart. In the Iowa Gambling Task the outcome is earned
-  by the player's `choice`. In the Monetary Incentive Delay Task it is earned by
-  `performance`: money depends on how fast the player responds to a target. In Pavlovian
-  fear conditioning it is earned by `nothing`: the shock comes whatever the player does.
+  questions then tell the cases apart. In the Deck Gambling Task (the Iowa Gambling
+  Task) the outcome is earned by the player's `choice`. In the Incentive Delay Task it is
+  earned by `performance`: money depends on how fast the player responds to a target. In
+  Differential Fear Conditioning, a form of the Pavlovian Conditioning Task, it is earned
+  by `nothing`: the shock comes whatever the player does.
   An outcome need not be worth anything outside the game; points, or a bare win or
   loss, count.
 - `instructed_emphasis` - the instruction puts one of speed or accuracy first.
@@ -136,9 +144,11 @@ withdrawn.
 Most tasks name no phase. The Pavlovian Conditioning Task names `acquisition` and
 `extinction`; the Probabilistic Selection forms of the Probabilistic Reward Learning Task
 name `acquisition` and `transfer`.
-The list of phases is short because it has been drawn from the traditional tasks alone.
-Modeling the tasks of individual papers, which have practice blocks and multi-part
-sessions, is expected to show whether more is needed.
+The list of phases is short. Most of it was drawn from the traditional tasks; two
+values, `calibration` and `closed_loop_use`, came from modeling the tasks of papers, for
+brain-computer interface sessions in which a decoder is first set up and then used, as in
+the With Neurofeedback form of the Motor Imagery Task. Modeling more papers, which have
+practice blocks and multi-part sessions, is expected to show whether more is needed.
 
 (game-facets)=
 ### Game facets
@@ -163,29 +173,46 @@ the events of a run.
 
 ## What else a model records
 
-Three more things complete the description of a game. They are not classification axes
+Four more things complete the description of a game. They are not classification axes
 but they are needed to compare two tasks or to rebuild one.
 
+- **Answers.** A model lists the answers the task asks of the player, one line for each.
+  A line says which answer it is - the game's own answer, or one beyond it, such as a
+  rating of confidence - and the form the answer takes: one of a set of categories, a
+  step on a scale, a place on a line with no fixed steps, a number, or a free response.
+  It may also say how many categories or scale steps there are, when the answer is asked
+  (on each item, after the material has ended, or when the player is stopped and asked),
+  and whether the player was told beforehand that it would be asked. The
+  Confidence-Accuracy Paradigm of the Interoceptive Detection Task has two lines: the
+  game's own answer, a count of heartbeats given as a `number`, and a
+  `confidence_in_own_answer` given as a mark on a line (`continuous`); both are asked on
+  each item and announced in advance. An empty list says that no answer is asked, as in
+  Differential Fear Conditioning, where the player's reactions are recorded and nothing
+  is reported.
 - **Settings** name the quantities a study chooses when it runs the game: a set size,
-  the number of response options, the proportion of congruent trials. The model of a task in the
+  the probability of a target, the proportion of congruent trials. How many options an
+  answer is picked from is said in the list of answers, not here. The model of a task in the
   catalog lists the names of the settings that studies vary, with no numbers, because
   the numbers differ from study to study. The model of the task in one paper gives the
   values. Times are not settings - how long a stimulus is shown, the gap before the next
   trial, how long the participant has to respond, how long material is held: the trial
   structure says whether the program or the participant sets the pace and whether a
-  response must come within a set time, a rule of the game says roughly how long material
-  is held, and the exact times belong to a dataset's event files, not to the model.
+  response must come within a set time, and a rule of the game says roughly how long
+  material is held. The model of the task in one paper gives the exact times in one
+  sentence of its notes; the times of each run are in a dataset's event files.
 - **Material** is one sentence saying what the stimuli are: "Color words (RED, BLUE)
   printed in ink of a matching or a different color."
 - **Combined games.** Some tasks give the player a second job, so a task can have more
   than one game type. The second job is recorded as a second game, with its own game
   type, and the way the two are combined: in quick
   succession, throughout, interleaved, inserted or chained. The main game is the one the
-  task's measure comes from. Holding the eyes on a fixation point while a cueing task
-  is played is the game of holding a state, as in the fixation form of the Rest Task,
-  combined `throughout`; verifying an equation between the
-  items of a memory list, in the Operation Span Task, is a game of responding under a
-  rule combined `interleaved`.
+  task's measure comes from. Locating a car toward the edge of the display while
+  identifying the vehicle at the centre, in the Divided Attention subtest of the Useful Field
+  of View Task, is a second game of responding under a rule, combined `throughout`;
+  verifying an equation between the items of a memory list, in the Operation Span Task,
+  is a game of responding under a rule combined `interleaved`. Holding the eyes on a
+  fixation point while the main game is played is not recorded as a combined game: it is
+  part of how the main game is delivered.
 
 ## The base form and its variations
 
@@ -252,17 +279,23 @@ The form in which the Stroop Task was first published.
 
 A variation of the Pavlovian Conditioning Task.
 
-- **Game type:** Experience passively. No conscious judgment or choice about what is
-  presented is asked and no answer is scored against a correct one; the player's
-  reaction is measured rather than reported by the player.
-- **Game rules:** one stated. *What is the player told to do while it runs?* `none`.
+- **Game type:** Undergo conditioning. A cue is followed, time after time, by an event
+  that matters in itself, here a mild shock or a loud noise, whatever the player does;
+  the player's reaction to the cue is measured rather than reported by the player.
+- **Game rules:** none stated. It is the default game of its type: one cue is followed by
+  the event and a second cue never is (`cue_against_control`), and the player learns the
+  link only by going through the pairings (`not_told`).
+- **Answers:** none.
 - **Game motivators:** `incentive` is `outcome`; `sign` is `loss`; `earned_by` is
   `nothing`; `what` is `aversive`; `real` is `paid`. The shock comes whatever the player
   does.
 - **Game phases:** `acquisition`, then `extinction`.
-- **Game facets:** stimulus modality `visual` and `somatic`; stimulus type `shapes` and
-  `electrical`; emotional aspect `emotion_induction`; task I/O device `computer_screen`
+- **Game facets:** stimulus modality `visual` and `somatic`; stimulus type `electrical`
+  and `shapes`; emotional aspect `emotion_induction`; task I/O device `computer_screen`
   and `stimulator`; trial structure `fixed_time_trials`.
+
+The variation Appetitive Conditioning plays the same game with a pleasant event, and
+differs from this form in its motivators: `sign` is `gain` and `what` is `food`.
 
 ### A game about winning: the Iowa Gambling Task
 
@@ -303,6 +336,7 @@ Task, the Eriksen Flanker Task and the Go/No-Go Task):
 | Game type | Respond under a rule | Respond under a rule | Respond under a rule |
 | Rule: what competes? | `irrelevant_dimension` | `neighbouring_items` | `none` (default) |
 | Rule: must the player hold back? | `always_respond` (default) | `always_respond` (default) | `withhold_on_some` |
+| Answers: game answer | `categories` | `categories`, 2 options | `categories`, 2 options |
 | Motivators: incentive | `instructions_only` | `instructions_only` | `instructions_only` |
 | Phases | none | none | none |
 | Facet: stimulus modality | `visual` | `visual` | `visual` |
@@ -310,7 +344,8 @@ Task, the Eriksen Flanker Task and the Go/No-Go Task):
 | Facet: task I/O device | `computer_screen`, `microphone` | `computer_screen`, `keys_or_buttons` | `computer_screen`, `keys_or_buttons` |
 | Facet: trial structure | `fixed_time_trials` | `fixed_time_trials`, `deadline_trials` | `fixed_time_trials`, `deadline_trials` |
 
-The three are the same kind of game, motivated and delivered in much the same way. What
+The three are the same kind of game, answered, motivated and delivered in much the same
+way; the record of Color-Word Stroop does not fix how many ink colors there are. What
 separates them is one rule each, and the table says which. The same comparison can be
 made between a catalog variation and the task in a paper, or between two papers, and it is
 what the listings [tasks by base task](tasks/by_base_task.md) and
@@ -322,6 +357,15 @@ The vocabulary is deliberately small. A value is generally admitted when two or 
 it; a value that only one task needs is written as a note on that task and kept in a
 register of candidates (`data/vocabulary_candidates.json` in the
 [repository](https://github.com/hed-standard/hed-task)), where it waits for a second
-use. The vocabulary was drawn from the traditional tasks of the catalog, so it is
-expected to grow as the tasks of papers and datasets are modeled, and
-[The modeling process](modeling_process.md) says how a missing value is recorded.
+use. Most of what waits there is a new value for a rule, a new rule, or a difference
+between two forms of a task that no part of the model can yet record; a few are values
+for facets, settings or motivators. The vocabulary was drawn from the traditional tasks
+of the catalog, so it is expected to grow as the tasks of papers and datasets are
+modeled, and [The modeling process](modeling_process.md) says how a missing value is
+recorded.
+
+Some questions are not answered yet. What game a free conversation is, where nothing is
+settled and nothing is at stake, is open; a dataset task of that kind keeps the game type
+it had. It is open whether `population` stays among the facets or becomes a statement
+about the study. And the rule `temporal_structure` and the facet `trial_structure` both
+have a way to say that a run has no trial boundaries.

@@ -79,7 +79,7 @@ class TestVocabulary(unittest.TestCase):
     def test_every_game_type_is_named_once_under_game_answer(self):
         who = self.games["answers"]["game_answer"]
         named = [*who["always"], *(case["game_type"] for case in who["sometimes"]), *who["never"]]
-        self.assertEqual(len(named), 19)
+        self.assertEqual(len(named), 20)
         self.assertEqual(sorted(named), sorted(g["game_type"] for g in self.games["game_types"]))
 
     def test_the_names_the_list_replaced_are_not_in_the_vocabulary(self):

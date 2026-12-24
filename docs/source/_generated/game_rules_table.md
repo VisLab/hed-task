@@ -46,9 +46,12 @@
 | Experience passively | <a href="tasks/vocabulary.html#rule-experience-passively-instruction">What is the player told to do while it runs?</a> | `attend` | `attend_one_source`, `none` |
 | Undergo conditioning | <a href="tasks/vocabulary.html#rule-undergo-conditioning-what-is-paired">What goes with the event?</a> | `cue_against_control` | `one_cue`, `setting`, `compound` |
 | Undergo conditioning | <a href="tasks/vocabulary.html#rule-undergo-conditioning-link-told">Is the player told which cue is followed by the event?</a> | `not_told` | `told` |
-| Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-thing">What does the player keep under control?</a> | `vehicle` | `own_body`, `cursor`, `game_character` |
+| Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-thing">What does the player keep under control?</a> | `vehicle` | `own_body`, `cursor` |
 | Keep control | <a href="tasks/vocabulary.html#rule-keep-control-controlled-dimensions">How many things, or quantities of one thing, does the player control at once?</a> | `one` | `several` |
-| Keep control | <a href="tasks/vocabulary.html#rule-keep-control-challenge">What makes keeping control hard?</a> | `hold_steady` | `disturbances`, `sustained_disturbance`, `moving_target`, `hazards_and_goals`, `reach_target` |
+| Keep control | <a href="tasks/vocabulary.html#rule-keep-control-challenge">What makes keeping control hard?</a> | `hold_steady` | `disturbances`, `sustained_disturbance`, `moving_target`, `reach_target` |
+| Play an action game or sport | <a href="tasks/vocabulary.html#rule-play-action-game-acts-through">What does the player act through?</a> | `game_character` | `own_body` |
+| Play an action game or sport | <a href="tasks/vocabulary.html#rule-play-action-game-opponent">Who or what does the player play against?</a> | `program` | `human` |
+| Play an action game or sport | <a href="tasks/vocabulary.html#rule-play-action-game-aim">What is the player trying to do?</a> | `avoid_and_collect` | `defeat_opponent`, `keep_play_going` |
 | Regulate your own state | <a href="tasks/vocabulary.html#rule-regulate-own-state-direction">Which way is the player told to change the state?</a> | `weaker` | `stronger`, `hide` |
 | Regulate your own state | <a href="tasks/vocabulary.html#rule-regulate-own-state-method">By what method is the player told to change the state?</a> | `reinterpret` | `distract`, `keep_still`, `choose_exposure`, `not_named` |
 | Answer a questionnaire | <a href="tasks/vocabulary.html#rule-answer-questionnaire-about">What is the questionnaire about?</a> | `set_by_questionnaire` | `self_now`, `self_in_general`, `another_person`, `task_or_material`, `opinions` |

@@ -1104,8 +1104,8 @@
     {
       "game_type": "keep_control",
       "name": "Keep control",
-      "what_the_player_does": "The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change.",
-      "boundary": "While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action.",
+      "what_the_player_does": "The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, their own balance - as conditions change.",
+      "boundary": "While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action. If the player plays a fast game or sport with several jobs going together, the game is Play an action game or sport.",
       "rules": [
         {
           "rule": "controlled_thing",
@@ -1123,10 +1123,6 @@
             {
               "value": "cursor",
               "definition": "A cursor or other mark on a display that the player moves with a control."
-            },
-            {
-              "value": "game_character",
-              "definition": "A character or craft in a video game."
             }
           ]
         },
@@ -1168,12 +1164,65 @@
               "definition": "The player follows something that moves, such as a lead vehicle kept at a fixed distance or a target tracked with a cursor."
             },
             {
-              "value": "hazards_and_goals",
+              "value": "reach_target",
+              "definition": "The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_type": "play_action_game",
+      "name": "Play an action game or sport",
+      "what_the_player_does": "The player plays a fast game or sport in which things happen without a break and the player must see, decide and act at once: steering a character while hitting and avoiding things in a video game, or returning the ball in a racket sport.",
+      "boundary": "Several jobs go on together, and the player chooses what to do from moment to moment. What is recorded is the play as a whole or events in it, such as a hit, a kill or a win. The game may be a commercial one or one built for a study. It may be played in a laboratory or where it is ordinarily played, with a wearable recorder; the place does not change the game. If the player keeps one thing on course and that is the measure, the game is Keep control. A game of moves taken in turn, where the choice of move is the measure, is Play an economic game. A slow game of thought, such as chess, is not this game.",
+      "rules": [
+        {
+          "rule": "acts_through",
+          "question": "What does the player act through?",
+          "default": "game_character",
+          "values": [
+            {
+              "value": "game_character",
+              "definition": "A character or craft in a video game."
+            },
+            {
+              "value": "own_body",
+              "definition": "The player's own body, as in a sport."
+            }
+          ]
+        },
+        {
+          "rule": "opponent",
+          "question": "Who or what does the player play against?",
+          "default": "program",
+          "values": [
+            {
+              "value": "program",
+              "definition": "Whatever the game or a machine puts in the way: hazards, targets, opponents run by the program, a ball machine."
+            },
+            {
+              "value": "human",
+              "definition": "One or more other people."
+            }
+          ]
+        },
+        {
+          "rule": "aim",
+          "question": "What is the player trying to do?",
+          "default": "avoid_and_collect",
+          "values": [
+            {
+              "value": "avoid_and_collect",
               "definition": "The scene holds things to avoid and things to collect or hit, and the player deals with them as they come."
             },
             {
-              "value": "reach_target",
-              "definition": "The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display."
+              "value": "defeat_opponent",
+              "definition": "The player tries to beat the other side: to score against the other side or to eliminate it."
+            },
+            {
+              "value": "keep_play_going",
+              "definition": "The player tries to keep the play going, as in returning each ball."
             }
           ]
         }
@@ -1510,7 +1559,7 @@
     },
     {
       "how": "throughout",
-      "definition": "The second game runs for the whole of the main game (holding fixation, a concurrent load)."
+      "definition": "The second game runs for the whole of the main game (a second target to locate, a concurrent load)."
     },
     {
       "how": "interleaved",
@@ -1821,6 +1870,7 @@
         "be_observed",
         "produce_movement",
         "keep_control",
+        "play_action_game",
         "navigate"
       ]
     }

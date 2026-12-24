@@ -175,7 +175,7 @@
               "quote": "The distance between vehicles was indicated by a coloured circle next to the speedometer, which was green for distances under 20 m and otherwise yellow."
             }
           ],
-          "reasoning": "The definition of moving_target names a lead vehicle kept at a fixed distance, which is this task. The sudden braking of the lead car is a change in the thing followed, not something that pushes the participant's own car off course, so disturbances was weighed and not chosen. The sharp curves and oncoming traffic make the drive demanding but are not things to collect or hit, so hazards_and_goals was not chosen either."
+          "reasoning": "The definition of moving_target names a lead vehicle kept at a fixed distance, which is this task. The sudden braking of the lead car is a change in the thing followed, not something that pushes the participant's own car off course, so disturbances was weighed and not chosen. The sharp curves and oncoming traffic make the drive demanding but are not a challenge that a value of the rule names."
         }
       },
       "answers": [],

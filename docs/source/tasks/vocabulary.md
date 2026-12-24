@@ -26,7 +26,8 @@ own anchor, which the task pages link to. The source files are
 | <span id="game-experience-passively"></span>`experience_passively` | Experience passively | The player takes in what is presented without making a conscious judgment or choice about it; the player's reaction is measured rather than reported by the player. | No conscious judgment or choice about what is presented is asked while it runs, and no answer is scored against a correct one as a main measure. A report that was not announced may follow. When the player is told in advance that a judgment or report will be asked, at the end or on each item, the game is not Experience passively. A second job done meanwhile is a combined game. |
 | <span id="game-undergo-conditioning"></span>`undergo_conditioning` | Undergo conditioning | The player is given a cue or a setting that is followed, time after time, by a pleasant or unpleasant event such as food or a shock, and comes to react to the cue as a sign that the event is coming; that reaction is measured rather than reported by the player. | The event comes whatever the player does. If the player can act to get the event or to avoid the event, the game is Choose for a payoff. There is always a cue or a setting that goes with the event; an event given with no cue is not this game. If the player is also asked for a rating, such as how likely the event is, the game is still Undergo conditioning, and the rating is recorded as an extra answer. |
 | <span id="game-navigate"></span>`navigate` | Find the way | The player moves through a space to reach a goal. | The path through the space is the measure. |
-| <span id="game-keep-control"></span>`keep_control` | Keep control | The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change. | While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action. |
+| <span id="game-keep-control"></span>`keep_control` | Keep control | The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, their own balance - as conditions change. | While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action. If the player plays a fast game or sport with several jobs going together, the game is Play an action game or sport. |
+| <span id="game-play-action-game"></span>`play_action_game` | Play an action game or sport | The player plays a fast game or sport in which things happen without a break and the player must see, decide and act at once: steering a character while hitting and avoiding things in a video game, or returning the ball in a racket sport. | Several jobs go on together, and the player chooses what to do from moment to moment. What is recorded is the play as a whole or events in it, such as a hit, a kill or a win. The game may be a commercial one or one built for a study. It may be played in a laboratory or where it is ordinarily played, with a wearable recorder; the place does not change the game. If the player keeps one thing on course and that is the measure, the game is Keep control. A game of moves taken in turn, where the choice of move is the measure, is Play an economic game. A slow game of thought, such as chess, is not this game. |
 | <span id="game-assess-own-state"></span>`assess_own_state` | Assess your own state | The player assesses how they are at this moment - what they feel or experience - and reports that state. | The answer is about the player's state now and cannot be checked against a correct value. Recalling one's life, judging when or how long something was, sensing a bodily signal that is recorded, and giving an opinion of an item are other games. |
 | <span id="game-regulate-own-state"></span>`regulate_own_state` | Regulate your own state | The player is told to change a state of their own - to make a feeling weaker or stronger, or to hide the feeling - by a method the experimenter names, usually while something that causes the feeling is presented; the state that results is rated by the player or measured. | The player is told to change a state of their own; if the player is asked only to look or to listen, the game is Experience passively. Trials on which the player is asked only to look, mixed in for comparison, are part of the same game. The player changes the state and does not only watch the state; if the player is asked to keep attention on their own body or mind, the game is Monitor yourself. If the player is asked to rate the state afterwards, the game is still Regulate your own state, and the rating is recorded as an extra answer. |
 | <span id="game-answer-questionnaire"></span>`answer_questionnaire` | Answer a questionnaire | The player is given a set questionnaire - about themselves, another person, the task or a topic - and answers each item in the fixed format of the questionnaire, with no time pressure and no answer that is correct. | The items belong to a set questionnaire and are answered as one block at the player's own pace; if the items are stimuli presented as trials of the experiment, such as faces rated one by one, the game is Respond under a rule. No item has a correct answer; a test with correct answers is not a questionnaire. A single rating asked during another game is not a questionnaire; that rating is recorded as an extra answer of the other game. |
@@ -493,7 +494,6 @@ Rules of the game type `keep_control`.
 | <span id="rule-keep-control-controlled-thing-own-body"></span>`own_body` | The player's own posture or gait, as in standing or walking on a narrow beam. |
 | <span id="rule-keep-control-controlled-thing-vehicle"></span>`vehicle` | A real or simulated vehicle that the player drives, flies or operates remotely, whether or not the seat moves. |
 | <span id="rule-keep-control-controlled-thing-cursor"></span>`cursor` | A cursor or other mark on a display that the player moves with a control. |
-| <span id="rule-keep-control-controlled-thing-game-character"></span>`game_character` | A character or craft in a video game. |
 
 <span id="rule-keep-control-controlled-dimensions"></span>**How many things, or quantities of one thing, does the player control at once?** Rule `controlled_dimensions`, default `one`.
 
@@ -510,8 +510,33 @@ Rules of the game type `keep_control`.
 | <span id="rule-keep-control-challenge-disturbances"></span>`disturbances` | Something pushes the controlled thing off course at times the player cannot predict, and the player corrects. |
 | <span id="rule-keep-control-challenge-sustained-disturbance"></span>`sustained_disturbance` | Something pushes the controlled thing off its usual course and stays on for a long period, such as treadmill belts set to different speeds; the player adapts to it, and after-effects show when it is removed. |
 | <span id="rule-keep-control-challenge-moving-target"></span>`moving_target` | The player follows something that moves, such as a lead vehicle kept at a fixed distance or a target tracked with a cursor. |
-| <span id="rule-keep-control-challenge-hazards-and-goals"></span>`hazards_and_goals` | The scene holds things to avoid and things to collect or hit, and the player deals with them as they come. |
 | <span id="rule-keep-control-challenge-reach-target"></span>`reach_target` | The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display. |
+
+### Play an action game or sport
+
+Rules of the game type `play_action_game`.
+
+<span id="rule-play-action-game-acts-through"></span>**What does the player act through?** Rule `acts_through`, default `game_character`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-action-game-acts-through-game-character"></span>`game_character` | A character or craft in a video game. |
+| <span id="rule-play-action-game-acts-through-own-body"></span>`own_body` | The player's own body, as in a sport. |
+
+<span id="rule-play-action-game-opponent"></span>**Who or what does the player play against?** Rule `opponent`, default `program`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-action-game-opponent-program"></span>`program` | Whatever the game or a machine puts in the way: hazards, targets, opponents run by the program, a ball machine. |
+| <span id="rule-play-action-game-opponent-human"></span>`human` | One or more other people. |
+
+<span id="rule-play-action-game-aim"></span>**What is the player trying to do?** Rule `aim`, default `avoid_and_collect`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-action-game-aim-avoid-and-collect"></span>`avoid_and_collect` | The scene holds things to avoid and things to collect or hit, and the player deals with them as they come. |
+| <span id="rule-play-action-game-aim-defeat-opponent"></span>`defeat_opponent` | The player tries to beat the other side: to score against the other side or to eliminate it. |
+| <span id="rule-play-action-game-aim-keep-play-going"></span>`keep_play_going` | The player tries to keep the play going, as in returning each ball. |
 
 ### Regulate your own state
 
@@ -965,7 +990,7 @@ The answers a task asks of the player, one line for each answer. A line starts w
 
 - Always: <a href="#game-respond-to-rule">Respond under a rule</a>; <a href="#game-study-then-test">Study, then be tested</a>; <a href="#game-choose-for-payoff">Choose for a payoff</a>; <a href="#game-play-economic-game">Play an economic game</a>; <a href="#game-decide-together">Decide together</a>; <a href="#game-solve-problem">Solve a puzzle</a>; <a href="#game-answer-questionnaire">Answer a questionnaire</a>; <a href="#game-assess-own-state">Assess your own state</a>.
 - Sometimes: <a href="#game-monitor-self">Monitor yourself</a> (when the rule `answer_asked` is not `none`); <a href="#game-recall-from-life">Recall from life</a>; <a href="#game-imagine-action">Imagine performing an action</a>.
-- Never: <a href="#game-experience-passively">Experience passively</a>; <a href="#game-undergo-conditioning">Undergo conditioning</a>; <a href="#game-regulate-own-state">Regulate your own state</a>; <a href="#game-hold-state">Hold a state</a>; <a href="#game-be-observed">Be observed</a>; <a href="#game-produce-movement">Make a movement</a>; <a href="#game-keep-control">Keep control</a>; <a href="#game-navigate">Find the way</a>.
+- Never: <a href="#game-experience-passively">Experience passively</a>; <a href="#game-undergo-conditioning">Undergo conditioning</a>; <a href="#game-regulate-own-state">Regulate your own state</a>; <a href="#game-hold-state">Hold a state</a>; <a href="#game-be-observed">Be observed</a>; <a href="#game-produce-movement">Make a movement</a>; <a href="#game-keep-control">Keep control</a>; <a href="#game-play-action-game">Play an action game or sport</a>; <a href="#game-navigate">Find the way</a>.
 
 ## Ways of combining games
 
@@ -974,7 +999,7 @@ How a second game is played alongside the main one.
 | Way | Definition |
 |---|---|
 | <span id="how-in-quick-succession"></span>`in_quick_succession` | The second game's stimulus follows the first's so closely that the two responses overlap. |
-| <span id="how-throughout"></span>`throughout` | The second game runs for the whole of the main game (holding fixation, a concurrent load). |
+| <span id="how-throughout"></span>`throughout` | The second game runs for the whole of the main game (a second target to locate, a concurrent load). |
 | <span id="how-interleaved"></span>`interleaved` | Trials of the two games alternate or are mixed. |
 | <span id="how-inserted"></span>`inserted` | The second game is placed inside each trial or between the phases of the main game. |
 | <span id="how-chained"></span>`chained` | The outcome of one game is the starting point of the next. |
