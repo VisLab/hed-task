@@ -13,10 +13,10 @@
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-interval-filler">What fills the interval?</a> | `nothing` | `distraction`, `interference_list`, `sleep` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-and-test">Are study and test separate?</a> | `separate` | `merged` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-retention-interval">How long is it held?</a> | `minutes` | `seconds`, `hours_or_days` |
-| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-studied-material">What is studied?</a> | `items` | `pairs`, `sequence_order`, `items_with_context`, `continuous_episode` |
+| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-studied-material">What is studied?</a> | `items` | `pairs`, `sequence_order`, `items_with_context`, `continuous_episode`, `sample_array` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-instruction">What is the player told to remember?</a> | `remember_all` | `remember_or_forget_by_cue`, `remember_cued_subset` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-job">What does the player do while studying?</a> | `view` | `incidental_judgment`, `self_reference_judgment` |
-| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-test-form">What form does the test take?</a> | `cued_recall` | `forced_choice`, `free_recall`, `serial_recall`, `old_new`, `old_new_remember_know`, `same_changed`, `source_attribution`, `content_question` |
+| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-test-form">What form does the test take?</a> | `cued_recall` | `forced_choice`, `free_recall`, `serial_recall`, `old_new`, `old_new_remember_know`, `same_changed`, `source_attribution`, `content_question`, `externalized_free_recall` |
 | Recall from life | <a href="tasks/vocabulary.html#rule-recall-from-life-what-is-recalled">What is the player asked to remember?</a> | `event` | `fact`, `event_or_fact` |
 | Recall from life | <a href="tasks/vocabulary.html#rule-recall-from-life-specific-event">Must the memory be of one particular event?</a> | `not_required` | `required` |
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-contingency-cue">Does a cue say which payoffs are in force?</a> | `none` | `per_trial_cue`, `change_signal` |

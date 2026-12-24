@@ -506,10 +506,11 @@
         },
         "task_io_device": {
           "value": [
-            "headphones"
+            "headphones",
+            "physiological_recording"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -522,7 +523,7 @@
               "quote": "detected occurrences of the ECG R-peaks (see Fig. 36 2a) in real \\me (see Electrocardiography (ECG) recording and online R-peak detec$on), around 37 which we \\med the presenta\\on of the tones."
             }
           ],
-          "reasoning": "Insert earphones are headphones. The fit is nearest because the online heart recording that triggers the tones has no value. How the participant gave the answer is not said, so no response device is listed."
+          "reasoning": "Insert earphones are headphones, and the electrocardiogram is read while the task runs: each detected beat sets when the tones sound. How the participant gave the answer is not said, so no response device is listed."
         },
         "trial_structure": {
           "value": [
@@ -883,23 +884,9 @@
             }
           ],
           "reasoning": "What is asked for is the participant's own percept, which changes while the stimulus stays the same."
-        },
-        {
-          "part": "facet",
-          "name": "task_io_device",
-          "proposed": "physiological_recording",
-          "description": "Equipment that records a bodily signal the task depends on, such as the heartbeat: here the electrocardiogram is read while the task runs and each detected beat sets when the tones sound. It is cand_facet__task_io_device__physiological_recording of data/vocabulary_candidates.json.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
-              "quote": "detected occurrences of the ECG R-peaks (see Fig. 36 2a) in real \\me (see Electrocardiography (ECG) recording and online R-peak detec$on), around 37 which we \\med the presenta\\on of the tones."
-            }
-          ],
-          "reasoning": "Without the recording the tones could not be placed in the heart cycle, so the equipment is part of the delivery and not only a measure."
         }
       ],
-      "game_model_limits": "The model says that the participant classifies a sequence, but not that the sequence supports either answer and that the report is of a percept (proposed value of rule_asks: report_percept). It does not say that each tone is timed by the participant's own heartbeat, which is the comparison the study makes; that is only under the manipulations and the proposed device value.",
+      "game_model_limits": "The model says that the participant classifies a sequence, but not that the sequence supports either answer and that the report is of a percept (proposed value of rule_asks: report_percept). It does not say that each tone is timed by the participant's own heartbeat, which is the comparison the study makes; the device value says that a bodily signal is recorded for the task, and only the manipulations say what the recording is used for.",
       "notes": "Not stated: the wording of the instructions, how the answer was given and on what device, any deadline, what starts the next trial, practice, breaks, and what the participant looked at. Timing: sequences last 10 seconds; for each trial tone durations are 1/8 and interstimulus intervals 1/4 of the median inter-beat interval (IBI) of the 10 preceding heart beats; low tones begin about 1/6 of the IBI after an R-peak in the systole condition and at the opposite phase in the diastole condition. The paper also ran 1000 simulated trials of each condition in a computational model; they are not a task. Datasets: the data statement of the paper names OpenNeuro ds007949 (version 1.0.0) only and does not mention ds007895. The two datasets have the same name and authors, and their participants.tsv files list the same 22 participants with the same age, sex, handedness and remarks, so they look like two uploads of one study (inferred; neither the paper nor the dataset files say so) and should not be pooled as different people. The paper does not give the task labels."
     },
     {
@@ -1097,10 +1084,11 @@
         },
         "stimulus_type": {
           "value": [
-            "tones"
+            "tones",
+            "bodily_signal"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1113,7 +1101,7 @@
               "quote": "In a heartbeat discrimina\\on task, par\\cipants are asked to 10 judge whether a s\\mulus is synchronous to or delayed rela\\ve to the sensa\\on of their heartbeat."
             }
           ],
-          "reasoning": "The fit is nearest because the heartbeat, the other half of the comparison, has no value."
+          "reasoning": "Tones are played, and the participant judges them against their own heartbeat, which is the other half of the comparison."
         },
         "emotional_aspect": {
           "value": [],
@@ -1138,10 +1126,11 @@
         },
         "task_io_device": {
           "value": [
-            "headphones"
+            "headphones",
+            "physiological_recording"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1154,7 +1143,7 @@
               "quote": "detected occurrences of the ECG R-peaks (see Fig. 36 2a) in real \\me (see Electrocardiography (ECG) recording and online R-peak detec$on), around 37 which we \\med the presenta\\on of the tones."
             }
           ],
-          "reasoning": "The earphones and the heart recording are described with the main task, whose tone timing this task repeats. The fit is nearest because the online heart recording has no value. The response device is not said."
+          "reasoning": "The earphones and the heart recording are described with the main task, whose tone timing this task repeats; the recorded heartbeat times the tones while the task runs. The response device is not said."
         },
         "trial_structure": {
           "value": [
@@ -1405,37 +1394,8 @@
         "EEG (one channel at Fz, reference on the left mastoid, ground on the right mastoid, 20,000 Hz, for the frequency-following response)",
         "ECG (Lead II, on the same amplifier, with R-peaks detected online)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet",
-          "name": "stimulus_type",
-          "proposed": "bodily_signal",
-          "description": "A signal from inside the participant's own body, such as the heartbeat, that the participant is asked to judge. It is cand_facet__stimulus_type__bodily_signal of data/vocabulary_candidates.json.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
-              "quote": "In a heartbeat discrimina\\on task, par\\cipants are asked to 10 judge whether a s\\mulus is synchronous to or delayed rela\\ve to the sensa\\on of their heartbeat."
-            }
-          ],
-          "reasoning": "The heartbeat is half of what is compared."
-        },
-        {
-          "part": "facet",
-          "name": "task_io_device",
-          "proposed": "physiological_recording",
-          "description": "Equipment that records a bodily signal the task depends on, such as the heartbeat: here the electrocardiogram is read while the task runs and each detected beat sets when the tones sound. It is cand_facet__task_io_device__physiological_recording of data/vocabulary_candidates.json.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
-              "quote": "detected occurrences of the ECG R-peaks (see Fig. 36 2a) in real \\me (see Electrocardiography (ECG) recording and online R-peak detec$on), around 37 which we \\med the presenta\\on of the tones."
-            }
-          ],
-          "reasoning": "Without the recording the tones could not be placed in the heart cycle, so the equipment is part of the delivery and not only a measure."
-        }
-      ],
-      "game_model_limits": "The model does not say which phases of the heart cycle the two timings are, or that they are set as fractions of each participant's inter-beat interval to match the main task. The heartbeat has no value as a stimulus type and the online heart recording none as a device.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The model does not say which phases of the heart cycle the two timings are, or that they are set as fractions of each participant's inter-beat interval to match the main task.",
       "notes": "Not stated: which of the two timings counts as in time, the wording of the instructions, how participants were kept from feeling for a pulse, how the answer was given, any deadline, feedback, practice, and whether participants had been told by then why the heart was recorded. Timing: tones play for 10 seconds, with the same cardiac onsets and tone durations as the low tones of the main task. Datasets: the data statement of the paper names OpenNeuro ds007949 (version 1.0.0) only and does not mention ds007895. The two datasets have the same name and authors, and their participants.tsv files list the same 22 participants with the same age, sex, handedness and remarks, so they look like two uploads of one study (inferred; neither the paper nor the dataset files say so) and should not be pooled as different people. The paper does not give the task labels."
     }
   ]

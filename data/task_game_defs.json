@@ -365,6 +365,10 @@
             {
               "value": "continuous_episode",
               "definition": "One continuous story, talk or film, taken in as a whole. Words, pictures or sentences presented one at a time are `items`."
+            },
+            {
+              "value": "sample_array",
+              "definition": "A display of several items at their places, held as a whole to be compared with a later display."
             }
           ]
         },
@@ -446,6 +450,10 @@
             {
               "value": "content_question",
               "definition": "Answer a question about the content of the material: what happened, what was said, who did what. The answer may be open, yes or no, or picked from alternatives. Picking the studied item from a set is `forced_choice`, and saying whether an item was studied is `old_new`."
+            },
+            {
+              "value": "externalized_free_recall",
+              "definition": "Free recall in which the player says every word that comes to mind, including words the player believes to be wrong."
             }
           ]
         }

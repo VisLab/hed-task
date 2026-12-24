@@ -770,11 +770,10 @@ Vogel, E. K., & Machizawa, M. G. (2004). Neural activity predicts individual dif
 
 - Game type: Study, then be tested
 - Catalog: variant of [Change Detection Task](../tasks/hedtsk_change_detection.md), variant *Change Detection with Filtering*
-- Rules: cycles: one; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: items (nearest value); study instruction: remember cued subset; study job: view; test form: same changed
+- Rules: cycles: one; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: sample array; study instruction: remember cued subset; study job: view; test form: same changed
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: shapes, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials
-- Not in the vocabulary (proposed): `sample_array` (rule studied_material)
-- Game model limits: What is held is a whole display of colored squares at their places, compared with a second display, and the model can only say it as items, the nearest value (proposed value of the rule studied_material: sample_array). One entry covers four experiments that differ only in the number of squares.
+- Game model limits: One entry covers four experiments that differ only in the number of squares.
 
 ### Onton, Delorme and Makeig (2005)
 

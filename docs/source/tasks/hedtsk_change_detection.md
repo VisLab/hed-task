@@ -19,7 +19,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
 - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
 - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+- Studied material: Depends on the variation
 - Study instruction: Depends on the variation
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: Depends on the variation
@@ -68,6 +68,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-change-detection-with-filtering"></span>Change Detection with Filtering
   - The array holds items of two kinds, marked by a feature such as color, and the participant is told to remember only one kind, such as the red bars and not the blue ones. The participant presses a key to say whether one of the items to be remembered changed.
   - - Compares: Arrays with items to ignore against arrays with only items to remember, in the accuracy of detecting a change.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sample-array">sample array</a>
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-cued-subset">remember cued subset</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
@@ -75,6 +76,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-color-square-change-detection"></span>Color Square Change Detection
   - A few colored squares flash on the screen and disappear. After a blank pause of about a second they return, and on half the trials one of them has changed color. The participant presses a key to say whether anything changed.
   - - Compares: Arrays in which one square changed against arrays that stayed the same, at different numbers of squares.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sample-array">sample array</a>
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
@@ -82,6 +84,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-continuous-report-precision"></span>Continuous Report / Precision
   - One place in the array is probed and the participant reproduces the remembered color on a continuous scale such as a color wheel, instead of judging whether it changed.
   - - Compares: Errors of the reproduced color at different numbers of items, as a measure of precision.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a place on a continuous scale, asked later; the player is told beforehand.
@@ -89,6 +92,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-single-probe-change-detection"></span>Single-Probe Change Detection
   - After the pause only one square comes back, at one of the original places, and the participant presses a key to say whether that square is the same color as before.
   - - Compares: Probed squares that changed against probed squares that stayed the same.
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.

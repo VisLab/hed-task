@@ -17,9 +17,9 @@
       "candidate_id": "cand_facet__stimulus_type__bodily_signal",
       "kind": "facet_value",
       "definition": "A signal from inside the participant's own body, such as the heartbeat; the modality `somatic` records it.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "Used by the 2026-11-07 coding; not in the facet vocabulary (decisions 5b, 5c).",
+      "discussion": "Promoted on 2026-12-24 as the `stimulus_type` value `bodily_signal`: the heartbeat discrimination task of the paper model Veillette 2026 is the second task, and four forms of the Interoceptive Detection Task have it. Before that: Used by the 2026-11-07 coding; not in the facet vocabulary (decisions 5b, 5c).",
       "seen_in": [
         "Heartbeat Detection Task"
       ],
@@ -53,9 +53,9 @@
       "candidate_id": "cand_facet__task_io_device__physiological_recording",
       "kind": "facet_value",
       "definition": "Equipment that records a bodily signal the task depends on, such as the heartbeat.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "Used by the 2026-11-07 coding; not in the facet vocabulary (decisions 5b, 5c).",
+      "discussion": "Promoted on 2026-12-24 as the `task_io_device` value `physiological_recording`, for a recording that the task uses while it runs: two entries of the paper model Veillette 2026 and the heartbeat discrimination form of the Interoceptive Detection Task have it. A recording that is only a measurement is not this value, so two catalog forms that cited the candidate did not get it. Before that: Used by the 2026-11-07 coding; not in the facet vocabulary (decisions 5b, 5c).",
       "seen_in": [
         "Heartbeat Detection Task"
       ],
@@ -2518,9 +2518,9 @@
       "candidate_id": "cand_study_then_test__studied_material__sample_array",
       "kind": "rule_value",
       "definition": "A display to compare against a moment later.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-24 as the `studied_material` value `sample_array`: the paper model Vogel 2004 is the second task, and the original form and the filtering form of the Change Detection Task have it.",
       "seen_in": [
         "Change Detection Task"
       ],
@@ -2638,9 +2638,9 @@
       "candidate_id": "cand_study_then_test__test_form__externalized_free_recall",
       "kind": "rule_value",
       "definition": "Externalized free recall. For Free Recall Task / Externalized Free Recall.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-24 as the `test_form` value `externalized_free_recall`: an entry of the paper model Kahana 2024 is the second task, and the catalog form Externalized Free Recall has it.",
       "seen_in": [
         "Free Recall Task :: Externalized Free Recall"
       ],

@@ -4288,9 +4288,9 @@
           "reasoning": "At study each word was read and said aloud after a wait, without knowing a test would come. incidental_judgment covers only a judgment, and view allows no job; no value fits (see not_in_vocabulary)."
         },
         "test_form": {
-          "value": "free_recall",
+          "value": "externalized_free_recall",
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -4298,7 +4298,7 @@
               "quote": "At the start of session six, subjects received a surprise free recall task in which they were instructed to recall as many words as possible from the previous sessions in any order, while also vocalizing any additional words that come to mind in their attempt to recall these items"
             }
           ],
-          "reasoning": "Recall in any order, under externalized instructions: subjects also say any other word that comes to mind. free_recall does not say the externalized instruction (see not_in_vocabulary)."
+          "reasoning": "Recall in any order, under externalized instructions: subjects also say any other word that comes to mind."
         }
       },
       "answers": [
@@ -4824,23 +4824,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "rule",
-          "name": "test_form",
-          "proposed": "externalized_free_recall",
-          "description": "Free recall in which the player says every word that comes to mind, including ones believed wrong. Candidate cand_study_then_test__test_form__externalized_free_recall in data/vocabulary_candidates.json; the catalog variant Externalized Free Recall and PEERS Experiment 3 use it too.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 5",
-              "quote": "At the start of session six, subjects received a surprise free recall task in which they were instructed to recall as many words as possible from the previous sessions in any order, while also vocalizing any additional words that come to mind in their attempt to recall these items"
-            }
-          ],
-          "reasoning": ""
         }
       ],
-      "game_model_limits": "Three answers have no value: the study instruction (the words were not to be remembered), the study job (reading aloud without expecting a test) and the externalized form of recall, which free_recall gives only as the nearest value. The rule cycles is nearest because the words were said once before and are now tested again; that only the first of the five tests was a surprise is said in the reasoning of the answer.",
+      "game_model_limits": "Two answers have no value: the study instruction (the words were not to be remembered) and the study job (reading aloud without expecting a test). The rule cycles is nearest because the words were said once before and are now tested again; that only the first of the five tests was a surprise is said in the reasoning of the answer.",
       "notes": "Not stated in the paper: the number of days between sessions, whether a rejection key was used as in Experiment 3 (the paper says only that additional words were vocalized), and whether subjects expected the recall from session 7 on. The model has one entry for this test and a separate one for the final free recall of Experiments 1-3: here the words were read aloud singly in earlier sessions without an instruction to remember, the delay spans sessions, and the recall is externalized, while there the words were studied as lists for recall in the same session. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only. Timing: response deadline 10 min recall period; study to test from the previous session(s); the time between sessions is not stated since the words were last read."
     }
   ]

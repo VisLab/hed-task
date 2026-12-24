@@ -180,6 +180,7 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-studied-material-sequence-order"></span>`sequence_order` | A sequence whose order must be kept. |
 | <span id="rule-study-then-test-studied-material-items-with-context"></span>`items_with_context` | Items together with where or how each was presented. |
 | <span id="rule-study-then-test-studied-material-continuous-episode"></span>`continuous_episode` | One continuous story, talk or film, taken in as a whole. Words, pictures or sentences presented one at a time are `items`. |
+| <span id="rule-study-then-test-studied-material-sample-array"></span>`sample_array` | A display of several items at their places, held as a whole to be compared with a later display. |
 
 <span id="rule-study-then-test-study-instruction"></span>**What is the player told to remember?** Rule `study_instruction`, default `remember_all`.
 
@@ -210,6 +211,7 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-test-form-same-changed"></span>`same_changed` | Say whether a display is the same as the one studied or has changed. |
 | <span id="rule-study-then-test-test-form-source-attribution"></span>`source_attribution` | Say where or how each item was studied. |
 | <span id="rule-study-then-test-test-form-content-question"></span>`content_question` | Answer a question about the content of the material: what happened, what was said, who did what. The answer may be open, yes or no, or picked from alternatives. Picking the studied item from a set is `forced_choice`, and saying whether an item was studied is `old_new`. |
+| <span id="rule-study-then-test-test-form-externalized-free-recall"></span>`externalized_free_recall` | Free recall in which the player says every word that comes to mind, including words the player believes to be wrong. |
 
 ### Recall from life
 
@@ -743,6 +745,7 @@ What kind of thing is shown, played or delivered: words, faces, tones, pictures,
 | <span id="facet-stimulus-type-imposed-movement"></span>`imposed_movement` | Movement imposed on the participant's body or on the surface that supports it: a push or pull, a tilt or rotation, a belt or platform that moves underfoot, a limb moved by a machine or by another person. What moves it is named by task_io_device. | No standard tag; catalog only. |
 | <span id="facet-stimulus-type-neuromodulation"></span>`neuromodulation` | Stimulation applied to the brain or a nerve directly, not through a sense organ: a magnetic pulse, a current through scalp or implanted electrodes, focused ultrasound. It may produce what the participant perceives or does, or disturb a brain region during the task. A current on the skin that is there to be felt is `electrical`. | No standard tag; catalog only. |
 | <span id="facet-stimulus-type-data-graphics"></span>`data_graphics` | A chart, plot, bar or gauge that shows numbers in graphic form: a pie chart of a share, a bar of accumulated earnings, a plot of the participant's own response force. | `Image` Nearest tag; HED has no item for a chart or a graph. |
+| <span id="facet-stimulus-type-bodily-signal"></span>`bodily_signal` | A signal from inside the participant's own body, such as the heartbeat, that the task asks the participant to attend to or to judge. | No standard tag; catalog only. The modality `somatic` says that the signal is felt through the body. |
 
 ### Emotional aspect
 
@@ -814,6 +817,7 @@ The equipment the task is delivered on and the response is collected through: th
 | <span id="facet-task-io-device-stationary-movement-device"></span>`stationary_movement_device` | A machine on which the participant walks, runs, climbs, pedals or rows while staying in one place: a treadmill, a stair stepper, an elliptical trainer, a stationary bicycle. It may be driven by a motor or moved by the participant, and it may also record the steps or the effort. | No standard tag for the device; when it is a treadmill, HED's On-treadmill says the participant is on one. |
 | <span id="facet-task-io-device-body-moving-device"></span>`body_moving_device` | A machine that moves, pushes or pulls the participant's body or a limb: a powered exoskeleton, a motion platform under the seat, cables or a platform that disturb balance, a robot arm that moves or resists the hand, a rotating chair. A machine on which the participant moves themselves is `stationary_movement_device`. | No standard tag for the class; a motion platform has HED's Motion-platform. |
 | <span id="facet-task-io-device-light-source"></span>`light_source` | A lamp, an LED or a flash unit whose light is itself the stimulus or signal, as against an image on a display: a flickering LED, a photic stimulation lamp, a coloured room light, a signal light on a panel. | No standard tag found for a lamp or LED as a device. |
+| <span id="facet-task-io-device-physiological-recording"></span>`physiological_recording` | Equipment that records a bodily signal the task depends on while the task runs, such as an electrocardiogram whose beats time the stimuli. A recording that the task does not use while it runs is a measurement and not a device of the task. | No standard tag; catalog only. |
 
 ### Trial structure
 

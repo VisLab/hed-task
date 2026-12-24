@@ -512,12 +512,12 @@ Base game `study_then_test[retention_interval=seconds,studied_material=pairs]`. 
 
 ### [Change Detection](hedtsk_change_detection.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=same_changed]`. *How long is it held?* The material is held for seconds. *What form does the test take?* Say whether a display is the same as the one studied or has changed.
+Base game `study_then_test[retention_interval=seconds,studied_material=sample_array,test_form=same_changed]`. *How long is it held?* The material is held for seconds. *What is studied?* A display of several items at their places, held as a whole to be compared with a later display. *What form does the test take?* Say whether a display is the same as the one studied or has changed.
 
 - <a href="hedtsk_change_detection.html#variation-color-square-change-detection">Color Square Change Detection</a>
-- <a href="hedtsk_change_detection.html#variation-single-probe-change-detection">Single-Probe Change Detection</a>
+- <a href="hedtsk_change_detection.html#variation-single-probe-change-detection">Single-Probe Change Detection</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a> (base: sample array)
 - <a href="hedtsk_change_detection.html#variation-change-detection-with-filtering">Change Detection with Filtering</a> - another game: study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-cued-subset">remember cued subset</a> (base: remember all)
-- <a href="hedtsk_change_detection.html#variation-continuous-report-precision">Continuous Report / Precision</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a> (base: same changed)
+- <a href="hedtsk_change_detection.html#variation-continuous-report-precision">Continuous Report / Precision</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a> (base: sample array); test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a> (base: same changed)
 
 ### [Delayed Match-to-Sample](hedtsk_delayed_match_to_sample.md)
 
@@ -547,7 +547,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=free_recall]`. *
 - <a href="hedtsk_free_recall.html#variation-immediate-free-recall">Immediate Free Recall</a>
 - <a href="hedtsk_free_recall.html#variation-delayed-free-recall-dfr">Delayed Free Recall (DFR)</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a> (base: nothing)
 - <a href="hedtsk_free_recall.html#variation-final-free-recall">Final Free Recall</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
-- <a href="hedtsk_free_recall.html#variation-externalized-free-recall">Externalized Free Recall</a>
+- <a href="hedtsk_free_recall.html#variation-externalized-free-recall">Externalized Free Recall</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-externalized-free-recall">externalized free recall</a> (base: free recall)
 - <a href="hedtsk_free_recall.html#variation-ravlt">RAVLT</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
 - <a href="hedtsk_free_recall.html#variation-recognition-trial">Recognition Trial</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
 - <a href="hedtsk_free_recall.html#variation-shortened-ravlt">Shortened RAVLT</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)

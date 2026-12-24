@@ -9,7 +9,7 @@ The participant studies a list of items, usually words, shown one at a time, and
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: The participant studies a list of items shown one at a time. They then recall as many items as they can, in any order, with no cue. Optional: a task fills the time before recall, or the participant is asked unannounced to recall the items of every list at the end. Optional: the same list is recalled several times in succession without being studied again.
@@ -93,6 +93,7 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-externalized-free-recall">externalized free recall</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand. Every word that comes to mind.
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand. Whether the participant flags the word as one that was not in the list.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
@@ -178,7 +179,7 @@ Every variation listed here also has, beyond the base form:
 - [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Immediate free recall of word lists with encoding tasks (PEERS Experiments 1-3): new variant; 10 differences (draft model)
 - [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Final free recall of all lists of the session (PEERS Experiments 1-3): the variant "Final Free Recall"; 9 differences (draft model)
 - [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Delayed free recall of word lists (PEERS Experiment 4): the variant "Delayed Free Recall (DFR)"; 8 differences (draft model)
-- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Long-delay final free recall (PEERS Experiment 5): new variant; 8 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Long-delay final free recall (PEERS Experiment 5): new variant; 9 differences (draft model)
 
 ## Key references
 

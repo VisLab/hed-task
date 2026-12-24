@@ -204,9 +204,9 @@
           "reasoning": ""
         },
         "studied_material": {
-          "value": "items",
+          "value": "sample_array",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -214,7 +214,7 @@
               "quote": "The colour of one square in the test array was different from the corresponding item in the memory array in 50% of trials; the colours of the two arrays were identical on the remaining trials."
             }
           ],
-          "reasoning": "What is kept is a whole display of colored squares at their places, to be compared with a second display; a change is a new color at one place. items, single items such as words or pictures, is the closest value and the catalog's base form uses it, but it does not say that the array as a layout is the material. The register already has the idea as a candidate; see not_in_vocabulary."
+          "reasoning": "What is kept is a whole display of colored squares at their places, to be compared with a second display; a change is a new color at one place."
         },
         "study_instruction": {
           "value": "remember_cued_subset",
@@ -842,23 +842,8 @@
       "recording": [
         "ERPs from 22 standard electrode sites (international 10/20 system); trials with blinks or eye movements larger than about 1 degree rejected"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "studied_material",
-          "proposed": "sample_array",
-          "description": "A display of several items at their places, held as a whole to be compared with a later display; a change can be at any place. Same idea as register candidate cand_study_then_test__studied_material__sample_array (seen in the Change Detection Task). Another task in the class: delayed match-to-sample with a multi-item spatial sample.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods",
-              "quote": "The colour of one square in the test array was different from the corresponding item in the memory array in 50% of trials; the colours of the two arrays were identical on the remaining trials."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "What is held is a whole display of colored squares at their places, compared with a second display, and the model can only say it as items, the nearest value (proposed value of the rule studied_material: sample_array). One entry covers four experiments that differ only in the number of squares.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "One entry covers four experiments that differ only in the number of squares.",
       "notes": "One task entry for the four experiments, because the task, the rules and the stimuli are the same and only the set sizes differ; each experiment is a session. The trial timeline (cue duration, cue-to-array interval, memory array duration, exact retention interval, test array duration, intertrial interval) is in Fig. 1a, which the extracted text does not contain; the text gives only 'one second later'. Not stated in the text: whether set sizes and cued sides were mixed or blocked and in what proportions; what a 'condition' is in '240 trials per condition'; whether the changed square was always on the cued side; whether participants were told to keep their eyes on the fixation cross (eye movements were grounds for rejecting a trial); practice, feedback, response deadline, speed or accuracy emphasis, payment; whether the same participants took part in several experiments; the display and response equipment; reference and filter settings (the paper points to its standard procedures, ref. 30). No supplementary information for this letter was saved. No dataset was used. Timing: study to test about 1 s (from the memory array to the test array)."
     }
   ]

@@ -408,6 +408,12 @@
             "Image"
           ],
           "hed_note": "Nearest tag; HED has no item for a chart or a graph."
+        },
+        {
+          "value": "bodily_signal",
+          "definition": "A signal from inside the participant's own body, such as the heartbeat, that the task asks the participant to attend to or to judge.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only. The modality `somatic` says that the signal is felt through the body."
         }
       ]
     },
@@ -676,6 +682,12 @@
           "definition": "A lamp, an LED or a flash unit whose light is itself the stimulus or signal, as against an image on a display: a flickering LED, a photic stimulation lamp, a coloured room light, a signal light on a panel.",
           "hed_tags": [],
           "hed_note": "No standard tag found for a lamp or LED as a device."
+        },
+        {
+          "value": "physiological_recording",
+          "definition": "Equipment that records a bodily signal the task depends on while the task runs, such as an electrocardiogram whose beats time the stimuli. A recording that the task does not use while it runs is a measurement and not a device of the task.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
         }
       ]
     },

@@ -64,6 +64,7 @@ What is the stimulus made of?
 - <a href="vocabulary.html#facet-stimulus-type-imposed-movement">imposed movement</a>: no task's base form; variants: <a href="hedtsk_motor_imagery.html#variation-imagined-walking-with-an-exoskeleton">Motor Imagery Task: Imagined Walking with an Exoskeleton</a>
 - <a href="vocabulary.html#facet-stimulus-type-neuromodulation">neuromodulation</a>: no task's base form; variants: <a href="hedtsk_intentional_binding.html#variation-involuntary-action-control-tms">Intentional Binding Task: Involuntary Action Control (TMS)</a>, <a href="hedtsk_sensory_masking.html#variation-tms-evoked-phosphene-detection">Sensory Masking Task: TMS-Evoked Phosphene Detection</a>
 - <a href="vocabulary.html#facet-stimulus-type-data-graphics">data graphics</a>: no task's base form
+- <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily signal</a>: no task's base form; variants: <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-counting-schandry">Interoceptive Detection Task: Heartbeat Counting (Schandry)</a>, <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-discrimination-whitehead">Interoceptive Detection Task: Heartbeat Discrimination (Whitehead)</a>, <a href="hedtsk_interoceptive_detection.html#variation-confidence-accuracy-paradigm">Interoceptive Detection Task: Confidence-Accuracy Paradigm</a>, <a href="hedtsk_interoceptive_detection.html#variation-interoceptive-attention-manipulation">Interoceptive Detection Task: Interoceptive Attention Manipulation</a>
 
 ## Emotional aspect
 
@@ -119,6 +120,7 @@ What equipment delivers the task and collects the response?
 - <a href="vocabulary.html#facet-task-io-device-stationary-movement-device">stationary movement device</a>: no task's base form
 - <a href="vocabulary.html#facet-task-io-device-body-moving-device">body moving device</a>: no task's base form; variants: <a href="hedtsk_motor_imagery.html#variation-imagined-walking-with-an-exoskeleton">Motor Imagery Task: Imagined Walking with an Exoskeleton</a>
 - <a href="vocabulary.html#facet-task-io-device-light-source">light source</a>: no task's base form
+- <a href="vocabulary.html#facet-task-io-device-physiological-recording">physiological recording</a>: no task's base form; variants: <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-discrimination-whitehead">Interoceptive Detection Task: Heartbeat Discrimination (Whitehead)</a>
 
 ## Trial structure
 

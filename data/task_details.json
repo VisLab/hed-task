@@ -3332,7 +3332,6 @@
       "set_size"
     ],
     "candidates": [
-      "cand_study_then_test__studied_material__sample_array",
       "cand_setting__number_of_changes"
     ],
     "variants": [
@@ -3346,7 +3345,7 @@
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "seconds",
-          "studied_material": "items",
+          "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
           "test_form": "same_changed"
@@ -3439,7 +3438,7 @@
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "seconds",
-          "studied_material": "items",
+          "studied_material": "sample_array",
           "study_instruction": "remember_cued_subset",
           "study_job": "view",
           "test_form": "same_changed"
@@ -12410,7 +12409,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "externalized_free_recall"
         },
         "answers": [
           {
@@ -12451,9 +12450,6 @@
         "hed_process_ids": [
           "hed_semantic_processing",
           "hed_rehearsal"
-        ],
-        "candidates": [
-          "cand_study_then_test__test_form__externalized_free_recall"
         ]
       },
       {
@@ -49026,9 +49022,7 @@
     },
     "task_facets": {},
     "candidates": [
-      "cand_report_on_self__report_of__internal_bodily_event",
-      "cand_facet__stimulus_type__bodily_signal",
-      "cand_facet__task_io_device__physiological_recording"
+      "cand_report_on_self__report_of__internal_bodily_event"
     ],
     "variants": [
       {
@@ -49055,6 +49049,9 @@
         "task_facets": {
           "stimulus_modality": [
             "somatic"
+          ],
+          "stimulus_type": [
+            "bodily_signal"
           ],
           "task_io_device": [
             "keys_or_buttons",
@@ -49097,12 +49094,14 @@
             "auditory"
           ],
           "stimulus_type": [
-            "tones"
+            "tones",
+            "bodily_signal"
           ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons",
-            "headphones"
+            "headphones",
+            "physiological_recording"
           ],
           "trial_structure": [
             "fixed_time_trials"
@@ -49113,9 +49112,7 @@
           "hed_auditory_perception"
         ],
         "candidates": [
-          "cand_report_on_self__prompt__heartbeat_locked_tones",
-          "cand_facet__stimulus_type__bodily_signal",
-          "cand_facet__task_io_device__physiological_recording"
+          "cand_report_on_self__prompt__heartbeat_locked_tones"
         ]
       },
       {
@@ -49148,6 +49145,9 @@
         "task_facets": {
           "stimulus_modality": [
             "somatic"
+          ],
+          "stimulus_type": [
+            "bodily_signal"
           ],
           "task_io_device": [
             "keys_or_buttons",
@@ -49183,6 +49183,9 @@
             "auditory",
             "visual"
           ],
+          "stimulus_type": [
+            "bodily_signal"
+          ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons",
@@ -49197,9 +49200,6 @@
         "hed_process_ids": [
           "hed_auditory_perception",
           "hed_visual_perception"
-        ],
-        "candidates": [
-          "cand_facet__task_io_device__physiological_recording"
         ]
       },
       {
@@ -51322,7 +51322,6 @@
         },
         "material": "A rubber hand that is stroked in or out of time with the hidden hand and then threatened.",
         "candidates": [
-          "cand_facet__task_io_device__physiological_recording",
           "cand_experience_passively__phases__induction_then_threat_probe"
         ]
       }

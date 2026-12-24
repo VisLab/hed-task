@@ -75,7 +75,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What fills the interval?* | <a href="../tasks/vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a> (default) | nothing | inferred | Main text, experiment one: "so that we could observe the sustained electrophysiological response during the memory retention interval."<br>No stimulus or job during the retention interval is described; the interval is where the delay activity is measured. Fig. 1a, which would show the blank interval, is not in the extracted text. |
 | Rule: *Are study and test separate?* | <a href="../tasks/vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a> (default) | separate | stated | Main text, task description: "Memory was tested one second later with the presentation of a test array" |
 | Rule: *How long is it held?* | <a href="../tasks/vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a> | seconds | stated | Main text, task description: "Memory was tested one second later"<br>Main text, task description: "Memory was tested one second later with the presentation of a test array" |
-| Rule: *What is studied?* | <a href="../tasks/vocabulary.html#rule-study-then-test-studied-material-items">items</a> (default) (nearest value) | items | inferred | Methods: "The colour of one square in the test array was different from the corresponding item in the memory array in 50% of trials; the colours of the two arrays were identical on the remaining trials."<br>What is kept is a whole display of colored squares at their places, to be compared with a second display; a change is a new color at one place. items, single items such as words or pictures, is the closest value and the catalog's base form uses it, but it does not say that the array as a layout is the material. The register already has the idea as a candidate; see not_in_vocabulary. |
+| Rule: *What is studied?* | <a href="../tasks/vocabulary.html#rule-study-then-test-studied-material-sample-array">sample array</a> | sample array | inferred | Methods: "The colour of one square in the test array was different from the corresponding item in the memory array in 50% of trials; the colours of the two arrays were identical on the remaining trials."<br>What is kept is a whole display of colored squares at their places, to be compared with a second display; a change is a new color at one place. |
 | Rule: *What is the player told to remember?* | <a href="../tasks/vocabulary.html#rule-study-then-test-study-instruction-remember-cued-subset">remember cued subset</a> | remember cued subset | stated | Methods: "At the beginning of each trial, a central arrow cue instructed the subjects to remember the items in either the left or the right hemifield."<br>The arrow, shown before the array, says which half of the array to remember; the squares on the other side are to be left out. |
 | Rule: *What does the player do while studying?* | <a href="../tasks/vocabulary.html#rule-study-then-test-study-job-view">view</a> (default) | view | inferred | The squares are only viewed and remembered; nothing else is done with them. |
 | Rule: *What form does the test take?* | <a href="../tasks/vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a> | same changed | stated | Main text, task description: "Subjects pressed one of two buttons to indicate whether the two arrays were identical or different." |
@@ -146,15 +146,9 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** ERPs from 22 standard electrode sites (international 10/20 system); trials with blinks or eye movements larger than about 1 degree rejected
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| rule studied_material | `sample_array` | A display of several items at their places, held as a whole to be compared with a later display; a change can be at any place. Same idea as register candidate cand_study_then_test__studied_material__sample_array (seen in the Change Detection Task). Another task in the class: delayed match-to-sample with a multi-item spatial sample. | Methods: "The colour of one square in the test array was different from the corresponding item in the memory array in 50% of trials; the colours of the two arrays were identical on the remaining trials." |
-
 ### Game model limits
 
-What is held is a whole display of colored squares at their places, compared with a second display, and the model can only say it as items, the nearest value (proposed value of the rule studied_material: sample_array). One entry covers four experiments that differ only in the number of squares.
+One entry covers four experiments that differ only in the number of squares.
 
 ### Notes
 
@@ -165,7 +159,6 @@ One task entry for the four experiments, because the task, the rules and the sti
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Lateralized visual change detection (cued hemifield): 3 answers are still `assumed`
-- Lateralized visual change detection (cued hemifield): 1 answers use the nearest value
 - Lateralized visual change detection (cued hemifield): 2 differences from hedvar_change_detection__change_detection_with_filtering
 - Lateralized visual change detection (cued hemifield):   facet stimulus_type: ['shapes', 'symbols'], catalog ['shapes']
 - Lateralized visual change detection (cued hemifield):   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
