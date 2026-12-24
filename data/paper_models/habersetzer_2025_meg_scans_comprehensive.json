@@ -59,9 +59,19 @@
           "source": "paper",
           "where": "Methods, acoustic stimulation",
           "quote": "scan of the head was acquired for each subject at the end of the MEG experiment or during an additional appointment"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Study Design, task-noise",
+          "quote": "two empty-room MEG recordings, each lasting approximately three minutes, were acquired at the beginning and end of the experiment"
+        },
+        {
+          "source": "paper",
+          "where": "Background & Summary",
+          "quote": "120 sentences in noise from the OLSA matrix test ( ≈10 min per participant)"
         }
       ],
-      "reasoning": "The order of the blocks is stated to be the same for everyone; the order given here and the lengths in the notes are those of the schematic, which gives about 2.5 hours in all. The order of the sentences within the OLSA recording was random.",
+      "reasoning": "The order of the blocks is stated to be the same for everyone; the order given here and the lengths in the notes are those of the schematic, which gives about 2.5 hours in all, except the 3 minutes of the empty-room recordings and the 10 minutes of the noisy sentences, which are from the text. The order of the sentences within the OLSA recording was random.",
       "parts": [
         {
           "what": "pure-tone audiogram, a hearing test before the MEG",
@@ -742,7 +752,7 @@
             "quote": "A brief, non-exhaustive overview of exemplary MEG datasets for passive listening tasks is presented in Table 1."
           }
         ],
-        "reasoning": "The paper describes presentation, timing and triggers for these sentences and no answer to them. The instruction to repeat the words is given for the threshold procedure before them, and a gap of little more than a second leaves hardly any time to repeat a sentence. The paper also places its dataset among passive listening datasets. If the participants were asked to repeat or remember the words here too, the game would be respond_to_rule or study_then_test."
+        "reasoning": "The paper describes presentation, timing and triggers for these sentences and no answer to them. The instruction to repeat the words is given for the threshold procedure before them. The gap is given as at least 1 s and is not said to wait for an answer. The list of behavioral data has the thresholds of the training and test lists and the percentage of correct audiobook answers, and nothing for these 120 sentences. The paper also places its dataset among passive listening datasets. If the participants were asked to repeat or remember the words here too, the game would be respond_to_rule or study_then_test."
       },
       "rules": {
         "instruction": {
@@ -910,7 +920,7 @@
               "quote": "Sentence presentation order was randomized, and individual sentence onsets were precisely triggered."
             }
           ],
-          "reasoning": "The sentences follow at a set gap, and each list of 20 has one level. That the lists were played one after another is read from the text on lists and from the schematic; the sentence order is also said to be randomized, and if that was across the lists the value would be interleaved_trials."
+          "reasoning": "The sentences follow at a set gap, and each list of 20 has one level. That the lists were played one after another is read from the text, which speaks of each list being presented at its level; the schematic names the six lists without showing their order. The sentence order is also said to be randomized, and if that was across the lists the value would be interleaved_trials."
         },
         "feedback": {
           "value": [],
@@ -1570,12 +1580,12 @@
         {
           "dataset_id": "on006468",
           "author_task_name": "audiobook1",
-          "note": "The main part of each recording, after the sweeps: one story in two runs. Whether the three questions after each run fall inside the recording is not stated. Sub-01 heard a preliminary version."
+          "note": "The main part of each recording, after the sweeps: one story in two runs. The three questions come after each recording and are not in it. Sub-01 heard a preliminary version."
         },
         {
           "dataset_id": "on006468",
           "author_task_name": "audiobook2",
-          "note": "The main part of each recording, after the sweeps: the other story in two runs. Whether the three questions after each run fall inside the recording is not stated. The recordings of sub-01 are withheld."
+          "note": "The main part of each recording, after the sweeps: the other story in two runs. The three questions come after each recording and are not in it. The recordings of sub-01 are withheld."
         }
       ],
       "summary": "The participant listens to two short stories by Edgar Allan Poe read in German, each about 20 minutes long and played in two parts, while looking at a fixation cross. After each part they answer three questions about what they heard.",
@@ -1975,9 +1985,9 @@
       "settings": [
         {
           "setting": "block_duration",
-          "value": "20",
-          "unit": "min per audiobook, approximately, in two parts",
-          "basis": "stated",
+          "value": "10",
+          "unit": "min per audiobook part, approximately (half of an audiobook of about 20 min; four parts)",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -1988,9 +1998,14 @@
               "source": "paper",
               "where": "Methods, Study Design, task-audiobook",
               "quote": "Each audiobook was divided into two parts for presentation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
             }
           ],
-          "reasoning": ""
+          "reasoning": "Each audiobook of about 20 minutes was divided into two parts, and the paper calls a part a block; the length of a single part is not given."
         },
         {
           "setting": "stimulus_intensity",
@@ -2217,7 +2232,7 @@
         }
       ],
       "game_model_limits": "The story is said only by the nearest value, items, and no value of test_form means a question about content. The questions only accompany a listening task whose analysed measure is the brain response, and the game type gives them more weight than the paper does. The model does not say that the sweeps come before the story in the same recording.",
-      "notes": "Timing: no times within a part are given; triggers were sent every second. Not stated in the paper: the instructions for listening, whether the questions were announced, their form, how they were put and answered, which story came first, and whether the questions are inside the MEG recording. The listening level is the long-term level of the audiobooks. Sub-01 heard slightly modified preliminary versions of the audiobooks."
+      "notes": "Timing: no times within a part are given; triggers were sent every second. Not stated in the paper: the instructions for listening, whether the questions were announced, their form, how they were put and answered, and which story came first. The listening level is the long-term level of the audiobooks. Sub-01 heard slightly modified preliminary versions of the audiobooks."
     }
   ]
 }

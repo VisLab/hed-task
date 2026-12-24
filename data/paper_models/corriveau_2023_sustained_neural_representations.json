@@ -135,7 +135,7 @@
             "quote": "our free recall paradigm required participants to actively generate representations of personally familiar people and places in the absence of any immediate visual stimuli reﬂecting those items."
           }
         ],
-        "reasoning": "The participant calls to mind a person or a place known from before the experiment, so life and not the experimenter supplied what is remembered; the experiment supplies only the name. The game type allows the memory to be held in mind while the recording runs. The other candidate is imagine_action with imagined_action thinking, because the instruction is also to visualize and nothing is asked about what was remembered. It was set aside because the boundary between the two games gives that one the future and the fictitious, while the thing pictured here is real, known and recalled. Instructions that asked only for a picture, with no word of recalling, would settle it the other way. That what is recalled is neither an event nor a fact is recorded under the rule what_is_recalled."
+        "reasoning": "The participant calls to mind a person or a place known from before the experiment, so life and not the experimenter supplied what is remembered; even the names used as cues came from the participant. The game type allows the memory to be held in mind while the recording runs. The other candidate is imagine_action with imagined_action thinking, because the instruction is also to visualize and nothing is asked about what was remembered. It was set aside because the boundary between the two games gives that one the future and the fictitious, while the thing pictured here is real, known and recalled. Instructions that asked only for a picture, with no word of recalling, would settle it the other way. That what is recalled is neither an event nor a fact is recorded under the rule what_is_recalled."
       },
       "rules": {
         "what_is_recalled": {
@@ -159,7 +159,7 @@
               "quote": "Participants were instructed to visualize the speciﬁc person or place cued as vividly as possible for 4000 msec, until the words “Get Ready” were presented on the screen, which indicated that the next trial was about to begin."
             }
           ],
-          "reasoning": "What is recalled is a known person or a known place, pictured as it is. That is not an event of the participant's life, since no occasion is asked for, and not a fact such as a name or an address, since the name is given and the look of the person or place is what is wanted. The missing value is proposed in not_in_vocabulary."
+          "reasoning": "What is recalled is a known person or a known place, pictured as it is. That is not an event of the participant's life, since no occasion is asked for, and not a fact such as a name or an address, since the name is given and the person or place is to be brought to mind and pictured. Whether only the look counts was not specified. The missing value is proposed in not_in_vocabulary."
         },
         "specific_event": {
           "value": "not_required",
@@ -525,6 +525,11 @@
             },
             {
               "source": "paper",
+              "where": "2.5. Memory recall task",
+              "quote": "Each of the cues was presented on the screen for 800 msec, separated by a ﬁxation cross presented for 200 msec."
+            },
+            {
+              "source": "paper",
               "where": "Fig. 1 caption",
               "quote": "(a) Trial sequence for one example trial in the cued recall task."
             }
@@ -535,6 +540,11 @@
           "text": "After another cross, the digit 1 or 2 appears and says whether to recall the first or the second name's person or place.",
           "basis": "stated",
           "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5. Memory recall task",
+              "quote": "Following the presentation of both cues and a second ﬁxation cross presented for 400 msec, participants were presented with the number 1 or 2"
+            },
             {
               "source": "paper",
               "where": "2.5. Memory recall task",
@@ -677,10 +687,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_variant",
+        "relation": "new_task",
         "hedtsk_id": "hedtsk_autobiographical_memory",
         "hedvar_id": "hedvar_autobiographical_memory__original_form",
-        "note": "The nearest catalog form is the Cue-Word Autobiographical Memory variant, which also shows words and asks for something from the participant's life. The job differs in ways the rules cannot code: what is recalled is a known person or place and not an event, a later digit says which of two names to use, the item is pictured for a set time, and nothing is described, dated or scored. The same 12 items are recalled 16 times each. The Episodic Future Thinking Task was considered because the participant pictures something, but its event is a future one that has not happened."
+        "note": "No catalog task has this job. The nearest is the Autobiographical Memory Task, whose Cue-Word form also shows words and asks for something from the participant's life. There a personal event or a fact is recalled and described, and the descriptions are scored and compared between kinds of cue or periods of life. Here a known person or place is pictured for a set time, a later digit says which of two names to use, nothing is reported, and people are compared with places. The same 12 items are recalled 16 times each. The Episodic Future Thinking Task was considered because the participant pictures something, but its event is a future one that has not happened."
       },
       "processes": [
         {
@@ -697,21 +707,27 @@
         },
         {
           "process_id": "hed_autobiographical_memory",
-          "source": "catalog",
-          "evidence": [],
-          "reasoning": "Linked to the matched catalog task. Here it is memory for people and places of the participant's own life, with no event asked for."
-        },
-        {
-          "process_id": "hed_recollection",
-          "source": "catalog",
-          "evidence": [],
-          "reasoning": "Linked to the matched catalog task. Details of the person or place are brought back, but no context of an event is asked for, so the link is weaker here."
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2. Stimuli",
+              "quote": "Cue stimuli consisted of the written names of 6 personally familiar people (2 family members, 2 friends, 2 coworkers) and 6 personally familiar places (2 home, 2 public, 2 work)."
+            }
+          ],
+          "reasoning": "It is memory for people and places of the participant's own life, with no event asked for."
         },
         {
           "process_id": "hed_self_referential_processing",
-          "source": "catalog",
-          "evidence": [],
-          "reasoning": "Linked to the matched catalog task; the people and places were chosen because they matter in the participant's own life."
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1. Introduction",
+              "quote": "representations of people and places that are personally relevant"
+            }
+          ],
+          "reasoning": "The people and places were chosen because they matter in the participant's own life."
         },
         {
           "process_id": "hed_active_maintenance",

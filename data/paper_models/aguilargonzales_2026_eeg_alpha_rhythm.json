@@ -163,9 +163,14 @@
               "source": "paper",
               "where": "2.4.2. Attentional task",
               "quote": "The only part of the instruction that changed was the name of the object."
+            },
+            {
+              "source": "paper",
+              "where": "2.4.2. Attentional task",
+              "quote": "at the beginning of each block, for all conditions, participants were presented with an audio instruction to focus attention on a particular object"
             }
           ],
-          "reasoning": "Several objects sound at once and the participant is told to attend to one of them and to ignore the rest. The gaze rests on the same object."
+          "reasoning": "Several objects sound at once and the participant is told to attend to one of them and to ignore the rest. The gaze rests on the same object. The instruction is the same in the control condition as in the two feedback conditions."
         }
       },
       "answers": [
@@ -215,6 +220,11 @@
             "evidence": [
               {
                 "source": "paper",
+                "where": "2.3. Experimental procedure",
+                "quote": "After signing the informed consent and receiving written and oral instructions explaining the procedure"
+              },
+              {
+                "source": "paper",
                 "where": "2.3.1. Thought probe",
                 "quote": "Participants were instructed that focusing attention on the task referred to the degree of immersion in it"
               },
@@ -224,7 +234,7 @@
                 "quote": "A thought probe was presented right after each block as a behavioural measure of attentional state."
               }
             ],
-            "reasoning": "The participants were instructed what the ends of the scale mean, which supposes that they knew of the rating. The paper does not say that this instruction came before the first block, and the general instruction that it quotes does not mention the rating. From the second block on the rating was expected in any case."
+            "reasoning": "The participants had written and oral instructions on the procedure at the start of the session, before any task, and they were taught what the ends of the rating scale mean. The paper does not say outright that the first instructions included the second, and the general spoken instruction that the paper quotes does not mention the rating, so the answer is an inference."
           },
           "note": "One rating after each of the 12 blocks (4 in each condition), about the block just ended."
         }
@@ -495,7 +505,7 @@
             {
               "source": "paper",
               "where": "3.2.1. Demographic and clinical results",
-              "quote": "The age range of the sample was 20"
+              "quote": "The age range of the sample was 20—53 years (mean = 34.3, SD = 11.6)"
             }
           ],
           "reasoning": "The sample runs from 20 to 53 years, so both young adults and adults were tested. The participants were healthy."
@@ -610,7 +620,7 @@
           "reasoning": ""
         },
         {
-          "text": "The participant is told that the more they attend to the object, the brighter and louder it becomes, and that if it does not respond, the algorithm being tested may be the cause.",
+          "text": "The participant is told that the more they attend to the object, the brighter and louder it becomes, and that if it does not respond, the algorithm being tested may be the cause. The participant is encouraged to use the same mental strategy in all conditions.",
           "basis": "stated",
           "evidence": [
             {
@@ -622,6 +632,11 @@
               "source": "paper",
               "where": "2.4.1. Sham neurofeedback rationale",
               "quote": "it was not their fault but possibly due to the algorithm being tested, and they should constantly try to keep their focus on the object"
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Participants were told that conditions implement two different online EEG processing algorithms and were encouraged to consistently use the same mental strategy for the attention task across conditions."
             }
           ],
           "reasoning": ""
@@ -656,7 +671,7 @@
           "reasoning": ""
         },
         {
-          "text": "For 2 minutes the participant looks at the object and keeps attention on its sound, without moving the head and without any response.",
+          "text": "For 2 minutes the participant looks at the object and keeps attention on its sound, keeping head movements small and making no response.",
           "basis": "inferred",
           "evidence": [
             {
@@ -678,13 +693,18 @@
           "reasoning": "No response during the block is described; the only one described is the rating after it."
         },
         {
-          "text": "Meanwhile the light and the volume of the object go up or down every 4 seconds, mostly up in the positive condition and mostly down in the negative one, by a script that takes nothing from the EEG. In the control condition they do not change.",
+          "text": "Meanwhile the light and the volume of the object go up or down every 4 seconds, mostly up in the positive condition and mostly down in the negative one, by a script that takes nothing from the EEG. The light of the room changes the opposite way, so that the change of the object stands out. In the control condition neither the light nor the sound of the object changes.",
           "basis": "stated",
           "evidence": [
             {
               "source": "paper",
               "where": "2.4.3.4. Stimulus control",
               "quote": "if the threshold was exceeded, light intensity and volume were increased, otherwise, they were decreased"
+            },
+            {
+              "source": "paper",
+              "where": "2.4.3.3. Stimulus characteristics",
+              "quote": "Specifically, when the objects became brighter, the ambient luminance was at its minimum value, and vice versa."
             },
             {
               "source": "paper",
@@ -779,8 +799,8 @@
           "evidence": [
             {
               "source": "paper",
-              "where": "2.8.1. EEG alpha power",
-              "quote": "Given our primary endpoint, we tested the hypothesis that"
+              "where": "2.2. Endpoint",
+              "quote": "The primary endpoint was relative EEG alpha power (αrel) decrease"
             }
           ],
           "reasoning": ""
@@ -867,15 +887,20 @@
         },
         {
           "process_id": "hed_sense_of_agency",
-          "source": "coder",
+          "source": "authors",
           "evidence": [
             {
               "source": "paper",
               "where": "2.4.1. Sham neurofeedback rationale",
               "quote": "To maintain the illusion of agency"
+            },
+            {
+              "source": "paper",
+              "where": "5. Conclusion",
+              "quote": "considering feedback valence and perceived agency when interpreting the effects of neurofeedback"
             }
           ],
-          "reasoning": "The participant is led to feel that their attention changes the room."
+          "reasoning": "The participant is led to feel that their attention changes the room, and the authors name this feeling as agency."
         },
         {
           "process_id": "hed_auditory_perception",
@@ -919,7 +944,7 @@
         }
       ],
       "game_model_limits": "The positive and the negative condition differ only in how often the feedback is favorable, and the model has no slot for that (a proposed setting, favorable_feedback_rate). One entry holds the control condition and the two feedback conditions, so the facets feedback and deception (result) are true of two conditions of the three. The game type says that the participant only takes the sounds in; it does not say that the participant works at raising their own focus, believes that the room answers to it, and expects to be asked how focused they were.",
-      "notes": "Not stated: the wording of the instruction about the rating and when it was given, the wording for the feedback, the device that plays the sound, whether the gaze was checked, whether all four objects sounded at the same level at the start of a block, the length of the break between blocks, and payment. The paper is inconsistent on two points. The Results text says that the negative condition did not differ from the control condition (p = .037, against the set level of .02), while the abstract and the Fig. 2 caption say that it was lower. The Fig. 1 caption gives the feedback as 75-90 of 100 (positive) and 10-25 of 100 (negative), while section 2.4.3.4 gives chances of an increase of 70 to 85% and 15 to 30%. The rating data of one participant are missing. The task figure is Fig. 1 (page 18). Timing: the update interval of light and volume was 4 s, each update smoothed over 1 s."
+      "notes": "Not stated: the wording of the instruction about the rating and when it was given, the wording for the feedback, the device that plays the sound, whether the gaze was checked, whether all four objects sounded at the same level at the start of a block, the length of the break between blocks, and payment. The paper is inconsistent on two points. The Results text says that the negative condition did not differ from the control condition (p = .037, against the set level of .02), while the abstract and the Fig. 2 caption say that it was lower. The Fig. 1 caption gives the feedback as 75-90 of 100 (positive) and 10-25 of 100 (negative), while section 2.4.3.4 gives chances of an increase of 70 to 85% and 15 to 30%. The rating data of one participant are missing, and so are two further condition means (one in the control and one in the positive condition), because some ratings were not recorded. The task figure is Fig. 1 (page 18). Timing: the update interval of light and volume was 4 s, each update smoothed over 1 s."
     },
     {
       "task_label": "Resting-state EEG with eyes open and eyes closed (dataset label resting)",
@@ -1107,7 +1132,7 @@
             {
               "source": "paper",
               "where": "3.2.1. Demographic and clinical results",
-              "quote": "The age range of the sample was 20"
+              "quote": "The age range of the sample was 20—53 years (mean = 34.3, SD = 11.6)"
             }
           ],
           "reasoning": "The sample runs from 20 to 53 years, so both young adults and adults were tested. The participants were healthy."

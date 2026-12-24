@@ -49,6 +49,11 @@
           "source": "paper",
           "where": "Methods 2.3, Procedure",
           "quote": "There were seven practice trials"
+        },
+        {
+          "source": "paper",
+          "where": "Methods 2.3, Procedure",
+          "quote": "were told they could blink during the purple cross and during their self-paced breaks"
         }
       ],
       "reasoning": "The paper does not say whether the tests came before or after the EEG recording, or on another day. Within the recording the practice is taken to come first.",
@@ -72,7 +77,7 @@
           "note": "Named only; the paper does not describe what the participant does in them. Their place in the session is not stated."
         },
         {
-          "what": "test of ASL proficiency (ASL Sentence Reproduction Test, extended version, 35 sentences)",
+          "what": "test of ASL proficiency (American Sign Language Reproduction Test, ASL-SRT, extended version, 35 sentences)",
           "task_label": "",
           "catalog_task": "",
           "note": "Deaf participants only, and one of them did not take it. Named only. Its place in the session is not stated."
@@ -140,7 +145,7 @@
               "quote": "After the sentence was fully presented a 1000ms blank screen appeared followed by an orange question mark indicating"
             }
           ],
-          "reasoning": "Nothing before the sentence says what it will be or what to do with it. The fixation cross marks the start of every trial in the same way, so it is read as a fixation mark and not as an alerting cue, the other value that could apply; the question mark comes after the sentence, not before it."
+          "reasoning": "Nothing before the sentence says what it will be or what to do with it. The paper says the cross indicates that the sentence is about to come, which the words of alerting_cue would also cover; it is read as the fixation mark that opens every trial in the same way, because it is never left out or varied; the question mark comes after the sentence, not before it."
         },
         "reference": {
           "value": "none",
@@ -479,9 +484,14 @@
               "source": "paper",
               "where": "Methods 2.2, Sentence stimuli",
               "quote": "Materials were arranged into eight different lists"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "the addition of word order violations decreased the saliency of these violations"
             }
           ],
-          "reasoning": "The words run at a set pace, but the trial waits for the answer, with no limit described. That the sentence types were mixed within a list is inferred: the paper describes lists that hold all types and no blocks by type, but it does not state the order."
+          "reasoning": "The words run at a set pace, but the trial waits for the answer, with no limit described. That the sentence types were mixed within a list is inferred: the paper describes lists that hold all types and no blocks by type, and its remark that one type made another less noticeable presumes that they were met together, but it does not state the order."
         },
         "feedback": {
           "value": [],
@@ -518,6 +528,11 @@
               "source": "paper",
               "where": "Introduction 1.1",
               "quote": "we included an additional condition in which a phrase structure violation was created by transposing two words"
+            },
+            {
+              "source": "paper",
+              "where": "Introduction 1.1",
+              "quote": "we presented their original sentence stimuli with semantic, verb agreement, and double violations to groups of deaf and hearing readers who had similar reading comprehension abilities"
             }
           ],
           "reasoning": "Both groups got the same form. The word order condition was added to test an idea about deaf signers, but nothing was simplified or adapted for them, and the task makes sense for any reader of English."
@@ -528,7 +543,7 @@
             "adults",
             "bilinguals"
           ],
-          "basis": "inferred",
+          "basis": "stated",
           "fit": "nearest",
           "evidence": [
             {
@@ -545,9 +560,19 @@
               "source": "paper",
               "where": "Discussion",
               "quote": "deaf ASL signers for whom English is their L2"
+            },
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "We conclude that reading strategies for skilled deaf readers who are bilingual in ASL differ from hearing monolingual readers with similar reading skills."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "All participants reported no neurological or reading disorders."
             }
           ],
-          "reasoning": "The ages are stated. The deaf participants sign ASL and read English, so they use two languages; the hearing participants use one. No value says that half of the participants are deaf, which is why they were chosen; patients is not used, because the paper does not treat deafness as an illness."
+          "reasoning": "The ages are stated. The authors call the deaf readers bilingual and the hearing readers monolingual. No value says that half of the participants are deaf, which is why they were chosen; patients is not used, because the paper does not treat deafness as an illness and no participant reported a neurological or reading disorder."
         }
       },
       "settings": [
@@ -788,6 +813,11 @@
               "source": "paper",
               "where": "Results 3.1",
               "quote": "To analyze accuracy, we calculated d’ scores."
+            },
+            {
+              "source": "paper",
+              "where": "Results 3.1",
+              "quote": "The accuracy (percent correct) for each condition for each group is given in Table 3."
             }
           ],
           "reasoning": ""
@@ -859,12 +889,6 @@
           "source": "catalog",
           "evidence": [],
           "reasoning": "Linked to the base form of the matched task."
-        },
-        {
-          "process_id": "hed_error_detection",
-          "source": "coder",
-          "evidence": [],
-          "reasoning": "The participant is asked to notice that a sentence is wrong; the authors speak of monitoring the input for conflict with what is expected."
         }
       ],
       "participants": {
@@ -892,7 +916,7 @@
               "quote": "that a response was needed. The trial ended after the participant made their response."
             }
           ],
-          "reasoning": "The rule response_demand asks only whether the player ever holds back altogether, and the rule cue covers only what comes before the target. In the base form the answer may be given at once."
+          "reasoning": "The rule response_demand asks only whether the player ever holds back altogether, and the rule cue covers only what comes before the target. The catalog's Acceptability Judgment does not say whether the answer waits for a signal; its variation Speed-Accuracy Tradeoff has a response signal, and no rule there says so either."
         },
         {
           "part": "facet",

@@ -125,9 +125,14 @@
               "source": "paper",
               "where": "Methods, 2.3 Paradigm",
               "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Stimuli were presented at a rate of 5 Hz (200 ms/image) in a continuous stream using a rapid serial visual presentation (RSVP) paradigm"
             }
           ],
-          "reasoning": "The object pictures before and after a target call for no press and are not presented as competing with it. The other value to consider is neighbouring_items, which the catalog's Rapid Serial Visual Presentation Task has for the items around a target in the stream; a source that treats the objects as making the shapes hard to see or favouring a response would settle it."
+          "reasoning": "The object pictures before and after a target call for no press and are not presented as competing with it. The catalog's Rapid Serial Visual Presentation Task has neighbouring_items for the items around a target in the stream, but that value needs items that call for a different response, and the objects call for none. No instruction to ignore the objects is described, and they have to be looked at to find the targets, so distractor and preceding_distractor are not supported. The next picture, which comes at the same place after 200 ms, could mask a target, but the paper does not say so, so noise_or_mask is not supported either."
         },
         "cue": {
           "value": "none",
@@ -810,6 +815,23 @@
           "reasoning": ""
         },
         {
+          "text": "How well a classifier of aspect ratio trained on animate pictures works on inanimate ones and the reverse, and a classifier of animacy across stubby and spiky ones (cross-decoding)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.8 Cross-decoding classification analysis",
+              "quote": "This analysis was similar to the previous classification analysis, except the training and testing sets were separated according to the other dimension."
+            },
+            {
+              "source": "paper",
+              "where": "Results, 3.2 Cross-decoding analyses",
+              "quote": "we trained classifiers on animate stimuli to distinguish between stubby and spiky stimuli and then tested the classifier on inanimate stimuli (and vice versa). Classifiers were also trained to distinguish between animate and inanimate stimuli using stubby objects, and then tested on spiky objects (and vice versa)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
           "text": "How stable each kind of information is over time (temporal generalization of the classifiers)",
           "basis": "stated",
           "evidence": [
@@ -838,7 +860,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
         "hedvar_id": "hedvar_rapid_serial_visual_presentation__rapid_scene_categorization",
-        "note": "The procedure is that of the catalog task: a rapid stream at one place with targets to detect. None of its named variations is this form. The nearest, Rapid Scene Categorization, asks after each stream whether a scene from a category was there; here a button is pressed for each target as it comes, and the comparisons are among the objects that are not targets. Visual Oddball of hedtsk_oddball asks for the same press for a rare shape but is not a rapid stream."
+        "note": "The procedure is that of the catalog task: a rapid stream at one place with targets to detect. None of its named variations is this form. The nearest, Rapid Scene Categorization, asks after each stream whether a scene from a category was there; here a button is pressed for each target as it comes, and the comparisons are among the objects that are not targets. RSVP Image Triage (BCI) is as near: a stream of pictures with a few targets, but nothing is pressed. Visual Oddball of hedtsk_oddball asks for the same press for a rare shape but is not a rapid stream."
       },
       "processes": [
         {
@@ -886,7 +908,7 @@
         "EEG (64 channels, Biosemi, 2048 Hz)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The rule answers describe the detection of the target shapes. What the study compares, the brain responses to the object pictures, for which the participant does nothing, is said only in the manipulations, the measurements and the material. The model has no place to say that the job is there only to hold attention, or that the compared pictures are never the targets.",
+      "game_model_limits": "The rule answers describe the detection of the target shapes. What the study compares, the brain responses to the object pictures, for which the participant does nothing, is said only in the manipulations, the measurements and the material. The model has no place to say that the job is orthogonal to what the study compares, or that the compared pictures are never the targets.",
       "notes": "Timing: images are shown at a rate of 5 Hz (200 ms/image) in a continuous stream; Figure 1B marks 200 ms for each image and for the target. Figure 1B shows a target as a dark filled square with the fixation mark on it. The methods text calls the fixation mark an overlayed center point and the caption of Figure 1 calls it a central cross. Not stated: the wording of the instructions beyond the target and the fixation, what participants were told about the object pictures, how squares and triangles were divided among the targets and where in the stream they came, the button's device and the hand, any time limit for a press, feedback, breaks between runs, payment, the pictures and length of the practice run, and how well the targets were detected."
     }
   ]

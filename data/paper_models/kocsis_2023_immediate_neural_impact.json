@@ -596,6 +596,7 @@
         "population": {
           "value": [
             "adults",
+            "older_adults",
             "patients"
           ],
           "basis": "stated",
@@ -612,7 +613,7 @@
               "quote": "Both were native English speakers, right-handed and left hemisphere language dominant based on the Wada test. They had been diagnosed with medically refractory epilepsy"
             }
           ],
-          "reasoning": "Two epilepsy patients aged 63 and 32. At 63 the first is close to the older_adults group, whose limits are approximate."
+          "reasoning": "Two epilepsy patients: P1, aged 63, is in the older_adults group and P2, aged 32, in the adults group."
         }
       },
       "settings": [
@@ -914,7 +915,7 @@
       ],
       "participants": {
         "n": 2,
-        "description": "Two neurosurgical patients with medically refractory epilepsy (P1, a 63-year-old woman; P2, a 32-year-old man), native English speakers, right-handed, left hemisphere language dominant. Their responses are plotted against control participants without epilepsy, based on an earlier study; the number of controls is not in the text."
+        "description": "Two neurosurgical patients with medically refractory epilepsy (P1, a 63-year-old woman; P2, a 32-year-old man), native English speakers, right-handed, left hemisphere language dominant. Their responses are plotted against control participants without epilepsy, based on an earlier study; the legend printed inside Fig. 2E gives 20 controls (N = 20, seen in the PDF; not in the extracted text). The controls are not counted in n, because the paper does not say that they were tested for this study."
       },
       "recording": [
         "Button presses only; no brain recording is described"
@@ -964,7 +965,7 @@
       "rules": {
         "instruction": {
           "value": "attend",
-          "basis": "inferred",
+          "basis": "assumed",
           "fit": "exact",
           "evidence": [
             {
@@ -978,7 +979,7 @@
               "quote": "Each recording session was divided into 4 blocks so that the experimenter could ensure the participant was awake and engaged with the task."
             }
           ],
-          "reasoning": "The patient listens and the experimenter makes sure of engagement with the task, so the sounds are not to be ignored. The instruction itself is not quoted, nor whether the patient was told to go on judging the words silently."
+          "reasoning": "The paper does not say what the patient was told, so the usual instruction to listen is taken. The passages say only that the patient listened and that the experimenter made sure of engagement with the task, which speaks against sounds to be ignored. Whether the patient was told to go on judging the words silently is not said either."
         }
       },
       "answers": [],
@@ -1114,7 +1115,8 @@
         },
         "trial_structure": {
           "value": [
-            "fixed_time_trials"
+            "fixed_time_trials",
+            "interleaved_trials"
           ],
           "basis": "inferred",
           "fit": "exact",
@@ -1128,9 +1130,14 @@
               "source": "paper",
               "where": "Methods, Speech stimuli and behavioral task",
               "quote": "Stimulus delivery was controlled by the Psychophysics Toolbox"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Speech stimuli and behavioral task",
+              "quote": "An additional 72 ﬁller trials were also included, consisting of sentences that fully predicted their target word, to ensure that most trials fulﬁlled semantic expectations."
             }
           ],
-          "reasoning": "Software delivers the sentences and no response is asked, so nothing the patient does moves the run on. The order of the conditions is not given."
+          "reasoning": "Software delivers the sentences and no response is asked, so nothing the patient does moves the run on. The filler trials can keep up the expectation only if they are mixed with the experimental trials, so the trial types are taken to be mixed; the exact order is not given."
         },
         "feedback": {
           "value": [],
@@ -1162,9 +1169,7 @@
           "reasoning": ""
         },
         "designed_for": {
-          "value": [
-            "patients"
-          ],
+          "value": [],
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -1177,13 +1182,18 @@
               "source": "paper",
               "where": "Results, Post-surgical impact on behavioral semantic perception",
               "quote": "During the intracranial recordings before and after the ATL disconnection procedure in the operating room, the participants were awake and listened to a shortened passive version of the speech priming task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Speech stimuli and behavioral task",
+              "quote": "Altogether, the entire semantic predictions task and ﬁller/catch trials consisted of 693 trials and took about 75 min to complete."
             }
           ],
-          "reasoning": "The task was shortened, and the button presses to the words left out, to fit the time available in the operating room, where only patients are tested. The change suits the setting rather than what the patients could do; if only the second counts, the facet would be empty."
+          "reasoning": "The task was shortened for the time available in the operating room, not for the group: the same two patients did the long form outside surgery. Listening to sentences makes sense for anyone. That the recording is made during surgery is said by the facet experimental_environment."
         },
         "population": {
           "value": [
-            "adults",
+            "older_adults",
             "patients"
           ],
           "basis": "stated",
@@ -1200,7 +1210,7 @@
               "quote": "Both were native English speakers, right-handed and left hemisphere language dominant based on the Wada test. They had been diagnosed with medically refractory epilepsy"
             }
           ],
-          "reasoning": "P1, aged 63, with epilepsy; close to the older_adults group, whose limits are approximate."
+          "reasoning": "P1, aged 63, with epilepsy."
         }
       },
       "settings": [
@@ -1258,8 +1268,8 @@
         },
         {
           "setting": "proportion_congruent",
-          "value": "33",
-          "unit": "% of the 288 experimental trials congruent, and the same share incongruent",
+          "value": "47",
+          "unit": "% of the 360 sentence trials congruent (96 experimental and 72 filler); 27% incongruent, 27% with one of the two middle steps",
           "basis": "inferred",
           "evidence": [
             {
@@ -1276,9 +1286,14 @@
               "source": "paper",
               "where": "Methods, Speech stimuli and behavioral task",
               "quote": "Four different word pairs were used with three different preceding sentences (12 different sentences altogether) that biased listeners to expect one endpoint (/b/ or /p/) over the other, totaling 288 experimental trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Speech stimuli and behavioral task",
+              "quote": "An additional 72 ﬁller trials were also included, consisting of sentences that fully predicted their target word, to ensure that most trials fulﬁlled semantic expectations."
             }
           ],
-          "reasoning": "96 of 288. The remaining third are the middle steps of the continuum, and the 72 filler trials are all congruent."
+          "reasoning": "96 congruent experimental trials and the 72 filler trials, all of them congruent, are 168 of the 360 sentence trials. 96 are incongruent, and the other 96 have one of the two middle steps of the continuum, which the comparison leaves out. The paper's aim that most trials meet the expectation is reached only if part of the middle steps is counted as meeting the expectation."
         }
       ],
       "material": "Spoken sentences that lead to a b word or a p word, ending in a target word whose first sound is one of several steps between b and p, and filler sentences that fully predict their last word.",
@@ -1558,7 +1573,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The game says only that sentences are listened to; that the last word keeps or breaks an expectation, which is the point of the task, is in the manipulations. The model does not say that the patient had worked on the same kind of sentences weeks earlier with a button press for every word, and may go on judging them. Nor does it say that the patient is in the middle of surgery and may be drowsy from the anesthetic.",
+      "game_model_limits": "The game says only that sentences are listened to; that the last word keeps or breaks an expectation, which is the point of the task, is in the manipulations. The model does not say that the patient had met the same stimuli weeks earlier in the laboratory task, with a button press after every sentence, and may go on judging them. Nor does it say that the patient is in the middle of surgery and may be drowsy from the anesthetic.",
       "notes": "Timing: the target word is 500 ms long and the baseline is taken from a silent interval before it; the paper gives no sentence length and no interval between trials. The paper says that 4 sentences were chosen from the laboratory task for the operating room, but also that 4 word pairs with 12 different sentences were used. It says that sentences were added so that most trials would fulfil the expectation. That P1 did no tone detection is read from the paper naming only P2 for it."
     },
     {
@@ -1772,7 +1787,7 @@
           },
           "told": {
             "value": "told_in_advance",
-            "basis": "stated",
+            "basis": "inferred",
             "fit": "exact",
             "evidence": [
               {
@@ -1781,7 +1796,7 @@
                 "quote": "They were asked to press a button they were holding in their dominant hand whenever a 440 Hz, 250 ms long sine wave auditory tone was presented (24 randomly occurring tone detection trials in between the speech priming task)."
               }
             ],
-            "reasoning": ""
+            "reasoning": "The paper describes the request without quoting the instructions; a press for each tone has to be asked for before the first tone."
           },
           "note": "Nothing is asked about the sentences or their last words."
         }
@@ -1979,9 +1994,7 @@
           "reasoning": ""
         },
         "designed_for": {
-          "value": [
-            "patients"
-          ],
+          "value": [],
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -1994,9 +2007,14 @@
               "source": "paper",
               "where": "Results, Post-surgical impact on behavioral semantic perception",
               "quote": "During the intracranial recordings before and after the ATL disconnection procedure in the operating room, the participants were awake and listened to a shortened passive version of the speech priming task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Speech stimuli and behavioral task",
+              "quote": "Altogether, the entire semantic predictions task and ﬁller/catch trials consisted of 693 trials and took about 75 min to complete."
             }
           ],
-          "reasoning": "The task was shortened, and the button presses to the words left out, to fit the time available in the operating room, where only patients are tested. The change suits the setting rather than what the patients could do; if only the second counts, the facet would be empty."
+          "reasoning": "The task was shortened for the time available in the operating room, not for the group: the same two patients did the long form outside surgery. Listening to sentences makes sense for anyone. That the recording is made during surgery is said by the facet experimental_environment."
         },
         "population": {
           "value": [
@@ -2075,8 +2093,8 @@
         },
         {
           "setting": "proportion_congruent",
-          "value": "33",
-          "unit": "% of the 288 experimental trials congruent, and the same share incongruent",
+          "value": "47",
+          "unit": "% of the 360 sentence trials congruent (96 experimental and 72 filler); 27% incongruent, 27% with one of the two middle steps",
           "basis": "inferred",
           "evidence": [
             {
@@ -2093,9 +2111,14 @@
               "source": "paper",
               "where": "Methods, Speech stimuli and behavioral task",
               "quote": "Four different word pairs were used with three different preceding sentences (12 different sentences altogether) that biased listeners to expect one endpoint (/b/ or /p/) over the other, totaling 288 experimental trials."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Speech stimuli and behavioral task",
+              "quote": "An additional 72 ﬁller trials were also included, consisting of sentences that fully predicted their target word, to ensure that most trials fulﬁlled semantic expectations."
             }
           ],
-          "reasoning": "96 of 288. The remaining third are the middle steps of the continuum, and the 72 filler trials are all congruent."
+          "reasoning": "96 congruent experimental trials and the 72 filler trials, all of them congruent, are 168 of the 360 sentence trials. 96 are incongruent, and the other 96 have one of the two middle steps of the continuum, which the comparison leaves out. The paper's aim that most trials meet the expectation is reached only if part of the middle steps is counted as meeting the expectation."
         },
         {
           "setting": "target_probability",
@@ -2292,7 +2315,7 @@
           "reasoning": ""
         },
         {
-          "text": "Trial type: experimental or filler (last word fully predicted).",
+          "text": "Trial type: experimental, filler (last word fully predicted) or tone.",
           "basis": "stated",
           "evidence": [
             {
@@ -2304,6 +2327,11 @@
               "source": "paper",
               "where": "Methods, Speech stimuli and behavioral task",
               "quote": "An additional 72 ﬁller trials were also included, consisting of sentences that fully predicted their target word, to ensure that most trials fulﬁlled semantic expectations."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Speech stimuli and behavioral task",
+              "quote": "24 randomly occurring tone detection trials in between the speech priming task"
             }
           ],
           "reasoning": ""
@@ -2389,8 +2417,8 @@
       "catalog_match": {
         "relation": "new_task",
         "hedtsk_id": "hedtsk_oddball",
-        "hedvar_id": "",
-        "note": "The rules are those of the Oddball Task: a rare target in a stream, a press for it and none for the rest. But the stream is not a repeated standard; it is sentences, and the comparison the study makes is between expected and unexpected last words, not between rare and frequent items. The tones only check that the patient is awake. For the speech itself no catalog task fits, as said for the entry without tones."
+        "hedvar_id": "hedvar_oddball__original_form",
+        "note": "The two ids name only the form compared with. In every rule and in the answer the job is that of Target-Detection Oddball: a rare target in a stream, a press for the target and none for the rest. Only the comparison makes this another task: the study compares expected with unexpected last words, not rare with frequent items. The stream is sentences and not a repeated standard, and the tones only check that the patient is awake and attending. For the speech itself no catalog task fits, as said for the entry without tones."
       },
       "processes": [
         {
@@ -2459,7 +2487,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The game describes the tone detection, which only checks that the patient is awake; the sentences, which are most of what the patient hears and all of what is analysed, are in the material and the manipulations. The model therefore sets this recording apart from that of P1, although the study pools the two. Nor does it say that the patient is in the middle of surgery and may be drowsy from the anesthetic.",
+      "game_model_limits": "The game describes the tone detection, which only checks that the patient is awake; the sentences, which are most of what the patient hears and all of what is analysed, are in the material and the manipulations. The model therefore sets this recording apart from that of P1, although the study pools the two. The model does not say that the patient had met the same stimuli weeks earlier in the laboratory task, with a button press after every sentence, and may go on judging them. Nor does it say that the patient is in the middle of surgery and may be drowsy from the anesthetic.",
       "notes": "Timing: the target word is 500 ms long and the baseline is taken from a silent interval before it; the paper gives no sentence length and no interval between trials. The paper says that 4 sentences were chosen from the laboratory task for the operating room, but also that 4 word pairs with 12 different sentences were used. It says that sentences were added so that most trials would fulfil the expectation. The tone lasts 250 ms."
     }
   ]
