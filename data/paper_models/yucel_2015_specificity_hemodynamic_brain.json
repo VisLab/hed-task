@@ -859,40 +859,62 @@
       "motivators": {
         "incentive": {
           "value": [
-            "instructions_only"
+            "outcome"
           ],
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The participant reports because asked to; the stimulation is the thing rated, not an outcome of the report."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            }
+          ],
+          "reasoning": "A painful stimulus is delivered in the task. A delivered painful stimulus is an aversive outcome earned by nothing, whether the stimulus is only received, rated or judged (provisional, 2026-12-24). The paper names no reward or penalty beyond the stimulus."
         },
         "sign": {
-          "value": "",
-          "basis": "",
-          "fit": "",
+          "value": "loss",
+          "basis": "inferred",
+          "fit": "exact",
           "evidence": [],
-          "reasoning": ""
+          "reasoning": "The only thing delivered is unpleasant; nothing is gained."
         },
         "earned_by": {
-          "value": "",
-          "basis": "",
-          "fit": "",
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
           "evidence": [],
-          "reasoning": ""
+          "reasoning": "The current rises in fixed steps; the report does not bring on or avoid a stimulus."
         },
         "what": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "aversive"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            }
+          ],
+          "reasoning": "The stimulus is painful."
         },
         "real": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "paid"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and Experimental Design",
+              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3"
+            }
+          ],
+          "reasoning": "The stimuli are really delivered."
         }
       },
       "phases": {

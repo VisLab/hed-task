@@ -327,40 +327,62 @@
       "motivators": {
         "incentive": {
           "value": [
-            "instructions_only"
+            "outcome"
           ],
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "Nothing is won or lost by the ratings. The laser stimuli are the thing rated, not an outcome of anything the participant does."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "A painful stimulus is delivered in the task. A delivered painful stimulus is an aversive outcome earned by nothing, whether the stimulus is only received, rated or judged (provisional, 2026-12-24). The paper names no reward or penalty beyond the stimulus."
         },
         "sign": {
-          "value": "",
-          "basis": "",
-          "fit": "",
+          "value": "loss",
+          "basis": "inferred",
+          "fit": "exact",
           "evidence": [],
-          "reasoning": ""
+          "reasoning": "The only thing delivered is unpleasant; nothing is gained."
         },
         "earned_by": {
-          "value": "",
-          "basis": "",
-          "fit": "",
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
           "evidence": [],
-          "reasoning": ""
+          "reasoning": "The temperatures follow the calibration procedure; no rating brings on or avoids a stimulus."
         },
         "what": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "aversive"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The stimulus is painful."
         },
         "real": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "paid"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The stimuli are really delivered."
         }
       },
       "phases": {
@@ -986,40 +1008,79 @@
       "motivators": {
         "incentive": {
           "value": [
-            "instructions_only"
+            "outcome"
           ],
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "Nothing is won or lost. The laser stimuli are painful, but they are the stimuli of the task and not an outcome of anything the participant does; the paper names no reward or penalty."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Preparatory Analyses",
+              "quote": "the individually calibrated stimuli were perceived as painful on average"
+            }
+          ],
+          "reasoning": "A painful stimulus is delivered on every trial and nothing is asked about it at the time, so the pain is something the participant undergoes. The paper model yucel_2015_specificity_hemodynamic_brain answers the same way for painful stimuli that are only received."
         },
         "sign": {
-          "value": "",
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": "loss",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The only thing delivered is unpleasant."
         },
         "earned_by": {
-          "value": "",
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "The order of trials within each block was pseudorandom, with the constraint of always having at least three standard (or expected) trials between unexpected repetitions/omissions."
+            }
+          ],
+          "reasoning": "The schedule of the stimuli is set by the design; the participant can neither bring them on nor avoid them."
         },
         "what": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "aversive"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The stimuli are painful heat."
         },
         "real": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The stimuli are really delivered."
         }
       },
       "phases": {
@@ -1618,7 +1679,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The model cannot say that the participant is told before each block how often repetitions will come, which is the manipulation of the study; it is only in the manipulations and as a proposed rule (advance_information). The rating of what is expected has no value for being asked before the block (proposed: answer_beforehand), and the pain ratings have only the nearest label, own_state (proposed: sensation_caused). The game type carries that nothing is asked during the trials, and not that the participant could come to expect the ratings. The motivators do not say that the stimuli are painful, which only the stimulus type does.",
+      "game_model_limits": "The model cannot say that the participant is told before each block how often repetitions will come, which is the manipulation of the study; it is only in the manipulations and as a proposed rule (advance_information). The rating of what is expected has no value for being asked before the block (proposed: answer_beforehand), and the pain ratings have only the nearest label, own_state (proposed: sensation_caused). The game type carries that nothing is asked during the trials, and not that the participant could come to expect the ratings.",
       "notes": "Not stated in the paper: what the participants were told to do while the stimuli were delivered, whether they were told before the first block that the ratings would come, whether the rating of expectation came before or after the announcement of the block type, how the scales were shown and marked, and how the announcement was given. Fig. 1B shows a cross on a dark screen between the stimuli; the text does not mention it. The paper describes the beam as moved 1 cm distal in the calibration and 1 cm anterior in the main experiment. Participants wore protective goggles and could not see where the laser was aimed. The analyses of the main text use the first four of the eight blocks because the responses habituated. Timing: stimulus duration 125 ms; ISI 1 s between the first stimulus and the possible repetition; interval between trials 8-12 s, chosen at random."
     },
     {
@@ -1823,40 +1884,62 @@
       "motivators": {
         "incentive": {
           "value": [
-            "instructions_only"
+            "outcome"
           ],
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "Nothing is won or lost by the answers. The laser stimuli are painful, but here they are the thing judged and not an outcome of anything the participant does."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "A painful stimulus is delivered in the task. A delivered painful stimulus is an aversive outcome earned by nothing, whether the stimulus is only received, rated or judged (provisional, 2026-12-24). The paper names no reward or penalty beyond the stimulus."
         },
         "sign": {
-          "value": "",
-          "basis": "",
-          "fit": "",
+          "value": "loss",
+          "basis": "inferred",
+          "fit": "exact",
           "evidence": [],
-          "reasoning": ""
+          "reasoning": "The only thing delivered is unpleasant; nothing is gained."
         },
         "earned_by": {
-          "value": "",
-          "basis": "",
-          "fit": "",
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
           "evidence": [],
-          "reasoning": ""
+          "reasoning": "The stimuli follow the schedule of the task; no answer brings on or avoids a stimulus."
         },
         "what": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "aversive"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The stimulus is painful."
         },
         "real": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "paid"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The stimuli are really delivered."
         }
       },
       "phases": {
@@ -2274,7 +2357,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rules say that the participant counts the stimuli of a trial, but not that the two stimuli come one after the other, a second apart and 1 cm apart; that is only in the procedure and the settings. The motivators do not say that the stimuli are painful, which only the stimulus type does.",
+      "game_model_limits": "The rules say that the participant counts the stimuli of a trial, but not that the two stimuli come one after the other, a second apart and 1 cm apart; that is only in the procedure and the settings.",
       "notes": "Not stated in the paper: how the answer was given, what marked the start of the answer window, the interval between trials, the order of the trials and the instructions. Whether EEG was recorded during the control task is not said outright; the paper says that EEG data from the eight experimental blocks were processed. Timing: stimulus duration 125 ms; interstimulus interval 1 s; pause of 1.5 s after the trial; time-window of 2 s for the answer."
     }
   ]

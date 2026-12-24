@@ -831,7 +831,7 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 - Game type: Respond under a rule
 - Catalog: new task; no catalog task is near
 - Rules: competitor: none; cue: none; reference: none; response demand: always respond; rule asks: estimate; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
-- Motivators: incentive: instructions only
+- Motivators: incentive: outcome; sign: loss; earned by: nothing; what: aversive; real: paid
 - Facets: stimulus modality: somatic; stimulus type: electrical, pain; task io device: stimulator
 - Not in the vocabulary (proposed): `graded_intensity_series` (facet trial_structure)
 - Game model limits: The rule answers do not say that the electrical pulses are stepped up in one series and down in the next, three pairs of series in all; that is only in the procedure and the settings. The vocabulary has no trial structure for a series of graded intensities run in one direction (proposed value of the facet trial_structure: graded_intensity_series).
