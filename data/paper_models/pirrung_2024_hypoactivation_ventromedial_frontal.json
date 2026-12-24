@@ -589,7 +589,7 @@
       },
       "settings": [
         {
-          "setting": "reward_probability",
+          "setting": "feedback_reliability",
           "value": "A 80 / B 20; C 70 / D 30; E 60 / F 40",
           "unit": "percent correct feedback",
           "basis": "stated",

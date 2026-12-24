@@ -90,7 +90,7 @@ and *no value fits* means the answer was left empty.
 
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
-| <a href="../tasks/vocabulary.html#setting-reward-probability">reward probability</a> | A 80 / B 20; C 70 / D 30; E 60 / F 40 | percent correct feedback | stated | 2.2 Procedure: "These stimulus pairs (and their probabilities of reward) were termed A / B (80% / 20%), C / D (70% / 30%) and E / F (60% / 40%)." |
+| <a href="../tasks/vocabulary.html#setting-feedback-reliability">feedback reliability</a> | A 80 / B 20; C 70 / D 30; E 60 / F 40 | percent correct feedback | stated | 2.2 Procedure: "These stimulus pairs (and their probabilities of reward) were termed A / B (80% / 20%), C / D (70% / 30%) and E / F (60% / 40%)." |
 | <a href="../tasks/vocabulary.html#setting-set-size">set size</a> | 6 characters in 3 training pairs (AB, CD, EF) | characters | stated | 2.2 Procedure: "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"<br>2.2 Procedure: "These stimulus pairs (and their probabilities of reward) were termed A / B (80% / 20%), C / D (70% / 30%) and E / F (60% / 40%)." |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | training: not stated; test: 120 (all 15 pairings, 8 times each) | trials | stated | 2.2 Procedure: "In the test phase, all possible stimulus pairs were presented eight times (120 trials total) with no feedback provided after selection."<br>Fifteen pairings follows from six characters and agrees with 120 trials at eight each. The number of training trials, or whether training ran to a criterion, is not in the paper. |
 
