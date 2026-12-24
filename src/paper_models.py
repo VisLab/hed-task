@@ -1179,7 +1179,9 @@ def check_quotations(model: dict, stem: str, texts: Path) -> list[str]:
         name = f"{stem}{TEXT_SUFFIX[kind]}.md"
         if name not in loaded:
             file = texts / name
-            loaded[name] = _squash(file.read_text(encoding="utf-8")) if file.exists() else None
+            # pdftotext can write bytes that are not UTF-8 (a symbol outside the basic plane as two
+            # surrogates); such a byte is replaced, so the rest of the text is still looked up.
+            loaded[name] = _squash(file.read_text(encoding="utf-8", errors="replace")) if file.exists() else None
             if loaded[name] is None:
                 notes.append(f"quotations from {e['source']!r} were not checked: {name} is not in {texts}")
         text = loaded[name]

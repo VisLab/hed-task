@@ -393,6 +393,15 @@ class TestQuotations(PaperModelTestCase):
         self.assertIn("1 not found", notes[-1])
         self.assertTrue(notes[0].startswith("quotation not found in model.md"))
 
+    def test_text_with_bytes_that_are_not_utf8_is_still_looked_up(self):
+        model = _filled_entry(self.vocab)
+        quote = "The array was shown for 200 ms."
+        model["tasks"][0]["game_type"]["evidence"] = [{"source": "paper", "where": "Methods", "quote": quote}]
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "model.md").write_bytes(b"A symbol \xed\xa0\xb5\xed\xb1\x93 here. " + self.TEXT.encode("utf-8"))
+            notes = paper_models.check_quotations(model, "model", Path(folder))
+        self.assertEqual(notes, ["1 quotations looked up in the extracted text, 0 not found"])
+
     def test_missing_text_file_is_reported_once(self):
         notes = self.lookup("Anything at all, quoted from it.", source="supplement")
         self.assertEqual(len(notes), 1)
