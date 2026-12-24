@@ -61,9 +61,14 @@
           "source": "paper",
           "where": "Materials and Methods, Experimental Procedure",
           "quote": "The order of blocks was always alternating between the two types with the condition of the ﬁrst block being balanced across participants."
+        },
+        {
+          "source": "paper",
+          "where": "Discussion",
+          "quote": "studies investigating habituation at the timescale of this experiment ($1 h) do not exist"
         }
       ],
-      "reasoning": "The parts come in the same order for everyone. Within the main task the two block types alternate, and which comes first is balanced across participants. The paper does not say outright that everything took place in one visit; the break and the order given suggest it.",
+      "reasoning": "The parts come in the same order for everyone. Within the main task the two block types alternate, and which comes first is balanced across participants. The paper does not say outright that everything took place in one visit; the break, the order given and the length of about one hour suggest it.",
       "parts": [
         {
           "what": "calibration of the laser temperature",
@@ -135,7 +140,13 @@
           "value": "none",
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "one stimulus was applied at a random position within the stimulation area"
+            }
+          ],
           "reasoning": "The paper describes no cue before the laser stimuli of a trial."
         },
         "reference": {
@@ -473,10 +484,15 @@
       "settings": [
         {
           "setting": "stimulus_intensity",
-          "value": "Part 1: rising from 40 to at most 59, in steps of 2 below 50 and of 1 above; part 2: 10 temperatures evenly spaced between the estimated pain threshold and the temperature rated 90, at most 59",
+          "value": "Part 1: rising from 40 to at most 59, in steps of 2 below 50 and of 1 above; part 2: 10 temperatures evenly spaced between the estimated pain threshold (from 55 when the threshold is less than 4 below 59) and the temperature rated 90, at most 59",
           "unit": "degrees C",
           "basis": "stated",
           "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "being used as the minimum temperature to allow for the range of tested temperatures to be broad enough"
+            },
             {
               "source": "paper",
               "where": "Materials and Methods, Stimuli",
@@ -756,10 +772,15 @@
           {
             "source": "paper",
             "where": "Materials and Methods, Pain ratings",
-            "quote": "(a choice motivated by the necessity to not interfere with the recording of autonomous nervous system responses)"
+            "quote": "the acquisition of pain ratings only at the end of each block instead of trial-wise (a choice motivated by the necessity to not interfere with the recording of autonomous nervous system responses)"
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental Procedure",
+            "quote": "at the end of each block we asked participants to rate their average pain perception across the block"
           }
         ],
-        "reasoning": "The painful stimuli are delivered and no response is described during the trials; the main measures are the EEG and bodily responses to them, and the ratings are asked before and after a block. This is a ruling for this study (provisional, 2026-12-21): the ratings are extra answers. It is in tension with the boundary of the game type, which excludes a report the participant was told of in advance: the pain ratings come after each of eight blocks, so from the second block on the participant could expect them. The other reading is respond_to_rule with rule_asks estimate and response_demand covert_response. The game is not undergo_conditioning: the announced block type only changes how likely a second stimulus is, and no cue or setting stands for the painful event, which comes on every trial of every block."
+        "reasoning": "The painful stimuli are delivered and no response is described during the trials; the main measures are the EEG and bodily responses to them. The pain ratings are asked only after a block, about the block as a whole, with nothing asked item by item. By the statement on experience_passively in MODEL.md, a rating of that kind is an extra answer and does not change the game, even when the participant comes to expect it (provisional, 2026-12-24). The rating of what is expected is asked before the block and is an extra answer too (provisional, 2026-12-21). The game is not undergo_conditioning: the announced block type only changes how likely a second stimulus is, and no cue or setting stands for the painful event, which comes on every trial of every block."
       },
       "rules": {
         "instruction": {
@@ -937,79 +958,40 @@
       "motivators": {
         "incentive": {
           "value": [
-            "outcome"
+            "instructions_only"
           ],
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Stimuli",
-              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
-            },
-            {
-              "source": "paper",
-              "where": "Results, Preparatory Analyses",
-              "quote": "the individually calibrated stimuli were perceived as painful on average"
-            }
-          ],
-          "reasoning": "A painful stimulus is delivered on every trial and nothing is asked about it at the time, so the pain is something the participant undergoes. The paper model yucel_2015_specificity_hemodynamic_brain answers the same way for painful stimuli that are only received."
+          "evidence": [],
+          "reasoning": "Nothing is won or lost. The laser stimuli are painful, but they are the stimuli of the task and not an outcome of anything the participant does; the paper names no reward or penalty."
         },
         "sign": {
-          "value": "loss",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Stimuli",
-              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
-            }
-          ],
-          "reasoning": "The only thing delivered is unpleasant."
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "earned_by": {
-          "value": "nothing",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental Procedure",
-              "quote": "The order of trials within each block was pseudorandom, with the constraint of always having at least three standard (or expected) trials between unexpected repetitions/omissions."
-            }
-          ],
-          "reasoning": "The schedule of the stimuli is set by the design; the participant can neither bring them on nor avoid them."
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "what": {
-          "value": [
-            "aversive"
-          ],
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Stimuli",
-              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
-            }
-          ],
-          "reasoning": "The stimuli are painful heat."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "real": {
-          "value": [
-            "paid"
-          ],
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Stimuli",
-              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
-            }
-          ],
-          "reasoning": "The stimuli are really delivered."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         }
       },
       "phases": {
@@ -1104,8 +1086,8 @@
             },
             {
               "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "Each trial started with the application of a 125 ms stimulus followed by an interstimulus interval (ISI) of 1 s, after which the stimulus could either be repeated or not repeated."
+              "where": "Fig. 1B",
+              "quote": ""
             }
           ],
           "reasoning": "The laser applies heat directly to the skin. Fig. 1B shows a cross on a dark screen between the stimuli, which the text does not mention. How the ratings were given is not stated, so no response device is listed. The eye tracker records pupil size as a measure and is not part of how the task is delivered or answered."
@@ -1237,7 +1219,7 @@
         },
         {
           "setting": "stimulus_intensity",
-          "value": "the temperature estimated to be rated 65 on the scale from 0 to 100, at most 59",
+          "value": "the temperature estimated to be rated 65 on the scale from 0 to 100, at least 53 and at most 59",
           "unit": "degrees C, set per participant",
           "basis": "stated",
           "evidence": [
@@ -1245,9 +1227,14 @@
               "source": "paper",
               "where": "Materials and Methods, Stimuli",
               "quote": "another linear regression was ﬁtted to determine the temperature equivalent to a rating of 65, which was the aimed-for target in the main experiment"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "minimally required stimulus temperature of 53"
             }
           ],
-          "reasoning": ""
+          "reasoning": "People who found 53 degrees C too painful in the calibration did not go on to the main experiment."
         },
         {
           "setting": "stimulation_site",
@@ -1603,7 +1590,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The model cannot say that the participant is told before each block how often repetitions will come, which is the manipulation of the study; it is only in the manipulations and as a proposed rule (advance_information). The rating of what is expected has no value for being asked before the block (proposed: answer_beforehand), and the pain ratings have only the nearest label, own_state (proposed: sensation_caused). The game type is a working choice for this study (provisional, 2026-12-21): it carries that nothing is asked during the trials, and not that the participant could expect to rate the pain of the block.",
+      "game_model_limits": "The model cannot say that the participant is told before each block how often repetitions will come, which is the manipulation of the study; it is only in the manipulations and as a proposed rule (advance_information). The rating of what is expected has no value for being asked before the block (proposed: answer_beforehand), and the pain ratings have only the nearest label, own_state (proposed: sensation_caused). The game type carries that nothing is asked during the trials, and not that the participant could come to expect the ratings. The motivators do not say that the stimuli are painful, which only the stimulus type does.",
       "notes": "Not stated in the paper: what the participants were told to do while the stimuli were delivered, whether they were told before the first block that the ratings would come, whether the rating of expectation came before or after the announcement of the block type, how the scales were shown and marked, and how the announcement was given. Fig. 1B shows a cross on a dark screen between the stimuli; the text does not mention it. The paper describes the beam as moved 1 cm distal in the calibration and 1 cm anterior in the main experiment. Participants wore protective goggles and could not see where the laser was aimed. The analyses of the main text use the first four of the eight blocks because the responses habituated. Timing: stimulus duration 125 ms; ISI 1 s between the first stimulus and the possible repetition; interval between trials 8-12 s, chosen at random."
     },
     {
@@ -1648,7 +1635,18 @@
           "value": "none",
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "every trial started with the delivery of one laser stimulus"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "we used trials with the same structure as in the main experiment but set the repetition probability to 0.5."
+            }
+          ],
           "reasoning": "The paper describes no cue before the laser stimuli of a trial."
         },
         "reference": {
@@ -1919,8 +1917,8 @@
             },
             {
               "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "Each trial started with the application of a 125 ms stimulus followed by an interstimulus interval (ISI) of 1 s, after which the stimulus could either be repeated or not repeated."
+              "where": "Fig. 1B",
+              "quote": ""
             }
           ],
           "reasoning": "The laser applies heat directly to the skin. The trials have the structure of the main task, for which Fig. 1B shows a cross on a dark screen between the stimuli. How the answer was given is not stated, so no response device is listed."
@@ -2061,7 +2059,7 @@
         },
         {
           "setting": "stimulus_intensity",
-          "value": "the temperature estimated to be rated 65 on the scale from 0 to 100, at most 59",
+          "value": "the temperature estimated to be rated 65 on the scale from 0 to 100, at least 53 and at most 59",
           "unit": "degrees C, set per participant",
           "basis": "stated",
           "evidence": [
@@ -2069,9 +2067,14 @@
               "source": "paper",
               "where": "Materials and Methods, Stimuli",
               "quote": "another linear regression was ﬁtted to determine the temperature equivalent to a rating of 65, which was the aimed-for target in the main experiment"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "minimally required stimulus temperature of 53"
             }
           ],
-          "reasoning": ""
+          "reasoning": "People who found 53 degrees C too painful in the calibration did not go on to the main experiment."
         },
         {
           "setting": "stimulation_site",

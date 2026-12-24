@@ -184,13 +184,15 @@
       "dataset_tasks": [
         {
           "dataset_id": "on005810",
-          "author_task_name": "",
-          "note": "The MEG recordings. The dataset has no task name; the whole of it is this one task."
+          "author_task_name": "ImageNet",
+          "found_in": "readme",
+          "note": "The MEG recordings; the whole dataset is this one task. The README of the dataset and the paper (Data Records and Fig. 4) give the label in the pattern of the file names, task-ImageNet; the local copy holds no such files."
         },
         {
           "dataset_id": "on005811",
-          "author_task_name": "",
-          "note": "The EEG recordings. The dataset has no task name; the whole of it is this one task."
+          "author_task_name": "ImageNet",
+          "found_in": "readme",
+          "note": "The EEG recordings; the whole dataset is this one task. The README of the dataset and the paper (Data Records and Fig. 4) give the label in the pattern of the file names, task-ImageNet; the local copy holds no such files."
         }
       ],
       "summary": "Photographs of objects in natural scenes appear one after another, each for 0.8 seconds, followed by a fixation cross. For each photograph the participant presses a button to say whether the object in it is animate or not. No photograph is repeated within the MEG or within the EEG experiment.",
@@ -992,8 +994,8 @@
         "Structural MRI (T1w, 3 T)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The answers describe the animacy judgment, which the study uses only to check engagement. What it is after, the brain responses to 1000 object categories, is said only in the manipulations and the measurements. The model also has no answer that says the participants had met the same images in an earlier fMRI experiment, and may have met them again in the second of the MEG and EEG experiments; the authors warn that this may have made them familiar.",
-      "notes": "Timing: each trial lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 +/- 200 ms, in both experiments. Figure 1b shows the picture with ON 0.8 s and OFF 0.7 +/- 0.2 s; it shows no response screen, no cue and no feedback, and the figure legend, not the methods, says that the fixation period holds a cross. Familiarity: the later MEG and EEG recordings may show familiarity and repetition effects, by the paper's usage notes. Lengths that do not add up: 200 trials of about 1.5 s are 300 s, but an MEG run is said to last about 390 s; what fills the rest is not said. The EEG run does add up. Not stated: the wording of the instructions, whether there was one button or two and which hand, any time limit for an answer, whether speed was asked for, how animacy was defined and labelled, the share of animate images, the order of the images, whether the gaze was to be held, practice, feedback, breaks, payment, whether the MEG or the EEG came first and how long after the fMRI."
+      "game_model_limits": "The answers describe the animacy judgment, which the study uses only to check engagement. What it is after, the brain responses to 1000 object categories, is said only in the manipulations and the measurements.",
+      "notes": "Timing: each trial lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 +/- 200 ms, in both experiments. Figure 1b shows the picture with ON 0.8 s and OFF 0.7 +/- 0.2 s; it shows no response screen, no cue and no feedback, and the figure legend, not the methods, says that the fixation period holds a cross. Familiarity: the participants had seen the same images in the earlier NOD-fMRI experiment, and 19 of them judged images in both the MEG and the EEG experiment; the usage notes warn that the later MEG and EEG recordings may show familiarity and repetition effects. Lengths that do not add up: 200 trials of about 1.5 s are 300 s, but an MEG run is said to last about 390 s; what fills the rest is not said. The EEG run does add up. Not stated: the wording of the instructions, whether there was one button or two and which hand, any time limit for an answer, whether speed was asked for, how animacy was defined and labelled, the share of animate images, the order of the images, whether the gaze was to be held, practice, feedback, breaks, payment, whether the MEG or the EEG came first and how long after the fMRI."
     }
   ]
 }

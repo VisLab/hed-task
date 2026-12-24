@@ -422,6 +422,11 @@
               "source": "paper",
               "where": "2.2.1 Optimum-1 (for MMN)",
               "quote": "The intensity deviants were 15% softer compared with the standards. The duration deviants were 27 ms shorter than the standards."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "The location deviants consisted of sounds coming either from the left or the right (with equal probability) whereas the standards always came from the front."
             }
           ],
           "reasoning": ""
@@ -467,7 +472,7 @@
       "procedure": [
         {
           "text": "The participant is asked to concentrate on a silent movie with subtitles, not to attend to the sounds, and to give a short summary of the movie afterwards.",
-          "basis": "stated",
+          "basis": "inferred",
           "evidence": [
             {
               "source": "paper",
@@ -483,9 +488,14 @@
               "source": "paper",
               "where": "2.2.1 Optimum-1 (for MMN)",
               "quote": "Participants were asked to concentrate on the movie and give a short summary of what they had seen after the paradigm was finished."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Overall procedure",
+              "quote": "Participants were given specific instructions for each paradigm prior to its commencement."
             }
           ],
-          "reasoning": "The sentence of the paper is read as one instruction given before the run."
+          "reasoning": "The movie and the instruction not to attend to the sounds are stated. That the summary was announced is inferred: one sentence asks for both the concentration on the movie and the summary, and the instructions came before each paradigm. Section 2.4 can be read the other way, that the summary was asked for only after the run."
         },
         {
           "text": "Ten standard chords play first.",
@@ -632,7 +642,7 @@
         }
       ],
       "game_model_limits": "The combined game says only that the movie is taken in and tested; what the test is (a short free summary) has no place in a combined game or in the list of answers. The kinds of deviant, which define this paradigm, show only in the manipulations and settings. The memory for sounds that the authors say the response reflects has no process of its own in the list of processes.",
-      "notes": "Not stated: which movie was shown, whether its length matched the run, and whether the summary was spoken or written. The wording leaves open whether the summary was announced before the run; it is read as announced, because the request stands in one sentence with the instruction to concentrate on the movie. The movie was silent because its sound was off; whether it held people or emotional scenes is not stated, so the social and emotional facets are empty. Timing: sounds of 50 ms, including a rise and fall time of 5 ms, separated by a fixed ISI of 500 ms."
+      "notes": "Not stated: which movie was shown, whether its length matched the run, and whether the summary was spoken or written. The wording leaves open whether the summary was announced before the run; it is read as announced, because the request stands in one sentence with the instruction to concentrate on the movie. Section 2.4 words the request as made after the run had finished, which speaks for the other reading; the two agree if the summary was announced first and collected afterwards. The movie was silent because its sound was off; whether it held people or emotional scenes is not stated, so the social and emotional facets are empty. Timing: sounds of 50 ms, including a rise and fall time of 5 ms, separated by a fixed ISI of 500 ms."
     },
     {
       "task_label": "Learning-oddball (for P3b)",
@@ -681,8 +691,14 @@
           "value": "none",
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The paper describes no signal before a target."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "Stimuli consisted of standard sounds and one type of deviant sound."
+            }
+          ],
+          "reasoning": "The stream holds only standards and deviants, and the paper describes no signal before a target."
         },
         "reference": {
           "value": "none",
@@ -1309,7 +1325,7 @@
           "reasoning": "The regularity concerns when the targets come and not what the participant does with them. The nearest idea among the candidates is cand_census__respond_under_a_rule__regularity_awareness, which is about knowing of a regularity."
         }
       ],
-      "game_model_limits": "The game does not say that half of the deviants come at regular places and could be foreseen; that is the feature that gives the paradigm its name, and it shows only in the manipulations and in the row under not_in_vocabulary.",
+      "game_model_limits": "The game does not say that half of the deviants come at regular places and could be foreseen; that shows only in the manipulations and in the row under not_in_vocabulary.",
       "notes": "Not stated: whether participants were told that some deviants come at regular places, and how the count was reported. The paper found no effect of the regular spacing and analyses all deviants together. Timing: sounds of the same form as in Optimum-1 (50 ms), separated by a randomly chosen ISI between 800 and 1200 ms."
     },
     {
@@ -1351,16 +1367,37 @@
               "source": "paper",
               "where": "2.2.3 The local-global paradigm",
               "quote": "Participants were instructed to concentrate on the sounds and count the rarely occurring quintlets (i.e., task-relevant deviants)."
+            },
+            {
+              "source": "paper",
+              "where": "1 Introduction",
+              "quote": "Locally deviant sounds are not taskrelevant and should only evoke the early MMN response"
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The remaining 20% consisted of quintlets with a different 5th sound."
             }
           ],
-          "reasoning": "In half of the blocks the rare group has five equal chords while the usual group holds a chord that stands out. The chord that stands out is not said to call for anything or to be ignored, so none is given; the other value considered is distractor, which an instruction to disregard the last chord would settle."
+          "reasoning": "The other value considered is distractor, because a fifth chord that stands out is not task-relevant as a local deviant and can draw attention. But a distractor is something the player must ignore, and the fifth chord cannot be ignored: it is the only thing that tells the usual group of a block from the rare one, and the participant is told to concentrate on the sounds. No feature calls for a different response under the counting rule, so irrelevant_dimension does not fit either."
         },
         "cue": {
           "value": "none",
           "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The paper describes no signal before a target."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "There are two different quintlets."
+            },
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "The task of the participant is to continuously pay attention to the sound sequence and to count the global deviant quintlets."
+            }
+          ],
+          "reasoning": "The stream holds only the two groups of a block, and the paper describes no signal before a target."
         },
         "reference": {
           "value": "held_in_mind",
@@ -1803,7 +1840,7 @@
           "reasoning": ""
         },
         {
-          "setting": "session_duration",
+          "setting": "block_duration",
           "value": "33.33 on average, including a short break",
           "unit": "min",
           "basis": "stated",
@@ -1814,7 +1851,7 @@
               "quote": "The total duration of the local–global task was 33.33 min on average (including a short break)."
             }
           ],
-          "reasoning": "The length of the whole task. No block length is given."
+          "reasoning": "The length of the whole run of eight blocks. The first four took about 15 minutes; no length is given for a single block."
         }
       ],
       "material": "Groups of five three-partial chords of 50 ms made from two chords, A and B: five equal chords, or four equal chords and a different fifth.",

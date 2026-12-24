@@ -93,7 +93,6 @@
         {
           "dataset_id": "on004561",
           "author_task_name": "agencyRT",
-          "found_in": "metadata",
           "note": "The one task name of the dataset; the paper does not use the name. The name is linked to both entries of this file because the paper describes one experiment of three blocks and does not say which blocks were recorded under the name; this entry covers the pretest and post-test blocks."
         }
       ],
@@ -407,6 +406,11 @@
               "source": "paper",
               "where": "Fig. 1 caption",
               "quote": "Trials follow a typical cue-response reaction time paradigm"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1b",
+              "quote": ""
             }
           ],
           "reasoning": "The text says only that the indicator is visual. The task figure shows the word Go! on a white screen in place of the fixation cross on a black screen. The change of the whole screen from black to white may be as much the signal as the word; the paper does not say which was named to the participants."
@@ -570,8 +574,8 @@
             },
             {
               "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "Task design."
+              "where": "Fig. 1b",
+              "quote": ""
             }
           ],
           "reasoning": "The wait is stated; the fixation cross is seen only in the figure."
@@ -706,10 +710,10 @@
       },
       "recording": [
         "Reaction time from a Cedrus RB-620 button box",
-        "EEG, 64 electrodes, 10,000 Hz (the paper analyses the EEG of the stimulation block only)"
+        "EEG, 64 electrodes, 10,000 Hz, for the experiment; the paper does not say whether it was recorded in these two blocks, and analyses the stimulation block only"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The game key of this task equals that of the Psychomotor Vigilance Task, although nothing about time on task or lapses is studied here. That the block serves as a baseline for the stimulation block, and that its mean reaction time sets the timing of the first stimulation there, is said only in the procedure, the measurements and the sessions.",
+      "game_model_limits": "The game key of this task equals that of the Psychomotor Vigilance Task, although lapses are not studied here, and time on task only as a check that the reaction time did not change from the first block to the last. That the block serves as a baseline for the stimulation block, and that its mean reaction time sets the timing of the first stimulation there, is said only in the procedure, the measurements and the sessions.",
       "notes": "Timing: the visual indicator was triggered 2-4 s, uniformly distributed, after trial start; the trial ended with the button press. The paper does not give the time between trials, a response deadline, what a press before the signal led to, or whether the reaction time was shown. The text calls the signal a visual indicator; its form is known only from the figure."
     },
     {
@@ -719,7 +723,6 @@
         {
           "dataset_id": "on004561",
           "author_task_name": "agencyRT",
-          "found_in": "metadata",
           "note": "The one task name of the dataset; the paper does not use the name. The name is linked to both entries of this file because the paper describes one experiment of three blocks and does not say which blocks were recorded under the name; this entry covers the stimulation block."
         }
       ],
@@ -1137,6 +1140,11 @@
               "source": "paper",
               "where": "Materials and Methods, EMS",
               "quote": "On each trial, muscle actuation consisted of a single, biphasic pulse of constant current stimulation"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1c",
+              "quote": ""
             }
           ],
           "reasoning": "The task figure shows the word Go! as the signal; the text says only that it is visual. The pulse is a current applied to the skin, and the finger movement it causes is imposed on the participant. The fit is nearest because the current is there to contract a muscle and not to be felt: neuromodulation covers a current that acts on the brain or a nerve, electrical a current on the skin, and neither a current that drives a muscle."
@@ -1526,7 +1534,7 @@
       "catalog_match": {
         "relation": "new_task",
         "hedtsk_id": "hedtsk_intentional_binding",
-        "hedvar_id": "",
+        "hedvar_id": "hedvar_intentional_binding__involuntary_action_control_tms",
         "note": "No catalog task asks who caused a movement of one's own body. The Intentional Binding Task studies the same experience, but through a judgment of time about an action and its later effect; here the participant is asked about the cause directly, about the movement itself, and no effect such as a tone follows. The nearest variation is Involuntary Action Control (TMS), in which a movement is also imposed. The Body Ownership Illusion Task asks whether a body part is one's own, not who moved it."
       },
       "processes": [
@@ -1686,7 +1694,7 @@
         }
       ],
       "game_model_limits": "The model does not say that the participant's own answer, the press, is usually made for them by the stimulation; this is said only in the note of the answer and in the procedure. The rule on what is asked has one value, so it gives the judgment of the cause as the nearest value classify and leaves out that the press asks for detection. That the cause is judged from the participant's own experience, with nearly every press in fact caused by the stimulation, is not coded. The stimulus type and the trial structure are nearest values, for a current that drives a muscle and for a timing adjusted to balance two answers.",
-      "notes": "Timing: the visual indicator was triggered 2-4 s, uniformly distributed, after trial start; stimulation latency was between 50 and 600 ms postcue; muscle actuation was a single biphasic pulse lasting 900 microseconds. The paper gives the parts of the pulse as 400 ms positive, 400 ms negative, separated by 100 ms, where microseconds must be meant. The paper does not say how the judgment was entered, the wording of the instructions, the time between the press and the question, or what the participants were told about how often the stimulation would act. The analysis leaves out trials in which the press came before the stimulation, came more than 600 ms after the signal, or did not follow the pulse at the usual lag (30.8 trials per participant on average)."
+      "notes": "Timing: the visual indicator was triggered 2-4 s, uniformly distributed, after trial start; stimulation latency was between 50 and 600 ms postcue; muscle actuation was a single biphasic pulse lasting 900 microseconds. The pulse was 400 microseconds positive and 400 microseconds negative, separated by 100 microseconds. The paper does not say how the judgment was entered, the wording of the instructions, the time between the press and the question, or what the participants were told about how often the stimulation would act. The analysis leaves out trials in which the press came before the stimulation, came more than 600 ms after the signal, or did not follow the pulse at the usual lag (30.8 trials per participant on average)."
     }
   ]
 }

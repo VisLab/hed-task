@@ -44,6 +44,13 @@
       "read": "full_text",
       "read_on": "2026-12-24",
       "description": "The bioRxiv preprint; full text extracted from the PDF. The extracted text is damaged: line numbers of the preprint stand inside sentences and the letters ti came out as another character. Quotations keep the damage. The paper refers to no supplement."
+    },
+    {
+      "id": "dataset_files",
+      "kind": "dataset_file",
+      "read": "full_text",
+      "read_on": "2026-12-24",
+      "description": "participants.tsv, dataset_description.json, CHANGES and README.md of datasets on007895 (OpenNeuro ds007895) and on007949 (OpenNeuro ds007949), NEMAR copies. Used only for the note on how the two datasets relate; no answer rests on them."
     }
   ],
   "sessions": [
@@ -91,7 +98,7 @@
           "note": ""
         }
       ],
-      "summary": "Participants listened to 10-second sequences of high and low tones in a repeating high-low-high-rest pattern and said after each one whether they had mostly heard one galloping rhythm or two separate steady rhythms. Without their knowing it, the low tone was timed to fall in one of two phases of their own heartbeat.",
+      "summary": "Participants listened to 10-second sequences of high and low tones in a repeating high-low-high-rest pattern and said after each one whether they had mostly heard one galloping rhythm or two separate steady rhythms. The low tone was timed to fall in one of two phases of their own heartbeat, which they were not told in advance.",
       "game_type": {
         "value": "respond_to_rule",
         "basis": "stated",
@@ -736,7 +743,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no auditory stream segregation task and no other task of reporting which of two percepts an ambiguous stimulus gives, such as binocular rivalry, so no task is named and no differences are computed. The tasks that share its game key classify stimuli that belong to a category; the other auditory tasks, Mismatch Negativity and Oddball, need a rare deviant, which these sequences do not have."
+        "note": "The catalog has no auditory stream segregation task and no other task of reporting which of two percepts an ambiguous stimulus gives, such as binocular rivalry, so no task is named and no differences are computed. The tasks that share its game key classify stimuli that belong to a category; of the catalog tasks that use tones, Mismatch Negativity and Oddball, for example, need a rare deviant, and the auditory forms of Sensory Masking need a target made hard to hear; these sequences have neither."
       },
       "processes": [
         {
@@ -800,8 +807,8 @@
         {
           "part": "facet",
           "name": "trial_structure",
-          "proposed": "adaptive_to_ambiguity",
-          "description": "The stimulus is adjusted from the participant's answers to hold the answers evenly divided between percepts, where no answer is right and so no level of performance is tracked. Widening adaptive_trials from difficulty to any stimulus property set from the participant's answers would cover it.",
+          "proposed": "adaptive_to_response_balance",
+          "description": "What is presented on a trial is set from the participant's earlier answers so that the two possible answers stay about equally likely. No answer is right or wrong, so no difficulty and no level of performance is tracked. Finding the point at which two answers are equally likely, and keeping an ambiguous stimulus ambiguous, both fall in it. Widening adaptive_trials from difficulty to any stimulus property set from the participant's answers would cover it.",
           "evidence": [
             {
               "source": "paper",
@@ -820,7 +827,7 @@
           "part": "facet",
           "name": "task_io_device",
           "proposed": "physiological_recording",
-          "description": "Equipment that records a bodily signal the task depends on, such as the heartbeat: here the electrocardiogram is read while the task runs and each detected beat sets when the tones sound. It is cand_facet__task_io_device__physiological_recording of data/vocabulary_candidates.json, seen so far in the heartbeat detection task only.",
+          "description": "Equipment that records a bodily signal the task depends on, such as the heartbeat: here the electrocardiogram is read while the task runs and each detected beat sets when the tones sound. It is cand_facet__task_io_device__physiological_recording of data/vocabulary_candidates.json.",
           "evidence": [
             {
               "source": "paper",
@@ -832,7 +839,7 @@
         }
       ],
       "game_model_limits": "The model says that the participant classifies a sequence, but not that the sequence supports either answer and that the report is of a percept (proposed value of rule_asks: report_percept). It does not say that each tone is timed by the participant's own heartbeat, which is the comparison the study makes; that is only under the manipulations and the proposed device value. It also does not say that the frequency is adapted to keep the percept ambiguous rather than to track performance.",
-      "notes": "Not stated: the wording of the instructions, how the answer was given and on what device, any deadline, what starts the next trial, practice, breaks, and what the participant looked at. Timing: sequences last 10 seconds; for each trial tone durations are 1/8 and interstimulus intervals 1/4 of the median inter-beat interval (IBI) of the 10 preceding heart beats; low tones begin about 1/6 of the IBI after an R-peak in the systole condition and at the opposite phase in the diastole condition. The paper also ran 1000 simulated trials of each condition in a computational model; they are not a task. Datasets: the data statement of the paper names OpenNeuro ds007949 (version 1.0.0) only; it does not mention ds007895, which is linked because it has the same title and authors. The paper does not say how the two datasets relate, and it does not give the task labels."
+      "notes": "Not stated: the wording of the instructions, how the answer was given and on what device, any deadline, what starts the next trial, practice, breaks, and what the participant looked at. Timing: sequences last 10 seconds; for each trial tone durations are 1/8 and interstimulus intervals 1/4 of the median inter-beat interval (IBI) of the 10 preceding heart beats; low tones begin about 1/6 of the IBI after an R-peak in the systole condition and at the opposite phase in the diastole condition. The paper also ran 1000 simulated trials of each condition in a computational model; they are not a task. Datasets: the data statement of the paper names OpenNeuro ds007949 (version 1.0.0) only and does not mention ds007895. The two datasets have the same name and authors, and their participants.tsv files list the same 22 participants with the same age, sex, handedness and remarks, so they look like two uploads of one study (inferred; neither the paper nor the dataset files say so) and should not be pooled as different people. The paper does not give the task labels."
     },
     {
       "task_label": "Heartbeat discrimination task (dataset label discrimination)",
@@ -1356,7 +1363,7 @@
           "part": "facet",
           "name": "task_io_device",
           "proposed": "physiological_recording",
-          "description": "Equipment that records a bodily signal the task depends on, such as the heartbeat: here the electrocardiogram is read while the task runs and each detected beat sets when the tones sound. It is cand_facet__task_io_device__physiological_recording of data/vocabulary_candidates.json, seen so far in the heartbeat detection task only.",
+          "description": "Equipment that records a bodily signal the task depends on, such as the heartbeat: here the electrocardiogram is read while the task runs and each detected beat sets when the tones sound. It is cand_facet__task_io_device__physiological_recording of data/vocabulary_candidates.json.",
           "evidence": [
             {
               "source": "paper",
@@ -1368,7 +1375,7 @@
         }
       ],
       "game_model_limits": "The model does not say which phases of the heart cycle the two timings are, or that they are set as fractions of each participant's inter-beat interval to match the main task. The heartbeat has no value as a stimulus type and the online heart recording none as a device.",
-      "notes": "Not stated: which of the two timings counts as in time, the wording of the instructions, how participants were kept from feeling for a pulse, how the answer was given, any deadline, feedback, practice, and whether participants had been told by then why the heart was recorded. Timing: tones play for 10 seconds, with the same cardiac onsets and tone durations as the low tones of the main task. Datasets: the data statement of the paper names OpenNeuro ds007949 (version 1.0.0) only; it does not mention ds007895, which is linked because it has the same title and authors. The paper does not say how the two datasets relate, and it does not give the task labels."
+      "notes": "Not stated: which of the two timings counts as in time, the wording of the instructions, how participants were kept from feeling for a pulse, how the answer was given, any deadline, feedback, practice, and whether participants had been told by then why the heart was recorded. Timing: tones play for 10 seconds, with the same cardiac onsets and tone durations as the low tones of the main task. Datasets: the data statement of the paper names OpenNeuro ds007949 (version 1.0.0) only and does not mention ds007895. The two datasets have the same name and authors, and their participants.tsv files list the same 22 participants with the same age, sex, handedness and remarks, so they look like two uploads of one study (inferred; neither the paper nor the dataset files say so) and should not be pooled as different people. The paper does not give the task labels."
     }
   ]
 }

@@ -35673,7 +35673,12 @@
           "role": "original"
         }
       ],
-      "author_task_names": [],
+      "author_task_names": [
+        {
+          "name": "ImageNet",
+          "found_in": "readme"
+        }
+      ],
       "tasks": [
         {
           "does": "Views natural object images from ImageNet (800 ms each, then a fixation cross) and presses a button to say whether the object in each image is animate.",
@@ -35705,7 +35710,12 @@
           "role": "original"
         }
       ],
-      "author_task_names": [],
+      "author_task_names": [
+        {
+          "name": "ImageNet",
+          "found_in": "readme"
+        }
+      ],
       "tasks": [
         {
           "does": "Views natural object images from ImageNet (800 ms each, then a fixation cross) and presses a button to say whether the object in each image is animate.",

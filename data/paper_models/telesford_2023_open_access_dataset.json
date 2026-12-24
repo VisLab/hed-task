@@ -1413,7 +1413,7 @@
           "value": [
             "children"
           ],
-          "basis": "stated",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -1427,7 +1427,7 @@
               "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
             }
           ],
-          "reasoning": "The paper says the video was developed for children to watch during scans. The form shown here was lengthened and was given to adults; the paper gives no group for the longer form."
+          "reasoning": "The paper says the original 7-minute video was developed for children to watch during scans. The form shown here was lengthened and was given to adults; the paper gives no group for the longer form, so the value is carried over from the original video."
         },
         "population": {
           "value": [
@@ -1927,7 +1927,7 @@
       "combined_with": [],
       "procedure": [
         {
-          "text": "A video plays from start to end on the screen.",
+          "text": "A video plays on the screen.",
           "basis": "stated",
           "evidence": [
             {
@@ -2561,6 +2561,40 @@
               "source": "paper",
               "where": "Methods, Predictive eye estimation regression (PEER) calibration",
               "quote": "The algorithm estimates the direction of eye gaze during each repetition (TR) in the fMRI time series."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Quality of the EEG: share of good channels, of good trials, and of independent components that come from the brain",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data quality control",
+              "quote": "This approach yields three metrics related to data quality: (i) percent of “good” channels; (ii) percent of “good” trials; and (iii) number of independent components (ICs) related to brain source activity."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 4",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Head motion during the fMRI run (median framewise displacement)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, fMRI data quality",
+              "quote": "To assess the quality of fMRI data, median framewise displacement (FD) was measured for all scans."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 5",
+              "quote": ""
             }
           ],
           "reasoning": ""

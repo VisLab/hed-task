@@ -132,7 +132,7 @@
           "what": "Questionnaire that checks whether the participant stayed on the task",
           "task_label": "",
           "catalog_task": "hedtsk_take_questionnaire",
-          "note": "After every one of the three tasks. The paper does not name it or give its items."
+          "note": "After every one of the three tasks. The paper does not name it or give its items. The paper does not say whether it came before or after the mini NYC-Q."
         },
         {
           "what": "Mini New York Cognition Questionnaire on the task just done",
@@ -212,7 +212,7 @@
           "what": "Questionnaire that checks whether the participant stayed on the task",
           "task_label": "",
           "catalog_task": "hedtsk_take_questionnaire",
-          "note": "After every one of the three tasks. The paper does not name it or give its items."
+          "note": "After every one of the three tasks. The paper does not name it or give its items. The paper does not say whether it came before or after the mini NYC-Q."
         },
         {
           "what": "Mini New York Cognition Questionnaire on the task just done",
@@ -298,7 +298,7 @@
           "what": "Questionnaire that checks whether the participant stayed on the task",
           "task_label": "",
           "catalog_task": "hedtsk_take_questionnaire",
-          "note": "After every one of the three tasks. The paper does not name it or give its items."
+          "note": "After every one of the three tasks. The paper does not name it or give its items. The paper does not say whether it came before or after the mini NYC-Q."
         },
         {
           "what": "Mini New York Cognition Questionnaire on the task just done",
@@ -675,6 +675,23 @@
               "source": "paper",
               "where": "Technical Validation, mini NYC-Q",
               "quote": "we have plotted the evolution of the answers for the eyes-closed and subtraction states over the period of the two visits (see Fig. 5)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Ratings of thought during rest on the ten dimensions of the Amsterdam Resting-State Questionnaire 2.0, compared between the three sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Amsterdam Resting-State questionnaire (ARSQ) 2.0",
+              "quote": "ARSQ 2.0 was presented to participants every time after they had the resting state EEG recordings."
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "we have plotted the evolution of the answers for ARSQ 2.0 over the three time points (see Fig. 4)."
             }
           ],
           "reasoning": ""
@@ -1069,7 +1086,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_autobiographical_memory",
         "hedvar_id": "hedvar_autobiographical_memory__original_form",
-        "note": "No catalog variation is this form. All of them give a cue for each memory and have the memory described and scored; here one instruction names a stretch of the participant's own day, the events are gone through silently for five minutes, and nothing about them is reported. The rules of Recall from life cannot code that difference, so the relation is given for a change of job that the computed differences do not show."
+        "note": "No catalog variation is this form. All of them give a cue for each memory and have the memory described and scored; here one instruction names a stretch of the participant's own day, the events are gone through silently for five minutes, and the paper describes no report of them. The rules of Recall from life cannot code that difference, so the relation is given for a change of job that the computed differences do not show."
       },
       "processes": [
         {
@@ -1174,7 +1191,7 @@
             "quote": "The present experiment consisted of three subject-driven cognitive states: retrieval of recent episodic memories, serial subtractions, and (silent) singing of music lyrics"
           }
         ],
-        "reasoning": "The participant imagines an act of the voice, singing, and makes no sound; nothing is worked out and nothing is answered. The fit is only the nearest because the definition has the player imagine on a cue each time, and here one instruction starts five minutes of singing. The definition sends a state kept through a whole recording without cues to Hold a state; that type was set aside because it holds only rest and fixation, and a song is a run of different acts and not one state."
+        "reasoning": "The participant imagines an act of the voice, singing, and makes no sound; nothing is worked out and the paper describes no answer. The fit is only the nearest because the definition has the player imagine on a cue each time, and here one instruction starts five minutes of singing. The definition sends a state kept through a whole recording without cues to Hold a state; that type was set aside because it holds only rest and fixation, and a song is a run of different acts and not one state."
       },
       "rules": {
         "imagined_action": {
