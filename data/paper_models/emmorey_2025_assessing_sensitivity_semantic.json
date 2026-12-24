@@ -1,0 +1,916 @@
+{
+  "template_version": "0.9",
+  "paper": {
+    "citation": "Emmorey, K., Akers, E. M., Martinez, P. M., Midgley, K. J., & Holcomb, P. J. (2025). Assessing sensitivity to semantic and syntactic information in deaf readers: An ERP study. Neuropsychologia, 215, 109171.",
+    "doi": "10.1016/j.neuropsychologia.2025.109171",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.neuropsychologia.2025.109171",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005296",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005296",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005296",
+        "url": "https://openneuro.org/datasets/ds005296",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-24",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, and the page with the trial figure. The paper names no supplement.",
+      "read": "full_text",
+      "read_on": "2026-12-24"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "study session",
+      "description": "Tests of reading and vocabulary (and of ASL for the deaf participants), and an EEG recording of one task: seven practice trials, then 180 sentences judged one by one with breaks the participant ends.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods 2.1, Participants",
+          "quote": "Participants were given three different reading assessments to mea­ sure their English proficiency"
+        },
+        {
+          "source": "paper",
+          "where": "Methods 2.3, Procedure",
+          "quote": "There were seven practice trials"
+        }
+      ],
+      "reasoning": "The paper does not say whether the tests came before or after the EEG recording, or on another day. Within the recording the practice is taken to come first.",
+      "parts": [
+        {
+          "what": "practice trials",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Seven sentences of the kinds used in the task, left out of the analyses."
+        },
+        {
+          "what": "sentence acceptability judgment",
+          "task_label": "Sentence acceptability judgment (semantic, agreement, double and word order violations)",
+          "catalog_task": "",
+          "note": "180 sentences with self-paced breaks; the number of breaks is not stated."
+        },
+        {
+          "what": "English vocabulary and reading tests (PPVT-IV, Woodcock-Johnson IV Passage Comprehension and Reading Fluency)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Named only; the paper does not describe what the participant does in them. Their place in the session is not stated."
+        },
+        {
+          "what": "test of ASL proficiency (ASL Sentence Reproduction Test, extended version, 35 sentences)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Deaf participants only, and one of them did not take it. Named only. Its place in the session is not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Sentence acceptability judgment (semantic, agreement, double and word order violations)",
+      "experiment": "The only experiment and the only task recorded with EEG.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005296",
+          "author_task_name": "sentencesemanticandsyntacticviolations",
+          "note": ""
+        }
+      ],
+      "summary": "The participant reads a sentence shown one word at a time, waits for an orange question mark, and presses one button if the sentence was well formed and made sense or another if it was not acceptable. Some sentences hold a verb that does not fit the meaning, a verb that does not agree with its subject, both, or two words in the wrong order.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods 2.3, Procedure",
+            "quote": "Participants performed a sentence acceptability judgment task at the orange question mark prompt after each sentence."
+          },
+          {
+            "source": "paper",
+            "where": "Methods 2.3, Procedure",
+            "quote": "They were instructed to respond with one button on a gamepad if the sentence was well formed and made sense and with a second button if the sentence was not acceptable."
+          }
+        ],
+        "reasoning": "The participant applies an instructed standard to each sentence and gives one of two answers. The knowledge of English that the judgment uses is not material studied earlier in the experiment."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "They were instructed to respond with one button on a gamepad if the sentence was well formed and made sense and with a second button if the sentence was not acceptable."
+            }
+          ],
+          "reasoning": "Nothing on the screen favours the other answer: a violation is what the judgment is about, not something to be ignored."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Each trial started with a white fixation cross for 500ms indicating that the sentence was about to be displayed and was followed by a 400ms blank screen interval"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "After the sentence was fully presented a 1000ms blank screen appeared followed by an orange question mark indicating"
+            }
+          ],
+          "reasoning": "Nothing before the sentence says what it will be or what to do with it. The fixation cross marks the start of every trial in the same way, so it is read as a fixation mark and not as an alerting cue, the other value that could apply; the question mark comes after the sentence, not before it."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Participants performed a sentence acceptability judgment task at the orange question mark prompt after each sentence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "After the sentence was fully presented a 1000ms blank screen appeared followed by an orange question mark indicating"
+            }
+          ],
+          "reasoning": "The sentence is not compared with another item. Its words are gone when the answer is given, so the sentence or the judgment has to be kept for a moment, but that is within one item."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Participants performed a sentence acceptability judgment task at the orange question mark prompt after each sentence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "that a response was needed. The trial ended after the participant made their response."
+            }
+          ],
+          "reasoning": "One of two buttons is pressed after every sentence. That the press must wait for the question mark is named under not_in_vocabulary."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "They were instructed to respond with one button on a gamepad if the sentence was well formed and made sense and with a second button if the sentence was not acceptable."
+            }
+          ],
+          "reasoning": "The sentence is put into one of two classes, acceptable or not. The answers are scored as right or wrong, so this is not an opinion (evaluate). Detect, whether a violation is there, comes close, but the instruction names two classes of sentence and not a target."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "They were instructed to respond with one button on a gamepad if the sentence was well formed and made sense and with a second button if the sentence was not acceptable."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Participants were given an example of a sentence with a verb agreement violation, a semantic violation, and a word order violation."
+            }
+          ],
+          "reasoning": "The participant is told what makes a sentence acceptable and is shown examples of what does not."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "They were instructed to respond with one button on a gamepad if the sentence was well formed and made sense and with a second button if the sentence was not acceptable."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2, Sentence stimuli",
+              "quote": "Participants saw a total of six sentence types"
+            }
+          ],
+          "reasoning": "The same judgment is asked of all six sentence types, and no change of rule is described. The button for each answer differs between participants, not within one."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Each trial started with a white fixation cross for 500ms indicating that the sentence was about to be displayed and was followed by a 400ms blank screen interval"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "that a response was needed. The trial ended after the participant made their response."
+            }
+          ],
+          "reasoning": "The item judged is the sentence, and each sentence has its own start and end. The words within a sentence follow one another at a fixed rate without an answer to each, but they are the parts of one item."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Participants performed a sentence acceptability judgment task at the orange question mark prompt after each sentence."
+            }
+          ],
+          "reasoning": "Every sentence is answered by its class, so every trial holds the stimulus that calls for the main response. The share of sentences with a violation is given as a setting."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.3, Procedure",
+                "quote": "They were instructed to respond with one button on a gamepad if the sentence was well formed and made sense and with a second button if the sentence was not acceptable."
+              }
+            ],
+            "reasoning": "One of two allowed answers, acceptable or not acceptable."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.3, Procedure",
+                "quote": "They were instructed to respond with one button on a gamepad if the sentence was well formed and made sense and with a second button if the sentence was not acceptable."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.3, Procedure",
+                "quote": "Participants performed a sentence acceptability judgment task at the orange question mark prompt after each sentence."
+              }
+            ],
+            "reasoning": "The answer follows each sentence, after a blank of one second."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods 2.3, Procedure",
+                "quote": "They were instructed to respond with one button on a gamepad if the sentence was well formed and made sense and with a second button if the sentence was not acceptable."
+              }
+            ],
+            "reasoning": "The instructions say what is judged and how to answer, and there is practice."
+          },
+          "note": "The answer is held back until a question mark appears."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Participants were asked to respond as quickly and accurately as possible."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "All participants were monetarily compensated for their participation."
+            }
+          ],
+          "reasoning": "Nothing is won or lost by the answers; the pay is for taking part. Speed and accuracy are asked for together."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "All 180 sentences belong to one kind of trial, and no learning or test phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "The words were presented at the center of the screen in white on a black background"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "text",
+            "symbols"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Stimuli were presented in an RSVP fashion, where one word was displayed at a time."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "After the sentence was fully presented a 1000ms blank screen appeared followed by an orange question mark indicating"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "that a response was needed. The trial ended after the participant made their response."
+            }
+          ],
+          "reasoning": "The material is sentences, shown a word at a time; the words are parts of a sentence and not items of their own, so the value words is not added. The question mark is a cue that says when to respond."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes nothing that misleads the participant, and does not speak of the matter."
+        },
+        "task_io_device": {
+          "value": [
+            "handheld_controller",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "They were instructed to respond with one button on a gamepad if the sentence was well formed and made sense and with a second button if the sentence was not acceptable."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "The stimuli were presented on a 24-inch LCD monitor"
+            }
+          ],
+          "reasoning": "The buttons are those of a gamepad, which is a device of its own in the vocabulary."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "that a response was needed. The trial ended after the participant made their response."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2, Sentence stimuli",
+              "quote": "Participants saw a total of six sentence types"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2, Sentence stimuli",
+              "quote": "Materials were arranged into eight different lists"
+            }
+          ],
+          "reasoning": "The words run at a set pace, but the trial waits for the answer, with no limit described. That the sentence types were mixed within a list is inferred: the paper describes lists that hold all types and no blocks by type, but it does not state the order."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes the trial from start to end and mentions no feedback, but does not say there was none, in the practice either."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2, Sentence stimuli",
+              "quote": "Stimuli consisted of 180 sentences, 120 of which were taken from Mehravari et al. (2017)."
+            },
+            {
+              "source": "paper",
+              "where": "Introduction 1.1",
+              "quote": "we included an additional condition in which a phrase structure violation was created by transposing two words"
+            }
+          ],
+          "reasoning": "Both groups got the same form. The word order condition was added to test an idea about deaf signers, but nothing was simplified or adapted for them, and the task makes sense for any reader of English."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults",
+            "bilinguals"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "hearing monolingual English speakers, with a mean age of 32.0 years (SD = 9.4; range = 20–58 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "participants were deaf ASL signers, with a mean age of 33.1 years (SD = 7.3; range = 18–53 years)"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "deaf ASL signers for whom English is their L2"
+            }
+          ],
+          "reasoning": "The ages are stated. The deaf participants sign ASL and read English, so they use two languages; the hearing participants use one. No value says that half of the participants are deaf, which is why they were chosen; patients is not used, because the paper does not treat deafness as an illness."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "180",
+          "unit": "sentences",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2, Sentence stimuli",
+              "quote": "the participants saw the same total number of sentences (N = 180)"
+            }
+          ],
+          "reasoning": "Seven practice trials come on top."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "1/3 well formed (60 of 180); 1/6 for each of the four violation types (30 of 180)",
+          "unit": "share of sentences",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2, Sentence stimuli",
+              "quote": "to balance the number of each violation type seen by participants (semantic, agree­ ment, double, and word order; n = 30 each)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2, Sentence stimuli",
+              "quote": "Participants saw a total of six sentence types"
+            }
+          ],
+          "reasoning": "Four violation types of 30 make 120 sentences, which leaves 60 well-formed ones of 180. The setting is used for the share of a trial type that the design sets."
+        },
+        {
+          "setting": "presentation_rate",
+          "value": "1.25",
+          "unit": "words/s",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Each word was displayed for 600ms with a 200ms blank screen ISI."
+            }
+          ],
+          "reasoning": "A word every 800 ms: 600 ms of word and 200 ms of blank."
+        }
+      ],
+      "material": "English sentences of 6 to 12 words shown one word at a time in white on black: 120 from an earlier study (well formed, or with a verb that breaks the meaning, the agreement with the subject, or both) and 60 new ones (well formed, or with two words after the verb swapped).",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is told how to judge the sentences, is given an example of an agreement, a semantic and a word order violation, and does seven practice trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "They were instructed to respond with one button on a gamepad if the sentence was well formed and made sense and with a second button if the sentence was not acceptable."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "There were seven practice trials that contained two examples of well-formed sentences, two examples of agreement violations, and one example of semantic, double, and word order violations."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A white cross appears at the center of the screen to say that a sentence is about to come, followed by a blank screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Each trial started with a white fixation cross for 500ms indicating that the sentence was about to be displayed and was followed by a 400ms blank screen interval"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The sentence is shown one word at a time at the center of the screen, at a fixed pace.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Stimuli were presented in an RSVP fashion, where one word was displayed at a time."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Each word was displayed for 600ms with a 200ms blank screen ISI."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a blank screen an orange question mark appears, and the participant presses one gamepad button if the sentence was well formed and made sense and another if it was not acceptable, as quickly and accurately as possible.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "After the sentence was fully presented a 1000ms blank screen appeared followed by an orange question mark indicating"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "that a response was needed. The trial ended after the participant made their response."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "They were instructed to respond with one button on a gamepad if the sentence was well formed and made sense and with a second button if the sentence was not acceptable."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "Participants were asked to respond as quickly and accurately as possible."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a blank screen a purple cross says that blinking is allowed before the next sentence; the participant is asked to limit blinks and movements while the words are shown.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "After a 1-second blank screen, a 1000ms purple cross appeared to indicate it was permissible to blink before the start of the next trial"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.4, Data acquisition and analysis",
+              "quote": "To avoid artifacts participants were asked to limit their body and eye movements during the presentation of the RSVP sentences"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Verb of the sentence: correct, semantic violation, verb agreement violation, or both (double violation)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2, Sentence stimuli",
+              "quote": "1) Control, well-formed sentences (for contrast with types 2–4); 2) Sentences with a semantic violation; 3) Sentences with a verb agreement violation; 4) Sentences with both a semantic and an agreement violation (double violation)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.2, Sentence stimuli",
+              "quote": "For sentence types 1–4, this was the matrix verb of the sentence."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Order of the words after the verb: correct or swapped (word order violation)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.2, Sentence stimuli",
+              "quote": "a phrase structure violation was created by reversing the order of the words that followed the verb"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Group (between participants): deaf ASL signers or hearing monolingual readers with similar reading comprehension",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction 1.1",
+              "quote": "to groups of deaf and hearing readers who had similar reading comprehension abilities"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "N400 amplitude (350 to 550 ms) at the critical word",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.4, Data acquisition and analysis",
+              "quote": "We measured the N400 amplitude between 350 and 550ms and the P600 amplitude between 600 and 900ms for all critical word conditions, as well as the N400 amplitude for the sentence final words."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "P600 amplitude (600 to 900 ms) at the critical word",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.4, Data acquisition and analysis",
+              "quote": "the P600 amplitude between 600 and 900ms for all critical word conditions"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "N400 amplitude at the last word of the sentence",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.4, Data acquisition and analysis",
+              "quote": "as well as the N400 amplitude for the sentence final words"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy of the acceptability judgment, as percent correct and as d-prime for each violation type",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results 3.1",
+              "quote": "To analyze accuracy, we calculated d’ scores."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Correlation of the ERP effects and of d-prime with the reading comprehension score",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.4, Data acquisition and analysis",
+              "quote": "We corre­ lated the amplitudes of these ERP components with participants’ WJ passage comprehension scores"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_acceptability_judgment",
+        "hedvar_id": "hedvar_acceptability_judgment__original_form",
+        "note": "Each sentence is judged acceptable or not with one of two buttons, as in the variant. Here the sentence comes a word at a time at a fixed rate, the answer waits for a question mark, and the main measures are ERPs at the violating word and at the last word. The variant Speed-Accuracy Tradeoff also has a response signal, but there the delay of the signal is varied; here it is constant."
+      },
+      "processes": [
+        {
+          "process_id": "hed_semantic_processing",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "indicating similar sensitivity to semantic violations during “wrap-up” processes"
+            }
+          ],
+          "reasoning": "The N400 to a verb that does not fit the meaning is read as sensitivity to semantic information."
+        },
+        {
+          "process_id": "hed_syntactic_parsing",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Discussion",
+              "quote": "skilled deaf readers are sensitive to the syntactic structure of English sentences"
+            }
+          ],
+          "reasoning": "The P600 to agreement and word order violations is read as sensitivity to syntax."
+        },
+        {
+          "process_id": "hed_reading",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction 1.1",
+              "quote": "whether observed neural dif­ ferences stem from differences in reading proficiency or from deaf-specific differences in reading processes"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sentence_comprehension",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the matched variant; the authors speak of integration at the level of the sentence."
+        },
+        {
+          "process_id": "hed_language_comprehension",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the base form of the matched task."
+        },
+        {
+          "process_id": "hed_error_detection",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The participant is asked to notice that a sentence is wrong; the authors speak of monitoring the input for conflict with what is expected."
+        }
+      ],
+      "participants": {
+        "n": 62,
+        "description": "31 deaf ASL signers (mean age 33.1 years, range 18-53; 18 native and 11 early signers, two exposed to a contact form of signing before age 5) and 31 hearing monolingual English speakers (mean age 32.0 years, range 20-58), after four of 66 were excluded. The groups did not differ significantly in English proficiency."
+      },
+      "recording": [
+        "EEG from a 29-channel cap with tin electrodes, sampled at 500 Hz; loose electrodes under the left eye, beside the right eye and behind each ear"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule",
+          "name": "response_release",
+          "proposed": "go_signal",
+          "description": "When the answer may be given: the player knows what is asked while the item is shown but holds the answer back until a signal, here a question mark one second after the last word. The time of the press is then not the time of the judgment. The idea is in the candidates file as cand_respond_to_rule__response_release__go_signal and cand_respond_to_rule__response_demand__respond_on_go_signal.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "After the sentence was fully presented a 1000ms blank screen appeared followed by an orange question mark indicating"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.3, Procedure",
+              "quote": "that a response was needed. The trial ended after the participant made their response."
+            }
+          ],
+          "reasoning": "The rule response_demand asks only whether the player ever holds back altogether, and the rule cue covers only what comes before the target. In the base form the answer may be given at once."
+        },
+        {
+          "part": "facet",
+          "name": "population",
+          "proposed": "people_with_sensory_loss",
+          "description": "People who are deaf or hard of hearing, or blind or with low vision, tested for that reason and not as patients.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1, Participants",
+              "quote": "participants were deaf ASL signers"
+            }
+          ],
+          "reasoning": "The two groups of the study differ in this, and neither patients nor bilinguals says it."
+        }
+      ],
+      "game_model_limits": "The model does not say that the main measure is the brain response to one word inside the sentence, before any answer is given. That the answer must wait for a question mark has no rule and is only in the note of the answer. That the sentence comes a word at a time, so the participant can neither look back nor set the pace, is only in the presentation rate and the procedure. No population value says that half of the participants are deaf.",
+      "notes": "Timing: a white fixation cross for 500 ms and a 400 ms blank screen; each word for 600 ms with a 200 ms blank screen ISI; a 1000 ms blank screen after the sentence, then the question mark until the response; a 1-second blank screen, then a purple cross for 1000 ms. The trial figure (Fig. 1, page 4) shows the same order but leaves out the blank after the first cross and the blank before the purple cross; the text is followed. Table 2 numbers the word order control as type 5 and the word order violation as type 6; the text numbers them the other way round. Each participant saw one of eight lists and no sentence frame twice. The button for each answer was counterbalanced across participants. Not stated: the order of the sentence types within a list, the number and length of blocks and breaks, a response deadline, feedback, whether the instructions were given in ASL, the order of the tests and the recording, and response times."
+    }
+  ]
+}

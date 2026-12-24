@@ -1,0 +1,893 @@
+{
+  "template_version": "0.9",
+  "paper": {
+    "citation": "Kidder, A., Quek, G. L., & Grootswagers, T. (2025). Mapping object space dimensions: New insights from temporal dynamics. Imaging Neuroscience, 3, IMAG.a.1051.",
+    "doi": "10.1162/IMAG.a.1051",
+    "pmid": "",
+    "url": "https://doi.org/10.1162/IMAG.a.1051",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005648",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005648",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005648",
+        "url": "https://openneuro.org/datasets/ds005648",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-24",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, and Figure 1 looked at on its page of the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-24"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "EEG recording",
+      "description": "The participant does one practice run and then 40 runs of about 42 s each: 20 runs of intact object pictures and 20 runs of silhouettes of the same objects, in random order.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, 2.3 Paradigm",
+          "quote": "Before starting the experiment, participants completed a"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.3 Paradigm (continued after Fig. 1)",
+          "quote": "practice run to familiarize themselves with the speed of stimuli presentation and the task."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.3 Paradigm",
+          "quote": "Runs lasted between 42 and 42.4 s, and each participant completed a total of 40 runs of this task (20 runs of the intact stimulus set, and 20 runs of the silhouette stimuli)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, 2.3 Paradigm",
+          "quote": "These yoked runs were presented in a randomized order for all participants, such that all stimuli were equally likely to precede and follow every other stimulus."
+        }
+      ],
+      "reasoning": "The practice run always comes first and the 40 runs follow in a randomized order, so the order is mixed. The paper does not say how many visits there were; one recording is taken because no second one is mentioned.",
+      "parts": [
+        {
+          "what": "practice run",
+          "task_label": "Orthogonal target-shape detection in rapid streams of intact or silhouette objects",
+          "catalog_task": "",
+          "note": "One run, before the experiment, to get used to the speed and the task. Its images and length are not stated."
+        },
+        {
+          "what": "runs of intact object pictures",
+          "task_label": "Orthogonal target-shape detection in rapid streams of intact or silhouette objects",
+          "catalog_task": "",
+          "note": "20 runs of 42 to 42.4 s, mixed in random order with the silhouette runs."
+        },
+        {
+          "what": "runs of silhouettes",
+          "task_label": "Orthogonal target-shape detection in rapid streams of intact or silhouette objects",
+          "catalog_task": "",
+          "note": "20 runs of 42 to 42.4 s, each with the same order of objects as one of the intact runs."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Orthogonal target-shape detection in rapid streams of intact or silhouette objects",
+      "experiment": "The only task of the study. Intact and silhouette pictures are shown in separate runs of the same game, so both are one entry.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005648",
+          "author_task_name": "targets",
+          "found_in": "readme",
+          "note": "The label of the one task of the dataset. The README gives it as part of file names; the local copy holds no such files."
+        }
+      ],
+      "summary": "While keeping their eyes on a mark in the middle of the screen, the participant watches a stream of object pictures, five per second, and presses a button whenever a square or a triangle appears among them. The objects themselves call for nothing; in half of the runs they are ordinary gray pictures and in the other half dark silhouettes.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, 2.3 Paradigm",
+            "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+          },
+          {
+            "source": "paper",
+            "where": "Fig. 1 caption",
+            "quote": "Participants fixated on central cross while completing an orthogonal task (press the button when a triangle or square appeared)."
+          }
+        ],
+        "reasoning": "The participant is told to watch for two target shapes and press a button for each. Being told to watch and pick out certain things makes the game respond_to_rule (decided, 2026-12-21), although the study analyzes the brain responses to the object pictures and calls the detection orthogonal. The object pictures are the watched material and not a second game."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            }
+          ],
+          "reasoning": "The object pictures before and after a target call for no press and are not presented as competing with it. The other value to consider is neighbouring_items, which the catalog's Rapid Serial Visual Presentation Task has for the items around a target in the stream; a source that treats the objects as making the shapes hard to see or favouring a response would settle it."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Stimuli were presented at a rate of 5 Hz (200 ms/image) in a continuous stream using a rapid serial visual presentation (RSVP) paradigm"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "There were two to four target shapes in each run."
+            }
+          ],
+          "reasoning": "The stream runs without a break and nothing is described that announces a target."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            }
+          ],
+          "reasoning": "Each image is judged by whether it is a square or a triangle. The two target shapes never change, and no image is compared with an earlier one."
+        },
+        "response_demand": {
+          "value": "withhold_on_some",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "There were two to four target shapes in each run."
+            }
+          ],
+          "reasoning": "The button is pressed for a target shape only, so no press is made for the 208 object pictures of a run."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            }
+          ],
+          "reasoning": "The participant shows by a press that a target is there. Nothing says that squares and triangles are answered differently, so telling them apart is not asked."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            }
+          ],
+          "reasoning": "The participants were told what to do."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Participants fixated on central cross while completing an orthogonal task (press the button when a triangle or square appeared)."
+            }
+          ],
+          "reasoning": "One rule with the same two target shapes is described for all runs, intact and silhouette."
+        },
+        "temporal_structure": {
+          "value": "rapid_stream",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Stimuli were presented at a rate of 5 Hz (200 ms/image) in a continuous stream using a rapid serial visual presentation (RSVP) paradigm"
+            }
+          ],
+          "reasoning": "Images follow one another at one place, five per second, faster than one response per item."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "There were two to four target shapes in each run."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Each run consisted of a randomized stream of 208 object stimuli (4 repeats of each stimulus), and silhouette images and intact images were always presented in separate runs (Fig. 1B)."
+            }
+          ],
+          "reasoning": "Two to four targets come among 208 object pictures, which is one or two images in a hundred."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.3 Paradigm",
+                "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+              }
+            ],
+            "reasoning": "Pressing for a target and not pressing otherwise is an answer in categories."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.3 Paradigm",
+                "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+              }
+            ],
+            "reasoning": "Press or no press. One button is described for both target shapes."
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.3 Paradigm",
+                "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+              }
+            ],
+            "reasoning": "The press is made when a target is seen, so the answer belongs to the image on the screen or just gone."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.3 Paradigm",
+                "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, 2.3 Paradigm (continued after Fig. 1)",
+                "quote": "practice run to familiarize themselves with the speed of stimuli presentation and the task."
+              }
+            ],
+            "reasoning": "The participants were instructed to do this and practiced it before the first run."
+          },
+          "note": ""
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1 Participants",
+              "quote": "Twenty-two healthy individuals with normal or corrected-to-normal vision volunteered to participate in the study."
+            }
+          ],
+          "reasoning": "The paper mentions no reward, no payment and no stress on speed or accuracy, so the default is taken."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, 2.3 Paradigm",
+            "quote": "Runs lasted between 42 and 42.4 s, and each participant completed a total of 40 runs of this task (20 runs of the intact stimulus set, and 20 runs of the silhouette stimuli)."
+          }
+        ],
+        "reasoning": "All 40 runs are the same game with different pictures. The practice run is a part of the session and not a phase in which something is learned and then tested."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Stimuli were presented at a rate of 5 Hz (200 ms/image) in a continuous stream using a rapid serial visual presentation (RSVP) paradigm"
+            }
+          ],
+          "reasoning": "Everything described is seen; no sound is mentioned."
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures",
+            "shapes"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "consisting of 52 object stimuli across 4 categories: bodies, faces, manmade objects, natural"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "By masking each object’s internal features, silhouettes of the object stimuli effectively degrade category object information while leaving aspect ratio information untouched"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "EEG stimuli and experimental design."
+            }
+          ],
+          "reasoning": "The objects, intact and as silhouettes, are pictures of things, and the targets are a square and a triangle. Figure 1A shows that the bodies and faces are those of animals, so the value faces, which means human faces, is not given."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "keys_or_buttons"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.4 EEG acquisition and preprocessing",
+              "quote": "All stimuli were presented on a Viewpixx 120 Hz monitor"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            }
+          ],
+          "reasoning": "The monitor is named. The button's device is not described further."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Stimuli were presented at a rate of 5 Hz (200 ms/image) in a continuous stream using a rapid serial visual presentation (RSVP) paradigm"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Each run consisted of a randomized stream of 208 object stimuli (4 repeats of each stimulus), and silhouette images and intact images were always presented in separate runs (Fig. 1B)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "These yoked runs were presented in a randomized order for all participants, such that all stimuli were equally likely to precede and follow every other stimulus."
+            }
+          ],
+          "reasoning": "The stream moves on at a set rate whatever the participant does. Intact and silhouette pictures are kept in separate runs, while the categories and the stubby and spiky objects are mixed picture by picture within a run. The stream could also be read as continuous_recording, but each image has its own start and end. How late a press still counted is not said, so deadline_trials is not given."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.1 Participants",
+              "quote": "the data from the remaining 20 participants (13 female, mean age 23.65 years, SD = 4.04) were included in all analyses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.1 Participants",
+              "quote": "Participants were recruited from the undergraduate student population and the Western Sydney community."
+            }
+          ],
+          "reasoning": "The mean age is 23.65 years with a standard deviation of 4.04. No range is given, so some participants may have been over 30."
+        }
+      },
+      "settings": [
+        {
+          "setting": "presentation_rate",
+          "value": "5",
+          "unit": "images per second",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Stimuli were presented at a rate of 5 Hz (200 ms/image) in a continuous stream using a rapid serial visual presentation (RSVP) paradigm"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_targets",
+          "value": "2 to 4",
+          "unit": "target shapes per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "There were two to four target shapes in each run."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "208 per run; 8,320 in total, excluding targets",
+          "unit": "object pictures",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Each run consisted of a randomized stream of 208 object stimuli (4 repeats of each stimulus), and silhouette images and intact images were always presented in separate runs (Fig. 1B)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Every stimulus was presented 80 times, for a total of 8,320 (excluding targets) trials during the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "104 (52 intact, 52 silhouette)",
+          "unit": "object pictures",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "consisting of 52 object stimuli across 4 categories: bodies, faces, manmade objects, natural"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "All participants viewed both the intact stimuli and the silhouette version of each stimulus, for a total of 104 stimuli included in the study (Fig. 1A)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "4 per run, 80 in total",
+          "unit": "presentations of each picture",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Each run consisted of a randomized stream of 208 object stimuli (4 repeats of each stimulus), and silhouette images and intact images were always presented in separate runs (Fig. 1B)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Every stimulus was presented 80 times, for a total of 8,320 (excluding targets) trials during the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "42 to 42.4",
+          "unit": "s per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Runs lasted between 42 and 42.4 s, and each participant completed a total of 40 runs of this task (20 runs of the intact stimulus set, and 20 runs of the silhouette stimuli)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Grayscale pictures of 52 objects (13 each of animal bodies, animal faces, manmade objects and natural objects, from stubby to spiky), 6.5 x 6.5 degrees of visual angle on a light gray background; a dark gray silhouette of each; a square and a triangle as targets; a fixation mark over the middle of the images.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The participant does a practice run to get used to the speed of the pictures and the task.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Before starting the experiment, participants completed a"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm (continued after Fig. 1)",
+              "quote": "practice run to familiarize themselves with the speed of stimuli presentation and the task."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant keeps their eyes on a mark in the middle of the screen, drawn over the pictures.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In each run, 208 object pictures follow one another in random order, five per second, all intact or all silhouettes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Stimuli were presented at a rate of 5 Hz (200 ms/image) in a continuous stream using a rapid serial visual presentation (RSVP) paradigm"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Each run consisted of a randomized stream of 208 object stimuli (4 repeats of each stimulus), and silhouette images and intact images were always presented in separate runs (Fig. 1B)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Two to four times in a run, a square or a triangle appears in the stream.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "There were two to four target shapes in each run."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses a button when they see a square or a triangle and does nothing for the object pictures.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Participants were instructed to fixate on an overlayed center point on the screen, and completed an orthogonal task in which they pressed a button when seeing a target shape of a square or triangle (Fig. 1B)."
+            }
+          ],
+          "reasoning": "The press for the shapes is stated; that nothing is done for the objects follows from it."
+        },
+        {
+          "text": "The participant does 40 runs, 20 with intact pictures and 20 with silhouettes, in random order.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Runs lasted between 42 and 42.4 s, and each participant completed a total of 40 runs of this task (20 runs of the intact stimulus set, and 20 runs of the silhouette stimuli)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "These yoked runs were presented in a randomized order for all participants, such that all stimuli were equally likely to precede and follow every other stimulus."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Picture type, by run: intact or silhouette, with the same order of objects in the two runs of a pair",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "Each run consisted of a randomized stream of 208 object stimuli (4 repeats of each stimulus), and silhouette images and intact images were always presented in separate runs (Fig. 1B)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Paradigm",
+              "quote": "The order the stimuli were presented in was yoked across the intact and silhouette images, so that there were no differences in the presentation order for the different stimulus types."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "By masking each object’s internal features, silhouettes of the object stimuli effectively degrade category object information while leaving aspect ratio information untouched"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Category of the object: body, face, manmade or natural",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "consisting of 52 object stimuli across 4 categories: bodies, faces, manmade objects, natural"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Animacy of the object: animate (bodies, faces) or inanimate (manmade, natural)",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "This stimulus set dissociated animacy from aspect ratio, so that within each category, half of the stimuli were stubby while the other half were spiky."
+            }
+          ],
+          "reasoning": "The paper names animacy as a dimension of the set. Which categories are on each side is read from their names."
+        },
+        {
+          "text": "Aspect ratio of the object: stubby, median or spiky",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "There were 13 stimuli within each category, 6 of which had small aspect ratios and were, therefore, classified as “stubby,” 6 with large aspect ratios (classified as “spiky”), and 1 that represented the median aspect ratio in that category."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "How well the EEG pattern at each time point tells apart stubby from spiky, animate from inanimate, the four categories, and the single pictures (decoding accuracy)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.6 Classification analysis",
+              "quote": "Classifiers were trained to decode between separate conditions (stubby vs. spiky, animate vs. inanimate, category, individual stimulus) using a leave-one-run-out cross-validation approach."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "How stable each kind of information is over time (temporal generalization of the classifiers)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.9 Temporal generalization analysis",
+              "quote": "LDA classifiers were trained to discriminate between conditions at each time point and then were tested at all other time points."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "How well models of aspect ratio, category and pixel overlap explain which pictures evoke similar EEG patterns (representational similarity)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.10 Representational similarity analysis",
+              "quote": "To find the feature model that best fit the EEG data at each time point, representational similarity analysis (RSA) was implemented"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
+        "hedvar_id": "hedvar_rapid_serial_visual_presentation__rapid_scene_categorization",
+        "note": "The procedure is that of the catalog task: a rapid stream at one place with targets to detect. None of its named variations is this form. The nearest, Rapid Scene Categorization, asks after each stream whether a scene from a category was there; here a button is pressed for each target as it comes, and the comparisons are among the objects that are not targets. Visual Oddball of hedtsk_oddball asks for the same press for a rare shape but is not a rapid stream."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_object_recognition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "we found that information about aspect ratio, category, and animacy was represented during visual object processing"
+            }
+          ],
+          "reasoning": "The authors study visual object processing. The catalog process is about identifying objects, which is the closest to it."
+        },
+        {
+          "process_id": "hed_visual_form_recognition",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.2 Stimuli",
+              "quote": "By masking each object’s internal features, silhouettes of the object stimuli effectively degrade category object information while leaving aspect ratio information untouched"
+            }
+          ],
+          "reasoning": "Comparing silhouettes with intact pictures and stubby with spiky objects bears on how shape is taken in before the object is known."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Watching for a few targets in each run keeps attention on the stream; the paper does not analyze it."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Two target shapes are picked out from many objects that call for nothing."
+        }
+      ],
+      "participants": {
+        "n": 20,
+        "description": "Twenty participants in the analyses (13 female, mean age 23.65 years, SD 4.04) with normal or corrected-to-normal vision, from the undergraduate students and the Western Sydney community; 22 took part and two were excluded for incomplete recordings."
+      },
+      "recording": [
+        "EEG (64 channels, Biosemi, 2048 Hz)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The rule answers describe the detection of the target shapes. What the study compares, the brain responses to the object pictures, for which the participant does nothing, is said only in the manipulations, the measurements and the material. The model has no place to say that the job is there only to hold attention, or that the compared pictures are never the targets.",
+      "notes": "Timing: images are shown at a rate of 5 Hz (200 ms/image) in a continuous stream; Figure 1B marks 200 ms for each image and for the target. Figure 1B shows a target as a dark filled square with the fixation mark on it. The methods text calls the fixation mark an overlayed center point and the caption of Figure 1 calls it a central cross. Not stated: the wording of the instructions beyond the target and the fixation, what participants were told about the object pictures, how squares and triangles were divided among the targets and where in the stream they came, the button's device and the hand, any time limit for a press, feedback, breaks between runs, payment, the pictures and length of the practice run, and how well the targets were detected."
+    }
+  ]
+}

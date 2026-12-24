@@ -1,0 +1,2223 @@
+{
+  "template_version": "0.9",
+  "paper": {
+    "citation": "Habersetzer, T., Steuer, S., Radeloff, A., & Meyer, B. T. (2025). MEG-SCANS - A comprehensive magnetoencephalography speech dataset with Stories, Chirps and Noisy Sentences. Scientific Data, 12, 1938.",
+    "doi": "10.1038/s41597-025-06397-4",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-025-06397-4",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006468",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006468",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006468",
+        "url": "https://openneuro.org/datasets/ds006468",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-24",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor (Scientific Data 12, 1938), full text extracted from the PDF, with Fig. 1 (the schematic of the session) seen in the PDF. The paper refers to no supplementary methods.",
+      "read": "full_text",
+      "read_on": "2026-12-24"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "the single MEG session",
+      "description": "One visit: a hearing test, preparation, the threshold procedure and the noisy sentences, then two audiobooks of two parts each, with breaks between. A structural MRI follows, or is made on another day.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Study Design",
+          "quote": "The order of experimental blocks remained constant across all subjects."
+        },
+        {
+          "source": "paper",
+          "where": "Fig. 1 caption",
+          "quote": "Schematic of the experimental paradigm, detailing the sequence and content of the MEG measurement blocks."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Study Design",
+          "quote": "Prior to the MEG measurements, the pure-tone audiogram was measured"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, acoustic stimulation",
+          "quote": "scan of the head was acquired for each subject at the end of the MEG experiment or during an additional appointment"
+        }
+      ],
+      "reasoning": "The order of the blocks is stated to be the same for everyone; the order given here and the lengths in the notes are those of the schematic, which gives about 2.5 hours in all. The order of the sentences within the OLSA recording was random.",
+      "parts": [
+        {
+          "what": "pure-tone audiogram, a hearing test before the MEG",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "10 min. Not modeled: the paper gives the equipment and the criterion for normal hearing, and not what the participant did."
+        },
+        {
+          "what": "preparation (electrodes, head coils, digitizing the head)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "30 min. Not a task."
+        },
+        {
+          "what": "empty-room recording",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 3 min of recording with nobody in the MEG. Not a task."
+        },
+        {
+          "what": "threshold procedure: a training list and a test list",
+          "task_label": "Speech reception threshold procedure (OLSA training and test list, words repeated aloud)",
+          "catalog_task": "",
+          "note": "First part of the OLSA block, which is 20 min in all; a break follows."
+        },
+        {
+          "what": "120 noisy sentences",
+          "task_label": "Listening to noisy OLSA sentences (task-olsa)",
+          "catalog_task": "",
+          "note": "About 10 min; a break follows."
+        },
+        {
+          "what": "60 up-chirps",
+          "task_label": "Up-chirps before each audiobook part (task-audiobook, first part of the recording)",
+          "catalog_task": "",
+          "note": "At the start of each of the four audiobook parts."
+        },
+        {
+          "what": "audiobook I, two parts, three questions after each",
+          "task_label": "Listening to audiobooks with comprehension questions (task-audiobook)",
+          "catalog_task": "",
+          "note": "25 min with the chirps, the questions and a break between the parts; a break follows."
+        },
+        {
+          "what": "audiobook II, two parts, three questions after each",
+          "task_label": "Listening to audiobooks with comprehension questions (task-audiobook)",
+          "catalog_task": "",
+          "note": "25 min, laid out in the same way, with 60 up-chirps before each part."
+        },
+        {
+          "what": "empty-room recording",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 3 min of recording with nobody in the MEG. Not a task."
+        },
+        {
+          "what": "structural MRI",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "10 min, at the end or on another day. Not a task."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Speech reception threshold procedure (OLSA training and test list, words repeated aloud)",
+      "experiment": "MEG session, before the OLSA sentence presentation",
+      "dataset_tasks": [],
+      "summary": "The participant hears short German sentences in noise and after each one says aloud the words they understood. The level of the speech is adjusted from the answers until half of the words are understood.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-olsa",
+            "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+          }
+        ],
+        "reasoning": "On every sentence the participant works out from the sound which words were said, by an instructed rule, and says them. The nearest other game is study_then_test, because the sentence is over when it is repeated; what limits the answer is hearing the words in the noise and not keeping them, and the catalog has the same job, the speech-in-noise form of the masking task, as respond_to_rule."
+      },
+      "rules": {
+        "competitor": {
+          "value": "noise_or_mask",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "L50 corresponds to the SNR at which a subject achieves a 50% probability of correct responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The sentences, spoken by a male speaker, were divided into six lists, each containing 20 sentences, and embedded within a continuous background noise stream."
+            }
+          ],
+          "reasoning": "The threshold is a signal-to-noise ratio, so the sentences of this procedure were heard in noise; the paper describes the noise itself for the sentence presentation that follows."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no signal before a sentence and does not say that there was none."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+            }
+          ],
+          "reasoning": "The answer depends only on the sentence just heard."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+            }
+          ],
+          "reasoning": "The words of each sentence are to be repeated; a sentence of which nothing was understood would get no words, which is not a rule to hold back."
+        },
+        "rule_asks": {
+          "value": "identify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+            }
+          ],
+          "reasoning": "The participant says which words were heard."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+            }
+          ],
+          "reasoning": "The participants were told what to do."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "This adaptive procedure continuously adjusted the speech presentation level L to converge on each subject’s L50."
+            }
+          ],
+          "reasoning": "One instruction is given for the training list and the test list; only the speech level changes."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+            }
+          ],
+          "reasoning": "Each sentence is followed by its own answer."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+            }
+          ],
+          "reasoning": "Every sentence calls for an answer."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Study Design, task-olsa",
+                "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+              }
+            ],
+            "reasoning": "The participant says whatever words were understood. The matrix test draws its words from a fixed set, but the paper does not say that the participants knew the set or saw it, so categories is not supported."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Study Design, task-olsa",
+                "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+              }
+            ],
+            "reasoning": "The words are repeated for each sentence."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Study Design, task-olsa",
+                "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+              }
+            ],
+            "reasoning": "Repeating the words is the instruction."
+          },
+          "note": "Several words may be said for one sentence; the count of words understood gives the threshold."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "were compensated for their time"
+            }
+          ],
+          "reasoning": "Nothing is said to be won or lost in the task; the payment for time is for taking part and is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-olsa",
+            "quote": "This estimation employed an adaptive procedure using two lists of 20 sentences each (one for training, one for testing), conducted within the MEG."
+          }
+        ],
+        "reasoning": "One list is called training and one testing, but both ask for the same job and the training is practice, not the learning of a relation that the second list tests."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            }
+          ],
+          "reasoning": "The sentences are heard. The fixation cross on the screen is not task material."
+        },
+        "stimulus_type": {
+          "value": [
+            "text",
+            "noise"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "This estimation employed an adaptive procedure using two lists of 20 sentences each (one for training, one for testing), conducted within the MEG."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "L50 corresponds to the SNR at which a subject achieves a 50% probability of correct responses."
+            }
+          ],
+          "reasoning": "Spoken sentences in noise."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports no misleading of the participants and does not say that there was none."
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+            }
+          ],
+          "reasoning": "The sound reaches the ears through insert earphones, which is sound through headphones. How the spoken answers were taken down, by a person or through a microphone, is not stated, so no device is listed for the answer. The screen carried only the fixation cross."
+        },
+        "trial_structure": {
+          "value": [
+            "adaptive_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "This adaptive procedure continuously adjusted the speech presentation level L to converge on each subject’s L50."
+            }
+          ],
+          "reasoning": "The level follows the participant's answers. Whether the next sentence waited for the answer is not stated, so no pacing value is given."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "Twenty-four adults (16 females, 8 males; mean age = 25 years, SD = 3), all native speakers of German, were recruited from the University Campus Oldenburg."
+            }
+          ],
+          "reasoning": "A mean age of 25 years with a standard deviation of 3 places the group in young adulthood; the range is not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "40",
+          "unit": "sentences (one training list and one test list of 20)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "This estimation employed an adaptive procedure using two lists of 20 sentences each (one for training, one for testing), conducted within the MEG."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "50",
+          "unit": "% correct (the point the adaptive procedure aims at)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "L50 corresponds to the SNR at which a subject achieves a 50% probability of correct responses."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "This adaptive procedure continuously adjusted the speech presentation level L to converge on each subject’s L50."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Spoken German sentences from the Oldenburger Matrix Sentence Test, two lists of 20, heard in noise.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The participant sits in the MEG with insert earphones and hears a sentence in noise.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "This estimation employed an adaptive procedure using two lists of 20 sentences each (one for training, one for testing), conducted within the MEG."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            }
+          ],
+          "reasoning": "The general statement on sound delivery is taken to cover this procedure, which was run within the MEG."
+        },
+        {
+          "text": "The participant says aloud the words they understood from the sentence.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The level of the speech is adjusted, and the next sentence follows, to the end of the list.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "This adaptive procedure continuously adjusted the speech presentation level L to converge on each subject’s L50."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "One list is run for training and one for testing; the threshold from the test list sets the levels of the later sentence presentation.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "This estimation employed an adaptive procedure using two lists of 20 sentences each (one for training, one for testing), conducted within the MEG."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, Behavioral Data",
+              "quote": "The latter SRT was specifically used during the OLSA MEG task to individualize stimulus presentation at target intelligibility levels."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant keeps the gaze on a fixation cross on the screen throughout.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design",
+              "quote": "During the experiment, subjects were instructed to maintain their gaze on a fixation cross displayed on the screen."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Speech level relative to the noise, set by the adaptive procedure.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "This adaptive procedure continuously adjusted the speech presentation level L to converge on each subject’s L50."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Speech reception threshold: the signal-to-noise ratio at which half of the words are correctly identified, one for each of the two lists.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "the signal-to-noise ratio (SNR) at which 50% of words are correctly identified by a listener"
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, Behavioral Data",
+              "quote": "Contains measured SRTs for the OLSA obtained during both training and the main test run."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_sensory_masking",
+        "hedvar_id": "hedvar_sensory_masking__speech_in_noise",
+        "note": "Sentences in noise, the words said back, with the level varied to find the threshold: the speech-in-noise variant. The differences the checker lists are of delivery only: the material is coded as text and not also as words, the paper does not say how the answers were taken down, and no pacing is stated."
+      },
+      "processes": [
+        {
+          "process_id": "hed_speech_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "This combination enables a direct investigation of the link between neurophysiological responses and behavioral measures of speech comprehension."
+            }
+          ],
+          "reasoning": "The threshold is used as the behavioral measure of speech understanding."
+        },
+        {
+          "process_id": "hed_masking",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to hedtsk_sensory_masking."
+        },
+        {
+          "process_id": "hed_word_recognition",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+            }
+          ],
+          "reasoning": "The words of each sentence have to be recognized one by one."
+        }
+      ],
+      "participants": {
+        "n": 24,
+        "description": "24 adults (16 females, 8 males; mean age 25 years, SD 3), native speakers of German, normal hearing by pure-tone audiogram, no reported history of neurological disorders."
+      },
+      "recording": [
+        "Behavioral only: the threshold of each list. The procedure was run in the MEG, but the paper lists no MEG recording of it."
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "No label of the dataset's recordings covers this procedure. The paper says that its results are stored as behavioral data under the label OlsaMatrixTest, which is not among the task labels of the dataset's record, so nothing is linked. Timing: the time between sentences in this procedure is not stated. Not stated in the paper: the rule by which the level changes, the starting level, how the answers were taken down and scored, whether participants saw or knew the word set, whether feedback was given, and what the noise was in this procedure as distinct from the presentation that follows. Repeating a sentence that is over could be read as study_then_test under the working rule on words that are gone when they are said (provisional, 2026-12-23); that rule was made for text shown on a screen."
+    },
+    {
+      "task_label": "Listening to noisy OLSA sentences (task-olsa)",
+      "experiment": "MEG session, OLSA recording",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006468",
+          "author_task_name": "olsa",
+          "note": "The whole recording is this entry: 120 sentences in noise. The threshold procedure that comes before it has an entry of its own and is not said to be in the recording."
+        }
+      ],
+      "summary": "The participant hears 120 short German sentences in a steady background noise while looking at a fixation cross. How well the sentences can be understood differs from list to list. The paper mentions no answer to these sentences.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-olsa",
+            "quote": "Sentences during the following OLSA task were presented with an inter-stimulus interval (ISI) of at least 1 s, with an additional 200 ms jitter."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-olsa",
+            "quote": "The SRT, denoted as L50, was individually estimated for each subject prior to the main sentence presentation."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-olsa",
+            "quote": "The subjects were instructed to repeat the words they understood from each sentence."
+          },
+          {
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "A brief, non-exhaustive overview of exemplary MEG datasets for passive listening tasks is presented in Table 1."
+          }
+        ],
+        "reasoning": "The paper describes presentation, timing and triggers for these sentences and no answer to them. The instruction to repeat the words is given for the threshold procedure before them, and a gap of little more than a second leaves hardly any time to repeat a sentence. The paper also places its dataset among passive listening datasets. If the participants were asked to repeat or remember the words here too, the game would be respond_to_rule or study_then_test."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Each subject listened to approximately one hour of stimuli, including two audiobooks, sentences from the Oldenburger Matrix Sentence Test (OLSA) for Speech Reception Threshold (SRT) assessment, and short up-chirps used to assess MEG signal quality."
+            }
+          ],
+          "reasoning": "The paper gives no instruction for these sentences beyond looking at the fixation cross. That the participants were to listen is taken from the wording of the abstract; the other value, none, would be right if nothing was said about the sound."
+        }
+      },
+      "answers": [],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "were compensated for their time"
+            }
+          ],
+          "reasoning": "Nothing is said to be won or lost in the task; the payment for time is for taking part and is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-olsa",
+            "quote": "120 German sentences from the Oldenburger Matrix Sentence Test28 were presented."
+          }
+        ],
+        "reasoning": "One kind of trial throughout; nothing is learned and then tested."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            }
+          ],
+          "reasoning": "The sentences and the noise are heard. The fixation cross on the screen is not task material."
+        },
+        "stimulus_type": {
+          "value": [
+            "text",
+            "noise"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The sentences, spoken by a male speaker, were divided into six lists, each containing 20 sentences, and embedded within a continuous background noise stream."
+            }
+          ],
+          "reasoning": "Spoken sentences in a continuous background noise."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports no misleading of the participants and does not say that there was none."
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            }
+          ],
+          "reasoning": "The sound reaches the ears through insert earphones, which is sound through headphones. The screen carried only the fixation cross."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "Sentences during the following OLSA task were presented with an inter-stimulus interval (ISI) of at least 1 s, with an additional 200 ms jitter."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "Each list was presented at a fixed estimated target intelligibility level (20%, 40%, 50%, 60%, 80% and 95%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "Sentence presentation order was randomized, and individual sentence onsets were precisely triggered."
+            }
+          ],
+          "reasoning": "The sentences follow at a set gap, and each list of 20 has one level. That the lists were played one after another is read from the text on lists and from the schematic; the sentence order is also said to be randomized, and if that was across the lists the value would be interleaved_trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "Twenty-four adults (16 females, 8 males; mean age = 25 years, SD = 3), all native speakers of German, were recruited from the University Campus Oldenburg."
+            }
+          ],
+          "reasoning": "A mean age of 25 years with a standard deviation of 3 places the group in young adulthood; the range is not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "120",
+          "unit": "sentences (six lists of 20)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "120 German sentences from the Oldenburger Matrix Sentence Test28 were presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The sentences, spoken by a male speaker, were divided into six lists, each containing 20 sentences, and embedded within a continuous background noise stream."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "20, 40, 50, 60, 80, 95",
+          "unit": "% estimated intelligibility (the signal-to-noise ratio is set for each participant)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "Each list was presented at a fixed estimated target intelligibility level (20%, 40%, 50%, 60%, 80% and 95%)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "65",
+          "unit": "dB SPL (background noise)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "The background noise in the OLSA task was maintained at 65 dB SPL, as was the long-term sound level of the two audiobooks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "10",
+          "unit": "min per participant, approximately",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "120 sentences in noise from the OLSA matrix test ( ≈10 min per participant)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "120 spoken German sentences from the Oldenburger Matrix Sentence Test, one male speaker, in continuous noise made from the same speech material; the paper calls them meaningless sentences with a simple structure.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "A continuous background noise plays through insert earphones.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The sentences, spoken by a male speaker, were divided into six lists, each containing 20 sentences, and embedded within a continuous background noise stream."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Sentences are played one after another in the noise, in random order, 20 at each of six levels of intelligibility.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The sentences, spoken by a male speaker, were divided into six lists, each containing 20 sentences, and embedded within a continuous background noise stream."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "Each list was presented at a fixed estimated target intelligibility level (20%, 40%, 50%, 60%, 80% and 95%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "Sentence presentation order was randomized, and individual sentence onsets were precisely triggered."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant listens; no answer is asked.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "Sentences during the following OLSA task were presented with an inter-stimulus interval (ISI) of at least 1 s, with an additional 200 ms jitter."
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "A brief, non-exhaustive overview of exemplary MEG datasets for passive listening tasks is presented in Table 1."
+            }
+          ],
+          "reasoning": "The paper mentions no answer for these sentences."
+        },
+        {
+          "text": "The participant keeps the gaze on a fixation cross on the screen throughout.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design",
+              "quote": "During the experiment, subjects were instructed to maintain their gaze on a fixation cross displayed on the screen."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Estimated intelligibility of the list: 20%, 40%, 50%, 60%, 80% or 95%, set through the signal-to-noise ratio from the participant's own threshold.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "Each list was presented at a fixed estimated target intelligibility level (20%, 40%, 50%, 60%, 80% and 95%)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "The corresponding SNRs required to achieve these intelligibility levels were estimated based on each subject’s fitted psychometric function34"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Correlation between the speech envelope of a sentence and the envelope reconstructed from the MEG by a decoder trained on the audiobooks, at each level.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "This trained decoder was then applied to unseen OLSA sentences to demonstrate a link between behaviorally measured speech intelligibility and MEG signals56."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is listening to speech with nothing asked. The nearest by material is the speech-in-noise variant of hedtsk_sensory_masking, where the words are reported; the nearest by game is hedtsk_mismatch_negativity, which needs a repeated standard with a rare deviant that the participant ignores."
+      },
+      "processes": [
+        {
+          "process_id": "hed_speech_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "This combination enables a direct investigation of the link between neurophysiological responses and behavioral measures of speech comprehension."
+            }
+          ],
+          "reasoning": "The dataset links the brain response to these sentences with the understanding of speech."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The response to the speech envelope in noise is what is measured."
+        },
+        {
+          "process_id": "hed_masking",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "Each list was presented at a fixed estimated target intelligibility level (20%, 40%, 50%, 60%, 80% and 95%)."
+            }
+          ],
+          "reasoning": "The noise makes a set share of the words impossible to understand."
+        }
+      ],
+      "participants": {
+        "n": 24,
+        "description": "24 adults (16 females, 8 males; mean age 25 years, SD 3), native speakers of German, normal hearing by pure-tone audiogram, no reported history of neurological disorders."
+      },
+      "recording": [
+        "MEG, Elekta Neuromag Triux, 306 sensors (204 planar gradiometers, 102 magnetometers), 1000 Hz, online band-pass 0.1 to 330 Hz, seated upright at 68 degrees; with ECG, vertical and horizontal EOG and five head position indicator coils."
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The model says only that sound is taken in with no answer. That the understanding of the sentences was graded from 20% to 95% is held in the settings and the manipulations and not in the game.",
+      "notes": "Timing: the sentences came with an inter-stimulus interval (ISI) of at least 1 s, with an additional 200 ms jitter. Not stated in the paper: what the participants were told to do with these sentences, whether they answered, and whether the random order was within a list or across lists. For sub-01 a preliminary version of the paradigm was run, with EEG recorded at the same time."
+    },
+    {
+      "task_label": "Up-chirps before each audiobook part (task-audiobook, first part of the recording)",
+      "experiment": "MEG session, start of each audiobook recording",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006468",
+          "author_task_name": "audiobook1",
+          "note": "The first part of each recording, before the story starts (both runs). Sub-01 had no sweeps; sub-02 had 150 in each block."
+        },
+        {
+          "dataset_id": "on006468",
+          "author_task_name": "audiobook2",
+          "note": "The first part of each recording, before the story starts (both runs). Sub-02 had 150 sweeps in each block; the audiobook2 recordings of sub-01 are withheld."
+        }
+      ],
+      "summary": "Before each audiobook part begins, the participant hears 60 short rising sound sweeps, one every second or so, while looking at a fixation cross. Nothing is asked about them.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-audiobook",
+            "quote": "At the beginning of each audiobook block, prior to the audiobook playback, 60 short frequency sweeps (up-chirps from 0.1 Hz to 10 kHz)35,36 were presented with an ISI of at least 1.1 s, plus 200 ms jitter."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-audiobook",
+            "quote": "These up-chirps served as short transient stimuli, providing a well-understood baseline measurement to assess MEG signal quality."
+          }
+        ],
+        "reasoning": "The sweeps are played to get a well-known brain response, and no judgment of them is mentioned."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Each subject listened to approximately one hour of stimuli, including two audiobooks, sentences from the Oldenburger Matrix Sentence Test (OLSA) for Speech Reception Threshold (SRT) assessment, and short up-chirps used to assess MEG signal quality."
+            }
+          ],
+          "reasoning": "The paper gives no instruction for the sweeps beyond looking at the fixation cross. That the participants were to listen is taken from the wording of the abstract; the other value, none, would be right if nothing was said about them."
+        }
+      },
+      "answers": [],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "were compensated for their time"
+            }
+          ],
+          "reasoning": "Nothing is said to be won or lost in the task; the payment for time is for taking part and is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-audiobook",
+            "quote": "At the beginning of each audiobook block, prior to the audiobook playback, 60 short frequency sweeps (up-chirps from 0.1 Hz to 10 kHz)35,36 were presented with an ISI of at least 1.1 s, plus 200 ms jitter."
+          }
+        ],
+        "reasoning": "One kind of event throughout; nothing is learned and then tested."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            }
+          ],
+          "reasoning": "The sweeps are heard. The fixation cross on the screen is not task material."
+        },
+        "stimulus_type": {
+          "value": [
+            "tones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "At the beginning of each audiobook block, prior to the audiobook playback, 60 short frequency sweeps (up-chirps from 0.1 Hz to 10 kHz)35,36 were presented with an ISI of at least 1.1 s, plus 200 ms jitter."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "These up-chirps served as short transient stimuli, providing a well-understood baseline measurement to assess MEG signal quality."
+            }
+          ],
+          "reasoning": "A frequency sweep is a simple synthesized sound with no meaning of its own, which is what the value says, although its examples have steady pitch. The paper calls the sweeps short transient stimuli, so clicks, for brief ticks, is the other value; it would lose that the frequency rises."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports no misleading of the participants and does not say that there was none."
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            }
+          ],
+          "reasoning": "The sound reaches the ears through insert earphones, which is sound through headphones. The screen carried only the fixation cross."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "At the beginning of each audiobook block, prior to the audiobook playback, 60 short frequency sweeps (up-chirps from 0.1 Hz to 10 kHz)35,36 were presented with an ISI of at least 1.1 s, plus 200 ms jitter."
+            }
+          ],
+          "reasoning": "The sweeps come at a set gap with a small random addition, and no answer is waited for."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "Twenty-four adults (16 females, 8 males; mean age = 25 years, SD = 3), all native speakers of German, were recruited from the University Campus Oldenburg."
+            }
+          ],
+          "reasoning": "A mean age of 25 years with a standard deviation of 3 places the group in young adulthood; the range is not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "60",
+          "unit": "sweeps per audiobook block (240 per participant; 150 per block for sub-02, none for sub-01)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "At the beginning of each audiobook block, prior to the audiobook playback, 60 short frequency sweeps (up-chirps from 0.1 Hz to 10 kHz)35,36 were presented with an ISI of at least 1.1 s, plus 200 ms jitter."
+            },
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "240 short chirp stimuli, unless stated otherwise"
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, Subject Data Integrity and Exceptions",
+              "quote": "Furthermore, chirp stimuli were not included in sub-01’s audiobook recordings, and the audiobook2 recordings have been withheld due to distribution restrictions on the source audio."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, Subject Data Integrity and Exceptions",
+              "quote": "However, the experimental paradigm for the chirp stimuli within the audiobook recordings involved 150 chirp presentations per block instead of the standard 60 used for all subsequent subjects."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Short up-chirps: sounds whose frequency rises from 0.1 Hz to 10 kHz, at a comfortable listening level.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "At the start of an audiobook block 60 short rising sweeps are played through insert earphones.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "At the beginning of each audiobook block, prior to the audiobook playback, 60 short frequency sweeps (up-chirps from 0.1 Hz to 10 kHz)35,36 were presented with an ISI of at least 1.1 s, plus 200 ms jitter."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant hears them; no answer is asked.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "These up-chirps served as short transient stimuli, providing a well-understood baseline measurement to assess MEG signal quality."
+            }
+          ],
+          "reasoning": "The paper mentions no answer to the sweeps."
+        },
+        {
+          "text": "The participant keeps the gaze on a fixation cross on the screen throughout.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design",
+              "quote": "During the experiment, subjects were instructed to maintain their gaze on a fixation cross displayed on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The audiobook part follows in the same recording.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "At the beginning of each audiobook block, prior to the audiobook playback, 60 short frequency sweeps (up-chirps from 0.1 Hz to 10 kHz)35,36 were presented with an ISI of at least 1.1 s, plus 200 ms jitter."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Schematic of the experimental paradigm, detailing the sequence and content of the MEG measurement blocks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [],
+      "measurements": [
+        {
+          "text": "Auditory evoked fields to the sweeps and the position of the dipoles fitted to them.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "Auditory evoked fields (AEFs) were computed from responses to chirp stimuli and analyzed with dipole fitting"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is hearing one repeated simple sound with nothing asked, to record the evoked response. The nearest, hedtsk_mismatch_negativity, needs a rare deviant among the repeated sounds, and here every sound is the same."
+      },
+      "processes": [
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "These up-chirps served as short transient stimuli, providing a well-understood baseline measurement to assess MEG signal quality."
+            }
+          ],
+          "reasoning": "The evoked response of the auditory cortex to a simple sound is measured."
+        },
+        {
+          "process_id": "hed_acoustic_processing",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "At the beginning of each audiobook block, prior to the audiobook playback, 60 short frequency sweeps (up-chirps from 0.1 Hz to 10 kHz)35,36 were presented with an ISI of at least 1.1 s, plus 200 ms jitter."
+            }
+          ],
+          "reasoning": "The sweeps have no content beyond their acoustic form."
+        }
+      ],
+      "participants": {
+        "n": 23,
+        "description": "The 24 adults of the study (16 females, 8 males; mean age 25 years, SD 3) without sub-01, whose recordings had no sweeps."
+      },
+      "recording": [
+        "MEG, Elekta Neuromag Triux, 306 sensors (204 planar gradiometers, 102 magnetometers), 1000 Hz, online band-pass 0.1 to 330 Hz, seated upright at 68 degrees; with ECG, vertical and horizontal EOG and five head position indicator coils."
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The model says only that sound is taken in with no answer. That the sweeps are a check of signal quality placed before the story, and not a task of interest to the participant, is said in the notes only.",
+      "notes": "Timing: the sweeps came with an ISI of at least 1.1 s, plus 200 ms jitter. The sweeps and the story that follows are two entries because their games differ and they come one after the other in the same recording (provisional, 2026-12-21). Not stated in the paper: what the participants were told about the sweeps, and the length of one sweep."
+    },
+    {
+      "task_label": "Listening to audiobooks with comprehension questions (task-audiobook)",
+      "experiment": "MEG session, two audiobook recordings of two runs each",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006468",
+          "author_task_name": "audiobook1",
+          "note": "The main part of each recording, after the sweeps: one story in two runs. Whether the three questions after each run fall inside the recording is not stated. Sub-01 heard a preliminary version."
+        },
+        {
+          "dataset_id": "on006468",
+          "author_task_name": "audiobook2",
+          "note": "The main part of each recording, after the sweeps: the other story in two runs. Whether the three questions after each run fall inside the recording is not stated. The recordings of sub-01 are withheld."
+        }
+      ],
+      "summary": "The participant listens to two short stories by Edgar Allan Poe read in German, each about 20 minutes long and played in two parts, while looking at a fixation cross. After each part they answer three questions about what they heard.",
+      "game_type": {
+        "value": "study_then_test",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-audiobook",
+            "quote": "Each audiobook was divided into two parts for presentation."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-audiobook",
+            "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+          },
+          {
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "A brief, non-exhaustive overview of exemplary MEG datasets for passive listening tasks is presented in Table 1."
+          }
+        ],
+        "reasoning": "The story is taken in with no judgment asked while it runs, and questions about its content follow every part. The paper does not say that the questions were announced; because they came after all four parts, the participant knew of them from the second part on at the latest, and the working rule counts questions after every run as known (provisional, 2026-12-18). If only the brain response counted, the game would be experience_passively, and the paper places its data among passive listening datasets."
+      },
+      "rules": {
+        "cycles": {
+          "value": "one",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Each audiobook was divided into two parts for presentation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+            }
+          ],
+          "reasoning": "Each part is heard once and has its own questions."
+        },
+        "interval_filler": {
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Schematic of the experimental paradigm, detailing the sequence and content of the MEG measurement blocks."
+            }
+          ],
+          "reasoning": "The questions come straight after the part; the schematic shows nothing between them."
+        },
+        "study_and_test": {
+          "value": "separate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+            }
+          ],
+          "reasoning": "The questions come after the part has ended."
+        },
+        "retention_interval": {
+          "value": "minutes",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Two German public-domain audiobooks were presented, each approximately 20 min in duration."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Each audiobook was divided into two parts for presentation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+            }
+          ],
+          "reasoning": "A part lasts about ten minutes, half of a story of about 20, so what is asked was heard up to minutes before; the paper does not give the delay itself."
+        },
+        "studied_material": {
+          "value": "items",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Two German public-domain audiobooks were presented, each approximately 20 min in duration."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Each audiobook was divided into two parts for presentation."
+            }
+          ],
+          "reasoning": "What is taken in is one continuous story and not single items; items is the nearest value. See not_in_vocabulary."
+        },
+        "study_instruction": {
+          "value": "remember_all",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not report what the participants were told about the stories; nothing points to a cue to forget."
+        },
+        "study_job": {
+          "value": "view",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Each subject listened to approximately one hour of stimuli, including two audiobooks, sentences from the Oldenburger Matrix Sentence Test (OLSA) for Speech Reception Threshold (SRT) assessment, and short up-chirps used to assess MEG signal quality."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design",
+              "quote": "During the experiment, subjects were instructed to maintain their gaze on a fixation cross displayed on the screen."
+            }
+          ],
+          "reasoning": "Listening is the only job; looking at the fixation cross is part of how the story is delivered."
+        },
+        "test_form": {
+          "value": "",
+          "basis": "inferred",
+          "fit": "none",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+            }
+          ],
+          "reasoning": "The test asks questions about the content of the story, and the paper does not say whether they were open or offered alternatives. No value means a question about content. See not_in_vocabulary."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "assumed",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Data Records, Behavioral Data",
+                "quote": "After each of the four audiobook recordings, three comprehension questions were posed. The resulting data represent the percentage of correct answers."
+              }
+            ],
+            "reasoning": "The paper says only that the answers were scored as right or wrong. A set of alternatives is the usual form in the matched catalog task; free_response would be right if the questions were open, and the question list would settle it."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Study Design, task-audiobook",
+                "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+              }
+            ],
+            "reasoning": "The questions come after each part of the story."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Study Design, task-audiobook",
+                "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+              }
+            ],
+            "reasoning": "The paper does not say whether the participants were told of the questions before the first part."
+          },
+          "note": "Three questions after each of the four parts, twelve in all."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "were compensated for their time"
+            }
+          ],
+          "reasoning": "Nothing is said to be won or lost in the task; the payment for time is for taking part and is not a motivator."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Study Design, task-audiobook",
+            "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+          }
+        ],
+        "reasoning": "Each part is heard and then asked about; study and test are the game itself and not phases of a session."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            }
+          ],
+          "reasoning": "The stories are heard. How the questions were put, spoken or on the screen, is not stated."
+        },
+        "stimulus_type": {
+          "value": [
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Two German public-domain audiobooks were presented, each approximately 20 min in duration."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "These audiobooks were narrated by members of the working group: one male speaker for each audiobook."
+            }
+          ],
+          "reasoning": "Spoken connected language."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports no misleading of the participants and does not say that there was none."
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            }
+          ],
+          "reasoning": "The sound reaches the ears through insert earphones, which is sound through headphones. The device for the questions and answers is not stated. The screen is mentioned only for the fixation cross."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "The audiobooks were continuously triggered every second, aligned with the audio stream."
+            }
+          ],
+          "reasoning": "The story runs without trial boundaries; the triggers every second are for the recording and are not events for the participant."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects",
+              "quote": "Twenty-four adults (16 females, 8 males; mean age = 25 years, SD = 3), all native speakers of German, were recruited from the University Campus Oldenburg."
+            }
+          ],
+          "reasoning": "A mean age of 25 years with a standard deviation of 3 places the group in young adulthood; the range is not given."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "20",
+          "unit": "min per audiobook, approximately, in two parts",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Two German public-domain audiobooks were presented, each approximately 20 min in duration."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Each audiobook was divided into two parts for presentation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "65",
+          "unit": "dB SPL (long-term level)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "The background noise in the OLSA task was maintained at 65 dB SPL, as was the long-term sound level of the two audiobooks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Two stories by Edgar Allan Poe in German, The Tell-Tale Heart and The Masque of the Red Death, each read by one male speaker and cut into two parts.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "After the sweeps, one part of a story is played through insert earphones.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "At the beginning of each audiobook block, prior to the audiobook playback, 60 short frequency sweeps (up-chirps from 0.1 Hz to 10 kHz)35,36 were presented with an ISI of at least 1.1 s, plus 200 ms jitter."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Each audiobook was divided into two parts for presentation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, acoustic stimulation",
+              "quote": "Acoustic stimulation was delivered diotically using foam tips via Tip-300 insert earphones"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant listens, with no judgment asked while the story runs.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "Each subject listened to approximately one hour of stimuli, including two audiobooks, sentences from the Oldenburger Matrix Sentence Test (OLSA) for Speech Reception Threshold (SRT) assessment, and short up-chirps used to assess MEG signal quality."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+            }
+          ],
+          "reasoning": "The only answers the paper mentions come after the part."
+        },
+        {
+          "text": "The participant keeps the gaze on a fixation cross on the screen throughout.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design",
+              "quote": "During the experiment, subjects were instructed to maintain their gaze on a fixation cross displayed on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the part the participant answers three questions about it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "This is repeated for the second part and for both parts of the second story, with breaks between.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Each audiobook was divided into two parts for presentation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design",
+              "quote": "Each subject underwent seven distinct MEG recordings, interspersed with brief breaks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [],
+      "measurements": [
+        {
+          "text": "Correlation between the speech envelope and the envelope reconstructed from the MEG by a decoder trained for each participant.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "a linear decoding model for envelope reconstruction was trained and tested on audiobook data20,54,55"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Cross-correlation between speech onset envelopes and the MEG signals.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation",
+              "quote": "a cross-correlation analysis between MEG signals and speech onset envelopes was conducted53"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Percentage of comprehension questions answered correctly.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records, Behavioral Data",
+              "quote": "After each of the four audiobook recordings, three comprehension questions were posed. The resulting data represent the percentage of correct answers."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_language_comprehension",
+        "hedvar_id": "hedvar_language_comprehension__cross_modal_self_paced_listening",
+        "note": "A story is heard, nothing is asked while it runs and questions about its content follow, which is the procedure of the catalog task. None of its variants is listening to a continuous story: the one compared with is the only heard form, but there each key press plays the next segment of a sentence. The missing form is continuous story listening with questions after each part."
+      },
+      "processes": [
+        {
+          "process_id": "hed_speech_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "this resource offers a robust benchmark for large-scale encoding/ decoding analyses of temporally-resolved brain responses to speech"
+            }
+          ],
+          "reasoning": "The dataset is built for the study of the brain response to running speech."
+        },
+        {
+          "process_id": "hed_language_comprehension",
+          "source": "catalog",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+            }
+          ],
+          "reasoning": "Linked to hedtsk_language_comprehension; the questions check that the story was understood."
+        },
+        {
+          "process_id": "hed_discourse_processing",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Two German public-domain audiobooks were presented, each approximately 20 min in duration."
+            }
+          ],
+          "reasoning": "The material is a connected story of about 20 minutes."
+        }
+      ],
+      "participants": {
+        "n": 24,
+        "description": "24 adults (16 females, 8 males; mean age 25 years, SD 3), native speakers of German, normal hearing by pure-tone audiogram, no reported history of neurological disorders."
+      },
+      "recording": [
+        "MEG, Elekta Neuromag Triux, 306 sensors (204 planar gradiometers, 102 magnetometers), 1000 Hz, online band-pass 0.1 to 330 Hz, seated upright at 68 degrees; with ECG, vertical and horizontal EOG and five head position indicator coils."
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule",
+          "name": "studied_material",
+          "proposed": "continuous_episode",
+          "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content and not whether a single item was met before.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Two German public-domain audiobooks were presented, each approximately 20 min in duration."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "Each audiobook was divided into two parts for presentation."
+            }
+          ],
+          "reasoning": "A story part of about ten minutes is not a set of items, pairs or a sequence whose order must be kept."
+        },
+        {
+          "part": "rule",
+          "name": "test_form",
+          "proposed": "content_question",
+          "description": "The test is a question about the content of what was read, heard or watched, whether open or with alternatives.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
+            }
+          ],
+          "reasoning": "Already in the candidates file as cand_study_then_test__test_form__content_question."
+        }
+      ],
+      "game_model_limits": "The story is said only by the nearest value, items, and no value of test_form means a question about content. The questions only accompany a listening task whose analysed measure is the brain response, and the game type gives them more weight than the paper does. The model does not say that the sweeps come before the story in the same recording.",
+      "notes": "Timing: no times within a part are given; triggers were sent every second. Not stated in the paper: the instructions for listening, whether the questions were announced, their form, how they were put and answered, which story came first, and whether the questions are inside the MEG recording. The listening level is the long-term level of the audiobooks. Sub-01 heard slightly modified preliminary versions of the audiobooks."
+    }
+  ]
+}

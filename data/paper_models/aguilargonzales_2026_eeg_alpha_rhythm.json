@@ -1,0 +1,1231 @@
+{
+  "template_version": "0.9",
+  "paper": {
+    "citation": "Aguilar Gonzales, C. B., Rosales, M. G., Mista, C. A., Arévalo, D., Tabernig, C. B., & Biurrun Manresa, J. A. (2026). EEG alpha rhythm modulation using sham neurofeedback during attentional control in a virtual reality environment. Cortex, 200, 14-35.",
+    "doi": "10.1016/j.cortex.2026.03.020",
+    "pmid": "",
+    "url": "https://doi.org/10.1016/j.cortex.2026.03.020",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006839",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006839",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006839",
+        "url": "https://openneuro.org/datasets/ds006839",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-24",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published Stage 2 registered report; full text extracted from the PDF, and Fig. 1 seen in the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-24"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplementary material at the journal and in the OSF repository of the authors (Table S1 on the order of conditions, Figs. S1 to S12, a video of the virtual room).",
+      "read": "not_read",
+      "read_on": ""
+    }
+  ],
+  "sessions": [
+    {
+      "label": "the single session",
+      "description": "One visit of about an hour: consent, questionnaire, cap and headset, a short time to get used to the virtual room, rest, and three conditions of the attention task with breaks.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "2.3. Experimental procedure",
+          "quote": "The whole experiment lasted approximately 1 h, including the demographic assessment and the EEG cap placement (20 min), the VR familiarization (2 min), the restingstate measurements (3 min), the conditions with their respective breaks between blocks (9 min each)"
+        },
+        {
+          "source": "paper",
+          "where": "2.3. Experimental procedure",
+          "quote": "The order of conditions was randomized across participants"
+        },
+        {
+          "source": "paper",
+          "where": "2.3. Experimental procedure",
+          "quote": "Before each experimental condition, participants underwent resting-state EEG measurements with opened and closed eyes (1.5 min each, with the VR headset mounted)."
+        },
+        {
+          "source": "paper",
+          "where": "Fig. 1 caption",
+          "quote": "Participants subsequently underwent the three conditions (positive, negative, and control) presented in a counterbalanced and randomized order."
+        }
+      ],
+      "reasoning": "The frame is fixed; the order of the three conditions and of the four objects within each is random. Fig. 1B shows the rest recording once, before the first condition, and the 3 min given for it fit that; one sentence of the text places it before each condition.",
+      "parts": [
+        {
+          "what": "consent, instructions, demographic data and fitting of the EEG cap and headset",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "20 min with the questionnaire. Not a task."
+        },
+        {
+          "what": "Rumination Reflective Questionnaire",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Within the first 20 min."
+        },
+        {
+          "what": "getting used to the virtual room, sound volume test and rating of comfort with the headset (1 to 5)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "2 min; a comfort rating of 2 or lower would have ended the session. Not modeled: a screening step."
+        },
+        {
+          "what": "rest with eyes open and eyes closed",
+          "task_label": "Resting-state EEG with eyes open and eyes closed (dataset label resting)",
+          "catalog_task": "",
+          "note": "3 min; once before the conditions by Fig. 1B, before each condition by one sentence of the text."
+        },
+        {
+          "what": "positive, negative and control condition of the attention task",
+          "task_label": "Attention to the sound of one named object in a virtual room, with or without sham neurofeedback (dataset labels positive, negative, control)",
+          "catalog_task": "",
+          "note": "About 9 min each with the breaks between blocks; random order; at most 2 min between conditions with the headset off."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Attention to the sound of one named object in a virtual room, with or without sham neurofeedback (dataset labels positive, negative, control)",
+      "experiment": "The three conditions of the single session, in random order: positive sham neurofeedback, negative sham neurofeedback and control (no feedback), four 2-min blocks each.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006839",
+          "author_task_name": "positive",
+          "note": "The condition in which the named object mostly grows brighter and louder."
+        },
+        {
+          "dataset_id": "on006839",
+          "author_task_name": "negative",
+          "note": "The condition in which the named object mostly grows dimmer and quieter."
+        },
+        {
+          "dataset_id": "on006839",
+          "author_task_name": "control",
+          "note": "The condition in which neither light nor sound changes."
+        }
+      ],
+      "summary": "Wearing a virtual-reality headset, the participant is in a living room with a clock, a television, a fireplace and a bell outside the window, each with its own sound. For 2 minutes the participant looks at one named object, keeps attention on its sound and ignores the other sounds. In two of the three conditions the object grows brighter and louder or dimmer and quieter, which the participant is told follows their attention but which a script decides. After each block the participant moves a slider to say how focused they were.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.4.2. Attentional task",
+            "quote": "Focus your attention to the sound of the bell, pay attention to this sound. Ignore all other sounds around you. No other sound matters. You may hear them, but try to focus all your attention on the sound of the bell."
+          },
+          {
+            "source": "paper",
+            "where": "2.3.1. Thought probe",
+            "quote": "A thought probe was presented right after each block as a behavioural measure of attentional state."
+          },
+          {
+            "source": "paper",
+            "where": "2.3. Experimental procedure",
+            "quote": "No feedback was provided in the control condition regarding the level of attentional control, although participants were still asked to actively attempt to control their attention."
+          }
+        ],
+        "reasoning": "The participant takes in running sounds and keeps attention on one of them. Nothing about the sounds is judged, chosen or answered while they run, and the main measure is the EEG. By a ruling made for this study (provisional, 2026-12-21) this is Experience passively with attention to one source, with or without the scripted feedback, and the rating of focus asked after every block is an extra answer that does not change the game. The ruling sits against the statement that a player who is told that a report will be asked plays another type. Other types considered: Monitor yourself, whose boundary leaves out attention to something the experimenter presents; Regulate your own state, because the participant tries to raise their own focus and is told that the object shows it; and Respond under a rule, for which there is no judgment of an item."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend_one_source",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.2. Attentional task",
+              "quote": "Focus your attention to the sound of the bell, pay attention to this sound. Ignore all other sounds around you. No other sound matters. You may hear them, but try to focus all your attention on the sound of the bell."
+            },
+            {
+              "source": "paper",
+              "where": "2.4.2. Attentional task",
+              "quote": "The only part of the instruction that changed was the name of the object."
+            }
+          ],
+          "reasoning": "Several objects sound at once and the participant is told to attend to one of them and to ignore the rest. The gaze rests on the same object."
+        }
+      },
+      "answers": [
+        {
+          "own_state": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3.1. Thought probe",
+                "quote": "During the block, how focused were you on the task?"
+              },
+              {
+                "source": "paper",
+                "where": "2.3.1. Thought probe",
+                "quote": "The response was recorded on a continuous scale presented via a slider ranging from 0% to 100%."
+              }
+            ],
+            "reasoning": "The question is about the state of the participant, how focused they were, and not about the sound or the object. It looks back over the 2-minute block and is not about the present moment alone; the definition of the label covers what the player was thinking and ratings made after a block, so the fit is exact. The answer is a place on a slider."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3.1. Thought probe",
+                "quote": "A thought probe was presented right after each block as a behavioural measure of attentional state."
+              }
+            ],
+            "reasoning": "The rating comes after the block that it is about has ended. The paper calls it a thought probe, but no block is interrupted."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.3.1. Thought probe",
+                "quote": "Participants were instructed that focusing attention on the task referred to the degree of immersion in it"
+              },
+              {
+                "source": "paper",
+                "where": "2.3.1. Thought probe",
+                "quote": "A thought probe was presented right after each block as a behavioural measure of attentional state."
+              }
+            ],
+            "reasoning": "The participants were instructed what the ends of the scale mean, which supposes that they knew of the rating. The paper does not say that this instruction came before the first block, and the general instruction that it quotes does not mention the rating. From the second block on the rating was expected in any case."
+          },
+          "note": "One rating after each of the 12 blocks (4 in each condition), about the block just ended."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.1. Sham neurofeedback rationale",
+              "quote": "were informed that the more they focus their attention on the object, the brighter it would become, and its sound would be amplified relative to the sounds of other objects"
+            },
+            {
+              "source": "paper",
+              "where": "2.4.2. Attentional task",
+              "quote": "the goal is to practice focusing your attention"
+            }
+          ],
+          "reasoning": "Nothing is won or lost. The change of light and sound tells the participant how well they are said to be doing, and being told how one did is feedback, not an outcome. The authors call the two kinds of feedback reinforcement and penalization; the game model does not count them as such. No payment is mentioned."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.3. Experimental procedure",
+            "quote": "“System Calibration” for the control condition"
+          }
+        ],
+        "reasoning": "No phase in the sense of the vocabulary. The control condition was announced as a calibration, but nothing was set up from it, and no system acts on the recorded signal in the other two conditions."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory",
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.2. Attentional task",
+              "quote": "In addition to the auditory stimulus, a visual stimulus was added, represented by the image of the object producing the sound"
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "nonvocal_sounds",
+            "pictures",
+            "scenes",
+            "text"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.3.1. Virtual reality environment",
+              "quote": "participants were situated in a room with 4 objects (a bell, a clock, a TV, and a fireplace)"
+            },
+            {
+              "source": "paper",
+              "where": "2.4.3.3. Stimulus characteristics",
+              "quote": "each object was associated with a characteristic sound and a dynamic lighting adjustment"
+            },
+            {
+              "source": "paper",
+              "where": "2.4.2. Attentional task",
+              "quote": "Focus your attention to the sound of the bell, pay attention to this sound. Ignore all other sounds around you. No other sound matters. You may hear them, but try to focus all your attention on the sound of the bell."
+            }
+          ],
+          "reasoning": "The sounds are ticking, waves, crackling and a bell (nonvocal_sounds). The clock, television, fireplace and bell are rendered things (pictures) in a rendered room (scenes). The spoken sentence that names the object of the block is the cue that says what to do (text). The sea video on the virtual television is part of one object, and the glow that carries the feedback belongs to the object; neither is listed on its own."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [
+            "result",
+            "purpose"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.1. Sham neurofeedback rationale",
+              "quote": "participants were led to believe they were engaged in a real neurofeedback task, where they could control sensory elements in the VR environment through attentional modulation"
+            },
+            {
+              "source": "paper",
+              "where": "2.4.3.4. Stimulus control",
+              "quote": "a random value was generated from a discrete uniform distribution between 0 and 1, simulating attentional states"
+            },
+            {
+              "source": "paper",
+              "where": "2.1. Participants",
+              "quote": "described the study as a conventional neurofeedback experiment"
+            }
+          ],
+          "reasoning": "The feedback is scripted: random draws against a fixed threshold decide each change of light and sound, and the change is presented as the result of the participant's own attention (result). The study was presented as a test of two EEG processing algorithms, and the control condition as a system calibration (purpose). The value result holds for the positive and the negative condition only; the value purpose holds for all three."
+        },
+        "task_io_device": {
+          "value": [
+            "immersive_display",
+            "handheld_controller"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.3.1. Virtual reality environment",
+              "quote": "The Meta Quest 2 Virtual Reality Head-Mounted Display (HMD) device (Meta Platforms, Inc., USA) was used for the experiment."
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1. Thought probe",
+              "quote": "To respond, participants used the touch controller to move the slider cursor, initially positioned at the centre of the slider, to the desired position."
+            }
+          ],
+          "reasoning": "The controller is used only for the rating. The device that plays the sound is not named, so no value is given for it. brain_computer_interface is left out: the participant believes that their brain signal drives the display, but the recorded signal is not an input to the task."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Each condition consisted of four blocks of 2 min each."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "The order of conditions was randomized across participants"
+            }
+          ],
+          "reasoning": "A block is 2 minutes of unbroken attention with no trials. Each condition is run in its own four blocks."
+        },
+        "feedback": {
+          "value": [
+            "continuous_feedback"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.1. Sham neurofeedback rationale",
+              "quote": "were informed that the more they focus their attention on the object, the brighter it would become, and its sound would be amplified relative to the sounds of other objects"
+            },
+            {
+              "source": "paper",
+              "where": "2.4.3.4. Stimulus control",
+              "quote": "The update interval (4 s) was adjustable."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "No feedback was provided in the control condition regarding the level of attentional control, although participants were still asked to actively attempt to control their attention."
+            }
+          ],
+          "reasoning": "Light and sound change throughout the block and are presented as showing how well the participant attends. True of the positive and the negative condition; the control condition has no feedback. That the feedback is not real is said under deception."
+        },
+        "experimental_environment": {
+          "value": [
+            "virtual_world"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.3.1. Virtual reality environment",
+              "quote": "The sham neurofeedback was delivered in a VR environment"
+            }
+          ],
+          "reasoning": "The participant is inside a computer-generated room. The participant does not move through it; the view is turned to the object of the block by the program."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.2. Attentional task",
+              "quote": "The attentional task was based on Wells' Attention Training Technique (Wells, 1990), which involves listening to different sounds coming from various locations in space and focusing attention on a particular sound at a time."
+            }
+          ],
+          "reasoning": "The task is modeled on a clinical training technique, but this form was not adapted to a group; healthy adults were tested."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1. Participants",
+              "quote": "Participants were aged between 18 and 60 years and had normal or corrected vision."
+            },
+            {
+              "source": "paper",
+              "where": "3.2.1. Demographic and clinical results",
+              "quote": "The age range of the sample was 20"
+            }
+          ],
+          "reasoning": "The sample runs from 20 to 53 years, so both young adults and adults were tested. The participants were healthy."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "2",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Each condition consisted of four blocks of 2 min each."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "4 per condition, 12 in all",
+          "unit": "blocks",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Each condition consisted of four blocks of 2 min each."
+            }
+          ],
+          "reasoning": "Three conditions of four blocks. The run has no trials; the count is of blocks."
+        },
+        {
+          "setting": "set_size",
+          "value": "4",
+          "unit": "objects with a sound",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.3.1. Virtual reality environment",
+              "quote": "participants were situated in a room with 4 objects (a bell, a clock, a TV, and a fireplace)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "display_update_interval",
+          "value": "4",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.3.4. Stimulus control",
+              "quote": "The update interval (4 s) was adjustable."
+            }
+          ],
+          "reasoning": "The display is presented as driven by the recorded signal; in fact a script drives it. Each change is smoothed over 1 s."
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "0 to 100 in steps of 10",
+          "unit": "relative scale of light and of sound volume",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.3.3. Stimulus characteristics",
+              "quote": "The point light intensity and sound volume varied on a relative scale from 0 to 100 in steps of 10"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "about 1",
+          "unit": "h",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "The whole experiment lasted approximately 1 h, including the demographic assessment and the EEG cap placement (20 min), the VR familiarization (2 min), the restingstate measurements (3 min), the conditions with their respective breaks between blocks (9 min each)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A rendered living room with a ticking wall clock, a television showing a sea shore, a crackling fireplace and a church bell seen through the window, one in the direction of each wall, each with its own sound and a lavender light; a spoken instruction before each block names one of them.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A spoken explanation tells the participant to keep the eyes on the object that will be named, to attend to its sound, and not to mind thoughts that come up.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.2. Attentional task",
+              "quote": "Try to keep your eyes fixed on the object that I indicate and pay attention to its sound."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant is told that the more they attend to the object, the brighter and louder it becomes, and that if it does not respond, the algorithm being tested may be the cause.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.1. Sham neurofeedback rationale",
+              "quote": "were informed that the more they focus their attention on the object, the brighter it would become, and its sound would be amplified relative to the sounds of other objects"
+            },
+            {
+              "source": "paper",
+              "where": "2.4.1. Sham neurofeedback rationale",
+              "quote": "it was not their fault but possibly due to the algorithm being tested, and they should constantly try to keep their focus on the object"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A written sign names the condition: Reinforcement Algorithm Training (positive), Adaptive Algorithm Training (negative) or System Calibration (control).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "This cue was presented as a written sign indicating the condition"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A spoken instruction names the object of the block and tells the participant to attend to its sound and ignore all others. The view is turned to face that object.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.2. Attentional task",
+              "quote": "Focus your attention to the sound of the bell, pay attention to this sound. Ignore all other sounds around you. No other sound matters. You may hear them, but try to focus all your attention on the sound of the bell."
+            },
+            {
+              "source": "paper",
+              "where": "2.4.3.2. Stimulus locations",
+              "quote": "automatically adjusted its direction to face the perpendicular plane where the object was located"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "For 2 minutes the participant looks at the object and keeps attention on its sound, without moving the head and without any response.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Each condition consisted of four blocks of 2 min each."
+            },
+            {
+              "source": "paper",
+              "where": "2.4.2. Attentional task",
+              "quote": "Try to keep your eyes fixed on the object that I indicate and pay attention to its sound."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Participants were instructed to minimize head movements during EEG measurements"
+            }
+          ],
+          "reasoning": "No response during the block is described; the only one described is the rating after it."
+        },
+        {
+          "text": "Meanwhile the light and the volume of the object go up or down every 4 seconds, mostly up in the positive condition and mostly down in the negative one, by a script that takes nothing from the EEG. In the control condition they do not change.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.3.4. Stimulus control",
+              "quote": "if the threshold was exceeded, light intensity and volume were increased, otherwise, they were decreased"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the control condition, neither sound nor brightness were modified (no feedback)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A window asks how focused the participant was during the block, and the participant moves a slider from 0% (not focused at all) to 100% (fully focused).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1. Thought probe",
+              "quote": "During the block, how focused were you on the task?"
+            },
+            {
+              "source": "paper",
+              "where": "2.3.1. Thought probe",
+              "quote": "To respond, participants used the touch controller to move the slider cursor, initially positioned at the centre of the slider, to the desired position."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a short break the next block names another object; after four blocks the headset comes off for a rest and the next condition follows.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "the headset was removed to allow the participant to rest for as long as needed before the next condition"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "each block corresponded to one of the four objects, presented in a randomized sequence"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Condition (within participants): positive sham feedback, negative sham feedback, control with no feedback",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "all participants experienced two different sham neurofeedback conditions (positive and negative) and a control condition within a single experimental session"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Chance that light and volume go up at an update, one value for each block: 85, 80, 75, 70% (positive); 30, 25, 20, 15% (negative)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.3.4. Stimulus control",
+              "quote": "In the positive condition, the thresholds were .15, .20, .25 and .30 corresponding to an 85%, 80%, 75% and 70% chance of increasing light intensity and volume, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "2.4.3.4. Stimulus control",
+              "quote": "corresponding to a 30%, 25%, 20% and 15% chance of increasing light intensity and volume"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Attended object, one for each block: bell, clock, television, fireplace",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "each block corresponded to one of the four objects, presented in a randomized sequence"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Relative EEG alpha power (8 to 12 Hz over 4 to 30 Hz) at temporo-parietal channels, by condition; the primary measure",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.8.1. EEG alpha power",
+              "quote": "Given our primary endpoint, we tested the hypothesis that"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Relative theta and beta power, by condition (exploratory)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3.4.1. EEG theta and beta relative power",
+              "quote": "we additionally examined relative theta power"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Rating of focus after each block, by condition, and its correlation with relative alpha power (exploratory)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3.3.1. Thought probe for behavioural assessment",
+              "quote": "We examined the thought probe scores self-reported by participants after each block."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task asks the participant to attend to one of several running sounds with no answer about them. The nearest is the Meditation Task (hedtsk_meditation), where attention is also held for minutes and brought back when it wanders, but there it is held on a signal of the participant's own body or mind and nothing is presented. The Affective Picture Viewing Task and the Mismatch Negativity Task are the same game type with another instruction and another comparison. The catalog has no neurofeedback task; the neurofeedback variation of the Motor Imagery Task has another job."
+      },
+      "processes": [
+        {
+          "process_id": "hed_selective_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Article info, keywords",
+              "quote": "Metacognition Selective attention"
+            }
+          ],
+          "reasoning": "Selective attention is a keyword, and the instruction is to attend to one sound and ignore the others."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1. Thought probe",
+              "quote": "ask participants about their attentional state during a sustained attention task"
+            }
+          ],
+          "reasoning": "The authors describe the thought probe as a method for a sustained attention task, and attention is held for 2 minutes."
+        },
+        {
+          "process_id": "hed_metacognitive_monitoring",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1. Thought probe",
+              "quote": "During the block, how focused were you on the task?"
+            }
+          ],
+          "reasoning": "The participant judges their own focus after each block. Metacognition is a keyword, but the authors do not tie it to the rating."
+        },
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1. Thought probe",
+              "quote": "indicates an off-task state, meaning my thoughts are completely unrelated to the attention task"
+            }
+          ],
+          "reasoning": "The low end of the rating is defined as thought unrelated to the task."
+        },
+        {
+          "process_id": "hed_sense_of_agency",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.1. Sham neurofeedback rationale",
+              "quote": "To maintain the illusion of agency"
+            }
+          ],
+          "reasoning": "The participant is led to feel that their attention changes the room."
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.2. Attentional task",
+              "quote": "Focus your attention to the sound of the bell, pay attention to this sound. Ignore all other sounds around you. No other sound matters. You may hear them, but try to focus all your attention on the sound of the bell."
+            }
+          ],
+          "reasoning": "What is attended to is a sound."
+        }
+      ],
+      "participants": {
+        "n": 36,
+        "description": "36 healthy participants, 18 women and 18 men, aged 20 to 53 (mean 34.3, SD 11.6), 22 of them 18 to 40 years and 14 of them 41 to 60 years; no earlier neurofeedback experiment; no diagnosed psychiatric illness, hearing loss, photosensitive epilepsy or history of migraine."
+      },
+      "recording": [
+        "EEG (32 Ag/AgCl passive electrodes, 31 of them recording channels, SynAmps RT amplifier, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "setting",
+          "name": "favorable_feedback_rate",
+          "proposed": "favorable_feedback_rate",
+          "description": "Share of the feedback, set by the design, that tells the participant they are doing well. Different from feedback_reliability (the share that is correct) and from reward_probability (the chance that an option pays).",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4.3.4. Stimulus control",
+              "quote": "In the positive condition, the thresholds were .15, .20, .25 and .30 corresponding to an 85%, 80%, 75% and 70% chance of increasing light intensity and volume, respectively."
+            },
+            {
+              "source": "paper",
+              "where": "2.4.1. Sham neurofeedback rationale",
+              "quote": "our approach deliberately manipulated the feedback to provide either positive or negative motivational reinforcement"
+            }
+          ],
+          "reasoning": "The only difference between the positive and the negative condition is how often the feedback is favorable. No setting, facet or motivator says it: the feedback facet says when feedback comes, deception says that it is not real, and the motivators do not count feedback as an outcome. The value is given under manipulations. No entry of the candidates file says the same."
+        }
+      ],
+      "game_model_limits": "The positive and the negative condition differ only in how often the feedback is favorable, and the model has no slot for that (a proposed setting, favorable_feedback_rate). One entry holds the control condition and the two feedback conditions, so the facets feedback and deception (result) are true of two conditions of the three. The game type says that the participant only takes the sounds in; it does not say that the participant works at raising their own focus, believes that the room answers to it, and expects to be asked how focused they were.",
+      "notes": "Not stated: the wording of the instruction about the rating and when it was given, the wording for the feedback, the device that plays the sound, whether the gaze was checked, whether all four objects sounded at the same level at the start of a block, the length of the break between blocks, and payment. The paper is inconsistent on two points. The Results text says that the negative condition did not differ from the control condition (p = .037, against the set level of .02), while the abstract and the Fig. 2 caption say that it was lower. The Fig. 1 caption gives the feedback as 75-90 of 100 (positive) and 10-25 of 100 (negative), while section 2.4.3.4 gives chances of an increase of 70 to 85% and 15 to 30%. The rating data of one participant are missing. The task figure is Fig. 1 (page 18). Timing: the update interval of light and volume was 4 s, each update smoothed over 1 s."
+    },
+    {
+      "task_label": "Resting-state EEG with eyes open and eyes closed (dataset label resting)",
+      "experiment": "Before the conditions of the single session; used as a check that the participant's alpha rhythm changes when the eyes close.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006839",
+          "author_task_name": "resting",
+          "note": "Eyes open and eyes closed."
+        }
+      ],
+      "summary": "The participant sits still with the virtual-reality headset on, for 1.5 minutes with eyes open and 1.5 minutes with eyes closed, while EEG is recorded.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.3. Experimental procedure",
+            "quote": "Before each experimental condition, participants underwent resting-state EEG measurements with opened and closed eyes (1.5 min each, with the VR headset mounted)."
+          }
+        ],
+        "reasoning": "The paper calls the recording resting state and describes no stimulus, no instruction about attention and no answer; keeping the eyes open or closed at rest is the whole job."
+      },
+      "rules": {},
+      "answers": [],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions nothing to be won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.3. Experimental procedure",
+            "quote": "Before each experimental condition, participants underwent resting-state EEG measurements with opened and closed eyes (1.5 min each, with the VR headset mounted)."
+          }
+        ],
+        "reasoning": "Two spans that differ only in the state of the eyes."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "No stimulus is described. The headset was on, but what it showed with the eyes open is not stated."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Before each experimental condition, participants underwent resting-state EEG measurements with opened and closed eyes (1.5 min each, with the VR headset mounted)."
+            }
+          ],
+          "reasoning": "The headset was worn. Whether it showed the room, a blank field or a mark is not stated, so it is not listed as delivering the task."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Before each experimental condition, participants underwent resting-state EEG measurements with opened and closed eyes (1.5 min each, with the VR headset mounted)."
+            }
+          ],
+          "reasoning": "Each eye state is one span of 1.5 min with no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Whether the virtual room was in view during rest is not stated."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1. Participants",
+              "quote": "Participants were aged between 18 and 60 years and had normal or corrected vision."
+            },
+            {
+              "source": "paper",
+              "where": "3.2.1. Demographic and clinical results",
+              "quote": "The age range of the sample was 20"
+            }
+          ],
+          "reasoning": "The sample runs from 20 to 53 years, so both young adults and adults were tested. The participants were healthy."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "1.5 per eye state",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Before each experimental condition, participants underwent resting-state EEG measurements with opened and closed eyes (1.5 min each, with the VR headset mounted)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "None described; the headset is on.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant sits in a comfortable chair in a dim, silent room with the headset on.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Before each experimental condition, participants underwent resting-state EEG measurements with opened and closed eyes (1.5 min each, with the VR headset mounted)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Participants sat in a comfortable chair in a dim, silent room."
+            }
+          ],
+          "reasoning": "The sentence on the chair and the room is about the conditions that follow; the same place is taken for the rest recording."
+        },
+        {
+          "text": "EEG is recorded for 1.5 minutes with the eyes open and 1.5 minutes with the eyes closed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3. Experimental procedure",
+              "quote": "Before each experimental condition, participants underwent resting-state EEG measurements with opened and closed eyes (1.5 min each, with the VR headset mounted)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Resting-state EEG was recorded with eyes closed and open (1.5 min each)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: open, closed",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Resting-state EEG was recorded with eyes closed and open (1.5 min each)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Relative EEG alpha power at temporo-parietal channels, eyes closed against eyes open",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "3.2.3. EEG alpha power as a positive control",
+              "quote": "alpha power was higher during the eyes closed condition compared with the eyes open condition"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "base_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "Seated rest with eyes open and eyes closed, the Resting-State Recording of the catalog, shorter than usual (1.5 min for each eye state) and with a virtual-reality headset on."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 36,
+        "description": "36 healthy participants, 18 women and 18 men, aged 20 to 53 (mean 34.3, SD 11.6), 22 of them 18 to 40 years and 14 of them 41 to 60 years; no earlier neurofeedback experiment; no diagnosed psychiatric illness, hearing loss, photosensitive epilepsy or history of migraine."
+      },
+      "recording": [
+        "EEG (32 Ag/AgCl passive electrodes, 31 of them recording channels, SynAmps RT amplifier, 1000 Hz)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "Not stated: the instruction for rest, what the headset showed, whether there was a fixation mark, and the order of the two eye states (the text names open first, the Fig. 1 caption closed first). The paper is not clear on how often rest was recorded: section 2.3 says before each experimental condition, while the total of 3 min in the same section and Fig. 1B place it once, before the first condition. The degrees of freedom of the rest analysis fit 35 participants, while the Fig. 3 caption says 36. Timing: 1.5 min with eyes open and 1.5 min with eyes closed."
+    }
+  ]
+}
