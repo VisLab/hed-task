@@ -70,24 +70,28 @@ Every variation listed here also has, beyond the base form:
     Cognitive Atlas: [Color Trails Test](https://www.cognitiveatlas.org/task/id/trm_4da633fe917c4)
   - Circles carry numbers in two colors. The participant connects them in number order (Trail 1), and then alternates between the two colors while counting up (Trail 2), so that no letters or language are needed.
   - - Compares: Connecting in alternation between two colors against connecting numbers in order.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 * - <span id="variation-comprehensive-trail-making-test-ctmt"></span>Comprehensive Trail Making Test (CTMT)
   - A battery of five timed trails on paper in which the participant connects circles in order; later trails add distractor circles to be passed over and switching between numerals and number words.
   - - Compares: Trails that alternate between sequences or contain distractors against plain number trails.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
 * - <span id="variation-oral-trail-making-test"></span>Oral Trail Making Test
   - The participant says the sequences aloud with no page in front of them, counting 1, 2, 3 and then alternating between numbers and letters, so that the answer is spoken and nothing has to be found on a page.
   - - Compares: Saying an alternating number-letter sequence against saying a number sequence.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The answer is a sequence said aloud in order.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 * - <span id="variation-trail-making-test-parts-a-and-b"></span>Trail Making Test (Parts A and B)
   - On a printed page the participant draws a line, without lifting the pencil, through numbered circles in order (Part A) and then through circles alternately numbered and lettered, 1-A-2-B-3-C and so on (Part B), each part timed.
   - - Compares: Part B (alternating numbers and letters) against Part A (numbers only).
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>

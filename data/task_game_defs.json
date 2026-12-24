@@ -181,6 +181,10 @@
             {
               "value": "hidden_regularity",
               "definition": "A sequence or layout repeats and the player is not told."
+            },
+            {
+              "value": "chosen_by_player",
+              "definition": "The player, alone or with partners, makes up the rule."
             }
           ]
         },
@@ -277,25 +281,6 @@
           ]
         },
         {
-          "rule": "inserted_judgment",
-          "question": "Is a judgment about one's own memory added?",
-          "default": "none",
-          "values": [
-            {
-              "value": "none",
-              "definition": "No judgment about the player's own memory is asked for."
-            },
-            {
-              "value": "after_failed_recall",
-              "definition": "After failing to recall an item, the player rates the chance of recognizing it later (feeling of knowing)."
-            },
-            {
-              "value": "at_study",
-              "definition": "While studying, the player predicts how well each item will be remembered (judgment of learning)."
-            }
-          ]
-        },
-        {
           "rule": "interval_filler",
           "question": "What fills the interval?",
           "default": "nothing",
@@ -345,10 +330,6 @@
             {
               "value": "seconds",
               "definition": "The material is held for seconds."
-            },
-            {
-              "value": "surprise",
-              "definition": "The test comes unannounced; the player did not know the material would be tested."
             },
             {
               "value": "hours_or_days",
@@ -625,10 +606,10 @@
       ]
     },
     {
-      "game_type": "interact_with_agent",
-      "name": "Play against another player",
-      "what_the_player_does": "The player makes a move whose payoff depends on what another player does.",
-      "boundary": "Another player, real or said to be real, has a stake in the outcome.",
+      "game_type": "play_economic_game",
+      "name": "Play an economic game",
+      "what_the_player_does": "Each player makes a move, and the moves set what each player gets.",
+      "boundary": "The other player, real or said to be real, has an outcome of their own at stake; a player who cannot answer the move, as the receiver in the Dictator Game, still has one. What is at stake may be money, points or a bare win. If the players settle one shared result and no player has an outcome of their own, the game is Decide together. What is measured is the move a player chooses. A contest of skill, where the better performance wins, is its ordinary game with its motivators, not this game, even when the opponents act on each other.",
       "rules": [
         {
           "rule": "exit_option",
@@ -746,35 +727,99 @@
       ]
     },
     {
+      "game_type": "decide_together",
+      "name": "Decide together",
+      "what_the_player_does": "Two or more players settle one answer, choice or product between them by exchanging proposals, in talk or by signals.",
+      "boundary": "No player has an outcome of their own: the result belongs to all of them, and what the result is, is settled in the exchange. If each player's part is fixed beforehand by a score, a beat or a rule and the others only set the timing, the game is Make a movement. If the moves set a separate outcome for each player, the game is Play an economic game. A person who does not act back is material, not a partner. A task with content of its own that is answered jointly, such as a list a group recalls together, keeps its own game as the main game and has Decide together as a combined game.",
+      "rules": [
+        {
+          "rule": "exchange",
+          "question": "How do the players exchange proposals?",
+          "default": "free_talk",
+          "values": [
+            {
+              "value": "free_talk",
+              "definition": "The players talk freely."
+            },
+            {
+              "value": "signals_only",
+              "definition": "The players exchange gestures, marks or moves on a shared display, without talking."
+            }
+          ]
+        },
+        {
+          "rule": "settled_by",
+          "question": "How is the result settled?",
+          "default": "all_approve",
+          "values": [
+            {
+              "value": "all_approve",
+              "definition": "Every player must accept the result."
+            },
+            {
+              "value": "one_decides",
+              "definition": "One player gives the result after the exchange."
+            }
+          ]
+        },
+        {
+          "rule": "correct_result",
+          "question": "Is there a correct result?",
+          "default": "none",
+          "values": [
+            {
+              "value": "none",
+              "definition": "Any result the players accept is valid."
+            },
+            {
+              "value": "exists",
+              "definition": "The result can be right or wrong, as in a joint judgment of a stimulus or a joint solution of a problem."
+            }
+          ]
+        },
+        {
+          "rule": "partner",
+          "question": "Who are the other players?",
+          "default": "human",
+          "values": [
+            {
+              "value": "human",
+              "definition": "A person, real or said to be real."
+            },
+            {
+              "value": "computer",
+              "definition": "A computer, known by the player to be one."
+            },
+            {
+              "value": "group",
+              "definition": "A group of people."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "game_type": "solve_problem",
       "name": "Solve a puzzle",
       "what_the_player_does": "The player works out an answer or a sequence of moves.",
       "boundary": "The answer has to be worked out; it cannot be read off the stimulus by a rule.",
       "rules": [
         {
-          "rule": "answer_form",
+          "rule": "what_is_produced",
           "question": "What does the player produce?",
-          "default": "single_answer",
+          "default": "one_answer",
           "values": [
             {
-              "value": "single_answer",
-              "definition": "One answer per problem, given by the player (the word that links three words, the result of a sum, where a character will look)."
-            },
-            {
-              "value": "choose_among_options",
-              "definition": "The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer)."
-            },
-            {
-              "value": "move_sequence",
-              "definition": "A series of moves that changes the state of the problem toward a goal (moving discs between pegs)."
+              "value": "one_answer",
+              "definition": "One answer per problem: the word that links three words, the result of a sum, the piece that completes a matrix, where a character will look. The form of the answer - picked from options, a number, the player's own words - is in the list of answers."
             },
             {
               "value": "many_answers",
               "definition": "As many different answers as possible within a limit (all the words that start with a letter)."
             },
             {
-              "value": "free_description",
-              "definition": "The answer is given in the player's own words, not chosen from given options, and is scored afterwards."
+              "value": "move_sequence",
+              "definition": "A series of moves that changes the state of the problem toward a goal (moving discs between pegs)."
             }
           ]
         },
@@ -913,6 +958,10 @@
               "definition": "A beat, a moving belt or a running prompt sets the rate throughout."
             },
             {
+              "value": "partner_paced",
+              "definition": "A partner who moves at the same time sets the timing: each player fits the movement to the other's."
+            },
+            {
               "value": "fastest_possible",
               "definition": "As fast as the player can."
             }
@@ -996,33 +1045,6 @@
               "definition": "The player is told to ignore what is presented or is given no instruction about it."
             }
           ]
-        },
-        {
-          "rule": "report_after",
-          "question": "Is anything asked afterwards?",
-          "default": "rating",
-          "values": [
-            {
-              "value": "rating",
-              "definition": "A rating, such as of fear, expectancy or pleasantness."
-            },
-            {
-              "value": "comprehension_question",
-              "definition": "A question about what was read or heard."
-            },
-            {
-              "value": "none",
-              "definition": "Nothing is asked afterwards."
-            },
-            {
-              "value": "judgment",
-              "definition": "A judgment about the content, such as how strongly one thing causes another."
-            },
-            {
-              "value": "free_description",
-              "definition": "The answer is given in the player's own words, not chosen from given options or placed on a scale, and is scored afterwards."
-            }
-          ]
         }
       ]
     },
@@ -1082,8 +1104,8 @@
     {
       "game_type": "keep_control",
       "name": "Keep control",
-      "what_the_player_does": "The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change.",
-      "boundary": "While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action.",
+      "what_the_player_does": "The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, their own balance - as conditions change.",
+      "boundary": "While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action. If the player plays a fast game or sport with several jobs going together, the game is Play an action game or sport.",
       "rules": [
         {
           "rule": "controlled_thing",
@@ -1101,10 +1123,6 @@
             {
               "value": "cursor",
               "definition": "A cursor or other mark on a display that the player moves with a control."
-            },
-            {
-              "value": "game_character",
-              "definition": "A character or craft in a video game."
             }
           ]
         },
@@ -1146,12 +1164,65 @@
               "definition": "The player follows something that moves, such as a lead vehicle kept at a fixed distance or a target tracked with a cursor."
             },
             {
-              "value": "hazards_and_goals",
+              "value": "reach_target",
+              "definition": "The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "game_type": "play_action_game",
+      "name": "Play an action game or sport",
+      "what_the_player_does": "The player plays a fast game or sport in which things happen without a break and the player must see, decide and act at once: steering a character while hitting and avoiding things in a video game, or returning the ball in a racket sport.",
+      "boundary": "Several jobs go on together, and the player chooses what to do from moment to moment. What is recorded is the play as a whole or events in it, such as a hit, a kill or a win. The game may be a commercial one or one built for a study. It may be played in a laboratory or where it is ordinarily played, with a wearable recorder; the place does not change the game. If the player keeps one thing on course and that is the measure, the game is Keep control. A game of moves taken in turn, where the choice of move is the measure, is Play an economic game. A slow game of thought, such as chess, is not this game.",
+      "rules": [
+        {
+          "rule": "acts_through",
+          "question": "What does the player act through?",
+          "default": "game_character",
+          "values": [
+            {
+              "value": "game_character",
+              "definition": "A character or craft in a video game."
+            },
+            {
+              "value": "own_body",
+              "definition": "The player's own body, as in a sport."
+            }
+          ]
+        },
+        {
+          "rule": "opponent",
+          "question": "Who or what does the player play against?",
+          "default": "program",
+          "values": [
+            {
+              "value": "program",
+              "definition": "Whatever the game or a machine puts in the way: hazards, targets, opponents run by the program, a ball machine."
+            },
+            {
+              "value": "human",
+              "definition": "One or more other people."
+            }
+          ]
+        },
+        {
+          "rule": "aim",
+          "question": "What is the player trying to do?",
+          "default": "avoid_and_collect",
+          "values": [
+            {
+              "value": "avoid_and_collect",
               "definition": "The scene holds things to avoid and things to collect or hit, and the player deals with them as they come."
             },
             {
-              "value": "reach_target",
-              "definition": "The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display."
+              "value": "defeat_opponent",
+              "definition": "The player tries to beat the other side: to score against the other side or to eliminate it."
+            },
+            {
+              "value": "keep_play_going",
+              "definition": "The player tries to keep the play going, as in returning each ball."
             }
           ]
         }
@@ -1488,7 +1559,7 @@
     },
     {
       "how": "throughout",
-      "definition": "The second game runs for the whole of the main game (holding fixation, a concurrent load)."
+      "definition": "The second game runs for the whole of the main game (a second target to locate, a concurrent load)."
     },
     {
       "how": "interleaved",
@@ -1517,8 +1588,8 @@
       "definition": "Number of items in a display, memory set or option set."
     },
     {
-      "setting": "number_of_alternatives",
-      "definition": "Response options or choice alternatives."
+      "setting": "number_of_actions",
+      "definition": "Number of different actions the task asks the player to make or to imagine, such as the two hands of a motor imagery task or the gestures of a movement task. For a game with a game answer, the number of options is in the list of answers."
     },
     {
       "setting": "list_length",
@@ -1656,5 +1727,152 @@
       "setting": "movement_amplitude",
       "definition": "How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length."
     }
-  ]
+  ],
+  "answers": {
+    "definition": "The answers a task asks of the player, one line for each answer. A line starts with the label of the answer as its key and the form the answer is given in as the value of that key, such as `game_answer`: `categories`. The label says which answer the line is. The other keys say how many categories or scale steps the answer is picked from, when the answer is asked, and whether the player was told beforehand that the answer would be asked. A job that a rule or a combined game already states - the judgment made at study, the answers of a combined game - is not repeated in the list.",
+    "parts": [
+      {
+        "part": "label",
+        "question": "Which answer is this? The label is the key of the line, and the form is its value.",
+        "values": [
+          {
+            "value": "game_answer",
+            "definition": "The game's own answer: the answer that the game type and its rules describe, such as the category in Respond under a rule, the recalled items in Study, then be tested, or the option picked in Choose for a payoff. What kind of answer the game answer is, is read from the game type and its rules. Every other label is written only for an answer beyond the game's own."
+          },
+          {
+            "value": "own_state",
+            "definition": "How the player is right now: mood, pain, craving, sleepiness, how hard the task felt, what the player was thinking. In: a mood rating after each block of pictures. Out: how pleasant a picture is, which is `opinion_of_item`."
+          },
+          {
+            "value": "opinion_of_item",
+            "definition": "What the player thinks of an item, with no correct answer: how much a picture is liked, how attractive a face is. In: a liking rating of each tune, asked after a memory test of the tunes. Out: how sad a tune made the player feel, which is `own_state`."
+          },
+          {
+            "value": "expectation",
+            "definition": "What the player expects to come next: whether a shock will follow the cue, which outcome a choice will bring. In: a rating on each trial of how likely the shock is. Out: how well the player expects to remember a word later, which is `prediction_of_own_memory`."
+          },
+          {
+            "value": "confidence_in_own_answer",
+            "definition": "How sure the player is of the answer the player has just given. In: a confidence rating after each count of heartbeats. Out: a rating of how sure the player is that another player's answer was right, which is the game answer of that task."
+          },
+          {
+            "value": "clarity_of_own_perception",
+            "definition": "How clearly the player saw, heard or felt the stimulus that the player has just answered about. In: a visibility rating after each masked target has been named. Out: a visibility rating that is the only answer of the trial, which is the game answer of that task."
+          },
+          {
+            "value": "prediction_of_own_memory",
+            "definition": "How well the player expects to remember something later: a judgment of learning for each studied pair, a feeling of knowing for each answer that could not be recalled. Out: how sure the player is of an answer already given, which is `confidence_in_own_answer`."
+          },
+          {
+            "value": "content_presented",
+            "definition": "What was shown or said: a question about a story, a description of a film. This label is for questions that are not the game's own answer, such as questions the player was not told about. Questions the player was told about are the game answer of Study, then be tested."
+          }
+        ]
+      },
+      {
+        "part": "form",
+        "question": "In what form is the answer given?",
+        "values": [
+          {
+            "value": "categories",
+            "definition": "The answer is one of a set of allowed answers that the player knows in full, however the answer is given - by key, by voice or by pointing: a key for each colour, a colour name said aloud, yes or no, old or new, one of four pictures, one of three options to bet on. Pressing for a target and not pressing otherwise is two categories; the rule `response_demand` says that one of the two is given by not pressing. A single key pressed to every stimulus, where only the time of the press is measured, is one category."
+          },
+          {
+            "value": "ordered_scale",
+            "definition": "The answer is one step on a scale of ordered steps, such as 1 to 9, or five faces from sad to happy."
+          },
+          {
+            "value": "continuous",
+            "definition": "The answer is a place on a line, a time or an amount with no fixed steps: a slider position, the clock position in Intentional Binding, a key held for as long as an interval is judged to have lasted."
+          },
+          {
+            "value": "number",
+            "definition": "The answer is a count or a figure that the player types or says, with no fixed set of allowed values: a count of heartbeats, the result of a sum. A count given by pressing one of four keys marked 1 to 4 is `categories`."
+          },
+          {
+            "value": "free_response",
+            "definition": "The answer is words, a drawing or a movement with no fixed set to pick from: recalled words, the name of a pictured object, a description, a sequence of moves."
+          }
+        ]
+      },
+      {
+        "part": "options",
+        "question": "How many categories or scale steps is the answer picked from?",
+        "definition": "How many categories or scale steps the answer is picked from. A whole number, written only when the form is `categories` or `ordered_scale`, and left out when the form of the task does not fix the number."
+      },
+      {
+        "part": "when",
+        "question": "When is the answer asked?",
+        "note": "The time is read against the material or the event that the answer is about.",
+        "values": [
+          {
+            "value": "answer_each_item",
+            "definition": "The answer is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. An answer about an answer just given, such as a confidence rating, is asked on each item when the rating follows each answer."
+          },
+          {
+            "value": "answer_later",
+            "definition": "The answer is asked after the material or the stretch of activity that the answer is about has ended: after a studied list, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is answered later, however short the delay and however many questions the test has."
+          },
+          {
+            "value": "answer_when_probed",
+            "definition": "The answer is asked at moments during the run that the experimenter chooses, not on every item and not only at the end: a thought probe that stops the stream now and then."
+          }
+        ]
+      },
+      {
+        "part": "told",
+        "question": "Was the player told beforehand that the answer would be asked?",
+        "values": [
+          {
+            "value": "told_in_advance",
+            "definition": "The instructions given before the items said that this answer would be asked. An answer given on each item by keys or a scale that the player has to be taught before the first item is `told_in_advance` when the source describes the task, even if the source does not quote the instructions; in a paper model the basis is then `inferred`."
+          },
+          {
+            "value": "not_told_in_advance",
+            "definition": "The answer was asked without the instructions having mentioned the answer beforehand: a surprise memory test, a rating the instructions never mentioned. A rating asked after every block and never mentioned in the instructions is `not_told_in_advance` each time."
+          },
+          {
+            "value": "not_stated",
+            "definition": "The source does not say whether the player was told. Written in place of a guess, for an answer asked later or when probed."
+          }
+        ]
+      }
+    ],
+    "game_answer": {
+      "always": [
+        "respond_to_rule",
+        "study_then_test",
+        "choose_for_payoff",
+        "play_economic_game",
+        "decide_together",
+        "solve_problem",
+        "answer_questionnaire",
+        "assess_own_state"
+      ],
+      "sometimes": [
+        {
+          "game_type": "monitor_self",
+          "rule": "answer_asked",
+          "is_not": "none"
+        },
+        {
+          "game_type": "recall_from_life"
+        },
+        {
+          "game_type": "imagine_action"
+        }
+      ],
+      "never": [
+        "experience_passively",
+        "undergo_conditioning",
+        "regulate_own_state",
+        "hold_state",
+        "be_observed",
+        "produce_movement",
+        "keep_control",
+        "play_action_game",
+        "navigate"
+      ]
+    }
+  }
 }

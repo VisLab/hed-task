@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Thapa, B. R., Boggess, J., & Bae, J. (2025). A large electroencephalogram database of freewill reaching and grasping tasks for brain machine interfaces. Scientific Data, 12, 1760.",
     "doi": "10.1038/s41597-025-06039-9",
@@ -126,7 +126,7 @@
             "quote": "Movement onset was marked at the first sample where the difference exceeded the threshold within the time window between the 'start' and 'end' of the trial."
           }
         ],
-        "reasoning": "The player carries out a real arm and hand movement, and what is recorded and analysed is the EEG around the movement and its onset. The choice of cup has no payoff and no correct answer, so it is not Choose for a payoff or Respond under a rule; it is not imagined, so it is not Imagine performing an action. The free choice of target and the self-paced onset have no rule question in this game type; they are named under not_in_vocabulary."
+        "reasoning": "The player carries out a real arm and hand movement, and what is recorded and analysed is the EEG around the movement and its onset. The choice of cup has no payoff and no correct answer, so it is not Choose for a payoff or Respond under a rule; it is not imagined, so it is not Imagine performing an action. The free choice of target and the self-paced onset are answers of the rules of this game type."
       },
       "rules": {
         "movement": {
@@ -169,6 +169,7 @@
           "reasoning": "The participant freely picks one of the four cups, with no cue and no payoff."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -404,7 +405,7 @@
       },
       "settings": [
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "4",
           "unit": "cups (targets)",
           "basis": "stated",
@@ -722,7 +723,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule movement",
+          "part": "rule",
+          "name": "movement",
           "proposed": "reach_grasp_and_place",
           "description": "Reach to a real object, grasp it and carry it to a marked place (here with a sip from the cup when it holds water). The catalog candidate reach_to_target (cand_produce_movement__movement__reach_to_target) has no grasp or transport of an object.",
           "evidence": [

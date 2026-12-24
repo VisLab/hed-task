@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Cavanagh, J. F., Rieger, R. E., Wilson, J. K., Gill, D., Fullerton, L., Brandt, E., & Mayer, A. R. (2020). Joint analysis of frontal theta synchrony and white matter following mild traumatic brain injury. Brain Imaging and Behavior, 14, 2210-2223.",
     "doi": "10.1007/s11682-019-00171-y",
@@ -392,6 +392,83 @@
           "reasoning": "The target sequence, an X after an A that calls for the right press, is the most common trial type at 70% of trials."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and method, Dot pattern expectancy task",
+                "quote": "In this two-alternative-forced choice task"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and method, Dot pattern expectancy task",
+                "quote": "Participants were instructed to respond to all cues with a left trigger button on a joystick; responses to the probe stimuli varied depending on the cue-probe pairing."
+              }
+            ],
+            "reasoning": "Every pattern is answered with the left or the right button."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and method, Dot pattern expectancy task",
+                "quote": "In this two-alternative-forced choice task"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and method, Dot pattern expectancy task",
+                "quote": "Participants were instructed to respond to all cues with a left trigger button on a joystick; responses to the probe stimuli varied depending on the cue-probe pairing."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and method, Dot pattern expectancy task",
+                "quote": "In this two-alternative-forced choice task"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and method, Dot pattern expectancy task",
+                "quote": "Participants were instructed to respond to all cues with a left trigger button on a joystick; responses to the probe stimuli varied depending on the cue-probe pairing."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and method, Dot pattern expectancy task",
+                "quote": "Participants were instructed to respond to all cues with a left trigger button on a joystick; responses to the probe stimuli varied depending on the cue-probe pairing."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and method, Dot pattern expectancy task",
+                "quote": "Participants first received intensive instructions with practice on each rule, and then they completed 25 full practice trials."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "Every cue is answered with the left button; only the probe is answered with the left or the right one."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -681,25 +758,6 @@
             }
           ],
           "reasoning": "The paper writes 5 unique Y cues; Y is a probe, so this is read as 5 unique Y probes. The A cue and X probe are each taken to be a single pattern, which the paper does not state."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left or right trigger)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and method, Dot pattern expectancy task",
-              "quote": "In this two-alternative-forced choice task"
-            },
-            {
-              "source": "paper",
-              "where": "Materials and method, Dot pattern expectancy task",
-              "quote": "Participants were instructed to respond to all cues with a left trigger button on a joystick; responses to the probe stimuli varied depending on the cue-probe pairing."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "block_duration",
@@ -1061,7 +1119,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule competitor",
+          "part": "rule",
+          "name": "competitor",
           "proposed": "prepotent_response",
           "description": "A response made habitual by how often it is given in the task competes with the correct one: the class is defined by a competitor that the trial frequencies build up, not by anything in the display. Here the right press of the frequent A-X sequence competes on A-Y and B-X trials; the letter AX-CPT has the same competitor, and so does a stop or go/no-go task in which frequent go trials build up the press. No candidate in data/vocabulary_candidates.json covers it.",
           "evidence": [
@@ -1079,7 +1138,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The competitor in this task is the habit built by the frequent A-X sequence, and no value of the competitor rule says that, so the model gives none (proposed value prepotent_response). As in the catalog record of the AX-CPT, the cue is not coded as a cue of the game but as the reference held in mind, which leaves unsaid that the target is a conjunction of cue and probe held over a 2.5 to 5 s delay; the response to the cue itself is not modeled.",
+      "game_model_limits": "The competitor in this task is the habit built by the frequent A-X sequence, and no value of the competitor rule says that, so the model gives none (proposed value prepotent_response). As in the catalog record of the AX-CPT, the cue is not coded as a cue of the game but as the reference held in mind, which leaves unsaid that the target is a conjunction of cue and probe held over a 2.5 to 5 s delay; the response to the cue itself is said only in a note of the list of answers.",
       "notes": "The paper names the task both Dot Pattern Expectancy and Dot Probe Expectancy (Introduction, Fig. 2 caption); the dataset README.md line 3 and the NEMAR metadata call it the Dot Probe Continuous Performance Task. It writes 5 unique Y cues, read here as Y probes, and does not say how many A and X patterns there were, how trial types were ordered within a block, the stimulus sizes, or whether there was a response deadline (stimuli stayed up until a press). The joystick has left and right trigger buttons, which could mean a gamepad; the paper's word joystick is kept. The cue is modeled as the catalog record of the AX-CPT models it, as a reference held in mind with no cue under the rules; the paper describes one instructed cue-probe mapping, not a cue that selects among rules. The supplement (recruitment flow, behavioral shift index, ERPs) was not available. Dataset differences: participants.tsv has 91 rows (Group 0, mTBI per participants.json: 57; Group 1, control: 34), where the paper reports 52 mTBI and 32 controls at session 1; the sex column is coded 0/1 with no levels given (52 and 39), so it cannot be compared with the paper's 35 women. The dataset files mention no rest recording, and the paper describes none. Timing: between stimuli 2500-5000 ms (random); between trials 750-1000 ms (uniform)."
     }
   ]

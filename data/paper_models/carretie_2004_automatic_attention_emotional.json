@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Carretié, L., Hinojosa, J. A., Martín-Loeches, M., Mercado, F., & Tapia, M. (2004). Automatic attention to emotional stimuli: Neural correlates. Human Brain Mapping, 22(4), 290-299.",
     "doi": "10.1002/hbm.20037",
@@ -57,7 +57,7 @@
           "what": "ratings of the four pictures (valence, arousal, familiarity, physical complexity, -2 to 2)",
           "task_label": "",
           "catalog_task": "hedtsk_take_questionnaire",
-          "note": "Coded in the task entry as report_after rating; listed here so that its place after the recording is recorded."
+          "note": "Given after the recording has ended, so it is a part of the session and not in the list of answers of the task."
         }
       ]
     }
@@ -89,7 +89,7 @@
             "quote": "this distracting task was designed to ensure that participants directed their limited controlled resources mainly to this distracting task, rather than to the images’ content."
           }
         ],
-        "reasoning": "The participant's instructed job is to count, silently, how often the color of each picture's frame changes from the previous picture, and to say the count after each block. Picking out the frame changes is responding to a rule, so the game is respond_to_rule; the pictures, whose ERPs the study measures, are the watched material and not a game. Recoded 2026-12-21 from experience_passively with this job as a combined respond_to_rule game, by the decided rule that a participant told to watch and pick out certain things plays respond_to_rule and the watched material is not a game (MODEL.md; Kay, 2026-12-21)."
+        "reasoning": "The participant's instructed job is to count, silently, how often the color of each picture's frame changes from the previous picture, and to say the count after each block. Picking out the frame changes is responding to a rule, so the game is respond_to_rule; the pictures, whose ERPs the study measures, are the watched material and not a game. Recoded 2026-12-21 from experience_passively with this job as a combined respond_to_rule game, by the decided rule that a participant told to watch and pick out certain things plays respond_to_rule and the watched material is not a game (MODEL.md, 2026-12-21)."
       },
       "rules": {
         "competitor": {
@@ -215,6 +215,62 @@
           "reasoning": "The two frame colors come in random order, 50% each, so a change follows about half of the pictures."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Subjects and Methods, Stimuli and Procedure",
+                "quote": "The task consisted of “mentally counting” the number of changes in the color frame from the previous presentation to the current one."
+              },
+              {
+                "source": "paper",
+                "where": "Subjects and Methods, Stimuli and Procedure",
+                "quote": "The 378 presentations (303 standard and 75 deviant) were divided into 9 blocks of 43 presentations, and subjects verbally reported the number of changes they counted after each of the blocks."
+              }
+            ],
+            "reasoning": "The total of a silent count, with no fixed set of values."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Subjects and Methods, Stimuli and Procedure",
+                "quote": "The 378 presentations (303 standard and 75 deviant) were divided into 9 blocks of 43 presentations, and subjects verbally reported the number of changes they counted after each of the blocks."
+              }
+            ],
+            "reasoning": "The count is reported after the block it is about."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Subjects and Methods, Stimuli and Procedure",
+                "quote": "The task consisted of “mentally counting” the number of changes in the color frame from the previous presentation to the current one."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "A silent count of the changes of frame color, said aloud after each block."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -265,7 +321,7 @@
         "basis": "inferred",
         "fit": "exact",
         "evidence": [],
-        "reasoning": "One run of 9 blocks of the same kind; no learning, extinction or test phase is described. The ratings after the recording are the report_after rule."
+        "reasoning": "One run of 9 blocks of the same kind; no learning, extinction or test phase is described. The ratings after the recording are a part of the session of their own."
       },
       "task_facets": {
         "stimulus_modality": {
@@ -894,7 +950,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "setting stimulus_size",
+          "part": "setting",
+          "name": "stimulus_size",
           "proposed": "stimulus_size",
           "description": "The size of a presented stimulus, as a visual angle or a physical extent: the height and width of a picture, the size of the letters of a flanker display, the diameter of a grating. Distinct from target_size, which is the size of a target to reach or a zone to stay in, and from eccentricity, which is where the stimulus is. No candidate in data/vocabulary_candidates.json names it.",
           "evidence": [
@@ -912,7 +969,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). Respond under a rule has no rule for a report asked after the recording, so the ratings of the four pictures for valence, arousal, familiarity and complexity are said only in the procedure and the measurements.",
+      "game_model_limits": "The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). The ratings of the four pictures for valence, arousal, familiarity and complexity come after the recording has ended, so they are not in the list of answers; they are a part of the session, and in the procedure and the measurements.",
       "notes": "Not stated in the paper: the exact instructions (in particular whether participants were told anything about the pictures), the order of the deviants within the sequence and whether deviants could follow each other, whether the 1000 ms interval is offset-to-onset, practice, payment, who recorded the spoken counts, any feedback on the counts, how the ratings were collected, and whether the positive deviant was one photograph per gender (it is an opposite-gender nude, so it differed between men and women). The paper says 378 presentations in 9 blocks of 43, which would be 387; one of the numbers is wrong. Recording is said to be by a 60-electrode array in the abstract and 58 scalp electrodes in the methods (the two mastoids make 60). No dataset was read. Timing: stimulus duration 200 ms; between stimuli 1000 ms."
     }
   ]

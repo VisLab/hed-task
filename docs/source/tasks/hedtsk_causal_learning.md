@@ -75,14 +75,17 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-causal-direction-manipulation"></span>Causal Direction Manipulation
   - The same cases are judged in two ways: predictively, asking whether the cause produces the effect, or diagnostically, asking which cause lies behind an observed effect.
   - - Compares: Predictive judgments against diagnostic judgments on the same cases.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one step on an ordered scale, asked later; the player is told beforehand. In the diagnostic condition the question is which cause lies behind the effect.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-contingency-judgment"></span>Contingency Judgment
   - Cases appear one at a time, each showing whether the candidate cause (a food, a medicine, a button press) is present and whether the outcome (an allergic reaction, a light) occurs. After the series the participant rates how strongly the cause produces the outcome.
   - - Compares: Ratings when the outcome follows the cause more often than it occurs without it against when it follows equally often or less often.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one step on an ordered scale, asked later; the player is told beforehand. The rating says how strongly the cause produces the outcome.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-summary-vs-sequential-presentation"></span>Summary vs. Sequential Presentation
   - The numbers of the four kinds of case (cause with outcome, cause without, no cause with, no cause without) are shown at once in a table, and the participant rates the causal strength. There is no series of trials.
   - - Compares: Ratings from a summary table against ratings of the same cases seen one at a time.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one step on an ordered scale, on each item; the player is told beforehand. The rating says how strongly the cause produces the outcome.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 ```
 

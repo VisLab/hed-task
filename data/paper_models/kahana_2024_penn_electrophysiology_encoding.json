@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Kahana, M. J., Lohnas, L. J., Healey, M. K., Aka, A., Broitman, A. W., Crutchley, P., Crutchley, E., Alm, K. H., Katerman, B. S., Miller, N. E., Kuhn, J. R., Li, Y., Long, N. M., Miller, J., Paron, M. D., Pazdera, J. K., Pedisich, I., Rudoler, J. H., & Weidemann, C. T. (2024). The Penn Electrophysiology of Encoding and Retrieval Study. Journal of Experimental Psychology: Learning, Memory, and Cognition, 50(9), 1421-1443.",
     "doi": "10.1037/xlm0001319",
@@ -281,13 +281,6 @@
           ],
           "reasoning": "Each list is new: a unique list per trial, studied once and recalled once in this task. The later final free recall and recognition tests of the same words are separate entries."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is asked during study or list recall."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "inferred",
@@ -405,6 +398,67 @@
           "reasoning": "Recall in any order, spoken. The externalized instructions given to a subset in Experiment 3 are a manipulation."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiments 1 and 3",
+                "quote": "each session comprised a series of 16 immediate free recall trials, each involving a unique list of 16 visually presented words."
+              },
+              {
+                "source": "paper",
+                "where": "Lessons Learned, Annotation of Vocal Responses",
+                "quote": "Therefore, we allowed subjects to freely recall items by speaking them out loud to a microphone and a computer recorded their vocal responses."
+              }
+            ],
+            "reasoning": "Words are said aloud, with no set to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiments 1 and 3",
+                "quote": "each session comprised a series of 16 immediate free recall trials, each involving a unique list of 16 visually presented words."
+              },
+              {
+                "source": "paper",
+                "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
+                "quote": "Schematic Diagram of PEERS Methods"
+              }
+            ],
+            "reasoning": "The recall follows each list."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiments 1 and 3",
+                "quote": "no-task lists, which they studied with the generic instruction of trying to learn the items for a subsequent test"
+              }
+            ],
+            "reasoning": "The lists are studied for a test that follows. The words are those for the lists without a judgment; the test follows every list alike."
+          },
+          "note": "In Experiment 3 some participants said every word that came to mind and pressed the space bar after a word they knew to be wrong."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1119,7 +1173,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "orienting_judgment",
           "description": "The player judges each item for a stated property (size, animacy, pleasantness) while knowing that a memory test will follow: an item-by-item judgment under intentional learning. incidental_judgment requires that no test is expected, and view allows no other job. A levels-of-processing study with intentional learning instructions would also fall here. No candidate in data/vocabulary_candidates.json says this.",
           "evidence": [
@@ -1177,13 +1232,6 @@
             }
           ],
           "reasoning": "Each word was studied once and already recalled once in its list's recall period; final free recall tests it a second time without new study, which `one` covers."
-        },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about memory is asked."
         },
         "interval_filler": {
           "value": "interference_list",
@@ -1282,6 +1330,67 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiments 1 and 3",
+                "quote": "Half of the sessions were randomly chosen to include a ﬁnal free recall test before recognition (in ﬁnal-free recall [FFR], subjects attempt to recall as many words as they can remember from all 16 lists)."
+              },
+              {
+                "source": "paper",
+                "where": "Lessons Learned, Annotation of Vocal Responses",
+                "quote": "Therefore, we allowed subjects to freely recall items by speaking them out loud to a microphone and a computer recorded their vocal responses."
+              }
+            ],
+            "reasoning": "Words are said aloud, with no set to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Overview of Classic Behavioral Findings",
+                "quote": "This FFR test came immediately after the recall period for the"
+              },
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiments 1 and 3",
+                "quote": "Half of the sessions were randomly chosen to include a ﬁnal free recall test before recognition (in ﬁnal-free recall [FFR], subjects attempt to recall as many words as they can remember from all 16 lists)."
+              }
+            ],
+            "reasoning": "The recall follows the last list of the session."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiments 1 and 3",
+                "quote": "Half of the sessions were randomly chosen to include a ﬁnal free recall test before recognition (in ﬁnal-free recall [FFR], subjects attempt to recall as many words as they can remember from all 16 lists)."
+              }
+            ],
+            "reasoning": "The paper does not say whether this test was announced; it came in half of the sessions, chosen at random."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1662,7 +1771,7 @@
         "relation": "variant",
         "hedtsk_id": "hedtsk_free_recall",
         "hedvar_id": "hedvar_free_recall__final_free_recall",
-        "note": "The catalog variant Final Free Recall: after many lists, each studied and recalled, every word of every list is recalled. The job is the same. The variant codes retention_interval `surprise`; the paper does not say whether the final test of Experiments 1-3 was announced (it calls only the Experiment 5 test a surprise), so `minutes` is coded and the difference is one of what the paper states, not of the task."
+        "note": "The catalog variant Final Free Recall: after many lists, each studied and recalled, every word of every list is recalled. The job is the same. In the variant the final test is not told in advance; the paper does not say whether the final test of Experiments 1-3 was announced (it calls only the Experiment 5 test a surprise), so `told` is `not_stated` and the difference is one of what the paper states, not of the task. The variant also lists the recall of each list, which is a task entry of its own here."
       },
       "processes": [
         {
@@ -1706,7 +1815,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "orienting_judgment",
           "description": "The player judges each item for a stated property (size, animacy, pleasantness) while knowing that a memory test will follow: an item-by-item judgment under intentional learning. incidental_judgment requires that no test is expected, and view allows no other job. A levels-of-processing study with intentional learning instructions would also fall here. No candidate in data/vocabulary_candidates.json says this.",
           "evidence": [
@@ -1759,24 +1869,6 @@
             }
           ],
           "reasoning": "The studied words were already tested by recall after their list (and in half of the sessions by final free recall); recognition tests them again without new study, which `one` covers."
-        },
-        "inserted_judgment": {
-          "value": "",
-          "basis": "stated",
-          "fit": "none",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Overview of Classic Behavioral Findings",
-              "quote": "After FFR (or if absent, after the recall period of the 16th study list), subjects performed a recognition memory task, with conﬁdence judgments, on a percentage of items studied across all of the lists"
-            },
-            {
-              "source": "paper",
-              "where": "Lessons Learned, Measuring Recognition",
-              "quote": "conﬁdence ratings after subjects made their recognition responses."
-            }
-          ],
-          "reasoning": "A confidence rating follows each recognition response. The values are a feeling of knowing after failed recall and a judgment of learning at study; neither is a confidence rating at test, so no value fits (see not_in_vocabulary)."
         },
         "interval_filler": {
           "value": "interference_list",
@@ -1875,6 +1967,127 @@
           "reasoning": "Yes or no to each word, spoken as pess or po."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Lessons Learned, Measuring Recognition",
+                "quote": "we asked our subjects to say “pess” or “po” instead of “yes” or “no.”"
+              }
+            ],
+            "reasoning": "Yes or no to each word, said aloud as pess or po."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Lessons Learned, Measuring Recognition",
+                "quote": "we asked our subjects to say “pess” or “po” instead of “yes” or “no.”"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiments 1 and 3",
+                "quote": "Each session ended with a recognition test."
+              },
+              {
+                "source": "paper",
+                "where": "Results, Overview of Classic Behavioral Findings",
+                "quote": "After FFR (or if absent, after the recall period of the 16th study list), subjects performed a recognition memory task, with conﬁdence judgments, on a percentage of items studied across all of the lists"
+              }
+            ],
+            "reasoning": "The test ends the session in which the words were studied."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiments 1 and 3",
+                "quote": "Each session ended with a recognition test."
+              },
+              {
+                "source": "paper",
+                "where": "Results, Overview of Classic Behavioral Findings",
+                "quote": "After FFR (or if absent, after the recall period of the 16th study list), subjects performed a recognition memory task, with conﬁdence judgments, on a percentage of items studied across all of the lists"
+              }
+            ],
+            "reasoning": "The paper does not say whether this test was announced; it ended every session."
+          },
+          "note": ""
+        },
+        {
+          "confidence_in_own_answer": {
+            "value": "ordered_scale",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Lessons Learned, Measuring Recognition",
+                "quote": "conﬁdence ratings after subjects made their recognition responses."
+              },
+              {
+                "source": "paper",
+                "where": "Results, Spectral Markers of Memory Retrieval",
+                "quote": "Conﬁdence ratings can be arranged from “sure old” to “sure new”"
+              }
+            ],
+            "reasoning": "A rating of the answer just given. The ratings can be ordered; the paper does not give the scale."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Lessons Learned, Measuring Recognition",
+                "quote": "conﬁdence ratings after subjects made their recognition responses."
+              }
+            ],
+            "reasoning": "A rating follows each answer."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Lessons Learned, Measuring Recognition",
+                "quote": "conﬁdence ratings after subjects made their recognition responses."
+              }
+            ],
+            "reasoning": "The rating follows every answer on a scale the participant has to be taught."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2327,25 +2540,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule inserted_judgment",
-          "proposed": "confidence_at_test",
-          "description": "After each test response the player rates confidence in it. Defined by a judgment of one's own memory made at test, after the answer, as against a judgment of learning at study or a feeling of knowing after failed recall. Candidate cand_report_on_self__inserted_judgment__confidence_at_test in data/vocabulary_candidates.json names the same idea for report_on_self; old/new recognition with confidence ratings for ROC analysis falls here too.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Lessons Learned, Measuring Recognition",
-              "quote": "conﬁdence ratings after subjects made their recognition responses."
-            },
-            {
-              "source": "paper",
-              "where": "Results, Overview of Classic Behavioral Findings",
-              "quote": "After FFR (or if absent, after the recall period of the 16th study list), subjects performed a recognition memory task, with conﬁdence judgments, on a percentage of items studied across all of the lists"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "orienting_judgment",
           "description": "The player judges each item for a stated property (size, animacy, pleasantness) while knowing that a memory test will follow: an item-by-item judgment under intentional learning. incidental_judgment requires that no test is expected, and view allows no other job. A levels-of-processing study with intentional learning instructions would also fall here. No candidate in data/vocabulary_candidates.json says this.",
           "evidence": [
@@ -2358,7 +2554,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The confidence rating after each response has no value of inserted_judgment (proposed confidence_at_test). How the test words were shown, how confidence was given and how many new words there were is not said by the paper, so the facets are partly assumed.",
+      "game_model_limits": "How the test words were shown, how confidence was given and how many new words there were is not said by the paper, so the facets are partly assumed.",
       "notes": "Not stated in the paper: how the test words were presented, what share of studied words was tested ('a percentage'), how many new words were mixed in, the confidence scale and how it was given, and any response deadline. The paper refers to earlier papers for these details. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only."
     },
     {
@@ -2413,13 +2609,6 @@
             }
           ],
           "reasoning": "Each list is studied once and recalled once. The same 576 words return in new random orders in sessions 1 to 23, but each list as presented is a new set; this repetition across sessions is a setting."
-        },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about memory is asked."
         },
         "interval_filler": {
           "value": "distraction",
@@ -2528,6 +2717,72 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 4",
+                "quote": "A free recall test followed the postlist distractor on each list."
+              },
+              {
+                "source": "paper",
+                "where": "Lessons Learned, Annotation of Vocal Responses",
+                "quote": "Therefore, we allowed subjects to freely recall items by speaking them out loud to a microphone and a computer recorded their vocal responses."
+              }
+            ],
+            "reasoning": "Words are said aloud, with no set to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 4",
+                "quote": "A free recall test followed the postlist distractor on each list."
+              },
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 4",
+                "quote": "Each session consisted of 24 trials, with each trial containing a list of 24 individually presented words followed by a 24-s distractor period (see Figure 1C)."
+              }
+            ],
+            "reasoning": "The recall follows the list and the arithmetic."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 4",
+                "quote": "Here each of 98 subjects completed 24 sessions of delayed free recall."
+              },
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 4",
+                "quote": "A free recall test followed the postlist distractor on each list."
+              }
+            ],
+            "reasoning": "The test follows every trial or list, so the participant knows of it from the instructions or the first trials on; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -3193,13 +3448,6 @@
           ],
           "reasoning": "Each word is read and said once per session; the same 576 words recur in every session, which is a setting."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": ""
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "inferred",
@@ -3302,6 +3550,62 @@
           "reasoning": "The single word is said without a cue; with one item, free recall and serial recall coincide, and the paper calls the trials immediate recall."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 5",
+                "quote": "After reading each word, they waited 1 s (or longer) before saying it aloud."
+              },
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 5",
+                "quote": "These 576 immediate recall trials occurred in 24 blocks of 24 items, each preceded by a countdown, thus mimicking the 24-list structure of Experiment 4."
+              }
+            ],
+            "reasoning": "The word just read is said aloud, with no set to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 5",
+                "quote": "After reading each word, they waited 1 s (or longer) before saying it aloud."
+              }
+            ],
+            "reasoning": "The word is said a second or more after it has been read."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 5",
+                "quote": "After reading each word, they waited 1 s (or longer) before saying it aloud."
+              }
+            ],
+            "reasoning": "The test follows every trial or list, so the participant knows of it from the instructions or the first trials on; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -3805,7 +4109,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet trial_structure",
+          "part": "facet",
+          "name": "trial_structure",
           "proposed": "response_paced_trials",
           "description": "Trials whose next event waits for a response that may come only after a minimum delay, while the stimulus timing is fixed: neither fixed_time_trials (the program sets the pace) nor self_paced_trials (the run waits for the participant) alone. A delayed naming task with a go signal and a self-timed response falls here too.",
           "evidence": [
@@ -3874,13 +4179,6 @@
           ],
           "reasoning": "Each word was read and said once per session in the immediate recall trials and is now tested again without new study; from session 7 on the test also repeats. No value says this (see not_in_vocabulary)."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": ""
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "inferred",
@@ -3913,8 +4211,8 @@
           "reasoning": ""
         },
         "retention_interval": {
-          "value": "surprise",
-          "basis": "stated",
+          "value": "hours_or_days",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
@@ -3926,9 +4224,14 @@
               "source": "paper",
               "where": "Method, PEERS Experiment 5",
               "quote": "We administered this long-delay recall task at the start of Sessions 6 through 10, giving subjects 10 min to recall as many of the 576 words as they could remember."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Spectral Markers of Memory Retrieval",
+              "quote": "recalling items after one or more days"
             }
           ],
-          "reasoning": "The first test, at session six, is a surprise. The words were read in earlier sessions, so they are held for a day or more (the time between sessions is not stated); after session six the subjects may have expected the test."
+          "reasoning": "The words were read in earlier sessions, and the paper speaks of recalling items after one or more days. The time between sessions is not stated. That the first test is a surprise is said in the list of answers."
         },
         "studied_material": {
           "value": "items",
@@ -3998,6 +4301,67 @@
           "reasoning": "Recall in any order, under externalized instructions: subjects also say any other word that comes to mind. free_recall does not say the externalized instruction (see not_in_vocabulary)."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 5",
+                "quote": "At the start of session six, subjects received a surprise free recall task in which they were instructed to recall as many words as possible from the previous sessions in any order, while also vocalizing any additional words that come to mind in their attempt to recall these items"
+              },
+              {
+                "source": "paper",
+                "where": "Lessons Learned, Annotation of Vocal Responses",
+                "quote": "Therefore, we allowed subjects to freely recall items by speaking them out loud to a microphone and a computer recorded their vocal responses."
+              }
+            ],
+            "reasoning": "Words are said aloud, with no set to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 5",
+                "quote": "At the start of session six, subjects received a surprise free recall task in which they were instructed to recall as many words as possible from the previous sessions in any order, while also vocalizing any additional words that come to mind in their attempt to recall these items"
+              },
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 5",
+                "quote": "We administered this long-delay recall task at the start of Sessions 6 through 10, giving subjects 10 min to recall as many of the 576 words as they could remember."
+              }
+            ],
+            "reasoning": "The words were read in earlier sessions."
+          },
+          "told": {
+            "value": "not_told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, PEERS Experiment 5",
+                "quote": "At the start of session six, subjects received a surprise free recall task in which they were instructed to recall as many words as possible from the previous sessions in any order, while also vocalizing any additional words that come to mind in their attempt to recall these items"
+              }
+            ],
+            "reasoning": "The first test is a surprise. In sessions seven to ten the participants may have expected it."
+          },
+          "note": "Any other word that comes to mind is also said."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -4405,7 +4769,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule cycles",
+          "part": "rule",
+          "name": "cycles",
           "proposed": "tested_again",
           "description": "Each set of material is studied once and tested more than once without being studied again: an immediate test after each list and a later test of all lists (final free recall, an end-of-session recognition test), or several recall tests of one list in succession (the optional procedure of the catalog's free recall task). one says studied once and tested once; repeated_lists says studied again. Here every word was said in the immediate recall trials before the long-delay recall.",
           "evidence": [
@@ -4423,7 +4788,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule study_instruction",
+          "part": "rule",
+          "name": "study_instruction",
           "proposed": "no_instruction_to_remember",
           "description": "The player is not told to remember the material at all, because the later test is unannounced (incidental learning); remember_all says the opposite. Any surprise memory test after an orienting task falls here, for example a surprise recognition test after a size judgment task.",
           "evidence": [
@@ -4441,7 +4807,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "incidental_production",
           "description": "The player does a production job with each item other than judging it - reads it aloud, copies it, names it - without knowing a test will come. incidental_judgment covers only judgments. Incidental study by reading words aloud in a production effect study falls here too.",
           "evidence": [
@@ -4459,7 +4826,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "externalized_free_recall",
           "description": "Free recall in which the player says every word that comes to mind, including ones believed wrong. Candidate cand_study_then_test__test_form__externalized_free_recall in data/vocabulary_candidates.json; the catalog variant Externalized Free Recall and PEERS Experiment 3 use it too.",
           "evidence": [
@@ -4472,7 +4840,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Three answers have no value: the study instruction (the words were not to be remembered), the study job (reading aloud without expecting a test) and the externalized form of recall, which free_recall gives only as the nearest value. The rule cycles is nearest because the words were said once before and are now tested again; the delay of days is only in a setting, since retention_interval takes the value surprise.",
+      "game_model_limits": "Three answers have no value: the study instruction (the words were not to be remembered), the study job (reading aloud without expecting a test) and the externalized form of recall, which free_recall gives only as the nearest value. The rule cycles is nearest because the words were said once before and are now tested again; that only the first of the five tests was a surprise is said in the reasoning of the answer.",
       "notes": "Not stated in the paper: the number of days between sessions, whether a rejection key was used as in Experiment 3 (the paper says only that additional words were vocalized), and whether subjects expected the recall from session 7 on. The model has one entry for this test and a separate one for the final free recall of Experiments 1-3: here the words were read aloud singly in earlier sessions without an instruction to remember, the delay spans sessions, and the recall is externalized, while there the words were studied as lists for recall in the same session. Dataset files against the paper: README.md lines 7-10 say ltpFR is PEERS1-3, ltpFR2 PEERS4 and VFFR PEERS5, so the three labels cover all five experiments, and the CHANGES file says 364 participants covering PEERS1-5. README.md line 3 speaks of 90-minute sessions, while the paper speaks of 2-hr sessions for Experiment 4. participants.tsv holds 364 subjects; the paper's counts (172 in the cohort of Experiments 1-3, 98 in Experiment 4, 57 in Experiment 5, and 39 older adults) add up to 366 if none overlap, and the paper does not say whether the older adults are counted in Experiment 1's 172 or whether the screening-only subjects (730 in Table 1) are in the dataset. participants.tsv has 40 subjects aged 60 to 86 against the paper's 39 older adults, and one subject aged 17 (line 238, sub-LTP303); of its 364 rows, 35 have no age (n/a), 289 are aged 17 to 30 and 40 are aged 60 to 86. The paper gives no ages. The paper names no EEG systems except in footnote 2 (BioSemi and EGI for Experiment 4); the channel counts are from README.md line 12. The events files were not in the local mirror, so which tasks each recording holds is inferred from the session structure. The paper supports two of these links: it analyses EEG recorded before the recognition decisions (Experiments 1-3, label ltpFR) and during the long-delay recall (Experiment 5, label VFFR); for the final free recall it reports behavior only. Timing: response deadline 10 min recall period; study to test from the previous session(s); the time between sessions is not stated since the words were last read."
     }
   ]

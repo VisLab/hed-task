@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S., Petroni, A., Cohen, S., Marcelle, E. T., Parra, L. C., Milham, M. P., & Kelly, S. P. (2017). A resource for assessing information processing in the developing brain using EEG and eye tracking. Scientific Data, 4, 170040.",
     "doi": "10.1038/sdata.2017.40",
@@ -280,6 +280,7 @@
         "reasoning": "Nothing calls for a response."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -697,15 +698,9 @@
             }
           ],
           "reasoning": "The only instruction is about fixation. Nothing is said about the disks."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No question or rating after the blocks is described in Paradigm #2."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -965,10 +960,10 @@
       "material": "Four peripheral vertical-grating disks (radius 2 degrees) at 5 degrees eccentricity, at polar angles of 20 degrees above and 45 degrees below the horizontal meridian, flickering at 25 Hz with the upper disks in opposite phase to the lower, with or without a full-contrast grating surround that is parallel or orthogonal to them, around a central fixation spot.",
       "combined_with": [
         {
-          "game_type": "hold_state",
+          "game_type": "",
           "task": "",
-          "how": "throughout",
-          "note": "The only instruction is to keep fixation on the central spot."
+          "how": "",
+          "note": ""
         }
       ],
       "procedure": [
@@ -1130,7 +1125,7 @@
           "process_id": "hed_sustained_attention",
           "source": "catalog",
           "evidence": [],
-          "reasoning": "From the combined Fixate Task."
+          "reasoning": "Fixation is held on the central spot throughout, as in the catalog's Fixate Task."
         }
       ],
       "participants": {
@@ -1181,15 +1176,9 @@
             }
           ],
           "reasoning": ""
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No question or rating after the clips is described in Paradigm #3."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1689,6 +1678,78 @@
           "reasoning": "The authors call the target onsets infrequent and unpredictable. A change lasts 2.4 s and the next begins 2.8, 4.4 or 6 s after it ends, with 24 changes in a block of about 3.1 min, so a change is under way about a third of the time. Every change calls for a response; there are no non-target changes."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Paradigm #4, Participant Instructions",
+                "quote": "Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger. Press the RIGHT button with RIGHT hand when the RIGHT-tilted pattern gets stronger."
+              },
+              {
+                "source": "paper",
+                "where": "Paradigm #4, Stimuli & Experimental Design",
+                "quote": "They were asked to make a left-hand button click for targets in which the left-tilted grating increased in contrast, and to make a right-hand click for right-tilted increases."
+              }
+            ],
+            "reasoning": "The left or the right button for the pattern that got stronger."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Paradigm #4, Participant Instructions",
+                "quote": "Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger. Press the RIGHT button with RIGHT hand when the RIGHT-tilted pattern gets stronger."
+              },
+              {
+                "source": "paper",
+                "where": "Paradigm #4, Stimuli & Experimental Design",
+                "quote": "They were asked to make a left-hand button click for targets in which the left-tilted grating increased in contrast, and to make a right-hand click for right-tilted increases."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Paradigm #4, Participant Instructions",
+                "quote": "Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger. Press the RIGHT button with RIGHT hand when the RIGHT-tilted pattern gets stronger."
+              },
+              {
+                "source": "paper",
+                "where": "Paradigm #4, Stimuli & Experimental Design",
+                "quote": "They were asked to make a left-hand button click for targets in which the left-tilted grating increased in contrast, and to make a right-hand click for right-tilted increases."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Paradigm #4, Participant Instructions",
+                "quote": "Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger. Press the RIGHT button with RIGHT hand when the RIGHT-tilted pattern gets stronger."
+              }
+            ],
+            "reasoning": "The instructions name the two buttons."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2004,10 +2065,10 @@
       "material": "Two overlaid gratings tilted left and right in an annulus around a central fixation dot, flickering at 20 and 25 Hz from a 50% contrast baseline; smiley and sad faces as feedback; a recorded warning voice.",
       "combined_with": [
         {
-          "game_type": "hold_state",
+          "game_type": "",
           "task": "",
-          "how": "throughout",
-          "note": "Participant Instructions: 'Fixate on the central dot.'"
+          "how": "",
+          "note": ""
         }
       ],
       "procedure": [
@@ -2209,7 +2270,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule rule_asks",
+          "part": "rule",
+          "name": "rule_asks",
           "proposed": "detect_and_classify",
           "description": "The player must notice when a change happens in a continuous display and say which of two changes it was, in one response; neither detect nor classify alone says both.",
           "evidence": [
@@ -2222,7 +2284,8 @@
           "reasoning": ""
         },
         {
-          "part": "facet feedback",
+          "part": "facet",
+          "name": "feedback",
           "proposed": "streak_warning",
           "description": "A message given only after a run of errors or misses (here three misses in a row), separate from feedback on each trial.",
           "evidence": [
@@ -2279,13 +2342,6 @@
             }
           ],
           "reasoning": ""
-        },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about memory is described."
         },
         "interval_filler": {
           "value": "nothing",
@@ -2361,6 +2417,67 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Paradigm #5, Stimuli & Experimental Design",
+                "quote": "the participant attempted to reproduce the sequence to the best of their ability by sequentially clicking the different locations using a computer mouse."
+              },
+              {
+                "source": "paper",
+                "where": "Paradigm #5, Stimuli & Experimental Design",
+                "quote": "Participants were asked to view a sequence of 10 flashed-circle stimuli, which appeared among 8 possible, marked locations on the screen."
+              }
+            ],
+            "reasoning": "The places are marked on the screen, and the participant clicks them in order."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Paradigm #5, Stimuli & Experimental Design",
+                "quote": "after viewing each presentation, the participant attempted to reproduce the sequence"
+              }
+            ],
+            "reasoning": "Each showing is followed by its reproduction."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Paradigm #5, Participant Instructions",
+                "quote": "After each round you have to give a response."
+              },
+              {
+                "source": "paper",
+                "where": "Paradigm #5, Participant Instructions",
+                "quote": "If you do not know all the locations guess the others."
+              }
+            ],
+            "reasoning": "The instructions say that a response follows each showing."
+          },
+          "note": "The answer is a series of picks, given in order. There are eight places, or six for participants aged 8 or under."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2980,6 +3097,68 @@
           "reasoning": "Every row calls for a yes or no click."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Paradigm #6, Stimuli & Experimental Design",
+                "quote": "Participants were instructed to indicate for each row, by mouse-click (mark either the yes or no checkbox), whether either of the target symbols matched with any of the five search symbols."
+              }
+            ],
+            "reasoning": "The yes or the no box of the row is clicked."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Paradigm #6, Stimuli & Experimental Design",
+                "quote": "Participants were instructed to indicate for each row, by mouse-click (mark either the yes or no checkbox), whether either of the target symbols matched with any of the five search symbols."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Paradigm #6, Stimuli & Experimental Design",
+                "quote": "Participants were instructed to indicate for each row, by mouse-click (mark either the yes or no checkbox), whether either of the target symbols matched with any of the five search symbols."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Paradigm #6, Stimuli & Experimental Design",
+                "quote": "Participants were instructed to indicate for each row, by mouse-click (mark either the yes or no checkbox)"
+              },
+              {
+                "source": "paper",
+                "where": "Paradigm #6, Participant Instructions",
+                "quote": "The task is to figure out if either one of the two first symbols are presented again in the same line."
+              }
+            ],
+            "reasoning": "The instructions ask for the answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [

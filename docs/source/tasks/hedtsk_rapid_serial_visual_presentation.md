@@ -82,6 +82,8 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. The first target, in one sense.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. The second target, in the other sense.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -93,6 +95,7 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. The second target is reported as present or absent, or is named, depending on the condition.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -103,6 +106,8 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. Which letter the first target was.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. Which letter the second target was, in the streams that hold two.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -113,6 +118,7 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -125,6 +131,8 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The first target, a word or a face.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The second target, a word or a face.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -137,6 +145,7 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -147,6 +156,7 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. The answer is not given aloud or by a press; the brain response marks the targets.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -157,6 +167,8 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
     - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. The name of the first target.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. Whether the second target was present.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -168,6 +180,7 @@ Every variation listed here also has, beyond the base form:
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. All items of the stream are reported.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -176,11 +189,11 @@ Every variation listed here also has, beyond the base form:
 ## Studies compared with this task
 
 - [Luck et al. (1996)](../papers/luck_1996_word_meanings_accessed.md), Attentional blink task with semantic probe, experimental condition (report both targets): new variant; 4 differences (draft model)
-- [Luck et al. (1996)](../papers/luck_1996_word_meanings_accessed.md), Attentional blink task with semantic probe, control condition (ignore the first target): new variant; 4 differences (draft model)
-- [Müller et al. (2003)](../papers/muller_2003_sustained_division_attentional.md), Divided spatial attention to two of four symbol streams (SSVEP): new variant; 4 differences (draft model)
-- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, dual task (report T1 and rate T2): new variant; 5 differences (draft model)
-- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, single task (rate T2 only): new variant; 5 differences (draft model)
-- [Touryan et al. (2014)](../papers/touryan_2014_estimating_endogenous_changes.md), RSVP image triage task: new variant; 4 differences (draft model)
+- [Luck et al. (1996)](../papers/luck_1996_word_meanings_accessed.md), Attentional blink task with semantic probe, control condition (ignore the first target): new variant; 5 differences (draft model)
+- [Müller et al. (2003)](../papers/muller_2003_sustained_division_attentional.md), Divided spatial attention to two of four symbol streams (SSVEP): new variant; 5 differences (draft model)
+- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, dual task (report T1 and rate T2): new variant; 7 differences (draft model)
+- [Sergent et al. (2005)](../papers/sergent_2005_timing_brain_events.md), Attentional blink with subjective visibility rating, single task (rate T2 only): new variant; 8 differences (draft model)
+- [Touryan et al. (2014)](../papers/touryan_2014_estimating_endogenous_changes.md), RSVP image triage task: new variant; 7 differences (draft model)
 
 ## Key references
 

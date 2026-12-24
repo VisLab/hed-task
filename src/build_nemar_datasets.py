@@ -15,7 +15,7 @@ notes, the ids of other repositories):
   other is reported.
 - the ``doi`` of the OpenNeuro id of an ``on`` dataset, when ``SourceDatasets`` gives the DOI of
   that OpenNeuro dataset. The OpenNeuro ``name`` is not written: it stays null until OpenNeuro is
-  read (Kay, once, 2026-12-20).
+  read (once, 2026-12-20).
 - the names of ``author_task_names`` whose ``found_in`` is ``file_names``: a task name found in
   the file names of the mirror (``task-<label>_``, the pattern of ``build_nemar_inventory.py``)
   that the entry lacks is added at the end of the list. A task of the entry that lists no names
@@ -161,7 +161,7 @@ def refresh(data: dict, mirror: Path, contents: dict | None) -> tuple[list[str],
                 entry["author_task_names"].append({"name": label, "found_in": "file_names"})
                 changed.append(f"{nemar['id']}: task name {label!r} added")
                 # A task that lists no names is under every name, so it now covers this one too
-                # (provisional, Kay "A provisional", 2026-12-21: report it, do not change the task).
+                # (provisional, 2026-12-21: report it, do not change the task).
                 unnamed = sum("author_task_names" not in task for task in entry["tasks"])
                 if unnamed:
                     report.append(

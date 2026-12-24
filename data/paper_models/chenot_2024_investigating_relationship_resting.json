@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Chenot, Q., Hamery, C., Truninger, M., Langer, N., De boissezon, X., & Scannella, S. (2024). Investigating the relationship between resting-state EEG microstates and executive functions: A null finding. Cortex, 178, 1-17.",
     "doi": "10.1016/j.cortex.2024.05.019",
@@ -245,6 +245,7 @@
         "reasoning": "The participant is told to relax, keep still and stay awake while spontaneous activity is recorded; nothing is presented to be judged and no response is scored. Keeping that state is the whole job, which is Hold a state. The sound that announces each switch of eye state tells the participant what state to hold next, not something to answer. No fixation mark is mentioned, so it is not Fixate."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -694,6 +695,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

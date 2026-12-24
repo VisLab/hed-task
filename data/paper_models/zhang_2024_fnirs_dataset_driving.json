@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Zhang, X., Wang, Q., Li, J., Gao, X., Li, B., Nie, B., Wang, J., Zhou, Z., Yang, Y., & Wang, H. (2024). An fNIRS dataset for driving risk cognition of passengers in highly automated driving scenarios. Scientific Data, 11, 546.",
     "doi": "10.1038/s41597-024-03353-6",
@@ -219,7 +219,7 @@
           "reasoning": "Sensing danger depends on the traffic on the screen, not on anything held in mind."
         },
         "response_demand": {
-          "value": "always_respond",
+          "value": "withhold_on_some",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -229,7 +229,7 @@
               "quote": "Upon sensing danger or hearing a stimulating sound, he/ she is required to press the keyboard."
             }
           ],
-          "reasoning": "There is no no-go stimulus and no stop signal: every danger the participant senses calls for the press. Moments without danger call for no press only because there is no target, as in a vigilance task."
+          "reasoning": "Every danger the participant senses calls for the press, and the rest of the drive, which holds no danger, gets no press, as in a vigilance task. There is no stop signal."
         },
         "rule_asks": {
           "value": "detect",
@@ -301,6 +301,63 @@
           "reasoning": "The drive is a continuous stream with no trials, and the dangers that call for the press come now and then in it: the 25 events of a 13-minute drive come about two a minute and most of the drive calls for no press, which is `rare` as the rule defines it for a stream. Counted by scenario instead, 208 of the 288 analysed scenarios (72 percent, by the Number column of Table 2) contain a cut-out, braking, cut-in or crossing; the participant does not meet the scenarios as trials, so that count does not decide the value."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experiment",
+                "quote": "Upon sensing danger or hearing a stimulating sound, he/ she is required to press the keyboard."
+              }
+            ],
+            "reasoning": "A press when danger is sensed, no press otherwise. The press to a sound is a combined game and gets no line."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experiment",
+                "quote": "Upon sensing danger or hearing a stimulating sound, he/ she is required to press the keyboard."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experiment",
+                "quote": "Upon sensing danger or hearing a stimulating sound, he/ she is required to press the keyboard."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experiment",
+                "quote": "Upon sensing danger or hearing a stimulating sound, he/ she is required to press the keyboard."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -842,6 +899,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

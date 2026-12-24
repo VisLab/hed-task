@@ -9,18 +9,18 @@ One player is given a sum of money and decides alone how much of it to give to o
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: A participant receives a sum of money and decides how to divide it between themselves and one or more others. The others cannot reject or change the division.
 - Compares: Amounts given when the recipient, the audience or the origin of the sum differ, against giving nothing.
-- Game type: <a href="vocabulary.html#game-interact-with-agent">Play against another player</a>
+- Game type: <a href="vocabulary.html#game-play-economic-game">Play an economic game</a>
 - Exit option: Depends on the variation
 - Move order: Depends on the variation
-- Other player move: <a href="vocabulary.html#rule-interact-with-agent-other-player-move-none">none</a>
+- Other player move: <a href="vocabulary.html#rule-play-economic-game-other-player-move-none">none</a>
 - Partner: Depends on the variation
-- Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-- Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+- Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+- Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
 - Sign: Depends on the variation
 - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
@@ -78,45 +78,54 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-anonymous-one-shot-dictator-game"></span>Anonymous One-Shot Dictator Game
   - The participant is given a sum of money and decides, once, how much of it to give to an anonymous person who cannot respond; the rest is kept.
   - - Compares: Amounts given to the anonymous recipient against giving nothing.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-audience-observation-effects"></span>Audience/Observation Effects
   - The participant decides how much to give where the experimenter or another person can see the choice or will learn of it, instead of under full anonymity.
   - - Compares: Amounts given when the choice can be seen against amounts given in full anonymity.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-being-observed">being observed</a>
 * - <span id="variation-charitable-giving-dictator"></span>Charitable Giving Dictator
   - The participant decides how much of the sum to give to a named charity rather than to an anonymous person.
   - - Compares: Amounts given to a charity against amounts given to an anonymous person.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-double-dictator"></span>Double Dictator
   - Both players are given a sum and each decides at the same time how much to give the other, so every participant is both giver and recipient.
   - - Compares: Amounts given when each player is also a recipient against amounts given by a single dictator.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a>
+    - Other player move: <a href="vocabulary.html#rule-play-economic-game-other-player-move-same-choice">same choice</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-earned-vs-windfall-endowment"></span>Earned vs. Windfall Endowment
   - The participant either earns the sum in a prior task or is simply handed it, and then decides how much to give to an anonymous recipient.
   - - Compares: Amounts given from an earned sum against amounts given from a sum that was handed over.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-exit-option"></span>Exit Option
   - Before dividing the sum, the participant may decline to play and keep a slightly smaller fixed amount, in which case the recipient never learns that a game existed; otherwise the participant divides the sum as usual.
   - - Compares: Amounts given by those who play when an exit is offered against amounts given when no exit is offered.
-    - Exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a>
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Exit option: <a href="vocabulary.html#rule-play-economic-game-exit-option-available">available</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. Whether to play, or to decline and keep a slightly smaller fixed amount.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. How much of the sum to give, asked only of a participant who plays.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-n-person-dictator"></span>N-Person Dictator
   - The participant divides the money among several recipients instead of one, and may give them different amounts.
   - - Compares: Amounts given to several recipients against amounts given to a single recipient.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-group">group</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. One amount for each recipient.
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 ```
 

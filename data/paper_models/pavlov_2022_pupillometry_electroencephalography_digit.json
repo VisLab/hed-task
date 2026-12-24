@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Pavlov, Y. G., Kasanov, D., Kosachenko, A. I., Kotyusov, A. I., & Busch, N. A. (2022). Pupillometry and electroencephalography in the digit span task. Scientific Data, 9, 325.",
     "doi": "10.1038/s41597-022-01414-2",
@@ -181,13 +181,6 @@
           ],
           "reasoning": "Each trial presents a sequence that is recalled once. The paper does not say how the sequences were drawn or whether any sequence was repeated; a new sequence on each trial is assumed."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described during the trials; the NASA-TLX after every three blocks is a separate questionnaire."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "stated",
@@ -305,6 +298,121 @@
           "reasoning": "The digits are recalled aloud in the order of presentation."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task and procedure",
+                "quote": "In the memory condition, the participants were asked to recall each digit out loud in the correct order starting from"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Task and procedure",
+                "quote": "The retrieval was recorded by a computer microphone controlled by PsychoPy"
+              }
+            ],
+            "reasoning": "The digits are said aloud as a series; no set of answers is shown to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task and procedure",
+                "quote": "The last digit in the sequence was followed by a 3-sec retention interval."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Task and procedure",
+                "quote": "In the memory condition, the participants were asked to recall each digit out loud in the correct order starting from"
+              }
+            ],
+            "reasoning": "The recall follows the retention interval."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task and procedure",
+                "quote": "The exclamation mark was followed by an instruction to either memorize the subsequent digits in the correct order (memory condition) or to just listen to the digits without attempting to memorize them (control condition)."
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "The participants were instructed to either memorize or just listen to sequences of 5, 9, or 13 digits, and then in the memory condition, they recalled the whole sequence in the serial order."
+              }
+            ],
+            "reasoning": "The instruction before each list says to memorize the digits."
+          },
+          "note": ""
+        },
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "assumed",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task and procedure",
+                "quote": "After every 3 blocks, the participants took a longer break when they could take a snack and filled out a NASA-TLX questionnaire to self-assess the level of mental, physical, and temporal demand they experienced"
+              }
+            ],
+            "reasoning": "How demanding the last blocks were is how the participant felt about the work, not an answer about the digits. The paper does not describe the scale."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task and procedure",
+                "quote": "After every 3 blocks, the participants took a longer break when they could take a snack and filled out a NASA-TLX questionnaire to self-assess the level of mental, physical, and temporal demand they experienced"
+              }
+            ],
+            "reasoning": "The questionnaire comes after every three blocks and is about those blocks."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task and procedure",
+                "quote": "After every 3 blocks, the participants took a longer break when they could take a snack and filled out a NASA-TLX questionnaire to self-assess the level of mental, physical, and temporal demand they experienced"
+              }
+            ],
+            "reasoning": "The paper does not say whether the participants knew of the questionnaire."
+          },
+          "note": "Six ratings (NASA-TLX) after every three blocks: mental, physical and temporal demand, performance, effort and frustration. The blocks also hold the passive-listening trials."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -860,10 +968,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "base_form",
+        "relation": "new_variant",
         "hedtsk_id": "hedtsk_memory_span",
         "hedvar_id": "",
-        "note": "Spoken digits recalled aloud in order, as in the forward Digit Span; but the list lengths are fixed at 5, 9 and 13 and mixed at random rather than increased until recall fails, most lists are longer than span, the trial is run by a computer with a fixed recall window, and the memory trials are paired with passive-listening trials of the same digits."
+        "note": "The relation is new_variant since 2026-12-22 (provisional; base_form before): a questionnaire on how demanding the work was (NASA-TLX) follows every three blocks, an extra answer that the base form does not ask. Spoken digits recalled aloud in order, as in the forward Digit Span; but the list lengths are fixed at 5, 9 and 13 and mixed at random rather than increased until recall fails, most lists are longer than span, the trial is run by a computer with a fixed recall window, and the memory trials are paired with passive-listening trials of the same digits."
       },
       "processes": [
         {
@@ -940,6 +1048,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -996,21 +1105,9 @@
             }
           ],
           "reasoning": "The participant is told to just listen to the digits; listening is covered by attend."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "In the control condition (passive listening), presentation of the digits and the delay period was followed immediately by an ITI of the same duration."
-            }
-          ],
-          "reasoning": "The delay after the digits is followed at once by the intertrial interval; nothing is asked."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1490,6 +1587,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1529,6 +1627,7 @@
         "reasoning": "The participant is told to close the eyes and sit still; nothing is presented and nothing is answered. Keeping that instructed state is the whole job, which is Hold a state."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1813,6 +1912,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

@@ -59,6 +59,9 @@
         "rules": {
           "$ref": "#/definitions/rules"
         },
+        "answers": {
+          "$ref": "#/definitions/answers"
+        },
         "motivators": {
           "$ref": "#/definitions/motivators"
         },
@@ -177,7 +180,8 @@
       "additionalProperties": false,
       "required": [
         "variant_id",
-        "name"
+        "name",
+        "answers"
       ],
       "description": "A variation of the task: an attested form that whole studies use. The task record holds the base form, what defines the task; a variation states what it has beyond the base form and must not contradict it. A variation written in the older style states only what differs from the task record, in a note. A named edition that changes only its items, length or norms is not a variation but one of the task's aliases.",
       "properties": {
@@ -207,6 +211,9 @@
         },
         "rules": {
           "$ref": "#/definitions/rules"
+        },
+        "answers": {
+          "$ref": "#/definitions/answers"
         },
         "motivators": {
           "$ref": "#/definitions/motivators"
@@ -738,6 +745,113 @@
           "type": "string",
           "minLength": 1
         }
+      }
+    },
+    "answers": {
+      "type": "array",
+      "description": "The answers the task asks of the player, one line for each answer (the shape is decided, the values are provisional). Every variation has the list; an empty list says that no answer is asked. The values are those of the `answers` section of data/task_game_defs.json.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "when",
+          "told"
+        ],
+        "properties": {
+          "game_answer": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "own_state": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "opinion_of_item": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "expectation": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "confidence_in_own_answer": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "clarity_of_own_perception": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "prediction_of_own_memory": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "content_presented": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "options": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "How many categories or scale steps the answer is picked from; only with the forms categories and ordered_scale, and left out when the form of the task does not fix the number."
+          },
+          "when": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "told": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "description": "One sentence for what the other keys cannot say."
+          }
+        },
+        "description": "Exactly one of the label keys: the label says which answer the line is, and the value is the form of the answer.",
+        "oneOf": [
+          {
+            "required": [
+              "game_answer"
+            ]
+          },
+          {
+            "required": [
+              "own_state"
+            ]
+          },
+          {
+            "required": [
+              "opinion_of_item"
+            ]
+          },
+          {
+            "required": [
+              "expectation"
+            ]
+          },
+          {
+            "required": [
+              "confidence_in_own_answer"
+            ]
+          },
+          {
+            "required": [
+              "clarity_of_own_perception"
+            ]
+          },
+          {
+            "required": [
+              "prediction_of_own_memory"
+            ]
+          },
+          {
+            "required": [
+              "content_presented"
+            ]
+          }
+        ]
       }
     }
   }

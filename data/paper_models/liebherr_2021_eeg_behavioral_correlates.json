@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Liebherr, M., Corcoran, A. W., Alday, P. M., Coussens, S., Bellan, V., Howlett, C. A., Immink, M. A., Kohler, M., Schlesewsky, M., & Bornkessel-Schlesewsky, I. (2021). EEG and behavioral correlates of attentional processing while walking and navigating naturalistic environments. Scientific Reports, 11(1), 22325.",
     "doi": "10.1038/s41598-021-01772-8",
@@ -286,6 +286,72 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Data analysis",
+                "quote": "For the behavioral model, deviant counts for each block of the Count task were included as the dependent variable, while number of deviant stimuli and environmental condition were included as independent variables."
+              }
+            ],
+            "reasoning": "The total of a silent count, with no fixed set of values."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Data analysis",
+                "quote": "For the behavioral model, deviant counts for each block of the Count task were included as the dependent variable, while number of deviant stimuli and environmental condition were included as independent variables."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+              }
+            ],
+            "reasoning": "There is one count for each block, so the count is given after the tones it is about."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Abstract",
+                "quote": "In each condition, participants were instructed to either count or ignore oddball stimuli."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Procedure",
+                "quote": "Participants performed 5 blocks of the oddball task in each of the three environments (Lab, Field, Campus) while counting the number of deviant stimuli (Count), and again in each of the three environments while ignoring task stimuli (Ignore)."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "A silent count of the rare tones, given after each block."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -966,6 +1032,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1022,21 +1089,9 @@
             }
           ],
           "reasoning": "The participant is told to ignore the tones."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Data analysis",
-              "quote": "For the behavioral model, deviant counts for each block of the Count task were included as the dependent variable, while number of deviant stimuli and environmental condition were included as independent variables."
-            }
-          ],
-          "reasoning": "Counts were analysed for the Count task only, and nothing is said to be asked after an Ignore block."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1616,7 +1671,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_mismatch_negativity",
         "hedvar_id": "",
-        "note": "The passive form of the auditory oddball. As a game it is the base form of the Mismatch Negativity Task (experience_passively, instruction none, report_after none), the form the catalog lists as Tone MMN (hedvar_mismatch_negativity__original_form), also called the passive oddball. Instead of reading or watching a silent video, the participant sits facing a wall, walks around a sports field or navigates a campus route; no variant has the walking or outdoor forms, so it is a new variant. The deviant differs in both pitch and instrument, and the notes are instrument sounds."
+        "note": "The passive form of the auditory oddball. As a game it is the base form of the Mismatch Negativity Task (experience_passively, instruction none, nothing asked), the form the catalog lists as Tone MMN (hedvar_mismatch_negativity__original_form), also called the passive oddball. Instead of reading or watching a silent video, the participant sits facing a wall, walks around a sports field or navigates a campus route; no variant has the walking or outdoor forms, so it is a new variant. The deviant differs in both pitch and instrument, and the notes are instrument sounds."
       },
       "processes": [
         {
@@ -1678,13 +1733,14 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rule answers of Experience passively say only that nothing is asked, so the model does not say that the notes form an oddball series, with frequent and rare ones; that is only in the settings and the manipulations. Walking around the field and following a map across the campus are combined games with no rule answers, so how they are done is left to the procedure; one entry covers all three places.",
+      "game_model_limits": "The rule of Experience passively says only that the player is given nothing to do with what is presented, and the list of answers that nothing is asked, so the model does not say that the notes form an oddball series, with frequent and rare ones; that is only in the settings and the manipulations. Walking around the field and following a map across the campus are combined games with no rule answers, so how they are done is left to the procedure; one entry covers all three places.",
       "notes": "Modeled apart from the Count task because the job differs; see the notes of that entry. Not stated: the instructions' wording, whether anything was done to keep the tones ignored, the length of a block and of the pauses, and any payment. In the Lab condition the participant sits facing a wall with no other job, unlike the reading or silent video of the usual Mismatch Negativity Task. Where the dataset disagrees with the paper: (1) participants.tsv lines 33 and 43 (sub-32, sub-42) have neurological_psychiatric_diagnosis y and included 1, but the paper says all participants reported no history of neurological or psychological disorders. (2) The participants.tsv columns enviro_1_count to enviro_3_d_count give only three environment orders, the rotations Lab-Field-Campus, Campus-Lab-Field and Field-Campus-Lab, in 87 of the 88 Count and Ignore orders (the exception is the Count order of sub-44, line 45: Lab-Campus-Field); that is counterbalancing by rotation, where the paper says the order of environments was randomized. (3) participants.tsv has target_count_block_15 n/a for 23 participants (22 of them included), where the paper says the final block's count was missing for 21 participants. Not disagreements: the 41 included rows are 26 female and 15 male, aged 18-39, as in the paper; three included rows (lines 24, 38, 44) have handedness n/a, with Edinburgh scores of 11. Timing: stimulus duration 150 ms; between stimuli 350 ms."
     }
   ]

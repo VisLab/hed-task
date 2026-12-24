@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Dougherty, M. R., Chang, W., Rudoler, J. H., Katerman, B. S., Halpern, D. J., Bruska, J. P., Diamond, N. B., & Kahana, M. J. (2024). Neural correlates of memory in a naturalistic spatiotemporal context. Journal of Experimental Psychology: Learning, Memory, and Cognition, 50(9), 1404-1420.",
     "doi": "10.1037/xlm0001341",
@@ -174,6 +174,7 @@
         "reasoning": "The job is to travel through the town to each named business; there is no memory test or response other than the travel."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -537,13 +538,6 @@
           ],
           "reasoning": "Each delivery day has its own 15 items, studied once; items are not repeated within a session."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
-        },
         "interval_filler": {
           "value": "distraction",
           "basis": "inferred",
@@ -641,6 +635,72 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "During free recall, subjects had 90 s to recall as many items from this delivery day as they could in any order."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "Vocal responses were recorded and"
+              }
+            ],
+            "reasoning": "The items are said aloud, with no set to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Introduction",
+                "quote": "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "During free recall, subjects had 90 s to recall as many items from this delivery day as they could in any order."
+              }
+            ],
+            "reasoning": "The recall comes at the end of the delivery day."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Introduction",
+                "quote": "subjects completed a route and delivered 15 unique items to unique businesses along the way. Then, after navigation to a 16th business, a blank screen prompted subjects to freely recall all of the delivered items from this delivery day."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+              }
+            ],
+            "reasoning": "The test follows every trial or list, so the participant knows of it from the instructions or the first trials on; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1310,13 +1370,6 @@
           ],
           "reasoning": "The items of the delivery day were studied once; this is a second test of them."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
-        },
         "interval_filler": {
           "value": "",
           "basis": "inferred",
@@ -1413,6 +1466,67 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "Vocal responses were recorded and"
+              }
+            ],
+            "reasoning": "The item delivered at the place is named aloud, with no set to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+              }
+            ],
+            "reasoning": "The test follows the delivery day and its free recall."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+              }
+            ],
+            "reasoning": "The test follows every trial or list, so the participant knows of it from the instructions or the first trials on; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1769,7 +1883,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule interval_filler",
+          "part": "rule",
+          "name": "interval_filler",
           "proposed": "earlier_test",
           "description": "The interval before the test holds an earlier test of the same material (here a free recall), which is neither unrelated distraction nor a new list.",
           "evidence": [
@@ -1827,13 +1942,6 @@
             }
           ],
           "reasoning": "Each item was studied once; it was tested before, in immediate free and cued recall, but not studied again."
-        },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
         },
         "interval_filler": {
           "value": "interference_list",
@@ -1926,6 +2034,72 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Cued and Cumulative Recall",
+                "quote": "In cumulative free recall, subjects attempted to recall all delivered items across the five preceding delivery days"
+              },
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "Vocal responses were recorded and"
+              }
+            ],
+            "reasoning": "The items are said aloud, with no set to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+              },
+              {
+                "source": "paper",
+                "where": "Results, Cued and Cumulative Recall",
+                "quote": "In cumulative free recall, subjects attempted to recall all delivered items across the five preceding delivery days"
+              }
+            ],
+            "reasoning": "The recall comes after five delivery days."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Courier task, Game Play",
+                "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+              },
+              {
+                "source": "paper",
+                "where": "Results, Cued and Cumulative Recall",
+                "quote": "In cumulative free recall, subjects attempted to recall all delivered items across the five preceding delivery days"
+              }
+            ],
+            "reasoning": "The paper does not say whether the participant knew that all five days would be tested together."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2324,6 +2498,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

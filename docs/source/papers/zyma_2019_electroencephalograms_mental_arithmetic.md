@@ -10,7 +10,7 @@ Zyma, I., Tukaev, S., Seleznov, I., Kiyono, K., Popov, A., Chernykh, M., &amp; S
 
 **Datasets:** NEMAR [nm000109](https://nemar.org/dataset/nm000109); PhysioNet [eegmat](https://physionet.org/content/eegmat/1.0.0/)
 
-**Model file:** `data/paper_models/zyma_2019_electroencephalograms_mental_arithmetic.json` (template version 0.7)
+**Model file:** `data/paper_models/zyma_2019_electroencephalograms_mental_arithmetic.json` (template version 0.9)
 
 **Sources:**
 
@@ -45,7 +45,7 @@ The participant is told a 4-digit number and a 2-digit number and, for 4 minutes
 
 **Variant "Serial Subtraction" of [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md).** Serial subtraction is a version of the Mental Arithmetic Task, which was added to the catalog on 2026-12-04 after this paper was modeled: a starting number and a step are given once and the participant keeps subtracting for a block of time, holding the running result in mind (problem_in_view: held_in_mind), as in the catalog version "Serial Subtraction". Here the counting is silent and only the final number is reported, where the catalog version counts aloud; that is a difference of response, not of the game.
 
-The model does not differ from that variant on any answer.
+The model differs from that variant on 2 answers; they are marked in the table below.
 
 ### Game model
 
@@ -57,10 +57,13 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-solve-problem">Solve a puzzle</a> | Solve a puzzle | inferred | Section 3.1, Experiment Design: "Arithmetic tasks in this study involved the serial subtraction of two numbers."<br>Section 3.3, Good/Bad Counters Selection: "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."<br>Section 3.3, Good/Bad Counters Selection: "The task performance was considered accurate if the score was an exact multiple of a corresponding 2-digit subtrahend."<br>Each result has to be worked out by calculation, and the final result is reported and scored against the correct value, so the job is to solve a problem. The counting is silent while it runs, but because the answer is reported and scored this is not Imagine performing an action, whose boundary sends reported and scored answers to Solve a puzzle. |
-| Rule: *What does the player produce?* | <a href="../tasks/vocabulary.html#rule-solve-problem-answer-form-single-answer">single answer</a> (default) | single answer | stated | Section 3.3, Good/Bad Counters Selection: "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."<br>At the end the participant reports the one number reached. |
+| Rule: *What does the player produce?* | <a href="../tasks/vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one answer</a> (default) | one answer | stated | Section 3.3, Good/Bad Counters Selection: "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."<br>At the end the participant reports the one number reached. |
 | Rule: *Does the player get feedback on tries before the final answer?* | <a href="../tasks/vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a> (default) | single attempt | inferred | Section 3.3, Good/Bad Counters Selection: "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."<br>No feedback is given during the 4 minutes; the result is reported once at the end. |
 | Rule: *Does the problem stay in front of the player?* | <a href="../tasks/vocabulary.html#rule-solve-problem-problem-in-view-held-in-mind">held in mind</a> | held in mind | stated | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."<br>The two numbers are said once, and the running result is kept in mind while subtracting; nothing is shown. |
 | Rule: *What must the player find?* | <a href="../tasks/vocabulary.html#rule-solve-problem-what-is-worked-out-result-of-operations">result of operations</a> | result of operations | stated | Section 3.1, Experiment Design: "Arithmetic tasks in this study involved the serial subtraction of two numbers."<br>Repeated subtraction: the result of operations the participant already knows. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *In what form is the answer given?* | <a href="../tasks/vocabulary.html#answer-form-number">number</a> | number | stated | Section 3.3, Good/Bad Counters Selection: "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."<br>The number reached is the game's own answer; no other answer is described. The participant reports the number reached. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *When is the answer asked?* | **<a href="../tasks/vocabulary.html#answer-when-answer-later">answer later</a>** | answer each item (differs) | stated | Section 3.3, Good/Bad Counters Selection: "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."<br>The result is reported once, after the 4 min of silent subtraction. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *Was the player told beforehand that the answer would be asked?* | **<a href="../tasks/vocabulary.html#answer-told-not-stated">not stated</a>** | told in advance (differs) | inferred | The instructions the paper describes are about how to count; whether they said that the result would be asked for is not stated. |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | stated | Section 3.1, Experiment Design: "participants were asked to count mentally without speaking or using finger movements, accurately and quickly, in the rhythm they had determined."<br>Section 3.2, Participants: "All volunteers participated in the study for course credits."<br>The instruction asks for both accuracy and speed, which is the ordinary instruction, not an emphasis on one. Course credit is payment for taking part, not a motivator, and nothing is won or lost by performance. |
 | Phases | none | none | inferred | The task is a single 4-min run with nothing learned and tested in separate phases. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | auditory | stated | Section 3.1, Experiment Design: "Each trial started with the oral communication of the 4-digit (minuend) and 2-digit (subtrahend) numbers (e.g., 4753 and 17, 3141 and 42, etc.)."<br>The two numbers are given orally; nothing else is presented. |
@@ -120,7 +123,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The game type Solve a problem has no rule answers here, so the model does not say that a 4-digit number and a 2-digit number are told once, that the second is subtracted from the running result for 4 minutes at the participant's own pace, or that only the final result is reported; that is only in the procedure and the settings.
+The rules of Solve a puzzle say that the result of an operation is worked out in the head, but not that a 4-digit number and a 2-digit number are told once, or that the second is subtracted from the running result for 4 minutes at the participant's own pace; that is only in the procedure and the settings. The list of answers says that one number is given afterwards.
 
 ### Notes
 
@@ -150,6 +153,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | stated | Section 3.1, Experiment Design: "participants were instructed to try to relax during the rest state"<br>Section 3.1, Experiment Design: "After 3 min of adaptation to experimental conditions, EEG registration of the rest state with closed eyes was made (over the next 3 min)."<br>Nothing is presented and nothing is reported; keeping still and relaxed with eyes closed is the whole job. |
+| Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Section 3.2, Participants: "All volunteers participated in the study for course credits."<br>Nothing can be won or lost during rest; course credit is payment for taking part. |
 | Phases | none | none | inferred | A single rest block with no phases. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Section 2.2, EEG Selection: "Every recording includes separate artifact-free EEG segments of 180 s for resting state and 60 s for mental counting."<br>Rest with eyes closed is one unbroken 180-s segment with nothing presented, so there are no trials. |
@@ -202,5 +206,7 @@ Not stated: what the participant did during the 3-min adaptation (the paper also
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Mental serial subtraction (dataset label mentalArithmetic): 1 answers are still `assumed`
-- Mental serial subtraction (dataset label mentalArithmetic): 0 differences from hedvar_mental_arithmetic__serial_subtraction
+- Mental serial subtraction (dataset label mentalArithmetic): 2 differences from hedvar_mental_arithmetic__serial_subtraction
+- Mental serial subtraction (dataset label mentalArithmetic):   game_answer when: 'answer_later', catalog 'answer_each_item'
+- Mental serial subtraction (dataset label mentalArithmetic):   game_answer told: 'not_stated', catalog 'told_in_advance'
 - Rest with eyes closed (dataset label rest): 0 differences from the base form of hedtsk_rest

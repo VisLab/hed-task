@@ -48,6 +48,7 @@ The forms of the task that studies use, each described in full.
 
 The variation also has, beyond the base form:
 
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-video">video</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
 - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>

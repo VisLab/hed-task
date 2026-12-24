@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Vered, D., Katzir, Z., Grosbard, I. D., Thaler, A., & Maidan, I. (2026). Electroencephalography-Based Clustering Reveals Robust Neurophysiological Subtypes in Parkinson’s Disease. Movement Disorders, 41(8), 2107-2116.",
     "doi": "10.1002/mds.70348",
@@ -143,6 +143,7 @@
         "reasoning": "The participant sits with the eyes open for 4 minutes while EEG is recorded, with nothing presented and nothing to answer; that is the instructed resting state of Hold a state. The paper does not give the instruction, but a resting-state recording is one in which the participant is asked to sit and rest, and the recording was made in the laboratory, not on a ward, so it is not Be observed."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -444,6 +445,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -527,6 +529,7 @@
           "reasoning": "The same walking throughout."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -883,6 +886,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

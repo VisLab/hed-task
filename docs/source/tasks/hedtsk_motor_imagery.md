@@ -17,7 +17,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Game type: <a href="vocabulary.html#game-imagine-action">Imagine performing an action</a>
 - Imagined action: <a href="vocabulary.html#rule-imagine-action-imagined-action-moving">moving</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>
+- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-number-of-actions">number of actions</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -44,6 +44,10 @@ Every variation of the task is designed to engage:
 ## Variations
 
 The forms of the task that studies use, each described in full.
+
+Every variation listed here also has, beyond the base form:
+
+- No answer is asked.
 
 ```{list-table}
 :widths: 20 40 40
@@ -107,7 +111,7 @@ The forms of the task that studies use, each described in full.
 
 - [Dreyer et al. (2023)](../papers/dreyer_2023_large_eeg_database.md), Left and right hand motor imagery BCI training, Graz protocol (dataset label imagery): the variant "With Neurofeedback"; 3 differences (draft model)
 - [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), Motor imagery of hand grasping (MI): base form; 2 differences (draft model)
-- [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), MI paradigm (dataset label imagery): the variant "With Neurofeedback"; 0 differences (draft model)
+- [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), MI paradigm (dataset label imagery): new variant of the variant "With Neurofeedback"; 1 difference (draft model)
 - [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor imagery neurofeedback, XP1 (dataset labels MIpre, eegNF, fmriNF, eegfmriNF, MIpost): new variant of the variant "With Neurofeedback"; 4 differences (draft model)
 - [Lioi et al. (2020)](../papers/lioi_2020_simultaneous_eeg_fmri.md), Motor imagery neurofeedback, XP2 (dataset labels MIpre, 1dNF, 2dNF, MIpost): new variant of the variant "With Neurofeedback"; 4 differences (draft model)
 - [Ortiz et al. (2023)](../papers/ortiz_2023_eeg_database_cognitive.md), Motor imagery of gait while walking in the exoskeleton (dataset event motor_imagery): new variant; 3 differences (draft model)

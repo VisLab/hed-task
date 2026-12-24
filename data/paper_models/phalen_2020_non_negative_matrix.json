@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Phalen, H., Coffman, B. A., Ghuman, A., Sejdić, E., & Salisbury, D. F. (2020). Non-Negative Matrix Factorization Reveals Resting-State Cortical Alpha Network Abnormalities in the First Episode Schizophrenia-Spectrum. Biological Psychiatry: Cognitive Neuroscience and Neuroimaging, 5(10), 961-970.",
     "doi": "10.1016/j.bpsc.2019.06.010",
@@ -119,6 +119,7 @@
         "reasoning": "The participant is instructed to rest with eyes open and keep the eyes on a central cross for five minutes, with nothing to respond to; an instructed rest is Hold a state. Following the batch rule, an eyes-open rest block with a fixation point is the Rest task, not Fixate, and keeping the eyes on the cross is said in the procedure rather than coded as a second game."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -555,6 +556,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

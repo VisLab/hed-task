@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., & Li, H. (2025). VocalMind: A Stereotactic EEG Dataset for Vocalized, Mimed, and Imagined Speech in Tonal Language. Scientific Data, 12, 657.",
     "doi": "10.1038/s41597-025-04741-2",
@@ -154,7 +154,7 @@
             "quote": "A high-quality microphone, i.e. JABRA speakerphone, and an sEEG recording system are connected to the computer. The speech signals were sampled at 48kHz, and recorded via OBS Studio software."
           }
         ],
-        "reasoning": "The participant carries out a speech movement on a displayed text, and the movement itself is what is recorded and modeled: the audio of the spoken word or sentence is the target the decoder reconstructs. No choice is expressed and no answer is scored against a rule; reading aloud is not here a naming response timed or scored for accuracy, as in the Respond under a rule tasks of the catalog (Picture Naming)."
+        "reasoning": "The participant says a displayed text aloud. The display gives the words to say, so the cue names the movement and nothing has to be worked out: Make a movement, with speech as the movement (provisional ruling of 2026-12-23). In Picture Naming, which is Respond under a rule, the player has to work out what to say. The audio of the spoken word or sentence is recorded and is the target the decoder reconstructs."
       },
       "rules": {
         "movement": {
@@ -179,6 +179,7 @@
           "reasoning": "The text shown on each trial says what to say."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -709,6 +710,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -780,6 +782,7 @@
           "reasoning": "The text shown on each trial says what to mouth."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1288,6 +1291,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1346,6 +1350,7 @@
           "reasoning": "The participant imagines saying the displayed word or sentence; the authors call it speech motor imagery."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1816,7 +1821,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no imagery task of any kind; the game type Imagine performing an action has no catalog task yet. The motor imagery paradigm of Lee et al. 2019 (lee_2019_openbmi_bci.json) is the nearest modeled task, with imagined_action moving instead of speaking."
+        "note": "The catalog has no task of imagined speech; its two tasks of the game type Imagine performing an action are the Motor Imagery Task and the Episodic Future Thinking Task. The motor imagery paradigm of Lee et al. 2019 (lee_2019_openbmi_bci.json) is the nearest modeled task, with imagined_action moving instead of speaking."
       },
       "processes": [
         {

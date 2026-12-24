@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Clayson, P. E., Mcdonald, J. B., Park, B., Holbrook, A., Baldwin, S. A., Riesel, A., & Larson, M. J. (2025). Registered replication report of the construct validity of the error-related negativity (ERN): A multi-site study of task-specific ERN correlations with internalizing and externalizing symptoms. Psychophysiology, 62(1), e14496. (First published online 2023.)",
     "doi": "10.1111/psyp.14496",
@@ -292,6 +292,63 @@
           "reasoning": "Every trial calls for the main response; there are no rare targets."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.1 Flanker task",
+                "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.1 Flanker task",
+                "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.1 Flanker task",
+                "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.1 Flanker task",
+                "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -565,20 +622,6 @@
               "source": "paper",
               "where": "Method, 8.3 Experimental tasks",
               "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "mouse buttons (left, right)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 8.3.1 Flanker task",
-              "quote": "Participants were instructed to click the left mouse button when the direction of the center arrow was facing left and click the right mouse button when the center arrow was facing right."
             }
           ],
           "reasoning": ""
@@ -961,6 +1004,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1117,6 +1161,63 @@
           "reasoning": "Every trial calls for the main response; there are no rare targets."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.2 Stroop task",
+                "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.2 Stroop task",
+                "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.2 Stroop task",
+                "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.2 Stroop task",
+                "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1404,20 +1505,6 @@
               "source": "paper",
               "where": "Method, 8.3 Experimental tasks",
               "quote": "All tasks consisted of seven blocks, with 60 trials per block, resulting in 420 total trials, and each task began with 20 practice trials."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "mouse buttons (left for red, right for green)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 8.3.2 Stroop task",
-              "quote": "Participants were instructed to click the left mouse button if a word was presented in red font and click the right mouse button if a word was presented in green font."
             }
           ],
           "reasoning": ""
@@ -1814,6 +1901,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1970,6 +2058,63 @@
           "reasoning": "Go triangles, which call for the main response, are 80% of trials; by the vocabulary's note Go/No-Go is frequent with withhold_on_some."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.3 Go/no-go task",
+                "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.3 Go/no-go task",
+                "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.3 Go/no-go task",
+                "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 8.3.3 Go/no-go task",
+                "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2270,20 +2415,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "1",
-          "unit": "mouse button (right)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 8.3.3 Go/no-go task",
-              "quote": "Participants were instructed to click the right mouse button if the triangle was facing upright, but to withhold responses if the triangle was slightly tilted."
-            }
-          ],
-          "reasoning": "One button is clicked on go trials; no-go trials have no response."
         },
         {
           "setting": "performance_criterion",
@@ -2664,6 +2795,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

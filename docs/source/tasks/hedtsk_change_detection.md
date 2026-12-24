@@ -70,30 +70,34 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Arrays with items to ignore against arrays with only items to remember, in the accuracy of detecting a change.
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-color-square-change-detection"></span>Color Square Change Detection
   - A few colored squares flash on the screen and disappear. After a blank pause of about a second they return, and on half the trials one of them has changed color. The participant presses a key to say whether anything changed.
   - - Compares: Arrays in which one square changed against arrays that stayed the same, at different numbers of squares.
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 * - <span id="variation-continuous-report-precision"></span>Continuous Report / Precision
   - One place in the array is probed and the participant reproduces the remembered color on a continuous scale such as a color wheel, instead of judging whether it changed.
   - - Compares: Errors of the reproduced color at different numbers of items, as a measure of precision.
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a place on a continuous scale, asked later; the player is told beforehand.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
 * - <span id="variation-single-probe-change-detection"></span>Single-Probe Change Detection
   - After the pause only one square comes back, at one of the original places, and the participant presses a key to say whether that square is the same color as before.
   - - Compares: Probed squares that changed against probed squares that stayed the same.
     - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 
 ## Studies compared with this task
 
-- [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued working memory task in virtual reality: new variant; 4 differences (draft model)
+- [Gregory et al. (2022)](../papers/gregory_2021_eeg_alpha_theta.md), Socially and non-socially cued working memory task in virtual reality: new variant; 5 differences (draft model)
 - [Vogel and Machizawa (2004)](../papers/vogel_2004_neural_activity_predicts.md), Lateralized visual change detection (cued hemifield): the variant "Change Detection with Filtering"; 2 differences (draft model)
 
 ## Key references

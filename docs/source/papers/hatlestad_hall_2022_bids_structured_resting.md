@@ -10,7 +10,7 @@ Hatlestad-Hall, C., Rygvold, T. W., &amp; Andersson, S. (2022). BIDS-structured 
 
 **Datasets:** NEMAR [on003775](https://nemar.org/dataexplorer/detail?dataset_id=on003775); OpenNeuro [ds003775](https://openneuro.org/datasets/ds003775)
 
-**Model file:** `data/paper_models/hatlestad_hall_2022_bids_structured_resting.json` (template version 0.7)
+**Model file:** `data/paper_models/hatlestad_hall_2022_bids_structured_resting.json` (template version 0.9)
 
 **Sources:**
 
@@ -69,6 +69,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | stated | 2.2. Experimental protocol outline: "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"<br>Specifications Table, Description of data collection: "111 participants underwent an experimental, non-invasive long-term potentiation-like stimulation paradigm including a segment of four minutes of resting-state (with eyes closed) recording, from which the current data were extracted."<br>The participant is told to close the eyes and stay seated with them closed for four minutes, and that nothing will be seen or heard and no button pressed. Keeping that state is the whole job, which is Hold a state; it is instructed rest, not Be observed, and no fixation mark is involved, so it is not Fixate. |
+| Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | 2.2. Experimental protocol outline: "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"<br>The participant is only told what to do; nothing is won or lost, and the paper mentions no reward. |
 | Phases | none | none | inferred | README.md, Introduction (lines 13-14): "Each datafile comprises four minutes of uninterrupted EEG acquired while the subjects were resting with their eyes closed." (source: dataset readme)<br>1.2. Subject directories and raw data: "all raw EEG ﬁles are of equal length and sample frequency"<br>Each recording is one uninterrupted four-minute eyes-closed segment with no parts within it. The written instruction that opens it is not a phase of the rest itself. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | stated | README.md, Introduction (lines 13-14): "Each datafile comprises four minutes of uninterrupted EEG acquired while the subjects were resting with their eyes closed." (source: dataset readme)<br>README.md, Raw data files (lines 33-34): "The files contain no events; the whole continuous segment is resting-state data." (source: dataset readme)<br>1.2. Subject directories and raw data: "all raw EEG ﬁles are of equal length and sample frequency"<br>One continuous four-minute recording with no trials or events. |

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Vogel, E. K., & Machizawa, M. G. (2004). Neural activity predicts individual differences in visual working memory capacity. Nature, 428(6984), 748-751.",
     "doi": "10.1038/nature02447",
@@ -159,13 +159,6 @@
           ],
           "reasoning": "Each trial has its own memory array, studied once and tested once."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "inferred",
@@ -257,6 +250,68 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, task description",
+                "quote": "Subjects pressed one of two buttons to indicate whether the two arrays were identical or different."
+              }
+            ],
+            "reasoning": "The two displays are identical or different."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, task description",
+                "quote": "Subjects pressed one of two buttons to indicate whether the two arrays were identical or different."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text, task description",
+                "quote": "Memory was tested one second later with the presentation of a test array"
+              }
+            ],
+            "reasoning": "The test comes after the material it is about."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods",
+                "quote": "At the beginning of each trial, a central arrow cue instructed the subjects to remember the items in either the left or the right hemifield."
+              },
+              {
+                "source": "paper",
+                "where": "Main text, task description",
+                "quote": "Subjects pressed one of two buttons to indicate whether the two arrays were identical or different."
+              }
+            ],
+            "reasoning": "The test follows every trial or list, so the participant knows of it from the instructions or the first trials on; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -542,20 +597,6 @@
             }
           ],
           "reasoning": "The share of change trials is a trial type whose share the design sets; neither answer is a rare target, so target_probability was not used."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (identical, different)",
-          "unit": "response buttons",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Main text, task description",
-              "quote": "Subjects pressed one of two buttons to indicate whether the two arrays were identical or different."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "Small colored squares (about 0.65 by 0.65 degrees) in seven colors, placed at random in two 4 by 7.3 degree regions to the left and right of a central fixation cross on a grey background, preceded by a central arrow pointing left or right.",
@@ -803,7 +844,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule studied_material",
+          "part": "rule",
+          "name": "studied_material",
           "proposed": "sample_array",
           "description": "A display of several items at their places, held as a whole to be compared with a later display; a change can be at any place. Same idea as register candidate cand_study_then_test__studied_material__sample_array (seen in the Change Detection Task). Another task in the class: delayed match-to-sample with a multi-item spatial sample.",
           "evidence": [
@@ -816,7 +858,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule study_instruction",
+          "part": "rule",
+          "name": "study_instruction",
           "proposed": "remember_cued_subset",
           "description": "A cue given before or with the material says which part of it to remember - by place (a side, a location) or by a feature (a color) - and the rest is to be ignored. Defined by the selection of a subset at study, as against a remember/forget cue after the item. Other tasks in the class: Change Detection with Filtering (remember the red bars), the color-cued memorize/ignore letters of the modified Sternberg task (the Onton et al. 2005 paper model proposes the same value). No candidate in the register is the same idea.",
           "evidence": [

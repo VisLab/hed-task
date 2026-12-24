@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Busch, N. A., & VanRullen, R. (2010). Spontaneous EEG oscillations reveal periodic sampling of visual attention. Proceedings of the National Academy of Sciences of the United States of America, 107(37), 16048-16053.",
     "doi": "10.1073/pnas.1004801107",
@@ -210,6 +210,63 @@
           "reasoning": "Eight of the nine trials of a run hold a target."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli and Procedure",
+                "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."
+              }
+            ],
+            "reasoning": "A press when a light is seen, no press otherwise."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli and Procedure",
+                "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli and Procedure",
+                "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli and Procedure",
+                "quote": "Participants were instructed to press the space bar as fast as possible whenever they detected any stimulus, irrespective of the stimulus’ location."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -816,7 +873,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule cue",
+          "part": "rule",
+          "name": "cue",
           "proposed": "attend_instruction_cue",
           "description": "A cue that tells the player where (or to what) to direct attention for the coming trial or run, without saying where or what the target will be: targets come equally at the cued and the uncued place and all must be reported. Differs from location_cue, which says where the target will appear. Another task in the class: dichotic listening with an instruction to attend one ear while targets in both ears are reported. No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [
@@ -835,7 +893,7 @@
         }
       ],
       "game_model_limits": "The arrow tells the participant to attend to the left or the right for a run of nine trials, but half of the flashes come at the other side and all must be reported. The model can only call it a cue to a location, which says where the target will be (a proposed value, attend_instruction_cue). That the flash is held at each participant's 50% threshold by adjusting it is only in the settings and the trial structure.",
-      "notes": "The Supporting Information (SI Materials and Methods, Figs. S1-S5) was not saved; it holds the ROC analysis, the circular-to-linear correlation and the phase-bin analyses, and may hold task details. The paper does not state: the number of runs or total trials, practice, the duration of the arrow cue and the time from cue to first target, the response window used to score a hit, viewing distance, whether fixation was checked (EOG was recorded for artifact rejection), whether participants were told the cue does not predict the target side, how the cued side was ordered across runs, the age range, or payment. The catalog's base form is combined with a fixation game; here keeping the eyes on the cross is an instruction, said in the procedure, as the brief requires. No dataset was used. Timing: stimulus duration 6 ms; between trials 1500-1900 ms, random."
+      "notes": "The Supporting Information (SI Materials and Methods, Figs. S1-S5) was not saved; it holds the ROC analysis, the circular-to-linear correlation and the phase-bin analyses, and may hold task details. The paper does not state: the number of runs or total trials, practice, the duration of the arrow cue and the time from cue to first target, the response window used to score a hit, viewing distance, whether fixation was checked (EOG was recorded for artifact rejection), whether participants were told the cue does not predict the target side, how the cued side was ordered across runs, the age range, or payment. Keeping the eyes on the cross is an instruction, said in the procedure; it is not a combined game (provisional ruling of 2026-12-23). No dataset was used. Timing: stimulus duration 6 ms; between trials 1500-1900 ms, random."
     }
   ]
 }

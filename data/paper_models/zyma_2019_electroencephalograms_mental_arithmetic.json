@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Zyma, I., Tukaev, S., Seleznov, I., Kiyono, K., Popov, A., Chernykh, M., & Shpenkov, O. (2019). Electroencephalograms during Mental Arithmetic Task Performance. Data, 4(1), 14.",
     "doi": "10.3390/data4010014",
@@ -134,8 +134,8 @@
         "reasoning": "Each result has to be worked out by calculation, and the final result is reported and scored against the correct value, so the job is to solve a problem. The counting is silent while it runs, but because the answer is reported and scored this is not Imagine performing an action, whose boundary sends reported and scored answers to Solve a puzzle."
       },
       "rules": {
-        "answer_form": {
-          "value": "single_answer",
+        "what_is_produced": {
+          "value": "one_answer",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
@@ -187,6 +187,51 @@
           "reasoning": "Repeated subtraction: the result of operations the participant already knows."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Section 3.3, Good/Bad Counters Selection",
+                "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
+              }
+            ],
+            "reasoning": "The number reached is the game's own answer; no other answer is described. The participant reports the number reached."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Section 3.3, Good/Bad Counters Selection",
+                "quote": "After the completion of the arithmetic task execution, the subject reported the result of the subtraction."
+              }
+            ],
+            "reasoning": "The result is reported once, after the 4 min of silent subtraction."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [],
+            "reasoning": "The instructions the paper describes are about how to count; whether they said that the result would be asked for is not stated."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -638,7 +683,7 @@
         "EEG (Neurocom 23-channel system, 19 scalp electrodes of the 10/20 system, linked-ears reference, 500 Hz)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The game type Solve a problem has no rule answers here, so the model does not say that a 4-digit number and a 2-digit number are told once, that the second is subtracted from the running result for 4 minutes at the participant's own pace, or that only the final result is reported; that is only in the procedure and the settings.",
+      "game_model_limits": "The rules of Solve a puzzle say that the result of an operation is worked out in the head, but not that a 4-digit number and a 2-digit number are told once, or that the second is subtracted from the running result for 4 minutes at the participant's own pace; that is only in the procedure and the settings. The list of answers says that one number is given afterwards.",
       "notes": "Section 3.1 of the provided text extraction is unreadable (two overlapping text layers), so its content is quoted from a raw-order re-extraction of the same PDF page, added at the end of the paper's text file. Not stated: who spoke the numbers and whether the result was reported aloud; whether eyes were open or closed during the task; how problems were assigned to participants; whether the participant could keep track of anything besides the running result; whether any time cue or end signal was given. Section 3.1 says 'Each trial', but the scoring implies one problem per participant. The text gives ages 18 to 26 while Table 1 lists 16 to 26. The rest-to-task contrast is a study-level comparison, not a manipulation within this task."
     },
     {
@@ -671,6 +716,7 @@
         "reasoning": "Nothing is presented and nothing is reported; keeping still and relaxed with eyes closed is the whole job."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -968,6 +1014,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

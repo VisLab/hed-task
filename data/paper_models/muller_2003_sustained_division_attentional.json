@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Müller, M. M., Malinowski, P., Gruber, T., & Hillyard, S. A. (2003). Sustained division of the attentional spotlight. Nature, 424(6946), 309-312.",
     "doi": "10.1038/nature01812",
@@ -219,6 +219,68 @@
           "reasoning": "A trial holds about 17 symbol arrays and at most three target pairs, and a quarter of the trials hold none, so the array that calls for a press is a small minority."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text",
+                "quote": "pay attention to the symbol sequences at two of the four positions, and to push a button upon detecting the simultaneous occurrence of a particular target symbol at those two positions."
+              }
+            ],
+            "reasoning": "A press when the target pair is seen, no press otherwise."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text",
+                "quote": "pay attention to the symbol sequences at two of the four positions, and to push a button upon detecting the simultaneous occurrence of a particular target symbol at those two positions."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text",
+                "quote": "pay attention to the symbol sequences at two of the four positions, and to push a button upon detecting the simultaneous occurrence of a particular target symbol at those two positions."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Main text",
+                "quote": "pay attention to the symbol sequences at two of the four positions, and to push a button upon detecting the simultaneous occurrence of a particular target symbol at those two positions."
+              },
+              {
+                "source": "paper",
+                "where": "Main text",
+                "quote": "On separate blocks of trials, subjects were instructed verbally to attend to either the two left field positions ... the two right field positions ... or to two separated positions"
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -926,7 +988,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "setting stimulus_size",
+          "part": "setting",
+          "name": "stimulus_size",
           "proposed": "stimulus_size",
           "description": "Size of a stimulus as shown, usually in degrees of visual angle: here 2.5 x 3.2 degrees per rectangle. target_size is the size of a zone the player must hit or stay within, not of a displayed item. Letter or face size in a search display would fall in it. No register candidate found.",
           "evidence": [

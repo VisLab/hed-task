@@ -22,7 +22,7 @@ Two models work together.
   processes. See [The cognitive process model](process_model.md).
 
 The starting point is a **task catalog** of {{ n_tasks }} traditional tasks, such as the
-Stroop Color-Word Task, the N-Back Task and the Iowa Gambling Task, drawn from the
+Stroop Task, the N-Back Task and the Iowa Gambling Task, drawn from the
 [Cognitive Atlas](https://www.cognitiveatlas.org/) and each modeled as a game, with
 {{ n_variants }} variants and links to {{ n_processes }} cognitive processes. The next
 step is to model the tasks of individual papers and datasets in the same terms;

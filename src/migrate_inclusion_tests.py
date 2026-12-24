@@ -8,7 +8,7 @@ joined by semicolons; the first was one or two sentences.
 
 After: three lists, `procedure` (ordered steps, each a sentence), `manipulations` and
 `measurements` (unordered items, each a fragment with a capital and no final period).
-Plan: .status/plans/inclusion_test_lists.md, approved by Kay 2026-09-23 with procedure
+Plan: .status/plans/inclusion_test_lists.md, approved 2026-09-23 with procedure
 as a list.
 
 The split is mechanical and then checked by hand. Manipulations and measurements split

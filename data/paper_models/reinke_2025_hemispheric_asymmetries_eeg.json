@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Reinke, P., Deneke, L., & Ocklenburg, S. (2026). Hemispheric asymmetries in the EEG: Is there an association between N1 lateralization and alpha asymmetry? Laterality: Asymmetries of Brain, Behaviour, and Cognition, 31(1), 40-89. Published online 27 November 2025.",
     "doi": "10.1080/1357650X.2025.2591660",
@@ -181,6 +181,7 @@
         "reasoning": "The participant is told to relax and let the thoughts wander, with the eyes open or closed as instructed; nothing calls for a response and nothing is reported, so keeping the instructed state is the whole job (Hold a state). The fixation cross of the eyes-open periods is something to look at during rest, which makes this the Rest task, not Fixate."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -604,6 +605,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -765,6 +767,68 @@
           "reasoning": "The animal names make up 20% of the items."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "The participants were instructed verbally as well as in written form directly before each trial began."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1299,6 +1363,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1460,6 +1525,68 @@
           "reasoning": "The female faces make up 20% of the items."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "The participants were instructed verbally as well as in written form directly before each trial began."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2019,6 +2146,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2191,6 +2319,68 @@
           "reasoning": "The female faces make up 20% of the items."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "The participants were instructed verbally as well as in written form directly before each trial began."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2780,6 +2970,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2941,6 +3132,68 @@
           "reasoning": "The houses with a pitched roof make up 20% of the items."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "They were told to only react to the target stimuli (animal names, female faces, and houses with pitched roofs) via a press on the space bar."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Procedure, EEG tasks",
+                "quote": "The participants were instructed verbally as well as in written form directly before each trial began."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -3475,6 +3728,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

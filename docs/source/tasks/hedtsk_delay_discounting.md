@@ -60,6 +60,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
 - What: <a href="vocabulary.html#motivator-what-money">money</a>
 - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>

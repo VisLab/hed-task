@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Gregory, S. E. A., Wang, H., & Kessler, K. (2022). EEG alpha and theta signatures of socially and non-socially cued working memory in virtual reality. Social Cognitive and Affective Neuroscience, 17(6), 531-540.",
     "doi": "10.1093/scan/nsab123",
@@ -219,13 +219,6 @@
           ],
           "reasoning": "Each trial shows its own set of four items once and tests it once; nothing is studied again."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "stated",
@@ -338,6 +331,133 @@
           "reasoning": "Each trial has two tests. The first, a single greyscale item shown at its own or another item's former location, is a same-or-changed judgment about where the item was, which same_changed covers. The second, a written yes-or-no question about the state of one item (was the bowl full), is not covered by any value: it is not old_new (the item is not judged studied or not), not same_changed (no display is compared), and not cued_recall (nothing is recalled and produced). Nor is it source_attribution, which asks about the context an item was studied in (a list, a voice, a location), while the status question asks about a feature of the item itself. The value takes the first test; the gap is named in not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "After a blank maintenance interval (1000 ms) a probe item was shown in greyscale either in the location in which it was initially presented, or in a different location (occupied previously by another object)."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "Participants responded with a button press and received accuracy feedback."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Design",
+                "quote": "Further controlled variables were probe-item location (same/different, 50% each) and correct answer to status question (yes/no, 50% each)."
+              }
+            ],
+            "reasoning": "The item is where it was or somewhere else, and the participant answers with a button."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Design",
+                "quote": "Further controlled variables were probe-item location (same/different, 50% each) and correct answer to status question (yes/no, 50% each)."
+              }
+            ],
+            "reasoning": "Same place or different place."
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "After a blank maintenance interval (1000 ms) a probe item was shown in greyscale either in the location in which it was initially presented, or in a different location (occupied previously by another object)."
+              }
+            ],
+            "reasoning": "The probe comes after the interval."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Introduction",
+                "quote": "Participants were asked to remember multidimensional (i.e. Baddeley, 2010) location and status information about the four presented items."
+              }
+            ],
+            "reasoning": "The participants were asked to remember where the items were."
+          },
+          "note": "Whether the item is in the place where it was shown."
+        },
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "Next, the status of an item at encoding was probed using text ... and participants responded with a button press and received feedback."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Design",
+                "quote": "Further controlled variables were probe-item location (same/different, 50% each) and correct answer to status question (yes/no, 50% each)."
+              }
+            ],
+            "reasoning": "A yes-or-no question."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Design",
+                "quote": "Further controlled variables were probe-item location (same/different, 50% each) and correct answer to status question (yes/no, 50% each)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "Next, the status of an item at encoding was probed using text ... and participants responded with a button press and received feedback."
+              }
+            ],
+            "reasoning": "The question follows the first test."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Introduction",
+                "quote": "Participants were asked to remember multidimensional (i.e. Baddeley, 2010) location and status information about the four presented items."
+              }
+            ],
+            "reasoning": "The participants were asked to remember the state of the items."
+          },
+          "note": "Whether one item was in the state that the question names."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1087,7 +1207,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "feature_question",
           "description": "A question names one studied item and asks about one of its features or states (was the cup full, was the teapot cracked), answered yes or no. Differs from old_new (the item is known to have been studied), from cued_recall (nothing is produced) and from source_attribution (the question is about a feature of the item itself, not the context it was studied in).",
           "evidence": [
@@ -1100,7 +1221,8 @@
           "reasoning": "test_form takes one value, so a trial with two tests of different forms cannot be said either; the value same_changed covers the first test only."
         },
         {
-          "part": "rule study_cue",
+          "part": "rule",
+          "name": "study_cue",
           "proposed": "study_cue: none | location_cue",
           "description": "Study, then be tested has no rule for a cue before the study display. Here a directional cue (an avatar's gaze, a pointing stick), which the participant is told is uninformative and to ignore, turns to one side before the items appear on that side or the other; its validity is the main manipulation. respond_to_rule has cue: location_cue, but that game type does not apply. A new rule for study_then_test with the value location_cue (validity carried by the setting proportion_congruent) would say it.",
           "evidence": [
@@ -1146,13 +1268,6 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say how the five items were given out across trials. In Experiment 1 each trial showed its own set once and tested it once, and the follow-up is taken to work the same way."
-        },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is mentioned; the paper does not describe the trial in full, so this is the default, as in Experiment 1."
         },
         "interval_filler": {
           "value": "nothing",
@@ -1233,6 +1348,63 @@
           "reasoning": "The participant says whether the probe item was one of the five studied, which is a judgment of whether an item was studied."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Behavioural",
+                "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+              }
+            ],
+            "reasoning": "The probe was among the five items or not."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Behavioural",
+                "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+              }
+            ],
+            "reasoning": "In the set or not."
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Behavioural",
+                "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+              }
+            ],
+            "reasoning": "The test comes after the material it is about."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Behavioural",
+                "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
+              }
+            ],
+            "reasoning": "The test follows every trial or list, so the participant knows of it from the instructions or the first trials on; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1597,7 +1769,8 @@
       "recording": [],
       "not_in_vocabulary": [
         {
-          "part": "facet experimental_environment",
+          "part": "facet",
+          "name": "experimental_environment",
           "proposed": "online",
           "description": "The participant does the task over the internet on their own device, wherever they are, without an experimenter present. None of virtual_world, augmented_reality, real_world or outdoors applies, and the ordinary lab default is not true.",
           "evidence": [
@@ -1610,7 +1783,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule study_cue",
+          "part": "rule",
+          "name": "study_cue",
           "proposed": "study_cue: none | location_cue",
           "description": "Study, then be tested has no rule for a cue before the study display. Here, as in Experiment 1, an avatar's gaze or a stick turns to one side before the items appear on that side or the other, and the validity of the cue is the main manipulation.",
           "evidence": [

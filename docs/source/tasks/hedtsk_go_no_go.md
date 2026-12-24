@@ -89,21 +89,25 @@ Every variation listed here also has, beyond the base form:
   - - Compares: The rare no-go picture against the frequent go pictures.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-conners-cpt-3"></span>Conners' CPT-3
   - Letters appear one at a time at a pace that changes between blocks. The participant presses a key for every letter except X and holds back for X. This is a commercial test.
   - - Compares: The letter X, for which the response is withheld, against all other letters.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-cued-go-no-go"></span>Cued Go/No-Go
   - Before each letter a cue says whether a go or a no-go item is likely; the participant then presses for go items and holds back for no-go items.
@@ -111,6 +115,7 @@ Every variation listed here also has, beyond the base form:
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-demand-probability-cue">demand probability cue</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -123,16 +128,19 @@ Every variation listed here also has, beyond the base form:
   - - Compares: The rare no-go digit against the frequent go digits.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-emotional-go-no-go"></span>Emotional Go/No-Go
   - Faces or emotional words appear one at a time; the participant presses for items of one emotion and holds back for items of another, and the assignment is reversed in other blocks.
   - - Compares: No-go against go trials, for each emotion.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
@@ -145,6 +153,7 @@ Every variation listed here also has, beyond the base form:
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -155,16 +164,19 @@ Every variation listed here also has, beyond the base form:
   - - Compares: The rare category, for which the response is withheld, against the frequent category.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-continuous">continuous</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-letter-go-no-go"></span>Letter Go/No-Go
   - Letters appear one at a time; the participant presses a key quickly for every letter except one rarer letter, the no-go item, for which they hold back. Go items are typically 70 to 80 percent of trials.
   - - Compares: No-go trials against go trials.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -175,6 +187,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Responses to words (go) against withheld responses to nonwords (no-go).
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pseudowords">pseudowords</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -185,16 +198,19 @@ Every variation listed here also has, beyond the base form:
   - - Compares: The rare no-go item against the frequent go items.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-probabilistic-go-no-go"></span>Probabilistic Go/No-Go
   - Letters appear one at a time; the participant presses for go items and holds back for no-go items, and the proportion of go items is set per block, from 50 to 90 percent.
   - - Compares: No-go against go trials, across blocks with different proportions of go items.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -205,6 +221,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: No-go against go trials, before and after the swap.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-shifts-unsignalled">shifts unsignalled</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
@@ -216,6 +233,7 @@ Every variation listed here also has, beyond the base form:
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
@@ -231,6 +249,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: No-go against go trials.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
@@ -241,21 +260,25 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Thought reports of mind-wandering against reports of being on task, with the behavior just before each.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-own-state">Own state</a>: one of a set of categories, when probed during the run; whether the player is told beforehand is not stated. What the participant was thinking just before the probe.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-assess-own-state">assess own state</a> (A thought probe interrupts the stream)
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-sustained-attention-with-response-switching"></span>Sustained Attention with Response Switching
   - The rule for the key press changes from time to time during the run, so the participant follows the current rule while still holding back for the rare item.
   - - Compares: The rare no-go item against the frequent go items, across changes of rule.
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring), [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
 ```
 
@@ -266,10 +289,10 @@ Every variation listed here also has, beyond the base form:
 - [Brandmeyer and Delorme (2020)](../papers/brandmeyer_2020_closed_loop_frontal.md), Sustained Attention to Response Task, SART (dataset label SART): the variant "Digit SART"; 0 differences (draft model)
 - [Chae et al. (2026)](../papers/chae_2025_open_dataset_human.md), Food go/no-go task: the variant "Emotional Go/No-Go"; 3 differences (draft model)
 - [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Go/no-go task: base form; 3 differences (draft model)
-- [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/no-go task (white go arrows, red no-go arrows): new variant; 3 differences (draft model)
-- [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/GO task (white go arrows, green GO arrows answered with maximal force): new task, compared with the base form; 4 differences (draft model)
-- [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment I: new variant; 4 differences (draft model)
-- [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment II: new variant; 5 differences (draft model)
+- [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/no-go task (white go arrows, red no-go arrows): new variant; 4 differences (draft model)
+- [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/GO task (white go arrows, green GO arrows answered with maximal force): new task, compared with the base form; 5 differences (draft model)
+- [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment I: new variant; 5 differences (draft model)
+- [Eimer (1993)](../papers/eimer_1993_effects_attention_stimulus.md), Cued Go/Nogo letter task, experiment II: new variant; 6 differences (draft model)
 - [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Go/no-go task (dataset label gonogo): base form; 2 differences (draft model)
 - [Vidal et al. (2000)](../papers/vidal_2000_error_negativity_specific.md), Simple reaction time task with 10% catch trials (Experiment II, simple RT task): new variant; 3 differences (draft model)
 

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Ghassemi, M. M., Moody, B. E., Lehman, L. H., Song, C., Li, Q., Sun, H., Mark, R. G., Westover, M. B., & Clifford, G. D. (2018). You Snooze, You Win: the PhysioNet/Computing in Cardiology Challenge 2018. Computing in Cardiology, 45, 1-4.",
     "doi": "10.22489/CinC.2018.049",
@@ -112,6 +112,7 @@
         "reasoning": "The recordings are clinical sleep studies: the patient sleeps, no stimulus is delivered and no task or instruction to keep a state is described, and what happened (stages, arousals, breathing events) is labelled afterwards by a scorer from the record. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -494,6 +495,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

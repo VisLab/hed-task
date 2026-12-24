@@ -10,7 +10,7 @@ Ghassemi, M. M., Moody, B. E., Lehman, L. H., Song, C., Li, Q., Sun, H., Mark, R
 
 **Datasets:** NEMAR [nm000225](https://nemar.org/dataexplorer/detail?dataset_id=nm000225); PhysioNet [challenge-2018](https://physionet.org/content/challenge-2018/1.0.0/)
 
-**Model file:** `data/paper_models/ghassemi_2018_you_snooze_you.json` (template version 0.7)
+**Model file:** `data/paper_models/ghassemi_2018_you_snooze_you.json` (template version 0.9)
 
 **Sources:**
 
@@ -50,6 +50,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-be-observed">Be observed</a> | inferred | Abstract: "various physiological signals (EEG, EOG, EMG, ECG, SaO2) collected during polysomnographic sleep studies to detect sources of arousal (non-apnea) during sleep."<br>2.2. Expert Labeling: "The EEG signals were scored in nonoverlapping 30-second epochs according to the AASM standards as one of five stages"<br>2.1. Data Source: "The Partners Institutional Review Board approved retrospective analysis of the MGH dataset without requiring additional consent."<br>The recordings are clinical sleep studies: the patient sleeps, no stimulus is delivered and no task or instruction to keep a state is described, and what happened (stages, arousals, breathing events) is labelled afterwards by a scorer from the record. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a> | inferred | Nothing is won or lost and there is no speed or accuracy instruction. The patient is asked to do nothing and tries for nothing, which is nothing_asked. |
 | Phases | none | inferred | The night is one continuous recording; no phase of the vocabulary applies. For split-night CPAP studies the night has a diagnostic part and a treatment part, which is a clinical division, not a phase of a game. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | inferred | Table 1: "Recording time (h) 7.7 (0.7) 7.7 (0.7) 7.7 (0.7)"<br>The night is recorded without break and has no trials; the 30-second epochs are units of the later scoring, not trials. |

@@ -18,14 +18,16 @@ own anchor, which the task pages link to. The source files are
 | <span id="game-study-then-test"></span>`study_then_test` | Study, then be tested | The player takes material in, holds it over an interval, then shows what they kept. | There is material to keep and a later test of it, even when the interval is a second. |
 | <span id="game-recall-from-life"></span>`recall_from_life` | Recall from life | The player is given a cue and asked to remember an event or a fact from their own life; what they recall is described and scored, or held in mind while the recording runs. | The player remembers something from their own life, not something the experimenter gave them to learn. If the experimenter presented the material, even days earlier, the game is Study, then be tested. The answer is about the past; if the player is asked how they are right now, the game is Assess your own state. The player is asked to remember, not to imagine; if the player is asked to picture a future event or a fictitious one, the game is Imagine performing an action. |
 | <span id="game-choose-for-payoff"></span>`choose_for_payoff` | Choose for a payoff | The player picks an option, sees what it pays or whether it was right, and picks again. | No option is correct by instruction; the options differ in what they pay. |
-| <span id="game-interact-with-agent"></span>`interact_with_agent` | Play against another player | The player makes a move whose payoff depends on what another player does. | Another player, real or said to be real, has a stake in the outcome. |
+| <span id="game-play-economic-game"></span>`play_economic_game` | Play an economic game | Each player makes a move, and the moves set what each player gets. | The other player, real or said to be real, has an outcome of their own at stake; a player who cannot answer the move, as the receiver in the Dictator Game, still has one. What is at stake may be money, points or a bare win. If the players settle one shared result and no player has an outcome of their own, the game is Decide together. What is measured is the move a player chooses. A contest of skill, where the better performance wins, is its ordinary game with its motivators, not this game, even when the opponents act on each other. |
+| <span id="game-decide-together"></span>`decide_together` | Decide together | Two or more players settle one answer, choice or product between them by exchanging proposals, in talk or by signals. | No player has an outcome of their own: the result belongs to all of them, and what the result is, is settled in the exchange. If each player's part is fixed beforehand by a score, a beat or a rule and the others only set the timing, the game is Make a movement. If the moves set a separate outcome for each player, the game is Play an economic game. A person who does not act back is material, not a partner. A task with content of its own that is answered jointly, such as a list a group recalls together, keeps its own game as the main game and has Decide together as a combined game. |
 | <span id="game-solve-problem"></span>`solve_problem` | Solve a puzzle | The player works out an answer or a sequence of moves. | The answer has to be worked out; it cannot be read off the stimulus by a rule. |
 | <span id="game-produce-movement"></span>`produce_movement` | Make a movement | The player carries out or learns a movement pattern. | The movement is the point of the task, not a way to express a choice: the movement, or the brain activity that goes with it, is what is measured. |
 | <span id="game-imagine-action"></span>`imagine_action` | Imagine performing an action | On a cue, the player imagines performing an action - moving, speaking, or picturing a scene or an event - and makes no movement or sound. | The player imagines the action and makes no movement or sound; if the movement is really made, the game is Make a movement. The player imagines and does not work anything out; working out a sum or a count in the head is calculating, not imagining, and the game is Solve a puzzle. The player imagines on a cue each time; if one state is kept through the whole recording with no cues, the game is Hold a state. If the player is asked to describe or rate what the player imagined, the game is still Imagine performing an action, and the description or rating is recorded as an extra answer. |
 | <span id="game-experience-passively"></span>`experience_passively` | Experience passively | The player takes in what is presented without making a conscious judgment or choice about it; the player's reaction is measured rather than reported by the player. | No conscious judgment or choice about what is presented is asked while it runs, and no answer is scored against a correct one as a main measure. A report that was not announced may follow. When the player is told in advance that a judgment or report will be asked, at the end or on each item, the game is not Experience passively. A second job done meanwhile is a combined game. |
 | <span id="game-undergo-conditioning"></span>`undergo_conditioning` | Undergo conditioning | The player is given a cue or a setting that is followed, time after time, by a pleasant or unpleasant event such as food or a shock, and comes to react to the cue as a sign that the event is coming; that reaction is measured rather than reported by the player. | The event comes whatever the player does. If the player can act to get the event or to avoid the event, the game is Choose for a payoff. There is always a cue or a setting that goes with the event; an event given with no cue is not this game. If the player is also asked for a rating, such as how likely the event is, the game is still Undergo conditioning, and the rating is recorded as an extra answer. |
 | <span id="game-navigate"></span>`navigate` | Find the way | The player moves through a space to reach a goal. | The path through the space is the measure. |
-| <span id="game-keep-control"></span>`keep_control` | Keep control | The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change. | While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action. |
+| <span id="game-keep-control"></span>`keep_control` | Keep control | The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, their own balance - as conditions change. | While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action. If the player plays a fast game or sport with several jobs going together, the game is Play an action game or sport. |
+| <span id="game-play-action-game"></span>`play_action_game` | Play an action game or sport | The player plays a fast game or sport in which things happen without a break and the player must see, decide and act at once: steering a character while hitting and avoiding things in a video game, or returning the ball in a racket sport. | Several jobs go on together, and the player chooses what to do from moment to moment. What is recorded is the play as a whole or events in it, such as a hit, a kill or a win. The game may be a commercial one or one built for a study. It may be played in a laboratory or where it is ordinarily played, with a wearable recorder; the place does not change the game. If the player keeps one thing on course and that is the measure, the game is Keep control. A game of moves taken in turn, where the choice of move is the measure, is Play an economic game. A slow game of thought, such as chess, is not this game. |
 | <span id="game-assess-own-state"></span>`assess_own_state` | Assess your own state | The player assesses how they are at this moment - what they feel or experience - and reports that state. | The answer is about the player's state now and cannot be checked against a correct value. Recalling one's life, judging when or how long something was, sensing a bodily signal that is recorded, and giving an opinion of an item are other games. |
 | <span id="game-regulate-own-state"></span>`regulate_own_state` | Regulate your own state | The player is told to change a state of their own - to make a feeling weaker or stronger, or to hide the feeling - by a method the experimenter names, usually while something that causes the feeling is presented; the state that results is rated by the player or measured. | The player is told to change a state of their own; if the player is asked only to look or to listen, the game is Experience passively. Trials on which the player is asked only to look, mixed in for comparison, are part of the same game. The player changes the state and does not only watch the state; if the player is asked to keep attention on their own body or mind, the game is Monitor yourself. If the player is asked to rate the state afterwards, the game is still Regulate your own state, and the rating is recorded as an extra answer. |
 | <span id="game-answer-questionnaire"></span>`answer_questionnaire` | Answer a questionnaire | The player is given a set questionnaire - about themselves, another person, the task or a topic - and answers each item in the fixed format of the questionnaire, with no time pressure and no answer that is correct. | The items belong to a set questionnaire and are answered as one block at the player's own pace; if the items are stimuli presented as trials of the experiment, such as faces rated one by one, the game is Respond under a rule. No item has a correct answer; a test with correct answers is not a questionnaire. A single rating asked during another game is not a questionnaire; that rating is recorded as an extra answer of the other game. |
@@ -105,6 +107,7 @@ Rules of the game type `respond_to_rule`.
 |---|---|
 | <span id="rule-respond-to-rule-rule-source-instructed"></span>`instructed` | The player is told the rule. |
 | <span id="rule-respond-to-rule-rule-source-hidden-regularity"></span>`hidden_regularity` | A sequence or layout repeats and the player is not told. |
+| <span id="rule-respond-to-rule-rule-source-chosen-by-player"></span>`chosen_by_player` | The player, alone or with partners, makes up the rule. |
 
 <span id="rule-respond-to-rule-rule-stability"></span>**Does the rule change during play?** Rule `rule_stability`, default `fixed`.
 
@@ -143,14 +146,6 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-cycles-learn-to-criterion"></span>`learn_to_criterion` | Study and test repeat until the player reaches a set level of performance. |
 | <span id="rule-study-then-test-cycles-repeated-lists"></span>`repeated_lists` | The same material is studied and tested again over several rounds. |
 
-<span id="rule-study-then-test-inserted-judgment"></span>**Is a judgment about one's own memory added?** Rule `inserted_judgment`, default `none`.
-
-| Value | Definition |
-|---|---|
-| <span id="rule-study-then-test-inserted-judgment-none"></span>`none` | No judgment about the player's own memory is asked for. |
-| <span id="rule-study-then-test-inserted-judgment-after-failed-recall"></span>`after_failed_recall` | After failing to recall an item, the player rates the chance of recognizing it later (feeling of knowing). |
-| <span id="rule-study-then-test-inserted-judgment-at-study"></span>`at_study` | While studying, the player predicts how well each item will be remembered (judgment of learning). |
-
 <span id="rule-study-then-test-interval-filler"></span>**What fills the interval?** Rule `interval_filler`, default `nothing`.
 
 | Value | Definition |
@@ -173,7 +168,6 @@ Rules of the game type `study_then_test`.
 |---|---|
 | <span id="rule-study-then-test-retention-interval-minutes"></span>`minutes` | The material is held for minutes. |
 | <span id="rule-study-then-test-retention-interval-seconds"></span>`seconds` | The material is held for seconds. |
-| <span id="rule-study-then-test-retention-interval-surprise"></span>`surprise` | The test comes unannounced; the player did not know the material would be tested. |
 | <span id="rule-study-then-test-retention-interval-hours-or-days"></span>`hours_or_days` | The material is held for hours or days. |
 
 <span id="rule-study-then-test-studied-material"></span>**What is studied?** Rule `studied_material`, default `items`.
@@ -282,74 +276,105 @@ Rules of the game type `choose_for_payoff`.
 | <span id="rule-choose-for-payoff-tradeoff-amount-vs-delay"></span>`amount_vs_delay` | A bigger reward against a longer wait. |
 | <span id="rule-choose-for-payoff-tradeoff-rule-learning"></span>`rule_learning` | Finding out from feedback which features of the stimulus decide which option is right. |
 
-### Play against another player
+### Play an economic game
 
-Rules of the game type `interact_with_agent`.
+Rules of the game type `play_economic_game`.
 
-<span id="rule-interact-with-agent-exit-option"></span>**Can a player opt out?** Rule `exit_option`, default `none`.
-
-| Value | Definition |
-|---|---|
-| <span id="rule-interact-with-agent-exit-option-none"></span>`none` | The player cannot leave the game. |
-| <span id="rule-interact-with-agent-exit-option-available"></span>`available` | The player can leave the game, usually at a cost, without the other player learning of it. |
-
-<span id="rule-interact-with-agent-move-order"></span>**In what order?** Rule `move_order`, default `sequential`.
+<span id="rule-play-economic-game-exit-option"></span>**Can a player opt out?** Rule `exit_option`, default `none`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-interact-with-agent-move-order-sequential"></span>`sequential` | The players move in turn and the second sees the first move. |
-| <span id="rule-interact-with-agent-move-order-simultaneous"></span>`simultaneous` | The players move at the same time, without seeing the other's move. |
+| <span id="rule-play-economic-game-exit-option-none"></span>`none` | The player cannot leave the game. |
+| <span id="rule-play-economic-game-exit-option-available"></span>`available` | The player can leave the game, usually at a cost, without the other player learning of it. |
 
-<span id="rule-interact-with-agent-other-player-move"></span>**What does the other player decide?** Rule `other_player_move`, default `same_choice`.
-
-| Value | Definition |
-|---|---|
-| <span id="rule-interact-with-agent-other-player-move-same-choice"></span>`same_choice` | The other player makes the same kind of move as the first: cooperate or defect, an amount to give or to return, a hand in Rock-Paper-Scissors. |
-| <span id="rule-interact-with-agent-other-player-move-accept-or-reject"></span>`accept_or_reject` | The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing. |
-| <span id="rule-interact-with-agent-other-player-move-none"></span>`none` | The other player only receives and makes no move. |
-
-<span id="rule-interact-with-agent-partner"></span>**Who is the other player?** Rule `partner`, default `human`.
+<span id="rule-play-economic-game-move-order"></span>**In what order?** Rule `move_order`, default `sequential`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-interact-with-agent-partner-human"></span>`human` | A person, real or said to be real. |
-| <span id="rule-interact-with-agent-partner-computer"></span>`computer` | A computer, known by the player to be one. |
-| <span id="rule-interact-with-agent-partner-group"></span>`group` | A group of people. |
+| <span id="rule-play-economic-game-move-order-sequential"></span>`sequential` | The players move in turn and the second sees the first move. |
+| <span id="rule-play-economic-game-move-order-simultaneous"></span>`simultaneous` | The players move at the same time, without seeing the other's move. |
 
-<span id="rule-interact-with-agent-players-acting"></span>**Who makes a move?** Rule `players_acting`, default `both`.
-
-| Value | Definition |
-|---|---|
-| <span id="rule-interact-with-agent-players-acting-both"></span>`both` | Two players. |
-| <span id="rule-interact-with-agent-players-acting-several"></span>`several` | More than two players. |
-
-<span id="rule-interact-with-agent-repetition"></span>**Is the game played once or repeatedly?** Rule `repetition`, default `one_shot`.
+<span id="rule-play-economic-game-other-player-move"></span>**What does the other player decide?** Rule `other_player_move`, default `same_choice`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-interact-with-agent-repetition-one-shot"></span>`one_shot` | The game is played once with a given partner. |
-| <span id="rule-interact-with-agent-repetition-iterated"></span>`iterated` | The game is played repeatedly with the same partner. |
+| <span id="rule-play-economic-game-other-player-move-same-choice"></span>`same_choice` | The other player makes the same kind of move as the first: cooperate or defect, an amount to give or to return, a hand in Rock-Paper-Scissors. |
+| <span id="rule-play-economic-game-other-player-move-accept-or-reject"></span>`accept_or_reject` | The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing. |
+| <span id="rule-play-economic-game-other-player-move-none"></span>`none` | The other player only receives and makes no move. |
 
-<span id="rule-interact-with-agent-transfer-transformation"></span>**Is what is sent changed on the way?** Rule `transfer_transformation`, default `none`.
+<span id="rule-play-economic-game-partner"></span>**Who is the other player?** Rule `partner`, default `human`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-interact-with-agent-transfer-transformation-none"></span>`none` | What one player sends is what the other receives. |
-| <span id="rule-interact-with-agent-transfer-transformation-multiplied"></span>`multiplied` | What one player sends is multiplied before the other receives it. |
+| <span id="rule-play-economic-game-partner-human"></span>`human` | A person, real or said to be real. |
+| <span id="rule-play-economic-game-partner-computer"></span>`computer` | A computer, known by the player to be one. |
+| <span id="rule-play-economic-game-partner-group"></span>`group` | A group of people. |
+
+<span id="rule-play-economic-game-players-acting"></span>**Who makes a move?** Rule `players_acting`, default `both`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-economic-game-players-acting-both"></span>`both` | Two players. |
+| <span id="rule-play-economic-game-players-acting-several"></span>`several` | More than two players. |
+
+<span id="rule-play-economic-game-repetition"></span>**Is the game played once or repeatedly?** Rule `repetition`, default `one_shot`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-economic-game-repetition-one-shot"></span>`one_shot` | The game is played once with a given partner. |
+| <span id="rule-play-economic-game-repetition-iterated"></span>`iterated` | The game is played repeatedly with the same partner. |
+
+<span id="rule-play-economic-game-transfer-transformation"></span>**Is what is sent changed on the way?** Rule `transfer_transformation`, default `none`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-economic-game-transfer-transformation-none"></span>`none` | What one player sends is what the other receives. |
+| <span id="rule-play-economic-game-transfer-transformation-multiplied"></span>`multiplied` | What one player sends is multiplied before the other receives it. |
+
+### Decide together
+
+Rules of the game type `decide_together`.
+
+<span id="rule-decide-together-exchange"></span>**How do the players exchange proposals?** Rule `exchange`, default `free_talk`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-decide-together-exchange-free-talk"></span>`free_talk` | The players talk freely. |
+| <span id="rule-decide-together-exchange-signals-only"></span>`signals_only` | The players exchange gestures, marks or moves on a shared display, without talking. |
+
+<span id="rule-decide-together-settled-by"></span>**How is the result settled?** Rule `settled_by`, default `all_approve`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-decide-together-settled-by-all-approve"></span>`all_approve` | Every player must accept the result. |
+| <span id="rule-decide-together-settled-by-one-decides"></span>`one_decides` | One player gives the result after the exchange. |
+
+<span id="rule-decide-together-correct-result"></span>**Is there a correct result?** Rule `correct_result`, default `none`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-decide-together-correct-result-none"></span>`none` | Any result the players accept is valid. |
+| <span id="rule-decide-together-correct-result-exists"></span>`exists` | The result can be right or wrong, as in a joint judgment of a stimulus or a joint solution of a problem. |
+
+<span id="rule-decide-together-partner"></span>**Who are the other players?** Rule `partner`, default `human`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-decide-together-partner-human"></span>`human` | A person, real or said to be real. |
+| <span id="rule-decide-together-partner-computer"></span>`computer` | A computer, known by the player to be one. |
+| <span id="rule-decide-together-partner-group"></span>`group` | A group of people. |
 
 ### Solve a puzzle
 
 Rules of the game type `solve_problem`.
 
-<span id="rule-solve-problem-answer-form"></span>**What does the player produce?** Rule `answer_form`, default `single_answer`.
+<span id="rule-solve-problem-what-is-produced"></span>**What does the player produce?** Rule `what_is_produced`, default `one_answer`.
 
 | Value | Definition |
 |---|---|
-| <span id="rule-solve-problem-answer-form-single-answer"></span>`single_answer` | One answer per problem, given by the player (the word that links three words, the result of a sum, where a character will look). |
-| <span id="rule-solve-problem-answer-form-choose-among-options"></span>`choose_among_options` | The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer). |
-| <span id="rule-solve-problem-answer-form-move-sequence"></span>`move_sequence` | A series of moves that changes the state of the problem toward a goal (moving discs between pegs). |
-| <span id="rule-solve-problem-answer-form-many-answers"></span>`many_answers` | As many different answers as possible within a limit (all the words that start with a letter). |
-| <span id="rule-solve-problem-answer-form-free-description"></span>`free_description` | The answer is given in the player's own words, not chosen from given options, and is scored afterwards. |
+| <span id="rule-solve-problem-what-is-produced-one-answer"></span>`one_answer` | One answer per problem: the word that links three words, the result of a sum, the piece that completes a matrix, where a character will look. The form of the answer - picked from options, a number, the player's own words - is in the list of answers. |
+| <span id="rule-solve-problem-what-is-produced-many-answers"></span>`many_answers` | As many different answers as possible within a limit (all the words that start with a letter). |
+| <span id="rule-solve-problem-what-is-produced-move-sequence"></span>`move_sequence` | A series of moves that changes the state of the problem toward a goal (moving discs between pegs). |
 
 <span id="rule-solve-problem-attempts"></span>**Does the player get feedback on tries before the final answer?** Rule `attempts`, default `single_attempt`.
 
@@ -402,6 +427,7 @@ Rules of the game type `produce_movement`.
 | <span id="rule-produce-movement-pacing-self-paced"></span>`self_paced` | The player decides when to move, with or without a time window in which the movement must start. |
 | <span id="rule-produce-movement-pacing-cued-start"></span>`cued_start` | A signal starts each movement or run of movements; the player makes it at their own speed. |
 | <span id="rule-produce-movement-pacing-externally-paced"></span>`externally_paced` | A beat, a moving belt or a running prompt sets the rate throughout. |
+| <span id="rule-produce-movement-pacing-partner-paced"></span>`partner_paced` | A partner who moves at the same time sets the timing: each player fits the movement to the other's. |
 | <span id="rule-produce-movement-pacing-fastest-possible"></span>`fastest_possible` | As fast as the player can. |
 
 <span id="rule-produce-movement-selection"></span>**What decides which movement or target?** Rule `selection`, default `fixed`.
@@ -437,16 +463,6 @@ Rules of the game type `experience_passively`.
 | <span id="rule-experience-passively-instruction-attend-one-source"></span>`attend_one_source` | Several sources run at once and the player is told to attend to one of them - a talker, an ear, a place, an item - and to let the rest pass. |
 | <span id="rule-experience-passively-instruction-none"></span>`none` | The player is told to ignore what is presented or is given no instruction about it. |
 
-<span id="rule-experience-passively-report-after"></span>**Is anything asked afterwards?** Rule `report_after`, default `rating`.
-
-| Value | Definition |
-|---|---|
-| <span id="rule-experience-passively-report-after-rating"></span>`rating` | A rating, such as of fear, expectancy or pleasantness. |
-| <span id="rule-experience-passively-report-after-comprehension-question"></span>`comprehension_question` | A question about what was read or heard. |
-| <span id="rule-experience-passively-report-after-none"></span>`none` | Nothing is asked afterwards. |
-| <span id="rule-experience-passively-report-after-judgment"></span>`judgment` | A judgment about the content, such as how strongly one thing causes another. |
-| <span id="rule-experience-passively-report-after-free-description"></span>`free_description` | The answer is given in the player's own words, not chosen from given options or placed on a scale, and is scored afterwards. |
-
 ### Undergo conditioning
 
 Rules of the game type `undergo_conditioning`.
@@ -478,7 +494,6 @@ Rules of the game type `keep_control`.
 | <span id="rule-keep-control-controlled-thing-own-body"></span>`own_body` | The player's own posture or gait, as in standing or walking on a narrow beam. |
 | <span id="rule-keep-control-controlled-thing-vehicle"></span>`vehicle` | A real or simulated vehicle that the player drives, flies or operates remotely, whether or not the seat moves. |
 | <span id="rule-keep-control-controlled-thing-cursor"></span>`cursor` | A cursor or other mark on a display that the player moves with a control. |
-| <span id="rule-keep-control-controlled-thing-game-character"></span>`game_character` | A character or craft in a video game. |
 
 <span id="rule-keep-control-controlled-dimensions"></span>**How many things, or quantities of one thing, does the player control at once?** Rule `controlled_dimensions`, default `one`.
 
@@ -495,8 +510,33 @@ Rules of the game type `keep_control`.
 | <span id="rule-keep-control-challenge-disturbances"></span>`disturbances` | Something pushes the controlled thing off course at times the player cannot predict, and the player corrects. |
 | <span id="rule-keep-control-challenge-sustained-disturbance"></span>`sustained_disturbance` | Something pushes the controlled thing off its usual course and stays on for a long period, such as treadmill belts set to different speeds; the player adapts to it, and after-effects show when it is removed. |
 | <span id="rule-keep-control-challenge-moving-target"></span>`moving_target` | The player follows something that moves, such as a lead vehicle kept at a fixed distance or a target tracked with a cursor. |
-| <span id="rule-keep-control-challenge-hazards-and-goals"></span>`hazards_and_goals` | The scene holds things to avoid and things to collect or hit, and the player deals with them as they come. |
 | <span id="rule-keep-control-challenge-reach-target"></span>`reach_target` | The player brings the controlled thing to a target that stays in one place, such as a cursor steered to a mark at the edge of a display. |
+
+### Play an action game or sport
+
+Rules of the game type `play_action_game`.
+
+<span id="rule-play-action-game-acts-through"></span>**What does the player act through?** Rule `acts_through`, default `game_character`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-action-game-acts-through-game-character"></span>`game_character` | A character or craft in a video game. |
+| <span id="rule-play-action-game-acts-through-own-body"></span>`own_body` | The player's own body, as in a sport. |
+
+<span id="rule-play-action-game-opponent"></span>**Who or what does the player play against?** Rule `opponent`, default `program`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-action-game-opponent-program"></span>`program` | Whatever the game or a machine puts in the way: hazards, targets, opponents run by the program, a ball machine. |
+| <span id="rule-play-action-game-opponent-human"></span>`human` | One or more other people. |
+
+<span id="rule-play-action-game-aim"></span>**What is the player trying to do?** Rule `aim`, default `avoid_and_collect`.
+
+| Value | Definition |
+|---|---|
+| <span id="rule-play-action-game-aim-avoid-and-collect"></span>`avoid_and_collect` | The scene holds things to avoid and things to collect or hit, and the player deals with them as they come. |
+| <span id="rule-play-action-game-aim-defeat-opponent"></span>`defeat_opponent` | The player tries to beat the other side: to score against the other side or to eliminate it. |
+| <span id="rule-play-action-game-aim-keep-play-going"></span>`keep_play_going` | The player tries to keep the play going, as in returning each ball. |
 
 ### Regulate your own state
 
@@ -675,7 +715,7 @@ What kind of thing is shown, played or delivered: words, faces, tones, pictures,
 | <span id="facet-stimulus-type-random-dots"></span>`random_dots` | Fields of many dots, often moving. | `Dots` Exact tag. |
 | <span id="facet-stimulus-type-flickering-pattern"></span>`flickering_pattern` | A patch, shape or pattern whose brightness or color alternates at a set rate, usually to drive a steady-state response: a flashing checkerboard, a flickering square or light. | `Pattern` Nearest tag. |
 | <span id="facet-stimulus-type-lights"></span>`lights` | A light with no form or pattern of its own that comes on, goes off or flashes: a lamp, an LED, a flash of the whole visual field. A light or pattern that flickers at a set rate is `flickering_pattern`. | No standard tag; catalog only. |
-| <span id="facet-stimulus-type-game-objects"></span>`game_objects` | Cards, dice, tokens, pegs, blocks, discs or boards used to play a game or puzzle, real or on a screen. Covers Wisconsin Card Sorting, Iowa Gambling, Wason Selection, Weather Prediction cards, Tower of London and Hanoi, Corsi blocks. | `Game-object` Proposed for HED 8.6.0 (agreed 2026-11-06, Kay to add). |
+| <span id="facet-stimulus-type-game-objects"></span>`game_objects` | Cards, dice, tokens, pegs, blocks, discs or boards used to play a game or puzzle, real or on a screen. Covers Wisconsin Card Sorting, Iowa Gambling, Wason Selection, Weather Prediction cards, Tower of London and Hanoi, Corsi blocks. | `Game-object` Proposed for HED 8.6.0 (agreed 2026-11-06, to be added). |
 | <span id="facet-stimulus-type-value-amounts"></span>`value_amounts` | An amount of money, points, tokens or other worth, shown as a number, a score, coins or bills; offered, won or lost. | `Quantity/# dollar`, `Quantity/# euro`, `Quantity/# point` Quantity takes any unit, and the worth units are dollar, euro and point. The role is Reward or Penalty. No new tag needed. |
 | <span id="facet-stimulus-type-food"></span>`food` | Something to eat or drink. | `Ingestible-object` Exact tag. |
 | <span id="facet-stimulus-type-tones"></span>`tones` | Simple synthesized sounds with no meaning of their own: a pure tone, a complex tone, a beep, a buzz. | `Tone`, `Beep`, `Buzz` The tag is the one for the sound that was used. |
@@ -691,7 +731,7 @@ What kind of thing is shown, played or delivered: words, faces, tones, pictures,
 | <span id="facet-stimulus-type-vibration"></span>`vibration` | Vibration applied to the skin. | `Tactile-vibration` Exact tag. |
 | <span id="facet-stimulus-type-pressure"></span>`pressure` | Touch or pressure on the skin, including an air puff. | `Tactile-pressure` Exact tag, with High or Low as the level. |
 | <span id="facet-stimulus-type-texture"></span>`texture` | A surface felt for roughness or pattern. | `Tactile-texture` Exact tag. |
-| <span id="facet-stimulus-type-electrical"></span>`electrical` | An electric current applied to the skin. | `Tactile-electrical` Proposed for HED 8.6.0 (agreed 2026-11-06, Kay to add); intensity is High or Low, a painful shock adds Pain. |
+| <span id="facet-stimulus-type-electrical"></span>`electrical` | An electric current applied to the skin. | `Tactile-electrical` Proposed for HED 8.6.0 (agreed 2026-11-06, to be added); intensity is High or Low, a painful shock adds Pain. |
 | <span id="facet-stimulus-type-pain"></span>`pain` | A stimulus delivered to hurt, whatever produces it. | `Pain` Exact tag, under Somatic-attribute. |
 | <span id="facet-stimulus-type-imposed-movement"></span>`imposed_movement` | Movement imposed on the participant's body or on the surface that supports it: a push or pull, a tilt or rotation, a belt or platform that moves underfoot, a limb moved by a machine or by another person. What moves it is named by task_io_device. | No standard tag; catalog only. |
 | <span id="facet-stimulus-type-neuromodulation"></span>`neuromodulation` | Stimulation applied to the brain or a nerve directly, not through a sense organ: a magnetic pulse, a current through scalp or implanted electrodes, focused ultrasound. It may produce what the participant perceives or does, or disturb a brain region during the task. A current on the skin that is there to be felt is `electrical`. | No standard tag; catalog only. |
@@ -807,7 +847,7 @@ Where the participant is while doing the task. The ordinary lab setting is the d
 | <span id="facet-experimental-environment-augmented-reality"></span>`augmented_reality` | Digital overlays on the real surroundings. | `Augmented-reality` Exact tag. |
 | <span id="facet-experimental-environment-real-world"></span>`real_world` | Carried out in daily life under realistic conditions: an errand, a phone call to make. | `Real-world` Exact tag. |
 | <span id="facet-experimental-environment-outdoors"></span>`outdoors` | Outside a building, as in walking or navigation versions. | `Outdoors` Exact tag. |
-| <span id="facet-experimental-environment-clinical-setting"></span>`clinical_setting` | At the bedside on a hospital ward or in an operating room, where the participant is a patient under care. | No standard tag yet; Clinical-setting is to be proposed for HED under Environmental-property (Kay, 2026-12-07). |
+| <span id="facet-experimental-environment-clinical-setting"></span>`clinical_setting` | At the bedside on a hospital ward or in an operating room, where the participant is a patient under care. | No standard tag yet; Clinical-setting is to be proposed for HED under Environmental-property (2026-12-07). |
 
 ### Participant state
 
@@ -865,7 +905,7 @@ the task in one paper gives their values.
 | <span id="setting-reward-magnitude"></span>`reward_magnitude` | Size of a reward, loss, endowment or stake. |
 | <span id="setting-block-duration"></span>`block_duration` | Length of a block or run. |
 | <span id="setting-set-size"></span>`set_size` | Number of items in a display, memory set or option set. |
-| <span id="setting-number-of-alternatives"></span>`number_of_alternatives` | Response options or choice alternatives. |
+| <span id="setting-number-of-actions"></span>`number_of_actions` | Number of different actions the task asks the player to make or to imagine, such as the two hands of a motor imagery task or the gestures of a movement task. For a game with a game answer, the number of options is in the list of answers. |
 | <span id="setting-list-length"></span>`list_length` | Number of items in a studied list or sequence. |
 | <span id="setting-number-of-trials"></span>`number_of_trials` | Trials per block or in total. |
 | <span id="setting-target-probability"></span>`target_probability` | How often the target or rare item appears. |
@@ -901,6 +941,57 @@ the task in one paper gives their values.
 | <span id="setting-information-completeness"></span>`information_completeness` | How much of the information the choice depends on the player is given: all of it, or a share (a part of the odds masked, one player not told the size of the pot). |
 | <span id="setting-movement-amplitude"></span>`movement_amplitude` | How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length. |
 
+## Answers
+
+The answers a task asks of the player, one line for each answer. A line starts with the label of the answer as its key and the form the answer is given in as the value of that key, such as `game_answer`: `categories`. The label says which answer the line is. The other keys say how many categories or scale steps the answer is picked from, when the answer is asked, and whether the player was told beforehand that the answer would be asked. A job that a rule or a combined game already states - the judgment made at study, the answers of a combined game - is not repeated in the list.
+
+<span id="answer-label"></span>**Which answer is this? The label is the key of the line, and the form is its value.**
+
+| Value | Definition |
+|---|---|
+| <span id="answer-label-game-answer"></span>`game_answer` | The game's own answer: the answer that the game type and its rules describe, such as the category in Respond under a rule, the recalled items in Study, then be tested, or the option picked in Choose for a payoff. What kind of answer the game answer is, is read from the game type and its rules. Every other label is written only for an answer beyond the game's own. |
+| <span id="answer-label-own-state"></span>`own_state` | How the player is right now: mood, pain, craving, sleepiness, how hard the task felt, what the player was thinking. In: a mood rating after each block of pictures. Out: how pleasant a picture is, which is `opinion_of_item`. |
+| <span id="answer-label-opinion-of-item"></span>`opinion_of_item` | What the player thinks of an item, with no correct answer: how much a picture is liked, how attractive a face is. In: a liking rating of each tune, asked after a memory test of the tunes. Out: how sad a tune made the player feel, which is `own_state`. |
+| <span id="answer-label-expectation"></span>`expectation` | What the player expects to come next: whether a shock will follow the cue, which outcome a choice will bring. In: a rating on each trial of how likely the shock is. Out: how well the player expects to remember a word later, which is `prediction_of_own_memory`. |
+| <span id="answer-label-confidence-in-own-answer"></span>`confidence_in_own_answer` | How sure the player is of the answer the player has just given. In: a confidence rating after each count of heartbeats. Out: a rating of how sure the player is that another player's answer was right, which is the game answer of that task. |
+| <span id="answer-label-clarity-of-own-perception"></span>`clarity_of_own_perception` | How clearly the player saw, heard or felt the stimulus that the player has just answered about. In: a visibility rating after each masked target has been named. Out: a visibility rating that is the only answer of the trial, which is the game answer of that task. |
+| <span id="answer-label-prediction-of-own-memory"></span>`prediction_of_own_memory` | How well the player expects to remember something later: a judgment of learning for each studied pair, a feeling of knowing for each answer that could not be recalled. Out: how sure the player is of an answer already given, which is `confidence_in_own_answer`. |
+| <span id="answer-label-content-presented"></span>`content_presented` | What was shown or said: a question about a story, a description of a film. This label is for questions that are not the game's own answer, such as questions the player was not told about. Questions the player was told about are the game answer of Study, then be tested. |
+
+<span id="answer-form"></span>**In what form is the answer given?**
+
+| Value | Definition |
+|---|---|
+| <span id="answer-form-categories"></span>`categories` | The answer is one of a set of allowed answers that the player knows in full, however the answer is given - by key, by voice or by pointing: a key for each colour, a colour name said aloud, yes or no, old or new, one of four pictures, one of three options to bet on. Pressing for a target and not pressing otherwise is two categories; the rule `response_demand` says that one of the two is given by not pressing. A single key pressed to every stimulus, where only the time of the press is measured, is one category. |
+| <span id="answer-form-ordered-scale"></span>`ordered_scale` | The answer is one step on a scale of ordered steps, such as 1 to 9, or five faces from sad to happy. |
+| <span id="answer-form-continuous"></span>`continuous` | The answer is a place on a line, a time or an amount with no fixed steps: a slider position, the clock position in Intentional Binding, a key held for as long as an interval is judged to have lasted. |
+| <span id="answer-form-number"></span>`number` | The answer is a count or a figure that the player types or says, with no fixed set of allowed values: a count of heartbeats, the result of a sum. A count given by pressing one of four keys marked 1 to 4 is `categories`. |
+| <span id="answer-form-free-response"></span>`free_response` | The answer is words, a drawing or a movement with no fixed set to pick from: recalled words, the name of a pictured object, a description, a sequence of moves. |
+
+<span id="answer-options"></span>**How many categories or scale steps is the answer picked from?** Key `options`. How many categories or scale steps the answer is picked from. A whole number, written only when the form is `categories` or `ordered_scale`, and left out when the form of the task does not fix the number.
+
+<span id="answer-when"></span>**When is the answer asked?** Key `when`. The time is read against the material or the event that the answer is about.
+
+| Value | Definition |
+|---|---|
+| <span id="answer-when-answer-each-item"></span>`answer_each_item` | The answer is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. An answer about an answer just given, such as a confidence rating, is asked on each item when the rating follows each answer. |
+| <span id="answer-when-answer-later"></span>`answer_later` | The answer is asked after the material or the stretch of activity that the answer is about has ended: after a studied list, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is answered later, however short the delay and however many questions the test has. |
+| <span id="answer-when-answer-when-probed"></span>`answer_when_probed` | The answer is asked at moments during the run that the experimenter chooses, not on every item and not only at the end: a thought probe that stops the stream now and then. |
+
+<span id="answer-told"></span>**Was the player told beforehand that the answer would be asked?** Key `told`.
+
+| Value | Definition |
+|---|---|
+| <span id="answer-told-told-in-advance"></span>`told_in_advance` | The instructions given before the items said that this answer would be asked. An answer given on each item by keys or a scale that the player has to be taught before the first item is `told_in_advance` when the source describes the task, even if the source does not quote the instructions; in a paper model the basis is then `inferred`. |
+| <span id="answer-told-not-told-in-advance"></span>`not_told_in_advance` | The answer was asked without the instructions having mentioned the answer beforehand: a surprise memory test, a rating the instructions never mentioned. A rating asked after every block and never mentioned in the instructions is `not_told_in_advance` each time. |
+| <span id="answer-told-not-stated"></span>`not_stated` | The source does not say whether the player was told. Written in place of a guess, for an answer asked later or when probed. |
+
+**Which game types have a game answer?**
+
+- Always: <a href="#game-respond-to-rule">Respond under a rule</a>; <a href="#game-study-then-test">Study, then be tested</a>; <a href="#game-choose-for-payoff">Choose for a payoff</a>; <a href="#game-play-economic-game">Play an economic game</a>; <a href="#game-decide-together">Decide together</a>; <a href="#game-solve-problem">Solve a puzzle</a>; <a href="#game-answer-questionnaire">Answer a questionnaire</a>; <a href="#game-assess-own-state">Assess your own state</a>.
+- Sometimes: <a href="#game-monitor-self">Monitor yourself</a> (when the rule `answer_asked` is not `none`); <a href="#game-recall-from-life">Recall from life</a>; <a href="#game-imagine-action">Imagine performing an action</a>.
+- Never: <a href="#game-experience-passively">Experience passively</a>; <a href="#game-undergo-conditioning">Undergo conditioning</a>; <a href="#game-regulate-own-state">Regulate your own state</a>; <a href="#game-hold-state">Hold a state</a>; <a href="#game-be-observed">Be observed</a>; <a href="#game-produce-movement">Make a movement</a>; <a href="#game-keep-control">Keep control</a>; <a href="#game-play-action-game">Play an action game or sport</a>; <a href="#game-navigate">Find the way</a>.
+
 ## Ways of combining games
 
 How a second game is played alongside the main one.
@@ -908,7 +999,7 @@ How a second game is played alongside the main one.
 | Way | Definition |
 |---|---|
 | <span id="how-in-quick-succession"></span>`in_quick_succession` | The second game's stimulus follows the first's so closely that the two responses overlap. |
-| <span id="how-throughout"></span>`throughout` | The second game runs for the whole of the main game (holding fixation, a concurrent load). |
+| <span id="how-throughout"></span>`throughout` | The second game runs for the whole of the main game (a second target to locate, a concurrent load). |
 | <span id="how-interleaved"></span>`interleaved` | Trials of the two games alternate or are mixed. |
 | <span id="how-inserted"></span>`inserted` | The second game is placed inside each trial or between the phases of the main game. |
 | <span id="how-chained"></span>`chained` | The outcome of one game is the starting point of the next. |

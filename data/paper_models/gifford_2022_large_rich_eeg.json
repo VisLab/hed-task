@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Gifford, A. T., Dwivedi, K., Roig, G., & Cichy, R. M. (2022). A large and rich EEG dataset for modeling human visual object recognition. NeuroImage, 264, 119754.",
     "doi": "10.1016/j.neuroimage.2022.119754",
@@ -144,7 +144,7 @@
             "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
           }
         ],
-        "reasoning": "The participant's instructed job is to watch each stream for a picture of Buzz Lightyear and report after the stream whether one appeared. Watching for and picking out a target is responding to a rule, so the game is respond_to_rule; the object images, whose EEG responses the study models, are the watched material and not a game. Recoded 2026-12-21 from experience_passively with this job as a combined respond_to_rule game, by the decided rule that a participant told to watch and pick out certain things plays respond_to_rule and the watched material is not a game (MODEL.md; Kay, 2026-12-21)."
+        "reasoning": "The participant's instructed job is to watch each stream for a picture of Buzz Lightyear and report after the stream whether one appeared. Watching for and picking out a target is responding to a rule, so the game is respond_to_rule; the object images, whose EEG responses the study models, are the watched material and not a game. Recoded 2026-12-21 from experience_passively with this job as a combined respond_to_rule game, by the decided rule that a participant told to watch and pick out certain things plays respond_to_rule and the watched material is not a game (MODEL.md, 2026-12-21)."
       },
       "rules": {
         "competitor": {
@@ -265,6 +265,63 @@
           "reasoning": "A target appears in 6 of the 56 sequences of a run."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.3 Experimental paradigm",
+                "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
+              }
+            ],
+            "reasoning": "The participant says whether the target was in the stream. Whether no target is reported by a second key or by no press is not stated."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.3 Experimental paradigm",
+                "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.3 Experimental paradigm",
+                "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
+              }
+            ],
+            "reasoning": "The stream is the item that is answered, as in the catalog's Rapid Serial Visual Presentation Task."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 2.3 Experimental paradigm",
+                "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "Asked once after each stream of 20 images."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -599,10 +656,10 @@
       "material": "Square photographs from the THINGS database of single objects on natural backgrounds, shown at 500 x 500 pixels and 7 degrees of visual angle: 16,540 training images (10 per object concept for 1654 concepts) and 200 test images (1 per concept for 200 other concepts), with the concepts of the two sets balanced over 27 higher-level categories; 10 images of Buzz Lightyear as targets; a bull's eye fixation target throughout.",
       "combined_with": [
         {
-          "game_type": "hold_state",
+          "game_type": "",
           "task": "",
-          "how": "throughout",
-          "note": "Gaze constantly at the central bull's eye present throughout the experiment; blink or move only in the response window after each stream."
+          "how": "",
+          "note": ""
         }
       ],
       "procedure": [
@@ -859,6 +916,7 @@
         "reasoning": "The participants were instructed to fixate the target, blink little and not move, and had nothing to answer; keeping that state is the whole job, which is Hold a state."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1151,6 +1209,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

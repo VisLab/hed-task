@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Nugent, A. C., Thomas, A. G., Mahoney, M., Gibbons, A., Smith, J. T., Charles, A. J., Shaw, J. S., Stout, J. D., Namyst, A. M., Basavaraj, A., Earl, E., Riddle, T., Snow, J., Japee, S., Pavletic, A. J., Sinclair, S., Roopchansingh, V., Bandettini, P. A., & Chung, J. (2022). The NIMH intramural healthy volunteer dataset: A comprehensive MEG, MRI, and behavioral resource. Scientific Data, 9, 518.",
     "doi": "10.1038/s41597-022-01623-9",
@@ -347,6 +347,7 @@
           "reasoning": "The onscreen instruction says which movement to make."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -669,13 +670,6 @@
           ],
           "reasoning": "Each target is shown once and followed by one choice."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about one's own memory is described."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "stated",
@@ -767,6 +761,73 @@
           "reasoning": "The participant chooses one of two faces, the one whose emotion matches the target's. forced_choice is defined as picking the studied item back from alternatives; here the match is on the emotion, and the paper does not say whether either probe face is the target face itself, so the value is only the nearest. The proposed value is in not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "The original task presents three faces in a triangle, with the target stimuli on the top and match stimuli below. The participant is required to select from the two faces on the bottom to match the emotion of the target stimuli above."
+              }
+            ],
+            "reasoning": "One of the two probe faces is chosen."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "The original task presents three faces in a triangle, with the target stimuli on the top and match stimuli below. The participant is required to select from the two faces on the bottom to match the emotion of the target stimuli above."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+              }
+            ],
+            "reasoning": "The two faces come after the target and a delay."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "The original task presents three faces in a triangle, with the target stimuli on the top and match stimuli below. The participant is required to select from the two faces on the bottom to match the emotion of the target stimuli above."
+              }
+            ],
+            "reasoning": "The test follows every trial or list, so the participant knows of it from the instructions or the first trials on; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -975,22 +1036,7 @@
           "reasoning": "The MEG participants were 20 to 64 years old (mean about 34), which spans the young adult, adult and older adult ranges; the paper gives the range for the MEG group as a whole, not per task."
         }
       },
-      "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "faces to choose from",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, MEG recording",
-              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
+      "settings": [],
       "material": "Photographs of faces showing happy or sad expressions, male and female, and shapes for control trials.",
       "combined_with": [],
       "procedure": [
@@ -1206,7 +1252,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "match_on_attribute",
           "description": "Pick, from a set of alternatives, the one that shares a stated attribute with the studied item - its emotion, its category, its colour - where the alternatives need not include the studied item itself. Defined by matching on an attribute across different items, as against picking the studied item back (forced_choice). A delayed conceptual match-to-sample, in which a picture is matched to another member of its category, would fall in it. No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [
@@ -1264,13 +1311,6 @@
             }
           ],
           "reasoning": "Each string is followed by one probe (Table 5)."
-        },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about one's own memory is described."
         },
         "interval_filler": {
           "value": "nothing",
@@ -1357,6 +1397,68 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "The original version sequentially presents a series of digits or letters, and after a delay, presents a single digit or letter, and the participant is asked to indicate whether the letter or digit appeared in the series."
+              },
+              {
+                "source": "paper",
+                "where": "Table 5",
+                "quote": "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"
+              }
+            ],
+            "reasoning": "The probe was in the string or not."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Table 5",
+                "quote": "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"
+              }
+            ],
+            "reasoning": "In the string or not."
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Table 5",
+                "quote": "4 character stimulus string 6 character stimulus string Probe following 4 character stimulus Probe following 6 character stimulus Probe character in preceding character string Probe character not in preceding character string Left button press"
+              }
+            ],
+            "reasoning": "The test comes after the material it is about."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "The original version sequentially presents a series of digits or letters, and after a delay, presents a single digit or letter, and the participant is asked to indicate whether the letter or digit appeared in the series."
+              }
+            ],
+            "reasoning": "The test follows every trial or list, so the participant knows of it from the instructions or the first trials on; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1756,15 +1858,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what the participant was told during the run. Attend is the default; it would be none if the participant was given no instruction about the touches."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No question or rating after the run is described."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2208,6 +2304,83 @@
           "reasoning": "The rule to respond to every shape unless it has an X makes go the usual case, but the share of no-go trials is not given in the text (Supplemental Table 3, not read)."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+              },
+              {
+                "source": "paper",
+                "where": "Table 5",
+                "quote": "Button press response"
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+              },
+              {
+                "source": "paper",
+                "where": "Table 5",
+                "quote": "Button press response"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+              },
+              {
+                "source": "paper",
+                "where": "Table 5",
+                "quote": "Button press response"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "participants are rapidly presented outlines of shapes, and respond to every shape unless there is an"
+              },
+              {
+                "source": "paper",
+                "where": "Table 5",
+                "quote": "Button press response"
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2647,6 +2820,63 @@
           "reasoning": "The target is the higher-pitched rare tone."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG recording",
+                "quote": "The three-stimulus oddball consists of three stimuli presented in one of four randomized orders. There is a standard tone, a higher-pitched rare tone, and a white noise stimulus; participants are asked to respond via button press to the high-pitched rare tone."
+              }
+            ],
+            "reasoning": "The participants are asked to press for the target."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -3019,21 +3249,9 @@
             }
           ],
           "reasoning": "The paper calls it a naturalistic viewing task but does not give the instruction; watching the film is the default, attend."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, MEG recording",
-              "quote": "The film contains audio, but no dialogue, and is presented in its entirety (excluding the credits, which were distributed on paper to all participants after the session)."
-            }
-          ],
-          "reasoning": "No question or rating is described; the credits handed out on paper after the session are not a report."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -3327,6 +3545,7 @@
         "reasoning": "The only instruction is to close the eyes and remain still, and nothing is presented or answered; keeping that state is the whole job, which is Hold a state."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -3572,6 +3791,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

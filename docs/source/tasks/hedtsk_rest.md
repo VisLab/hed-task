@@ -52,6 +52,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- No answer is asked.
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
 
 ```{list-table}

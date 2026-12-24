@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Kaifosh, P., Reardon, T. R., & CTRL-labs at Reality Labs. (2025). A generic non-invasive neuromotor interface for human-computer interaction. Nature, 645, 702-711.",
     "doi": "10.1038/s41586-025-09255-w",
@@ -236,6 +236,7 @@
           "reasoning": "The prompt says which gesture to make each time."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -458,7 +459,7 @@
       },
       "settings": [
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "9",
           "unit": "gestures",
           "basis": "stated",
@@ -732,6 +733,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -788,6 +790,7 @@
           "reasoning": "The text shown says what to write."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1243,6 +1246,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1327,6 +1331,7 @@
           "reasoning": "The cursor-to-target task takes 300 trials and is the one whose acquisition times the paper reports, as the baseline for the decoder. The smooth pursuit task (four 1-min trials) has the challenge moving_target; it is described in the procedure."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1876,6 +1881,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

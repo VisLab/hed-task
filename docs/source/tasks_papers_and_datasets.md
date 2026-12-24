@@ -149,10 +149,11 @@ paper model, or is a first reading marked as unchecked.
   one.
 - **Some forms moved to the task whose game they play.** The Mackworth Clock, in which
   the participant responds only to a rare double step of a clock hand, is now a
-  variation of the Continuous Performance Task instead of the Sustained Attention to
-  Response Task; the Hybrid Simon-Flanker form is now a variation of the Eriksen Flanker
-  Task instead of the Simon task. With them gone, the base forms of the Sustained
-  Attention to Response Task and the Simon task can state the rule that defines them.
+  variation of the Oddball Task instead of the Sustained Attention to Response Task,
+  whose forms are now variations of the Go/No-Go Task; the Hybrid Simon-Flanker form is
+  now a variation of the Eriksen Flanker Task instead of the Simon task. With them gone,
+  the base forms of the Go/No-Go Task and the Simon task can state the rule that defines
+  them.
 - **Variants and versions are no longer told apart.** A form either plays the same game
   as another or a different one; the task page shows how each variation differs.
 - **Emotional Stroop is part of the Stroop task.** It makes the Stroop comparison with

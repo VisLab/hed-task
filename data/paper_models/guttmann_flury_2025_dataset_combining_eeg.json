@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Guttmann-Flury, E., Sheng, X., & Zhu, X. (2025). Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms. Scientific Data, 12, 587.",
     "doi": "10.1038/s41597-025-04861-9",
@@ -210,6 +210,7 @@
           "reasoning": "The imagined action is a grasp with the whole hand."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -439,7 +440,7 @@
           "reasoning": ""
         },
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2",
           "unit": "hands (left, right)",
           "basis": "stated",
@@ -729,6 +730,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -818,6 +820,7 @@
           "reasoning": "The side on which the rectangle appears says which hand to use on each trial."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1057,7 +1060,7 @@
           "reasoning": ""
         },
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2",
           "unit": "hands (left, right)",
           "basis": "stated",
@@ -1375,6 +1378,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1531,6 +1535,103 @@
           "reasoning": "Every trial has a target; the four frequencies are equally often the target."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
+              }
+            ],
+            "reasoning": "One of four places is looked at on every trial."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #3: SSVEP",
+                "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": "The answer is given by looking at the checkerboard the arrow points to."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1755,20 +1856,6 @@
           "setting": "stimulus_frequency",
           "value": "10, 13, 12 and 11 (one per quadrant)",
           "unit": "Hz",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #3: SSVEP",
-              "quote": "The stimuli consist of four black-and-white checkerboards positioned in each quadrant of the monitor, each flickering at a fixed frequency (10 Hz, 13 Hz, 12 Hz, and 11 Hz, respectively)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "4",
-          "unit": "checkerboards",
           "basis": "stated",
           "evidence": [
             {
@@ -2030,6 +2117,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2212,6 +2300,62 @@
           "reasoning": "Each sequence has six images and each symbol is in one of them, so the target lights up in one image of six (about 17%), three times in the 18 images of a trial."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #4: P3004L",
+                "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
+              }
+            ],
+            "reasoning": "The total of a silent count, with no fixed set of values."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #4: P3004L",
+                "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #4: P3004L",
+                "quote": "Following a brief black screen interval, a 3-complete sequence (3CS) of flashing letters unfolds, lasting 4 seconds."
+              }
+            ],
+            "reasoning": "No single flash is answered; the count is complete after the flashes of a letter."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Paradigm #4: P3004L",
+                "quote": "Each letter then transitions to white three times, and participants mentally count up to three with each highlighted letter."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": "A silent count of the flashes of the target letter; the paper does not say whether the count was reported."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2478,20 +2622,6 @@
           "setting": "set_size",
           "value": "36",
           "unit": "symbols in the matrix (26 letters, 9 digits, a hyphen)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #4: P3004L",
-              "quote": "In our experiment, we employed the traditional white/gray flicker matrix containing the 26 letters of the Latin alphabet followed by Arabic numerals from 1 to 9 and the hyphen-minus symbol."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "36",
-          "unit": "symbols to select from",
           "basis": "stated",
           "evidence": [
             {
@@ -2855,6 +2985,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

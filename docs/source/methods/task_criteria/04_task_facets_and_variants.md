@@ -121,7 +121,7 @@ inclusion test, base form and variations.
 
 The same rule works the other way: tasks whose forms play the same game, with comparisons
 of the same general form, are one task. On 2026-12-13 the Catalog was re-derived this way
-(Kay; provisional): for example, the Visual and Auditory Masking tasks became the Sensory
+(provisional): for example, the Visual and Auditory Masking tasks became the Sensory
 Masking Task, the Tower of London and Tower of Hanoi tasks became the Tower Task, and the
 Continuous Performance Task became forms of the Oddball Task; the Wason 2-4-6 form, whose
 game differs from the Wason Selection Task's, became the Rule Discovery Task. The names of
@@ -145,8 +145,8 @@ central one while the flankers show the same emotion or a different one." Emotio
 forms are not tasks of their own; this avoids a task for every pairing of a paradigm
 with emotional stimuli. Emotional Stroop, once a separate task, is a variation of the
 Stroop Task (2026-12-12). Whether a comparison that is itself a contrast of emotional
-content (emotional against neutral) can define a task is an open question (Kay,
-2026-12-13).
+content (emotional against neutral) can define a task is an open question
+(2026-12-13).
 
 (task-criteria-4-5-2)=
 ### 4.5.2 Proportion congruent

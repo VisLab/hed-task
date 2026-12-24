@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Colyer, R. A., & Kahana, M. J. (2025). Phase consistency dynamics of memory encoding. The Journal of Neuroscience, 45(35), e2077242025.",
     "doi": "10.1523/JNEUROSCI.2077-24.2025",
@@ -182,13 +182,6 @@
           ],
           "reasoning": "Each word is shown only once per session, so each list is studied once and recalled once."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the patient's own memory is described."
-        },
         "interval_filler": {
           "value": "distraction",
           "basis": "stated",
@@ -301,6 +294,67 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "readme_fr1",
+                "where": "README.md, Description",
+                "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+              }
+            ],
+            "reasoning": "Words recalled in any order, with no set to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+              }
+            ],
+            "reasoning": "The recall follows the list and the arithmetic."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "readme_fr1",
+                "where": "README.md, Description",
+                "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+              }
+            ],
+            "reasoning": "The test follows every trial or list, so the participant knows of it from the instructions or the first trials on; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -826,6 +880,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -877,13 +932,6 @@
             }
           ],
           "reasoning": "Each list is studied once and recalled once before the next list; the paper does not say for the categorized pool whether a word can return in a later list of the same session."
-        },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the patient's own memory is described."
         },
         "interval_filler": {
           "value": "distraction",
@@ -1002,6 +1050,67 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "readme_catfr1",
+                "where": "README.md, Description",
+                "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+              }
+            ],
+            "reasoning": "Words recalled in any order, with no set to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+              }
+            ],
+            "reasoning": "The recall follows the list and the arithmetic."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "readme_catfr1",
+                "where": "README.md, Description",
+                "quote": "The experiment consists of participants studying a list of words, presented visually one at a time, completing simple arithmetic problems that function as a distractor, and then freely recalling the words from the just-presented list in any order."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+              }
+            ],
+            "reasoning": "The test follows every trial or list, so the participant knows of it from the instructions or the first trials on; the paper does not quote the instructions."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1562,6 +1671,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

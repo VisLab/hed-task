@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Hajcak, G., McDonald, N., & Simons, R. F. (2003). Anxiety and error-related brain activity. Biological Psychology, 64(1-2), 77-90.",
     "doi": "10.1016/S0301-0511(03)00103-0",
@@ -236,6 +236,68 @@
           "reasoning": "Every word calls for a color response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.2 Task",
+                "quote": "The subjects were instructed to press the right or left mouse button in response to the color of the words."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.2 Task",
+                "quote": "The subjects were instructed to press the right or left mouse button in response to the color of the words."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.2 Task",
+                "quote": "The subjects were instructed to press the right or left mouse button in response to the color of the words."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, 2.2 Task",
+                "quote": "The subjects were instructed to press the right or left mouse button in response to the color of the words."
+              },
+              {
+                "source": "paper",
+                "where": "Method, 2.3 Procedure",
+                "quote": "In one condition, the subjects were told to press the left button on the mouse when the color word was written in red, and the right mouse button when the word was written in green."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -463,20 +525,6 @@
               "source": "paper",
               "where": "Method, 2.3 Procedure",
               "quote": "Each subject was seated 0.5 m directly in front of the computer monitor and given two blocks of 24 practice trials."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (left and right mouse buttons)",
-          "unit": "responses",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.2 Task",
-              "quote": "The subjects were instructed to press the right or left mouse button in response to the color of the words."
             }
           ],
           "reasoning": ""
@@ -856,6 +904,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

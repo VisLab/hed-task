@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Stoll, T. J., Vandjelovic, N. D., Polonenko, M. J., Li, N. R. S., Lee, A. K. C., & Maddox, R. K. (2025). The auditory brainstem response to natural speech is not affected by selective attention. PLoS Biology, 23(10), e3003407.",
     "doi": "10.1371/journal.pbio.3003407",
@@ -215,7 +215,7 @@
             "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
           }
         ],
-        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_test when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively with report_after comprehension_question. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction (nearest, see not_in_vocabulary)."
+        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_test when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction (nearest, see not_in_vocabulary)."
       },
       "rules": {
         "cycles": {
@@ -230,13 +230,6 @@
             }
           ],
           "reasoning": "Each 64-s segment is played twice, once attended and once ignored, and tested after each play; it is studied as the attended story once, so the answer is one. The paper says that the repeat is for counterbalancing."
-        },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is asked; the participant is told whether the answers were right."
         },
         "interval_filler": {
           "value": "nothing",
@@ -330,6 +323,62 @@
           "reasoning": "Multiple-choice questions about the story follow each trial. forced_choice is the nearest value: the alternatives are answers about the story, not studied items. See not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experiment 1, Experimental design",
+                "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
+              }
+            ],
+            "reasoning": "Multiple-choice questions about the story."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experiment 1, Experimental design",
+                "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
+              }
+            ],
+            "reasoning": "The questions come at the end of the trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experiment 1, Experimental design",
+                "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experiment 1, Experimental design",
+                "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
+              }
+            ],
+            "reasoning": "The questions follow every trial and the participant is shown the score, so the participant knows that questions come."
+          },
+          "note": "Two questions after each trial of 64 seconds."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -852,7 +901,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_language_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening). Recoded 2026-12-18 from experience_passively with report_after comprehension_question to study_then_test (provisional)."
+        "note": "No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_language_comprehension (also study_then_test, with a question about each sentence), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening). Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_test (provisional)."
       },
       "processes": [
         {
@@ -908,7 +957,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule studied_material",
+          "part": "rule",
+          "name": "studied_material",
           "proposed": "continuous_episode",
           "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
           "evidence": [
@@ -921,7 +971,8 @@
           "reasoning": "Stretches of continuous audiobook speech are heard as a whole."
         },
         {
-          "part": "rule study_instruction",
+          "part": "rule",
+          "name": "study_instruction",
           "proposed": "attend_cued_source",
           "description": "The player is cued on each trial to take in only one of several sources heard or shown at the same time (one talker of two, one story of two), and the later test is about that source only; study_instruction has no value for taking in one source out of several.",
           "evidence": [
@@ -934,7 +985,8 @@
           "reasoning": "On each trial the participant is told which of two stories to follow."
         },
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "content_question",
           "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
           "evidence": [
@@ -987,7 +1039,7 @@
             "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
           }
         ],
-        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_test when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively with report_after comprehension_question. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction (nearest, see not_in_vocabulary). The design is that of the diotic experiment with one story in each ear and three questions instead of two."
+        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_test when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction (nearest, see not_in_vocabulary). The design is that of the diotic experiment with one story in each ear and three questions instead of two."
       },
       "rules": {
         "cycles": {
@@ -1002,13 +1054,6 @@
             }
           ],
           "reasoning": "Each 64-s segment is played twice, once attended and once ignored, and tested after each play; it is studied as the attended story once, so the answer is one. The paper says that the repeat is for counterbalancing."
-        },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is asked; the participant is told whether the answers were right."
         },
         "interval_filler": {
           "value": "nothing",
@@ -1102,6 +1147,72 @@
           "reasoning": "Multiple-choice questions about the story follow each trial. forced_choice is the nearest value: the alternatives are answers about the story, not studied items. See not_in_vocabulary. The paper does not give the form of the three questions of this experiment; it says the design was the same as Experiment 1."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experiment 2, Experimental design",
+                "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial. Subjects also responded to three questions instead of two."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experiment 2, Experimental design",
+                "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+              }
+            ],
+            "reasoning": "The paper gives the form of the questions only for the first experiment and says that the design was the same."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experiment 2, Experimental design",
+                "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial. Subjects also responded to three questions instead of two."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experiment 2, Experimental design",
+                "quote": "The experimental design for this experiment was the same as the diotic experiment except different sounds were presented to each ear."
+              }
+            ],
+            "reasoning": "The design is that of the first experiment, where the questions come at the end of the trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experiment 2, Experimental design",
+                "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial. Subjects also responded to three questions instead of two."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experiment 1, Experimental design",
+                "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
+              }
+            ],
+            "reasoning": "The questions follow every trial and the participant is shown the score, so the participant knows that questions come."
+          },
+          "note": "Three questions after each trial of 64 seconds."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1575,7 +1686,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_language_comprehension (also experience_passively with report_after comprehension_question), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening). Here the two talkers come to separate ears. Recoded 2026-12-18 from experience_passively with report_after comprehension_question to study_then_test (provisional)."
+        "note": "No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_language_comprehension (also study_then_test, with a question about each sentence), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening). Here the two talkers come to separate ears. Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_test (provisional)."
       },
       "processes": [
         {
@@ -1630,7 +1741,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule studied_material",
+          "part": "rule",
+          "name": "studied_material",
           "proposed": "continuous_episode",
           "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
           "evidence": [
@@ -1643,7 +1755,8 @@
           "reasoning": "Stretches of continuous audiobook speech are heard as a whole."
         },
         {
-          "part": "rule study_instruction",
+          "part": "rule",
+          "name": "study_instruction",
           "proposed": "attend_cued_source",
           "description": "The player is cued on each trial to take in only one of several sources heard or shown at the same time (one talker of two, one story of two), and the later test is about that source only; study_instruction has no value for taking in one source out of several.",
           "evidence": [
@@ -1656,7 +1769,8 @@
           "reasoning": "On each trial the participant is told which of two stories to follow."
         },
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "content_question",
           "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
           "evidence": [
@@ -1697,6 +1811,16 @@
             "source": "paper",
             "where": "Methods, Experiment 3, Experimental design",
             "quote": "To prevent subjects from becoming engaged by the stimuli, subjects were given access to a computer connected to the internet and allowed to distract themselves by watching silent, captioned videos of their choosing or by reading a book they brought with them."
+          },
+          {
+            "source": "paper",
+            "where": "Results, Explaining recent contradictory results",
+            "quote": "We conducted a passive listening experiment to test this possibility using the same stimuli and analysis methods described in Forte and colleagues, but providing no task instructions, instead allowing subjects to watch captioned silent videos of their choice or read quietly."
+          },
+          {
+            "source": "paper",
+            "where": "Discussion, Addressing incongruity with recent studies also using natural speech",
+            "quote": "Third, subjects were not given any information about what the stories would be, or even that there were two different stories from each narrator being presented."
           }
         ],
         "reasoning": "Speech is delivered while the participant is told to ignore it, nothing is judged or reported, and the measure is the response to the speech. Stimulation delivered with no task is Experience passively."
@@ -1714,26 +1838,9 @@
             }
           ],
           "reasoning": "The participant is told to ignore all the sounds, which is the value none."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Explaining recent contradictory results",
-              "quote": "We conducted a passive listening experiment to test this possibility using the same stimuli and analysis methods described in Forte and colleagues, but providing no task instructions, instead allowing subjects to watch captioned silent videos of their choice or read quietly."
-            },
-            {
-              "source": "paper",
-              "where": "Discussion, Addressing incongruity with recent studies also using natural speech",
-              "quote": "Third, subjects were not given any information about what the stories would be, or even that there were two different stories from each narrator being presented."
-            }
-          ],
-          "reasoning": "No task instructions were given and nothing about the stories is said to have been asked."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2079,7 +2186,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Nearest is hedtsk_mismatch_negativity, which has the same rule answers (instruction none, report_after none) and the same distraction by a silent video or a book, but its inclusion test needs a repeated standard sound occasionally replaced by a deviant; here two continuous stories are played and the response to their speech is measured. No catalog task is passive exposure to continuous speech."
+        "note": "Nearest is hedtsk_mismatch_negativity, which has the same rule answer (instruction none), also asks for nothing, and the same distraction by a silent video or a book, but its inclusion test needs a repeated standard sound occasionally replaced by a deviant; here two continuous stories are played and the response to their speech is measured. No catalog task is passive exposure to continuous speech."
       },
       "processes": [
         {
@@ -2123,6 +2230,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

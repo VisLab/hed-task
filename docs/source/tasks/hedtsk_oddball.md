@@ -78,6 +78,7 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, asked later; the player is told beforehand. The rare tones are counted silently and the total is reported at the end.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
@@ -89,10 +90,12 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 * - <span id="variation-cpt-with-emotional-distractors"></span>CPT with Emotional Distractors
   - The participant detects a rare target letter in a stream of letters. Emotional pictures or faces appear in the background or between the letters and are to be ignored.
@@ -101,12 +104,14 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
 * - <span id="variation-cross-modal-oddball"></span>Cross-Modal Oddball
   - The common and the rare events come in different senses, for example tones common and flashes rare, or the stream mixes tones and shapes. The participant presses a key for the rare events in either sense.
@@ -114,6 +119,7 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -125,6 +131,7 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -136,6 +143,7 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -149,7 +157,9 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
 * - <span id="variation-mackworth-clock"></span>Mackworth Clock
   - A clock hand advances in regular steps and sometimes takes a double step. The participant presses a key only for the double step.
@@ -157,10 +167,12 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-continuous">continuous</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+    - Settings: <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
 * - <span id="variation-roving-paradigm"></span>Roving Paradigm
   - A tone is repeated several times and is then replaced by a different tone, which is repeated in its turn and becomes the new standard. The participant detects the change from the tone before.
@@ -169,6 +181,7 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -180,6 +193,7 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention), [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture), [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
 * - <span id="variation-three-stimulus-novelty-oddball"></span>Three-Stimulus Novelty Oddball
@@ -188,6 +202,7 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -201,10 +216,12 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Settings: <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
     - Also engages: [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition), [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
 * - <span id="variation-visual-oddball"></span>Visual Oddball
   - Shapes or letters appear one at a time on a screen, one kind on most trials and another kind on a minority. The participant presses a key for the rare kind.
@@ -212,6 +229,7 @@ The forms of the task that studies use, each described in full.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
     - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -225,13 +243,13 @@ The forms of the task that studies use, each described in full.
 - [Cavanagh and Castellanos (2016)](../papers/cavanagh_2016_identification_canonical_neural.md), Oddball task (exemplar task): the variant "Active Counting vs. Button-Press Response"; 3 differences (draft model)
 - [Cavanagh et al. (2019)](../papers/cavanagh_2019_erps_predict_symptomatic.md), Three-stimulus auditory oddball (dataset label ThreeStimAuditoryOddball): the variant "Active Counting vs. Button-Press Response"; 2 differences (draft model)
 - [Clark and Hillyard (1996)](../papers/clark_1996_spatial_selective_attention.md), Sustained spatial attention to one of two checkerboard locations, rare-target detection (attend-left and attend-right runs): new variant; 3 differences (draft model)
-- [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), P300 speller with four-letter and five-letter words (P3004L, P3005L): new variant; 5 differences (draft model)
+- [Guttmann-Flury et al. (2025)](../papers/guttmann_flury_2025_dataset_combining_eeg.md), P300 speller with four-letter and five-letter words (P3004L, P3005L): new variant; 7 differences (draft model)
 - [Hajcak et al. (2005)](../papers/hajcak_2005_brain_potentials_associated.md), Visual oddball counting task (Experiment 2 control, footnote 2): the variant "Active Counting vs. Button-Press Response"; 4 differences (draft model)
-- [Huang et al. (2022)](../papers/huang_2022_m3cv_multi_subject.md), Visual oddball, counting red squares (dataset label p300): new variant; 3 differences (draft model)
+- [Huang et al. (2022)](../papers/huang_2022_m3cv_multi_subject.md), Visual oddball, counting red squares (dataset label p300): new variant; 5 differences (draft model)
 - [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Active visual oddball: new variant; 2 differences (draft model)
 - [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Active visual oddball: new variant; 2 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), P3: new variant; 2 differences (draft model)
-- [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), ERP speller paradigm: new variant; 4 differences (draft model)
+- [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), ERP speller paradigm: new variant; 7 differences (draft model)
 - [Liebherr et al. (2021)](../papers/liebherr_2021_eeg_behavioral_correlates.md), Auditory oddball, Count task (deviants counted, in Lab, Field and Campus): new variant of the variant "Active Counting vs. Button-Press Response"; 3 differences (draft model)
 - [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Three-stimulus oddball task (dataset label oddball): base form; 0 differences (draft model)
 - [Reed et al. (2022)](../papers/reed_2022_selective_contributions_executive.md), visual oddball: new variant; 2 differences (draft model)

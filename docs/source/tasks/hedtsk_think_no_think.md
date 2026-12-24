@@ -73,6 +73,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-emotional-tnt"></span>Emotional TNT
   - Participants learn pairs of unpleasant or neutral words, or of faces and disturbing scenes, and then try to recall or to suppress the partners when shown the cues.
   - - Compares: Suppression-induced forgetting of negative pairs against neutral pairs.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
@@ -80,11 +81,14 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-tnt-with-intrusion-reporting"></span>TNT with Intrusion Reporting
   - Participants learn word pairs and then see cues marked to recall the partner or to suppress it. After each suppression trial they report whether the partner came to mind anyway.
   - - Compares: Suppression trials on which the partner intruded against those on which it did not, and recall of suppressed against baseline pairs.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
+    - <a href="vocabulary.html#answer-label-own-state">Own state</a>: one of a set of categories, on each item; the player is told beforehand. Whether the partner came to mind, asked after each suppression trial.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Also engages: [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 * - <span id="variation-word-pair-think-no-think"></span>Word-Pair Think/No-Think
   - Participants learn pairs of words, then see the cue words one at a time, each marked to recall its partner or to keep it from coming to mind, over several repetitions. They are then tested on every pair, including pairs that were never shown in the second phase.
   - - Compares: Recall of suppressed partners against partners of pairs that were not shown.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
 ```
 

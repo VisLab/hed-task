@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Peterson, S. M., & Ferris, D. P. (2018). Differentiation in theta and beta electrocortical activity between visual and physical perturbations to walking and standing balance. eNeuro, 5(4), e0207-18.2018.",
     "doi": "10.1523/ENEURO.0207-18.2018",
@@ -197,6 +197,7 @@
           "reasoning": "Balance is disturbed by a pull at the waist or by a rotation of the view, and the participant corrects."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

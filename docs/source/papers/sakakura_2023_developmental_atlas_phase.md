@@ -10,7 +10,7 @@ Sakakura, K., Kuroda, N., Sonoda, M., Mitsuhashi, T., Firestone, E., Luat, A. F.
 
 **Datasets:** NEMAR [on004551](https://nemar.org/dataexplorer/detail?dataset_id=on004551); OpenNeuro [ds004551](https://openneuro.org/datasets/ds004551)
 
-**Model file:** `data/paper_models/sakakura_2023_developmental_atlas_phase.json` (template version 0.7)
+**Model file:** `data/paper_models/sakakura_2023_developmental_atlas_phase.json` (template version 0.9)
 
 **Sources:**
 
@@ -52,6 +52,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-be-observed">Be observed</a> | inferred | Methods, Extraoperative video-iEEG: "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz"<br>Methods, Patients: "iEEG contained an artifact-free 20 min slow-wave sleep epoch at least two hours apart from clinical seizure events"<br>Discussion: "Conversely, our study did not provide any of the participating patients with a pre-sleep visual task or a post-sleep behavioral test."<br>The recording is clinical bedside monitoring in which the patient sleeps; the study gave no task before or after sleep, delivered no stimulus and gave no instruction to keep a state, and the slow-wave sleep epoch was picked from the record afterwards by visual inspection. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a> | inferred | Discussion: "Conversely, our study did not provide any of the participating patients with a pre-sleep visual task or a post-sleep behavioral test."<br>Nothing is won or lost and nothing is asked of the sleeping patient; there is nothing to try for, which is nothing_asked. |
 | Phases | none | inferred | The analysed epoch is one continuous stretch of sleep; no phase of the vocabulary applies. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | inferred | Methods, Extraoperative video-iEEG: "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz"<br>Methods, Identification of slow-wave sleep: "and analyzed the earliest available, artifact-free, 20 min slow-wave sleep iEEG epochs that were at least 2 ho apart from ictal events"<br>The iEEG is recorded without break for days and the analysed 20 minutes are one continuous epoch with no trials; the 30-second epochs are units of the sleep check, not trials. |

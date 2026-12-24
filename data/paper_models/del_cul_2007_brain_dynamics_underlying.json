@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Del Cul, A., Baillet, S., & Dehaene, S. (2007). Brain dynamics underlying the nonlinear threshold for access to consciousness. PLoS Biology, 5(10), e260.",
     "doi": "10.1371/journal.pbio.0050260",
@@ -66,7 +66,7 @@
   "tasks": [
     {
       "task_label": "Masked digit: comparison with 5, then subjective visibility rating",
-      "experiment": "The only experiment of the paper: one task, run with EEG. On every trial two responses follow the same masked digit, an objective one (comparison with 5) and a subjective one (visibility rating); the rating is an extra answer of the main game and is described in the notes.",
+      "experiment": "The only experiment of the paper: one task, run with EEG. On every trial two responses follow the same masked digit, an objective one (comparison with 5) and a subjective one (visibility rating); the rating is an extra answer, in the list of answers.",
       "dataset_tasks": [],
       "summary": "A digit (1, 4, 6 or 9) flashes for 16 ms at one of four places around a fixation cross and is followed, after a delay of 16 to 100 ms, by a mask of four letters (M, M, E, E) around its place; on some trials only the mask appears. After a short wait the participant presses a key to say whether the digit was smaller or larger than 5, then moves a cursor along a bar from 'not seen' to 'maximal visibility' to say how well the digit was seen.",
       "game_type": {
@@ -80,7 +80,7 @@
             "quote": "Following each such stimulus, subjects performed two consecutive tasks: (1) forced-choice comparison of the target numeral with the numeral 5 and (2) evaluation of subjective target visibility using a continuous scale labelled ‘‘not seen’’ at left and ‘‘maximal visibility’’ at right."
           }
         ],
-        "reasoning": "The objective task applies an instructed rule (smaller or larger than 5) to the stimulus just shown, and its answer can be scored, so it is Respond under a rule. The visibility rating that follows on the same trial is an extra answer of this game, not a second game; the rating is described in the notes as Extra answer (clarity_of_own_perception)."
+        "reasoning": "The objective task applies an instructed rule (smaller or larger than 5) to the stimulus just shown, and its answer can be scored, so it is Respond under a rule. The visibility rating that follows on the same trial is an extra answer of this game, not a second game; the rating is in the list of answers as clarity_of_own_perception."
       },
       "rules": {
         "competitor": {
@@ -206,6 +206,142 @@
           "reasoning": "The comparison is asked after every stimulus, and a digit is present on 512 of the 592 trials (about 86%), so the target is not rare."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 2 caption",
+                "quote": "forced-choice comparison of the target numeral with the numeral 5"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Design and procedure",
+                "quote": "The stimuli (the numerals 1, 4, 6, or 9) were presented on a black background at the center of the computer screen using E-Prime software."
+              }
+            ],
+            "reasoning": "None of the four digits is 5, so the answer is smaller or larger."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 2 caption",
+                "quote": "forced-choice comparison of the target numeral with the numeral 5"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Design and procedure",
+                "quote": "The stimuli (the numerals 1, 4, 6, or 9) were presented on a black background at the center of the computer screen using E-Prime software."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 2 caption",
+                "quote": "Following each such stimulus, subjects performed two consecutive tasks: (1) forced-choice comparison of the target numeral with the numeral 5 and (2) evaluation of subjective target visibility"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Design and procedure",
+                "quote": "The experiment began with an explanation of the task and a visualization of the displays sequence."
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 2 caption",
+                "quote": "Following each such stimulus, subjects performed two consecutive tasks: (1) forced-choice comparison of the target numeral with the numeral 5 and (2) evaluation of subjective target visibility using a continuous scale labelled ‘‘not seen’’ at left and ‘‘maximal visibility’’ at right."
+              }
+            ],
+            "reasoning": "The task was explained and trained first; the paper does not quote the instruction for the comparison."
+          },
+          "note": ""
+        },
+        {
+          "clarity_of_own_perception": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Design and procedure",
+                "quote": "Then, the subject evaluated the subjective visibility of the target on a continuous scale"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Design and procedure",
+                "quote": "The cursor, a vertical rectangle (1.28 3 28), could take 21 contiguous positions on the scale"
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 2 caption",
+                "quote": "Following each such stimulus, subjects performed two consecutive tasks: (1) forced-choice comparison of the target numeral with the numeral 5 and (2) evaluation of subjective target visibility using a continuous scale labelled ‘‘not seen’’ at left and ‘‘maximal visibility’’ at right."
+              }
+            ],
+            "reasoning": "The paper calls the scale continuous, and the participant sees a bar without steps. The cursor moves over it in 21 small steps, which would also allow an ordered scale of 21."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 2 caption",
+                "quote": "Following each such stimulus, subjects performed two consecutive tasks: (1) forced-choice comparison of the target numeral with the numeral 5 and (2) evaluation of subjective target visibility"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Design and procedure",
+                "quote": "Then, the subject evaluated the subjective visibility of the target on a continuous scale"
+              }
+            ],
+            "reasoning": "The rating follows the comparison on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Design and procedure",
+                "quote": "labeled ‘‘not seen’’ at left and ‘‘maximal visibility’’ at right, which participants were instructed to use in order to rate the visibility of the prime as finely and coherently as possible, without time pressure. Subjects moved a cursor on the scale by pressing two designated keys on the answer box, and then validated their choice by pressing a third key."
+              }
+            ],
+            "reasoning": "The instructions say how to use the scale."
+          },
+          "note": "How well the digit was seen, on a bar with 21 cursor positions, also on trials with no digit."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -462,25 +598,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (comparison with 5); 21 cursor positions on the visibility scale",
-          "unit": "response options",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Design and procedure",
-              "quote": "The cursor, a vertical rectangle (1.28 3 28), could take 21 contiguous positions on the scale"
-            },
-            {
-              "source": "paper",
-              "where": "Fig. 2 caption",
-              "quote": "forced-choice comparison of the target numeral with the numeral 5"
-            }
-          ],
-          "reasoning": "The 21 positions are stated; two alternatives for the comparison (smaller or larger) follow from the digits used, none of which is 5."
         }
       ],
       "material": "Single digits (1, 4, 6, 9) flashed for 16 ms at one of four parafoveal places, each followed by a mask of four letters (two M's and two E's) placed around the digit's place, on a black background on a 60-Hz screen; a horizontal visibility scale with a cursor for the rating.",
@@ -771,14 +888,15 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an extra answer of the main game, and the rules cannot say it, so the model does not say that the rating is graded in 21 steps or that it is also given on trials with no digit; both are only in the notes and the procedure.",
-      "notes": "Not stated in the paper: which keys gave the comparison answer and whether a prompt asked for it; any deadline for the comparison; what participants were told to do for the comparison when no digit was seen or there was none; feedback; the time from the converging dots to the digit and between trials; viewing distance and the sizes of the digits and mask letters; blocks and breaks; the length of the training; payment; whether the participants were told that some trials had no digit. The Methods call the target 'prime' twice ('between the onset of the prime and the onset of the target', 'rate the visibility of the prime'), apparently carried over from earlier work; the model reads both as the target digit. The Methods say four moving dots converge to the fixation cross, while the Fig. 2 caption says the gray dots in the figure were not presented; the model takes the dots to be an animation that ends at the cross. The sizes of the scale and cursor are garbled in the extracted text. Timing: stimulus duration 16 ms (target digit; a blank screen of the same duration on mask-only trials); stimulus duration 250 ms (mask); onset to onset 16, 33, 50, 66, 83 or 100 ms (target to mask); response held back 800 ms (before the comparison response). Extra answer (clarity_of_own_perception): After the comparison on every trial, including mask-only trials, the participant rates how visible the digit was on a horizontal bar labeled 'not seen' at left and 'maximal visibility' at right, moving a cursor that starts at a random place over 21 positions with two keys and confirming with a third, without time pressure. The rating has no correct answer; ratings above 25% of the scale are counted as seen, and the proportion of seen trials by SOA gives the subjective threshold.",
+      "game_model_limits": "The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an extra answer, in the list of answers. Its form is given as continuous; that the cursor has 21 positions, and that the rating is also given on trials with no digit, is only in the note of that line.",
+      "notes": "Not stated in the paper: which keys gave the comparison answer and whether a prompt asked for it; any deadline for the comparison; what participants were told to do for the comparison when no digit was seen or there was none; feedback; the time from the converging dots to the digit and between trials; viewing distance and the sizes of the digits and mask letters; blocks and breaks; the length of the training; payment; whether the participants were told that some trials had no digit. The Methods call the target 'prime' twice ('between the onset of the prime and the onset of the target', 'rate the visibility of the prime'), apparently carried over from earlier work; the model reads both as the target digit. The Methods say four moving dots converge to the fixation cross, while the Fig. 2 caption says the gray dots in the figure were not presented; the model takes the dots to be an animation that ends at the cross. The sizes of the scale and cursor are garbled in the extracted text. Timing: stimulus duration 16 ms (target digit; a blank screen of the same duration on mask-only trials); stimulus duration 250 ms (mask); onset to onset 16, 33, 50, 66, 83 or 100 ms (target to mask); response held back 800 ms (before the comparison response). The visibility rating (in the list of answers as clarity_of_own_perception): After the comparison on every trial, including mask-only trials, the participant rates how visible the digit was on a horizontal bar labeled 'not seen' at left and 'maximal visibility' at right, moving a cursor that starts at a random place over 21 positions with two keys and confirming with a third, without time pressure. The rating has no correct answer; ratings above 25% of the scale are counted as seen, and the proportion of seen trials by SOA gives the subjective threshold.",
       "combined_with": []
     }
   ]

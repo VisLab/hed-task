@@ -12,7 +12,7 @@ of memberships {family_id | category_id, role, confidence, rationale}. Exactly o
 vocabularies (data/task_family_defs.tsv, the `categories` array) are unchanged.
 
 The fifteen `review` rows of the TSV are read as follows (plan: .status/plans/
-family_membership.md, section 2, checked by Kay): where the rationale names an alternative
+family_membership.md, section 2): where the rationale names an alternative
 family, the task gets a secondary membership in it with confidence `review` and the
 rationale, and the primary is reset to `high`; where the rationale states a doubt with no
 alternative, the primary keeps `review` and the rationale.

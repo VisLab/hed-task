@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Liu, B., Wang, Y., Gao, X., & Chen, X. (2022). eldBETA: A Large Eldercare-oriented Benchmark Database of SSVEP-BCI for the Aging Population. Scientific Data, 9, 252.",
     "doi": "10.1038/s41597-022-01372-9",
@@ -271,6 +271,78 @@
           "reasoning": "Every trial has a target, and each of the nine squares is the target once per block."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental procedure",
+                "quote": "Then all targets started to flicker simultaneously for 5 s and participants were instructed to gaze at the center of the target."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental procedure",
+                "quote": "In this study, a 9-target brain speller of SSVEP-BCI was developed for the elder participants."
+              }
+            ],
+            "reasoning": "One of nine places is looked at on every trial."
+          },
+          "options": {
+            "value": "9",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental procedure",
+                "quote": "Then all targets started to flicker simultaneously for 5 s and participants were instructed to gaze at the center of the target."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental procedure",
+                "quote": "In this study, a 9-target brain speller of SSVEP-BCI was developed for the elder participants."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental procedure",
+                "quote": "Then all targets started to flicker simultaneously for 5 s and participants were instructed to gaze at the center of the target."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental procedure",
+                "quote": "In this study, a 9-target brain speller of SSVEP-BCI was developed for the elder participants."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental procedure",
+                "quote": "Then all targets started to flicker simultaneously for 5 s and participants were instructed to gaze at the center of the target."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "The answer is given by looking at the marked square."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -498,25 +570,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "9",
-          "unit": "targets in a 3 by 3 grid",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental procedure",
-              "quote": "In this study, a 9-target brain speller of SSVEP-BCI was developed for the elder participants."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Brain speller",
-              "quote": "the 9 targets were aligned in a 3 × 3 matrix, which was visually presented on the screen of"
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "stimulus_frequency",
           "value": "8 to 12 in steps of 0.5 (one frequency per square)",
@@ -882,7 +935,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "setting stimulus_phase",
+          "part": "setting",
+          "name": "stimulus_phase",
           "proposed": "stimulus_phase",
           "description": "The starting phase of a periodic stimulus, or the phase offset between periodic stimuli shown together, when the study sets it: the joint frequency and phase coding of an SSVEP speller (eldBETA, BETA, the Tsinghua benchmark), or phase-shifted amplitude-modulated tones in an auditory steady-state study. It is the companion of stimulus_frequency. No candidate in data/vocabulary_candidates.json mentions phase.",
           "evidence": [

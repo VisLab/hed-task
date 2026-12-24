@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Hajcak, G., Moser, J. S., Holroyd, C. B., & Simons, R. F. (2006). The feedback-related negativity reflects the binary evaluation of good versus bad outcomes. Biological Psychology, 71(2), 148-154.",
     "doi": "10.1016/j.biopsycho.2005.04.001",
@@ -231,6 +231,83 @@
           "reasoning": "The outcome does not depend on the door chosen, so nothing is traded against anything; no value of the rule applies. See not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Subjects were instructed to press the left and right ‘ctrl’ and ‘alt’ keys to select a door."
+              }
+            ],
+            "reasoning": "The participant picks one of four doors."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Subjects were instructed to press the left and right ‘ctrl’ and ‘alt’ keys to select a door."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Subjects were instructed to press the left and right ‘ctrl’ and ‘alt’ keys to select a door."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Subjects were instructed to press the left and right ‘ctrl’ and ‘alt’ keys to select a door."
+              }
+            ],
+            "reasoning": "The instructions ask for the choice."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -503,20 +580,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "4",
-          "unit": "doors",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "reward_magnitude",
           "value": "+0.25, +0.05, -0.05, -0.25",
@@ -852,7 +915,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule option_set",
+          "part": "rule",
+          "name": "option_set",
           "proposed": "equivalent_options",
           "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four or five doors; the doors and balloons of hajcak_2005_brain_potentials_associated fall in it under the same name). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -870,7 +934,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule tradeoff",
+          "part": "rule",
+          "name": "tradeoff",
           "proposed": "none_outcome_random",
           "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of hajcak_2005_brain_potentials_associated; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -1026,6 +1091,83 @@
           "reasoning": "The outcome does not depend on the door chosen, so nothing is traded against anything; no value of the rule applies. See not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, introduction",
+                "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task and procedure",
+                "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+              }
+            ],
+            "reasoning": "The participant picks one of five doors."
+          },
+          "options": {
+            "value": "5",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, introduction",
+                "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task and procedure",
+                "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, introduction",
+                "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task and procedure",
+                "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment 2, Method, Task and procedure",
+                "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment 1, Method, Task",
+                "quote": "Subjects were instructed to press the left and right ‘ctrl’ and ‘alt’ keys to select a door."
+              }
+            ],
+            "reasoning": "The procedure is that of the first experiment, whose instructions ask for the choice."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1335,20 +1477,6 @@
       },
       "settings": [
         {
-          "setting": "number_of_alternatives",
-          "value": "5",
-          "unit": "doors",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, introduction",
-              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "setting": "reward_magnitude",
           "value": "+0.25, +0.05, -0.05, -0.25, 0",
           "unit": "US dollars per trial",
@@ -1647,7 +1775,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule option_set",
+          "part": "rule",
+          "name": "option_set",
           "proposed": "equivalent_options",
           "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four or five doors; the doors and balloons of hajcak_2005_brain_potentials_associated fall in it under the same name). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [
@@ -1665,7 +1794,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule tradeoff",
+          "part": "rule",
+          "name": "tradeoff",
           "proposed": "none_outcome_random",
           "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of hajcak_2005_brain_potentials_associated; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
           "evidence": [

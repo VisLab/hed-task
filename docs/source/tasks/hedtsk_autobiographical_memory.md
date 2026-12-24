@@ -66,6 +66,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Memory for personal facts against memory for incidents, in each of the three life periods.
     - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event-or-fact">event or fact</a>
     - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-required">required</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -75,6 +76,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Specific events against general or missing ones, for positive against negative cue words.
     - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
     - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-required">required</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
@@ -84,6 +86,8 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Specific memories against general ones, and recent memories against remote ones.
     - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
     - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not required</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The memory, described aloud.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The date of the memory.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
@@ -92,6 +96,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Memories cued by smells against memories cued by words.
     - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
     - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not required</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-olfactory">olfactory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-odor">odor</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
@@ -101,6 +106,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Memories cued by stems that name one kind of event against stems that name another, in specificity and detail.
     - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
     - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not required</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
@@ -108,7 +114,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 4 differences (draft model)
+- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 7 differences (draft model)
 
 ## Key references
 

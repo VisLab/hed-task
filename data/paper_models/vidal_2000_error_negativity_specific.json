@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Vidal, F., Hasbroucq, T., Grapperon, J., & Bonnet, M. (2000). Is the \u2018error negativity\u2019 specific to errors? Biological Psychology, 51(2-3), 109-128.",
     "doi": "10.1016/S0301-0511(99)00032-0",
@@ -291,6 +291,68 @@
           "reasoning": "Two thirds of the trials call for a press; with withhold_on_some this is the go/no-go coding."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment I, 2.1.3 Experimental design",
+                "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+              }
+            ],
+            "reasoning": "The right thumb, the left thumb, or no press."
+          },
+          "options": {
+            "value": "3",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment I, 2.1.3 Experimental design",
+                "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment I, 2.1.3 Experimental design",
+                "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment I, 2.1.3 Experimental design",
+                "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment I, 2.1.4.1 Go trials",
+                "quote": "The subjects were asked to respond as fast as possible and to minimise errors."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "Right thumb, left thumb, or no press."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -537,20 +599,6 @@
             }
           ],
           "reasoning": "The share of no-go trials is the go/no-go ratio of the catalog's Go/No-Go Task."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "3 (right thumb, left thumb, no response)",
-          "unit": "responses",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment I, 2.1.3 Experimental design",
-              "quote": "Depending on the colour of the stimuli (the response signals) subjects had to press (go) either the right thumb, the left thumb, or (no go) neither."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "number_of_distinct_items",
@@ -1027,6 +1075,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1203,6 +1252,68 @@
           "reasoning": "Every word calls for a press."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.3 Task",
+                "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
+              }
+            ],
+            "reasoning": "The right thumb, the left thumb, or both thumbs."
+          },
+          "options": {
+            "value": "3",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.3 Task",
+                "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.3 Task",
+                "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.3 Task",
+                "quote": "As in experiment I, the subjects were asked to respond as fast as possible, and to minimise errors; they also were informed that in the case of errors, no correction was possible."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.3 Task",
+                "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "Right thumb, left thumb, or both thumbs."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1412,20 +1523,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "3 (right thumb, left thumb, both thumbs)",
-          "unit": "responses",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment II, 3.1.3 Task",
-              "quote": "Depending on the particular word that was presented, the subjects responded in a compatible manner with the right thumb, the left thumb, or both thumbs."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "number_of_distinct_items",
           "value": "3",
@@ -1742,6 +1839,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1918,6 +2016,83 @@
           "reasoning": "Ninety percent of trials call for the response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.4.2 Simple RT task",
+                "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.4.2 Simple RT task",
+                "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+              }
+            ],
+            "reasoning": "The response of the block or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.4.2 Simple RT task",
+                "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.4.2 Simple RT task",
+                "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.4.2 Simple RT task",
+                "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.4.2 Simple RT task",
+                "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.4.2 Simple RT task",
+                "quote": "Each block contained 10% \u2018catch\u2019 trials in which the word \u2018pie`ge\u2019 (\u2018trap\u2019 in French) was presented and the subjects had to give no response."
+              },
+              {
+                "source": "paper",
+                "where": "Experiment II, 3.1.4.2 Simple RT task",
+                "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": "The one response of the block (right thumb, left thumb or both thumbs), or no press."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2142,20 +2317,6 @@
               "source": "paper",
               "where": "Experiment II, 3.1.4.2 Simple RT task",
               "quote": "However, there was no uncertainty on the response to be given if required and the uncertainty on the requirement (response or no response) was still low: 10%."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "1 response per block (right thumb, left thumb or both thumbs by pair of blocks), or no response",
-          "unit": "responses",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment II, 3.1.4.2 Simple RT task",
-              "quote": "There were three pairs of blocks with 80 trials per block: in one pair, the response consisted of a right thumb key-press, in another pair, of a left thumb key-press, and in a third pair of joint, two thumb, key-press."
             }
           ],
           "reasoning": ""
@@ -2426,6 +2587,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Yang, H.-D., Van De Ville, D., & Schwartz, S. (2021). Reward biases spontaneous neural reactivation during sleep. Nature Communications, 12, 4162.",
     "doi": "10.1038/s41467-021-24357-5",
@@ -279,8 +279,8 @@
         "reasoning": "The participant must work out which face is the target from clues that each describe one feature, so the answer cannot be read off a stimulus by a rule. It is not navigate (the faces do not form a space to move through; the torch only reveals them) and not respond_to_rule (there is one answer per block, worked out across blocks)."
       },
       "rules": {
-        "answer_form": {
-          "value": "choose_among_options",
+        "what_is_produced": {
+          "value": "one_answer",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
@@ -290,7 +290,7 @@
               "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
             }
           ],
-          "reasoning": "The answer is a click on one of the 18 faces."
+          "reasoning": "One face is picked in each block."
         },
         "attempts": {
           "value": "try_and_feedback",
@@ -337,6 +337,68 @@
           "reasoning": "One face among the 18 candidates, found by ruling faces out with clues that each describe a feature."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Face game",
+                "quote": "In the face game, participants had to find one target face based on clues given, one by one, by a female presenter"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Face game",
+                "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
+              }
+            ],
+            "reasoning": "The face picked is the game's own answer. The answer is a click on one of the faces."
+          },
+          "options": {
+            "value": "18",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Face game",
+                "quote": "participants were instructed to explore the 18 different faces hidden on the top half of the screen using an MRI-compatible trackball (HH-TRK-1, Current Designs Inc., USA) to move a"
+              }
+            ],
+            "reasoning": "The participant clicks on one of the 18 faces on the screen. The paper does not say whether the presenter's face, which is the right one, is a nineteenth that can be clicked."
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Face game",
+                "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
+              }
+            ],
+            "reasoning": "One face is picked in each block, after its clue."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Timing and delivery of the tasks",
+                "quote": "Before the main scanning session, participants underwent a brief training on both tasks"
+              }
+            ],
+            "reasoning": "Both games were practised before the scan, so the participant knew that a face has to be picked."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -929,7 +991,7 @@
         "EEG (64-channel MRI-compatible cap, BrainAmp MR plus, 5000 Hz) with ECG, EOG and chin EMG, recorded simultaneously with fMRI"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The game type Solve a problem has no rule answers here, so the model does not say that the clues come one in each 60-s block, that the faces are hidden and are revealed one at a time with a torch moved by a trackball, or that the target is the presenter's own face and cannot be reached if the maze was won first; that is only in the procedure and the notes. The rigging is recorded only in the facet deception (result).",
+      "game_model_limits": "The rules of Solve a puzzle say that a hidden item is worked out by trying with feedback, but not that the clues come one in each 60-s block, that the faces are hidden and are revealed one at a time with a torch moved by a trackball, or that the target is the presenter's own face and cannot be reached if the maze was won first; that is only in the procedure and the notes. The rigging is recorded only in the facet deception (result).",
       "notes": "Not stated: the exact instructions, how the face chosen in a block is scored beyond the message, and what the participants were told about winning. The game is a cover for the reward manipulation: which game is won is effectively assigned (8 face winners and 10 maze winners among the 18 analysed). Supplementary Information holds the classifier details and Supplementary Fig. 2 the memory-test displays; it was not read. The dataset sidecar (task-game_run-1_events.json) has 11 trial_type levels (prepa_face, face_1, face_2, three rest_face parts, and the same for maze) and no level for the winning block, which the paper models as WIN-block and WIN-rest; the run-2 sidecar adds only that the win came at the end of run 2. The paper disagrees with itself on the target: the Results say it is one of the 18 faces, the Methods say it is the presenter's face and that the instructions never said it was one of the 18; the model follows the Methods. Timing: response deadline 15 s (after 40 s of exploration during which no face can be chosen); stimulus duration 5 s (feedback message)."
     },
     {
@@ -962,6 +1024,7 @@
         "reasoning": "The participant moves through a virtual space to reach a goal, the exit. It is not keep_control: there is no course to hold and no disturbance; the goal is a place."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1529,13 +1592,6 @@
           "evidence": [],
           "reasoning": "The faces were seen during one game and are tested once."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about one's own memory is described."
-        },
         "interval_filler": {
           "value": "sleep",
           "basis": "stated",
@@ -1637,6 +1693,57 @@
           "reasoning": "The participant says where each face was, by dragging it to one of the 18 places."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Delayed memory tests",
+                "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
+              }
+            ],
+            "reasoning": "The place given to each face is the answer of the test. Each face is dragged to one of the empty rectangles."
+          },
+          "options": {
+            "value": "18",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Delayed memory tests",
+                "quote": "Three points were attributed for the correct location (out of 18 possible locations), 1 point was given for a correct column (out of 6 possible columns), and 0.5 point for a correct row (out of 3 possible rows"
+              }
+            ],
+            "reasoning": "18 places, in 6 columns by 3 rows."
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Delayed memory tests",
+                "quote": "We assessed memory for elements from both games two days after the scanning phase, i.e., after one full recovery night."
+              }
+            ],
+            "reasoning": "The test comes two days after the game."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [],
+            "reasoning": "The paper does not say whether participants knew that memory for the faces' places would be tested."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1824,20 +1931,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "18 (6 columns by 3 rows)",
-          "unit": "locations",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Delayed memory tests",
-              "quote": "Three points were attributed for the correct location (out of 18 possible locations), 1 point was given for a correct column (out of 6 possible columns), and 0.5 point for a correct row (out of 3 possible rows"
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "The 18 faces of the face game and a 6-by-3 grid of empty rectangles at their original places.",
@@ -2017,7 +2110,8 @@
       "recording": [],
       "not_in_vocabulary": [
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "play_game",
           "description": "The material is taken in while playing a game with its own goal (here searching the faces for a target), and the test is about features of the game that were never set as material to learn (here where each face was).",
           "evidence": [
@@ -2062,6 +2156,7 @@
         "reasoning": "The participant moves through the maze to reach a goal, and the measure is how far along the path the participant got. study_then_test was considered, because the layout was learned two days earlier, but none of its test forms is a way-finding test, and the catalog places way-finding memory tests (the probe of the virtual water maze) under navigate."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2456,6 +2551,7 @@
         "reasoning": "The only instruction is to try to fall asleep; nothing is presented and nothing is reported, and what happened (wake and sleep stages) is labelled afterwards by scorers from the record. The definition of Hold a state puts sleep, a state that takes its own course, under Be observed, and the definition of nothing_asked says that being told to go to sleep does not make the task an instructed one. The session also holds wakefulness before sleep onset, but no instructed rest separate from the sleep instruction, so there is one entry."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2786,6 +2882,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

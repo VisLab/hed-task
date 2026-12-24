@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Hatlestad-Hall, C., Rygvold, T. W., & Andersson, S. (2022). BIDS-structured resting-state electroencephalography (EEG) data extracted from an experimental paradigm. Data in Brief, 45, 108647.",
     "doi": "10.1016/j.dib.2022.108647",
@@ -193,6 +193,7 @@
         "reasoning": "The participant is told to close the eyes and stay seated with them closed for four minutes, and that nothing will be seen or heard and no button pressed. Keeping that state is the whole job, which is Hold a state; it is instructed rest, not Be observed, and no fixation mark is involved, so it is not Fixate."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -607,6 +608,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

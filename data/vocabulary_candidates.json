@@ -96,7 +96,7 @@
       "seen_in": [
         "Body Ownership Illusion Task"
       ],
-      "promote_when": "Kay or the NEMAR review settles which measure is primary."
+      "promote_when": "The NEMAR review or a ruling settles which measure is primary."
     },
     {
       "candidate_id": "cand_boundary__self_paced_reading",
@@ -108,7 +108,7 @@
       "seen_in": [
         "Self-Paced Reading Task"
       ],
-      "promote_when": "Kay or the NEMAR review settles which measure is primary."
+      "promote_when": "The NEMAR review or a ruling settles which measure is primary."
     },
     {
       "candidate_id": "cand_boundary__sentence_comprehension",
@@ -120,7 +120,7 @@
       "seen_in": [
         "Sentence Comprehension Task"
       ],
-      "promote_when": "Kay or the NEMAR review settles which measure is primary."
+      "promote_when": "The NEMAR review or a ruling settles which measure is primary."
     },
     {
       "candidate_id": "cand_what__competition",
@@ -1170,14 +1170,14 @@
       "candidate_id": "cand_interact_with_agent__move_granularity__amount",
       "kind": "rule_value",
       "definition": "Amount. For Prisoner's Dilemma Task / Multiplayer/Public Goods Version.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the form `number` of the line `game_answer` says that the move is an amount.",
       "seen_in": [
         "Prisoner's Dilemma Task :: Continuous PD",
         "Prisoner's Dilemma Task :: Multiplayer/Public Goods Version"
       ],
-      "promote_when": "Used in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_interact_with_agent__move_order__single_move",
@@ -1640,121 +1640,121 @@
       "candidate_id": "cand_report_on_self__inserted_judgment__confidence_at_test",
       "kind": "rule_value",
       "definition": "Confidence at test. For Heartbeat Detection Task / Confidence-Accuracy Paradigm.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the label `confidence_in_own_answer` of the list of answers says it; the rule `inserted_judgment` left the vocabulary that day.",
       "seen_in": [
         "Heartbeat Detection Task :: Confidence-Accuracy Paradigm"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__prompt__clock",
       "kind": "rule_value",
       "definition": "A rotating clock hand to read off.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the form `continuous` of the line `game_answer`, whose definition names the clock position, says it.",
       "seen_in": [
         "Intentional Binding Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__prompt__cue_word",
       "kind": "rule_value",
       "definition": "A cue word.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `recall_from_life`, whose player is given a cue, and the `stimulus_type` value `words` together say it.",
       "seen_in": [
         "Autobiographical Memory Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__prompt__heartbeat_locked_tones",
       "kind": "rule_value",
       "definition": "Heartbeat locked tones. For Heartbeat Detection Task / Heartbeat Discrimination (Whitehead).",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the `answer_asked` value `compare_with_outside_signal` of `monitor_self`, whose definition names a tone in time with the signal of the body, says it.",
       "seen_in": [
         "Heartbeat Detection Task :: Heartbeat Discrimination (Whitehead)"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__prompt__items",
       "kind": "rule_value",
       "definition": "Questionnaire items.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `answer_questionnaire` says it: the items of a set questionnaire are what its player is given.",
       "seen_in": [
         "Take Questionnaire Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__action_effect_interval",
       "kind": "rule_value",
       "definition": "Action effect interval. For Intentional Binding Task / Interval Estimation Method.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the `rule_asks` value `estimate` of `respond_to_rule`, whose definition names a duration, says it.",
       "seen_in": [
         "Intentional Binding Task :: Interval Estimation Method"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__imagined_future_event",
       "kind": "rule_value",
       "definition": "Imagined future event. For Autobiographical Memory Task / Future Episodic Simulation.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `imagine_action` with the `imagined_action` value `thinking`, whose definition names an event, says it; the form is now the Episodic Future Thinking Task.",
       "seen_in": [
         "Autobiographical Memory Task :: Future Episodic Simulation"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__internal_bodily_event",
       "kind": "rule_value",
       "definition": "A bodily event, such as heartbeats.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `monitor_self` with the `attention_on` value `bodily_signal` says it.",
       "seen_in": [
         "Heartbeat Detection Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__personal_memory",
       "kind": "rule_value",
       "definition": "A memory from the player's own life.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `recall_from_life` says it.",
       "seen_in": [
         "Autobiographical Memory Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__questionnaire_item",
       "kind": "rule_value",
       "definition": "An answer to a questionnaire item.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the game type `answer_questionnaire` says it.",
       "seen_in": [
         "Take Questionnaire Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_report_on_self__report_of__time_of_observed_action",
@@ -1762,7 +1762,7 @@
       "definition": "Time of observed action. For Intentional Binding Task / Social Intentional Binding.",
       "status": "candidate",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "The game type `report_on_self` has left the vocabulary; the Intentional Binding Task is now `respond_to_rule`, where `rule_asks: estimate` says that a time is judged but nothing says that the action judged is another person's, so the candidate would be a value of a new rule there on whose action is judged.",
       "seen_in": [
         "Intentional Binding Task :: Social Intentional Binding"
       ],
@@ -1772,13 +1772,13 @@
       "candidate_id": "cand_report_on_self__report_of__time_of_own_action",
       "kind": "rule_value",
       "definition": "When the player acted, or when its effect came.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the `rule_asks` value `estimate` of `respond_to_rule`, whose definition names a time, says it.",
       "seen_in": [
         "Intentional Binding Task"
       ],
-      "promote_when": "The game type gains enough tasks for its rules to recur."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_respond_to_rule__competitor__contrasted",
@@ -1947,13 +1947,13 @@
       "candidate_id": "cand_respond_to_rule__rule_asks__rate",
       "kind": "rule_value",
       "definition": "Rate. For Facial Emotion Recognition Task / Dimensional Ratings.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the form `continuous` or `ordered_scale` of the line `game_answer` says that the answer is a rating, and the `rule_asks` value `evaluate` says what is asked.",
       "seen_in": [
         "Facial Emotion Recognition Task :: Dimensional Ratings"
       ],
-      "promote_when": "Used in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_respond_to_rule__rule_asks__choose",
@@ -1961,7 +1961,7 @@
       "definition": "Pick one or more of the items presented, by preference, where no answer is correct and nothing is paid (such as the products one intends to buy).",
       "status": "candidate",
       "issue": "single use",
-      "discussion": "Raised by Kay in step 13 of the datasets conversion (2026-12-21, 'D. provisional'): a pick by preference reads as a choice rather than an opinion. Until a second case, such a pick is coded evaluate, whose definition covers 'picking or ranking the preferred items among those presented'; if promoted, that wording moves out of evaluate and the tasks coded evaluate by picking are recoded. choose_for_payoff does not fit, because the options do not differ in what they pay.",
+      "discussion": "Raised in the datasets conversion (2026-12-21, provisional): a pick by preference reads as a choice rather than an opinion. Until a second case, such a pick is coded evaluate, whose definition covers 'picking or ranking the preferred items among those presented'; if promoted, that wording moves out of evaluate and the tasks coded evaluate by picking are recoded. choose_for_payoff does not fit, because the options do not differ in what they pay.",
       "seen_in": [
         "NEMAR on004588 (Neuma): selects the brochure products one intends to buy"
       ],
@@ -2070,7 +2070,7 @@
       "definition": "Pick from alternatives.",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: choose_among_options`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out.",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: choose_among_options`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. The rule `answer_form` left the vocabulary on 2026-12-23: picking from given options is now the form `categories` of the line `game_answer`.",
       "seen_in": [
         "False Belief Task :: Adult False Belief with Reaction Time",
         "False Belief Task :: Competitive False Belief (Deception)",
@@ -2084,7 +2084,7 @@
       "definition": "Draw a line through items in order.",
       "status": "candidate",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "The rule `answer_form` left the vocabulary on 2026-12-23: the candidate would now be a form of the line `game_answer`, a series of picks given in order, which the Trail Making Task writes as `categories` with a note.",
       "seen_in": [
         "Trail Making Task"
       ],
@@ -2096,7 +2096,7 @@
       "definition": "Gaze prediction. For False Belief Task / Anticipatory Looking.",
       "status": "candidate",
       "issue": "small game type",
-      "discussion": "",
+      "discussion": "The rule `answer_form` left the vocabulary on 2026-12-23: the candidate would now be a form of the line `game_answer`, an answer given by looking; today the form has an empty list, because nothing is asked of the player.",
       "seen_in": [
         "False Belief Task :: Anticipatory Looking"
       ],
@@ -2108,7 +2108,7 @@
       "definition": "Plan and make a sequence of moves.",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: move_sequence`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out.",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: move_sequence`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. The rule `answer_form` left the vocabulary on 2026-12-23: a series of moves is now the value `move_sequence` of the rule `what_is_produced`.",
       "seen_in": [
         "Tower of London Task"
       ],
@@ -2120,7 +2120,7 @@
       "definition": "Produce as many answers as possible.",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: many_answers`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out.",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: many_answers`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. The rule `answer_form` left the vocabulary on 2026-12-23: as many answers as possible is now the value `many_answers` of the rule `what_is_produced`.",
       "seen_in": [
         "Verbal Fluency Task"
       ],
@@ -2132,7 +2132,7 @@
       "definition": "Produce one word.",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: single_answer`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. That the answer is a word is material (stimulus_type), not the form of the answer.",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: single_answer`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. That the answer is a word is material (stimulus_type), not the form of the answer. The rule `answer_form` left the vocabulary on 2026-12-23: one word is now the value `one_answer` of the rule `what_is_produced`, with the form `free_response` of the line `game_answer`.",
       "seen_in": [
         "Remote Associates Task"
       ],
@@ -2144,7 +2144,7 @@
       "definition": "Propose and test. For Wason Selection Task / Wason 2-4-6 Task (Related).",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `attempts: try_and_feedback`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out.",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `attempts: try_and_feedback`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. The rule `answer_form` left the vocabulary on 2026-12-23: the value `try_and_feedback` of the rule `attempts` still says it, and what is proposed on each try is a line `game_answer` of its own.",
       "seen_in": [
         "Wason Selection Task :: Wason 2-4-6 Task (Related)"
       ],
@@ -2156,7 +2156,7 @@
       "definition": "Choose which cards to turn over.",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: choose_among_options`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. Choosing cards is choosing among the options given.",
+      "discussion": "Promoted on 2026-12-15 as the solve_problem rule value `answer_form: choose_among_options`, when solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. Choosing cards is choosing among the options given. The rule `answer_form` left the vocabulary on 2026-12-23: picking cards is now the form `categories` of the line `game_answer`; that more than one card may be picked is said only in its note.",
       "seen_in": [
         "Wason Selection Task"
       ],
@@ -2168,7 +2168,7 @@
       "definition": "Answer aloud.",
       "status": "rejected",
       "issue": "small game type",
-      "discussion": "Rejected on 2026-12-15: answering aloud is the response device (task_io_device microphone), not the form of the answer; solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day.",
+      "discussion": "Rejected on 2026-12-15: answering aloud is the response device (task_io_device microphone), not the form of the answer; solve_problem gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day. The rule `answer_form` left the vocabulary on 2026-12-23: an answer in the player's own words is now the form `free_response` of the line `game_answer`, and speaking is still the response device.",
       "seen_in": [
         "False Belief Task",
         "Trail Making Task :: Oral Trail Making Test"
@@ -2364,7 +2364,7 @@
       "definition": "Rate the chance of recognizing an item not recalled (feeling of knowing).",
       "status": "promoted",
       "issue": "single use",
-      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Feeling of knowing. Now `study_then_test.inserted_judgment: after_failed_recall` in task_game_defs.json.",
+      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Feeling of knowing. Now `study_then_test.inserted_judgment: after_failed_recall` in task_game_defs.json. The rule `inserted_judgment` left the vocabulary on 2026-12-23: a feeling of knowing is now a line `prediction_of_own_memory`, asked `answer_later`.",
       "seen_in": [
         "Feeling-of-Knowing Task"
       ],
@@ -2376,7 +2376,7 @@
       "definition": "Predict later memory while studying (judgment of learning).",
       "status": "promoted",
       "issue": "single use",
-      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Judgment of learning; without it the rule has only `none`. Now `study_then_test.inserted_judgment: at_study` in task_game_defs.json.",
+      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Judgment of learning; without it the rule has only `none`. Now `study_then_test.inserted_judgment: at_study` in task_game_defs.json. The rule `inserted_judgment` left the vocabulary on 2026-12-23: a judgment of learning is now a line `prediction_of_own_memory`, asked `answer_each_item`.",
       "seen_in": [
         "Judgment-of-Learning Task"
       ],
@@ -2388,7 +2388,7 @@
       "definition": "Before study. For Judgment-of-Learning Task / Pre-Study Judgment (Ease-of-Learning).",
       "status": "candidate",
       "issue": "single use",
-      "discussion": "",
+      "discussion": "The rule `inserted_judgment` left the vocabulary on 2026-12-23: the candidate would now be a value of the part `when`, for an answer asked before the material is studied, of a line `prediction_of_own_memory`.",
       "seen_in": [
         "Judgment-of-Learning Task :: Pre-Study Judgment (Ease-of-Learning)"
       ],
@@ -2398,13 +2398,13 @@
       "candidate_id": "cand_study_then_test__inserted_judgment__during_interval",
       "kind": "rule_value",
       "definition": "During interval. For Think/No-Think Task / TNT with Intrusion Reporting.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the line `own_state` with the form `categories`, asked `answer_each_item`, says whether the partner came to mind on a suppression trial; the rule `inserted_judgment` left the vocabulary that day.",
       "seen_in": [
         "Think/No-Think Task :: TNT with Intrusion Reporting"
       ],
-      "promote_when": "Used in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_study_then_test__interval_filler__active_tracking",
@@ -2626,13 +2626,13 @@
       "candidate_id": "cand_study_then_test__test_form__continuous_reproduction",
       "kind": "rule_value",
       "definition": "Continuous reproduction. For Change Detection Task / Continuous Report / Precision Task.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-23: the form `continuous` of the line `game_answer` says it.",
       "seen_in": [
         "Change Detection Task :: Continuous Report / Precision Task"
       ],
-      "promote_when": "Used in a second task."
+      "promote_when": ""
     },
     {
       "candidate_id": "cand_study_then_test__test_form__externalized_free_recall",
@@ -3610,9 +3610,9 @@
       "candidate_id": "cand_uncaptured__monetary_incentive_delay_task__passive_mid",
       "kind": "uncaptured_difference",
       "definition": "With no response the task leaves respond_to_rule altogether and becomes experience_passively (stream cue_outcome_pairings, instruction none, phases single, report_after none); a form change is not a rule setting.",
-      "status": "candidate",
+      "status": "rejected",
       "issue": "single use",
-      "discussion": "The cue and outcome are shown but the participant presses nothing, with wins and losses following a preset schedule.",
+      "discussion": "Rejected on 2026-12-23: the form Passive MID was removed from the catalog. No reference, paper model, dataset or Cognitive Atlas entry stood behind it, and a form with no response does not play the game of the Incentive Delay Task; cues followed by money whatever the participant does would be a form of the Pavlovian Conditioning Task. The form was described so: the cue and outcome are shown but the participant presses nothing, with wins and losses following a preset schedule.",
       "seen_in": [
         "Monetary Incentive Delay Task :: Passive MID"
       ],

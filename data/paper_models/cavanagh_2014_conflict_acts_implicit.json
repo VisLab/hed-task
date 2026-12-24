@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Cavanagh, J. F., Masters, S. E., Bath, K., & Frank, M. J. (2014). Conflict acts as an implicit cost in reinforcement learning. Nature Communications, 5, 5394.",
     "doi": "10.1038/ncomms6394",
@@ -369,6 +369,63 @@
           "reasoning": "Every stimulus calls for one of the two responses."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Study I participants and task",
+                "quote": "Participants were instructed to press the left game pad button when the stimulus was yellow and the right button when it was blue."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item. The choices of the testing phase are a combined game and get no line."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Study I participants and task",
+                "quote": "Participants were instructed to press the left game pad button when the stimulus was yellow and the right button when it was blue."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Study I participants and task",
+                "quote": "Participants were instructed to press the left game pad button when the stimulus was yellow and the right button when it was blue."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Results, Study I participants and task",
+                "quote": "Participants were instructed to press the left game pad button when the stimulus was yellow and the right button when it was blue."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -732,25 +789,6 @@
               "source": "paper",
               "where": "Results, Study I participants and task",
               "quote": "incongruent trials, whereas the ‘C’ stimulus was reinforced on 0% of the congruent trials and 100% of the incongruent trials."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "buttons",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Study I participants and task",
-              "quote": "Participants were instructed to press the left game pad button when the stimulus was yellow and the right button when it was blue."
-            },
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "In a subsequent testing phase, participants had to choose the ‘most rewarding’ stimulus in a two alternative forced-choice scenarios."
             }
           ],
           "reasoning": ""

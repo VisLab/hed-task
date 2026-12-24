@@ -639,7 +639,7 @@ Carretié, L., Hinojosa, J. A., Martín-Loeches, M., Mercado, F., & Tapia, M. (2
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: pictures; emotional aspect: emotional stimuli; social aspect: social stimuli; task io device: computer screen; trial structure: fixed time trials, interleaved trials
 - Not in the vocabulary (proposed): `stimulus_size` (setting stimulus_size)
-- Game model limits: The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). Respond under a rule has no rule for a report asked after the recording, so the ratings of the four pictures for valence, arousal, familiarity and complexity are said only in the procedure and the measurements.
+- Game model limits: The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). The ratings of the four pictures for valence, arousal, familiarity and complexity come after the recording has ended, so they are not in the list of answers; they are a part of the session, and in the procedure and the measurements.
 
 ## Seeing a masked or briefly shown target
 
@@ -689,7 +689,7 @@ Del Cul, A., Baillet, S., & Dehaene, S. (2007). Brain dynamics underlying the no
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: numbers, letters; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials
-- Game model limits: The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an extra answer of the main game, and the rules cannot say it, so the model does not say that the rating is graded in 21 steps or that it is also given on trials with no digit; both are only in the notes and the procedure.
+- Game model limits: The rule answers describe only the comparison with 5. The visibility rating, which gives the study its measure of what was seen, is an extra answer, in the list of answers. Its form is given as continuous; that the cursor has 21 positions, and that the rating is also given on trials with no digit, is only in the note of that line.
 
 ### Luck, Vogel and Shapiro (1996)
 
@@ -713,7 +713,7 @@ Luck, S. J., Vogel, E. K., & Shapiro, K. L. (1996). Word meanings can be accesse
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: words, letters, numbers, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, blocked trials, interleaved trials
 - Not in the vocabulary (proposed): `question_per_target_kind` (rule rule_asks); `serial_position` (setting serial_position)
-- Game model limits: Each trial asks two questions, whether the digit string is odd or even and whether the red word is related in meaning to the first word, and the model's rule_asks can hold only one, so it gives compare for the word (proposed value of the rule rule_asks: question_per_target_kind). The position of the digit string in the stream, the 7th or the 10th of 20 strings, is only in the settings (proposed value of the setting serial_position).
+- Game model limits: Each trial asks two questions, whether the digit string is odd or even and whether the red word is related in meaning to the first word, and the model's rule_asks can hold only one, so it gives compare for the word (proposed value of the rule rule_asks: question_per_target_kind); the list of answers has a line for each question. The position of the digit string in the stream, the 7th or the 10th of 20 strings, is only in the settings (proposed value of the setting serial_position).
 
 **Attentional blink task with semantic probe, control condition (ignore the first target)**
 
@@ -744,7 +744,7 @@ Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events under
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: rapid stream; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: words, letters, shapes; task io device: keys or buttons, computer screen; trial structure: self paced trials, blocked trials, interleaved trials
-- Game model limits: The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an extra answer of the main game, and the rules cannot say it, so the model does not say that the rating is graded in 21 steps or that the second target is absent on some trials; both are only in the notes, the procedure and the settings.
+- Game model limits: The rule answers describe only the question on the first target. The visibility rating of the second target, which is what the study measures, is an extra answer, in the list of answers. Its form is given as continuous; that the cursor has 21 positions is only in the note of that line, and that the second target is absent on some trials is only in that note, the procedure and the settings.
 
 **Attentional blink with subjective visibility rating, single task (rate T2 only)**
 
@@ -777,7 +777,7 @@ Vogel, E. K., & Machizawa, M. G. (2004). Neural activity predicts individual dif
 
 - Game type: Study, then be tested
 - Catalog: variant of [Change Detection Task](../tasks/hedtsk_change_detection.md), variant *Change Detection with Filtering*
-- Rules: cycles: one; inserted judgment: none; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: items (nearest value); study instruction: remember or forget by cue (nearest value); study job: view; test form: same changed
+- Rules: cycles: one; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: items (nearest value); study instruction: remember or forget by cue (nearest value); study job: view; test form: same changed
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: shapes, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials
 - Not in the vocabulary (proposed): `sample_array` (rule studied_material); `remember_cued_subset` (rule study_instruction)
@@ -801,7 +801,7 @@ Onton, J., Delorme, A., & Makeig, S. (2005). Frontal midline EEG dynamics during
 
 - Game type: Study, then be tested
 - Catalog: variant of [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), variant *Sternberg with Ignored Items*
-- Rules: cycles: one; inserted judgment: none; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: items; study job: view; test form: old new
+- Rules: cycles: one; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: items; study job: view; test form: old new
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual, auditory; stimulus type: letters, tones; task io device: keys or buttons, computer screen; trial structure: self paced trials, blocked trials; feedback: trial feedback
 - Not in the vocabulary (proposed): `remember_cued_subset` (rule study_instruction)
@@ -839,7 +839,7 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 **Differential classical conditioning with colored room lights and painful shock**
 
 - Game type: Undergo conditioning
-- Catalog: base form of [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md)
+- Catalog: new variant of [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md)
 - Rules: what is paired: cue against control; link told: not told
 - Motivators: incentive: outcome; sign: loss; earned by: nothing; what: aversive; real: paid
 - Phases: acquisition, extinction

@@ -57,6 +57,8 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. The first choice of the trial, between two options.
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. The second choice of the trial, between the two options that the first choice leads to.
 - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 - What: <a href="vocabulary.html#motivator-what-money">money</a>
 - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
@@ -95,7 +97,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Two-world reward learning task (dataset label rew): new variant; 6 differences (draft model)
+- [Wimmer et al. (2023)](../papers/wimmer_2023_distinct_replay_signatures.md), Two-world reward learning task (dataset label rew): new variant; 7 differences (draft model)
 
 ## Key references
 

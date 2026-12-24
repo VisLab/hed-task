@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Chae, V. J., Grootswagers, T., Bode, S., & Feuerriegel, D. (2026). An open dataset of human electroencephalographic and behavioural responses to food images. Scientific Data, 13, 1562.",
     "doi": "10.1038/s41597-026-07920-x",
@@ -203,7 +203,7 @@
             "quote": "For each participant, we split the trials according to the participants’ responses during the food categorisation task on healthiness and tastiness trials (Healthy versus Not-Healthy, Tasty versus Not-Tasty)."
           }
         ],
-        "reasoning": "The participant is told, on every trial, to say yes or no to a prompt about the food just shown: healthy, tasty, or one they would like to eat. The participant applies an instructed judgment to each stimulus, which is Respond under a rule. The answer is the participant's own opinion of the food and no answer is scored as correct, so the rule asks the participant to evaluate. The yes/no form is a two-way opinion and not a point on a scale, which fits the value evaluate only roughly (reported in the recoding note, provisional). The earlier choice, report_on_self, is being removed."
+        "reasoning": "The participant is told, on every trial, to say yes or no to a prompt about the food just shown: healthy, tasty, or one they would like to eat. The participant applies an instructed judgment to each stimulus, which is Respond under a rule. The answer is the participant's own opinion of the food and no answer is scored as correct, so the rule asks the participant to evaluate. The yes/no form is a two-way opinion and not a point on a scale, which fits the value evaluate only roughly (reported in the recoding note, provisional). The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -274,7 +274,7 @@
               "quote": "The participants were then shown a question prompt corresponding to the trial type: “Healthy?” in a healthiness trial, “Tasty?” in a tastiness trial, and “Like to eat?” in a willingness to eat trial."
             }
           ],
-          "reasoning": "The participant gives an opinion of each food on the attribute named by the prompt (healthy, tasty, like to eat). That is the provisional ruling of 2026-12-17: an opinion of an item as the main answer is evaluate. The answer is yes or no, not a point on a scale."
+          "reasoning": "The participant gives an opinion of each food on the attribute named by the prompt (healthy, tasty, like to eat). That is the provisional ruling of 2026-12-17: an opinion of an item as the game's own answer is evaluate. The answer is yes or no, not a point on a scale."
         },
         "rule_source": {
           "value": "instructed",
@@ -329,6 +329,83 @@
           "reasoning": "Every food image is answered, so every stimulus is a target stimulus."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Food categorisation task with EEG recording",
+                "quote": "keyboard keys represented a ‘Yes’ and ‘No’ responses"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Food categorisation task with EEG recording",
+                "quote": "The participants were then shown a question prompt corresponding to the trial type: “Healthy?” in a healthiness trial, “Tasty?” in a tastiness trial, and “Like to eat?” in a willingness to eat trial."
+              }
+            ],
+            "reasoning": "Yes or no, by the key that carries the answer on that trial."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Food categorisation task with EEG recording",
+                "quote": "keyboard keys represented a ‘Yes’ and ‘No’ responses"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Food categorisation task with EEG recording",
+                "quote": "The participants were then shown a question prompt corresponding to the trial type: “Healthy?” in a healthiness trial, “Tasty?” in a tastiness trial, and “Like to eat?” in a willingness to eat trial."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Food categorisation task with EEG recording",
+                "quote": "keyboard keys represented a ‘Yes’ and ‘No’ responses"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Food categorisation task with EEG recording",
+                "quote": "The participants were then shown a question prompt corresponding to the trial type: “Healthy?” in a healthiness trial, “Tasty?” in a tastiness trial, and “Like to eat?” in a willingness to eat trial."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Background & Summary",
+                "quote": "In this task, participants were presented with a food image and were asked to evaluate the food on one of three attributes: healthiness, tastiness, and willingness to eat."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Food categorisation task with EEG recording",
+                "quote": "Participants were instructed to respond as quickly and accurately as possible, and to monitor the switching of the response mapping carefully as it could change for each trial."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "Whether the food is healthy, is tasty, or is one the participant would like to eat; the prompt of the trial says which."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -563,20 +640,6 @@
               "source": "paper",
               "where": "Methods, Food categorisation task with EEG recording",
               "quote": "each food item was presented to the participants three times (once per trial type: healthiness, tastiness, and willingness to eat)"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (yes, no)",
-          "unit": "responses",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Food categorisation task with EEG recording",
-              "quote": "keyboard keys represented a ‘Yes’ and ‘No’ responses"
             }
           ],
           "reasoning": ""
@@ -1005,6 +1068,200 @@
           "reasoning": "Every image is rated, so every stimulus is a target stimulus."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "After the food categorisation task, participants rated each food image on healthiness (“How healthy is this food?”), tastiness (“How tasty is this food?”) and how willing they were to eat it (“How much would you like to eat this food?”)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "Participants were asked to use a computer mouse to indicate their response on a continuous rating scale ranging from"
+              }
+            ],
+            "reasoning": "A place on a scale from not at all to very much, marked with the mouse."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "After the food categorisation task, participants rated each food image on healthiness (“How healthy is this food?”), tastiness (“How tasty is this food?”) and how willing they were to eat it (“How much would you like to eat this food?”)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "We randomised image presentation order for each participant, while ensuring that the same food image was not presented across two consecutive trials."
+              }
+            ],
+            "reasoning": "One rating is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "After the food categorisation task, participants rated each food image on healthiness (“How healthy is this food?”), tastiness (“How tasty is this food?”) and how willing they were to eat it (“How much would you like to eat this food?”)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "Participants were asked to use a computer mouse to indicate their response on a continuous rating scale ranging from"
+              }
+            ],
+            "reasoning": "The scale has to be shown before it can be used, so the participant knew of the rating."
+          },
+          "note": "How healthy the food is."
+        },
+        {
+          "game_answer": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "After the food categorisation task, participants rated each food image on healthiness (“How healthy is this food?”), tastiness (“How tasty is this food?”) and how willing they were to eat it (“How much would you like to eat this food?”)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "Participants were asked to use a computer mouse to indicate their response on a continuous rating scale ranging from"
+              }
+            ],
+            "reasoning": "A place on a scale from not at all to very much, marked with the mouse."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "After the food categorisation task, participants rated each food image on healthiness (“How healthy is this food?”), tastiness (“How tasty is this food?”) and how willing they were to eat it (“How much would you like to eat this food?”)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "We randomised image presentation order for each participant, while ensuring that the same food image was not presented across two consecutive trials."
+              }
+            ],
+            "reasoning": "One rating is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "After the food categorisation task, participants rated each food image on healthiness (“How healthy is this food?”), tastiness (“How tasty is this food?”) and how willing they were to eat it (“How much would you like to eat this food?”)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "Participants were asked to use a computer mouse to indicate their response on a continuous rating scale ranging from"
+              }
+            ],
+            "reasoning": "The scale has to be shown before it can be used, so the participant knew of the rating."
+          },
+          "note": "How tasty the food is."
+        },
+        {
+          "game_answer": {
+            "value": "continuous",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "After the food categorisation task, participants rated each food image on healthiness (“How healthy is this food?”), tastiness (“How tasty is this food?”) and how willing they were to eat it (“How much would you like to eat this food?”)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "Participants were asked to use a computer mouse to indicate their response on a continuous rating scale ranging from"
+              }
+            ],
+            "reasoning": "A place on a scale from not at all to very much, marked with the mouse."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "After the food categorisation task, participants rated each food image on healthiness (“How healthy is this food?”), tastiness (“How tasty is this food?”) and how willing they were to eat it (“How much would you like to eat this food?”)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "We randomised image presentation order for each participant, while ensuring that the same food image was not presented across two consecutive trials."
+              }
+            ],
+            "reasoning": "One rating is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "After the food categorisation task, participants rated each food image on healthiness (“How healthy is this food?”), tastiness (“How tasty is this food?”) and how willing they were to eat it (“How much would you like to eat this food?”)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
+                "quote": "Participants were asked to use a computer mouse to indicate their response on a continuous rating scale ranging from"
+              }
+            ],
+            "reasoning": "The scale has to be shown before it can be used, so the participant knew of the rating."
+          },
+          "note": "How much the participant would like to eat the food."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1318,7 +1575,7 @@
       },
       "recording": [],
       "not_in_vocabulary": [],
-      "game_model_limits": "The rule answers do not say that each image is rated on a continuous scale with the mouse for three attributes, one per trial; that is only in the procedure and the settings.",
+      "game_model_limits": "The list of answers gives the three ratings of each image. That a trial asks for only one of them, and that it is marked with the mouse, is only in the procedure and the settings.",
       "notes": "Not stated: whether a time limit applied, whether the scale showed numbers, and whether the participants were still fasting. The 0-100 range is stated for these ratings only where the paired food choice task uses them; the dataset README says the Session 1 ratings were 0-100. Not in the NEMAR dataset; the paper puts them in the Ratings directory on the Open Science Framework."
     },
     {
@@ -1462,6 +1719,68 @@
           "reasoning": ""
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Food go/no-go task",
+                "quote": "were asked to make a response via keyboard press as quickly as possible to the Go foods and to withhold the response to the No-go foods."
+              }
+            ],
+            "reasoning": "A press or no press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Food go/no-go task",
+                "quote": "were asked to make a response via keyboard press as quickly as possible to the Go foods and to withhold the response to the No-go foods."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Food go/no-go task",
+                "quote": "were asked to make a response via keyboard press as quickly as possible to the Go foods and to withhold the response to the No-go foods."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Food go/no-go task",
+                "quote": "were asked to make a response via keyboard press as quickly as possible to the Go foods and to withhold the response to the No-go foods."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Food go/no-go task",
+                "quote": "At the start of each block, instruction text indicated to the participants which food categories served as the Go and No-go stimuli for the block."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1926,7 +2245,7 @@
             "quote": "followed by a feedback screen showing the food image that they had selected."
           }
         ],
-        "reasoning": "On every trial the participant is shown two foods and presses a key for the one they would prefer to eat. The pair on the screen is the stimulus and the instructed choice is applied to it on each trial, so the game is Respond under a rule. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for a payoff was rejected because nothing pays: the paper describes no food given or anything won, and the screen after the choice only shows the chosen food again. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for a payoff. The earlier choice, report_on_self, is being removed. The Chen 2022 paper model codes its food choice task the same way."
+        "reasoning": "On every trial the participant is shown two foods and presses a key for the one they would prefer to eat. The pair on the screen is the stimulus and the instructed choice is applied to it on each trial, so the game is Respond under a rule. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for a payoff was rejected because nothing pays: the paper describes no food given or anything won, and the screen after the choice only shows the chosen food again. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for a payoff. The earlier choice, report_on_self, has been removed. The Chen 2022 paper model codes its food choice task the same way."
       },
       "rules": {
         "competitor": {
@@ -2052,6 +2371,78 @@
           "reasoning": "Every pair is answered, so every stimulus is a target stimulus."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Paired food choice task",
+                "quote": "In each trial, participants were presented with two food images on the left and right side of the screen."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paired food choice task",
+                "quote": "Participants indicated which food they would prefer to eat more with a keyboard press"
+              }
+            ],
+            "reasoning": "One of two foods is picked on every trial."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Paired food choice task",
+                "quote": "In each trial, participants were presented with two food images on the left and right side of the screen."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paired food choice task",
+                "quote": "Participants indicated which food they would prefer to eat more with a keyboard press"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Paired food choice task",
+                "quote": "In each trial, participants were presented with two food images on the left and right side of the screen."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Paired food choice task",
+                "quote": "Participants indicated which food they would prefer to eat more with a keyboard press"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "Participants were presented with two food images and were asked to choose the food that they would prefer to eat more"
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2240,20 +2631,6 @@
               "source": "paper",
               "where": "Methods, Paired food choice task",
               "quote": "Participants completed five blocks of the paired food choice task. There were 60 trials in each block."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "foods",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paired food choice task",
-              "quote": "In each trial, participants were presented with two food images on the left and right side of the screen."
             }
           ],
           "reasoning": ""

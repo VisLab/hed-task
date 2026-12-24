@@ -43,7 +43,7 @@ Base game `respond_to_rule[rule_asks=describe]`. *What does the rule ask about e
 
 ### [Anti-Saccade](hedtsk_anti_saccade.md)
 
-Base game `respond_to_rule[response_demand=respond_opposite,rule_asks=localize] + hold_state(chained)`. *Must the player ever hold back?* The player responds away from the stimulus, such as looking to the side opposite it. *What does the rule ask about each stimulus?* Say where the stimulus is. Combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target until the peripheral target appears).
+Base game `respond_to_rule[response_demand=respond_opposite,rule_asks=localize]`. *Must the player ever hold back?* The player responds away from the stimulus, such as looking to the side opposite it. *What does the rule ask about each stimulus?* Say where the stimulus is.
 
 - <a href="hedtsk_anti_saccade.html#variation-dot-anti-saccade">Dot Anti-Saccade</a>
 - <a href="hedtsk_anti_saccade.html#variation-prosaccade-control-condition">Prosaccade (Control Condition)</a> - another game: response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: respond opposite)
@@ -55,7 +55,7 @@ Base game `respond_to_rule[response_demand=respond_opposite,rule_asks=localize] 
 
 ### [Attention Network](hedtsk_attention_network.md)
 
-Base game `respond_to_rule[competitor=neighbouring_items,cue=location_cue] + hold_state(throughout)`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *Does a cue come before the target?* A cue says where the target will appear. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
+Base game `respond_to_rule[competitor=neighbouring_items,cue=location_cue]`. *What competes with the correct response?* Items next to the target call for a different response (the flankers of a flanker display). *Does a cue come before the target?* A cue says where the target will appear.
 
 - <a href="hedtsk_attention_network.html#variation-arrow-ant">Arrow ANT</a>
 - <a href="hedtsk_attention_network.html#variation-ant-i-callejas-et-al">ANT-I (Callejas et al.)</a>
@@ -98,7 +98,7 @@ Base game `respond_to_rule[competitor=neighbouring_items,rule_source=hidden_regu
 
 ### [Dot-Probe](hedtsk_dot_probe.md)
 
-Base game `respond_to_rule[cue=location_cue,rule_asks=localize] + hold_state(throughout)`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say where the stimulus is. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
+Base game `respond_to_rule[cue=location_cue,rule_asks=localize]`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say where the stimulus is.
 
 - <a href="hedtsk_dot_probe.html#variation-face-dot-probe">Face Dot-Probe</a>
 - <a href="hedtsk_dot_probe.html#variation-word-dot-probe">Word Dot-Probe</a>
@@ -120,21 +120,21 @@ Base game `respond_to_rule[competitor=neighbouring_items]`. *What competes with 
 
 ### [Face Processing](hedtsk_face_processing.md)
 
-Base game `respond_to_rule[reference=held_in_mind,rule_asks=detect,target_stimulus_rate=rare]`. *Is something held in mind to compare against?* The stimulus is compared with something the player keeps in memory, such as the item n steps back. *What does the rule ask about each stimulus?* Say whether a target is there. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
+Base game `respond_to_rule[reference=held_in_mind,response_demand=withhold_on_some,rule_asks=detect,target_stimulus_rate=rare]`. *Is something held in mind to compare against?* The stimulus is compared with something the player keeps in memory, such as the item n steps back. *Must the player ever hold back?* The player makes no response on some trials (no-go trials). *What does the rule ask about each stimulus?* Say whether a target is there. *How often does the target stimulus, the stimulus that calls for the main response, occur?* The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance).
 
 - <a href="hedtsk_face_processing.html#variation-face-localizer">Face Localizer</a>
 - <a href="hedtsk_face_processing.html#variation-dynamic-face-localizer">Dynamic Face Localizer</a>
 - <a href="hedtsk_face_processing.html#variation-identity-adaptation">Identity Adaptation</a>
 - <a href="hedtsk_face_processing.html#variation-familiar-vs-unfamiliar-faces">Familiar vs. Unfamiliar Faces</a>
-- <a href="hedtsk_face_processing.html#variation-emotion-labeling">Emotion Labeling</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
-- <a href="hedtsk_face_processing.html#variation-dynamic-expressions">Dynamic Expressions</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
-- <a href="hedtsk_face_processing.html#variation-expression-matching">Expression Matching</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
-- <a href="hedtsk_face_processing.html#variation-dimensional-ratings">Dimensional Ratings</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-evaluate">evaluate</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
-- <a href="hedtsk_face_processing.html#variation-eye-region-photographs">Eye-Region Photographs</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
-- <a href="hedtsk_face_processing.html#variation-eye-region-photographs-for-children">Eye-Region Photographs for Children</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
-- <a href="hedtsk_face_processing.html#variation-dynamic-eyes">Dynamic Eyes</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
-- <a href="hedtsk_face_processing.html#variation-full-face-vs-eyes-only">Full-Face vs. Eyes-Only</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
-- <a href="hedtsk_face_processing.html#variation-emotional-expressions">Emotional Expressions</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-emotion-labeling">Emotion Labeling</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: withhold on some); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-dynamic-expressions">Dynamic Expressions</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: withhold on some); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-expression-matching">Expression Matching</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: withhold on some); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-dimensional-ratings">Dimensional Ratings</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: withhold on some); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-evaluate">evaluate</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-eye-region-photographs">Eye-Region Photographs</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: withhold on some); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-eye-region-photographs-for-children">Eye-Region Photographs for Children</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: withhold on some); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-dynamic-eyes">Dynamic Eyes</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: withhold on some); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-full-face-vs-eyes-only">Full-Face vs. Eyes-Only</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: withhold on some); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
+- <a href="hedtsk_face_processing.html#variation-emotional-expressions">Emotional Expressions</a> - another game: reference: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a> (base: held in mind); response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (base: withhold on some); rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> (base: detect); target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a> (base: rare)
 
 ### [Go/No-Go](hedtsk_go_no_go.md)
 
@@ -149,7 +149,7 @@ Base game `respond_to_rule[response_demand=withhold_on_some]`. *Must the player 
 - <a href="hedtsk_go_no_go.html#variation-reward-punishment-go-no-go">Reward/Punishment Go/No-Go</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a> (base: none)
 - <a href="hedtsk_go_no_go.html#variation-saccadic-go-no-go">Saccadic Go/No-Go</a>
 - <a href="hedtsk_go_no_go.html#variation-digit-sart">Digit SART</a>
-- <a href="hedtsk_go_no_go.html#variation-sart-with-thought-probes">SART with Thought Probes</a> - another game: combined with <a href="vocabulary.html#game-assess-own-state">assess own state</a> (inserted)
+- <a href="hedtsk_go_no_go.html#variation-sart-with-thought-probes">SART with Thought Probes</a> - another game: also asks for <a href="vocabulary.html#answer-label-own-state">own state</a> (when probed during the run)
 - <a href="hedtsk_go_no_go.html#variation-perceptual-sart">Perceptual SART</a>
 - <a href="hedtsk_go_no_go.html#variation-sustained-attention-with-response-switching">Sustained Attention with Response Switching</a> - another game: rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a> (base: fixed)
 - <a href="hedtsk_go_no_go.html#variation-child-adapted-sart">Child-Adapted SART</a>
@@ -183,7 +183,6 @@ Base game `respond_to_rule[cue=incentive_cue,rule_asks=detect]`. *Does a cue com
 
 - <a href="hedtsk_incentive_delay.html#variation-monetary-incentive-delay">Monetary Incentive Delay</a>
 - <a href="hedtsk_incentive_delay.html#variation-mid-with-drug-cues">MID with Drug Cues</a>
-- <a href="hedtsk_incentive_delay.html#variation-passive-mid">Passive MID</a>
 - <a href="hedtsk_incentive_delay.html#variation-mid-with-effort-component">MID with Effort Component</a>
 - <a href="hedtsk_incentive_delay.html#variation-social-incentive-delay">Social Incentive Delay</a>
 - <a href="hedtsk_incentive_delay.html#variation-sid-with-personalized-social-stimuli">SID with Personalized Social Stimuli</a>
@@ -285,12 +284,12 @@ Base game `respond_to_rule[rule_asks=identify]`. *What does the rule ask about e
 - <a href="hedtsk_picture_naming.html#variation-immediate-picture-naming">Immediate Picture Naming</a>
 - <a href="hedtsk_picture_naming.html#variation-blocked-cyclic-naming">Blocked-Cyclic Naming</a>
 - <a href="hedtsk_picture_naming.html#variation-object-action-naming">Object + Action Naming</a>
-- <a href="hedtsk_picture_naming.html#variation-tip-of-the-tongue-tot-paradigm">Tip-of-the-Tongue (TOT) Paradigm</a> - another game: combined with <a href="vocabulary.html#game-assess-own-state">assess own state</a> (inserted)
+- <a href="hedtsk_picture_naming.html#variation-tip-of-the-tongue-tot-paradigm">Tip-of-the-Tongue (TOT) Paradigm</a> - another game: also asks for <a href="vocabulary.html#answer-label-own-state">own state</a> (on each item)
 - <a href="hedtsk_picture_naming.html#variation-naming-with-phonological-semantic-cues">Naming with Phonological/Semantic Cues</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a> (base: none)
 
 ### [Posner Spatial Cueing](hedtsk_posner_spatial_cueing.md)
 
-Base game `respond_to_rule[cue=location_cue,rule_asks=detect] + hold_state(throughout)`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say whether a target is there. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
+Base game `respond_to_rule[cue=location_cue,rule_asks=detect]`. *Does a cue come before the target?* A cue says where the target will appear. *What does the rule ask about each stimulus?* Say whether a target is there.
 
 - <a href="hedtsk_posner_spatial_cueing.html#variation-peripheral-spatial-cueing">Peripheral Spatial Cueing</a>
 - <a href="hedtsk_posner_spatial_cueing.html#variation-double-cue-paradigm">Double-Cue Paradigm</a> - another game: cue: <a href="vocabulary.html#rule-respond-to-rule-cue-alerting-cue">alerting cue</a> (base: location cue)
@@ -335,7 +334,7 @@ Base game `respond_to_rule[rule_asks=detect]`. *What does the rule ask about eac
 
 ### [Random Dot Kinematogram](hedtsk_random_dot_kinematogram.md)
 
-Base game `respond_to_rule[competitor=noise_or_mask] + hold_state(throughout)`. Same base game as [Useful Field of View Task](hedtsk_useful_field_of_view.md). *What competes with the correct response?* Noise or a mask degrades the target.
+Base game `respond_to_rule[competitor=noise_or_mask]`. Same base game as [Useful Field of View Task](hedtsk_useful_field_of_view.md). *What competes with the correct response?* Noise or a mask degrades the target.
 
 - <a href="hedtsk_random_dot_kinematogram.html#variation-two-direction-dot-motion">Two-Direction Dot Motion</a>
 - <a href="hedtsk_random_dot_kinematogram.html#variation-pulse-paradigm">Pulse Paradigm</a>
@@ -455,11 +454,11 @@ Base game `respond_to_rule[reference=held_in_mind,rule_asks=localize,temporal_st
 
 ### [Useful Field of View](hedtsk_useful_field_of_view.md)
 
-Base game `respond_to_rule[competitor=noise_or_mask] + hold_state(throughout)`. Same base game as [Random Dot Kinematogram Task](hedtsk_random_dot_kinematogram.md). *What competes with the correct response?* Noise or a mask degrades the target.
+Base game `respond_to_rule[competitor=noise_or_mask]`. Same base game as [Random Dot Kinematogram Task](hedtsk_random_dot_kinematogram.md). *What competes with the correct response?* Noise or a mask degrades the target.
 
 - <a href="hedtsk_useful_field_of_view.html#variation-subtest-1-processing-speed">Subtest 1: Processing Speed</a>
-- <a href="hedtsk_useful_field_of_view.html#variation-subtest-2-divided-attention">Subtest 2: Divided Attention</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without <a href="vocabulary.html#game-hold-state">hold state</a> (throughout)
-- <a href="hedtsk_useful_field_of_view.html#variation-subtest-3-selective-attention">Subtest 3: Selective Attention</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a> (base: noise or mask); combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout); without <a href="vocabulary.html#game-hold-state">hold state</a> (throughout)
+- <a href="hedtsk_useful_field_of_view.html#variation-subtest-2-divided-attention">Subtest 2: Divided Attention</a> - another game: combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout)
+- <a href="hedtsk_useful_field_of_view.html#variation-subtest-3-selective-attention">Subtest 3: Selective Attention</a> - another game: competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a> (base: noise or mask); combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout)
 
 ### [Verb Generation](hedtsk_verb_generation.md)
 
@@ -522,7 +521,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=same_changed]`. 
 
 ### [Delayed Match-to-Sample](hedtsk_delayed_match_to_sample.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Language Comprehension Task](hedtsk_language_comprehension.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
+Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Language Comprehension Task](hedtsk_language_comprehension.md), [Multiple Object Tracking Task](hedtsk_multiple_object_tracking.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
 
 - <a href="hedtsk_delayed_match_to_sample.html#variation-picture-dmts">Picture DMTS</a>
 - <a href="hedtsk_delayed_match_to_sample.html#variation-dmts-with-distraction-during-delay">DMTS with Distraction During Delay</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a> (base: nothing)
@@ -547,7 +546,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=free_recall]`. *
 
 - <a href="hedtsk_free_recall.html#variation-immediate-free-recall">Immediate Free Recall</a>
 - <a href="hedtsk_free_recall.html#variation-delayed-free-recall-dfr">Delayed Free Recall (DFR)</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a> (base: nothing)
-- <a href="hedtsk_free_recall.html#variation-final-free-recall">Final Free Recall</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a> (base: seconds)
+- <a href="hedtsk_free_recall.html#variation-final-free-recall">Final Free Recall</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
 - <a href="hedtsk_free_recall.html#variation-externalized-free-recall">Externalized Free Recall</a>
 - <a href="hedtsk_free_recall.html#variation-ravlt">RAVLT</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
 - <a href="hedtsk_free_recall.html#variation-recognition-trial">Recognition Trial</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing); retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: seconds)
@@ -556,7 +555,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=free_recall]`. *
 
 ### [Language Comprehension](hedtsk_language_comprehension.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
+Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md), [Multiple Object Tracking Task](hedtsk_multiple_object_tracking.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
 
 - <a href="hedtsk_language_comprehension.html#variation-garden-path-reading">Garden-Path Reading</a>
 - <a href="hedtsk_language_comprehension.html#variation-eye-tracking-reading">Eye-Tracking Reading</a>
@@ -584,19 +583,19 @@ Base game `study_then_test[retention_interval=seconds,studied_material=sequence_
 
 ### [Metamemory Judgment](hedtsk_metamemory_judgment.md)
 
-Base game `study_then_test[inserted_judgment=after_failed_recall,studied_material=pairs]`. *Is a judgment about one's own memory added?* After failing to recall an item, the player rates the chance of recognizing it later (feeling of knowing). *What is studied?* Pairs of items to be linked.
+Base game `study_then_test[studied_material=pairs] & prediction_of_own_memory(answer_later)`. *What is studied?* Pairs of items to be linked. Also asks for: <a href="vocabulary.html#answer-label-prediction-of-own-memory">prediction of own memory</a> (asked later).
 
 - <a href="hedtsk_metamemory_judgment.html#variation-paired-associate-feeling-of-knowing">Paired-Associate Feeling-of-Knowing</a>
 - <a href="hedtsk_metamemory_judgment.html#variation-semantic-general-knowledge-feeling-of-knowing">Semantic / General-Knowledge Feeling-of-Knowing</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a> (base: pairs)
-- <a href="hedtsk_metamemory_judgment.html#variation-tip-of-the-tongue-variant">Tip-of-the-Tongue Variant</a>
+- <a href="hedtsk_metamemory_judgment.html#variation-tip-of-the-tongue-variant">Tip-of-the-Tongue Variant</a> - another game: also asks for <a href="vocabulary.html#answer-label-own-state">own state</a> (on each item)
 - <a href="hedtsk_metamemory_judgment.html#variation-feeling-of-knowing-with-feedback">Feeling-of-Knowing with Feedback</a>
-- <a href="hedtsk_metamemory_judgment.html#variation-paired-associate-judgment-of-learning">Paired-Associate Judgment of Learning</a> - another game: inserted judgment: <a href="vocabulary.html#rule-study-then-test-inserted-judgment-at-study">at study</a> (base: after failed recall)
-- <a href="hedtsk_metamemory_judgment.html#variation-aggregate-vs-item-by-item-judgments">Aggregate vs. Item-by-Item Judgments</a> - another game: inserted judgment: <a href="vocabulary.html#rule-study-then-test-inserted-judgment-at-study">at study</a> (base: after failed recall)
-- <a href="hedtsk_metamemory_judgment.html#variation-self-regulated-study-paradigm">Self-Regulated Study Paradigm</a> - another game: inserted judgment: <a href="vocabulary.html#rule-study-then-test-inserted-judgment-at-study">at study</a> (base: after failed recall)
+- <a href="hedtsk_metamemory_judgment.html#variation-paired-associate-judgment-of-learning">Paired-Associate Judgment of Learning</a> - another game: also asks for <a href="vocabulary.html#answer-label-prediction-of-own-memory">prediction of own memory</a> (on each item); does not ask for <a href="vocabulary.html#answer-label-prediction-of-own-memory">prediction of own memory</a> (asked later)
+- <a href="hedtsk_metamemory_judgment.html#variation-aggregate-vs-item-by-item-judgments">Aggregate vs. Item-by-Item Judgments</a>
+- <a href="hedtsk_metamemory_judgment.html#variation-self-regulated-study-paradigm">Self-Regulated Study Paradigm</a> - another game: also asks for <a href="vocabulary.html#answer-label-prediction-of-own-memory">prediction of own memory</a> (on each item); does not ask for <a href="vocabulary.html#answer-label-prediction-of-own-memory">prediction of own memory</a> (asked later)
 
 ### [Multiple Object Tracking](hedtsk_multiple_object_tracking.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=forced_choice] + hold_state(throughout)`. *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives. Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target while the main game is played).
+Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md), [Language Comprehension Task](hedtsk_language_comprehension.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
 
 - <a href="hedtsk_multiple_object_tracking.html#variation-classic-mot">Classic MOT</a>
 - <a href="hedtsk_multiple_object_tracking.html#variation-identity-mot-mit">Identity-MOT (MIT)</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a> (base: items); test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a> (base: forced choice)
@@ -606,7 +605,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=forced_choice] +
 
 ### [Operation Span](hedtsk_operation_span.md)
 
-Base game `study_then_test[interval_filler=distraction,retention_interval=seconds,studied_material=sequence_order,test_form=serial_recall] + respond_to_rule(interleaved)`. *What fills the interval?* An unrelated job fills the interval. *How long is it held?* The material is held for seconds. *What is studied?* A sequence whose order must be kept. *What form does the test take?* Recall in the order of presentation. Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An equation is verified between each item to be remembered).
+Base game `study_then_test[interval_filler=distraction,retention_interval=seconds,studied_material=sequence_order,test_form=serial_recall] + respond_to_rule(interleaved)`. *What fills the interval?* An unrelated job fills the interval. *How long is it held?* The material is held for seconds. *What is studied?* A sequence whose order must be kept. *What form does the test take?* Recall in the order of presentation. Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered).
 
 - <a href="hedtsk_operation_span.html#variation-equation-letter-span">Equation-Letter Span</a>
 - <a href="hedtsk_operation_span.html#variation-reading-span-rspan">Reading Span (RSPAN)</a>
@@ -625,7 +624,7 @@ Base game `study_then_test[studied_material=pairs]`. *What is studied?* Pairs of
 - <a href="hedtsk_paired_associates_learning.html#variation-cross-modal-paired-associates">Cross-Modal Paired Associates</a>
 - <a href="hedtsk_paired_associates_learning.html#variation-multi-trial-learning-curves">Multi-Trial Learning Curves</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one)
 - <a href="hedtsk_paired_associates_learning.html#variation-retroactive-proactive-interference-variants">Retroactive/Proactive Interference Variants</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one); interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing)
-- <a href="hedtsk_paired_associates_learning.html#variation-incidental-vs-intentional-encoding">Incidental vs. Intentional Encoding</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a> (base: minutes); study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a> (base: view)
+- <a href="hedtsk_paired_associates_learning.html#variation-incidental-vs-intentional-encoding">Incidental vs. Intentional Encoding</a> - another game: study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a> (base: view)
 
 ### [Prospective Memory](hedtsk_prospective_memory.md)
 
@@ -662,11 +661,11 @@ Base game `study_then_test[test_form=old_new_remember_know]`. *What form does th
 
 ### [Self-Referential Encoding](hedtsk_self_referential_encoding.md)
 
-Base game `study_then_test[retention_interval=surprise,study_job=self_reference_judgment,test_form=free_recall]`. *How long is it held?* The test comes unannounced; the player did not know the material would be tested. *What does the player do while studying?* The player judges whether each item describes themselves. *What form does the test take?* Recall as much as possible, in any order.
+Base game `study_then_test[study_job=self_reference_judgment,test_form=free_recall]`. *What does the player do while studying?* The player judges whether each item describes themselves. *What form does the test take?* Recall as much as possible, in any order.
 
 - <a href="hedtsk_self_referential_encoding.html#variation-trait-adjective-self-reference">Trait-Adjective Self-Reference</a>
 - <a href="hedtsk_self_referential_encoding.html#variation-positive-negative-valence-split">Positive/Negative Valence Split</a>
-- <a href="hedtsk_self_referential_encoding.html#variation-incidental-vs-intentional-encoding">Incidental vs. Intentional Encoding</a> - another game: retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a> (base: surprise)
+- <a href="hedtsk_self_referential_encoding.html#variation-incidental-vs-intentional-encoding">Incidental vs. Intentional Encoding</a>
 - <a href="hedtsk_self_referential_encoding.html#variation-source-memory-for-self-encoded-items">Source Memory for Self-Encoded Items</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-source-attribution">source attribution</a> (base: free recall)
 
 ### [Source Memory](hedtsk_source_memory.md)
@@ -675,7 +674,7 @@ Base game `study_then_test[studied_material=items_with_context,test_form=source_
 
 - <a href="hedtsk_source_memory.html#variation-voice-source-memory">Voice Source Memory</a>
 - <a href="hedtsk_source_memory.html#variation-spatial-source-monitoring">Spatial Source Monitoring</a>
-- <a href="hedtsk_source_memory.html#variation-temporal-source-monitoring">Temporal Source Monitoring</a> - another game: cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a> (base: one)
+- <a href="hedtsk_source_memory.html#variation-temporal-source-monitoring">Temporal Source Monitoring</a>
 - <a href="hedtsk_source_memory.html#variation-reality-monitoring">Reality Monitoring</a>
 - <a href="hedtsk_source_memory.html#variation-internal-source-monitoring">Internal Source Monitoring</a>
 - <a href="hedtsk_source_memory.html#variation-encoding-task-source-monitoring">Encoding Task Source Monitoring</a> - another game: study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a> (base: view)
@@ -696,7 +695,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=old_new]`. *How 
 Base game `study_then_test[cycles=learn_to_criterion,studied_material=pairs]`. *How many study-test rounds?* Study and test repeat until the player reaches a set level of performance. *What is studied?* Pairs of items to be linked.
 
 - <a href="hedtsk_think_no_think.html#variation-word-pair-think-no-think">Word-Pair Think/No-Think</a>
-- <a href="hedtsk_think_no_think.html#variation-tnt-with-intrusion-reporting">TNT with Intrusion Reporting</a>
+- <a href="hedtsk_think_no_think.html#variation-tnt-with-intrusion-reporting">TNT with Intrusion Reporting</a> - another game: also asks for <a href="vocabulary.html#answer-label-own-state">own state</a> (on each item)
 - <a href="hedtsk_think_no_think.html#variation-emotional-tnt">Emotional TNT</a>
 
 ## Recall from life
@@ -829,57 +828,61 @@ Base game `choose_for_payoff[contingency_stability=drifting,option_set=two_stage
 - <a href="hedtsk_two_stage_decision.html#variation-devaluation-manipulation">Devaluation Manipulation</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-devaluation">devaluation</a>, <a href="vocabulary.html#phase-test">test</a>
 - <a href="hedtsk_two_stage_decision.html#variation-two-stage-with-instructed-knowledge">Two-Stage with Instructed Knowledge</a>
 
-## Play against another player
+## Play an economic game
 
-The player makes a move whose payoff depends on what another player does. Game type <a href="vocabulary.html#game-interact-with-agent">interact with agent</a>; 4 tasks.
+Each player makes a move, and the moves set what each player gets. Game type <a href="vocabulary.html#game-play-economic-game">play economic game</a>; 4 tasks.
 
 ### [Dictator Game](hedtsk_dictator_game.md)
 
-Base game `interact_with_agent[other_player_move=none]`. *What does the other player decide?* The other player only receives and makes no move.
+Base game `play_economic_game[other_player_move=none]`. *What does the other player decide?* The other player only receives and makes no move.
 
 - <a href="hedtsk_dictator_game.html#variation-anonymous-one-shot-dictator-game">Anonymous One-Shot Dictator Game</a>
-- <a href="hedtsk_dictator_game.html#variation-double-dictator">Double Dictator</a> - another game: move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a> (base: sequential); other player move: <a href="vocabulary.html#rule-interact-with-agent-other-player-move-same-choice">same choice</a> (base: none)
+- <a href="hedtsk_dictator_game.html#variation-double-dictator">Double Dictator</a> - another game: move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a> (base: sequential); other player move: <a href="vocabulary.html#rule-play-economic-game-other-player-move-same-choice">same choice</a> (base: none)
 - <a href="hedtsk_dictator_game.html#variation-earned-vs-windfall-endowment">Earned vs. Windfall Endowment</a>
 - <a href="hedtsk_dictator_game.html#variation-audience-observation-effects">Audience/Observation Effects</a>
-- <a href="hedtsk_dictator_game.html#variation-n-person-dictator">N-Person Dictator</a> - another game: partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a> (base: human)
+- <a href="hedtsk_dictator_game.html#variation-n-person-dictator">N-Person Dictator</a> - another game: partner: <a href="vocabulary.html#rule-play-economic-game-partner-group">group</a> (base: human)
 - <a href="hedtsk_dictator_game.html#variation-charitable-giving-dictator">Charitable Giving Dictator</a>
-- <a href="hedtsk_dictator_game.html#variation-exit-option">Exit Option</a> - another game: exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a> (base: none)
+- <a href="hedtsk_dictator_game.html#variation-exit-option">Exit Option</a> - another game: exit option: <a href="vocabulary.html#rule-play-economic-game-exit-option-available">available</a> (base: none)
 
 ### [Prisoner's Dilemma](hedtsk_prisoners_dilemma.md)
 
-Base game `interact_with_agent[move_order=simultaneous]`. *In what order?* The players move at the same time, without seeing the other's move.
+Base game `play_economic_game[move_order=simultaneous]`. *In what order?* The players move at the same time, without seeing the other's move.
 
 - <a href="hedtsk_prisoners_dilemma.html#variation-one-shot-prisoner-s-dilemma">One-Shot Prisoner&#x27;s Dilemma</a>
-- <a href="hedtsk_prisoners_dilemma.html#variation-iterated-pd-repeated-games">Iterated PD (Repeated Games)</a> - another game: repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a> (base: one shot)
-- <a href="hedtsk_prisoners_dilemma.html#variation-sequential-pd">Sequential PD</a> - another game: move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a> (base: simultaneous)
-- <a href="hedtsk_prisoners_dilemma.html#variation-multiplayer-public-goods-version">Multiplayer/Public Goods Version</a> - another game: partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a> (base: human); players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a> (base: both); transfer transformation: <a href="vocabulary.html#rule-interact-with-agent-transfer-transformation-multiplied">multiplied</a> (base: none)
+- <a href="hedtsk_prisoners_dilemma.html#variation-iterated-pd-repeated-games">Iterated PD (Repeated Games)</a> - another game: repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-iterated">iterated</a> (base: one shot)
+- <a href="hedtsk_prisoners_dilemma.html#variation-sequential-pd">Sequential PD</a> - another game: move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a> (base: simultaneous)
+- <a href="hedtsk_prisoners_dilemma.html#variation-multiplayer-public-goods-version">Multiplayer/Public Goods Version</a> - another game: partner: <a href="vocabulary.html#rule-play-economic-game-partner-group">group</a> (base: human); players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-several">several</a> (base: both); transfer transformation: <a href="vocabulary.html#rule-play-economic-game-transfer-transformation-multiplied">multiplied</a> (base: none)
 - <a href="hedtsk_prisoners_dilemma.html#variation-pd-with-punishment-option">PD with Punishment Option</a>
-- <a href="hedtsk_prisoners_dilemma.html#variation-pd-against-computer-opponents">PD against Computer Opponents</a> - another game: partner: <a href="vocabulary.html#rule-interact-with-agent-partner-computer">computer</a> (base: human)
+- <a href="hedtsk_prisoners_dilemma.html#variation-pd-against-computer-opponents">PD against Computer Opponents</a> - another game: partner: <a href="vocabulary.html#rule-play-economic-game-partner-computer">computer</a> (base: human)
 - <a href="hedtsk_prisoners_dilemma.html#variation-pd-with-reputation-information">PD with Reputation Information</a>
 - <a href="hedtsk_prisoners_dilemma.html#variation-continuous-pd">Continuous PD</a>
-- <a href="hedtsk_prisoners_dilemma.html#variation-optional-prisoner-s-dilemma">Optional Prisoner&#x27;s Dilemma</a> - another game: exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a> (base: none)
+- <a href="hedtsk_prisoners_dilemma.html#variation-optional-prisoner-s-dilemma">Optional Prisoner&#x27;s Dilemma</a> - another game: exit option: <a href="vocabulary.html#rule-play-economic-game-exit-option-available">available</a> (base: none)
 
 ### [Trust Game](hedtsk_trust_game.md)
 
-Base game `interact_with_agent[transfer_transformation=multiplied]`. *Is what is sent changed on the way?* What one player sends is multiplied before the other receives it.
+Base game `play_economic_game[transfer_transformation=multiplied]`. *Is what is sent changed on the way?* What one player sends is multiplied before the other receives it.
 
 - <a href="hedtsk_trust_game.html#variation-one-shot-trust-game">One-Shot Trust Game</a>
-- <a href="hedtsk_trust_game.html#variation-one-shot-vs-repeated">One-Shot vs. Repeated</a> - another game: repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a> (base: one shot)
+- <a href="hedtsk_trust_game.html#variation-one-shot-vs-repeated">One-Shot vs. Repeated</a> - another game: repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-iterated">iterated</a> (base: one shot)
 - <a href="hedtsk_trust_game.html#variation-partner-selection-trust-game">Partner Selection Trust Game</a>
 - <a href="hedtsk_trust_game.html#variation-anonymous-vs-face-to-face">Anonymous vs. Face-to-Face</a>
 - <a href="hedtsk_trust_game.html#variation-social-identity-manipulation">Social Identity Manipulation</a>
 
 ### [Ultimatum Game](hedtsk_ultimatum_game.md)
 
-Base game `interact_with_agent[other_player_move=accept_or_reject]`. *What does the other player decide?* The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing.
+Base game `play_economic_game[other_player_move=accept_or_reject]`. *What does the other player decide?* The other player accepts or rejects the first player's proposal; a rejection leaves both with nothing.
 
 - <a href="hedtsk_ultimatum_game.html#variation-one-shot-ultimatum-game">One-Shot Ultimatum Game</a>
-- <a href="hedtsk_ultimatum_game.html#variation-strategy-method">Strategy Method</a> - another game: move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a> (base: sequential)
-- <a href="hedtsk_ultimatum_game.html#variation-multi-round-ultimatum">Multi-Round Ultimatum</a> - another game: repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a> (base: one shot)
-- <a href="hedtsk_ultimatum_game.html#variation-third-party-punishment">Third-Party Punishment</a> - another game: players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a> (base: both)
-- <a href="hedtsk_ultimatum_game.html#variation-proposer-competition">Proposer Competition</a> - another game: players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a> (base: both)
+- <a href="hedtsk_ultimatum_game.html#variation-strategy-method">Strategy Method</a> - another game: move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a> (base: sequential)
+- <a href="hedtsk_ultimatum_game.html#variation-multi-round-ultimatum">Multi-Round Ultimatum</a> - another game: repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-iterated">iterated</a> (base: one shot)
+- <a href="hedtsk_ultimatum_game.html#variation-third-party-punishment">Third-Party Punishment</a> - another game: players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-several">several</a> (base: both)
+- <a href="hedtsk_ultimatum_game.html#variation-proposer-competition">Proposer Competition</a> - another game: players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-several">several</a> (base: both)
 - <a href="hedtsk_ultimatum_game.html#variation-anonymous-vs-identified-partners">Anonymous vs. Identified Partners</a>
 - <a href="hedtsk_ultimatum_game.html#variation-ultimatum-with-earned-vs-windfall-endowment">Ultimatum with Earned vs. Windfall Endowment</a>
+
+## Decide together
+
+Two or more players settle one answer, choice or product between them by exchanging proposals, in talk or by signals. Game type <a href="vocabulary.html#game-decide-together">decide together</a>; 0 tasks.
 
 ## Solve a puzzle
 
@@ -891,12 +894,12 @@ Base game `solve_problem[what_is_worked_out=mental_state]`. *What must the playe
 
 - <a href="hedtsk_false_belief.html#variation-unexpected-transfer-story">Unexpected-Transfer Story</a>
 - <a href="hedtsk_false_belief.html#variation-cartoon-story-vignette-tasks">Cartoon/Story Vignette Tasks</a>
-- <a href="hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a> - another game: answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a> (base: single answer)
-- <a href="hedtsk_false_belief.html#variation-competitive-false-belief-deception">Competitive False Belief (Deception)</a> - another game: combined with <a href="vocabulary.html#game-interact-with-agent">interact with agent</a> (chained)
+- <a href="hedtsk_false_belief.html#variation-adult-false-belief-with-reaction-time">Adult False Belief with Reaction Time</a>
+- <a href="hedtsk_false_belief.html#variation-competitive-false-belief-deception">Competitive False Belief (Deception)</a> - another game: combined with <a href="vocabulary.html#game-play-economic-game">play economic game</a> (chained)
 
 ### [Matrix Reasoning](hedtsk_ravens_progressive_matrices.md)
 
-Base game `solve_problem[answer_form=choose_among_options]`. *What does the player produce?* The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer).
+Base game `solve_problem`. Every rule takes the default of the game type.
 
 - <a href="hedtsk_ravens_progressive_matrices.html#variation-standard-progressive-matrices">Standard Progressive Matrices</a>
 - <a href="hedtsk_ravens_progressive_matrices.html#variation-colored-progressive-matrices-cpm">Colored Progressive Matrices (CPM)</a>
@@ -908,7 +911,7 @@ Base game `solve_problem[what_is_worked_out=result_of_operations]`. *What must t
 
 - <a href="hedtsk_mental_arithmetic.html#variation-visual-mental-arithmetic">Visual Mental Arithmetic</a>
 - <a href="hedtsk_mental_arithmetic.html#variation-serial-subtraction">Serial Subtraction</a> - another game: problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-held-in-mind">held in mind</a> (base: stays in view)
-- <a href="hedtsk_mental_arithmetic.html#variation-answer-verification">Answer Verification</a> - another game: answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a> (base: single answer)
+- <a href="hedtsk_mental_arithmetic.html#variation-answer-verification">Answer Verification</a>
 - <a href="hedtsk_mental_arithmetic.html#variation-arithmetic-under-time-pressure-and-evaluation">Arithmetic under Time Pressure and Evaluation</a>
 - <a href="hedtsk_mental_arithmetic.html#variation-spoken-problems">Spoken Problems</a> - another game: problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-held-in-mind">held in mind</a> (base: stays in view)
 
@@ -928,7 +931,7 @@ Base game `solve_problem[attempts=try_and_feedback]`. *Does the player get feedb
 
 ### [Tower](hedtsk_tower.md)
 
-Base game `solve_problem[answer_form=move_sequence,what_is_worked_out=plan_to_goal]`. *What does the player produce?* A series of moves that changes the state of the problem toward a goal (moving discs between pegs). *What must the player find?* A path from a start state to a goal state under constraints on the moves, usually in as few moves as possible.
+Base game `solve_problem[what_is_produced=move_sequence,what_is_worked_out=plan_to_goal]`. *What does the player produce?* A series of moves that changes the state of the problem toward a goal (moving discs between pegs). *What must the player find?* A path from a start state to a goal state under constraints on the moves, usually in as few moves as possible.
 
 - <a href="hedtsk_tower.html#variation-tower-of-london">Tower of London</a>
 - <a href="hedtsk_tower.html#variation-tower-of-london-freiburg-tol-f">Tower of London - Freiburg (TOL-F)</a>
@@ -938,7 +941,7 @@ Base game `solve_problem[answer_form=move_sequence,what_is_worked_out=plan_to_go
 
 ### [Verbal Fluency](hedtsk_verbal_fluency.md)
 
-Base game `solve_problem[answer_form=many_answers,what_is_worked_out=items_meeting_constraint]`. *What does the player produce?* As many different answers as possible within a limit (all the words that start with a letter). *What must the player find?* Items that fit a given constraint (words that start with a letter, members of a category, designs on a grid).
+Base game `solve_problem[what_is_produced=many_answers,what_is_worked_out=items_meeting_constraint]`. *What does the player produce?* As many different answers as possible within a limit (all the words that start with a letter). *What must the player find?* Items that fit a given constraint (words that start with a letter, members of a category, designs on a grid).
 
 - <a href="hedtsk_verbal_fluency.html#variation-letter-fluency">Letter Fluency</a>
 - <a href="hedtsk_verbal_fluency.html#variation-semantic-category-fluency">Semantic / Category Fluency</a>
@@ -948,7 +951,7 @@ Base game `solve_problem[answer_form=many_answers,what_is_worked_out=items_meeti
 
 ### [Wason Selection](hedtsk_wason_selection.md)
 
-Base game `solve_problem[answer_form=choose_among_options,what_is_worked_out=test_of_rule]`. *What does the player produce?* The player picks from options given (the piece that completes a matrix, the cards to turn over, right or wrong for a shown answer). *What must the player find?* Which evidence would show a stated rule true or false (which cards must be turned over).
+Base game `solve_problem[what_is_worked_out=test_of_rule]`. *What must the player find?* Which evidence would show a stated rule true or false (which cards must be turned over).
 
 - <a href="hedtsk_wason_selection.html#variation-abstract-selection">Abstract Selection</a>
 - <a href="hedtsk_wason_selection.html#variation-social-contract-versions">Social Contract Versions</a>
@@ -1016,14 +1019,14 @@ The player takes in what is presented without making a conscious judgment or cho
 
 ### [Affective Picture Viewing](hedtsk_affective_picture_viewing.md)
 
-Base game `experience_passively[report_after=none]`. *Is anything asked afterwards?* Nothing is asked afterwards.
+Base game `experience_passively`. Every rule takes the default of the game type.
 
 - <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a>
 - <a href="hedtsk_affective_picture_viewing.html#variation-category-specific-selection">Category-Specific Selection</a>
 
 ### [Mismatch Negativity](hedtsk_mismatch_negativity.md)
 
-Base game `experience_passively[instruction=none,report_after=none] + experience_passively(throughout)`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it. *Is anything asked afterwards?* Nothing is asked afterwards.
+Base game `experience_passively[instruction=none] + experience_passively(throughout)`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it.
 
 - <a href="hedtsk_mismatch_negativity.html#variation-tone-mmn">Tone MMN</a>
 - <a href="hedtsk_mismatch_negativity.html#variation-location-spatial-mmn">Location/Spatial MMN</a>
@@ -1034,7 +1037,7 @@ Base game `experience_passively[instruction=none,report_after=none] + experience
 
 ### [Unexpected Event](hedtsk_unexpected_event.md)
 
-Base game `experience_passively[instruction=none,report_after=none]`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it. *Is anything asked afterwards?* Nothing is asked afterwards.
+Base game `experience_passively[instruction=none]`. *What is the player told to do while it runs?* The player is told to ignore what is presented or is given no instruction about it.
 
 - <a href="hedtsk_unexpected_event.html#variation-object-persistence">Object Persistence</a>
 - <a href="hedtsk_unexpected_event.html#variation-false-belief-looking-time">False Belief (Looking Time)</a>
@@ -1057,6 +1060,7 @@ Base game `undergo_conditioning{acquisition,extinction}`. Every rule takes the d
 - <a href="hedtsk_pavlovian_conditioning.html#variation-generalization-gradient">Generalization Gradient</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-test">test</a>
 - <a href="hedtsk_pavlovian_conditioning.html#variation-instructed-vs-uninstructed">Instructed vs. Uninstructed</a> - another game: link told: <a href="vocabulary.html#rule-undergo-conditioning-link-told-told">told</a> (base: not told)
 - <a href="hedtsk_pavlovian_conditioning.html#variation-compound-cs-conditioning">Compound CS Conditioning</a> - another game: what is paired: <a href="vocabulary.html#rule-undergo-conditioning-what-is-paired-compound">compound</a> (base: cue against control)
+- <a href="hedtsk_pavlovian_conditioning.html#variation-appetitive-conditioning">Appetitive Conditioning</a>
 
 ## Find the way
 
@@ -1082,7 +1086,11 @@ Base game `navigate`. Same base game as [Place Navigation Task](hedtsk_virtual_m
 
 ## Keep control
 
-The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, a game character, their own balance - as conditions change. Game type <a href="vocabulary.html#game-keep-control">keep control</a>; 0 tasks.
+The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, their own balance - as conditions change. Game type <a href="vocabulary.html#game-keep-control">keep control</a>; 0 tasks.
+
+## Play an action game or sport
+
+The player plays a fast game or sport in which things happen without a break and the player must see, decide and act at once: steering a character while hitting and avoiding things in a video game, or returning the ball in a racket sport. Game type <a href="vocabulary.html#game-play-action-game">play action game</a>; 0 tasks.
 
 ## Assess your own state
 
@@ -1094,7 +1102,7 @@ The player is told to change a state of their own - to make a feeling weaker or 
 
 ### [Emotion Regulation](hedtsk_emotion_regulation.md)
 
-Base game `regulate_own_state`. Every rule takes the default of the game type.
+Base game `regulate_own_state & own_state(answer_each_item)`. Every rule takes the default of the game type. Also asks for: <a href="vocabulary.html#answer-label-own-state">own state</a> (on each item).
 
 - <a href="hedtsk_emotion_regulation.html#variation-cognitive-reappraisal">Cognitive Reappraisal</a>
 - <a href="hedtsk_emotion_regulation.html#variation-distraction-attentional-deployment">Distraction/Attentional Deployment</a> - another game: method: <a href="vocabulary.html#rule-regulate-own-state-method-distract">distract</a> (base: reinterpret); combined with <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (throughout)
@@ -1134,7 +1142,7 @@ Base game `monitor_self[answer_asked=count]`. *What answer about the signal is t
 
 - <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-counting-schandry">Heartbeat Counting (Schandry)</a>
 - <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-discrimination-whitehead">Heartbeat Discrimination (Whitehead)</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-compare-with-outside-signal">compare with outside signal</a> (base: count)
-- <a href="hedtsk_interoceptive_detection.html#variation-confidence-accuracy-paradigm">Confidence-Accuracy Paradigm</a>
+- <a href="hedtsk_interoceptive_detection.html#variation-confidence-accuracy-paradigm">Confidence-Accuracy Paradigm</a> - another game: also asks for <a href="vocabulary.html#answer-label-confidence-in-own-answer">confidence in own answer</a> (on each item)
 - <a href="hedtsk_interoceptive_detection.html#variation-interoceptive-attention-manipulation">Interoceptive Attention Manipulation</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-none">none</a> (base: count)
 - <a href="hedtsk_interoceptive_detection.html#variation-respiratory-interoception-variant">Respiratory Interoception Variant</a> - another game: answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-detect-change">detect change</a> (base: count)
 

@@ -249,7 +249,7 @@
           "hed_tags": [
             "Game-object"
           ],
-          "hed_note": "Proposed for HED 8.6.0 (agreed 2026-11-06, Kay to add)."
+          "hed_note": "Proposed for HED 8.6.0 (agreed 2026-11-06, to be added)."
         },
         {
           "value": "value_amounts",
@@ -379,7 +379,7 @@
           "hed_tags": [
             "Tactile-electrical"
           ],
-          "hed_note": "Proposed for HED 8.6.0 (agreed 2026-11-06, Kay to add); intensity is High or Low, a painful shock adds Pain."
+          "hed_note": "Proposed for HED 8.6.0 (agreed 2026-11-06, to be added); intensity is High or Low, a painful shock adds Pain."
         },
         {
           "value": "pain",
@@ -798,7 +798,7 @@
           "value": "clinical_setting",
           "definition": "At the bedside on a hospital ward or in an operating room, where the participant is a patient under care.",
           "hed_tags": [],
-          "hed_note": "No standard tag yet; Clinical-setting is to be proposed for HED under Environmental-property (Kay, 2026-12-07)."
+          "hed_note": "No standard tag yet; Clinical-setting is to be proposed for HED under Environmental-property (2026-12-07)."
         }
       ]
     },

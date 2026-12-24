@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Hollenstein, N., Rotsztejn, J., Troendle, M., Pedroni, A., Zhang, C., & Langer, N. (2018). ZuCo, a simultaneous EEG and eye-tracking resource for natural sentence reading. Scientific Data, 5, 180291.",
     "doi": "10.1038/sdata.2018.291",
@@ -197,52 +197,73 @@
       ],
       "summary": "Sentences from movie reviews - positive, negative or neutral - appear one at a time on the screen. The participant reads each at their own pace and presses a key to go on. After 47 of the 400 sentences a question asks them to rate the movie from 1 (very bad) to 5 (very good) on the strength of the sentence just read.",
       "game_type": {
-        "value": "experience_passively",
+        "value": "respond_to_rule",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
           {
             "source": "paper",
-            "where": "Methods, Task 1: Normal reading (Sentiment)",
-            "quote": "In the first task, the subjects were presented with positive, negative or neutral sentences for normal reading to analyze the elicitation of emotions and opinions during reading."
+            "where": "Table 1",
+            "quote": "Read the sentences, rating the quality of the movie based on the sentence read"
           },
           {
             "source": "paper",
             "where": "Methods, Task 1: Normal reading (Sentiment)",
             "quote": "As a control condition, the subjects had to rate the quality of the described movies in 47 of the 400 sentences."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Task 1: Normal reading (Sentiment)",
+            "quote": "Based on the previous sentence, how would you rate this movie?"
           }
         ],
-        "reasoning": "The participant reads each sentence with no judgment asked while it is on the screen; the measure is the eye movements and EEG during reading. The rating after a minority of sentences is a control on attention, scored against the treebank label but not the main measure, so it is a report that follows."
+        "reasoning": "The paper words the task as reading the sentences and rating the quality of the movie from the sentence read, so the participant knows of the rating, and an answer the participant was told about is the job (provisional). The rating depends only on the sentence just read and an instructed question, which is Respond under a rule. Until 2026-12-22 the entry was coded experience_passively, with the rating as a report afterwards. The rating is asked after 47 of the 400 sentences, the paper calls it a control condition, and the measure is the eye movements and EEG during reading, so the result may look forced."
       },
       "rules": {
-        "instruction": {
-          "value": "attend",
-          "basis": "stated",
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Task 1: Normal reading (Sentiment)",
-              "quote": "Please read the following sentences. After you read each sentence, press 1 to continue. Press 6 to start the task."
-            },
-            {
-              "source": "paper",
-              "where": "Table 1",
-              "quote": "Read the sentences, rating the quality of the movie based on the sentence read"
+              "quote": "Based on the previous sentence, how would you rate this movie?"
             }
           ],
-          "reasoning": "The participant is told to read the sentences; Table 1 adds that they rate the movie, which happens only on the sentences followed by a question."
+          "reasoning": "Nothing is said to compete with the rating."
         },
-        "report_after": {
-          "value": "rating",
-          "basis": "stated",
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
               "where": "Methods, Task 1: Normal reading (Sentiment)",
               "quote": "As a control condition, the subjects had to rate the quality of the described movies in 47 of the 400 sentences."
-            },
+            }
+          ],
+          "reasoning": "No cue is described; which sentences are rated is not known beforehand."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 1: Normal reading (Sentiment)",
+              "quote": "Based on the previous sentence, how would you rate this movie?"
+            }
+          ],
+          "reasoning": "The rating is about the sentence just read; nothing else is held in mind."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
             {
               "source": "paper",
               "where": "Methods, Task 1: Normal reading (Sentiment)",
@@ -251,12 +272,154 @@
             {
               "source": "paper",
               "where": "Methods, Task 1: Normal reading (Sentiment)",
-              "quote": "The movie ratings in the control condition questions were answered with the numbers 1–5 (very bad - very good) on the control pad."
+              "quote": "As a control condition, the subjects had to rate the quality of the described movies in 47 of the 400 sentences."
             }
           ],
-          "reasoning": "A 1 to 5 rating of the movie follows 47 of the 400 sentences, not every sentence."
+          "reasoning": "Every question is answered. That only 47 of the 400 sentences are followed by one is said by the time of the answer, answer_when_probed."
+        },
+        "rule_asks": {
+          "value": "evaluate",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 1: Normal reading (Sentiment)",
+              "quote": "Based on the previous sentence, how would you rate this movie?"
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Read the sentences, rating the quality of the movie based on the sentence read"
+            }
+          ],
+          "reasoning": "The participant is asked how they would rate the movie, from very bad to very good. The paper scores the rating against the label of the sentence, but the question as put to the participant asks for an opinion."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Read the sentences, rating the quality of the movie based on the sentence read"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task 1: Normal reading (Sentiment)",
+              "quote": "Based on the previous sentence, how would you rate this movie?"
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 1: Normal reading (Sentiment)",
+              "quote": "Based on the previous sentence, how would you rate this movie?"
+            }
+          ],
+          "reasoning": "The same question is asked each time."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 1: Normal reading (Sentiment)",
+              "quote": "Please read the following sentences. After you read each sentence, press 1 to continue. Press 6 to start the task."
+            }
+          ],
+          "reasoning": "One sentence at a time, ended by a key press."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 1: Normal reading (Sentiment)",
+              "quote": "As a control condition, the subjects had to rate the quality of the described movies in 47 of the 400 sentences."
+            }
+          ],
+          "reasoning": "47 of the 400 sentences call for the rating."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task 1: Normal reading (Sentiment)",
+                "quote": "Based on the previous sentence, how would you rate this movie?"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Task 1: Normal reading (Sentiment)",
+                "quote": "The movie ratings in the control condition questions were answered with the numbers 1–5 (very bad - very good) on the control pad."
+              }
+            ],
+            "reasoning": "The rating of the movie is the only answer asked and is what the rule asks (evaluate)."
+          },
+          "options": {
+            "value": "5",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task 1: Normal reading (Sentiment)",
+                "quote": "The movie ratings in the control condition questions were answered with the numbers 1–5 (very bad - very good) on the control pad."
+              }
+            ],
+            "reasoning": "The numbers 1 to 5."
+          },
+          "when": {
+            "value": "answer_when_probed",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task 1: Normal reading (Sentiment)",
+                "quote": "As a control condition, the subjects had to rate the quality of the described movies in 47 of the 400 sentences."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Task 1: Normal reading (Sentiment)",
+                "quote": "Based on the previous sentence, how would you rate this movie?"
+              }
+            ],
+            "reasoning": "The rating is asked after 47 of the 400 sentences, at moments the participant cannot foresee, and not after every sentence."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Table 1",
+                "quote": "Read the sentences, rating the quality of the movie based on the sentence read"
+              }
+            ],
+            "reasoning": "The task as the paper words it asks for the rating."
+          },
+          "note": "Asked after 47 of the 400 sentences."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -494,20 +657,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "5",
-          "unit": "rating points",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task 1: Normal reading (Sentiment)",
-              "quote": "The movie ratings in the control condition questions were answered with the numbers 1–5 (very bad - very good) on the control pad."
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "400 single sentences from movie reviews in the Stanford Sentiment Treebank (140 positive, 137 negative, 123 neutral), 17.7 words long on average, shown whole in black Arial on a light grey background.",
@@ -725,7 +874,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Natural reading of whole sentences with eye tracking and occasional control questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but hedtsk_language_comprehension requires sentences with a temporary syntactic ambiguity, and none is manipulated here; hedtsk_language_comprehension reveals one word or phrase per key press."
+        "note": "Natural reading of whole sentences with eye tracking and occasional control questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but hedtsk_language_comprehension requires sentences with a temporary syntactic ambiguity, and none is manipulated here; hedtsk_language_comprehension reveals one word or phrase per key press. Recoded 2026-12-22 from experience_passively to respond_to_rule (provisional), because the rating is announced; the relation is still new_task. hedtsk_affective_stimulus_rating also asks for announced ratings of emotional material, but of every item, and the rating is what it studies."
       },
       "processes": [
         {
@@ -776,13 +925,14 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "",
+      "game_model_limits": "The game model describes the rating, which is asked after only 47 of the 400 sentences, while the study measures the reading of all of them. The rules do not say that the rating is a check on attention, and they say only through the time of the answer that most sentences call for no answer.",
       "notes": "Not stated: how the 47 rated sentences were chosen or where they fell; whether the sentiment classes were mixed or grouped in the fixed order; feedback, payment, and any speed or accuracy emphasis. The paper calls the response device a control pad, the quoted instructions say keyboard. Table 1 words the instruction as rating every sentence, the text says 47 of 400 were rated. Ratings were scored against the treebank labels, which have three classes against a five-point scale; how the scale was mapped is not stated."
     },
     {
@@ -822,7 +972,7 @@
             "quote": "Although the reading material was of the same type, in Task 2 passive reading was recorded, while in Task 3 the subjects had to search for a specific relation type."
           }
         ],
-        "reasoning": "Provisional ruling of 2026-12-18: reading material and then answering questions about its content is study_then_test when the participant knows the questions are coming. The paper says that in all tasks the understanding was tested by questions, and the on-screen instructions show an example multiple-choice question about a sentence, so the participant knows that questions come; a question follows 68 of the 300 sentences. Before this ruling the entry was coded experience_passively with report_after comprehension_question. The paper calls the reading passive and the questions a control condition, and only about one sentence in four is followed by a question, so the result may look forced."
+        "reasoning": "Provisional ruling of 2026-12-18: reading material and then answering questions about its content is study_then_test when the participant knows the questions are coming. The paper says that in all tasks the understanding was tested by questions, and the on-screen instructions show an example multiple-choice question about a sentence, so the participant knows that questions come; a question follows 68 of the 300 sentences. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper calls the reading passive and the questions a control condition, and only about one sentence in four is followed by a question, so the result may look forced."
       },
       "rules": {
         "cycles": {
@@ -837,13 +987,6 @@
             }
           ],
           "reasoning": "Each sentence is read once, and a question follows some of them; nothing is read again."
-        },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is asked."
         },
         "interval_filler": {
           "value": "nothing",
@@ -942,6 +1085,78 @@
           "reasoning": "A multiple-choice question about the content of the previous sentence, answered with a number key (the example has three answers). forced_choice is the nearest value: the alternatives are answers about the content, not studied items. See not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task 2: Normal reading (Wikipedia)",
+                "quote": "The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
+              },
+              {
+                "source": "paper",
+                "where": "Table 1",
+                "quote": "1) singer 2) actress 3) director"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Task 2: Normal reading (Wikipedia)",
+                "quote": "1) Superman 2) Spiderman 3) Batman"
+              }
+            ],
+            "reasoning": "Multiple-choice questions about the sentence."
+          },
+          "options": {
+            "value": "3",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Table 1",
+                "quote": "1) singer 2) actress 3) director"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Task 2: Normal reading (Wikipedia)",
+                "quote": "1) Superman 2) Spiderman 3) Batman"
+              }
+            ],
+            "reasoning": "Both examples the paper gives have three answers; the number is not stated for all questions."
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task 2: Normal reading (Wikipedia)",
+                "quote": "The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
+              }
+            ],
+            "reasoning": "The question is about the sentence before it."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Table 1",
+                "quote": "Read the sentences, answer control questions"
+              }
+            ],
+            "reasoning": "The task as the paper words it asks for the answers."
+          },
+          "note": "Asked after 68 of the 300 sentences."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1171,25 +1386,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "3",
-          "unit": "answer options",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Table 1",
-              "quote": "1) singer 2) actress 3) director"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Task 2: Normal reading (Wikipedia)",
-              "quote": "1) Superman 2) Spiderman 3) Batman"
-            }
-          ],
-          "reasoning": "Both example questions the paper gives have three options; the number is not stated for all questions."
         }
       ],
       "material": "300 sentences about notable people from the Wikipedia relation extraction corpus, each containing a labeled relation such as nationality or job title, 21.3 words long on average, shown whole.",
@@ -1397,7 +1593,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Same form as Task 1 with neutral factual sentences and multiple-choice comprehension questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but no syntactic ambiguity is manipulated. Recoded 2026-12-18 from experience_passively with report_after comprehension_question to study_then_test (provisional)."
+        "note": "Same form as Task 1 with neutral factual sentences and multiple-choice comprehension questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but no syntactic ambiguity is manipulated. Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_test (provisional)."
       },
       "processes": [
         {
@@ -1447,7 +1643,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "content_question",
           "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
           "evidence": [
@@ -1620,6 +1817,68 @@
           "reasoning": "The relation was absent from 72 of 407 sentences, so a yes is called for on about 82 percent of them."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task 3: Task-specific reading (Wikipedia)",
+                "quote": "Does this sentence contain the award relation? [1] = Yes, [2] = No"
+              }
+            ],
+            "reasoning": "Yes or no."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task 3: Task-specific reading (Wikipedia)",
+                "quote": "Does this sentence contain the award relation? [1] = Yes, [2] = No"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task 3: Task-specific reading (Wikipedia)",
+                "quote": "As a control condition, the subjects had to report for each sentence whether a specific relation was present in the sentence or not. The relation was not present in 72 sentences."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Task 3: Task-specific reading (Wikipedia)",
+                "quote": "Note that the control question in the bottom right was presented for each sentence."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Task 3: Task-specific reading (Wikipedia)",
+                "quote": "Please read the following sentences. After you read each sentence, answer the question below. Press 6 when you are ready."
+              }
+            ],
+            "reasoning": "The instructions on the screen ask for the answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1842,20 +2101,6 @@
               "source": "paper",
               "where": "Methods, Materials",
               "quote": "For the task-specific relation extraction reading we selected approximately 40 sentences of each of the following relation types: award, education, employer, founder, job_title, nationality, political_affiliation, visited and wife."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "answer options (yes, no)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task 3: Task-specific reading (Wikipedia)",
-              "quote": "Does this sentence contain the award relation? [1] = Yes, [2] = No"
             }
           ],
           "reasoning": ""

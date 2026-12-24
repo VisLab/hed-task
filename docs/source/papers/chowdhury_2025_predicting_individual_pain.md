@@ -10,7 +10,7 @@ Chowdhury, N. S., Bi, C., Furman, A. J., Chiang, A. K. I., Skippen, P., Si, E., 
 
 **Datasets:** NEMAR [on005486](https://nemar.org/dataexplorer/detail?dataset_id=on005486); OpenNeuro [ds005486](https://openneuro.org/datasets/ds005486)
 
-**Model file:** `data/paper_models/chowdhury_2025_predicting_individual_pain.json` (template version 0.7)
+**Model file:** `data/paper_models/chowdhury_2025_predicting_individual_pain.json` (template version 0.9)
 
 **Sources:**
 
@@ -59,6 +59,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Methods, Experimental Protocol: "PAF was obtained via a 5-minute eyes-closed resting-state electroencephalography recording from 63 electrodes."<br>A 5-minute eyes-closed resting-state recording gives the participant nothing to respond to and nothing to report; keeping the resting state is the whole job, which is Hold a state. The paper does not give the instruction, but a resting-state recording with eyes closed is instructed rest, not Be observed, and with eyes closed there is no fixation mark. |
+| Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during the rest recording; the paper mentions no reward. Payment for taking part, if any, is not stated and would not be a motivator. |
 | Phases | none | none | inferred | Methods, Experimental Protocol: "PAF was obtained via a 5-minute eyes-closed resting-state electroencephalography recording from 63 electrodes."<br>Each recording is one unbroken 5-minute block in one eye state, with no parts within it. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Methods, Experimental Protocol: "PAF was obtained via a 5-minute eyes-closed resting-state electroencephalography recording from 63 electrodes."<br>Each recording is one 5-minute block with no trials. |

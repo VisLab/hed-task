@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Cavanagh, J. F., Bismark, A. W., Frank, M. J., & Allen, J. J. B. (2019). Multiple dissociations between comorbid depression and anxiety on reward and punishment processing: Evidence from computationally informed EEG. Computational Psychiatry, 3, 1-17.",
     "doi": "10.1162/cpsy_a_00024",
@@ -249,6 +249,68 @@
           "reasoning": "The participant learns which character of each pair is followed by correct feedback more often; amounts do not differ and nothing else is traded."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Figure 1 caption",
+                "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
+              }
+            ],
+            "reasoning": "The participant picks one of the two characters of a pair."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Figure 1 caption",
+                "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Figure 1 caption",
+                "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
+              },
+              {
+                "source": "paper",
+                "where": "Material and methods, Task",
+                "quote": "The stimuli then appeared for a maximum of 4,000 ms and disappeared immediately after the choice was made."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Figure 1 caption",
+                "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": "The same choice is asked in training, with feedback, and in the test, without feedback."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -499,7 +561,7 @@
       },
       "settings": [
         {
-          "setting": "reward_probability",
+          "setting": "feedback_reliability",
           "value": "A 80 / B 20; C 70 / D 30; E 60 / F 40",
           "unit": "percent correct feedback",
           "basis": "stated",
@@ -508,20 +570,6 @@
               "source": "paper",
               "where": "Material and methods, Task",
               "quote": "A/B (80%/20%), C/D (70%/30%), and E/F (60%/40%)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "characters per trial",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 caption",
-              "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
             }
           ],
           "reasoning": ""
@@ -931,6 +979,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -965,6 +1014,7 @@
         "reasoning": "The participant is told to keep the eyes open or closed for each one-minute span and is given nothing else to do or answer; keeping the instructed state is the whole job, which is Hold a state. There is an instruction, so it is not Be observed. The source is the dataset README only."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1262,6 +1312,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

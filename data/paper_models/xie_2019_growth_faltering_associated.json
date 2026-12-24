@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Xie, W., Jensen, S. K. G., Wade, M., Kumar, S., Westerlund, A., Kakon, S. H., Haque, R., Petri, W. A., & Nelson, C. A. (2019). Growth faltering is associated with altered brain functional connectivity and cognitive outcomes in urban Bangladeshi children exposed to early adversity. BMC Medicine, 17(1), 199.",
     "doi": "10.1186/s12916-019-1431-5",
@@ -156,15 +156,9 @@
             }
           ],
           "reasoning": "No instruction is reported. Infants of 6 months cannot be instructed, and the screensaver serves to keep the child looking and still rather than to set a job. The 36-month-olds may have been told to watch, which would be attend, but the paper does not say so; the inference holds for the infant cohort only, and for the toddler cohort the answer is an assumption from the paper's silence."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No question or rating after the recording is described, and the infants could not give one."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

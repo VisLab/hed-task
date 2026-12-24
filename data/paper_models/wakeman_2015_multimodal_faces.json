@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Wakeman, D. G., & Henson, R. N. (2015). A multi-subject, multi-modal human neuroimaging dataset. Scientific Data, 2, 150001.",
     "doi": "10.1038/sdata.2015.1",
@@ -281,6 +281,83 @@
           "reasoning": "Every image calls for the response."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants were asked to press one of two keys with either their left or right index finger"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Their key-press was based on how symmetric they regarded each image"
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants were asked to press one of two keys with either their left or right index finger"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Their key-press was based on how symmetric they regarded each image"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants were asked to press one of two keys with either their left or right index finger"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Their key-press was based on how symmetric they regarded each image"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "participants were asked to press one of two keys with either their left or right index finger"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Experimental design",
+                "quote": "Their key-press was based on how symmetric they regarded each image"
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -517,20 +594,6 @@
               "source": "paper",
               "where": "Methods, M/EEG acquisition",
               "quote": "Following the practice, stimuli were presented in six, 7.5 min runs."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "keys",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "participants were asked to press one of two keys"
             }
           ],
           "reasoning": ""
@@ -816,6 +879,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -857,7 +921,7 @@
             "quote": "remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job,"
           }
         ],
-        "reasoning": "After the recording each of the 300 faces is shown again and the participant presses one of three buttons to say whether they had not seen the face before the experiment, it looks familiar, or they know the person. The face is the stimulus and the instructed three-way judgment is applied to it, so the game is Respond under a rule with rule_asks classify (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond under a rule). The boundary of that game type says the answer depends only on the stimulus and the rule, not on earlier material; here it depends on what the participant knew of the person before, so recall_from_life was weighed, but nothing in the paper describes a recall. answer_questionnaire was rejected because the items are shown as trials. The earlier choice, report_on_self, is being removed."
+        "reasoning": "After the recording each of the 300 faces is shown again and the participant presses one of three buttons to say whether they had not seen the face before the experiment, it looks familiar, or they know the person. The face is the stimulus and the instructed three-way judgment is applied to it, so the game is Respond under a rule with rule_asks classify (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond under a rule). The boundary of that game type says the answer depends only on the stimulus and the rule, not on earlier material; here it depends on what the participant knew of the person before, so recall_from_life was weighed, but nothing in the paper describes a recall. answer_questionnaire was rejected because the items are shown as trials. The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -988,6 +1052,63 @@
           "reasoning": "Every face is rated."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, M/EEG acquisition",
+                "quote": "used three buttons to indicate whether (1) they had not seen the face before the experiment, (2) the face looked familiar, but they could not remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job, a movie they were in, their name etc."
+              }
+            ],
+            "reasoning": "One of three buttons is pressed for every face."
+          },
+          "options": {
+            "value": "3",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, M/EEG acquisition",
+                "quote": "used three buttons to indicate whether (1) they had not seen the face before the experiment, (2) the face looked familiar, but they could not remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job, a movie they were in, their name etc."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, M/EEG acquisition",
+                "quote": "used three buttons to indicate whether (1) they had not seen the face before the experiment, (2) the face looked familiar, but they could not remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job, a movie they were in, their name etc."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, M/EEG acquisition",
+                "quote": "used three buttons to indicate whether (1) they had not seen the face before the experiment, (2) the face looked familiar, but they could not remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job, a movie they were in, their name etc."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": "Not seen before the experiment, looks familiar, or known."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1184,20 +1305,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "3",
-          "unit": "buttons",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, M/EEG acquisition",
-              "quote": "but now used three buttons to indicate whether"
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "The 150 famous and 150 nonfamous face photographs of the M/EEG session.",
@@ -1264,10 +1371,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "unclear",
+        "relation": "new_task",
         "hedtsk_id": "hedtsk_take_questionnaire",
         "hedvar_id": "",
-        "note": "No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (answer_questionnaire, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: experience_passively with report_after rating, folded into FacePerception, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. A reviewer might also choose new_task. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks classify; hedtsk_take_questionnaire is no longer of the same game type and is kept only so that differences are computed."
+        "note": "No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (answer_questionnaire, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: an extra answer of FacePerception, asked later, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. The relation is new_task since 2026-12-22 (provisional; unclear before), because no catalog task fits. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks classify; hedtsk_take_questionnaire is no longer of the same game type and is kept only so that differences are computed."
       },
       "processes": [
         {
@@ -1322,6 +1429,7 @@
       "not_in_vocabulary": [
         {
           "part": "combined_with",
+          "name": "",
           "proposed": "trained_by_earlier_task",
           "description": "An earlier task of the session presents or trains the material that this task uses. Here every face classified was shown twice in the six runs of FacePerception, so the first task in a sense trains the second. The values of how two games are combined (in_quick_succession, throughout, interleaved, inserted, chained) describe two games played together or one game feeding its outcome to the next, not one task that prepares the material of a later task.",
           "evidence": [
@@ -1340,7 +1448,7 @@
         }
       ],
       "game_model_limits": "The rule answers do not say that all 300 faces were shown twice in the six runs of FacePerception earlier in the session, so that the first task in a sense trains this one: a face the participant never saw before the study is no longer new when the face is classified here. The tie between the two tasks is only in the session and the notes.",
-      "notes": "Tie to FacePerception (provisional ruling of 2026-12-18): the first task in a sense trains this one. All 300 faces were shown twice in the six runs of FacePerception, so the answers here depend in part on what was shown there; the game type stays respond_to_rule with classify and the two tasks stay two entries. The sketch modeled this as study_then_test with a surprise retention interval. The paper's wording overturns that: level 1 is 'they had not seen the face before the experiment', so the rating is about knowing the person before the study, not about seeing the face in the session; every face rated had been seen twice in the session. Not stated in the paper: whether the participants were told about the rating in advance, its timing and display, payment. Methods, M/EEG acquisition: 'On average across participants, 73% of famous faces were given a rating of 2–3, and 86% of nonfamous faces were given a rating of 1.' The ratings 'were not used in the current validation'."
+      "notes": "Tie to FacePerception (provisional ruling of 2026-12-18): the first task in a sense trains this one. All 300 faces were shown twice in the six runs of FacePerception, so the answers here depend in part on what was shown there; the game type stays respond_to_rule with classify and the two tasks stay two entries. The sketch modeled this as study_then_test with a test that was not announced. The paper's wording overturns that: level 1 is 'they had not seen the face before the experiment', so the rating is about knowing the person before the study, not about seeing the face in the session; every face rated had been seen twice in the session. Not stated in the paper: whether the participants were told about the rating in advance, its timing and display, payment. Methods, M/EEG acquisition: 'On average across participants, 73% of famous faces were given a rating of 2–3, and 86% of nonfamous faces were given a rating of 1.' The ratings 'were not used in the current validation'."
     }
   ]
 }

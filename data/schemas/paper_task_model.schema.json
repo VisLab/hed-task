@@ -340,6 +340,7 @@
         "summary",
         "game_type",
         "rules",
+        "answers",
         "motivators",
         "phases",
         "task_facets",
@@ -406,12 +407,19 @@
         },
         "rules": {
           "type": "object",
-          "description": "One answer for every rule question of the game type, defaults included.",
+          "description": "One answer for every rule question of the game type, defaults included; a rule that the list of answers replaces is left out of an entry with `answers`.",
           "propertyNames": {
             "pattern": "^[a-z][a-z0-9_]*$"
           },
           "additionalProperties": {
             "$ref": "#/definitions/answer_one"
+          }
+        },
+        "answers": {
+          "type": "array",
+          "description": "The answers the task asks of the participant, one line for each answer (the shape is decided, the values are provisional). An empty list says that no answer is asked. The values are those of the `answers` section of data/task_game_defs.json.",
+          "items": {
+            "$ref": "#/definitions/asked_answer"
           }
         },
         "motivators": {
@@ -650,6 +658,7 @@
             "additionalProperties": false,
             "required": [
               "part",
+              "name",
               "proposed",
               "description",
               "evidence",
@@ -658,7 +667,23 @@
             "properties": {
               "part": {
                 "type": "string",
-                "description": "Where the value would go: game_type, a rule, a motivator question, phases, a facet, settings, combined_with."
+                "description": "Where the value would go. A rule, a setting, a facet, a motivator question and a part of an answer are named by `name`.",
+                "enum": [
+                  "",
+                  "rule",
+                  "setting",
+                  "facet",
+                  "motivator",
+                  "answer",
+                  "game_type",
+                  "phases",
+                  "combined_with"
+                ]
+              },
+              "name": {
+                "type": "string",
+                "description": "The rule, setting, facet, motivator question or part of an answer (label, form, options, when, told) the proposal is for. Empty for the other parts.",
+                "pattern": "^([a-z][a-z0-9_]*)?$"
               },
               "proposed": {
                 "type": "string",
@@ -932,6 +957,103 @@
               }
             }
           }
+        }
+      ]
+    },
+    "asked_answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "options",
+        "when",
+        "told",
+        "note"
+      ],
+      "properties": {
+        "game_answer": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "own_state": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "opinion_of_item": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "expectation": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "confidence_in_own_answer": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "clarity_of_own_perception": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "prediction_of_own_memory": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "content_presented": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "options": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/answer_one"
+            }
+          ],
+          "description": "The value is a string of digits; empty when the form has no options or the paper gives no number."
+        },
+        "when": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "told": {
+          "$ref": "#/definitions/answer_one"
+        },
+        "note": {
+          "type": "string",
+          "description": "What the other parts cannot say, or empty. With several game answers: which answer the line is."
+        }
+      },
+      "description": "Exactly one of the label keys: the label says which answer the line is, and the value is the form of the answer.",
+      "oneOf": [
+        {
+          "required": [
+            "game_answer"
+          ]
+        },
+        {
+          "required": [
+            "own_state"
+          ]
+        },
+        {
+          "required": [
+            "opinion_of_item"
+          ]
+        },
+        {
+          "required": [
+            "expectation"
+          ]
+        },
+        {
+          "required": [
+            "confidence_in_own_answer"
+          ]
+        },
+        {
+          "required": [
+            "clarity_of_own_perception"
+          ]
+        },
+        {
+          "required": [
+            "prediction_of_own_memory"
+          ]
+        },
+        {
+          "required": [
+            "content_presented"
+          ]
         }
       ]
     }

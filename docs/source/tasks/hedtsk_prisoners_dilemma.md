@@ -14,10 +14,10 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: Players choose whether (or how much) to cooperate; the payoffs depend on all the choices. Mutual cooperation pays more than mutual defection, but defecting against a cooperator pays the most.
 - Compares: Cooperating against defecting, when the payoffs make defection individually tempting but mutual cooperation better for all.
-- Game type: <a href="vocabulary.html#game-interact-with-agent">Play against another player</a>
+- Game type: <a href="vocabulary.html#game-play-economic-game">Play an economic game</a>
 - Exit option: Depends on the variation
 - Move order: Depends on the variation
-- Other player move: <a href="vocabulary.html#rule-interact-with-agent-other-player-move-same-choice">same choice</a>
+- Other player move: <a href="vocabulary.html#rule-play-economic-game-other-player-move-same-choice">same choice</a>
 - Partner: Depends on the variation
 - Players acting: Depends on the variation
 - Repetition: Depends on the variation
@@ -82,77 +82,88 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-continuous-pd"></span>Continuous PD
   - Each player chooses how much to cooperate on a scale, for example how much of an endowment to give the partner, instead of making a yes-or-no choice.
   - - Compares: Amounts given to the partner against amounts kept, on a scale.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-iterated-pd-repeated-games"></span>Iterated PD (Repeated Games)
   - The same two players choose repeatedly and see each other's past choices after every round, so strategies that depend on the partner's earlier choices become possible.
   - - Compares: Cooperation after the partner cooperated against cooperation after the partner defected.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-iterated">iterated</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 * - <span id="variation-multiplayer-public-goods-version"></span>Multiplayer/Public Goods Version
   - Several players each decide how much of their money to put into a shared pool, which is multiplied and divided equally among all; each chooses an amount, not simply cooperate or defect.
   - - Compares: Amounts put into the shared pool against amounts kept.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
-    - Transfer transformation: <a href="vocabulary.html#rule-interact-with-agent-transfer-transformation-multiplied">multiplied</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-group">group</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-several">several</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - Transfer transformation: <a href="vocabulary.html#rule-play-economic-game-transfer-transformation-multiplied">multiplied</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-one-shot-prisoner-s-dilemma"></span>One-Shot Prisoner's Dilemma
   - Two players choose at the same time, without knowing the other's choice, whether to cooperate or defect, once. Mutual cooperation pays moderately, mutual defection pays little, and defecting against a cooperator pays the most.
   - - Compares: Cooperating against defecting, with a payoff matrix that makes defection individually tempting.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-optional-prisoner-s-dilemma"></span>Optional Prisoner's Dilemma
   - Each player may opt out for a guaranteed small payoff, and those who play make the usual choice between cooperating and defecting.
   - - Compares: Cooperation among players who chose to play against opting out for the small payoff.
-    - Exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a>
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Exit option: <a href="vocabulary.html#rule-play-economic-game-exit-option-available">available</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, on each item; the player is told beforehand. Cooperate, defect or opt out.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-pd-against-computer-opponents"></span>PD against Computer Opponents
   - The other player is a program that follows a fixed strategy, such as always cooperate, always defect or tit-for-tat, and the participant may or may not be told that it is a program.
   - - Compares: Cooperation against programs that follow different strategies.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-computer">computer</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-computer">computer</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-pd-with-punishment-option"></span>PD with Punishment Option
   - After the choices are revealed, a player or an observing third party can pay from their own money to reduce a defector's earnings.
   - - Compares: Cooperation and costly punishment of defectors against play without a punishment option.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. Cooperate or defect.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. How much to pay to reduce a defector's earnings, once the choices are shown; asked of a player or of an onlooker.
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
 * - <span id="variation-pd-with-reputation-information"></span>PD with Reputation Information
   - Before choosing, the participant is shown how often the current partner cooperated in earlier games with other people.
   - - Compares: Cooperation with partners who cooperated often against partners who cooperated rarely.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 * - <span id="variation-sequential-pd"></span>Sequential PD
   - One player chooses first, and the second player sees that choice before choosing to cooperate or defect.
   - - Compares: Cooperation by the second player after the first cooperated against after the first defected.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. The first player's answer: cooperate or defect.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. The second player's answer, once the first choice is shown: cooperate or defect.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 ```
 

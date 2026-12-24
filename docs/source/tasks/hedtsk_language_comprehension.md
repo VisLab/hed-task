@@ -67,6 +67,7 @@ Every variation listed here also has, beyond the base form:
 
 - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand.
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 

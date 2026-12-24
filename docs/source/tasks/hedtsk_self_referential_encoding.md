@@ -18,7 +18,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
 - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
 - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
-- Retention interval: Depends on the variation
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
 - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
 - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-self-reference-judgment">self reference judgment</a>
@@ -75,25 +75,26 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-incidental-vs-intentional-encoding"></span>Incidental vs. Intentional Encoding
   - The participant judges trait words for whether they describe themselves, and is told that a memory test will follow and to try to remember the words.
   - - Compares: Recall of self-judged words after intentional encoding against after incidental encoding.
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
 * - <span id="variation-positive-negative-valence-split"></span>Positive/Negative Valence Split
   - The words are an even mix of positive and negative traits, each judged for whether it describes the participant, and the answers and later recall are analysed by whether the trait is positive or negative.
   - - Compares: Endorsement and recall of positive traits against negative traits.
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is not told beforehand.
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
 * - <span id="variation-source-memory-for-self-encoded-items"></span>Source Memory for Self-Encoded Items
   - The participant judges trait words under several different questions. At test they say, for each word, whether it was studied and which question it was judged under.
   - - Compares: Memory for the question a word was judged under, for self-judged words against words judged otherwise.
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-source-attribution">source attribution</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is not told beforehand. Whether each word was studied.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is not told beforehand. Which question the word was judged under.
     - Also engages: [Source memory](../processes/long_term_memory.md#hed-source-memory)
 * - <span id="variation-trait-adjective-self-reference"></span>Trait-Adjective Self-Reference
   - Trait adjectives appear one at a time, each with a question: does it describe you, does it describe another person, is it positive, or is it in capital letters? An unannounced test follows in which the participant recalls as many of the words as they can.
   - - Compares: Recall of words judged for the self against words judged for another person, for meaning or for letter case.
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-free-recall">free recall</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is not told beforehand.
 ```
 
 ## Key references

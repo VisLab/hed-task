@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Diesburg, D. A., Greenlee, J. D. W., & Wessel, J. R. (2021). Cortico-subcortical β burst dynamics underlying movement cancellation in humans. eLife, 10, e70270.",
     "doi": "10.7554/eLife.70270",
@@ -240,6 +240,78 @@
           "reasoning": "A go tone on every trial; the stop signal is added on one third of them."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral paradigm",
+                "quote": "two USB response buttons held in the hands"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral paradigm",
+                "quote": "(If the tone was presented in the left ear, the participants pressed the left button, and vice versa.)"
+              }
+            ],
+            "reasoning": "One of two buttons is pressed for every go tone. A press that is cancelled is not counted, as in the catalog's Stop-Signal Task."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral paradigm",
+                "quote": "two USB response buttons held in the hands"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral paradigm",
+                "quote": "(If the tone was presented in the left ear, the participants pressed the left button, and vice versa.)"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral paradigm",
+                "quote": "two USB response buttons held in the hands"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral paradigm",
+                "quote": "(If the tone was presented in the left ear, the participants pressed the left button, and vice versa.)"
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Behavioral paradigm",
+                "quote": "participants were instructed to respond with the button that indicated the side to which the tone was presented."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -500,25 +572,6 @@
               "source": "paper",
               "where": "Methods, Behavioral paradigm",
               "quote": "On one-third of trials, participants heard a second, 1500 Hz tone (the stop signal)"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "buttons (left, right)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral paradigm",
-              "quote": "two USB response buttons held in the hands"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral paradigm",
-              "quote": "Half of the go signals were presented in each ear (in random order)"
             }
           ],
           "reasoning": ""
@@ -938,6 +991,63 @@
           "reasoning": "Every trial calls for a press."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Data collection procedure",
+                "quote": "a two-alternative forced-choice reaction time task."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Data collection procedure",
+                "quote": "a two-alternative forced-choice reaction time task."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Data collection procedure",
+                "quote": "a two-alternative forced-choice reaction time task."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Data collection procedure",
+                "quote": "a two-alternative forced-choice reaction time task."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1126,20 +1236,6 @@
               "source": "paper",
               "where": "Methods, Data collection procedure",
               "quote": "Participants performed a short, 40-trial version of the SST that did not include any stop-signals"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "buttons (left, right)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Data collection procedure",
-              "quote": "a two-alternative forced-choice reaction time task."
             }
           ],
           "reasoning": ""

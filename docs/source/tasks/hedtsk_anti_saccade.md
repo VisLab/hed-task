@@ -25,7 +25,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-eccentricity">eccentricity</a>
-- Combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-hold-state">hold state</a> (Gaze is held on the fixation target until the peripheral target appears)
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -77,6 +76,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Blocks in which the participant looks away against blocks in which the participant looks toward.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 * - <span id="variation-dot-anti-saccade"></span>Dot Anti-Saccade
@@ -84,6 +84,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Saccades away from the dot against reflexive saccades toward it, which are the errors.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-double-step-anti-saccade"></span>Double-Step Anti-Saccade
@@ -91,6 +92,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Looks after a jump or a second stimulus against looks without one.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Motor planning](../processes/motor_preparation_timing_and_execution.md#hed-motor-planning)
@@ -99,6 +101,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Looks away from emotional stimuli against looks away from neutral ones.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
@@ -109,6 +112,7 @@ Every variation listed here also has, beyond the base form:
     - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
     - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
@@ -120,6 +124,7 @@ Every variation listed here also has, beyond the base form:
     - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-respond-opposite">respond opposite</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
@@ -130,6 +135,7 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Saccades toward the dot, as the baseline for saccades away from it in the other forms.
     - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
     - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 ```

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Pavlov, Y. G., & Kotchoubey, B. (2020). The electrophysiological underpinnings of variation in verbal working memory capacity. Scientific Reports, 10, 16090.",
     "doi": "10.1038/s41598-020-72940-5",
@@ -149,13 +149,6 @@
           ],
           "reasoning": "Each trial has its own letter set, drawn from a pool of 1200 sets, studied once and tested once."
         },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
-        },
         "interval_filler": {
           "value": "nothing",
           "basis": "stated",
@@ -258,6 +251,68 @@
           "reasoning": "The probe is always a letter of the set, shown with a digit for a serial position, and the participant says whether the letter is at that position. old_new does not fit, because every probe letter was studied; serial_recall and same_changed do not describe a single item-and-position probe. The value is left empty and the proposed one is in not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "Depending on the task, the participants indicated whether the probe was on the corresponding position either in the original set (retention task), or in the set resulted from alphabetical reordering (manipulation task)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": "The probe is right or wrong."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "At the end of the delay period, a randomly chosen letter from the previously presented set appeared on the screen together with a digit that represented the serial number of this letter."
+              }
+            ],
+            "reasoning": "The probe comes at the end of the delay."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": "The participants were asked to press one of the buttons."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -807,7 +862,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "item_in_context_match",
           "description": "A single probe pairs a studied item with a context - its serial position, its location, its color - and the player says whether the pairing matches what was held. Every probe item was studied, so it is not old_new; only one pairing is judged, so it is not serial_recall or a whole-display same_changed. A probe asking whether a shown object was at a marked location in an array falls in the same class. cand_uncaptured__change_detection_task__single_probe_change_detection is related (a single probed item at its original location) but keeps same_changed for visual arrays.",
           "evidence": [
@@ -875,13 +931,6 @@
             }
           ],
           "reasoning": "Each trial has its own letter set, drawn from a pool of 1200 sets, studied once and tested once."
-        },
-        "inserted_judgment": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "No judgment about the participant's own memory is described."
         },
         "interval_filler": {
           "value": "nothing",
@@ -990,6 +1039,68 @@
           "reasoning": "The probe is always a letter of the set, shown with a digit for a serial position, and the participant says whether the letter is at that position. old_new does not fit, because every probe letter was studied; serial_recall and same_changed do not describe a single item-and-position probe. The value is left empty and the proposed one is in not_in_vocabulary."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "Depending on the task, the participants indicated whether the probe was on the corresponding position either in the original set (retention task), or in the set resulted from alphabetical reordering (manipulation task)."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": "The probe is right or wrong."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "At the end of the delay period, a randomly chosen letter from the previously presented set appeared on the screen together with a digit that represented the serial number of this letter."
+              }
+            ],
+            "reasoning": "The probe comes at the end of the delay."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Stimuli",
+                "quote": "The participants were asked to press one of the computer mouse buttons (left or right) if the probe was correct and the other button otherwise."
+              }
+            ],
+            "reasoning": "The participants were asked to press one of the buttons."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1563,7 +1674,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule study_job",
+          "part": "rule",
+          "name": "study_job",
           "proposed": "transform_held_material",
           "description": "The player changes the studied material by a stated rule - reorders, reverses, sorts or computes with it - and holds the result for the test, instead of holding it as presented. Defined by a transformation of the held material that the test then checks. Backward digit span and letter-number sequencing (hedtsk_memory_span) fall in it. No candidate in data/vocabulary_candidates.json is the same idea; cand_study_then_test__interval_filler__active_tracking (keeping what is held up to date) is about updating with new input, not transforming what is held.",
           "evidence": [
@@ -1576,7 +1688,8 @@
           "reasoning": ""
         },
         {
-          "part": "rule test_form",
+          "part": "rule",
+          "name": "test_form",
           "proposed": "item_in_context_match",
           "description": "A single probe pairs a studied item with a context - its serial position, its location, its color - and the player says whether the pairing matches what was held. Every probe item was studied, so it is not old_new; only one pairing is judged, so it is not serial_recall or a whole-display same_changed. A probe asking whether a shown object was at a marked location in an array falls in the same class. cand_uncaptured__change_detection_task__single_probe_change_detection is related (a single probed item at its original location) but keeps same_changed for visual arrays.",
           "evidence": [

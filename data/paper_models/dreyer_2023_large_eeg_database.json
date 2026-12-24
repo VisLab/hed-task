@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Dreyer, P., Roc, A., Pillette, L., Rimbert, S., & Lotte, F. (2023). A large EEG database with users’ profile information for motor imagery brain-computer interface research. Scientific Data, 10, 580.",
     "doi": "10.1038/s41597-023-02445-z",
@@ -218,6 +218,7 @@
         "reasoning": "The participant is told to relax and not to move while the recording runs; nothing calls for a response."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -590,6 +591,7 @@
           "reasoning": "The imagined action is a movement of the left or the right hand; the kind of hand movement is left to the participant."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -881,7 +883,7 @@
           "reasoning": ""
         },
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2",
           "unit": "hands (left, right)",
           "basis": "stated",

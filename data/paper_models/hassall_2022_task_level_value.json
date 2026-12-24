@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Hassall, C. D., Hunt, L. T., & Holroyd, C. B. (2022). Task-level value affects trial-level reward processing. NeuroImage, 260, 119456.",
     "doi": "10.1016/j.neuroimage.2022.119456",
@@ -202,6 +202,83 @@
           "reasoning": "Wins are always the same amount and the probabilities are fixed, so the job is to learn which arm pays most often. The paper fits a temperature parameter it reads as exploration, but the values do not have to be tracked as they change, which is what explore_vs_exploit means."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 1.2 Apparatus and procedure",
+                "quote": "The slot machines were described to participants as having two arms"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, 1.2 Apparatus and procedure",
+                "quote": "After 1000 ms, a 50 ms 400 Hz sine tone signalled participants to choose an arm (left or right) by pressing the corresponding key on a keyboard."
+              }
+            ],
+            "reasoning": "The participant picks one of the two arms of the machine."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 1.2 Apparatus and procedure",
+                "quote": "The slot machines were described to participants as having two arms"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, 1.2 Apparatus and procedure",
+                "quote": "After 1000 ms, a 50 ms 400 Hz sine tone signalled participants to choose an arm (left or right) by pressing the corresponding key on a keyboard."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 1.2 Apparatus and procedure",
+                "quote": "The slot machines were described to participants as having two arms"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, 1.2 Apparatus and procedure",
+                "quote": "After 1000 ms, a 50 ms 400 Hz sine tone signalled participants to choose an arm (left or right) by pressing the corresponding key on a keyboard."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, 1.2 Apparatus and procedure",
+                "quote": "Participants were instructed to, upon the appearance of a slot machine (a coloured shape), select one of the arms"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, 1.2 Apparatus and procedure",
+                "quote": "Participants were informed that their goal was to win as much money as possible and that they would be paid their total at the end of the experiment."
+              }
+            ],
+            "reasoning": "The instructions ask for the choice."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -546,20 +623,6 @@
               "source": "paper",
               "where": "Methods, 1.2 Apparatus and procedure",
               "quote": "Each casino contained six different slot machines"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "arms (left, right)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.2 Apparatus and procedure",
-              "quote": "The slot machines were described to participants as having two arms"
             }
           ],
           "reasoning": ""

@@ -71,6 +71,7 @@ Every variation listed here also has, beyond the base form:
   - A point-light figure performs one of several actions, such as walking, running or dancing, and the participant names the action or chooses it from a list.
   - - Compares: Recognition of one action against another from the motion alone.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. In some versions the participant names the action instead of choosing from a list.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 * - <span id="variation-detection-in-noise"></span>Detection in Noise
@@ -78,12 +79,14 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Displays with a walker among noise dots against displays with noise dots only, at different numbers of noise dots.
     - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. The participant reports whether a walker is present, or where the walker is.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>, <a href="vocabulary.html#facet-stimulus-type-random-dots">random dots</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 * - <span id="variation-emotion-from-body-motion"></span>Emotion from Body Motion
   - A point-light figure moves in an emotional style, such as happy, sad or angry, and the participant names the emotion from the movement alone.
   - - Compares: Emotional body movement against neutral body movement, or one emotion against another.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>
     - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>
@@ -94,18 +97,21 @@ Every variation listed here also has, beyond the base form:
   - The participant judges from the motion of a point-light walker alone either the gender of the walker or which known person it is.
   - - Compares: Walkers of one gender or identity against walkers of another, judged from the movement alone.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>
 * - <span id="variation-partial-occluded-displays"></span>Partial/Occluded Displays
   - Only some of the joint dots are shown, or parts of the figure pass behind an invisible occluder, and the participant judges the incomplete display.
   - - Compares: Complete displays against displays with missing or hidden dots.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 * - <span id="variation-point-light-walker"></span>Point-Light Walker
   - A walking person is shown as about a dozen points of light on the joints, intact, scrambled or upside down. The participant presses a key to say what the figure is, such as which way it faces or whether it is a walker at all.
   - - Compares: Intact walkers against scrambled or upside-down displays of the same points.
     - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 ```

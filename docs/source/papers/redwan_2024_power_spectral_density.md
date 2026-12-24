@@ -10,7 +10,7 @@ Redwan, S. M., Uddin, M. P., Ulhaq, A., Sharif, M. I., &amp; Krishnamoorthy, G. 
 
 **Datasets:** NEMAR [on003944](https://nemar.org/dataexplorer/detail?dataset_id=on003944); OpenNeuro [ds003944](https://openneuro.org/datasets/ds003944)
 
-**Model file:** `data/paper_models/redwan_2024_power_spectral_density.json` (template version 0.7)
+**Model file:** `data/paper_models/redwan_2024_power_spectral_density.json` (template version 0.9)
 
 **Sources:**
 
@@ -54,6 +54,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Materials and methods, Electroencephalography (EEG): "To obtain resting data, EEG was recorded for 5 min using an Elekta Neuromag Vectorview system with a low-impedance 60-channel cap following the 10-10 system."<br>Introduction: "Recent resting-state studies show that EEG can also be used to decode intrinsic brain activity in a task-negative state."<br>Methods and Materials: "Subjects were instructed to fixate upon a central cross for the duration of the test." (source: phalen 2020)<br>The paper calls the recording resting-state, a task-negative state with no stimulus, and the participants are patients and controls tested in a laboratory system, so the rest was asked of them; an instructed rest is Hold a state. The paper never gives the instruction itself or the eye state, so the instruction is inferred, not stated. Nothing in the paper suggests sleep or an uninstructed clinical recording, which would be Be observed. |
+| Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Introduction: "Recent resting-state studies show that EEG can also be used to decode intrinsic brain activity in a task-negative state."<br>Nothing is won or lost in a resting recording; the participant rests because asked to. The paper says nothing about payment, which would not be a motivator anyway. |
 | Phases | none | none | inferred | Materials and methods, Electroencephalography (EEG): "To obtain resting data, EEG was recorded for 5 min using an Elekta Neuromag Vectorview system with a low-impedance 60-channel cap following the 10-10 system."<br>One unbroken block of about five minutes; there are no phases. The 30-s segments are cut in the analysis, not in the recording. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | stated | Materials and methods, Electroencephalography (EEG): "To obtain resting data, EEG was recorded for 5 min using an Elekta Neuromag Vectorview system with a low-impedance 60-channel cap following the 10-10 system."<br>Materials and methods, Power spectral density (PSD): "Segmenting EEG data of ~ 5 min length into 30 s results in 9 to 10 segments for each subject."<br>About five minutes of continuous EEG with no trials; the analysis cuts it into 30-s segments afterwards. |

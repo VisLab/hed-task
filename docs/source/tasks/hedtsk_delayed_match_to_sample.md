@@ -24,7 +24,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
 - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -73,21 +72,25 @@ Every variation listed here also has, beyond the base form:
   - Other pictures, sounds or a short second job fill the delay between the sample and the choice, and the participant then chooses the picture that matches the sample.
   - - Compares: Delays filled with distraction against empty delays.
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
 * - <span id="variation-dmts-with-object-complexity-manipulation"></span>DMTS with Object Complexity Manipulation
   - The samples range from simple colored shapes to detailed patterns that are hard to name. After the delay the participant chooses the one that matches.
   - - Compares: Complex samples against simple samples.
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
 * - <span id="variation-picture-dmts"></span>Picture DMTS
   - A picture or pattern is shown and then removed. After a delay of a few seconds several pictures appear and the participant presses a key for the one that matches the first.
   - - Compares: Choices after a longer delay against choices after a shorter one.
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
 * - <span id="variation-spatial-dmts"></span>Spatial DMTS
   - The place where the sample was shown has to be remembered, not what it looked like. After the delay the participant indicates where the sample was, or chooses between places.
   - - Compares: Memory for the place of the sample against memory for its identity, at different delays.
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand. In some versions the participant points to the remembered place instead of choosing between places.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
     - Also engages: [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
 ```

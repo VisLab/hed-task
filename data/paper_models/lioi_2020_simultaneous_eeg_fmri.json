@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Lioi, G., Cury, C., Perronnet, L., Mano, M., Bannier, E., Lécuyer, A., & Barillot, C. (2020). Simultaneous EEG-fMRI during a neurofeedback task, a brain imaging dataset for multimodal data integration. Scientific Data, 7, 173.",
     "doi": "10.1038/s41597-020-0498-3",
@@ -258,6 +258,7 @@
           "reasoning": "It is always the right hand and the same clench."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -660,6 +661,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -738,6 +740,7 @@
           "reasoning": "A kinaesthetic imagery of a right-hand movement; the participant chooses the movement but must avoid movements of both hands."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1352,6 +1355,7 @@
       "not_in_vocabulary": [
         {
           "part": "phases",
+          "name": "",
           "proposed": "pre_test",
           "description": "A run of the task before training, without the training condition, that is the baseline for a later test; it is not used to set anything up, so it is not calibration.",
           "evidence": [
@@ -1441,6 +1445,7 @@
           "reasoning": "Kinaesthetic imagery of a hand movement. The paper says left hand here but right-hand imagery elsewhere (left motor cortex target, C3); see notes. Either way the imagined action is a movement."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [

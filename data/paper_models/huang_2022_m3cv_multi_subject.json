@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Huang, G., Hu, Z., Chen, W., Zhang, S., Liang, Z., Li, L., Zhang, L., & Zhang, Z. (2022). M3CV: A multi-subject, multi-session, and multi-task database for EEG-based biometrics challenge. NeuroImage, 264, 119666.",
     "doi": "10.1016/j.neuroimage.2022.119666",
@@ -213,6 +213,7 @@
         "reasoning": "The participant keeps an instructed state, eyes closed, with nothing presented and nothing to report, which is Hold a state. The paper names the run but does not quote the instruction; recording with the eyes closed in a resting-state run implies an instruction to close them."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -521,6 +522,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -555,6 +557,7 @@
         "reasoning": "The participant is told to keep the eyes on a point and blink as little as possible, with nothing presented and nothing to report: Hold a state."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -887,6 +890,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -942,21 +946,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what the participant was told during these runs. Attend is the default; it would be none if the participant was told nothing about the stimuli."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
-              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
-            }
-          ],
-          "reasoning": "No report after the run is described for this paradigm, while one is described for the oddball run."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1410,6 +1402,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1455,21 +1448,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
-              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
-            }
-          ],
-          "reasoning": "No report after the run is described."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1829,6 +1810,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1874,21 +1856,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
-              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
-            }
-          ],
-          "reasoning": "No report after the run is described."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2234,6 +2204,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2279,21 +2250,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
-              "quote": "A train of visual, auditory, and somatosensory stimuli were released in Runs 05, 09, and 12 respectively."
-            }
-          ],
-          "reasoning": "No report after the run is described."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2654,6 +2613,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2811,6 +2771,57 @@
           "reasoning": "5% of the squares are red."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+                "quote": "The subjects were asked to count the number of red squares and report after the run so that their attention would remain on the screen."
+              }
+            ],
+            "reasoning": "The number of red squares, with no set to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+                "quote": "The subjects were asked to count the number of red squares and report after the run so that their attention would remain on the screen."
+              }
+            ],
+            "reasoning": "The count is reported after the run."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+                "quote": "The subjects were asked to count the number of red squares and report after the run so that their attention would remain on the screen."
+              }
+            ],
+            "reasoning": "The participants were asked to count and report."
+          },
+          "note": "A silent count of the targets."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -3221,6 +3232,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -3320,6 +3332,7 @@
           "reasoning": "The cue on each trial says which hand or the ankle."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -3762,6 +3775,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -3813,21 +3827,9 @@
             }
           ],
           "reasoning": "The participant is told to attend, covertly, to one cued square among six that flicker at once, and to let the others pass: one source attended among several."
-        },
-        "report_after": {
-          "value": "none",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
-              "quote": "The subject was asked to focus on the target square during the 10 s by covert visual attention with a fixation on the middle of the screen. In total, there were 12 trials arranged in Run 08."
-            }
-          ],
-          "reasoning": "No report is described."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -4246,6 +4248,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

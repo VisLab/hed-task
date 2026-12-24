@@ -9,7 +9,7 @@ On each trial the participant sees one or more cues, such as cards or shapes, an
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: Participants see cues or stimuli and predict an outcome or category on each trial, with feedback. The link between cues and outcome is probabilistic or too complex for a simple rule, so learning is gradual, over many trials. Optional: a later test uses new or reversed combinations, without feedback.
@@ -69,34 +69,43 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-cause-outcome-prediction"></span>Cause-Outcome Prediction
   - Before each outcome is shown, the participant predicts whether it will occur and is then told what happened. Afterwards they also rate how strongly the cause produces the outcome.
   - - Compares: Predictions and ratings across conditions that differ in how often the outcome follows the cause.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
     - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-study-then-test">study then test</a> (A rating of how strongly the cause produces the outcome follows the predictions)
     - Also engages: [Causal reasoning](../processes/reasoning_and_problem_solving.md#hed-causal-reasoning), [Probability judgment](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-probability-judgment)
 * - <span id="variation-feedback-vs-observation-learning"></span>Feedback vs. Observation Learning
   - In one version the participant predicts each outcome and is told whether it was right. In the other, each card set is shown together with its outcome and the participant only watches. Both versions are then tested without feedback.
   - - Compares: Test accuracy after learning by feedback against after learning by observation.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. When learning is by watching, a category is asked for only in the test afterwards.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
 * - <span id="variation-information-integration-category-learning"></span>Information-Integration Category Learning
   - The stimuli are shapes that vary continuously on two or more dimensions, and the category depends on combining the dimensions in a way that cannot be put into a rule. The participant learns it from feedback.
   - - Compares: Learning of categories defined by combining dimensions against categories defined by a single dimension.
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-rule-learning">rule learning</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 * - <span id="variation-rule-based-category-learning-comparison"></span>Rule-Based Category Learning (comparison)
   - The stimuli are shapes that vary on several continuous dimensions, and the category is fixed by one dimension alone, so the participant can find the rule by testing hypotheses from the feedback.
   - - Compares: Learning of categories defined by a single dimension against categories defined by combining dimensions.
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-rule-learning">rule learning</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
     - Also engages: [Hypothesis testing](../processes/reasoning_and_problem_solving.md#hed-hypothesis-testing)
 * - <span id="variation-transfer-test-variants"></span>Transfer Test Variants
   - After learning, a test phase shows card combinations that were never seen in training, or the trained cards with their outcome links reversed.
   - - Compares: Accuracy on new or reversed combinations against trained combinations.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
 * - <span id="variation-weather-prediction"></span>Weather Prediction
   - Each trial shows one to three of four cards, and the participant predicts rain or sunshine and is told whether the prediction was right. Each card is linked to the outcome with a fixed probability, so no card set predicts the outcome perfectly.
   - - Compares: Accuracy for card sets that predict the outcome strongly against weakly, over the course of learning.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 ```

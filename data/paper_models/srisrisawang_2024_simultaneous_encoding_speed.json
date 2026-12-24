@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Srisrisawang, N., & Müller-Putz, G. R. (2024). Simultaneous encoding of speed, distance, and direction in discrete reaching: an EEG study. Journal of Neural Engineering, 21(6), 066042.",
     "doi": "10.1088/1741-2552/ada0ea",
@@ -163,7 +163,7 @@
             "quote": "We extracted movement duration (from movement onset to movement offset), response time (from cue stop to movement onset), maximum speed, and movement distance from each trial for each participant."
           }
         ],
-        "reasoning": "The participant makes a real arm movement whose direction, speed and extent are set by the demonstration, and what is measured is the movement's kinematics and the EEG that goes with its preparation and execution, which is Make a movement. It is not Keep control: the hand and any cursor are hidden during the trials (the hand position is shown only in the tutorial), the cue has stopped before the hand moves, and nothing is steered while the participant watches it; the only visual result comes after the movement. It is not Respond under a rule: the movement is not a way to report a classification of the cue (only its direction is scored as right or wrong, and the speed and distance are graded quantities that the analysis even re-labels by what was actually done), and the study's question is how the movement parameters are encoded. It is not Imagine performing an action, since the movement is made. The game type has no rule questions; what they would need to say is named under not_in_vocabulary."
+        "reasoning": "The participant makes a real arm movement whose direction, speed and extent are set by the demonstration, and what is measured is the movement's kinematics and the EEG that goes with its preparation and execution, which is Make a movement. It is not Keep control: the hand and any cursor are hidden during the trials (the hand position is shown only in the tutorial), the cue has stopped before the hand moves, and nothing is steered while the participant watches it; the only visual result comes after the movement. It is not Respond under a rule: the movement is not a way to report a classification of the cue (only its direction is scored as right or wrong, and the speed and distance are graded quantities that the analysis even re-labels by what was actually done), and the study's question is how the movement parameters are encoded. It is not Imagine performing an action, since the movement is made. What the movement is, what paces it and how it is chosen are the rules of the game type; that the limb is not seen while it moves is named under not_in_vocabulary."
       },
       "rules": {
         "movement": {
@@ -216,6 +216,7 @@
           "reasoning": "The moving cue shows the movement, its direction, extent and speed, and the participant then copies it."
         }
       },
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -481,7 +482,7 @@
           "reasoning": "The executed distances averaged 8.7 and 15.6 cm."
         },
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "4",
           "unit": "directions (up, down, left, right)",
           "basis": "stated",
@@ -913,7 +914,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule guidance",
+          "part": "rule",
+          "name": "guidance",
           "proposed": "no_view_of_limb",
           "description": "What the player sees of the moving limb: nothing - neither the limb nor a cursor standing for it is visible while it moves, so the movement is guided by the felt position of the limb and only a result is shown afterwards. A sibling of the register candidates cand_produce_movement__guidance__direct_view, __mirror_reversed, __prism_shifted and __rotated, none of which is this idea. Pointing to remembered targets in the dark, or a hidden-hand reach in a proprioception study, would also fall in it.",
           "evidence": [

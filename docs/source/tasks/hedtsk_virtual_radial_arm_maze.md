@@ -21,7 +21,7 @@ What every variation of the task has. The terms of the game are defined in the
 - What: Depends on the variation
 - Real: Depends on the variation
 - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
-- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-targets">number of targets</a>
+- Settings: <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-number-of-targets">number of targets</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -54,6 +54,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- No answer is asked.
 - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 - What: <a href="vocabulary.html#motivator-what-points">points</a>
 - Real: <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>

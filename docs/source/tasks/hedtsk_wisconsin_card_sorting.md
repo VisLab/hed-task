@@ -9,7 +9,7 @@ On each trial the participant chooses or sorts and is told whether the choice wa
 
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation of the task has, unless its row below gives another answer. The terms of the game are defined in the
 [game vocabulary](vocabulary.md).
 
 - Does: On each trial the participant chooses an item or sorts a card and receives feedback (right or wrong, or points). Once the right answer is learned, it changes: another item or value becomes right, or another feature decides. Responses after each change are compared with responses under the answer just learned.
@@ -25,7 +25,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Earned by: Depends on the variation
 - What: Depends on the variation
 - Real: Depends on the variation
-- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -77,6 +76,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-berg-card-sorting-test"></span>Berg Card Sorting Test
   - A simpler card-sorting test with fewer cards and sorting features that never overlap; the participant finds the rule from feedback and the rule changes without warning. It can be given on a computer.
   - - Compares: Sorts that keep the old rule after a silent rule change against sorts under the rule just found.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -85,6 +85,8 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-intra-extra-dimensional-set-shifting-ied"></span>Intra-/Extra-Dimensional Set Shifting (IED)
   - On a touch screen the participant sees two shapes or lines and learns from feedback which one is correct. After each learned stage the rule changes without warning, first within the same feature (another shape) and then to a different feature (lines instead of shapes).
   - - Compares: Shifts to a different feature against shifts within the same feature.
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
@@ -94,6 +96,7 @@ Every variation listed here also has, beyond the base form:
   - The participant sorts cards by a hidden rule found from feedback, as in the standard test, but is told when the rule changes, and sometimes which rules are possible, though not which rule now holds.
   - - Compares: Sorts after a signalled rule change against sorts under the rule just found.
     - Contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-change-signal">change signal</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 4 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
@@ -101,6 +104,9 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-multi-dimensional-reversal"></span>Multi-Dimensional Reversal
   - Stimuli differ on several features, of which only one predicts reward. A reversal can switch the rewarded value within that feature or move reward to a different feature altogether.
   - - Compares: Errors after a reversal within the rewarded feature against after a switch to another feature.
+    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
@@ -109,10 +115,12 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning), [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning), [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
 * - <span id="variation-probabilistic-wcst"></span>Probabilistic WCST
   - The feedback is wrong on some trials, so a 'wrong' may be noise rather than a change of rule, and the participant has to decide when the rule has really changed.
   - - Compares: Sorts after misleading feedback against sorts after correct feedback, and after real rule changes.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
@@ -120,15 +128,21 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-pst-with-volatility"></span>PST with Volatility
   - The probabilities attached to the symbols change partway through training, so what was learned has to be revised.
   - - Compares: Choices before the probabilities change against choices after.
+    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
     - Also engages: [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation), [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning), [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning), [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error), [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
 * - <span id="variation-reversal-only-wcst"></span>Reversal-Only WCST
   - Only two sorting rules are used, so that every silent rule change makes the participant go back to the other rule, instead of finding a new one among three.
   - - Compares: Sorts after a reversal to the other rule against sorts under the rule just found.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
@@ -136,6 +150,10 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-reward-vs-punishment-reversal"></span>Reward vs. Punishment Reversal
   - Feedback is a win or no win in some blocks and a loss or no loss in others, and the better stimulus reverses during the session.
   - - Compares: Reversal errors in blocks with win feedback against blocks with loss feedback.
+    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
@@ -144,12 +162,17 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Settings: <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning), [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning), [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
 * - <span id="variation-two-stimulus-reversal"></span>Two-Stimulus Reversal
 
     Cognitive Atlas: [reversal learning task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d4e)
   - The participant learns by feedback which of two stimuli is rewarded. Once they reach a criterion the assignment is swapped without warning, and they must find the newly rewarded stimulus.
   - - Compares: Errors after the reversal, including choices of the stimulus that used to be rewarded, against errors before it.
+    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
+    - Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
@@ -158,10 +181,12 @@ Every variation listed here also has, beyond the base form:
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Settings: <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
     - Also engages: [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning), [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning), [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
 * - <span id="variation-wisconsin-card-sorting-test"></span>Wisconsin Card Sorting Test
   - The participant sorts cards, which differ in the color, shape and number of their symbols, under one of four reference cards and is told only 'right' or 'wrong'. After a run of correct sorts the rule changes with no warning, and the participant must find the new one.
   - - Compares: Sorts that keep the old rule after a silent rule change against sorts under the rule just found.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 4 categories, on each item; the player is told beforehand.
     - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>

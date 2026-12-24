@@ -15,12 +15,12 @@ What every variation of the task has. The terms of the game are defined in the
 - Does: A grid of figures is shown with one part missing, together with a set of alternatives. The participant finds the rules that govern the figures and picks the alternative that completes the grid.
 - Compares: Items that combine more or harder rules against items with fewer or easier rules (an ability test: the score is compared across people).
 - Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
-- Answer form: <a href="vocabulary.html#rule-solve-problem-answer-form-choose-among-options">choose among options</a>
+- What is produced: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one answer</a>
 - Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
 - Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
 - What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-hidden-rule">hidden rule</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
+- Settings: <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
 one of the variables and records at least one of the measures below.
@@ -52,6 +52,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
 - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
 

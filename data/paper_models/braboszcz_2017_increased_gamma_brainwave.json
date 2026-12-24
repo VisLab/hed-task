@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Braboszcz, C., Cahn, B. R., Levy, J., Fernandez, M., & Delorme, A. (2017). Increased gamma brainwave amplitude compared to control in three different meditation traditions. PLoS ONE, 12(1), e0170647.",
     "doi": "10.1371/journal.pone.0170647",
@@ -199,7 +199,7 @@
             "quote": "During the meditation condition, control subjects were instructed to remain aware of their breath for the duration of the recording period."
           }
         ],
-        "reasoning": "The participant is told where to keep attention: on the breath for the first 10 minutes, then on the practice of their own tradition for the next 10; the control group keeps attention on the breath throughout. Nothing is presented and nothing is answered during the block. Attention kept on a signal of the participant's own body or mind, with no answer asked, is Monitor yourself (provisional ruling of 2026-12-17); hold_state with a directed attention instruction is being removed. The ratings come afterwards, in a separate questionnaire, and are extra answers."
+        "reasoning": "The participant is told where to keep attention: on the breath for the first 10 minutes, then on the practice of their own tradition for the next 10; the control group keeps attention on the breath throughout. Nothing is presented and nothing is answered during the block. Attention kept on a signal of the participant's own body or mind, with no answer asked, is Monitor yourself (provisional ruling of 2026-12-17); hold_state with a directed attention instruction has been removed. The ratings come right after the block, in a questionnaire about it, and are extra answers."
       },
       "rules": {
         "attention_on": {
@@ -239,6 +239,218 @@
           "reasoning": "Nothing is asked of the participant during the block; ratings of the block come in a questionnaire afterwards."
         }
       },
+      "answers": [
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "We used 10-points scale to assess depth of the meditation (1: not deep at all, 10: deepest) and thought density (1: lot of space between occurrence of thoughts, 10: thoughts were frequent and overlapping)."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              }
+            ],
+            "reasoning": "How deep the meditation was is a state of the participant."
+          },
+          "options": {
+            "value": "10",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "We used 10-points scale to assess depth of the meditation (1: not deep at all, 10: deepest) and thought density (1: lot of space between occurrence of thoughts, 10: thoughts were frequent and overlapping)."
+              }
+            ],
+            "reasoning": "Methods give 1 to 10; Results speak of a 0-10 scale."
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "Subjective psychometric data were collected both prior to the experiment and at the end of each block."
+              }
+            ],
+            "reasoning": "The questionnaire comes right after the block and is about the state during the block."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "The same questionnaire was given prior to the experiment to assess the habitual quality of participants meditative state."
+              }
+            ],
+            "reasoning": "The paper does not say whether the participants knew before the block that they would be asked. They had filled in the same questionnaire about their usual meditation before the experiment."
+          },
+          "note": "How deep the meditation was; the control group could not answer."
+        },
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "We used 10-points scale to assess depth of the meditation (1: not deep at all, 10: deepest) and thought density (1: lot of space between occurrence of thoughts, 10: thoughts were frequent and overlapping)."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              }
+            ],
+            "reasoning": "How dense the thoughts were is a state of the participant."
+          },
+          "options": {
+            "value": "10",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "We used 10-points scale to assess depth of the meditation (1: not deep at all, 10: deepest) and thought density (1: lot of space between occurrence of thoughts, 10: thoughts were frequent and overlapping)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "Subjective psychometric data were collected both prior to the experiment and at the end of each block."
+              }
+            ],
+            "reasoning": "The questionnaire comes right after the block and is about the state during the block."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "The same questionnaire was given prior to the experiment to assess the habitual quality of participants meditative state."
+              }
+            ],
+            "reasoning": "The paper does not say whether the participants knew before the block that they would be asked. They had filled in the same questionnaire about their usual meditation before the experiment."
+          },
+          "note": "How dense the thoughts were."
+        },
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "subjects had to rate on a 1 to 4 scale (1: not all, 4: very much) relaxation and hindrance items extracted from the Meditation Depth Questionnaire"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              }
+            ],
+            "reasoning": "The items ask how the participant felt during the block."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "subjects had to rate on a 1 to 4 scale (1: not all, 4: very much) relaxation and hindrance items extracted from the Meditation Depth Questionnaire"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "Subjective psychometric data were collected both prior to the experiment and at the end of each block."
+              }
+            ],
+            "reasoning": "The questionnaire comes right after the block and is about the state during the block."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "The same questionnaire was given prior to the experiment to assess the habitual quality of participants meditative state."
+              }
+            ],
+            "reasoning": "The paper does not say whether the participants knew before the block that they would be asked. They had filled in the same questionnaire about their usual meditation before the experiment."
+          },
+          "note": "The relaxation and hindrance items of the Meditation Depth Questionnaire; the paper does not give their number."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -670,10 +882,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "variant",
+        "relation": "new_variant",
         "hedtsk_id": "hedtsk_meditation",
         "hedvar_id": "hedvar_meditation__own_practice",
-        "note": "The Meditation Task was added to the catalog on 2026-12-04 after this paper was modeled. The first 10 minutes (attention on the breath) are its base form; in the second 10 minutes the practitioners do the practice of their own tradition, which is this variant, while the controls keep to the breath. The authors chose a non-rest comparison because meditators slip into meditation at rest."
+        "note": "The Meditation Task was added to the catalog on 2026-12-04 after this paper was modeled. The first 10 minutes (attention on the breath) are its base form; in the second 10 minutes the practitioners do the practice of their own tradition, which is this variant, while the controls keep to the breath. The relation is new_variant since 2026-12-22 (provisional; variant before): a questionnaire on the state during the block follows, which the catalog variant does not ask. The authors chose a non-rest comparison because meditators slip into meditation at rest."
       },
       "processes": [
         {
@@ -728,7 +940,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet population",
+          "part": "facet",
+          "name": "population",
           "proposed": "expert_practitioners",
           "description": "A version run with people selected for long practice of a skill, here thousands of hours of meditation in a named tradition, compared with novices of the same age. The population facet has only age, clinical and language groups.",
           "evidence": [
@@ -746,7 +959,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The model does not say that the participants are long-term practitioners of a named tradition, with thousands of hours of practice, compared with controls who have none; adults is only the nearest age value (a proposed population value, expert_practitioners). Hold a state has no rule answers, so the switch after 10 minutes from the breath to the practice of the participant's own tradition is only in the procedure and the phases.",
+      "game_model_limits": "The model does not say that the participants are long-term practitioners of a named tradition, with thousands of hours of practice, compared with controls who have none; adults is only the nearest age value (a proposed population value, expert_practitioners). The rules of Monitor yourself do not say that attention goes after 10 minutes from the breath to the practice of the participant's own tradition; that is only in the procedure and the phases.",
       "notes": "The paper does not give the exact instructions for the tradition-specific meditation, the age range, or what was said over the intercom beyond its content. Whether participants were told to keep still or to stay awake is not stated. The dataset README describes the session as four blocks with a breath counting meditation first, where the paper describes two 20-minute blocks with breath focus (noticing the breath, not counting) in the first 10 minutes; the paper is followed. The dataset lists 98 participants, including 4 in a group labeled tm that the paper does not mention; the paper analyzes 64."
     },
     {
@@ -781,7 +994,7 @@
             "quote": "They were given a list of potential events to remember before the recording session as examples (the list involved daily childhood life, travels, etc.)."
           }
         ],
-        "reasoning": "The participant is told to remember events from their own life, from childhood to the recent past, for the whole block; nothing is said or reported while the recording runs. Remembering an event of the participant's own life is Recall from life (provisional ruling of 2026-12-17), and the game type allows the memory to be held in mind while the recording runs. The paper reads the block as a control state of mind wandering, but what the participant is told to do decides the game; the hint that this is Monitor yourself was set aside because the participant is not told to attend to a signal and bring attention back, but to remember events. The earlier choice, hold_state with a directed attention instruction, is being removed."
+        "reasoning": "The participant is told to remember events from their own life, from childhood to the recent past, for the whole block; nothing is said or reported while the recording runs. Remembering an event of the participant's own life is Recall from life (provisional ruling of 2026-12-17), and the game type allows the memory to be held in mind while the recording runs. The paper reads the block as a control state of mind wandering, but what the participant is told to do decides the game; the hint that this is Monitor yourself was set aside because the participant is not told to attend to a signal and bring attention back, but to remember events. The earlier choice, hold_state with a directed attention instruction, has been removed."
       },
       "rules": {
         "what_is_recalled": {
@@ -816,6 +1029,148 @@
           "reasoning": "The participant is told to remember events over a period of life, with examples such as daily childhood life and travels, and not one event at a particular time and place; any memory of the right kind is accepted."
         }
       },
+      "answers": [
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "We used 10-points scale to assess depth of the meditation (1: not deep at all, 10: deepest) and thought density (1: lot of space between occurrence of thoughts, 10: thoughts were frequent and overlapping)."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              }
+            ],
+            "reasoning": "How dense the thoughts were is a state of the participant."
+          },
+          "options": {
+            "value": "10",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "We used 10-points scale to assess depth of the meditation (1: not deep at all, 10: deepest) and thought density (1: lot of space between occurrence of thoughts, 10: thoughts were frequent and overlapping)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "Subjective psychometric data were collected both prior to the experiment and at the end of each block."
+              }
+            ],
+            "reasoning": "The questionnaire comes right after the block and is about the state during the block."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "The same questionnaire was given prior to the experiment to assess the habitual quality of participants meditative state."
+              }
+            ],
+            "reasoning": "The paper does not say whether the participants knew before the block that they would be asked. They had filled in the same questionnaire about their usual meditation before the experiment."
+          },
+          "note": "How dense the thoughts were."
+        },
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "subjects had to rate on a 1 to 4 scale (1: not all, 4: very much) relaxation and hindrance items extracted from the Meditation Depth Questionnaire"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              }
+            ],
+            "reasoning": "The items ask how the participant felt during the block."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "subjects had to rate on a 1 to 4 scale (1: not all, 4: very much) relaxation and hindrance items extracted from the Meditation Depth Questionnaire"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "Subjective psychometric data were collected both prior to the experiment and at the end of each block."
+              }
+            ],
+            "reasoning": "The questionnaire comes right after the block and is about the state during the block."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Procedure",
+                "quote": "Immediately after each session, participants completed a questionnaire to assess the subjective characteristics of their mental state during the session"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Psychometric data collection",
+                "quote": "The same questionnaire was given prior to the experiment to assess the habitual quality of participants meditative state."
+              }
+            ],
+            "reasoning": "The paper does not say whether the participants knew before the block that they would be asked. They had filled in the same questionnaire about their usual meditation before the experiment."
+          },
+          "note": "The relaxation and hindrance items of the Meditation Depth Questionnaire; the paper does not give their number."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1207,7 +1562,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_autobiographical_memory",
         "hedvar_id": "",
-        "note": "Recoded 2026-12-17 (provisional). The participant is told to remember events from their own life and nothing is described or scored, so the game is Recall from life, the game of hedtsk_autobiographical_memory, with the memory held in mind while the recording runs. The relation was before: new_variant of hedtsk_rest, for rest with the eyes closed in which the content of thought is instructed (the catalog Rest Task lists an instruction to let the mind wander as a manipulation, but here the recall is directed, and the authors chose it because plain rest instructions let meditators slip into meditation). It no longer holds, because Rest is hold_state and this entry is recall_from_life. Not the cued, described form of hedtsk_autobiographical_memory: here no cue is given and nothing is reported. The relation stays new_variant for a change of job that the rules of Recall from life cannot code: the catalog task gives a cue and has the participant describe the memory, which is scored, while here no cue is given, the memories are only held in mind for 20 minutes, and nothing is described or scored."
+        "note": "Recoded 2026-12-17 (provisional). The participant is told to remember events from their own life and nothing is described or scored, so the game is Recall from life, the game of hedtsk_autobiographical_memory, with the memory held in mind while the recording runs. The relation was before: new_variant of hedtsk_rest, for rest with the eyes closed in which the content of thought is instructed (the catalog Rest Task lists an instruction to let the mind wander as a manipulation, but here the recall is directed, and the authors chose it because plain rest instructions let meditators slip into meditation). It no longer holds, because Rest is hold_state and this entry is recall_from_life. Not the cued, described form of hedtsk_autobiographical_memory: here no cue is given and nothing is reported. The relation stays new_variant for a change of job that the rules of Recall from life cannot code: the catalog task gives a cue and has the participant describe the memory, which is scored, while here no cue is given, the memories are only held in mind for 20 minutes, and nothing of the memories is described or scored; a questionnaire on the state during the block follows, in the list of answers."
       },
       "processes": [
         {
@@ -1262,7 +1617,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "facet population",
+          "part": "facet",
+          "name": "population",
           "proposed": "expert_practitioners",
           "description": "A version run with people selected for long practice of a skill, here thousands of hours of meditation in a named tradition, compared with novices of the same age. The population facet has only age, clinical and language groups.",
           "evidence": [
@@ -1280,7 +1636,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The model does not say that the participants are long-term practitioners of a meditation tradition, with thousands of hours of practice, compared with controls who have none; adults is only the nearest age value (a proposed population value, expert_practitioners). Hold a state has no rule answers, so the instruction to recall non-emotional events of one's own life for the whole block is only in the procedure.",
+      "game_model_limits": "The model does not say that the participants are long-term practitioners of a meditation tradition, with thousands of hours of practice, compared with controls who have none; adults is only the nearest age value (a proposed population value, expert_practitioners). The rules of Recall from life do not say that the events recalled are non-emotional or that recalling fills the whole block; that is only in the procedure.",
       "notes": "The paper does not give the full list of example events, whether participants were told to keep still or stay awake, or whether compliance was checked other than by the thought-density rating afterwards. The dataset README calls this a thinking block in which participants are instructed to think actively, and describes it as two blocks interleaved with two meditation blocks; the paper describes one 20-minute block with a reminder after 10 minutes, and is followed."
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Chen, K., Wang, R., Huang, J., Gao, F., Yuan, Z., Qi, Y., & Wu, H. (2022). A resource for assessing dynamic binary choices in the adult brain using EEG and mouse-tracking. Scientific Data, 9, 416.",
     "doi": "10.1038/s41597-022-01538-5",
@@ -130,7 +130,7 @@
             "quote": "In the third rating, participants were asked to judge how much they wanted to eat the target food after the experiment"
           }
         ],
-        "reasoning": "The participant is shown a food picture and rates it on a five-point scale for how much they like it, how healthy it is and how much they want to eat it after the experiment. The pictures are stimuli presented one at a time, each with an instructed judgment, which is Respond under a rule. The rating is the participant's opinion of the item and no rating is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17). The earlier choice, report_on_self, is being removed."
+        "reasoning": "The participant is shown a food picture and rates it on a five-point scale for how much they like it, how healthy it is and how much they want to eat it after the experiment. The pictures are stimuli presented one at a time, each with an instructed judgment, which is Respond under a rule. The rating is the participant's opinion of the item and no rating is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17). The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -256,6 +256,208 @@
           "reasoning": "Every picture is rated, so every stimulus is a target stimulus."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
+              }
+            ],
+            "reasoning": "Five numbered steps with words at both ends."
+          },
+          "options": {
+            "value": "5",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Firstly, participants were required to rate the target food from three aspects, which were presented randomly."
+              }
+            ],
+            "reasoning": "Each of the three ratings is asked for every picture."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Firstly, participants were required to rate the target food from three aspects, which were presented randomly."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
+              }
+            ],
+            "reasoning": "The participants were required to give the rating."
+          },
+          "note": "How much the participant likes the taste of the food."
+        },
+        {
+          "game_answer": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Participants were asked to judge whether the target food was healthy or not"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "One denotes “extremely unhealthy” while five denotes “extremely healthy”"
+              }
+            ],
+            "reasoning": "Five numbered steps with words at both ends."
+          },
+          "options": {
+            "value": "5",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Participants were asked to judge whether the target food was healthy or not"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "One denotes “extremely unhealthy” while five denotes “extremely healthy”"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Firstly, participants were required to rate the target food from three aspects, which were presented randomly."
+              }
+            ],
+            "reasoning": "Each of the three ratings is asked for every picture."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Firstly, participants were required to rate the target food from three aspects, which were presented randomly."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Participants were asked to judge whether the target food was healthy or not"
+              }
+            ],
+            "reasoning": "The participants were required to give the rating."
+          },
+          "note": "How healthy the food is."
+        },
+        {
+          "game_answer": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "In the third rating, participants were asked to judge how much they wanted to eat the target food after the experiment"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "One denotes “I don’t want it at all” while five denotes “I desperately want it”"
+              }
+            ],
+            "reasoning": "Five numbered steps with words at both ends."
+          },
+          "options": {
+            "value": "5",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "In the third rating, participants were asked to judge how much they wanted to eat the target food after the experiment"
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "One denotes “I don’t want it at all” while five denotes “I desperately want it”"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Firstly, participants were required to rate the target food from three aspects, which were presented randomly."
+              }
+            ],
+            "reasoning": "Each of the three ratings is asked for every picture."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Firstly, participants were required to rate the target food from three aspects, which were presented randomly."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "In the third rating, participants were asked to judge how much they wanted to eat the target food after the experiment"
+              }
+            ],
+            "reasoning": "The participants were required to give the rating."
+          },
+          "note": "How much the participant wants to eat the food after the experiment."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -441,20 +643,6 @@
             }
           ],
           "reasoning": "The same 320 pictures were used for the ratings and the choice task; the paper does not give the number of rating trials directly."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "5",
-          "unit": "scale points",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
-            }
-          ],
-          "reasoning": ""
         }
       ],
       "material": "The 320 food photographs of the choice task, one at a time at the center of the screen, with a five-point scale.",
@@ -592,13 +780,14 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rule answers do not say that each food picture is rated three times on a five-point scale, for liking, healthiness and wanting; that is only in the procedure and the settings.",
+      "game_model_limits": "The list of answers gives the three ratings of each food picture. That they come in random order is only in the procedure.",
       "notes": "Not stated in the paper: whether EEG was recorded during the ratings (the behavioral files in the dataset are named only for the three choice tasks, and the authors analyze no rating EEG), the device used to rate, the pacing, whether the three aspects were rated in three passes or together for each picture, how long the ratings took, and when they were done relative to the resting state. The paper does not say how the ratings were used, for example to form the food pairs. Dataset files compared with the paper: README.md and participants.tsv agree with it (31 participants, 14 male, ages 18-33, mean 20.68, all right-handed). .nemar/metadata.json line 6 (a NEMAR summary, not written by the authors) says participants completed resting state and two mouse-tracking tasks (food preference choices and semantic judgments); the paper describes three choice tasks, with image and word semantic judgments as separate sessions. .nemar/metadata.json lines 80-85 list National Natural Science Foundation of China awards 81871504 and 82071935 as funding; the paper's acknowledgements name other funders."
     },
     {
@@ -628,7 +817,7 @@
             "quote": "A food preference task based on mouse-tracking."
           }
         ],
-        "reasoning": "On every trial the participant is shown two foods and moves the mouse to the one they prefer and clicks it. The pair is the stimulus and the instructed choice is applied to it, so the game is Respond under a rule. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for a payoff was rejected because nothing pays: the paper describes no outcome shown, won or delivered, and the options are pictures of foods, not statements of what they pay. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for a payoff. Keep control with challenge reach_target was weighed and rejected: the mouse path expresses the choice and nothing makes steering hard. The earlier choice, report_on_self, is being removed."
+        "reasoning": "On every trial the participant is shown two foods and moves the mouse to the one they prefer and clicks it. The pair is the stimulus and the instructed choice is applied to it, so the game is Respond under a rule. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for a payoff was rejected because nothing pays: the paper describes no outcome shown, won or delivered, and the options are pictures of foods, not statements of what they pay. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for a payoff. Keep control with challenge reach_target was weighed and rejected: the mouse path expresses the choice and nothing makes steering hard. The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -764,6 +953,78 @@
           "reasoning": "Every pair is answered, so every stimulus is a target stimulus."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it."
+              }
+            ],
+            "reasoning": "One of two foods is picked on every trial, by moving the mouse to it."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 2: Food choice task",
+                "quote": "The participants were asked to choose the preferred one by continuously moving the mouse to their favorite food box and clicking it."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -975,20 +1236,6 @@
             }
           ],
           "reasoning": "320 is 160 pairs times two."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "options",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "Two pictures of target food appeared in the upper left and upper right corner of the screen."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "session_duration",
@@ -1237,7 +1484,7 @@
         "mouse tracking (cursor trajectory)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The rule answers do not say that two foods are shown as a pair and that the preference is given by moving the mouse to one of them and clicking; that is only in the procedure and the settings.",
+      "game_model_limits": "The rule answers do not say that two foods are shown as a pair and that the preference is given by moving the mouse to one of them and clicking; that is only in the procedure, and the list of answers says only that there are two options.",
       "notes": "Not stated in the paper: the wording of the instruction (beyond choosing the preferred food), any emphasis on speed, a response deadline, whether the cursor was visible and where it started, how the food pairs were formed, whether the left and right positions of a pair were swapped on its second showing, practice trials, and whether any chosen food was given to the participant (the wanting rating asks about eating after the experiment, but delivery is not described). The paper calls the selection frame blue but gives RGB 0, 255, 0, which is green. Game type: Keep control (challenge reach_target) was weighed and rejected because the cursor movement only carries out a single choice between two fixed boxes; see the game_type reasoning. Dataset files compared with the paper: README.md and participants.tsv agree with it (31 participants, 14 male, ages 18-33, mean 20.68, all right-handed). .nemar/metadata.json line 6 (a NEMAR summary, not written by the authors) says participants completed resting state and two mouse-tracking tasks (food preference choices and semantic judgments); the paper describes three choice tasks, with image and word semantic judgments as separate sessions. .nemar/metadata.json lines 80-85 list National Natural Science Foundation of China awards 81871504 and 82071935 as funding; the paper's acknowledgements name other funders. Timing: between trials 800-1500 ms (mean 1150)."
     },
     {
@@ -1364,6 +1611,63 @@
           "reasoning": "Every trial calls for the classification response; animate and inanimate objects are equally frequent."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 3: Image choice task",
+                "quote": "Participants need to determine whether the object is an animate or inanimate thing by clicking on the corresponding option in the upper left or upper right corner of the screen with a mouse."
+              }
+            ],
+            "reasoning": "One of two options is clicked on every trial."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 3: Image choice task",
+                "quote": "Participants need to determine whether the object is an animate or inanimate thing by clicking on the corresponding option in the upper left or upper right corner of the screen with a mouse."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 3: Image choice task",
+                "quote": "Participants need to determine whether the object is an animate or inanimate thing by clicking on the corresponding option in the upper left or upper right corner of the screen with a mouse."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 3: Image choice task",
+                "quote": "Participants need to determine whether the object is an animate or inanimate thing by clicking on the corresponding option in the upper left or upper right corner of the screen with a mouse."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1582,20 +1886,6 @@
               "source": "paper",
               "where": "Methods, Experimental procedures",
               "quote": "All three tasks were divided into three blocks, interleaved with two breaks when the experimenter could check the impedance of the electrodes and supplement saline if necessary."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (animate, inanimate)",
-          "unit": "options",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 3: Image choice task",
-              "quote": "Participants need to determine whether the object is an animate or inanimate thing by clicking on the corresponding option in the upper left or upper right corner of the screen with a mouse."
             }
           ],
           "reasoning": ""
@@ -1856,6 +2146,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1994,6 +2285,83 @@
           "reasoning": "As in the image choice task, from which the procedure is carried over: Every trial calls for the classification response; animate and inanimate objects are equally frequent."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 4: Word choice task",
+                "quote": "The procedure of the word choice task was almost identical with the image choice task, as shown in Fig. 1c. All the pictures from session three were replaced by their corresponding Chinese written words."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 3: Image choice task",
+                "quote": "Participants need to determine whether the object is an animate or inanimate thing by clicking on the corresponding option in the upper left or upper right corner of the screen with a mouse."
+              }
+            ],
+            "reasoning": "One of two options is clicked on every trial, as in the image choice task."
+          },
+          "options": {
+            "value": "2",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 4: Word choice task",
+                "quote": "The procedure of the word choice task was almost identical with the image choice task, as shown in Fig. 1c. All the pictures from session three were replaced by their corresponding Chinese written words."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 3: Image choice task",
+                "quote": "Participants need to determine whether the object is an animate or inanimate thing by clicking on the corresponding option in the upper left or upper right corner of the screen with a mouse."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 4: Word choice task",
+                "quote": "The procedure of the word choice task was almost identical with the image choice task, as shown in Fig. 1c. All the pictures from session three were replaced by their corresponding Chinese written words."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 3: Image choice task",
+                "quote": "Participants need to determine whether the object is an animate or inanimate thing by clicking on the corresponding option in the upper left or upper right corner of the screen with a mouse."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Session 4: Word choice task",
+                "quote": "The procedure of the word choice task was almost identical with the image choice task, as shown in Fig. 1c. All the pictures from session three were replaced by their corresponding Chinese written words."
+              },
+              {
+                "source": "paper",
+                "where": "Methods, Session 3: Image choice task",
+                "quote": "Participants need to determine whether the object is an animate or inanimate thing by clicking on the corresponding option in the upper left or upper right corner of the screen with a mouse."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -2226,25 +2594,6 @@
             }
           ],
           "reasoning": "The trial index markers run to the 320th trial in all three choice tasks, and all three tasks were divided into three blocks. The words replace the 160 pictures of the image task, each of which was shown twice."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2 (animate, inanimate)",
-          "unit": "options",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 4: Word choice task",
-              "quote": "The procedure of the word choice task was almost identical with the image choice task, as shown in Fig. 1c. All the pictures from session three were replaced by their corresponding Chinese written words."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Session 3: Image choice task",
-              "quote": "Participants need to determine whether the object is an animate or inanimate thing by clicking on the corresponding option in the upper left or upper right corner of the screen with a mouse."
-            }
-          ],
-          "reasoning": "Carried over from the image choice task."
         },
         {
           "setting": "session_duration",
@@ -2549,6 +2898,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -2583,6 +2933,7 @@
         "reasoning": "The participant is asked to look at the fixation cross and has nothing to answer or report; keeping the eyes on the cross is the whole job, which is Hold a state."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2886,6 +3237,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

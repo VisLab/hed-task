@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Valdebenito-Oyarzo, G., Martínez-Molina, M. P., Soto-Icaza, P., Zamorano, F., Figueroa-Vargas, A., Larraín-Valenzuela, J., Stecher, X., Salinas, C., Bastin, J., Valero-Cabré, A., Polania, R., & Billeke, P. (2024). The parietal cortex has a causal role in ambiguity computations in humans. PLoS Biology, 22(1), e3002452.",
     "doi": "10.1371/journal.pbio.3002452",
@@ -225,6 +225,63 @@
           "reasoning": "The risk is of winning nothing, not of losing money."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig 1 caption",
+                "quote": "Participants were asked to decide between 2 options (left or right option)."
+              }
+            ],
+            "reasoning": "The left or the right option."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig 1 caption",
+                "quote": "Participants were asked to decide between 2 options (left or right option)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig 1 caption",
+                "quote": "Participants were asked to decide between 2 options (left or right option)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig 1 caption",
+                "quote": "Participants were asked to decide between 2 options (left or right option)."
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -496,20 +553,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "options",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig 1 caption",
-              "quote": "Participants were asked to decide between 2 options (left or right option)."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "reward_probability",
           "value": "random, complementary between the two options (p and 1 - p)",
@@ -958,7 +1001,8 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "rule outcome_knowledge",
+          "part": "rule",
+          "name": "outcome_knowledge",
           "proposed": "partly_described",
           "description": "The payoffs are stated, but part of the probability information is hidden (ambiguity, second-order uncertainty); neither `described` nor `experienced`.",
           "evidence": [

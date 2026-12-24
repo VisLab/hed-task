@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Fazli, S., & Lee, S.-W. (2019). EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy. GigaScience, 8(5), giz002.",
     "doi": "10.1093/gigascience/giz002",
@@ -145,6 +145,73 @@
           "reasoning": "What is imagined is a movement of the hand."
         }
       },
+      "answers": [
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment"
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 6 caption",
+                "quote": "(1 point: very low, 5: very high)"
+              }
+            ],
+            "reasoning": "How the participant is after the run, rated in five steps; Table 2 of the paper lists the items."
+          },
+          "options": {
+            "value": "5",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 6 caption",
+                "quote": "(1 point: very low, 5: very high)"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment"
+              }
+            ],
+            "reasoning": "The questionnaire follows each run, the offline run and the online run."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "Before the experiments, subjects read instructions that provided the experimental schedule, cautions, and an explanation of the tasks."
+              },
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment"
+              }
+            ],
+            "reasoning": "The participant read about the schedule and the tasks beforehand; the paper does not say whether the questionnaire was named there."
+          },
+          "note": "Seven ratings after each of the two runs: comfort, motivation, concentration, eye fatigue, drowsiness, physical and mental condition."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -382,7 +449,7 @@
           "reasoning": "Balanced is read as 50 left and 50 right. The training and test phases are one run each; two sessions on different days follow from the introduction."
         },
         {
-          "setting": "number_of_alternatives",
+          "setting": "number_of_actions",
           "value": "2",
           "unit": "imagined hands",
           "basis": "stated",
@@ -624,10 +691,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "variant",
+        "relation": "new_variant",
         "hedtsk_id": "hedtsk_motor_imagery",
         "hedvar_id": "hedvar_motor_imagery__with_neurofeedback",
-        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. The offline run, cued imagery of a hand grasp with no feedback, is its base form; in the online run a cross moves with the classifier output, which is this variant. The task label imagery is the most frequent in the NEMAR mirror (87 repositories)."
+        "note": "The Motor Imagery Task was added to the catalog on 2026-12-07 after this paper was modeled. The offline run, cued imagery of a hand grasp with no feedback, is its base form; in the online run a cross moves with the classifier output, which is this variant. The relation is new_variant since 2026-12-22 (provisional; variant before): the participant rates the own state after each run, which the catalog variant does not ask. The task label imagery is the most frequent in the NEMAR mirror (87 repositories)."
       },
       "processes": [
         {
@@ -832,6 +899,127 @@
           "reasoning": "One sequence is 12 flashes, one per row and per column of the 6 by 6 grid, so the target is in 2 of the 12 (about 17%). With random-set presentation the flashed groups are not rows and columns; that each symbol still flashes twice per sequence is assumed from the sequence of 12 flashes."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure, ERP paradigm",
+                "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+              }
+            ],
+            "reasoning": "The total of a silent count, with no fixed set of values."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure, ERP paradigm",
+                "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+              },
+              {
+                "source": "paper",
+                "where": "Experimental procedure, ERP paradigm",
+                "quote": "A maximum of five sequences (i.e., 60 flashes) was allotted without prolonged inter-sequence intervals for each target character."
+              }
+            ],
+            "reasoning": "No single flash is answered; the count is complete after the flashes for a character."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure, ERP paradigm",
+                "quote": "The participant was instructed to attend to the target symbol by counting the number of times each target character had been flashed."
+              }
+            ],
+            "reasoning": "The instructions name the count."
+          },
+          "note": "A silent count of the flashes of the target character; no report of the count is mentioned."
+        },
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment"
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 6 caption",
+                "quote": "(1 point: very low, 5: very high)"
+              }
+            ],
+            "reasoning": "How the participant is after the run, rated in five steps; Table 2 of the paper lists the items."
+          },
+          "options": {
+            "value": "5",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 6 caption",
+                "quote": "(1 point: very low, 5: very high)"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment"
+              }
+            ],
+            "reasoning": "The questionnaire follows each run, the offline run and the online run."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "Before the experiments, subjects read instructions that provided the experimental schedule, cautions, and an explanation of the tasks."
+              },
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment"
+              }
+            ],
+            "reasoning": "The participant read about the schedule and the tasks beforehand; the paper does not say whether the questionnaire was named there."
+          },
+          "note": "Seven ratings after each of the two runs: comfort, motivation, concentration, eye fatigue, drowsiness, physical and mental condition."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1068,20 +1256,6 @@
           "setting": "set_size",
           "value": "36",
           "unit": "symbols in a 6 by 6 grid",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "The six rows and six columns were configured with 36 symbols (A to Z, 1 to 9, and"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "36",
-          "unit": "characters to select from",
           "basis": "stated",
           "evidence": [
             {
@@ -1462,6 +1636,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -1633,6 +1808,133 @@
           "reasoning": "Each trial has a target; the four positions are equally frequent (25 each)."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure, SSVEP paradigm",
+                "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+              },
+              {
+                "source": "paper",
+                "where": "Experimental procedure, SSVEP paradigm",
+                "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
+              }
+            ],
+            "reasoning": "One of four places is looked at on every trial."
+          },
+          "options": {
+            "value": "4",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure, SSVEP paradigm",
+                "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure, SSVEP paradigm",
+                "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure, SSVEP paradigm",
+                "quote": "Participants were asked to fixate the center of a black screen and then to gaze in the direction where the target stimulus was highlighted in a different color (see Fig. 2C)."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": "The answer is given by looking at the highlighted patch."
+        },
+        {
+          "own_state": {
+            "value": "ordered_scale",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment"
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 6 caption",
+                "quote": "(1 point: very low, 5: very high)"
+              }
+            ],
+            "reasoning": "How the participant is after the run, rated in five steps; Table 2 of the paper lists the items."
+          },
+          "options": {
+            "value": "5",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 6 caption",
+                "quote": "(1 point: very low, 5: very high)"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment"
+              }
+            ],
+            "reasoning": "The questionnaire follows each run, the offline run and the online run."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "Before the experiments, subjects read instructions that provided the experimental schedule, cautions, and an explanation of the tasks."
+              },
+              {
+                "source": "paper",
+                "where": "Experimental procedure",
+                "quote": "After each run, subjects filled out questionnaire II, which was designed with reference to [8], to check their current condition and to review the previously performed experiment"
+              }
+            ],
+            "reasoning": "The participant read about the schedule and the tasks beforehand; the paper does not say whether the questionnaire was named there."
+          },
+          "note": "Seven ratings after each of the two runs: comfort, motivation, concentration, eye fatigue, drowsiness, physical and mental condition."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1840,20 +2142,6 @@
         }
       },
       "settings": [
-        {
-          "setting": "number_of_alternatives",
-          "value": "4",
-          "unit": "targets (down, right, left, up)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, SSVEP paradigm",
-              "quote": "Four target SSVEP stimuli were designed to flicker at 5.45, 6.67, 8.57, and 12 Hz and were presented in four positions (down, right, left, and up, respectively) on a monitor."
-            }
-          ],
-          "reasoning": ""
-        },
         {
           "setting": "stimulus_frequency",
           "value": "5.45 (down), 6.67 (right), 8.57 (left), 12 (up)",

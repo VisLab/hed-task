@@ -311,7 +311,7 @@ def rows(data: dict, claims: dict[str, dict[str, dict]]) -> list[dict]:
 def covered_with_hand_tasks(data: dict, claims: dict[str, dict[str, dict]]) -> list[str]:
     """Return one line for each dataset a paper model names that also has tasks in the file.
 
-    The rows of such a dataset come from the model; its hand tasks are never read. Kay's
+    The rows of such a dataset come from the model; its hand tasks are never read. The
     answer that they leave the file (and are kept in the model as ``first_pass``) is
     provisional, so callers report these lines as notes, not as errors.
 

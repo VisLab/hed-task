@@ -83,6 +83,7 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
@@ -92,6 +93,8 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand. Every word that comes to mind.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand. Whether the participant flags the word as one that was not in the list.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
@@ -100,7 +103,9 @@ Every variation listed here also has, beyond the base form:
   - - Compares: Words recalled at the end of the session against the same words recalled straight after their own list.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
-    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand. The recall of each list straight after its study.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is not told beforehand. The recall of every word from every list at the end of the session.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
@@ -110,6 +115,7 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
     - Also engages: [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Rehearsal](../processes/short_term_and_working_memory.md#hed-rehearsal)
@@ -119,8 +125,10 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
 * - <span id="variation-ravlt"></span>RAVLT
 
@@ -130,8 +138,11 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand. The words recalled after each reading, after the second list and after the delay.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; whether the player is told beforehand is not stated. Yes or no to each word of a recognition list, after the delayed recall.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
 * - <span id="variation-recognition-trial"></span>Recognition Trial
   - After the learning rounds and the delayed recall of a 15-word list, the examiner reads a list that mixes words from the first list, words from the interfering list and new words, and the participant says yes or no to each.
@@ -139,8 +150,11 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand. The words recalled in the learning rounds and after the delay.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; whether the player is told beforehand is not stated. Yes or no to each word of the recognition list, after the delayed recall.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference), [Recognition](../processes/long_term_memory.md#hed-recognition)
 * - <span id="variation-shortened-ravlt"></span>Shortened RAVLT
   - An examiner reads a shorter word list, or reads it fewer times, with free recall after each reading, then an interfering list and a delayed recall.
@@ -148,8 +162,10 @@ Every variation listed here also has, beyond the base form:
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
     - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
     - Also engages: [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory), [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
 ```
 
@@ -158,11 +174,11 @@ Every variation listed here also has, beyond the base form:
 - [Colyer and Kahana (2025)](../papers/colyer_2025_phase_consistency_dynamics.md), Delayed free recall of unrelated word lists (FR1): the variant "Delayed Free Recall (DFR)"; 2 differences (draft model)
 - [Colyer and Kahana (2025)](../papers/colyer_2025_phase_consistency_dynamics.md), Delayed free recall of categorized word lists (catFR1): the variant "Delayed Free Recall (DFR)"; 2 differences (draft model)
 - [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Courier task delivery day with immediate free recall: new variant; 9 differences (draft model)
-- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cumulative free recall: new variant; 6 differences (draft model)
+- [Dougherty et al. (2024)](../papers/dougherty_2024_neural_correlates_memory.md), Cumulative free recall: new variant; 7 differences (draft model)
 - [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Immediate free recall of word lists with encoding tasks (PEERS Experiments 1-3): new variant; 10 differences (draft model)
-- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Final free recall of all lists of the session (PEERS Experiments 1-3): the variant "Final Free Recall"; 7 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Final free recall of all lists of the session (PEERS Experiments 1-3): the variant "Final Free Recall"; 9 differences (draft model)
 - [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Delayed free recall of word lists (PEERS Experiment 4): the variant "Delayed Free Recall (DFR)"; 8 differences (draft model)
-- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Long-delay final free recall (PEERS Experiment 5): new variant; 7 differences (draft model)
+- [Kahana et al. (2024)](../papers/kahana_2024_penn_electrophysiology_encoding.md), Long-delay final free recall (PEERS Experiment 5): new variant; 8 differences (draft model)
 
 ## Key references
 

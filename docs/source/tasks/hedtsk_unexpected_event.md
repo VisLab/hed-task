@@ -16,7 +16,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Compares: Events that break what the participant should expect against events that keep it.
 - Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
 - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
-- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-none">none</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
@@ -46,6 +45,7 @@ The forms of the task that studies use, each described in full.
 
 Every variation listed here also has, beyond the base form:
 
+- No answer is asked.
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 
 ```{list-table}

@@ -10,7 +10,7 @@ Vered, D., Katzir, Z., Grosbard, I. D., Thaler, A., &amp; Maidan, I. (2026). Ele
 
 **Datasets:** NEMAR [on007526](https://nemar.org/dataset/on007526); OpenNeuro [ds007526](https://doi.org/10.18112/openneuro.ds007526.v1.0.0)
 
-**Model file:** `data/paper_models/vered_2026_electroencephalographybased_clustering_reveals.json` (template version 0.7)
+**Model file:** `data/paper_models/vered_2026_electroencephalographybased_clustering_reveals.json` (template version 0.9)
 
 **Sources:**
 
@@ -59,6 +59,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>Experimental Design, item 1: "Sitting" (source: dataset readme)<br>The participant sits with the eyes open for 4 minutes while EEG is recorded, with nothing presented and nothing to answer; that is the instructed resting state of Hold a state. The paper does not give the instruction, but a resting-state recording is one in which the participant is asked to sit and rest, and the recording was made in the laboratory, not on a ward, so it is not Be observed. |
+| Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost; the paper mentions no reward or payment. |
 | Phases | none | none | inferred | A single 4-minute recording with no parts. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | continuous recording | inferred | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries. |
@@ -134,6 +135,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-locomotion">locomotion</a> | stated | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>The participant walks for about 4 minutes. |
 | Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a> | inferred | Methods, EEG Acquisition and Preprocessing: "4 min of walking on a treadmill"<br>Experimental Design, item 2: "Walking on a treadmill at a comfortable speed while holding the handrails." (source: dataset readme)<br>The treadmill belt sets the rate of walking throughout; the dataset README gives the speed only as comfortable, and neither source says when or by whom it was set. |
 | Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-fixed">fixed</a> (default) | inferred | The same walking throughout. |
+| Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | Nothing is won or lost; the paper mentions no reward or payment. |
 | Phases | none | inferred | A single 4-minute recording with no parts. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-stationary-movement-device">stationary movement device</a> | stated | Methods, EEG Acquisition and Preprocessing: "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."<br>Experimental Design, item 2: "Walking on a treadmill at a comfortable speed while holding the handrails." (source: dataset readme)<br>A treadmill is a stationary movement device. The handrails are part of it. |

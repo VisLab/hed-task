@@ -53,6 +53,7 @@ The forms of the task that studies use, each described in full.
 
 The variation also has, beyond the base form:
 
+- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
 - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
 - What: <a href="vocabulary.html#motivator-what-money">money</a>
 - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>

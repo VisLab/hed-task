@@ -14,10 +14,10 @@ What every variation of the task has. The terms of the game are defined in the
 
 - Does: A proposer divides a sum of money between themselves and a responder. The responder accepts, and both keep their shares, or rejects, and neither gets anything.
 - Compares: Rejection of unfair offers against rejection of fair offers, or offers made under different conditions of partner, information or role.
-- Game type: <a href="vocabulary.html#game-interact-with-agent">Play against another player</a>
+- Game type: <a href="vocabulary.html#game-play-economic-game">Play an economic game</a>
 - Move order: Depends on the variation
-- Other player move: <a href="vocabulary.html#rule-interact-with-agent-other-player-move-accept-or-reject">accept or reject</a>
-- Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+- Other player move: <a href="vocabulary.html#rule-play-economic-game-other-player-move-accept-or-reject">accept or reject</a>
+- Partner: <a href="vocabulary.html#rule-play-economic-game-partner-human">human</a>
 - Players acting: Depends on the variation
 - Repetition: Depends on the variation
 - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
@@ -78,58 +78,70 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-anonymous-vs-identified-partners"></span>Anonymous vs. Identified Partners
   - Players either stay anonymous or learn who the partner is, see a photograph or meet them before playing.
   - - Compares: Offers and rejections between anonymous partners against between identified partners.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. The responder's answer: accept or reject the offer.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. The proposer's answer: how much of the sum to offer.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 * - <span id="variation-multi-round-ultimatum"></span>Multi-Round Ultimatum
   - The same two players repeat the game over several rounds with the outcomes shown, and may swap roles.
   - - Compares: Offers and rejections across rounds against the first round.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-iterated">iterated</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. The responder's answer: accept or reject the offer.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. The proposer's answer: how much of the sum to offer.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
     - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
 * - <span id="variation-one-shot-ultimatum-game"></span>One-Shot Ultimatum Game
   - The proposer suggests how to divide a sum of money, often by a computer-controlled offer from fair (50-50) to unfair (90-10), and the responder accepts or rejects it. The game is played once.
   - - Compares: Rejections of unfair offers against rejections of fair offers.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. The responder's answer: accept or reject the offer.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. The proposer's answer: how much of the sum to offer.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-proposer-competition"></span>Proposer Competition
   - Several proposers each make an offer to one responder, who may accept at most one of them.
   - - Compares: Offers made when proposers compete against offers made to a responder by a single proposer.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-several">several</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. A proposer's answer: how much of the sum to offer.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand. The responder's answer: accept one of the offers or none.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-strategy-method"></span>Strategy Method
   - The responder says, before seeing the actual offer, the lowest offer they would accept or whether they would accept each possible offer, so the two moves are made without knowledge of each other.
   - - Compares: Acceptance of each possible offer, from fair to unfair, in advance of the actual offer.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-simultaneous">simultaneous</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. Asked for each possible offer before the real one is seen; in some studies the participant names the lowest acceptable offer instead.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-third-party-punishment"></span>Third-Party Punishment
   - A third player who is not part of the split can pay from their own money to reduce the proposer's earnings after an unfair offer; this observer is usually the participant of interest.
   - - Compares: Punishment of unfair offers against punishment of fair offers, by a player who was not offered anything.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-several">several</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. The onlooker says how much to pay to reduce the proposer's earnings.
     - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 * - <span id="variation-ultimatum-with-earned-vs-windfall-endowment"></span>Ultimatum with Earned vs. Windfall Endowment
   - The proposer either earns the sum in a prior task or is simply given it, and then the same game is played.
   - - Compares: Offers and rejections when the sum was earned against when it was handed over.
-    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
-    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
-    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Move order: <a href="vocabulary.html#rule-play-economic-game-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-play-economic-game-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-play-economic-game-repetition-one-shot">one shot</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand. The responder's answer: accept or reject the offer.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand. The proposer's answer: how much of the sum to offer.
     - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
     - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 ```

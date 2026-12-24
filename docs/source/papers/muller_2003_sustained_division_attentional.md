@@ -8,7 +8,7 @@ Müller, M. M., Malinowski, P., Gruber, T., &amp; Hillyard, S. A. (2003). Sustai
 
 **Paper:** DOI [10.1038/nature01812](https://doi.org/10.1038/nature01812); [full text read](https://doi.org/10.1038/nature01812)
 
-**Model file:** `data/paper_models/muller_2003_sustained_division_attentional.json` (template version 0.7)
+**Model file:** `data/paper_models/muller_2003_sustained_division_attentional.json` (template version 0.9)
 
 **Sources:**
 
@@ -34,7 +34,7 @@ Four flashing white rectangles in a row each carry a red symbol that changes abo
 
 **New variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md).** Detection of a target in fast symbol streams as in RSVP, but with four concurrent streams of which two are attended by block, a target defined as a simultaneous pair, and frequency-tagged flicker behind each stream for the SSVEP; no existing variant has several stream locations.
 
-The model differs from the base form on 4 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -55,6 +55,11 @@ and *no value fits* means the answer was left empty.
 | Rule: *Does the rule change during play?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a> (default) | fixed | inferred | Main text: "On separate blocks of trials, subjects were instructed verbally to attend to either the two left field positions ... the two right field positions ... or to two separated positions"<br>The rule is the same in every block: press when the target symbol appears at both attended positions at once. What changes between blocks is which two positions are attended, announced verbally before the block. A change of which place holds the targets under the same rule is not a rule change (the note of this rule in the vocabulary), and the attended positions are listed under manipulations. |
 | Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-temporal-structure-rapid-stream">rapid stream</a> | rapid stream | stated | Main text: "Randomized sequences of five different symbols were presented at each location."<br>Methods, Stimuli: "The symbols were presented simultaneously at the 4 locations for 11 frames (180.95 ms) followed immediately by the next symbol array."<br>A new symbol array replaces the last every 181 ms within each 3.06-s trial, faster than one response per item, which is rapid_stream. Four streams run at once at four places, two of which are monitored; the value covers a stream at one place or several. |
 | Rule: *How often does the target stimulus, the stimulus that calls for the main response, occur?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a> | rare | inferred | Methods, Experimental procedure: "On about 75% of the trials, between one and three target pairs (simultaneous occurrences at the two attended locations) were randomly presented."<br>Main text: "at the two attended locations (0–3 times per trial), as well as at the other locations."<br>A trial holds about 17 symbol arrays and at most three target pairs, and a quarter of the trials hold none, so the array that calls for a press is a small minority. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *In what form is the answer given?* | <a href="../tasks/vocabulary.html#answer-form-categories">categories</a> | categories | stated | Main text: "pay attention to the symbol sequences at two of the four positions, and to push a button upon detecting the simultaneous occurrence of a particular target symbol at those two positions."<br>A press when the target pair is seen, no press otherwise. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *How many categories or scale steps is the answer picked from?* | 2 | open | stated | Main text: "pay attention to the symbol sequences at two of the four positions, and to push a button upon detecting the simultaneous occurrence of a particular target symbol at those two positions." |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *When is the answer asked?* | <a href="../tasks/vocabulary.html#answer-when-answer-each-item">answer each item</a> | answer each item | stated | Main text: "pay attention to the symbol sequences at two of the four positions, and to push a button upon detecting the simultaneous occurrence of a particular target symbol at those two positions."<br>One answer is asked on every trial. |
+| Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *Was the player told beforehand that the answer would be asked?* | <a href="../tasks/vocabulary.html#answer-told-told-in-advance">told in advance</a> | told in advance | stated | Main text: "pay attention to the symbol sequences at two of the four positions, and to push a button upon detecting the simultaneous occurrence of a particular target symbol at those two positions."<br>Main text: "On separate blocks of trials, subjects were instructed verbally to attend to either the two left field positions ... the two right field positions ... or to two separated positions"<br>The instructions say how to answer. |
+| Answer: game answer, categories, answer each item, told in advance | **not asked** | asked (differs) | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | No payment, reward, feedback or speed or accuracy emphasis is mentioned. |
 | Phases | none | none | inferred | No learning, test or other phase is described; the blocks differ only in the attended positions. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Main text: "The stimuli consisted of repetitively flashed white rectangles with superimposed red symbols that were presented at four positions along the horizontal meridian (Fig. 1)." |
@@ -143,9 +148,11 @@ Not stated in the paper: participants' ages, sex and handedness; the other four 
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
+- Divided spatial attention to two of four symbol streams (SSVEP): not_in_vocabulary name 'stimulus_size' is not a name the vocabulary has for the part setting
 - Divided spatial attention to two of four symbol streams (SSVEP): 3 answers are still `assumed`
-- Divided spatial attention to two of four symbol streams (SSVEP): 4 differences from the base form of hedtsk_rapid_serial_visual_presentation
+- Divided spatial attention to two of four symbol streams (SSVEP): 5 differences from the base form of hedtsk_rapid_serial_visual_presentation
 - Divided spatial attention to two of four symbol streams (SSVEP):   rule response_demand: 'withhold_on_some', catalog 'always_respond'
 - Divided spatial attention to two of four symbol streams (SSVEP):   rule rule_asks: 'detect', catalog 'identify'
+- Divided spatial attention to two of four symbol streams (SSVEP):   game_answer categories(answer_each_item, told_in_advance): not asked, catalog 'asked'
 - Divided spatial attention to two of four symbol streams (SSVEP):   facet stimulus_type: ['flickering_pattern', 'numbers', 'symbols'], catalog ['letters', 'numbers']
 - Divided spatial attention to two of four symbol streams (SSVEP):   facet trial_structure: ['blocked_trials', 'deadline_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']

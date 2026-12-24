@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Kuroda, N., Uda, H., Inoue, K., Kitazawa, Y., Osawa, S.-I., Nemoto, H., Ishida, M., Ukishiro, K., Luat, A. F., Endo, H., Nakasato, N., & Asano, E. (2025). Localization of the Epileptogenic Zone Using Neural Spatial Volatility in Epilepsy Surgery. Neurology, 105(4), e213906.",
     "doi": "10.1212/WNL.0000000000213906",
@@ -124,6 +124,7 @@
         "reasoning": "The recording is clinical video-iEEG monitoring at the bedside during which the patient sleeps; the study delivered no stimulus and gave no instruction, and the slow-wave sleep segment was picked from the record afterwards. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
       "rules": {},
+      "answers": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -553,6 +554,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

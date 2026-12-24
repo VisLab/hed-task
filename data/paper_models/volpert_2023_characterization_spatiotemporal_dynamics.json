@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Volpert, V., Xu, B., Tchechmedjiev, A., Harispe, S., Aksenov, A., Mesnildrey, Q., & Beuter, A. (2023). Characterization of spatiotemporal dynamics in EEG data during picture naming with optical flow patterns. Mathematical Biosciences and Engineering, 20(6), 11429-11463.",
     "doi": "10.3934/mbe.2023507",
@@ -212,6 +212,72 @@
           "reasoning": "Every trial shows a picture to be named."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "free_response",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "dataset_readme",
+                "where": "README.md, line 7",
+                "quote": "Participants were required to name the pictures shown on a screen."
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 7 caption",
+                "quote": "Denom ([1.5 s, 3 s]) – naming period."
+              }
+            ],
+            "reasoning": "The answer is said aloud in the participant's own words, with no set of words to pick from."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "dataset_readme",
+                "where": "README.md, line 7",
+                "quote": "Participants were required to name the pictures shown on a screen."
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 7 caption",
+                "quote": "Denom ([1.5 s, 3 s]) – naming period."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "dataset_readme",
+                "where": "README.md, line 7",
+                "quote": "Participants were required to name the pictures shown on a screen."
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 7 caption",
+                "quote": "Denom ([1.5 s, 3 s]) – naming period."
+              }
+            ],
+            "reasoning": "The answer is asked aloud on every trial, so the participant knew of it; the paper does not quote the instructions."
+          },
+          "note": "The name is said after a prompt 1.5 s after the picture appears."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -652,6 +718,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

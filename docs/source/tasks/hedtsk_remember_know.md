@@ -71,15 +71,19 @@ Every variation listed here also has, beyond the base form:
   - Words are studied in pairs. At test each pair is judged intact or rearranged, and each pair called intact is judged 'remember' or 'know'.
   - - Compares: Intact pairs called 'remember' against intact pairs called 'know', and against rearranged pairs.
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is told beforehand.
 * - <span id="variation-remember-know-with-source-memory"></span>Remember/Know with Source Memory
   - Items are studied and tested for old or new, and each item called old is judged 'remember' or 'know'. The participant then answers a question about where the item came from, such as which list it was in or which voice said it.
   - - Compares: Source accuracy for items called 'remember' against items called 'know'.
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is told beforehand. Remember, know or new, for each item.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand. Where an item called old came from, such as which list or voice.
     - Also engages: [Source memory](../processes/long_term_memory.md#hed-source-memory)
 * - <span id="variation-word-remember-know"></span>Word Remember/Know
   - A list of words is studied. At test the participant judges each word old or new, and calls each old word 'remember' if they recall the moment of studying it or 'know' if it only feels familiar.
   - - Compares: Old words called 'remember' against old words called 'know'.
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 3 categories, asked later; the player is told beforehand.
 ```
 
 ## Key references

@@ -70,6 +70,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Span found by adjusting the length to the participant's performance against stepping up through a fixed series.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -80,6 +81,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Digits seen against digits heard.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
@@ -90,6 +92,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Longer sequences against shorter ones, on a screen instead of a board, with timed responses.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
@@ -102,6 +105,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Longer sequences against shorter ones, to find the longest the participant reproduces.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 9 categories, asked later; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -114,6 +118,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Reordering a mixed list against repeating a list as heard.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -124,6 +129,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Remembering a sequence of places against remembering a sequence of digits.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
@@ -134,6 +140,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Reporting the last few digits of a list of unknown length against reporting a whole list of known length.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -144,6 +151,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Blocks shown all at once with their order marked against blocks shown one after another.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -154,6 +162,8 @@ The forms of the task that studies use, each described in full.
   - - Compares: Remembering each digit together with its place against remembering the digits alone.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand. The digits, in order.
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand. Where each digit appeared; asked in some versions.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
@@ -166,6 +176,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Longer lists against shorter ones, and backward recall against forward recall.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -176,6 +187,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Repeated presentations of one long sequence, to see how quickly it is learned, against single presentations of new sequences.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -188,6 +200,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Repeated readings of one long list, to see how quickly it is learned, against single readings of new lists.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -198,6 +211,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Large-scale routes walked on the floor against sequences tapped on a small board.
     - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
     - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is a series of picks, given in order.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
@@ -207,9 +221,9 @@ The forms of the task that studies use, each described in full.
 
 ## Studies compared with this task
 
-- [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Sequence learning (dataset labels seqLearning6target, seqLearning8target): new variant; 5 differences (draft model)
-- [Pavlov et al. (2022)](../papers/pavlov_2022_pupillometry_electroencephalography_digit.md), Digit span task, memory condition: base form; 4 differences (draft model)
-- [Shirazi et al. (2024)](../papers/shirazi_2024_hbn_eeg_fair.md), Sequence Learning (dataset labels seqLearning6target, seqLearning8target): new variant; 5 differences (draft model)
+- [Langer et al. (2017)](../papers/langer_2017_hbn_eeg.md), Sequence learning (dataset labels seqLearning6target, seqLearning8target): new variant; 6 differences (draft model)
+- [Pavlov et al. (2022)](../papers/pavlov_2022_pupillometry_electroencephalography_digit.md), Digit span task, memory condition: new variant; 5 differences (draft model)
+- [Shirazi et al. (2024)](../papers/shirazi_2024_hbn_eeg_fair.md), Sequence Learning (dataset labels seqLearning6target, seqLearning8target): new variant; 6 differences (draft model)
 
 ## Key references
 

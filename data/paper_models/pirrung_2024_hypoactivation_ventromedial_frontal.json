@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Pirrung, C. J. H., Singh, G., Hogeveen, J., Quinn, D., & Cavanagh, J. F. (2025). Hypoactivation of ventromedial frontal cortex in major depressive disorder: An MEG study of the Reward Positivity. Biological Psychiatry: Cognitive Neuroscience and Neuroimaging, 10(7), 750-758.",
     "doi": "10.1016/j.bpsc.2024.11.002",
@@ -260,6 +260,83 @@
           "reasoning": "The options differ only in how often they are followed by correct feedback; the feedback has no amounts and nothing else is traded."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "This task included a forced choice training phase followed by a subsequent testing phase (44)."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
+              }
+            ],
+            "reasoning": "The participant picks one of the two characters of a pair."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "This task included a forced choice training phase followed by a subsequent testing phase (44)."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "Following a button press, either ‘Correct’ or ‘Incorrect’ feedback was presented for 1000 ms."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "In the test phase, all possible stimulus pairs were presented eight times (120 trials total) with no feedback provided after selection."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "This task included a forced choice training phase followed by a subsequent testing phase (44)."
+              },
+              {
+                "source": "paper",
+                "where": "2.2 Procedure",
+                "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
+              }
+            ],
+            "reasoning": "The answer is given on every trial by keys the participant has to be taught, so the participant knew of it."
+          },
+          "note": "The same choice is asked in training, with feedback, and in the test, without feedback."
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -512,7 +589,7 @@
       },
       "settings": [
         {
-          "setting": "reward_probability",
+          "setting": "feedback_reliability",
           "value": "A 80 / B 20; C 70 / D 30; E 60 / F 40",
           "unit": "percent correct feedback",
           "basis": "stated",
@@ -524,25 +601,6 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "characters per trial",
-          "basis": "inferred",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "This task included a forced choice training phase followed by a subsequent testing phase (44)."
-            },
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "During the training phase the participants were presented with three stimulus pairs, where each stimulus was associated with a different probabilistic chance of receiving"
-            }
-          ],
-          "reasoning": "A forced choice between the two characters of a pair."
         },
         {
           "setting": "set_size",
@@ -951,6 +1009,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

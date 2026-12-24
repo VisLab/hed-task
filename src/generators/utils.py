@@ -234,9 +234,10 @@ def vocab_anchor(kind: str, *parts: str) -> str:
     """Return the anchor of a vocabulary entry on tasks/vocabulary.md.
 
     Parameters:
-        kind: "game", "rule", "motivator", "phase", "setting", "how" or "facet".
+        kind: "game", "rule", "motivator", "phase", "setting", "answer", "how" or "facet".
         parts: The entry's keys, outermost first: a game type; a game type, rule and
-            value; a motivator question and value; a facet and value; and so on.
+            value; a motivator question and value; a part of an answer and value; a facet
+            and value; and so on.
     """
     return "-".join([kind, *parts]).replace("_", "-")
 

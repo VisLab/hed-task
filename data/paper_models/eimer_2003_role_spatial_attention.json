@@ -1,5 +1,5 @@
 {
-  "template_version": "0.7",
+  "template_version": "0.9",
   "paper": {
     "citation": "Eimer, M., Holmes, A., & McGlone, F. P. (2003). The role of spatial attention in the processing of facial expression: An ERP study of rapid brain responses to six basic emotions. Cognitive, Affective, & Behavioral Neuroscience, 3(2), 97-110.",
     "doi": "10.3758/CABN.3.2.97",
@@ -187,6 +187,68 @@
           "reasoning": "Every display calls for one of two responses; neither is a rare target."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
+              },
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "Participants were instructed to keep their gaze directed at the central fixation cross throughout each block and to respond as fast and accurately as possible on each trial."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -470,20 +532,6 @@
             }
           ],
           "reasoning": "960 is 12 blocks of 80."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left hand, right hand)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Procedure",
-              "quote": "In 12 successive blocks, participants had to indicate with a lefthand or right-hand buttonpress whether the face pair presented on any given trial showed an emotional or neutral expression (emotion task)."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "proportion_congruent",
@@ -821,6 +869,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],
@@ -949,6 +998,68 @@
           "reasoning": "Every display calls for one of two responses; neither is a rare target."
         }
       },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "and to indicate with a left-hand or right-hand buttonpress whether these lines differed in length or were identical (lines task)."
+              }
+            ],
+            "reasoning": "One of two answers is given to every item."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "and to indicate with a left-hand or right-hand buttonpress whether these lines differed in length or were identical (lines task)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "and to indicate with a left-hand or right-hand buttonpress whether these lines differed in length or were identical (lines task)."
+              }
+            ],
+            "reasoning": "One answer is asked on every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "In the other 12 successive blocks, participants were instructed to direct their attention to the pair of lines presented close to fixation"
+              },
+              {
+                "source": "paper",
+                "where": "Method, Procedure",
+                "quote": "and to indicate with a left-hand or right-hand buttonpress whether these lines differed in length or were identical (lines task)."
+              }
+            ],
+            "reasoning": "The instructions say how to answer."
+          },
+          "note": ""
+        }
+      ],
       "motivators": {
         "incentive": {
           "value": [
@@ -1231,20 +1342,6 @@
             }
           ],
           "reasoning": "960 is 12 blocks of 80."
-        },
-        {
-          "setting": "number_of_alternatives",
-          "value": "2",
-          "unit": "responses (left hand, right hand)",
-          "basis": "stated",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Procedure",
-              "quote": "and to indicate with a left-hand or right-hand buttonpress whether these lines differed in length or were identical (lines task)."
-            }
-          ],
-          "reasoning": ""
         },
         {
           "setting": "proportion_congruent",
@@ -1639,6 +1736,7 @@
       "not_in_vocabulary": [
         {
           "part": "",
+          "name": "",
           "proposed": "",
           "description": "",
           "evidence": [],

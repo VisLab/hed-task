@@ -16,7 +16,6 @@ What every variation of the task has. The terms of the game are defined in the
 - Compares: Rare deviant events against the repeated standard event.
 - Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
 - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
-- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-none">none</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 - Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
 
@@ -47,6 +46,10 @@ Each variation lists the further processes it engages.
 ## Variations
 
 The forms of the task that studies use, each described in full.
+
+Every variation listed here also has, beyond the base form:
+
+- No answer is asked.
 
 ```{list-table}
 :widths: 20 40 40
