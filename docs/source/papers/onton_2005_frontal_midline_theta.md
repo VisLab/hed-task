@@ -57,7 +57,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *Are study and test separate?* | <a href="../tasks/vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a> (default) | separate | stated | Methods, Subjects and task: "a dash appeared on the screen to signal the beginning of a variable 2-4 s memory Maintenance period during which subjects silently rehearsed the identities of the memorized letters." |
 | Rule: *How long is it held?* | <a href="../tasks/vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a> | seconds | stated | Methods, Subjects and task: "a dash appeared on the screen to signal the beginning of a variable 2-4 s memory Maintenance period during which subjects silently rehearsed the identities of the memorized letters." |
 | Rule: *What is studied?* | <a href="../tasks/vocabulary.html#rule-study-then-test-studied-material-items">items</a> (default) | items | stated | Methods, Subjects and task: "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored." |
-| Rule: *What is the player told to remember?* | no value fits | remember or forget by cue | inferred | Methods, Subjects and task: "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."<br>The only value, remember_or_forget_by_cue, is defined as a cue after each item or list that says whether to remember or forget it. Here the color of each letter, shown with the letter, says to memorize or ignore it, so the value does not mean what the study did and is left empty. The proposed name is in not_in_vocabulary. |
+| Rule: *What is the player told to remember?* | <a href="../tasks/vocabulary.html#rule-study-then-test-study-instruction-remember-cued-subset">remember cued subset</a> | remember cued subset | inferred | Methods, Subjects and task: "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."<br>The color of each letter, shown with the letter, says whether the letter is to be memorized (black) or ignored (green), so a feature picks out the part of the material to remember. |
 | Rule: *What does the player do while studying?* | <a href="../tasks/vocabulary.html#rule-study-then-test-study-job-view">view</a> (default) | view | inferred | Letters are viewed; nothing is done with them during the series. |
 | Rule: *What form does the test take?* | <a href="../tasks/vocabulary.html#rule-study-then-test-test-form-old-new">old new</a> | old new | stated | Methods, Subjects and task: "A probe letter (colored red) then appeared, prompting the subject to respond by pressing one of two buttons ... to indicate whether or not the probe letter had been in the Memorize-letter set in that trial." |
 | Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *In what form is the answer given?* | <a href="../tasks/vocabulary.html#answer-form-categories">categories</a> | categories | stated | Methods, Subjects and task: "A probe letter (colored red) then appeared, prompting the subject to respond by pressing one of two buttons ... to indicate whether or not the probe letter had been in the Memorize-letter set in that trial."<br>The probe was in the set or not. |
@@ -128,16 +128,6 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (71 channels)
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| rule study_instruction | `remember_cued_subset` | A cue given before or with the material says which part of it to remember - by place (a side, a location) or by a feature (a color) - and the rest is to be ignored: here the color of each letter says, as it appears, whether it is to be memorized or ignored. Defined by the selection of a subset at study, as against a remember/forget cue after the item (directed forgetting). The Vogel and Machizawa (2004) paper model proposes the same value for a side cued by an arrow. | Methods, Subjects and task: "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored." |
-
-### Game model limits
-
-The color of each letter, shown with the letter, says whether it is to be memorized or ignored. The only value for the study instruction is a cue after the item to remember or forget it, which does not say this, so the model gives none (proposed value of the rule study_instruction: remember_cued_subset).
-
 ### Notes
 
 Not stated in the paper: the instructions' wording, any emphasis on speed or accuracy, practice, and payment. The dataset README agrees with the paper on the task and says participant 5 had no feedback events. Timing: stimulus duration 1200 ms (150 in the short-stimulus condition); onset to onset 1400 ms; study to test 2-4 s.
@@ -147,7 +137,6 @@ Not stated in the paper: the instructions' wording, any emphasis on speed or acc
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Modified Sternberg task (dataset label WorkingMemory): 1 answers are still `assumed`
-- Modified Sternberg task (dataset label WorkingMemory): 1 answers have no value that fits
 - Modified Sternberg task (dataset label WorkingMemory): 3 differences from hedvar_sternberg_item_recognition__sternberg_with_ignored_items
 - Modified Sternberg task (dataset label WorkingMemory):   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Modified Sternberg task (dataset label WorkingMemory):   facet stimulus_type: ['letters', 'tones'], catalog ['letters', 'numbers']

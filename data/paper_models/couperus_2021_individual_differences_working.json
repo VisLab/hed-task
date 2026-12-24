@@ -148,9 +148,9 @@
       },
       "rules": {
         "competitor": {
-          "value": "",
+          "value": "salient_distractor",
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -168,7 +168,7 @@
               "quote": "The locations of the pink and blue squares were randomized across trials and always presented in opposite visual ﬁelds to each other."
             }
           ],
-          "reasoning": "The black squares have left or right gaps, which no button answers, so the items around the target do not compete. What competes is the square of the other color: as salient as the target, always in the opposite visual field, with its own top or bottom gap chosen independently, so on about half the trials it calls for the other button. neighbouring_items (items next to the target) does not say this and no other value does; see not_in_vocabulary."
+          "reasoning": "The square of the other color is as salient as the target, is always in the opposite visual field and has its own top or bottom gap, so on about half the trials it calls for the other button. The black squares have left or right gaps, which call for no response, so the items around the target do not compete."
         },
         "cue": {
           "value": "none",
@@ -901,28 +901,8 @@
         "EEG (32 channels)",
         "EOG"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "competitor",
-          "proposed": "salient_distractor",
-          "description": "A distractor elsewhere in the display, as salient as the target (here the square of the other pop-out color, always in the opposite visual field), carries the response feature too and calls for a different response on some trials. Defined by a competing item that stands out like the target but is not next to it, as against neighbouring_items (flankers next to the target). The ERP CORE N2pc task in the Kappenman et al. (2021) paper model proposes the same value; no candidate in data/vocabulary_candidates.json names it.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Tasks, Visual Search Task",
-              "quote": "The remaining object was either blue (x = 0.28, y = 0.33, 116 cd/m2) or pink (x = 0.35, y = 0.30, 118 cd/m2) with a gap on the top or bottom (randomly and independently determined)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Tasks, Visual Search Task",
-              "quote": "The locations of the pink and blue squares were randomized across trials and always presented in opposite visual ﬁelds to each other."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "What competes with the target is the square of the other color, as salient as the target and always in the opposite half of the display, with its own top or bottom gap, so on about half the trials it calls for the other button. The model has no competitor value for this, since neighbouring items are the ones next to the target, and gives none (proposed value of the rule competitor: salient_distractor).",
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Not stated in the paper: how the target color was announced, practice, feedback, any instruction on speed, accuracy, fixation or blinking, and a response deadline (responses under 200 ms or over 1000 ms were dropped in analysis, which is not a deadline). The paper calls the task a modified version of the Luck et al. and ERP CORE task. Against the ERP CORE N2pc task (Kappenman et al. 2021 paper model) it differs in having 230 trials instead of 320 and a ViewPixx monitor; the stimuli, the 500-ms display, the 1400-1600 ms onset-to-onset time (ERP CORE: 500 ms display plus 900-1100 ms interval), breaks every 40 trials, the game pad and the finger mapping are the same. ERP CORE gives the target color per block; this paper gives it by halves of the experiment. Figure 1 prints 1400-1600 ms under the fixation screen, while the text gives that as the SOA; the text is followed. The link to dataset on007137 is likely but not confirmed: the paper names no dataset and says the data were not yet released; the dataset names no paper. What agrees: the authors Couperus, Bukach and Reed (dataset_description.json), the PURSUE project, the three regions (README: Southern California, Massachusetts and Virginia; paper: Claremont McKenna, Hampshire and Richmond), the task (the sidecar codes target color blue or pink, side left or right, gap top or bottom, and correct or incorrect responses) and the ERP CORE design. What differs: the dataset holds 293 participants (participants.tsv, 294 lines with the header), the paper 242 recorded and 205 analyzed; participants.tsv line 160 (sub-2070) gives age 33, outside the paper's range of 18-30 for the 205 analyzed, and line 171 (sub-2089) has no age; the gender counts of participants.tsv (87 male, 179 female, 20 other, 7 prefer not to respond, 1 empty) cover a larger group than the paper's 205 and cannot be compared directly. README.md line 3 points to the ERP CORE supplement for the task details and names the project site as pursureerp.com, where the paper has pursueerp.com. The trial count of each recording was not checked, since the events files are not in the local mirror. The working memory assessments and questionnaires are not in the dataset and have no entry here. Timing: stimulus duration 500 ms; between trials 900-1100 ms (from the end of one display to the next; onset to onset 1400-1600, mean 1500), a fixation point on the gray background."
     }
   ]

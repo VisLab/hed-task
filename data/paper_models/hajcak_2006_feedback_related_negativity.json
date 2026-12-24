@@ -177,9 +177,9 @@
           "reasoning": "Each of the 4 outcomes is given on the same share of trials (25%) throughout the blocks; nothing about what a door pays changes."
         },
         "option_set": {
-          "value": "k_hidden_outcome",
+          "value": "equivalent_options",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -192,7 +192,7 @@
               "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
             }
           ],
-          "reasoning": "4 doors whose outcome is hidden until one is chosen. Nothing can be learned about which door pays more, because the outcome of the trial is set in advance whatever door is chosen. See not_in_vocabulary."
+          "reasoning": "Four doors whose outcome is hidden until one is chosen. The outcome is set in advance for the trial whichever door is chosen, so no door can be learned to pay more."
         },
         "outcome_knowledge": {
           "value": "described",
@@ -213,9 +213,9 @@
           "reasoning": "The participant is told before the task that money can be gained or lost from a 5-dollar endowment; the paper does not say in Experiment 1 that the four amounts were named in the instructions, but Experiment 2 is said to differ in telling participants of the break-even outcome, which suggests the gain and loss amounts were told in both. How often each outcome comes is not told (setting information_completeness)."
         },
         "tradeoff": {
-          "value": "",
+          "value": "none",
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -228,7 +228,7 @@
               "quote": "The feedback was presented in a pseudo-random order such that performance had no relationship to feedback."
             }
           ],
-          "reasoning": "The outcome does not depend on the door chosen, so nothing is traded against anything; no value of the rule applies. See not_in_vocabulary."
+          "reasoning": "The outcome is set in advance for the trial, so it does not depend on the door chosen and nothing is traded."
         }
       },
       "answers": [
@@ -913,47 +913,8 @@
         "EEG (Fz, FCz, Cz, Pz, mastoids; 200 Hz)",
         "VEOG"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "option_set",
-          "proposed": "equivalent_options",
-          "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four or five doors; the doors and balloons of hajcak_2005_brain_potentials_associated fall in it under the same name). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "Throughout the task, subjects were shown a graphic representing four doors in a horizontal line, and were instructed to choose a door."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "rule",
-          "name": "tradeoff",
-          "proposed": "none_outcome_random",
-          "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of hajcak_2005_brain_potentials_associated; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, Results, Behavioral results",
-              "quote": "The feedback was presented in a pseudo-random order such that performance had no relationship to feedback."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "The outcomes were set in advance whatever door is picked, so nothing can be learned about the doors, although the model describes four doors with hidden outcomes. It can say neither that the options are equivalent (a proposed value, equivalent_options) nor that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random).",
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Not stated: the wording of the instructions, including whether the four amounts and their equal frequency were named before the task (Experiment 2 is said to differ by telling participants of the break-even outcome); how the four keys map onto the four doors; how the pseudo-random order was made; how long the fixation cross lasts; whether the practice block gave feedback; whether participants saw a running total; whether they were debriefed about the predetermined outcomes; ages. The extracted text renders the minus sign as a capital A with a grave accent, the degree sign as an 8 after the 2 (28 for 2 degrees), the times sign as a capital A with a circumflex, kilohm as kV, and some 1s as l; one rating SD is labelled S.E. and two tests report 14 error df with 16 participants. Participants were told they could earn 0 to 10 dollars by performance, but all were paid the 5-dollar endowment. Timing: stimulus duration 1000 ms (feedback); delay to outcome 500 ms (response to feedback); between trials 1000 ms (feedback offset to next doors)."
     },
     {
@@ -1022,9 +983,9 @@
           "reasoning": "Each of the 5 outcomes is given on the same share of trials (20%) throughout the blocks; nothing about what a door pays changes."
         },
         "option_set": {
-          "value": "k_hidden_outcome",
+          "value": "equivalent_options",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1042,7 +1003,7 @@
               "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
             }
           ],
-          "reasoning": "5 doors whose outcome is hidden until one is chosen. Nothing can be learned about which door pays more, because the outcome of the trial is set in advance whatever door is chosen. See not_in_vocabulary."
+          "reasoning": "Five doors whose outcome is hidden until one is chosen. The outcome is set in advance for the trial whichever door is chosen, so no door can be learned to pay more."
         },
         "outcome_knowledge": {
           "value": "described",
@@ -1068,9 +1029,9 @@
           "reasoning": "Participants are told that on each trial they could gain or lose a small (5 cents) or large (25 cents) amount, or break even. Which outcome comes and how often is not told (setting information_completeness)."
         },
         "tradeoff": {
-          "value": "",
+          "value": "none",
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1088,7 +1049,7 @@
               "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
             }
           ],
-          "reasoning": "The outcome does not depend on the door chosen, so nothing is traded against anything; no value of the rule applies. See not_in_vocabulary."
+          "reasoning": "The outcome is set in advance for the trial, so it does not depend on the door chosen and nothing is traded."
         }
       },
       "answers": [
@@ -1773,52 +1734,8 @@
         "EEG (Fz, FCz, Cz, Pz, mastoids; 200 Hz)",
         "VEOG"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "option_set",
-          "proposed": "equivalent_options",
-          "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four or five doors; the doors and balloons of hajcak_2005_brain_potentials_associated fall in it under the same name). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, introduction",
-              "quote": "subjects in Experiment 2 performed a simple gambling experiment in which they chose between one of five doors on each trial, and received feedback indicating whether they gained 25¢, gained 5¢, broke even, lost 5¢, or lost 25¢."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task and procedure",
-              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "rule",
-          "name": "tradeoff",
-          "proposed": "none_outcome_random",
-          "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of hajcak_2005_brain_potentials_associated; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task and procedure",
-              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "Unbeknownst to the subjects, the outcome of each trial was predetermined and pseudo-random such that each feedback was delivered on exactly 25% of trials."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task and procedure",
-              "quote": "All other procedures and analyses in Experiment 2 were identical to Experiment 1."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "The outcomes were set in advance whatever door is picked, so nothing can be learned about the doors, although the model describes five doors with hidden outcomes. It can say neither that the options are equivalent (a proposed value, equivalent_options) nor that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random).",
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Experiment 2 is described by its differences from Experiment 1, so timing, keys, endowment, practice and payment are carried over from Experiment 1 (basis inferred). Not stated: which keys select the five doors; whether there was a practice block; the payment (the equal schedule gives a net of zero, so presumably 5 dollars); whether participants were debriefed; ages. The text says the break-even outcome was 'e.g., breaking even' and calls the loss-related negativity an ERN once in the introduction to Experiment 2. The results cite Fig. 2 where Fig. 3 is meant. Timing: stimulus duration 1000 ms (feedback); delay to outcome 500 ms (response to feedback); between trials 1000 ms (feedback offset to next doors)."
     }
   ]

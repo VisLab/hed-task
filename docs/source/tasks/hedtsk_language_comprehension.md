@@ -22,7 +22,7 @@ What every variation of the task has. The terms of the game are defined in the
 - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
 - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
 - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
-- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-content-question">content question</a>
 - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
 
 An experiment is an instance of the task when it has the base form, varies at least
@@ -66,7 +66,7 @@ The forms of the task that studies use, each described in full.
 Every variation listed here also has, beyond the base form:
 
 - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-content-question">content question</a>
 - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand.
 - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
 - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
@@ -112,8 +112,8 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
-- [Accou et al. (2024)](../papers/accou_2024_sparrkulee_speech_evoked.md), Listening to stories and podcasts with a question after each (dataset label listeningActive): new variant of the variant "Cross-Modal Self-Paced Listening"; 6 differences (draft model)
-- [Habersetzer et al. (2025)](../papers/habersetzer_2025_meg_scans_comprehensive.md), Listening to audiobooks with comprehension questions (task-audiobook): new variant of the variant "Cross-Modal Self-Paced Listening"; 4 differences (draft model)
+- [Accou et al. (2024)](../papers/accou_2024_sparrkulee_speech_evoked.md), Listening to stories and podcasts with a question after each (dataset label listeningActive): new variant of the variant "Cross-Modal Self-Paced Listening"; 7 differences (draft model)
+- [Habersetzer et al. (2025)](../papers/habersetzer_2025_meg_scans_comprehensive.md), Listening to audiobooks with comprehension questions (task-audiobook): new variant of the variant "Cross-Modal Self-Paced Listening"; 5 differences (draft model)
 
 ## Key references
 

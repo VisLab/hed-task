@@ -622,7 +622,7 @@
               "quote": "or a red frame (50%) 0.21 degree"
             }
           ],
-          "reasoning": "No setting of the vocabulary names the size of a presented stimulus; see not_in_vocabulary."
+          "reasoning": ""
         },
         {
           "setting": "eccentricity",
@@ -948,28 +948,8 @@
         "EEG (58 scalp electrodes, tin electrodes in an ElectroCap, right-mastoid reference re-referenced to averaged mastoids, 250 Hz, 0.1-50 Hz)",
         "EOG (vertical and horizontal)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting",
-          "name": "stimulus_size",
-          "proposed": "stimulus_size",
-          "description": "The size of a presented stimulus, as a visual angle or a physical extent: the height and width of a picture, the size of the letters of a flanker display, the diameter of a grating. Distinct from target_size, which is the size of a target to reach or a zone to stay in, and from eccentricity, which is where the stimulus is. No candidate in data/vocabulary_candidates.json names it.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Subjects and Methods, Stimuli and Procedure",
-              "quote": "All photographs were of the same size (13.22 degrees [visual angle] high"
-            },
-            {
-              "source": "paper",
-              "where": "Subjects and Methods, Stimuli and Procedure",
-              "quote": "19.39 degrees wide) and were presented in the center of the screen."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). The ratings of the four pictures for valence, arousal, familiarity and complexity come after the recording has ended, so they are not in the list of answers; they are a part of the session, and in the procedure and the measurements.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The ratings of the four pictures for valence, arousal, familiarity and complexity come after the recording has ended, so they are not in the list of answers; they are a part of the session, and in the procedure and the measurements.",
       "notes": "Not stated in the paper: the exact instructions (in particular whether participants were told anything about the pictures), the order of the deviants within the sequence and whether deviants could follow each other, whether the 1000 ms interval is offset-to-onset, practice, payment, who recorded the spoken counts, any feedback on the counts, how the ratings were collected, and whether the positive deviant was one photograph per gender (it is an opposite-gender nude, so it differed between men and women). The paper says 378 presentations in 9 blocks of 43, which would be 387; one of the numbers is wrong. Recording is said to be by a 60-electrode array in the abstract and 58 scalp electrodes in the methods (the two mastoids make 60). No dataset was read. Timing: stimulus duration 200 ms; between stimuli 1000 ms."
     }
   ]

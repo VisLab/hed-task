@@ -183,9 +183,9 @@
           "reasoning": "The chance of positive feedback that goes with each cue is the same throughout the six blocks."
         },
         "option_set": {
-          "value": "k_hidden_outcome",
+          "value": "equivalent_options",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -198,7 +198,7 @@
               "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
             }
           ],
-          "reasoning": "Four doors whose outcome is hidden until one is chosen. Nothing can be learned about which door pays, because the outcome is set in advance for the trial whatever door is chosen. See not_in_vocabulary."
+          "reasoning": "Four doors whose outcome is hidden until one is chosen. The outcome is set in advance for the trial whichever door is chosen, so no door can be learned to pay more."
         },
         "outcome_knowledge": {
           "value": "described",
@@ -219,9 +219,9 @@
           "reasoning": "The participant is told before choosing what a correct guess pays (10 cents) and, through the cue, how many of the four doors hold a prize, so the chance of winning on the trial is described, not learned."
         },
         "tradeoff": {
-          "value": "",
+          "value": "none",
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -234,7 +234,7 @@
               "quote": "The feedback was presented in a pseudorandom order such that performance had no relationship to feedback."
             }
           ],
-          "reasoning": "The outcome does not depend on the door chosen, so nothing is traded against anything; no value of the rule applies. See not_in_vocabulary."
+          "reasoning": "The outcome is set in advance for the trial, so it does not depend on the door chosen and nothing is traded."
         }
       },
       "answers": [
@@ -960,47 +960,8 @@
         "EEG (Fz, Cz, Pz, mastoids; 200 Hz)",
         "VEOG"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "option_set",
-          "proposed": "equivalent_options",
-          "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four doors or four balloons; the two doors of cavanagh_2016_identification_canonical_neural, where the row was proposed as two_equivalent_options, fall in the same class). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "Throughout the task, participants were shown a graphic representing four doors in a horizontal line, and were instructed to guess which door hid a prize."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "rule",
-          "name": "tradeoff",
-          "proposed": "none_outcome_random",
-          "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of cavanagh_2016_identification_canonical_neural; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "Unbeknownst to the participants, the veracity of each trial was predetermined and pseudorandom such that overall the participants received exactly 50% correct feedback; negative feedback was delivered on 25% of three-cue trials, 50% of twocue trials, and 75% of one-cue trials."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, Results, Behavioral Results",
-              "quote": "The feedback was presented in a pseudorandom order such that performance had no relationship to feedback."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "The outcome is set in advance whatever door is picked, so nothing can be learned about the doors, although the model describes four doors with hidden outcomes. It can say neither that the options are equivalent (a proposed value, equivalent_options) nor that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random). The cue digit, which tells how many of the four doors hide a prize, is in the rule answers as a cue before each trial.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The cue digit, which tells how many of the four doors hide a prize, is in the rule answers as a cue before each trial.",
       "notes": "Not stated: the instructions' wording; how the four keys map onto the four doors; the share of each cue type among the trials (the overall 50% negative feedback implies as many 1-cue as 3-cue trials); how the pseudorandom order was made; how long the fixation mark lasts; whether the practice block had cues and predetermined feedback; what the post-task questionnaire held beyond the two ratings and the belief question; and whether participants were debriefed. The extracted text renders the plus-like feedback and fixation symbols as the digit 1 and the degree sign as a 1 after the number. Participants were told they could earn $0 to $24 by performance, but all were paid $12. Timing: stimulus duration 1000 ms (cue); stimulus duration 1000 ms (feedback); delay to outcome 500 ms (response to feedback); between trials 1000 ms (feedback offset to next cue)."
     },
     {
@@ -1069,9 +1030,9 @@
           "reasoning": "The chance of a reward is fixed within each block of 160 trials and changes, unannounced, between blocks (25%, 50%, 75% in counterbalanced order). fixed holds only within a block; drifting and reversal do not describe a step change of the rate at block boundaries. See not_in_vocabulary."
         },
         "option_set": {
-          "value": "k_hidden_outcome",
+          "value": "equivalent_options",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1084,12 +1045,12 @@
               "quote": "Unbeknownst to the participants, the feedback was random."
             }
           ],
-          "reasoning": "Four balloons whose content is hidden until one is chosen. Nothing can be learned about which balloon pays, because the feedback is random whatever is chosen. See not_in_vocabulary."
+          "reasoning": "Four balloons whose content is hidden until one is chosen. The feedback is random whichever balloon is chosen, so no balloon can be learned to pay more."
         },
         "outcome_knowledge": {
-          "value": "experienced",
+          "value": "described_and_experienced",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1102,12 +1063,12 @@
               "quote": "experiment the expectancies were induced by exposure to sequences of positive and negative feedback throughout each block of trials."
             }
           ],
-          "reasoning": "The participant is told the amount (3 cents) and that one balloon of four holds it, which describes a 1-in-4 chance; the reward frequency that the design varies (25%, 50%, 75%) is learned only by experiencing the outcomes. Neither experienced nor described alone fits. See not_in_vocabulary."
+          "reasoning": "The participant is told the amount (3 cents) and that one balloon of four holds it. The reward rate of the block (25%, 50% or 75%) is not told and is learned only from the outcomes."
         },
         "tradeoff": {
-          "value": "",
+          "value": "none",
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1120,7 +1081,7 @@
               "quote": "Because the feedback in this experiment was delivered randomly, the experiment did not provide a meaningful behavioral measure."
             }
           ],
-          "reasoning": "The outcome does not depend on the balloon chosen, so nothing is traded; no value applies. See not_in_vocabulary."
+          "reasoning": "The outcome is random at the rate the design sets for the block, so it does not depend on the balloon chosen and nothing is traded."
         }
       },
       "answers": [
@@ -1813,44 +1774,6 @@
       "not_in_vocabulary": [
         {
           "part": "rule",
-          "name": "option_set",
-          "proposed": "equivalent_options",
-          "description": "The class: any number of options whose outcomes are hidden until chosen and come from one schedule whatever is chosen, so none can be learned to pay more (here four doors or four balloons; the two doors of cavanagh_2016_identification_canonical_neural, where the row was proposed as two_equivalent_options, fall in the same class). k_hidden_outcome assumes the options' payoffs differ and are learned. No candidate in data/vocabulary_candidates.json is this idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "Unbeknownst to the participants, the feedback was random."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "rule",
-          "name": "tradeoff",
-          "proposed": "none_outcome_random",
-          "description": "The class: nothing is traded against anything because the outcome does not depend on the option chosen; the design sets it by a schedule. Same name as the row of cavanagh_2016_identification_canonical_neural; a card-guessing task is another member. No candidate in data/vocabulary_candidates.json is this idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "Unbeknownst to the participants, the feedback was random."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 2, Results, Behavior",
-              "quote": "Because the feedback in this experiment was delivered randomly, the experiment did not provide a meaningful behavioral measure."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "rule",
           "name": "contingency_stability",
           "proposed": "changes_between_blocks",
           "description": "The class: what the options pay (here the reward rate) is fixed within a block and set to a new level at block boundaries, without the player being told; the levels are the conditions of the design. Another member: the high- and low-reward blocks of the gambling task of Holroyd et al. (2003), or stable and volatile blocks of a bandit. Different from reversal (options swap) and drifting (gradual change). No candidate in data/vocabulary_candidates.json is this idea.",
@@ -1867,28 +1790,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "rule",
-          "name": "outcome_knowledge",
-          "proposed": "mixed",
-          "description": "The player is told part of what the options pay (the amount, and a story of one prize in four) and learns the rest (the actual reward rate of the block) by choosing. This is candidate cand_choose_for_payoff__outcome_knowledge__mixed, seen there in the Two-Stage with Instructed Knowledge variant.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "Participants were asked to imagine that these circles were balloons, and were told that one of the balloons contained 3 cents and the others were empty."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 2, introduction",
-              "quote": "experiment the expectancies were induced by exposure to sequences of positive and negative feedback throughout each block of trials."
-            }
-          ],
-          "reasoning": ""
         }
       ],
-      "game_model_limits": "The feedback is random whatever balloon is picked, so nothing can be learned about the balloons, which the model cannot say (proposed values, equivalent_options and none_outcome_random). The chance of a reward is fixed within a block of 160 trials and changes without notice between blocks (a proposed value, changes_between_blocks). The participant is told the amount and that one balloon in four holds it, and learns the real rate only from the outcomes (a proposed value, mixed).",
+      "game_model_limits": "The chance of a reward is fixed within a block of 160 trials and changes without notice between blocks (a proposed value, changes_between_blocks).",
       "notes": "Not stated: the instructions' wording beyond the balloon story and the aim to maximize money; how the four buttons map onto the balloons; whether there was practice; what the end-of-experiment questionnaire held beyond the interest rating. The story that one balloon in four holds 3 cents implies a 25% rate, which the 50% and 75% blocks contradict; the paper does not discuss this. Footnote 3 suggests frequency-based expectations may have formed only late in each block. Timing: stimulus duration 1 s (display with the asterisk at the chosen balloon); stimulus duration 1 s (feedback); delay to outcome 1 s (response to feedback, filled by the asterisk display); between trials 0.5 s (feedback offset to the next balloons)."
     },
     {

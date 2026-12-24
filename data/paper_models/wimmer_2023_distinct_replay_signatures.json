@@ -1742,9 +1742,9 @@
           "reasoning": "The options are two shapes whose payoffs are learned by trying them, which k_hidden_outcome says. What it does not say is that each shape leads through a fixed path of states to the payoff, and that the two shape pairs of a world converge on the same two paths, so that what was learned from one pair applies to the other; this transition structure is what the task is about. There is no second choice (the terminal choice was omitted), so the candidate two_stage value does not fit either. The gap is named in not_in_vocabulary."
         },
         "outcome_knowledge": {
-          "value": "experienced",
+          "value": "described_and_experienced",
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1762,7 +1762,7 @@
               "quote": "goal in this structure learning phase was to explore the different paths in order to learn the sequence of images that followed each shape."
             }
           ],
-          "reasoning": "The points are learned by choosing and seeing them, but the structure that links shapes to paths and the equivalence of the start states are told in the instructions and learned in the structure learning phase before any reward. Experienced is the nearest value; the gap is named in not_in_vocabulary."
+          "reasoning": "The participant is told that either start shape of a world reaches the rewards at the end of the paths, and learns the paths in a phase before any reward. What each path pays is learned by choosing and seeing the points."
         },
         "tradeoff": {
           "value": "explore_vs_exploit",
@@ -2566,28 +2566,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "rule",
-          "name": "outcome_knowledge",
-          "proposed": "structure_told_payoffs_experienced",
-          "description": "The player is told, or taught before play, how options lead to outcomes, and learns what the outcomes pay by choosing. Same idea as candidate cand_choose_for_payoff__outcome_knowledge__mixed (raised for the Two-Stage with Instructed Knowledge variant).",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
-              "quote": "Importantly, participants were instructed that the rewards at the end of the paths would be reached by either of the potential starting shapes (e.g., 1a and 1b)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Structure Learning Session 1",
-              "quote": "goal in this structure learning phase was to explore the different paths in order to learn the sequence of images that followed each shape."
-            }
-          ],
-          "reasoning": ""
         }
       ],
-      "game_model_limits": "The model does not say that a cue of 1x or 5x on each trial multiplies the points of both shapes alike (proposed value of the rule contingency_cue: stakes_cue), or that each shape leads through a fixed path of three pictures to its points, and that the two pairs of shapes of a world lead to the same two paths (proposed value of the rule option_set: options_through_state_transitions). It also does not say that the structure is taught beforehand and only the points are learned by choosing (proposed value of the rule outcome_knowledge: structure_told_payoffs_experienced). The memory tests are an inserted second game.",
+      "game_model_limits": "The model does not say that a cue of 1x or 5x on each trial multiplies the points of both shapes alike (proposed value of the rule contingency_cue: stakes_cue), or that each shape leads through a fixed path of three pictures to its points, and that the two pairs of shapes of a world lead to the same two paths (proposed value of the rule option_set: options_through_state_transitions). The memory tests are an inserted second game.",
       "notes": "The full timing of the session 2 phase (planning period length, path picture durations, response deadline, intertrial interval), the reward drift schedule, how start states and worlds were sequenced, and the form of the session 2 memory probes are in the SI Appendix, which was not read; the main text gives the session 1 timing and says session 2 differed slightly. For session 2 the Methods speak of a 5 s post-feedback period, of which the replay analyses use the latter 3.5 s; the points fade during it toward the intertrial rest, so it is not a display duration of the points. The paper's figures for session 1 length do not agree with each other: the phase was set to a maximum of 40 trials, yet the mean is given as 50 and the range as 29 to 105, so the cap presumably applied only to later participants, or one number is a typo. That session 2 shows the stakes cue is inferred from the statement that its design was the same as the session 1 reward phase; the Results never mention stakes. Dataset files that differ from the paper: task-rew_events.json lines 17-61 name columns episode, stimcue, stimprobe, categorycue, categoryprobe, episodeprobe, positioncue, positionprobe and afterbefore, all described as 'temp', and the file is byte-identical to task-struct_events.json; the paper's reward task has worlds, start states, stakes and 0-9 point rewards, none of which a column names. participants.tsv line 2 lists one participant (sub-231) with age and sex n/a; the paper analyses 24 (14 female, 18 to 34 years). task-post_events.json (identical to this sidecar) implies a task labelled post; the paper describes no part of session 2 after the reward learning phase, only memory tests after each block. .nemar/metadata.json line 5 gives the paper's title as 'Distinct replay signatures for planning and memory maintenance'; the published title ends 'for prospective decision-making and memory preservation'. dataset_description.json line 20 gives the code repository as multistep-replay; the paper gives multistep_replay. Timing: delay to outcome 2 s (interval before reward feedback, session 1); stimulus duration 1.5 s (reward points flicker, session 1); between trials 3-5 s (session 1)."
     }
   ]

@@ -167,9 +167,9 @@
           "reasoning": ""
         },
         "study_instruction": {
-          "value": "",
+          "value": "remember_cued_subset",
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -177,7 +177,7 @@
               "quote": "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."
             }
           ],
-          "reasoning": "The only value, remember_or_forget_by_cue, is defined as a cue after each item or list that says whether to remember or forget it. Here the color of each letter, shown with the letter, says to memorize or ignore it, so the value does not mean what the study did and is left empty. The proposed name is in not_in_vocabulary."
+          "reasoning": "The color of each letter, shown with the letter, says whether the letter is to be memorized (black) or ignored (green), so a feature picks out the part of the material to remember."
         },
         "study_job": {
           "value": "view",
@@ -779,23 +779,8 @@
       "recording": [
         "EEG (71 channels)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "study_instruction",
-          "proposed": "remember_cued_subset",
-          "description": "A cue given before or with the material says which part of it to remember - by place (a side, a location) or by a feature (a color) - and the rest is to be ignored: here the color of each letter says, as it appears, whether it is to be memorized or ignored. Defined by the selection of a subset at study, as against a remember/forget cue after the item (directed forgetting). The Vogel and Machizawa (2004) paper model proposes the same value for a side cued by an arrow.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and task",
-              "quote": "Of these, 3, 5 or 7 (colored black) were to be memorized, while the remaining 5, 3 or 1, respectively (colored green) were to be ignored."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "The color of each letter, shown with the letter, says whether it is to be memorized or ignored. The only value for the study instruction is a cue after the item to remember or forget it, which does not say this, so the model gives none (proposed value of the rule study_instruction: remember_cued_subset).",
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Not stated in the paper: the instructions' wording, any emphasis on speed or accuracy, practice, and payment. The dataset README agrees with the paper on the task and says participant 5 had no feedback events. Timing: stimulus duration 1200 ms (150 in the short-stimulus condition); onset to onset 1400 ms; study to test 2-4 s."
     }
   ]

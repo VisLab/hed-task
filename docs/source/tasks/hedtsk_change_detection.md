@@ -68,7 +68,7 @@ Every variation listed here also has, beyond the base form:
 * - <span id="variation-change-detection-with-filtering"></span>Change Detection with Filtering
   - The array holds items of two kinds, marked by a feature such as color, and the participant is told to remember only one kind, such as the red bars and not the blue ones. The participant presses a key to say whether one of the items to be remembered changed.
   - - Compares: Arrays with items to ignore against arrays with only items to remember, in the accuracy of detecting a change.
-    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
+    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-cued-subset">remember cued subset</a>
     - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>

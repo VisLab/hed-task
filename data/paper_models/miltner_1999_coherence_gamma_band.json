@@ -446,9 +446,11 @@
           "reasoning": "The stimuli are applied through electrodes on the skin. How the rating was given (spoken, keys, paper) is not stated, so no response device is listed."
         },
         "trial_structure": {
-          "value": [],
+          "value": [
+            "graded_intensity_series"
+          ],
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -456,7 +458,7 @@
               "quote": "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities."
             }
           ],
-          "reasoning": "Intensity is stepped up in one series and down in the next (method of limits), three pairs of series. This is not adaptive_trials, which tracks performance in a staircase, and fixed_time_trials or self_paced_trials would only say the pacing, which is not stated. No value says a series of graded intensities run in one direction; see not_in_vocabulary."
+          "reasoning": "The current is stepped up in one series and down in the next, three pairs of series, by the method of limits, to find the current rated 5. How each series started and stopped is not stated, and neither is the pacing of the pulses."
         },
         "feedback": {
           "value": [],
@@ -652,23 +654,8 @@
       "recording": [
         "None stated for this part; EEG may have been running but is not analysed."
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet",
-          "name": "trial_structure",
-          "proposed": "graded_intensity_series",
-          "description": "Stimulus intensity is stepped in fixed order in one direction per series (ascending or descending), each stimulus judged, until or through a criterion level; the method of limits. It differs from adaptive_trials, where each step depends on the last response (staircase). Another task in the class: an audiometric hearing threshold by ascending and descending tone series. The paper model yucel_2015_specificity_hemodynamic_brain has the same idea as ascending_series; no candidate in data/vocabulary_candidates.json names it.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Training",
-              "quote": "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "The rule answers do not say that the electrical pulses are stepped up in one series and down in the next, three pairs of series in all; that is only in the procedure and the settings. The vocabulary has no trial structure for a series of graded intensities run in one direction (proposed value of the facet trial_structure: graded_intensity_series).",
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Not stated: the step size and range of the currents, how each series started and stopped, whether pulses were applied to the same finger as the later shock, how the rating was given, whether EEG was recorded, and the instructions. That every pulse was rated is inferred. Timing: stimulus duration 10 ms."
     },
     {

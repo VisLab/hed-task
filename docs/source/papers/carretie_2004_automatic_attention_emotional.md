@@ -80,7 +80,7 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 378 in total (303 standard, 25 of each deviant), in 9 blocks said to be of 43 presentations | presentations | stated | Subjects and Methods, Stimuli and Procedure: "In total, 378 stimuli were presented to subjects. The standard stimulus (303 presentations) consisted of an emotionally neutral picture (a wristwatch)."<br>Subjects and Methods, Stimuli and Procedure: "The 378 presentations (303 standard and 75 deviant) were divided into 9 blocks of 43 presentations, and subjects verbally reported the number of changes they counted after each of the blocks."<br>9 blocks of 43 make 387, not 378; the paper does not resolve this (378 would be 9 blocks of 42). |
 | <a href="../tasks/vocabulary.html#setting-number-of-distinct-items">number of distinct items</a> | 4 (one standard picture and one picture for each deviant type) | pictures | stated | Subjects and Methods, Stimuli and Procedure: "In total, 378 stimuli were presented to subjects. The standard stimulus (303 presentations) consisted of an emotionally neutral picture (a wristwatch)."<br>Subjects and Methods, Stimuli and Procedure: "deviant positive (an opposite-gender nude)"<br>Subjects and Methods, Stimuli and Procedure: "deviant negative (open mouth of a snarling wolf), and D0 or deviant neutral (a wheel)"<br>Each condition is a single photograph repeated: the wristwatch 303 times, each deviant 25 times. |
 | <a href="../tasks/vocabulary.html#setting-stimulus-similarity">stimulus similarity</a> | deviants matched for contrast, brightness, physical complexity and color saturation | - | stated | Subjects and Methods, Stimuli and Procedure: "Three types of deviant stimuli were employed (25 presentations for each type), all with similar contrast, brightness, physical complexity and color saturation"<br>The paper does not say whether the standard was matched as well. |
-| `stimulus_size` | 13.22 high x 19.39 wide (frame 0.21 wide) | degrees of visual angle | stated | Subjects and Methods, Stimuli and Procedure: "All photographs were of the same size (13.22 degrees [visual angle] high"<br>Subjects and Methods, Stimuli and Procedure: "19.39 degrees wide) and were presented in the center of the screen."<br>Subjects and Methods, Stimuli and Procedure: "or a red frame (50%) 0.21 degree"<br>No setting of the vocabulary names the size of a presented stimulus; see not_in_vocabulary. |
+| <a href="../tasks/vocabulary.html#setting-stimulus-size">stimulus size</a> | 13.22 high x 19.39 wide (frame 0.21 wide) | degrees of visual angle | stated | Subjects and Methods, Stimuli and Procedure: "All photographs were of the same size (13.22 degrees [visual angle] high"<br>Subjects and Methods, Stimuli and Procedure: "19.39 degrees wide) and were presented in the center of the screen."<br>Subjects and Methods, Stimuli and Procedure: "or a red frame (50%) 0.21 degree" |
 | <a href="../tasks/vocabulary.html#setting-eccentricity">eccentricity</a> | 0 (center of the screen) | degrees | stated | Subjects and Methods, Stimuli and Procedure: "19.39 degrees wide) and were presented in the center of the screen." |
 | <a href="../tasks/vocabulary.html#setting-proportion-congruent">proportion congruent</a> | 50 green-framed, 50 red-framed, in each picture category | % of presentations | stated | Subjects and Methods, Stimuli and Procedure: "All stimuli had a green frame (50% of images in standard"<br>Subjects and Methods, Stimuli and Procedure: "or a red frame (50%) 0.21 degree"<br>Subjects and Methods, Stimuli and Procedure: "Green- and red-framed stimuli were presented in random order."<br>The share of frame colors is set by the design for the combined counting job; the order is random, so the number of changes to count varies by block. |
 
@@ -124,15 +124,9 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (58 scalp electrodes, tin electrodes in an ElectroCap, right-mastoid reference re-referenced to averaged mastoids, 250 Hz, 0.1-50 Hz), EOG (vertical and horizontal)
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| setting stimulus_size | `stimulus_size` | The size of a presented stimulus, as a visual angle or a physical extent: the height and width of a picture, the size of the letters of a flanker display, the diameter of a grating. Distinct from target_size, which is the size of a target to reach or a zone to stay in, and from eccentricity, which is where the stimulus is. No candidate in data/vocabulary_candidates.json names it. | Subjects and Methods, Stimuli and Procedure: "All photographs were of the same size (13.22 degrees [visual angle] high"<br>Subjects and Methods, Stimuli and Procedure: "19.39 degrees wide) and were presented in the center of the screen." |
-
 ### Game model limits
 
-The model has no setting for the size of the pictures shown, which the study fixes as a visual angle (a proposed setting, stimulus_size). The ratings of the four pictures for valence, arousal, familiarity and complexity come after the recording has ended, so they are not in the list of answers; they are a part of the session, and in the procedure and the measurements.
+The ratings of the four pictures for valence, arousal, familiarity and complexity come after the recording has ended, so they are not in the list of answers; they are a part of the session, and in the procedure and the measurements.
 
 ### Notes
 
@@ -142,7 +136,6 @@ Not stated in the paper: the exact instructions (in particular whether participa
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Visual passive oddball with emotional deviant pictures and a frame-color counting task: not_in_vocabulary name 'stimulus_size' is not a name the vocabulary has for the part setting
 - Visual passive oddball with emotional deviant pictures and a frame-color counting task: 1 answers are still `assumed`
 - Visual passive oddball with emotional deviant pictures and a frame-color counting task: 1 differences from the base form of hedtsk_mismatch_negativity
 - Visual passive oddball with emotional deviant pictures and a frame-color counting task:   game_type: 'respond_to_rule', catalog 'experience_passively'

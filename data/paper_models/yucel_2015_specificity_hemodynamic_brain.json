@@ -993,9 +993,11 @@
           "reasoning": "The stimulus comes from an electrical stimulator with electrodes on the thumb, a stimulator. How the participant gave the rating (aloud, by button) is not stated."
         },
         "trial_structure": {
-          "value": [],
+          "value": [
+            "graded_intensity_series"
+          ],
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1003,7 +1005,7 @@
               "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments"
             }
           ],
-          "reasoning": "An ascending series in fixed steps until the participant reports a level (method of limits). adaptive_trials is for difficulty that tracks performance in a staircase, which this is not. See not_in_vocabulary."
+          "reasoning": "The current is raised in fixed steps until the participant reports a set pain level, which is the method of limits."
         },
         "feedback": {
           "value": [],
@@ -1198,20 +1200,6 @@
       "recording": [],
       "not_in_vocabulary": [
         {
-          "part": "facet",
-          "name": "trial_structure",
-          "proposed": "ascending_series",
-          "description": "Stimulus intensity is stepped in one direction in fixed steps until the participant reports a set level (method of limits); differs from a staircase, which reverses with the responses.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and Experimental Design",
-              "quote": "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments"
-            }
-          ],
-          "reasoning": ""
-        },
-        {
           "part": "rule",
           "name": "response_demand",
           "proposed": "respond_when_level_reached",
@@ -1226,7 +1214,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rule answers do not say that the current is raised in steps of 0.05 mA from 0.7 mA until the participant says that the stimulus reaches a pain level of 3 and then of 7, so that one report ends each rise; that is only in the procedure and the settings. The vocabulary has no trial structure for an ascending series (proposed value of the facet trial_structure: ascending_series) and no response demand for one report given when a rising stimulus reaches a named level (proposed value: respond_when_level_reached).",
+      "game_model_limits": "The rule answers do not say that the participant reports only when the rising current reaches a pain level of 3 and then of 7, so that one report ends each rise; that is only in the procedure. The vocabulary has no response demand for one report given when a rising stimulus reaches a named level (proposed value: respond_when_level_reached).",
       "notes": "Not stated: whether the stimulation was continuous or in trains while the current was raised, how the participant gave the rating, whether 3 and 7 were found in one series or two, whether the procedure was repeated, and whether fNIRS was recorded during it. Dataset differences: none beyond those noted for the stimulation run."
     }
   ]

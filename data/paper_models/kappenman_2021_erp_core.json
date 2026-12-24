@@ -3429,9 +3429,9 @@
       },
       "rules": {
         "competitor": {
-          "value": "",
+          "value": "salient_distractor",
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "supplement",
@@ -3454,7 +3454,7 @@
               "quote": "one blue square and one pink square with a gap on either the top or bottom (randomly and independently determined) were presented on each trial."
             }
           ],
-          "reasoning": "The black squares around the target have left or right gaps, which call for no response, since the buttons are for a top or a bottom gap; so the neighbouring items do not compete. What competes is the square of the other color: as salient as the target, it is always in the opposite visual field and has its own top or bottom gap, chosen independently, so on half the trials it calls for the other button. `neighbouring_items` (items next to the target) does not describe this, and no other value does; see not_in_vocabulary."
+          "reasoning": "The square of the other color is as salient as the target, is always in the opposite visual field and has its own top or bottom gap, so on half the trials it calls for the other button. The black squares have left or right gaps, which call for no response, so the items around the target do not compete."
         },
         "cue": {
           "value": "none",
@@ -4347,28 +4347,8 @@
         "EEG",
         "EOG"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "competitor",
-          "proposed": "salient_distractor",
-          "description": "A distractor elsewhere in the display, as salient as the target (here a square of the other pop-out color, in the opposite visual field), carries the response feature too and calls for a different response on some trials. `neighbouring_items` is for items next to the target, as in a flanker display.",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Simple visual search N2pc",
-              "quote": "In addition, one blue square (x = 0.28, y = 0.33, 116 cd/m2) and one pink square (x = 0.35, y = 0.30, 118 cd/m2) with a gap on either the top or bottom (randomly and independently determined) were presented on each trial."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Simple visual search N2pc",
-              "quote": "The pink item and blue item were always presented in opposite visual fields, with the location randomized across trials."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "What competes with the target is the square of the other color, as salient as the target and always in the opposite half of the display, with its own top or bottom gap, so on half the trials it calls for the other button. The model has no competitor value for this, since neighbouring items are the ones next to the target, and gives none (proposed value of the rule competitor: salient_distractor).",
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "Not stated in the paper or the supplement: how the target color was announced, practice and feedback. With 320 trials in blocks of 40 and each color the target for half of the task, each color is the target for four blocks (computed). The supplement gives the gamepad, the index finger for a top gap and the middle finger for a bottom gap with the mapping the same for all participants, and the instruction to respond as quickly and accurately as possible. The paper does not name the process the N2pc reflects; the processes are the catalog's. Timing: stimulus duration 500 ms; between trials 900-1100 ms."
     },
     {

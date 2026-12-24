@@ -242,9 +242,9 @@
           "reasoning": "The test follows an 8-min movie after a variable delay, so the frames are held for up to several minutes or more. That the test is announced is said in the list of answers."
         },
         "studied_material": {
-          "value": "items",
+          "value": "continuous_episode",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -257,7 +257,7 @@
               "quote": "During this task, individual frames extracted from the movie were shown while patients performed a recognition confidence judgment"
             }
           ],
-          "reasoning": "What is studied is one continuous audio-visual episode; the test probes single pictures taken from it. items (single words or pictures) is the nearest value: it describes the test probes, not what was studied. See not_in_vocabulary."
+          "reasoning": "What is studied is one continuous audio-visual episode, an 8-min movie excerpt. The single pictures are the test probes, not the studied material."
         },
         "study_instruction": {
           "value": "remember_all",
@@ -814,10 +814,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "base_form",
+        "relation": "new_variant",
         "hedtsk_id": "hedtsk_recognition_memory",
         "hedvar_id": "",
-        "note": "The old/new test with a six-point confidence scale is the base form, but the studied material is one continuous 8-min movie and the test items are frames from it and from scenes cut from it, which no variant describes. The rules can say this only through the nearest value of studied_material."
+        "note": "The old/new test with a six-point confidence scale is the base form, but the studied material is one continuous 8-min movie and the test items are frames from it and from scenes cut from it, which no variant describes. The rule studied_material says so with continuous_episode, where the base form has items."
       },
       "processes": [
         {
@@ -914,23 +914,8 @@
         "iEEG from the macroelectrode contacts of the same depth electrodes (2 kHz, released at 1000 Hz)",
         "Eye tracking (EyeLink 1000, monocular, 500 Hz; gaze, fixations, saccades, blinks, pupil size)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "studied_material",
-          "proposed": "continuous_episode",
-          "description": "One continuous audio-visual episode, such as a film or a story, is studied as a whole, and the test probes parts of it (here still frames). items describes the probes, not the studied material.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Background & Summary",
-              "quote": "During this task, individual frames extracted from the movie were shown while patients performed a recognition confidence judgment"
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "What is studied is one continuous audio-visual episode, an 8-minute movie, while the test probes single frames taken from it and from scenes cut from it. The model can only say the studied material as items, the nearest value, which describes the test probes (proposed value of the rule studied_material: continuous_episode). The paper treats the test as a separate task; here the movie is its study phase.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "What is studied is one continuous audio-visual episode, an 8-minute movie, while the test probes single frames taken from it and from scenes cut from it. The paper treats the test as a separate task; here the movie is its study phase.",
       "notes": "Not stated in the paper: the wording of the instructions, how long each test frame stayed on screen, whether a frame stayed up until the response, the length of the inter-trial interval and of the delay between movie and test, how the movie sound was played, practice, and the interval between the two runs. In the second run the participant sees the movie a second time and is tested on new frames; the authors note that familiarity from the first viewing may affect the second run, and found no difference in accuracy between runs. 11 of the 16 participants had also done the fMRI session, typically several weeks before implantation, where they watched the same edited movie in two runs and answered 14 multiple-choice questions about it; for them the first EMU run is the third viewing, for the other 5 it is the first. The novel test frames come from scenes cut from the edit, so they were not seen in the scanner either. The neural analysis of the test excluded runs that failed behavioral criteria (the paper words the first as 'behavioral AUC > 0.6 on all trials', which reads as the opposite of what is meant, and the second as fewer than 10 correct trials per condition): P44CS run 1, P51CS run 2, P56CS run 2, P57CS runs 1 and 2. Dataset differences: the dataset README (README.md line 94) says recording CS53/P53CSR2 has 34 recognition trials instead of 40, as in the source trials table; the paper says every run had 40 test frames. participants.tsv agrees with Table 1 of the paper on age, sex, diagnosis and run counts for all 16 participants. Timing: study to test not given; the test follows the 8-min movie after a variable delay."
     },
     {
@@ -1015,9 +1000,9 @@
           "reasoning": "The movie lasts 8 minutes and the questions come at its end, so the material is held for minutes. That the test is announced is said in the list of answers."
         },
         "studied_material": {
-          "value": "items",
+          "value": "continuous_episode",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1025,7 +1010,7 @@
               "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
             }
           ],
-          "reasoning": "What is taken in is one continuous audio-visual episode, an 8-min movie; items is the nearest value. The same gap is recorded for the EMU runs entry of this file. See not_in_vocabulary."
+          "reasoning": "What is taken in is one continuous audio-visual episode, an 8-min movie excerpt watched as a whole."
         },
         "study_instruction": {
           "value": "remember_all",
@@ -1059,9 +1044,9 @@
           "reasoning": "The participant only watches the movie; the paper calls the viewing passive."
         },
         "test_form": {
-          "value": "forced_choice",
+          "value": "content_question",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1069,7 +1054,7 @@
               "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
             }
           ],
-          "reasoning": "Each of seven questions about events in the movie has four answers to choose from. forced_choice is the nearest value: the alternatives are answers about events, not studied items. See not_in_vocabulary."
+          "reasoning": "Each of seven questions about events in the movie has four answers to choose from. The alternatives are answers about the events, not studied items."
         }
       },
       "answers": [
@@ -1520,37 +1505,8 @@
         "fMRI BOLD, 3 T Siemens TIM Trio, 32-channel head coil, multiband EPI, TR 1016 ms, 2.5 mm isotropic (TR 700 ms after an upgrade to Prisma Fit, for three participants)",
         "Structural T1w and T2w MRI"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "studied_material",
-          "proposed": "continuous_episode",
-          "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task",
-              "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
-            }
-          ],
-          "reasoning": "One 8-minute movie is watched as a whole and asked about."
-        },
-        {
-          "part": "rule",
-          "name": "test_form",
-          "proposed": "content_question",
-          "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task",
-              "quote": "at the end of each movie watching run, participants responded to seven multiple-choice questions about events that took place in the movie, by selecting one of four answer options that assessed their attention and memory for the movie."
-            }
-          ],
-          "reasoning": "Four-answer questions about events in the movie."
-        }
-      ],
-      "game_model_limits": "The material is one continuous 8-minute movie and the test is seven four-answer questions about events in it, which the rules can say only through the nearest values items and forced_choice. The paper calls the questions an attention test as well as a memory test, and only the brain response to the movie is analysed.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The paper calls the questions an attention test as well as a memory test, and only the brain response to the movie is analysed.",
       "notes": "Not stated in the paper: how the questions were shown and answered (device, time allowed), how the sound was delivered in the scanner, the wording of the instructions, and the questions themselves (they are in Naci et al. 2014, not read). Eye tracking was not reliable in the scanner and is not released. The abstract's '11 of these participants' for fMRI disagrees with Table 1 and the Methods, which give 15 participants with fMRI runs (11 with both sessions and 4 with fMRI only). Dataset differences: none; nm000357 holds only the EMU iEEG, and its participants.tsv lists n_fmri_runs for its 16 participants in agreement with Table 1."
     }
   ]

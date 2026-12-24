@@ -293,7 +293,7 @@ and *no value fits* means the answer was left empty.
 | Setting | Value | Unit | Basis | Evidence |
 |---|---|---|---|---|
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 160 in 4 blocks of 40 | trials | stated | Methods, Interval-timing task: "All participants performed four blocks of 40 trials of randomly intermixed short and long intervals." |
-| `target_interval` | 7 (long); 3 (short, per the dataset README) | s | stated | Fig. 1 caption: "participants must estimate an interval of 7 s with a keypress."<br>README.md, lines 5-8: "This task presented black instructional text on the center of a white screen that read "Short interval" on 3-second interval trials and "Long interval" on 7-second interval trials. The researchers never communicated the actual interval durations to the patient." (source: dataset readme timing)<br>The paper gives only the 7-s interval; the 3-s short interval is from the dataset README. Not a setting of the vocabulary; see not_in_vocabulary. |
+| <a href="../tasks/vocabulary.html#setting-target-duration">target duration</a> | 7 (long); 3 (short, per the dataset README) | s | stated | Fig. 1 caption: "participants must estimate an interval of 7 s with a keypress."<br>README.md, lines 5-8: "This task presented black instructional text on the center of a white screen that read "Short interval" on 3-second interval trials and "Long interval" on 7-second interval trials. The researchers never communicated the actual interval durations to the patient." (source: dataset readme timing)<br>The paper gives only the 7-s interval; the 3-s short interval is from the dataset README. |
 
 ### Procedure, manipulations and measurements
 
@@ -336,11 +336,10 @@ The source says who links the process to the task: the **authors** of the paper,
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
 | rule cue | `parameter_cue` | A cue before the target says which value of the one instructed response to produce - which interval to time, which force level to reach - without changing the rule. Example outside this paper: a cue for the force level in a grip task. | Methods, Interval-timing task: "estimated the duration of an interval after reading instructions were displayed as text at the centre of a video screen."<br>README.md, lines 5-8: "This task presented black instructional text on the center of a white screen that read "Short interval" on 3-second interval trials and "Long interval" on 7-second interval trials. The researchers never communicated the actual interval durations to the patient." (source: dataset readme timing) |
-| setting target_interval | `target_duration` | The duration the participant is to produce, reproduce or judge: the 3-s and 7-s intervals of a peak interval task, the standard of a temporal bisection task. No setting of the vocabulary gives a duration that is the content of the response. | Fig. 1 caption: "participants must estimate an interval of 7 s with a keypress." |
 
 ### Game model limits
 
-Producing an interval is coded respond_to_rule with rule_asks estimate (MODEL.md:18, provisional, 2026-12-21); the proposed game type produce_an_interval and rule_asks value produce_interval are withdrawn. The text cue that says which interval to time is given as rule_cue, fit nearest (proposed parameter_cue), and the target interval itself has no setting (proposed target_duration).
+Producing an interval is coded respond_to_rule with rule_asks estimate (MODEL.md:18, provisional, 2026-12-21); the proposed game type produce_an_interval and rule_asks value produce_interval are withdrawn. The text cue that says which interval to time is given as rule_cue, fit nearest (proposed parameter_cue).
 
 ### Notes
 
@@ -428,7 +427,6 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Cross-modal oddball distractor task (dataset label Oddball):   rule rule_asks: 'classify', catalog 'detect'
 - Cross-modal oddball distractor task (dataset label Oddball):   rule target_stimulus_rate: 'frequent', catalog 'rare'
 - Cross-modal oddball distractor task (dataset label Oddball):   facet trial_structure: ['interleaved_trials'], catalog ['fixed_time_trials']
-- Peak interval-timing task (dataset label IntervalTiming): not_in_vocabulary name 'target_interval' is not a name the vocabulary has for the part setting
 - Peak interval-timing task (dataset label IntervalTiming): 2 answers are still `assumed`
 - Peak interval-timing task (dataset label IntervalTiming): 1 answers use the nearest value
 - Eyes-open rest (dataset label Rest): 2 answers are still `assumed`

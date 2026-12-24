@@ -444,7 +444,7 @@ Each display has 24 outlined squares, 12 on each side: 22 black, one blue and on
 
 **New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** A target always present, defined by a color given per block, with a report of a feature (gap position) instead of present or absent; set size fixed. The Guided Search variant is the nearest (target feature known before the display), but there the feature comes before each display, not for a block. The paired opposite-color item puts a salient competitor in the other field on every trial.
 
-The model differs from the base form on 4 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -456,7 +456,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | Respond under a rule | inferred | 2.2 Stimuli and Tasks: "responded on each trial whether the gap in the target color square was on the top or bottom."<br>Stimuli and Tasks, Simple visual search N2pc: "Participants pressed a button to indicate the location of the gap in the target square using the index finger (top gap) and middle finger (bottom gap) of the dominant hand." (source: supplement)<br>The participant reports where the gap is in the square of the target color under an instructed rule, and the answer depends only on the display just shown, which is Respond under a rule. |
-| Rule: *What competes with the correct response?* | no value fits | neighbouring items | stated | Stimuli and Tasks, Simple visual search N2pc: "Eleven of the items in each visual field were black and had either a left-side or right-side gap (randomly and independently determined)." (source: supplement)<br>Stimuli and Tasks, Simple visual search N2pc: "In addition, one blue square (x = 0.28, y = 0.33, 116 cd/m2) and one pink square (x = 0.35, y = 0.30, 118 cd/m2) with a gap on either the top or bottom (randomly and independently determined) were presented on each trial." (source: supplement)<br>Stimuli and Tasks, Simple visual search N2pc: "The pink item and blue item were always presented in opposite visual fields, with the location randomized across trials." (source: supplement)<br>README, Visual search: "one blue square and one pink square with a gap on either the top or bottom (randomly and independently determined) were presented on each trial." (source: dataset readme)<br>The black squares around the target have left or right gaps, which call for no response, since the buttons are for a top or a bottom gap; so the neighbouring items do not compete. What competes is the square of the other color: as salient as the target, it is always in the opposite visual field and has its own top or bottom gap, chosen independently, so on half the trials it calls for the other button. `neighbouring_items` (items next to the target) does not describe this, and no other value does; see not_in_vocabulary. |
+| Rule: *What competes with the correct response?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-salient-distractor">salient distractor</a>** | neighbouring items (differs) | stated | Stimuli and Tasks, Simple visual search N2pc: "Eleven of the items in each visual field were black and had either a left-side or right-side gap (randomly and independently determined)." (source: supplement)<br>Stimuli and Tasks, Simple visual search N2pc: "In addition, one blue square (x = 0.28, y = 0.33, 116 cd/m2) and one pink square (x = 0.35, y = 0.30, 118 cd/m2) with a gap on either the top or bottom (randomly and independently determined) were presented on each trial." (source: supplement)<br>Stimuli and Tasks, Simple visual search N2pc: "The pink item and blue item were always presented in opposite visual fields, with the location randomized across trials." (source: supplement)<br>README, Visual search: "one blue square and one pink square with a gap on either the top or bottom (randomly and independently determined) were presented on each trial." (source: dataset readme)<br>The square of the other color is as salient as the target, is always in the opposite visual field and has its own top or bottom gap, so on half the trials it calls for the other button. The black squares have left or right gaps, which call for no response, so the items around the target do not compete. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | none | inferred | No cue before each display; the target color is given for a block (see manipulations). |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | none | inferred | The answer depends on the display and the block's target color. |
 | Rule: *Must the player ever hold back?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (default) | always respond | stated | 2.2 Stimuli and Tasks: "Participants were given a target color of pink or blue at the beginning of a trial block, and responded on each trial whether the gap in the target color square was on the top or bottom."<br>Stimuli and Tasks, Simple visual search N2pc: "Participants pressed a button to indicate the location of the gap in the target square using the index finger (top gap) and middle finger (bottom gap) of the dominant hand." (source: supplement)<br>README, Visual search: "Participants pressed a button to indicate the location of the gap in the target square" (source: dataset readme)<br>The button is from the README. |
@@ -530,16 +530,6 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 40. Neurotypical young adults from the University of California, Davis community; 25 female, 15 male; mean age 21.5 (SD 2.87), range 18-30; native English competence and normal color perception. A participant was dropped from a task if accuracy was below 75%.
 
 **Recorded:** EEG, EOG
-
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| rule competitor | `salient_distractor` | A distractor elsewhere in the display, as salient as the target (here a square of the other pop-out color, in the opposite visual field), carries the response feature too and calls for a different response on some trials. `neighbouring_items` is for items next to the target, as in a flanker display. | Stimuli and Tasks, Simple visual search N2pc: "In addition, one blue square (x = 0.28, y = 0.33, 116 cd/m2) and one pink square (x = 0.35, y = 0.30, 118 cd/m2) with a gap on either the top or bottom (randomly and independently determined) were presented on each trial." (source: supplement)<br>Stimuli and Tasks, Simple visual search N2pc: "The pink item and blue item were always presented in opposite visual fields, with the location randomized across trials." (source: supplement) |
-
-### Game model limits
-
-What competes with the target is the square of the other color, as salient as the target and always in the opposite half of the display, with its own top or bottom gap, so on half the trials it calls for the other button. The model has no competitor value for this, since neighbouring items are the ones next to the target, and gives none (proposed value of the rule competitor: salient_distractor).
 
 ### Notes
 
@@ -666,8 +656,8 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - N170:   rule target_stimulus_rate: 'frequent', catalog 'rare'
 - N170:   facet task_io_device: ['computer_screen', 'handheld_controller'], catalog ['computer_screen', 'keys_or_buttons']
 - N170:   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['blocked_trials', 'fixed_time_trials']
-- N2pc: 1 answers have no value that fits
-- N2pc: 4 differences from the base form of hedtsk_visual_search
+- N2pc: 5 differences from the base form of hedtsk_visual_search
+- N2pc:   rule competitor: 'salient_distractor', catalog 'neighbouring_items'
 - N2pc:   rule rule_asks: 'classify', catalog 'detect'
 - N2pc:   facet stimulus_type: ['shapes'], catalog ['letters', 'shapes']
 - N2pc:   facet task_io_device: ['computer_screen', 'handheld_controller'], catalog ['computer_screen', 'keys_or_buttons']

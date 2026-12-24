@@ -1221,7 +1221,7 @@
             "adaptive_trials"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1239,7 +1239,7 @@
               "quote": "Each trial’s stimulation latency was drawn from the posterior distribution (truncated between 50 and 600 ms postcue) of the 50% threshold in the logistic function fit after the previous trial."
             }
           ],
-          "reasoning": "The participant starts each trial. The time of the pulse is set anew after every answer, which is what a staircase does, but no difficulty is adjusted and no performance is tracked: the procedure looks for the timing at which two answers are equally likely. So adaptive_trials is the nearest value."
+          "reasoning": "The participant starts each trial. The time of the pulse is set anew after every answer, aiming at the time at which the two answers are equally likely (adaptive_trials)."
         },
         "feedback": {
           "value": [],
@@ -1689,23 +1689,9 @@
             }
           ],
           "reasoning": "electrical is a current on the skin and neuromodulation acts on the brain or a nerve directly. Widening the definition of neuromodulation to muscles would do as well; imposed_movement says that the finger was moved but not by what kind of stimulus."
-        },
-        {
-          "part": "facet",
-          "name": "trial_structure",
-          "proposed": "adaptive_to_response_balance",
-          "description": "What is presented on a trial is set from the player's earlier answers so that two answers become equally likely, as in finding a point of subjective equality. No answer is right or wrong and no difficulty is tracked.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design",
-              "quote": "Stimulation timing was adjusted on a trial-by-trial basis using a Bayesian optimization procedure designed to apply EMS as close as possible to the stimulation latency at which subjects would report agency with 50% probability (Figs. 1c, 2)."
-            }
-          ],
-          "reasoning": "adaptive_trials speaks of difficulty that follows performance. Rewording it to say that a property of the trials follows the player's responses would cover both cases."
         }
       ],
-      "game_model_limits": "The model does not say that the participant's own answer, the press, is usually made for them by the stimulation; this is said only in the note of the answer and in the procedure. The rule on what is asked has one value, so it gives the judgment of the cause as the nearest value classify and leaves out that the press asks for detection. That the cause is judged from the participant's own experience, with nearly every press in fact caused by the stimulation, is not coded. The stimulus type and the trial structure are nearest values, for a current that drives a muscle and for a timing adjusted to balance two answers.",
+      "game_model_limits": "The model does not say that the participant's own answer, the press, is usually made for them by the stimulation; this is said only in the note of the answer and in the procedure. The rule on what is asked has one value, so it gives the judgment of the cause as the nearest value classify and leaves out that the press asks for detection. That the cause is judged from the participant's own experience, with nearly every press in fact caused by the stimulation, is not coded. The stimulus type is a nearest value, for a current that drives a muscle.",
       "notes": "Timing: the visual indicator was triggered 2-4 s, uniformly distributed, after trial start; stimulation latency was between 50 and 600 ms postcue; muscle actuation was a single biphasic pulse lasting 900 microseconds. The pulse was 400 microseconds positive and 400 microseconds negative, separated by 100 microseconds. The paper does not say how the judgment was entered, the wording of the instructions, the time between the press and the question, or what the participants were told about how often the stimulation would act. The analysis leaves out trials in which the press came before the stimulation, came more than 600 ms after the signal, or did not follow the pulse at the usual lag (30.8 trials per participant on average)."
     }
   ]

@@ -83,7 +83,7 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-eccentricity">eccentricity</a> | 4 (medial rectangles), 9 (lateral rectangles), from the inner edge to the fixation cross | degrees of visual angle | stated | Methods, Stimuli: "At a viewing distance of 70 cm, each individual white rectangle subtended a viewing angle of 2.5 £ 3.28 with an eccentricity of 48 for the medial and 98 for the lateral rectangles, respectively (distance between the inner edges of the elements to the central fixation cross)."<br>The degree signs are garbled in the extracted text (48 and 98 read as 4 and 9 degrees). |
 | <a href="../tasks/vocabulary.html#setting-spatial-separation">spatial separation</a> | adjacent positions (1+2, 3+4, within one hemifield) or positions one apart (1+3, 2+4, across the midline) | positions | inferred | Main text: "On separate blocks of trials, subjects were instructed verbally to attend to either the two left field positions ... the two right field positions ... or to two separated positions"<br>The paper gives the separation of the attended pair as positions, not in degrees. |
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 480 in 12 blocks of 40; 120 per attention condition | trials | stated | Methods, Experimental procedure: "The experiment consisted of 12 blocks of 40 trials each, resulting in 120 trials per experimental condition." |
-| `stimulus_size` | 2.5 x 3.2 (each rectangle) | degrees of visual angle | stated | Methods, Stimuli: "At a viewing distance of 70 cm, each individual white rectangle subtended a viewing angle of 2.5 £ 3.28 with an eccentricity of 48 for the medial and 98 for the lateral rectangles, respectively (distance between the inner edges of the elements to the central fixation cross)."<br>The extracted text reads 3.28 for 3.2 degrees. No setting of the vocabulary holds stimulus size; see not_in_vocabulary. |
+| <a href="../tasks/vocabulary.html#setting-stimulus-size">stimulus size</a> | 2.5 x 3.2 (each rectangle) | degrees of visual angle | stated | Methods, Stimuli: "At a viewing distance of 70 cm, each individual white rectangle subtended a viewing angle of 2.5 £ 3.28 with an eccentricity of 48 for the medial and 98 for the lateral rectangles, respectively (distance between the inner edges of the elements to the central fixation cross)."<br>The extracted text reads 3.28 for 3.2 degrees. |
 
 ### Procedure, manipulations and measurements
 
@@ -130,15 +130,9 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (30 scalp electrodes in an elastic cap, 250 Hz, d.c. to 50 Hz, re-referenced to averaged mastoids), Horizontal EOG (used to reject trials with lateral eye movements)
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| setting stimulus_size | `stimulus_size` | Size of a stimulus as shown, usually in degrees of visual angle: here 2.5 x 3.2 degrees per rectangle. target_size is the size of a zone the player must hit or stay within, not of a displayed item. Letter or face size in a search display would fall in it. No register candidate found. | Methods, Stimuli: "At a viewing distance of 70 cm, each individual white rectangle subtended a viewing angle of 2.5 £ 3.28 with an eccentricity of 48 for the medial and 98 for the lateral rectangles, respectively (distance between the inner edges of the elements to the central fixation cross)." |
-
 ### Game model limits
 
-The rule answers say that the symbols come as a rapid stream, but not that four streams run at once at four places and two of them are watched; that is only in the procedure. The length of the 3.06-s trial and the size of each rectangle, 2.5 by 3.2 degrees, have no setting in the vocabulary (proposed settings trial_duration and stimulus_size). That each flicker rate stays at one place is only in the procedure.
+The rule answers say that the symbols come as a rapid stream, but not that four streams run at once at four places and two of them are watched; that is only in the procedure. The length of the 3.06-s trial has no setting in the vocabulary (a proposed setting, trial_duration). That each flicker rate stays at one place is only in the procedure.
 
 ### Notes
 
@@ -148,7 +142,6 @@ Not stated in the paper: participants' ages, sex and handedness; the other four 
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Divided spatial attention to two of four symbol streams (SSVEP): not_in_vocabulary name 'stimulus_size' is not a name the vocabulary has for the part setting
 - Divided spatial attention to two of four symbol streams (SSVEP): 3 answers are still `assumed`
 - Divided spatial attention to two of four symbol streams (SSVEP): 5 differences from the base form of hedtsk_rapid_serial_visual_presentation
 - Divided spatial attention to two of four symbol streams (SSVEP):   rule response_demand: 'withhold_on_some', catalog 'always_respond'

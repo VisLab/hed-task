@@ -130,10 +130,10 @@ Every variation listed here also has, beyond the base form:
 ## Studies compared with this task
 
 - [Campbell et al. (2023)](../papers/campbell_2023_electrophysiological_markers_aberrant.md), Three-armed bandit task with alcohol and non-alcohol beverage stimuli (dataset label ThreeArmedBandit): new variant; 3 differences (draft model)
-- [Hajcak et al. (2005)](../papers/hajcak_2005_brain_potentials_associated.md), Door guessing task with reward-probability cues (Experiment 1): new task, compared with the base form; 6 differences (draft model)
-- [Hajcak et al. (2005)](../papers/hajcak_2005_brain_potentials_associated.md), Balloon guessing task with block-wise reward frequency (Experiment 2): new task, compared with the base form; 4 differences (draft model)
-- [Hajcak et al. (2006)](../papers/hajcak_2006_feedback_related_negativity.md), Four-door gambling task with four outcome values (Experiment 1): new task, compared with the base form; 5 differences (draft model)
-- [Hajcak et al. (2006)](../papers/hajcak_2006_feedback_related_negativity.md), Five-door gambling task with a break-even outcome (Experiment 2): new task, compared with the base form; 5 differences (draft model)
+- [Hajcak et al. (2005)](../papers/hajcak_2005_brain_potentials_associated.md), Door guessing task with reward-probability cues (Experiment 1): new task, compared with the base form; 8 differences (draft model)
+- [Hajcak et al. (2005)](../papers/hajcak_2005_brain_potentials_associated.md), Balloon guessing task with block-wise reward frequency (Experiment 2): new task, compared with the base form; 7 differences (draft model)
+- [Hajcak et al. (2006)](../papers/hajcak_2006_feedback_related_negativity.md), Four-door gambling task with four outcome values (Experiment 1): new task, compared with the base form; 7 differences (draft model)
+- [Hajcak et al. (2006)](../papers/hajcak_2006_feedback_related_negativity.md), Five-door gambling task with a break-even outcome (Experiment 2): new task, compared with the base form; 7 differences (draft model)
 - [Hassall et al. (2022)](../papers/hassall_2022_task_level_value.md), Casino slot-machine gambling task (low-, mid- and high-value casinos): new variant of the variant "Contextual Bandit"; 6 differences (draft model)
 
 ## Key references

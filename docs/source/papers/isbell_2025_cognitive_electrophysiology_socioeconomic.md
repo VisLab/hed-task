@@ -248,7 +248,7 @@ Each display has 24 small outlined squares, 12 on each side of the screen; one s
 
 **New variant of [Visual Search Task](../tasks/hedtsk_visual_search.md).** The target is always present, defined by a color given per block, and the participant reports a feature (gap position) instead of present or absent; set size is fixed. The paired square of the other color puts an equally salient competitor in the opposite field on every trial. The Guided Search variant is the nearest (target feature known before the display), but there the feature comes before each display, not for a block.
 
-The model differs from the base form on 4 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -260,7 +260,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-respond-to-rule">Respond under a rule</a> | Respond under a rule | inferred | Methods, EEG tasks, Simple visual search: "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."<br>Each display calls for a response under an instructed rule about the square of the target color; nothing has to be kept from earlier displays. |
-| Rule: *What competes with the correct response?* | no value fits | neighbouring items | inferred | Methods, EEG tasks, Simple visual search: "In each visual field, there were 11 black squares with a gap opening to the left or right side, determined randomly and independently."<br>Methods, EEG tasks, Simple visual search: "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."<br>Methods, EEG tasks, Simple visual search: "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials."<br>The black squares have left or right gaps, which call for no response since the buttons are for a top or a bottom gap. What competes is the square of the other color: as salient as the target, always in the opposite visual field, and with its own top or bottom gap, so on some trials it calls for the other button. `neighbouring_items` is for items next to the target; no value fits. See not_in_vocabulary. |
+| Rule: *What competes with the correct response?* | **<a href="../tasks/vocabulary.html#rule-respond-to-rule-competitor-salient-distractor">salient distractor</a>** | neighbouring items (differs) | inferred | Methods, EEG tasks, Simple visual search: "In each visual field, there were 11 black squares with a gap opening to the left or right side, determined randomly and independently."<br>Methods, EEG tasks, Simple visual search: "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."<br>Methods, EEG tasks, Simple visual search: "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials."<br>The square of the other color is as salient as the target, is always in the opposite visual field and has its own top or bottom gap, so on some of the trials it calls for the other button. The black squares have left or right gaps, which call for no response, so the items around the target do not compete. |
 | Rule: *Does a cue come before the target?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-cue-none">none</a> (default) | none | inferred | Methods, EEG tasks, Simple visual search: "At the beginning of each block, participants were given a target color (pink or blue)."<br>No cue comes before each display; the target color is given at the start of each block (see manipulations). |
 | Rule: *Is something held in mind to compare against?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-reference-none">none</a> (default) | none | inferred | The response depends on the display and the block's target color, which is part of the rule. |
 | Rule: *Must the player ever hold back?* | <a href="../tasks/vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a> (default) | always respond | stated | Methods, EEG tasks, Simple visual search: "Participants were instructed to indicate whether the target square had a top or bottom gap, using the “up” button press when the target had a top gap and the “down” button press when the target had a bottom gap, on the game controller."<br>Every display holds a target square, and one of two buttons is pressed for its gap. |
@@ -332,16 +332,6 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 72. 73 of the 127 young adults (18-30 years) had the chance to do the task; data are missing for 1, who disclosed color-blindness after the session started.
 
 **Recorded:** EEG, EOG
-
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| rule competitor | `salient_distractor` | A distractor elsewhere in the display, as conspicuous as the target and carrying the response feature, that calls for a different response on some trials; here the square of the other pop-out color in the opposite visual field. The class is defined by a competitor that is not adjacent to the target and is singled out by salience rather than by position; another member is a search display with two color singletons in which the participant reports the one of the instructed color (the ERP CORE N2pc task, Kappenman 2021). `neighbouring_items` is for items next to the target, as in a flanker display. No candidate in data/vocabulary_candidates.json is the same idea; the same gap was named for the ERP CORE paper model. | Methods, EEG tasks, Simple visual search: "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."<br>Methods, EEG tasks, Simple visual search: "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials." |
-
-### Game model limits
-
-What competes with the target is the square of the other color, as salient as the target and in the opposite half of the screen, with its own top or bottom gap, so that on some trials it calls for the other button. The model has no competitor value for this, since neighbouring items are the ones next to the target, and gives none (proposed value of the rule competitor: salient_distractor).
 
 ### Notes
 
@@ -464,8 +454,8 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Active visual oddball:   rule response_demand: 'always_respond', catalog 'withhold_on_some'
 - Active visual oddball:   facet trial_structure: ['blocked_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
 - Simple visual search: 1 answers are still `assumed`
-- Simple visual search: 1 answers have no value that fits
-- Simple visual search: 4 differences from the base form of hedtsk_visual_search
+- Simple visual search: 5 differences from the base form of hedtsk_visual_search
+- Simple visual search:   rule competitor: 'salient_distractor', catalog 'neighbouring_items'
 - Simple visual search:   rule rule_asks: 'classify', catalog 'detect'
 - Simple visual search:   facet stimulus_type: ['shapes'], catalog ['letters', 'shapes']
 - Simple visual search:   facet task_io_device: ['computer_screen', 'handheld_controller'], catalog ['computer_screen', 'keys_or_buttons']

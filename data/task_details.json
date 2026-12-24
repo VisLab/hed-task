@@ -3440,7 +3440,7 @@
           "study_and_test": "separate",
           "retention_interval": "seconds",
           "studied_material": "items",
-          "study_instruction": "remember_or_forget_by_cue",
+          "study_instruction": "remember_cued_subset",
           "study_job": "view",
           "test_form": "same_changed"
         },
@@ -33832,7 +33832,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "content_question"
         },
         "answers": [
           {
@@ -33868,9 +33868,6 @@
           "hed_reading",
           "hed_error_detection",
           "hed_conflict_monitoring"
-        ],
-        "candidates": [
-          "cand_study_then_test__test_form__content_question"
         ]
       },
       {
@@ -33886,7 +33883,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "content_question"
         },
         "answers": [
           {
@@ -33923,9 +33920,6 @@
           "hed_reading",
           "hed_error_detection",
           "hed_conflict_monitoring"
-        ],
-        "candidates": [
-          "cand_study_then_test__test_form__content_question"
         ]
       },
       {
@@ -33941,7 +33935,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "content_question"
         },
         "answers": [
           {
@@ -33976,9 +33970,6 @@
           "hed_semantic_processing",
           "hed_lexical_access",
           "hed_word_recognition"
-        ],
-        "candidates": [
-          "cand_study_then_test__test_form__content_question"
         ]
       },
       {
@@ -33994,7 +33985,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "content_question"
         },
         "answers": [
           {
@@ -34031,8 +34022,7 @@
           "hed_word_recognition"
         ],
         "candidates": [
-          "cand_uncaptured__self_paced_reading_task__cumulative_self_paced_reading",
-          "cand_study_then_test__test_form__content_question"
+          "cand_uncaptured__self_paced_reading_task__cumulative_self_paced_reading"
         ]
       },
       {
@@ -34048,7 +34038,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "content_question"
         },
         "answers": [
           {
@@ -34084,9 +34074,6 @@
           "hed_lexical_access",
           "hed_word_recognition",
           "hed_speech_perception"
-        ],
-        "candidates": [
-          "cand_study_then_test__test_form__content_question"
         ]
       }
     ],
@@ -35618,7 +35605,7 @@
           "study_and_test": "separate",
           "retention_interval": "seconds",
           "studied_material": "items",
-          "study_instruction": "remember_or_forget_by_cue",
+          "study_instruction": "remember_cued_subset",
           "study_job": "view",
           "test_form": "old_new"
         },
@@ -40538,7 +40525,7 @@
           "contingency_cue": "none",
           "contingency_stability": "drifting",
           "option_set": "two_stage",
-          "outcome_knowledge": "experienced",
+          "outcome_knowledge": "described_and_experienced",
           "tradeoff": "explore_vs_exploit"
         },
         "answers": [
@@ -40589,10 +40576,7 @@
             "trial_feedback"
           ]
         },
-        "material": "A pair of first-stage options leading by explained transition probabilities to second-stage pairs whose rewards must be learned.",
-        "candidates": [
-          "cand_choose_for_payoff__outcome_knowledge__mixed"
-        ]
+        "material": "A pair of first-stage options leading by explained transition probabilities to second-stage pairs whose rewards must be learned."
       }
     ],
     "source_task_numbers": [

@@ -448,10 +448,11 @@
         },
         "stimulus_type": {
           "value": [
-            "symbols"
+            "symbols",
+            "data_graphics"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -464,7 +465,7 @@
               "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
             }
           ],
-          "reasoning": "The stimuli are arrows, which symbols covers. After a correct response the participant sees a plot of the force of the response over time; no stimulus type says a graph or plot of data, so the fit of the facet is nearest and the gap is named under not_in_vocabulary."
+          "reasoning": "The stimuli are arrows (symbols). After a correct response the participant sees a plot of the force of the response over time (data_graphics)."
         },
         "emotional_aspect": {
           "value": [],
@@ -1033,23 +1034,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "facet",
-          "name": "stimulus_type",
-          "proposed": "data_displays",
-          "description": "A plot, chart, bar or gauge drawn from numbers, shown to the participant as information: here the force of the participant's own response plotted against time after each correct trial. Other tasks in the class: a bar showing accumulated earnings, a chart of past outcomes in a forecasting task. No candidate in data/vocabulary_candidates.json is this idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.3. Experimental design and procedure",
-              "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
-            }
-          ],
-          "reasoning": ""
         }
       ],
-      "game_model_limits": "The response is a press of the finger on a sensor that measures how hard it presses, and the force decides whether a press counts; the model can only name a hand grip as the nearest device (a proposed device value, force_sensor). After a correct press the participant sees a plot of the force against time, which the model can only call a symbol (a proposed stimulus value, data_displays).",
+      "game_model_limits": "The response is a press of the finger on a sensor that measures how hard it presses, and the force decides whether a press counts; the model can only name a hand grip as the nearest device (a proposed device value, force_sensor).",
       "notes": "Not stated in the paper: whether there was a response deadline or how long after the arrow a press could still count; what was shown after a successful no-go trial, when there was no press to plot; the instruction's wording beyond responding as quickly as possible, and whether the force bands were explained; how many practice trials there were; whether a fixation mark was shown; the exact durations of the short breaks between blocks; how many go-probability blocks of each kind each task had (seven blocks cannot split evenly). The citation's issue number (2) is not in the extracted text; the rest follows the paper. The force limits (2%, 25%, 50% of maximum voluntary force) are set per participant and per hand from the maximum force measured before the experiment; the setting rows give the percentages. Timing: stimulus duration 500 ms (arrow); between stimuli 500 ms (arrow offset to feedback onset); stimulus duration 500 ms (feedback display); between trials 3000 ms mean (2500-3500)."
     },
     {
@@ -1382,10 +1369,11 @@
         },
         "stimulus_type": {
           "value": [
-            "symbols"
+            "symbols",
+            "data_graphics"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1398,7 +1386,7 @@
               "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
             }
           ],
-          "reasoning": "The stimuli are arrows, which symbols covers. After a correct response the participant sees a plot of the force of the response over time; no stimulus type says a graph or plot of data, so the fit of the facet is nearest and the gap is named under not_in_vocabulary."
+          "reasoning": "The stimuli are arrows (symbols). After a correct response the participant sees a plot of the force of the response over time (data_graphics)."
         },
         "emotional_aspect": {
           "value": [],
@@ -2000,23 +1988,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "facet",
-          "name": "stimulus_type",
-          "proposed": "data_displays",
-          "description": "A plot, chart, bar or gauge drawn from numbers, shown to the participant as information: here the force of the participant's own response plotted against time after each correct trial. Other tasks in the class: a bar showing accumulated earnings, a chart of past outcomes in a forecasting task. No candidate in data/vocabulary_candidates.json is this idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.3. Experimental design and procedure",
-              "quote": "When a correct response was made always two axis where shown on the computer screen in which the force (y-axis) of their response was plotted as a function of time (x-axis) on the computer screen."
-            }
-          ],
-          "reasoning": ""
         }
       ],
-      "game_model_limits": "The response is a press of the finger on a sensor that measures how hard it presses, and the force decides which kind of press it was; the model can only name a hand grip as the nearest device (a proposed device value, force_sensor). After a correct press the participant sees a plot of the force against time, which the model can only call a symbol (a proposed stimulus value, data_displays).",
+      "game_model_limits": "The response is a press of the finger on a sensor that measures how hard it presses, and the force decides which kind of press it was; the model can only name a hand grip as the nearest device (a proposed device value, force_sensor).",
       "notes": "Not stated in the paper: whether there was a response deadline or how long after the arrow a press could still count; what was shown after a successful no-go trial, when there was no press to plot; the instruction's wording beyond responding as quickly as possible, and whether the force bands were explained; how many practice trials there were; whether a fixation mark was shown; the exact durations of the short breaks between blocks; how many go-probability blocks of each kind each task had (seven blocks cannot split evenly). The citation's issue number (2) is not in the extracted text; the rest follows the paper. The force limits (2%, 25%, 50% of maximum voluntary force) are set per participant and per hand from the maximum force measured before the experiment; the setting rows give the percentages. Timing: stimulus duration 500 ms (arrow); between stimuli 500 ms (arrow offset to feedback onset); stimulus duration 500 ms (feedback display); between trials 3000 ms mean (2500-3500)."
     }
   ]

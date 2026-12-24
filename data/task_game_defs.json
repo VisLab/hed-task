@@ -42,6 +42,10 @@
             {
               "value": "previous_rule",
               "definition": "The rule that was in force a moment ago still favours its own response."
+            },
+            {
+              "value": "salient_distractor",
+              "definition": "An item elsewhere in the display, as conspicuous as the target, calls for a different response (the square of the other colour in a search display with two colour singletons). Items next to the target are `neighbouring_items`; an item that calls for none of the responses is `distractor`."
             }
           ]
         },
@@ -357,6 +361,10 @@
             {
               "value": "items_with_context",
               "definition": "Items together with where or how each was presented."
+            },
+            {
+              "value": "continuous_episode",
+              "definition": "One continuous story, talk or film, taken in as a whole. Words, pictures or sentences presented one at a time are `items`."
             }
           ]
         },
@@ -372,6 +380,10 @@
             {
               "value": "remember_or_forget_by_cue",
               "definition": "A cue after each item or list says whether to remember it or forget it."
+            },
+            {
+              "value": "remember_cued_subset",
+              "definition": "A cue given before or with the material says which part of the material to take in and remember - by place, by a feature or by source - and the rest is to be ignored. A cue after an item that says whether to remember or forget that item is `remember_or_forget_by_cue`."
             }
           ]
         },
@@ -430,6 +442,10 @@
             {
               "value": "source_attribution",
               "definition": "Say where or how each item was studied."
+            },
+            {
+              "value": "content_question",
+              "definition": "Answer a question about the content of the material: what happened, what was said, who did what. The answer may be open, yes or no, or picked from alternatives. Picking the studied item from a set is `forced_choice`, and saying whether an item was studied is `old_new`."
             }
           ]
         }
@@ -553,6 +569,10 @@
             {
               "value": "stimulus_dependent",
               "definition": "Which option is right depends on the stimulus shown on the trial (the card's color, shape or number; the category of the stimulus)."
+            },
+            {
+              "value": "equivalent_options",
+              "definition": "Two or more options whose outcomes are hidden until one is chosen and come from one schedule whichever is chosen, so that no option can be learned to pay more (doors, balloons or cards to guess). Options whose payoffs differ and are learned are `k_hidden_outcome`."
             }
           ]
         },
@@ -568,6 +588,10 @@
             {
               "value": "described",
               "definition": "The player is told what each option pays before choosing."
+            },
+            {
+              "value": "described_and_experienced",
+              "definition": "The player is told part of what decides the payoffs (the amounts, or how options lead to outcomes) and learns the rest by choosing."
             }
           ]
         },
@@ -600,6 +624,10 @@
             {
               "value": "rule_learning",
               "definition": "Finding out from feedback which features of the stimulus decide which option is right."
+            },
+            {
+              "value": "none",
+              "definition": "Nothing is traded: the outcome does not depend on which option is chosen, and the design sets the outcome by a schedule (guessing which door hides the prize)."
             }
           ]
         }
@@ -1726,6 +1754,14 @@
     {
       "setting": "movement_amplitude",
       "definition": "How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length."
+    },
+    {
+      "setting": "stimulus_size",
+      "definition": "The size of a presented stimulus, as a visual angle or a physical extent. The size of a target to reach or of a zone to stay within is `target_size`."
+    },
+    {
+      "setting": "target_duration",
+      "definition": "The length of time the player is asked to produce, to reproduce or to judge other lengths of time against. The timing of the trial is given by the other duration settings."
     }
   ],
   "answers": {

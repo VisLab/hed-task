@@ -2473,10 +2473,11 @@
         },
         "feedback": {
           "value": [
-            "trial_feedback"
+            "trial_feedback",
+            "limit_warning"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -2489,7 +2490,7 @@
               "quote": "If a subject missed three consecutive targets, a short voice recording was played"
             }
           ],
-          "reasoning": "trial_feedback covers the smiley and sad faces; the voice warning after three misses in a row (Langer 2017) has no value. See not_in_vocabulary."
+          "reasoning": "The smiley and sad faces are trial_feedback. The voice that comes only after three misses in a row, stated by Langer 2017 only, is a limit_warning."
         },
         "experimental_environment": {
           "value": [],
@@ -2828,23 +2829,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "facet",
-          "name": "feedback",
-          "proposed": "streak_warning",
-          "description": "A message given only after a run of errors or misses, separate from feedback on each trial: here a voice after three misses in a row; a vigilance task that warns after several lapses would also fall here.",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "If a subject missed three consecutive targets, a short voice recording was played"
-            }
-          ],
-          "reasoning": "Stated by Langer 2017 only."
         }
       ],
-      "game_model_limits": "The participant must notice a change in a display that is always on and say which of two gratings got stronger in one response; the model can only say classify, the nearest value (proposed rule_asks value detect_and_classify). The voice warning after three misses in a row has no feedback value (proposed streak_warning).",
+      "game_model_limits": "The participant must notice a change in a display that is always on and say which of two gratings got stronger in one response; the model can only say classify, the nearest value (proposed rule_asks value detect_and_classify).",
       "notes": "Shirazi 2024 gives the display, the left-right identification, the speed instruction and the smiley or sad face; block counts, timing, contrasts, flicker rates and the voice warning are from Langer 2017. Shirazi does not say whether there was practice. Dataset file task-contrastChangeDetection_events.json lines 52-53 say the smiley is green and the sad face red, which neither paper states; line 64 gives the disk radius as 6 degrees, agreeing with Langer's outer radius. Timing: between trials 2.8, 4.4 or 6 s (inter-target interval); stimulus duration 2400 ms (1600 ramp up + 800 return) (contrast change); stimulus duration 400 ms (feedback face)."
     },
     {

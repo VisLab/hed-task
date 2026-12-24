@@ -292,9 +292,9 @@
           "reasoning": "The material is a recording of about 15 minutes and the question comes after it, so what is asked about was heard over minutes. That the test is announced (see game_type) is said in the list of answers."
         },
         "studied_material": {
-          "value": "items",
+          "value": "continuous_episode",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -302,7 +302,7 @@
               "quote": "All participants listened to 6, 7, 8, or 10 trials, each of approximately 15 min."
             }
           ],
-          "reasoning": "What is taken in is a continuous recording of natural speech of about 15 min, not single items; items is the nearest value. See not_in_vocabulary."
+          "reasoning": "What is taken in is one continuous recording of natural speech, a story or a podcast of about 15 min, and not single items."
         },
         "study_instruction": {
           "value": "remember_all",
@@ -336,9 +336,9 @@
           "reasoning": "The participant only listens to the recording; no judgment is made during it."
         },
         "test_form": {
-          "value": "",
+          "value": "content_question",
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -346,7 +346,7 @@
               "quote": "After each trial, a question about the stimulus content was asked to determine attention to and comprehension of all audio stimuli."
             }
           ],
-          "reasoning": "One question about the content of the recording follows each recording. The paper does not say whether it was open or multiple choice, so no value of test_form fits. See not_in_vocabulary."
+          "reasoning": "One question about the content of the recording follows each recording. The paper does not say whether the question was open or multiple choice."
         }
       },
       "answers": [
@@ -1113,37 +1113,8 @@
       "recording": [
         "EEG, BioSemi ActiveTwo, 64 active Ag-AgCl electrodes (10-20 system) plus two mastoid electrodes, 8192 Hz; triggers every second from the audio interface for alignment with the stimulus. A 3D scan of electrode positions (Polaris Krios) for every participant."
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "studied_material",
-          "proposed": "continuous_episode",
-          "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2.2 EEG",
-              "quote": "All participants listened to 6, 7, 8, or 10 trials, each of approximately 15 min."
-            }
-          ],
-          "reasoning": "The recordings are continuous speech of about 15 minutes each, heard as a whole."
-        },
-        {
-          "part": "rule",
-          "name": "test_form",
-          "proposed": "content_question",
-          "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2.2 EEG",
-              "quote": "After each trial, a question about the stimulus content was asked to determine attention to and comprehension of all audio stimuli."
-            }
-          ],
-          "reasoning": "One question about what the recording said; its form is not stated in the paper."
-        }
-      ],
-      "game_model_limits": "The material is continuous natural speech, said only as the nearest value items, and the test is one question about its content, for which no value of test_form fits. The paper says the questions only keep the participant attentive and are not analysed, and that the participant knew a question would follow is shown only by the dataset sidecar; what distinguishes the recordings (audiobook or podcast, noise, video of the speaker) is in the manipulations.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The paper says the questions only keep the participant attentive and are not analysed, and that the participant knew a question would follow is shown only by the dataset sidecar; what distinguishes the recordings (audiobook or podcast, noise, video of the speaker) is in the manipulations.",
       "notes": "Does a question follow each story? Yes: after every recording one question about its content was asked, so it is the test of the game and the one line of the list of answers - a single question after 15 minutes of listening, of which the paper says that it only made the participant pay attention and that the answers are not analysed. Not stated in the paper: the wording of the instruction beyond listening and keeping still, the form of the question (open or multiple choice) and the device used to answer it, whether participants knew a question would come, whether the question falls inside the EEG recording, the display used for the video, any fixation mark during audio-only recordings, and feedback. Table 2 shows three blocks of three stimuli (nine) while the text says 6, 7, 8 or 10 trials; the table is presumably a typical schedule. The task description and instructions in task-listeningActive_events.json were filled in by the NEMAR re-host conversion (dataset_description.json, GeneratedBy), not by the authors; they agree with the paper except that they call the video silent, which the paper does not say. Dataset differences from the paper: README.md line 7 (and the Notes of dataset_description.json) says the re-host covers 11 session types, shortstories01 and varyingStories01..10, while the paper (3.1 Raw Data) gives ses-varyingstoriesxx with xx = 01 to 09, that is 10 session folders. README.md line 9 lists 5 excluded participants; the paper says 11 participants' data (107 recordings) are under restricted access. README.md lines 47-51 list three listening recordings without enough triggers to align with the stimulus, which the paper does not mention."
     },
     {

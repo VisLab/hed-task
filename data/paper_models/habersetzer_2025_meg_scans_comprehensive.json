@@ -1760,9 +1760,9 @@
           "reasoning": "A part lasts about ten minutes, half of a story of about 20, so what is asked was heard up to minutes before; the paper does not give the delay itself."
         },
         "studied_material": {
-          "value": "items",
+          "value": "continuous_episode",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1775,7 +1775,7 @@
               "quote": "Each audiobook was divided into two parts for presentation."
             }
           ],
-          "reasoning": "What is taken in is one continuous story and not single items; items is the nearest value. See not_in_vocabulary."
+          "reasoning": "What is taken in is one continuous story, played in two parts, and not single items."
         },
         "study_instruction": {
           "value": "remember_all",
@@ -1803,9 +1803,9 @@
           "reasoning": "Listening is the only job; looking at the fixation cross is part of how the story is delivered."
         },
         "test_form": {
-          "value": "",
+          "value": "content_question",
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1813,7 +1813,7 @@
               "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
             }
           ],
-          "reasoning": "The test asks questions about the content of the story, and the paper does not say whether they were open or offered alternatives. No value means a question about content. See not_in_vocabulary."
+          "reasoning": "Three comprehension questions about the story follow each part. The paper does not say whether the questions were open or offered alternatives."
         }
       },
       "answers": [
@@ -2270,42 +2270,8 @@
       "recording": [
         "MEG, Elekta Neuromag Triux, 306 sensors (204 planar gradiometers, 102 magnetometers), 1000 Hz, online band-pass 0.1 to 330 Hz, seated upright at 68 degrees; with ECG, vertical and horizontal EOG and five head position indicator coils."
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "studied_material",
-          "proposed": "continuous_episode",
-          "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content and not whether a single item was met before.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Study Design, task-audiobook",
-              "quote": "Two German public-domain audiobooks were presented, each approximately 20 min in duration."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Study Design, task-audiobook",
-              "quote": "Each audiobook was divided into two parts for presentation."
-            }
-          ],
-          "reasoning": "A story part of about ten minutes is not a set of items, pairs or a sequence whose order must be kept."
-        },
-        {
-          "part": "rule",
-          "name": "test_form",
-          "proposed": "content_question",
-          "description": "The test is a question about the content of what was read, heard or watched, whether open or with alternatives.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Study Design, task-audiobook",
-              "quote": "After each audiobook part (i.e., after each block), subjects answered three comprehension questions."
-            }
-          ],
-          "reasoning": "Already in the candidates file as cand_study_then_test__test_form__content_question."
-        }
-      ],
-      "game_model_limits": "The story is said only by the nearest value, items, and no value of test_form means a question about content. The questions only accompany a listening task whose analysed measure is the brain response, and the game type gives them more weight than the paper does. The model does not say that the sweeps come before the story in the same recording.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The questions only accompany a listening task whose analysed measure is the brain response, and the game type gives them more weight than the paper does. The model does not say that the sweeps come before the story in the same recording.",
       "notes": "Timing: no times within a part are given; triggers were sent every second. Not stated in the paper: the instructions for listening, whether the questions were announced, their form, how they were put and answered, and which story came first. The listening level is the long-term level of the audiobooks. Sub-01 heard slightly modified preliminary versions of the audiobooks."
     }
   ]

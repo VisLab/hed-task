@@ -109,7 +109,7 @@ Every variation listed here also has, beyond the base form:
   - Some items in the study series are marked, for example by their color, as items to ignore. The participant remembers the others and says whether the probe was one of them, although some probes match an ignored item.
   - - Compares: Probes that match an ignored item against probes that match no item shown.
     - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
+    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-cued-subset">remember cued subset</a>
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
     - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>

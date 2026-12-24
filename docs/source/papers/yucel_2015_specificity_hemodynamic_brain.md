@@ -173,7 +173,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-somatic">somatic</a> | stated | Methods, Subjects and Experimental Design: "left thumb through electrodes with a 5 Hz electrical stimulator (Neurometer CPT, Neurotron, Baltimore, MD)" |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-pain">pain</a> | stated | Methods, Subjects and Experimental Design: "to determine current levels that elicited subjective ratings of 3/10 (innocuous) and 7/10 (noxious) from each subject."<br>The current is raised until it hurts at a rating of 7. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-stimulator">stimulator</a> | stated | Methods, Subjects and Experimental Design: "left thumb through electrodes with a 5 Hz electrical stimulator (Neurometer CPT, Neurotron, Baltimore, MD)"<br>The stimulus comes from an electrical stimulator with electrodes on the thumb, a stimulator. How the participant gave the rating (aloud, by button) is not stated. |
-| Facet: Trial structure | no value fits | stated | Methods, Subjects and Experimental Design: "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments"<br>An ascending series in fixed steps until the participant reports a level (method of limits). adaptive_trials is for difficulty that tracks performance in a staircase, which this is not. See not_in_vocabulary. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-graded-intensity-series">graded intensity series</a> | stated | Methods, Subjects and Experimental Design: "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments"<br>The current is raised in fixed steps until the participant reports a set pain level, which is the method of limits. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | stated | Methods, Subjects and Experimental Design: "Eleven healthy subjects were included in the study (right handed, male, 28 6 5 (mean 6 std) years old)."<br>Mean age 28, SD 5, as the extracted text reads. |
 
 ### Settings and material
@@ -219,12 +219,11 @@ The source says who links the process to the task: the **authors** of the paper,
 
 | Part of the model | Proposed | What it means | Evidence |
 |---|---|---|---|
-| facet trial_structure | `ascending_series` | Stimulus intensity is stepped in one direction in fixed steps until the participant reports a set level (method of limits); differs from a staircase, which reverses with the responses. | Methods, Subjects and Experimental Design: "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments" |
 | rule response_demand | `respond_when_level_reached` | The player gives one response at the moment a stimulus that is stepped or changing reaches a named level, and none before (ascending method of limits). Differs from withhold_on_some, where some stimuli call for a response and others for none by their kind. Another task in the class: a hearing threshold found by raising a tone until the listener reports hearing the tone. | Methods, Subjects and Experimental Design: "The electrical stimulus was increased from baseline (0.7 mA) by 0.05 mA increments, while the subjects were expected to specify when the electrical stimulus reaches to a pain level of 3" |
 
 ### Game model limits
 
-The rule answers do not say that the current is raised in steps of 0.05 mA from 0.7 mA until the participant says that the stimulus reaches a pain level of 3 and then of 7, so that one report ends each rise; that is only in the procedure and the settings. The vocabulary has no trial structure for an ascending series (proposed value of the facet trial_structure: ascending_series) and no response demand for one report given when a rising stimulus reaches a named level (proposed value: respond_when_level_reached).
+The rule answers do not say that the participant reports only when the rising current reaches a pain level of 3 and then of 7, so that one report ends each rise; that is only in the procedure. The vocabulary has no response demand for one report given when a rising stimulus reaches a named level (proposed value: respond_when_level_reached).
 
 ### Notes
 
@@ -237,4 +236,3 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Innocuous and noxious electrical stimulation of the left thumb: 1 answers are still `assumed`
 - Pain rating of rising electrical stimulation (current setting): 1 answers are still `assumed`
 - Pain rating of rising electrical stimulation (current setting): 1 answers use the nearest value
-- Pain rating of rising electrical stimulation (current setting): 1 answers have no value that fits

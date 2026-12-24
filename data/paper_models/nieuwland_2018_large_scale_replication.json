@@ -222,9 +222,9 @@
           "reasoning": "The participant reads each sentence as it is shown, one word at a time at a fixed rate; no judgment is made while reading."
         },
         "test_form": {
-          "value": "",
+          "value": "content_question",
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -232,7 +232,7 @@
               "quote": "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"
             }
           ],
-          "reasoning": "A yes/no question about the content of the sentence. old_new asks whether an item was studied, which this is not, so no value of test_form fits. See not_in_vocabulary."
+          "reasoning": "A yes/no question about the content of the sentence just read; the question does not ask whether the sentence was presented."
         }
       },
       "answers": [
@@ -778,23 +778,8 @@
       "recording": [
         "EEG from at least 32 electrodes at each of nine laboratories. Per the dataset README (not the paper): BioSemi, BrainVision and Neuroscan systems, 32 to 128 EEG channels, 250 to 2048 Hz."
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "test_form",
-          "proposed": "content_question",
-          "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design and materials",
-              "quote": "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"
-            }
-          ],
-          "reasoning": "Yes/no questions about the content of the sentence just read."
-        }
-      ],
-      "game_model_limits": "A yes/no question follows only one sentence in four and, as the study analyses the brain response to the article and noun, only keeps the reader attentive; the rules cannot say that the test is sparse or that it is secondary. The test is a question about content, for which no value of test_form fits. The share of question trials stays coded with proportion_congruent.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "A yes/no question follows only one sentence in four and, as the study analyses the brain response to the article and noun, only keeps the reader attentive; the rules cannot say that the test is sparse or that it is secondary. The share of question trials stays coded with proportion_congruent.",
       "notes": "Not stated in the paper: the order of the sentences within a list, whether practice trials were given, how the question was shown and how long the participant had to answer, any feedback, any fixation mark between sentences, and the inter-sentence interval. The comprehension questions were written new for this study because DeLong et al.'s were not available. Four labs had a 380 ms instead of 300 ms blank after the critical words by a programming error. The materials and per-lab details are in Supplementary file 1, which was not read. The cloze norms that define the manipulation came from a separate sentence-completion task done by other University of Edinburgh students (44 for article cloze, two lists of 30 for noun cloze), not by the EEG participants; it is not modeled because it is not part of the EEG session or the dataset. Dataset vs paper: no disagreement found for this task; the dataset README gives the same rate, list design and participant description as the paper, and participants.tsv has 356 rows with an included_in_paper flag for the 334 analysed. Timing: stimulus duration 200 ms (each word); between stimuli 300 ms; 380 after the critical article and noun in labs 1, 3, 5 and 8 by a programming error (blank between words)."
     },
     {

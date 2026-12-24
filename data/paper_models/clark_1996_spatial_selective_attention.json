@@ -702,7 +702,7 @@
               "quote": "present small dots placed at the corners of a box (2.4 o square) within which the circular stimuli were flashed."
             }
           ],
-          "reasoning": "The degree sign is garbled in the extracted text (2.3 ~, 2.4 o). No setting of the vocabulary holds the size of a shown stimulus; see not_in_vocabulary."
+          "reasoning": "The degree sign is garbled in the extracted text (2.3 ~, 2.4 o)."
         }
       ],
       "material": "Small white-on-dark circular checkerboards flashed one at a time at two marked locations in the upper left and upper right visual field: frequent standards and rare targets with slightly smaller checks and radius.",
@@ -1088,23 +1088,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "setting",
-          "name": "stimulus_size",
-          "proposed": "stimulus_size",
-          "description": "Size of a shown stimulus, usually in degrees of visual angle: here a checkerboard 2.3 degrees across with 35-arcmin checks. target_size is the size of a zone the player must hit or stay within, not of a displayed item. Letter size in a reading task would fall in it. The Mueller 2003 paper model proposed the same setting; no register candidate found.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "A circular checkerboard having a diameter of 2.3 ~ visual angle and a check size of 35' was used as the standard (90%) stimulus (Fig. 1)."
-            }
-          ],
-          "reasoning": ""
         }
       ],
-      "game_model_limits": "The flashes at the unattended side are of the same kind as the attended ones, targets included, and must not be answered. The model can only call them neighbouring items, which are next to the target at the same moment (a proposed value, ignored_channel_items). It also has no setting for the size of the checkerboard (a proposed setting, stimulus_size).",
+      "game_model_limits": "The flashes at the unattended side are of the same kind as the attended ones, targets included, and must not be answered. The model can only call them neighbouring items, which are next to the target at the same moment (a proposed value, ignored_channel_items).",
       "notes": "Not stated in the paper: the target radius and check size in numbers, the number of practice runs, the number of flashes per run, the response device, whether there was any feedback, the order of hands, and how the counterbalancing of attend-left and attend-right runs was arranged. The response window of 200-1000 ms is a scoring rule; whether participants were told of it is not said. Flashes within 1000 ms after or 500 ms before a target were dropped from the averages, and the ADJAR method removed the overlap of responses to successive flashes; these are analysis choices, not part of the task. The citation follows the paper (Journal of Cognitive Neuroscience 8:5, pp. 387-402, 1996). The text is from an old OCR: degree signs, fi ligatures and some letters are garbled, and quotations keep them. Timing: stimulus duration 50 ms; between stimuli about 100-400 ms (onsets 150-450 ms apart, varied at random); response deadline 1000 ms (presses 200-1000 ms after a target count as hits)."
     }
   ]

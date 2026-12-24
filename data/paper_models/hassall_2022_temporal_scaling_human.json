@@ -646,6 +646,20 @@
             }
           ],
           "reasoning": "The participants were paid 20 GBP at 10 GBP per hour of participation. The length of the recording itself is not given."
+        },
+        {
+          "setting": "target_duration",
+          "value": "0.8 (short), 1.65 (medium), 2.5 (long)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Production and Perception Tasks",
+              "quote": "The target interval was either short (0.8 s), medium (1.65 s), or long (2.5 s)."
+            }
+          ],
+          "reasoning": ""
         }
       ],
       "material": "One 400-Hz beep of 50 ms on each trial, and five evenly spaced beeps before each block that mark the target interval.",
@@ -850,23 +864,8 @@
       "recording": [
         "36 channels of EEG referenced to AFz, sampled at 1,000 Hz (CURRY 8 software): 31 electrodes of the 10-20 system, both mastoids, the outer canthi of both eyes and one below the right eye"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting",
-          "name": "target_duration",
-          "proposed": "target_duration",
-          "description": "The length of time the player is asked to produce or reproduce, or the standard against which the player judges other lengths of time: the interval of a time production, time reproduction, duration discrimination or peak-interval task. It is the content of the judgment, as set size is in a search, and not the timing of the trial.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Production and Perception Tasks",
-              "quote": "The target interval was either short (0.8 s), medium (1.65 s), or long (2.5 s)."
-            }
-          ],
-          "reasoning": "No candidate in the vocabulary register has this idea. It is not entered under settings because times within a trial are not settings (provisional). The paper model of Singh et al. 2023 proposes the same setting for its peak-interval task."
-        }
-      ],
-      "game_model_limits": "The length of the target interval, which is what the task is about, has no setting and is given only as a manipulation and in the notes (proposed: target_duration). The model says that a reference is held in mind, but not that it was given by five example tones before each block.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The model says that a reference is held in mind, but not that it was given by five example tones before each block.",
       "notes": "Timing: each beep lasts 50 ms; the target interval is 0.8, 1.65 or 2.5 s, given by five evenly spaced tones before each block of ten trials; feedback appears 400 to 600 ms after the response and stays for 1,000 ms; the on-time window starts at 100 ms on each side of the target. The paper's paragraph on data collection says that in the perception task the response time and the staircase window were recorded and in the production task the yes/no judgments; this is the wrong way round against its own procedure, and the ERP paragraph swaps response and probe in the same way. The procedure and Fig. 2 are followed here. Not stated: the response device and hand, how the beeps were played, any response deadline, practice, the time between trials, whether participants were told not to count, and how the three target intervals were spread over the blocks. The list of processes has motor timing but nothing for the perception of time. The paper also reanalyses two experiments published earlier by other groups, which have no task entry here: a prediction task (19 participants respond to a green disk that appears 700 or 1,300 ms after a white warning disk; before each trial flashing disks show the interval), whose raw data the paper places on Dryad, doi:10.5061/dryad.5vb8h; and a decision-making task (18 participants pick one of two snack foods within 1.25 s by a left or right button press, during simultaneous EEG and fMRI), whose raw data the paper places on OpenNeuro, ds002734."
     },
     {
@@ -1460,6 +1459,20 @@
             }
           ],
           "reasoning": "The steps say how far the intervals that do not match lie from the target. The exact values are in the supplement, which was not read."
+        },
+        {
+          "setting": "target_duration",
+          "value": "0.8 (short), 1.65 (medium), 2.5 (long)",
+          "unit": "s",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Production and Perception Tasks",
+              "quote": "The target interval was either short (0.8 s), medium (1.65 s), or long (2.5 s)."
+            }
+          ],
+          "reasoning": ""
         }
       ],
       "material": "Two 400-Hz beeps of 50 ms on each trial that mark an empty interval, and five evenly spaced beeps before each block that mark the target interval.",
@@ -1683,23 +1696,8 @@
       "recording": [
         "36 channels of EEG referenced to AFz, sampled at 1,000 Hz (CURRY 8 software): 31 electrodes of the 10-20 system, both mastoids, the outer canthi of both eyes and one below the right eye"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting",
-          "name": "target_duration",
-          "proposed": "target_duration",
-          "description": "The length of time the player is asked to produce or reproduce, or the standard against which the player judges other lengths of time: the interval of a time production, time reproduction, duration discrimination or peak-interval task. It is the content of the judgment, as set size is in a search, and not the timing of the trial.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Production and Perception Tasks",
-              "quote": "The target interval was either short (0.8 s), medium (1.65 s), or long (2.5 s)."
-            }
-          ],
-          "reasoning": "No candidate in the vocabulary register has this idea. It is not entered under settings because times within a trial are not settings (provisional). The paper model of Singh et al. 2023 proposes the same setting for its peak-interval task."
-        }
-      ],
-      "game_model_limits": "The length of the target interval, which is what the task is about, has no setting and is given only as a manipulation and in the notes (proposed: target_duration). The model says that a stimulus is compared with a reference held in mind, but not that a duration is what is compared, nor that the reference was given by five example tones before each block.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The model says that a stimulus is compared with a reference held in mind, but not that a duration is what is compared, nor that the reference was given by five example tones before each block.",
       "notes": "Timing: each beep lasts 50 ms; the target interval is 0.8, 1.65 or 2.5 s, given by five evenly spaced tones before each block of ten trials; there are five test intervals, very early to very late, each 25% longer than the next shorter one; when the question is asked and when feedback comes in this task are not stated (the 400 to 600 ms delay is given for production trials). The paper's paragraph on data collection says that in the perception task the response time and the staircase window were recorded and in the production task the yes/no judgments; this is the wrong way round against its own procedure, and the ERP paragraph swaps response and probe in the same way. The procedure and Fig. 2 are followed here. Not stated: the response device and hand, how the beeps were played, any response deadline, practice, the time between trials, whether participants were told not to count, and how the three target intervals were spread over the blocks. The list of processes has nothing for the perception of time. The paper also reanalyses two experiments published earlier by other groups, which have no task entry here: a prediction task (19 participants respond to a green disk that appears 700 or 1,300 ms after a white warning disk; before each trial flashing disks show the interval), whose raw data the paper places on Dryad, doi:10.5061/dryad.5vb8h; and a decision-making task (18 participants pick one of two snack foods within 1.25 s by a left or right button press, during simultaneous EEG and fMRI), whose raw data the paper places on OpenNeuro, ds002734."
     }
   ]

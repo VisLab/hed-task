@@ -786,9 +786,9 @@
           "reasoning": "Both doors draw from the same fixed set of 40 wins and 40 losses for the whole task, so what a door pays does not change."
         },
         "option_set": {
-          "value": "k_hidden_outcome",
+          "value": "equivalent_options",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -801,7 +801,7 @@
               "quote": "Outsmart the artificial intelligence ... to win money to purchase their starfighter"
             }
           ],
-          "reasoning": "Two doors whose outcomes are hidden until chosen. The participant is told to outsmart the computer, as if the doors could be learned, but both doors pay the same random draws, so there is nothing to learn. See not_in_vocabulary."
+          "reasoning": "Two doors whose outcomes are hidden until one is chosen. The participant is told to outsmart the computer, as if the doors could be learned, but both doors pay from the same random draws, so neither can be learned to pay more."
         },
         "outcome_knowledge": {
           "value": "experienced",
@@ -817,9 +817,9 @@
           "reasoning": "The outcome is seen only after the door is chosen; no payoffs are described beforehand."
         },
         "tradeoff": {
-          "value": "",
+          "value": "none",
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -827,7 +827,7 @@
               "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
             }
           ],
-          "reasoning": "The outcome is drawn at random without regard to the door, so nothing is traded against anything; none of the values applies. See not_in_vocabulary."
+          "reasoning": "The outcome is drawn at random from one set of wins and losses, so it does not depend on the door chosen and nothing is traded."
         }
       },
       "answers": [
@@ -1348,37 +1348,8 @@
         "EEG (64 channels, Brain Vision)",
         "VEOG and HEOG"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "option_set",
-          "proposed": "two_equivalent_options",
-          "description": "Two options whose outcomes are hidden and drawn from one random sequence whatever is chosen, so no option can be learned to be better (doors or card guessing tasks). k_hidden_outcome assumes the options' payoffs differ and are learned.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Exemplar tasks",
-              "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
-            }
-          ],
-          "reasoning": ""
-        },
-        {
-          "part": "rule",
-          "name": "tradeoff",
-          "proposed": "none_outcome_random",
-          "description": "Nothing is traded: the outcome does not depend on the choice. Used to elicit win and loss feedback rather than to study a decision.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Exemplar tasks",
-              "quote": "Participants then completed a simple two alternative forced choice gambling task where they chose one of two doors using left or right index finger triggers on a gamepad to receive a gambling outcome (random selections without replacement from a set of 40 wins of 75 credits and 40 losses of 60 credits)."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "Both doors draw their wins and losses from one random sequence, so nothing about them can be learned, although the participant is told to outsmart the computer. The model can only say that two doors have hidden outcomes (a proposed value, two_equivalent_options), and that nothing is traded against anything because the outcome does not depend on the choice (a proposed value, none_outcome_random).",
+      "not_in_vocabulary": [],
+      "game_model_limits": "Both doors draw their wins and losses from one random sequence, so nothing about them can be learned, although the participant is told to outsmart the computer.",
       "notes": "Not stated: what the door and outcome screens look like beyond Fig. 2A, what happened when no door was chosen within 4000 ms, whether a running total of credits was shown, whether the credits had any real value, and whether there was practice. The participant was told to outsmart the computer, so may have believed the doors could be learned; the paper does not say whether participants were debriefed. Timing: response deadline 4000 ms; stimulus duration 500 ms (outcome); between trials 1000 ms (fixation after the outcome)."
     },
     {

@@ -217,9 +217,9 @@
           "reasoning": "What is kept is a whole display of colored squares at their places, to be compared with a second display; a change is a new color at one place. items, single items such as words or pictures, is the closest value and the catalog's base form uses it, but it does not say that the array as a layout is the material. The register already has the idea as a candidate; see not_in_vocabulary."
         },
         "study_instruction": {
-          "value": "remember_or_forget_by_cue",
+          "value": "remember_cued_subset",
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -227,7 +227,7 @@
               "quote": "At the beginning of each trial, a central arrow cue instructed the subjects to remember the items in either the left or the right hemifield."
             }
           ],
-          "reasoning": "The arrow, shown before the array, says which half of the array to remember; the squares on the other side are to be left out. remember_or_forget_by_cue is defined for a cue after each item or list, so it is only the nearest value; the catalog uses it for the feature cue of the filtering variant in the same way. A value for a cue that selects the part of the material to remember is proposed in not_in_vocabulary."
+          "reasoning": "The arrow, shown before the array, says which half of the array to remember; the squares on the other side are to be left out."
         },
         "study_job": {
           "value": "view",
@@ -856,23 +856,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "rule",
-          "name": "study_instruction",
-          "proposed": "remember_cued_subset",
-          "description": "A cue given before or with the material says which part of it to remember - by place (a side, a location) or by a feature (a color) - and the rest is to be ignored. Defined by the selection of a subset at study, as against a remember/forget cue after the item. Other tasks in the class: Change Detection with Filtering (remember the red bars), the color-cued memorize/ignore letters of the modified Sternberg task (the Onton et al. 2005 paper model proposes the same value). No candidate in the register is the same idea.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods",
-              "quote": "At the beginning of each trial, a central arrow cue instructed the subjects to remember the items in either the left or the right hemifield."
-            }
-          ],
-          "reasoning": ""
         }
       ],
-      "game_model_limits": "What is held is a whole display of colored squares at their places, compared with a second display, and the model can only say it as items, the nearest value (proposed value of the rule studied_material: sample_array). The arrow before the display says which side to remember and which to leave out, which the model can only say as a cue to remember or forget, defined for a cue after the item (proposed value of the rule study_instruction: remember_cued_subset). One entry covers four experiments that differ only in the number of squares.",
+      "game_model_limits": "What is held is a whole display of colored squares at their places, compared with a second display, and the model can only say it as items, the nearest value (proposed value of the rule studied_material: sample_array). One entry covers four experiments that differ only in the number of squares.",
       "notes": "One task entry for the four experiments, because the task, the rules and the stimuli are the same and only the set sizes differ; each experiment is a session. The trial timeline (cue duration, cue-to-array interval, memory array duration, exact retention interval, test array duration, intertrial interval) is in Fig. 1a, which the extracted text does not contain; the text gives only 'one second later'. Not stated in the text: whether set sizes and cued sides were mixed or blocked and in what proportions; what a 'condition' is in '240 trials per condition'; whether the changed square was always on the cued side; whether participants were told to keep their eyes on the fixation cross (eye movements were grounds for rejecting a trial); practice, feedback, response deadline, speed or accuracy emphasis, payment; whether the same participants took part in several experiments; the display and response equipment; reference and filter settings (the paper points to its standard procedures, ref. 30). No supplementary information for this letter was saved. No dataset was used. Timing: study to test about 1 s (from the memory array to the test array)."
     }
   ]

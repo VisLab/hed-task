@@ -1,6 +1,6 @@
 | Game type | Rule question | Default answer | Other answers |
 |---|---|---|---|
-| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-competitor">What competes with the correct response?</a> | `none` | `neighbouring_items`, `irrelevant_dimension`, `distractor`, `noise_or_mask`, `preceding_prime`, `preceding_distractor`, `previous_rule` |
+| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-competitor">What competes with the correct response?</a> | `none` | `neighbouring_items`, `irrelevant_dimension`, `distractor`, `noise_or_mask`, `preceding_prime`, `preceding_distractor`, `previous_rule`, `salient_distractor` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-cue">Does a cue come before the target?</a> | `none` | `location_cue`, `incentive_cue`, `rule_cue`, `alerting_cue`, `demand_probability_cue`, `feature_cue` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-reference">Is something held in mind to compare against?</a> | `none` | `held_in_mind` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-response-demand">Must the player ever hold back?</a> | `always_respond` | `withhold_on_some`, `cancel_on_signal`, `covert_response`, `respond_opposite` |
@@ -13,17 +13,17 @@
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-interval-filler">What fills the interval?</a> | `nothing` | `distraction`, `interference_list`, `sleep` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-and-test">Are study and test separate?</a> | `separate` | `merged` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-retention-interval">How long is it held?</a> | `minutes` | `seconds`, `hours_or_days` |
-| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-studied-material">What is studied?</a> | `items` | `pairs`, `sequence_order`, `items_with_context` |
-| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-instruction">What is the player told to remember?</a> | `remember_all` | `remember_or_forget_by_cue` |
+| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-studied-material">What is studied?</a> | `items` | `pairs`, `sequence_order`, `items_with_context`, `continuous_episode` |
+| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-instruction">What is the player told to remember?</a> | `remember_all` | `remember_or_forget_by_cue`, `remember_cued_subset` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-study-job">What does the player do while studying?</a> | `view` | `incidental_judgment`, `self_reference_judgment` |
-| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-test-form">What form does the test take?</a> | `cued_recall` | `forced_choice`, `free_recall`, `serial_recall`, `old_new`, `old_new_remember_know`, `same_changed`, `source_attribution` |
+| Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-test-form">What form does the test take?</a> | `cued_recall` | `forced_choice`, `free_recall`, `serial_recall`, `old_new`, `old_new_remember_know`, `same_changed`, `source_attribution`, `content_question` |
 | Recall from life | <a href="tasks/vocabulary.html#rule-recall-from-life-what-is-recalled">What is the player asked to remember?</a> | `event` | `fact`, `event_or_fact` |
 | Recall from life | <a href="tasks/vocabulary.html#rule-recall-from-life-specific-event">Must the memory be of one particular event?</a> | `not_required` | `required` |
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-contingency-cue">Does a cue say which payoffs are in force?</a> | `none` | `per_trial_cue`, `change_signal` |
 | Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-contingency-stability">Does what pays change?</a> | `fixed` | `drifting`, `reversal`, `rule_shift` |
-| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-option-set">What are the options?</a> | `k_hidden_outcome` | `stimulus_pairs`, `two_described`, `one_option_with_stop`, `two_stage`, `stimulus_dependent` |
-| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-outcome-knowledge">How does the player learn what pays?</a> | `experienced` | `described` |
-| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-tradeoff">What is traded against what?</a> | `amount_vs_risk` | `amount_vs_effort`, `explore_vs_exploit`, `probability_learning`, `amount_vs_delay`, `rule_learning` |
+| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-option-set">What are the options?</a> | `k_hidden_outcome` | `stimulus_pairs`, `two_described`, `one_option_with_stop`, `two_stage`, `stimulus_dependent`, `equivalent_options` |
+| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-outcome-knowledge">How does the player learn what pays?</a> | `experienced` | `described`, `described_and_experienced` |
+| Choose for a payoff | <a href="tasks/vocabulary.html#rule-choose-for-payoff-tradeoff">What is traded against what?</a> | `amount_vs_risk` | `amount_vs_effort`, `explore_vs_exploit`, `probability_learning`, `amount_vs_delay`, `rule_learning`, `none` |
 | Play an economic game | <a href="tasks/vocabulary.html#rule-play-economic-game-exit-option">Can a player opt out?</a> | `none` | `available` |
 | Play an economic game | <a href="tasks/vocabulary.html#rule-play-economic-game-move-order">In what order?</a> | `sequential` | `simultaneous` |
 | Play an economic game | <a href="tasks/vocabulary.html#rule-play-economic-game-other-player-move">What does the other player decide?</a> | `same_choice` | `accept_or_reject`, `none` |

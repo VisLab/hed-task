@@ -63,7 +63,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What is studied?* | <a href="../tasks/vocabulary.html#rule-study-then-test-studied-material-items">items</a> (default) | inferred | Methods, Experimental design and materials: "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"<br>The material is single sentences, each read once and asked about on its own; items is the closest value and fits a sentence as a single item. |
 | Rule: *What is the player told to remember?* | <a href="../tasks/vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a> (default) | inferred | Methods, Procedure: "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."<br>The participant is told to read the sentences for comprehension; nothing is cued to be forgotten. The paper does not say to remember them. |
 | Rule: *What does the player do while studying?* | <a href="../tasks/vocabulary.html#rule-study-then-test-study-job-view">view</a> (default) | inferred | Methods, Procedure: "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."<br>The participant reads each sentence as it is shown, one word at a time at a fixed rate; no judgment is made while reading. |
-| Rule: *What form does the test take?* | no value fits | inferred | Methods, Experimental design and materials: "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"<br>A yes/no question about the content of the sentence. old_new asks whether an item was studied, which this is not, so no value of test_form fits. See not_in_vocabulary. |
+| Rule: *What form does the test take?* | <a href="../tasks/vocabulary.html#rule-study-then-test-test-form-content-question">content question</a> | inferred | Methods, Experimental design and materials: "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"<br>A yes/no question about the content of the sentence just read; the question does not ask whether the sentence was presented. |
 | Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *In what form is the answer given?* | <a href="../tasks/vocabulary.html#answer-form-categories">categories</a> | stated | Methods, Procedure: "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons."<br>Yes or no, by button. |
 | Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *How many categories or scale steps is the answer picked from?* | 2 | stated | Methods, Procedure: "Participants were instructed to read sentences for comprehension and answer yes/no comprehension questions by pressing hand-held buttons." |
 | Answer 1, <a href="../tasks/vocabulary.html#answer-label-game-answer">game answer</a>: *When is the answer asked?* | <a href="../tasks/vocabulary.html#answer-when-answer-later">answer later</a> | stated | Methods, Experimental design and materials: "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"<br>The question follows the sentence it is about. |
@@ -127,15 +127,9 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG from at least 32 electrodes at each of nine laboratories. Per the dataset README (not the paper): BioSemi, BrainVision and Neuroscan systems, 32 to 128 EEG channels, 250 to 2048 Hz.
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| rule test_form | `content_question` | The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied. | Methods, Experimental design and materials: "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"<br>Yes/no questions about the content of the sentence just read. |
-
 ### Game model limits
 
-A yes/no question follows only one sentence in four and, as the study analyses the brain response to the article and noun, only keeps the reader attentive; the rules cannot say that the test is sparse or that it is secondary. The test is a question about content, for which no value of test_form fits. The share of question trials stays coded with proportion_congruent.
+A yes/no question follows only one sentence in four and, as the study analyses the brain response to the article and noun, only keeps the reader attentive; the rules cannot say that the test is sparse or that it is secondary. The share of question trials stays coded with proportion_congruent.
 
 ### Notes
 
@@ -226,4 +220,3 @@ Not stated in the paper: the instruction for this part (the reading-for-comprehe
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Sentence reading with comprehension questions (DeLong replication; dataset label delong): 1 answers are still `assumed`
-- Sentence reading with comprehension questions (DeLong replication; dataset label delong): 1 answers have no value that fits

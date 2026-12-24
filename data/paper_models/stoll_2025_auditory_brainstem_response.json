@@ -215,7 +215,7 @@
             "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
           }
         ],
-        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_test when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction (nearest, see not_in_vocabulary)."
+        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_test when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction."
       },
       "rules": {
         "cycles": {
@@ -271,9 +271,9 @@
           "reasoning": "Each trial lasts 64 seconds and the questions come at its end, so the material is held for seconds to a minute. The test is announced (see game_type)."
         },
         "studied_material": {
-          "value": "items",
+          "value": "continuous_episode",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -281,12 +281,12 @@
               "quote": "with each stimulus played twice (once attended, once ignored)"
             }
           ],
-          "reasoning": "What is taken in is a 64-s stretch of a continuous story, not single items; items is the nearest value. See not_in_vocabulary."
+          "reasoning": "What is taken in is one continuous audiobook, heard in stretches of 64 s that follow one another as the story does; the test asks about the story and not about single items."
         },
         "study_instruction": {
-          "value": "remember_all",
+          "value": "remember_cued_subset",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -294,7 +294,7 @@
               "quote": "At the beginning of each trial, subjects were instructed to attend to either the male or female speaker."
             }
           ],
-          "reasoning": "The participant is told on each trial to attend to one of two stories heard at once, and not to the other. remember_all, told to remember everything presented, is the nearest value: it does not say that only one source is to be taken in. This is the one place where the rule answers say the instruction. See not_in_vocabulary."
+          "reasoning": "Before each trial the participant is told which of two stories heard at once to follow, by the narrator, and the other story is to be ignored. That the followed story is to be remembered is inferred from the comprehension questions after every trial."
         },
         "study_job": {
           "value": "view",
@@ -310,9 +310,9 @@
           "reasoning": "The participant only listens to the cued story; no judgment is made while it plays."
         },
         "test_form": {
-          "value": "forced_choice",
+          "value": "content_question",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -320,7 +320,7 @@
               "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
             }
           ],
-          "reasoning": "Multiple-choice questions about the story follow each trial. forced_choice is the nearest value: the alternatives are answers about the story, not studied items. See not_in_vocabulary."
+          "reasoning": "Two multiple-choice comprehension questions follow each trial. The alternatives are answers about the story, not studied items."
         }
       },
       "answers": [
@@ -955,51 +955,8 @@
         "EEG (32 active channels for cortical responses; passive FCz-to-earlobe channels for subcortical responses; 25 kHz)",
         "Eardrum electrode (14 of 28 subjects)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "studied_material",
-          "proposed": "continuous_episode",
-          "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
-              "quote": "with each stimulus played twice (once attended, once ignored)"
-            }
-          ],
-          "reasoning": "Stretches of continuous audiobook speech are heard as a whole."
-        },
-        {
-          "part": "rule",
-          "name": "study_instruction",
-          "proposed": "attend_cued_source",
-          "description": "The player is cued on each trial to take in only one of several sources heard or shown at the same time (one talker of two, one story of two), and the later test is about that source only; study_instruction has no value for taking in one source out of several.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 1, Experimental design",
-              "quote": "At the beginning of each trial, subjects were instructed to attend to either the male or female speaker."
-            }
-          ],
-          "reasoning": "On each trial the participant is told which of two stories to follow."
-        },
-        {
-          "part": "rule",
-          "name": "test_form",
-          "proposed": "content_question",
-          "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 1, Experimental design",
-              "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
-            }
-          ],
-          "reasoning": "Multiple-choice questions about the story that follows each trial."
-        }
-      ],
-      "game_model_limits": "Two stories play at once and the participant is cued to follow one; the rules say this only through study_instruction, with the nearest value remember_all and a proposed value. The paper does not say which story the questions are about, and says they only keep the participant engaged and are not analysed; the material is continuous speech and the test a question about content, said through the nearest values items and forced_choice.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The paper does not say which story the questions are about, and says they only keep the participant engaged and are not analysed.",
       "notes": "Not stated in the paper: the wording of the instructions, how the multiple-choice answers were given and how many options each had, the comprehension scores themselves, practice trials, and the exact order of audiometry, electrode placement, the click check and the task. The comprehension questions serve to keep the participant engaged and are not analysed. Dataset differences: the README (README.md:30) lists 12 subjects with the eardrum electrode, where the paper says 14 had it in place and 2 were excluded from the CAP analysis; the 12 listed are presumably those analysed (a guess). participants.tsv (lines 26-53) agrees with the paper: 28 subjects, 9 male, ages 18-38. Timing: stimulus duration 64 s (1 s fade in and out; the last 4 s repeated at the start of the next trial) per trial."
     },
     {
@@ -1039,7 +996,7 @@
             "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
           }
         ],
-        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_test when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction (nearest, see not_in_vocabulary). The design is that of the diotic experiment with one story in each ear and three questions instead of two."
+        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_test when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction. The design is that of the diotic experiment with one story in each ear and three questions instead of two."
       },
       "rules": {
         "cycles": {
@@ -1095,9 +1052,9 @@
           "reasoning": "Each trial lasts 64 seconds and the questions come at its end, so the material is held for seconds to a minute. The test is announced (see game_type)."
         },
         "studied_material": {
-          "value": "items",
+          "value": "continuous_episode",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1105,12 +1062,12 @@
               "quote": "with each stimulus played twice (once attended, once ignored)"
             }
           ],
-          "reasoning": "What is taken in is a 64-s stretch of a continuous story, not single items; items is the nearest value. See not_in_vocabulary."
+          "reasoning": "What is taken in is one continuous audiobook, heard in stretches of 64 s that follow one another as the story does; the test asks about the story and not about single items."
         },
         "study_instruction": {
-          "value": "remember_all",
+          "value": "remember_cued_subset",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1118,7 +1075,7 @@
               "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial. Subjects also responded to three questions instead of two."
             }
           ],
-          "reasoning": "The participant is told on each trial to attend to one of two stories heard at once, and not to the other. remember_all, told to remember everything presented, is the nearest value: it does not say that only one source is to be taken in. This is the one place where the rule answers say the instruction. See not_in_vocabulary."
+          "reasoning": "Before each trial the participant is told which of two stories heard at once to follow, by the story name, the narrator's sex and the side, and the other story is to be ignored. That the followed story is to be remembered is inferred from the questions after every trial."
         },
         "study_job": {
           "value": "view",
@@ -1134,9 +1091,9 @@
           "reasoning": "The participant only listens to the cued story; no judgment is made while it plays."
         },
         "test_form": {
-          "value": "forced_choice",
+          "value": "content_question",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1144,7 +1101,7 @@
               "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial. Subjects also responded to three questions instead of two."
             }
           ],
-          "reasoning": "Multiple-choice questions about the story follow each trial. forced_choice is the nearest value: the alternatives are answers about the story, not studied items. See not_in_vocabulary. The paper does not give the form of the three questions of this experiment; it says the design was the same as Experiment 1."
+          "reasoning": "Three questions about the story follow each trial. The paper does not give the form of the three questions of this experiment; the paper says the design was the same as in Experiment 1, where the questions were multiple-choice comprehension questions."
         }
       },
       "answers": [
@@ -1739,51 +1696,8 @@
       "recording": [
         "EEG (passive FCz to left earlobe, ground Fpz, 10 kHz; cortical responses also reported, S3 Fig)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "studied_material",
-          "proposed": "continuous_episode",
-          "description": "One continuous story, talk or film is taken in as a whole, and the test asks about its content (what happened, what was said) and not whether a single item was seen before. items describes single words or pictures.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Selective attention impacts cortical but not subcortical encoding of speech",
-              "quote": "with each stimulus played twice (once attended, once ignored)"
-            }
-          ],
-          "reasoning": "Stretches of continuous audiobook speech are heard as a whole."
-        },
-        {
-          "part": "rule",
-          "name": "study_instruction",
-          "proposed": "attend_cued_source",
-          "description": "The player is cued on each trial to take in only one of several sources heard or shown at the same time (one talker of two, one story of two), and the later test is about that source only; study_instruction has no value for taking in one source out of several.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 2, Experimental design",
-              "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial. Subjects also responded to three questions instead of two."
-            }
-          ],
-          "reasoning": "On each trial the participant is told which of two stories to follow."
-        },
-        {
-          "part": "rule",
-          "name": "test_form",
-          "proposed": "content_question",
-          "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 2, Experimental design",
-              "quote": "Because of this, subjects were also given a directional cue (in addition to the speaker sex and story name) to instruct them which story should be attended on each trial. Subjects also responded to three questions instead of two."
-            }
-          ],
-          "reasoning": "Multiple-choice questions about the story that follows each trial."
-        }
-      ],
-      "game_model_limits": "Two stories play at once and the participant is cued to follow one; the rules say this only through study_instruction, with the nearest value remember_all and a proposed value. The paper does not say which story the questions are about, and says they only keep the participant engaged and are not analysed; the material is continuous speech and the test a question about content, said through the nearest values items and forced_choice. That the two stories come one to each ear is in the procedure, not in the rules.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The paper does not say which story the questions are about, and says they only keep the participant engaged and are not analysed. That the two stories come one to each ear is in the procedure, not in the rules.",
       "notes": "Not stated in the paper: the stimulus level (taken from the dataset README), the earphones, what the questions were about, and the form of the cue on the screen. That each segment is played twice, once attended and once ignored, is not said directly but is implied by \"The same trial order was used\" (the Table 1 order of Experiment 1 plays every segment twice). The feedback and the break every 12 trials are carried over from Experiment 1 by the statement that the design was the same. The paper's EEG section for this experiment names only the passive FCz channel and one preamplifier, yet cortical responses are reported (S3 Fig). Dataset differences: README.md:38 says 25 subjects, the paper 24 (participants.tsv lines 2-25 list 24, sub-dichotic02 to 25); README.md:41 says the stimuli were presented diotically, the paper dichotically; README.md:52-54 puts the inverting electrode on the earlobe with the side counterbalanced across subjects and ground on the forehead, the paper on the left earlobe with ground at Fpz; README.md:50 says a 32-channel active montage was recorded, the paper's EEG section mentions only the passive electrodes. participants.tsv gives age 0 and sex U for every dichotic subject (README.md:46-48 says the records no longer exist). Timing: stimulus duration 64 s (1 s fade in and out; the last 4 s repeated at the start of the next trial) per trial."
     },
     {

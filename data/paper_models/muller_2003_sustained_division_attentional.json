@@ -654,7 +654,7 @@
               "quote": "At a viewing distance of 70 cm, each individual white rectangle subtended a viewing angle of 2.5 £ 3.28 with an eccentricity of 48 for the medial and 98 for the lateral rectangles, respectively (distance between the inner edges of the elements to the central fixation cross)."
             }
           ],
-          "reasoning": "The extracted text reads 3.28 for 3.2 degrees. No setting of the vocabulary holds stimulus size; see not_in_vocabulary."
+          "reasoning": "The extracted text reads 3.28 for 3.2 degrees."
         }
       ],
       "material": "Four white rectangles (2.5 x 3.2 degrees) on a dark background along the horizontal midline at 4 and 9 degrees either side of a central white cross, flickering at 15.2, 8.7, 20.3 and 12.2 Hz, each overlaid with a red symbol from a set of five, the target being the digit 8.",
@@ -986,23 +986,8 @@
         "EEG (30 scalp electrodes in an elastic cap, 250 Hz, d.c. to 50 Hz, re-referenced to averaged mastoids)",
         "Horizontal EOG (used to reject trials with lateral eye movements)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "setting",
-          "name": "stimulus_size",
-          "proposed": "stimulus_size",
-          "description": "Size of a stimulus as shown, usually in degrees of visual angle: here 2.5 x 3.2 degrees per rectangle. target_size is the size of a zone the player must hit or stay within, not of a displayed item. Letter or face size in a search display would fall in it. No register candidate found.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "At a viewing distance of 70 cm, each individual white rectangle subtended a viewing angle of 2.5 £ 3.28 with an eccentricity of 48 for the medial and 98 for the lateral rectangles, respectively (distance between the inner edges of the elements to the central fixation cross)."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "The rule answers say that the symbols come as a rapid stream, but not that four streams run at once at four places and two of them are watched; that is only in the procedure. The length of the 3.06-s trial and the size of each rectangle, 2.5 by 3.2 degrees, have no setting in the vocabulary (proposed settings trial_duration and stimulus_size). That each flicker rate stays at one place is only in the procedure.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The rule answers say that the symbols come as a rapid stream, but not that four streams run at once at four places and two of them are watched; that is only in the procedure. The length of the 3.06-s trial has no setting in the vocabulary (a proposed setting, trial_duration). That each flicker rate stays at one place is only in the procedure.",
       "notes": "Not stated in the paper: participants' ages, sex and handedness; the other four symbols (only the target 8 is named, in the Fig. 1 caption); the length of the intertrial interval and how trials were started; practice; the exact instruction (speed or accuracy, whether single targets were to be ignored, which is inferred from the false-alarm scoring); the response box; payment. A Methods supplement is not referred to in the text read. Each flicker frequency stays at one position, so position and frequency are confounded by design. About 30% of trials were rejected for artefacts and eye movements. The issue number 6946 of the citation is not in the extracted text; volume, pages and date are. Timing: stimulus duration 16.45 ms (one 'on' frame per flicker cycle of a rectangle); stimulus duration 180.95 ms (each symbol array; 181 in the main text); response deadline 1000 ms (presses 250-1000 ms after target-pair onset count as detections); trial duration 3060 ms."
     }
   ]

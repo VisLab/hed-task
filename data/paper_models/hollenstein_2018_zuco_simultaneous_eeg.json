@@ -1067,9 +1067,9 @@
           "reasoning": "The participant only reads each sentence at their own pace and presses a key to go on."
         },
         "test_form": {
-          "value": "forced_choice",
+          "value": "content_question",
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1082,7 +1082,7 @@
               "quote": "Who was his childhood hero? 1) Superman 2) Spiderman 3) Batman"
             }
           ],
-          "reasoning": "A multiple-choice question about the content of the previous sentence, answered with a number key (the example has three answers). forced_choice is the nearest value: the alternatives are answers about the content, not studied items. See not_in_vocabulary."
+          "reasoning": "A multiple-choice question about the content of the previous sentence, answered with a number key (the example has three answers). The alternatives are answers about the content, not studied items."
         }
       },
       "answers": [
@@ -1641,23 +1641,8 @@
         "EEG (128 channels, EGI Geodesic Hydrocel, 500 Hz)",
         "eye tracking (EyeLink 1000 Plus, 500 Hz, eye position and pupil size)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "test_form",
-          "proposed": "content_question",
-          "description": "The test is a question about the content of the material (what happened, who did what), with open, yes/no or multiple-choice answers, and not a choice of the studied item or a judgment of whether an item was studied.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task 2: Normal reading (Wikipedia)",
-              "quote": "The control condition for this task consisted of multiple-choice questions about the content of the previous sentence (68 sentences were followed by a question)."
-            }
-          ],
-          "reasoning": "Multiple-choice questions about the content of the sentence just read."
-        }
-      ],
-      "game_model_limits": "The questions follow only 68 of the 300 sentences and the paper calls them a control condition; the rules cannot say that the test is sparse and runs through the reading, and the test is a question about content, said only as the nearest value forced_choice. That questions come is shown by the instruction screen and a general statement, not by a sentence telling the participant to remember.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The questions follow only 68 of the 300 sentences and the paper calls them a control condition; the rules cannot say that the test is sparse and runs through the reading. That questions come is shown by the instruction screen and a general statement, not by a sentence telling the participant to remember.",
       "notes": "Not stated: how the 68 questioned sentences were chosen, the number of answer options for every question (both examples have three), feedback, payment. The Materials section says 650 sentences were selected for normal reading and that 300 were used; Table 3 also gives 300 for Task 2, and the Task 2 section gives only the 68 questioned sentences. 48 sentences appear in both Task 2 and Task 3."
     },
     {

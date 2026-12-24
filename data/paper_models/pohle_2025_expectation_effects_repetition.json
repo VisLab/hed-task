@@ -468,10 +468,11 @@
         },
         "trial_structure": {
           "value": [
-            "interleaved_trials"
+            "interleaved_trials",
+            "graded_intensity_series"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -481,10 +482,15 @@
             {
               "source": "paper",
               "where": "Materials and Methods, Stimuli",
+              "quote": "This part ended when a trial was rated as 90 or higher or the maximum temperature was reached."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
               "quote": "(with the order of applied temperatures shufﬂed)"
             }
           ],
-          "reasoning": "In the second part the ten temperatures are mixed trial by trial. In the first part the temperature rises in set steps until a rating of 90 or the maximum is reached, for which there is no value: adaptive_trials is for difficulty that tracks performance. See not_in_vocabulary. Whether the program or the participant set the pace is not stated."
+          "reasoning": "In the first part the temperature rises in set steps until a rating of 90 or the maximum is reached (graded_intensity_series); in the second part the ten temperatures are mixed trial by trial (interleaved_trials). Whether the program or the participant set the pace is not stated."
         },
         "feedback": {
           "value": [],
@@ -769,28 +775,8 @@
         "description": "The 58 healthy volunteers who were invited (33 females, mean age 26.3 years, range 18-35 years). Fifteen of them did not go on because of their ratings: they found 53 degrees C too painful or 59 degrees C not painful."
       },
       "recording": [],
-      "not_in_vocabulary": [
-        {
-          "part": "facet",
-          "name": "trial_structure",
-          "proposed": "graded_intensity_series",
-          "description": "Stimulus intensity is stepped in fixed order in one direction, each stimulus judged, until a criterion level or a limit is reached. It differs from adaptive_trials, where each step depends on the last response. The paper models miltner_1999_coherence_gamma_band (same proposed name) and yucel_2015_specificity_hemodynamic_brain (as ascending_series) have the same idea, so this is a third use; no candidate in data/vocabulary_candidates.json names it.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Stimuli",
-              "quote": "In the ﬁrst part of the calibration procedure, the temperature was increased for each trial (from a minimum of 40\u0014C to a maximum of 59\u0014C, with steps of 2\u0014C for temperatures below 50\u0014C and increments of 1\u0014C for temperatures above) and participants rated their sensation."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Stimuli",
-              "quote": "This part ended when a trial was rated as 90 or higher or the maximum temperature was reached."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "The model does not say that the temperature rises from trial to trial in the first part until a rating of 90 is given (proposed value of the facet trial_structure: graded_intensity_series). It does not say that one rating stands for the average of two stimuli, except in a note, or that the ratings set the temperature of the tasks that follow.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The model does not say that one rating stands for the average of two stimuli, except in a note, or that the ratings set the temperature of the tasks that follow.",
       "notes": "Not stated in the paper: how the scale was shown and marked, how long the participant had for the rating, the interval between trials, and the instructions. The figure of the experiment (Fig. 1A) names the calibration as two steps and does not show a calibration trial. No recording of the calibration is described. Timing: stimulus duration 125 ms; interstimulus interval of 1 s between the two stimuli of a trial."
     },
     {

@@ -1508,9 +1508,9 @@
       },
       "rules": {
         "competitor": {
-          "value": "",
+          "value": "salient_distractor",
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "isbell_2025",
@@ -1528,7 +1528,7 @@
               "quote": "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials."
             }
           ],
-          "reasoning": "The black squares have left or right gaps, which call for no response since the buttons are for a top or a bottom gap. What competes is the square of the other color: as salient as the target, always in the opposite visual field, and with its own top or bottom gap, so on some trials it calls for the other button. `neighbouring_items` is for items next to the target; no value fits. See not_in_vocabulary."
+          "reasoning": "The square of the other color is as salient as the target, is always in the opposite visual field and has its own top or bottom gap, so on some of the trials it calls for the other button. The black squares have left or right gaps, which call for no response, so the items around the target do not compete."
         },
         "cue": {
           "value": "none",
@@ -2235,28 +2235,8 @@
         "EEG",
         "EOG"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "rule",
-          "name": "competitor",
-          "proposed": "salient_distractor",
-          "description": "A distractor elsewhere in the display, as conspicuous as the target and carrying the response feature, that calls for a different response on some trials; here the square of the other pop-out color in the opposite visual field. The class is defined by a competitor that is not adjacent to the target and is singled out by salience rather than by position; another member is a search display with two color singletons in which the participant reports the one of the instructed color (the ERP CORE N2pc task, Kappenman 2021). `neighbouring_items` is for items next to the target, as in a flanker display. No candidate in data/vocabulary_candidates.json is the same idea; the same gap was named for the ERP CORE paper model.",
-          "evidence": [
-            {
-              "source": "isbell_2025",
-              "where": "Methods, EEG tasks, Simple visual search",
-              "quote": "In addition, either 1 blue (x = 0.28, y = 0.33, 116 cd/m2) or 1 pink square (x = 0.35, y = 0.30, 118 cd/m2), with a gap on either the top or the bottom, was presented in each visual field."
-            },
-            {
-              "source": "isbell_2025",
-              "where": "Methods, EEG tasks, Simple visual search",
-              "quote": "The blue and pink squares were always presented in opposite visual fields. Their location was randomized across trials."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "What competes with the target is the square of the other color, as salient as the target and in the opposite half of the screen, with its own top or bottom gap, so that on some trials it calls for the other button. The model has no competitor value for this, since neighbouring items are the ones next to the target, and gives none (proposed value of the rule competitor: salient_distractor).",
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
       "notes": "This paper does not describe this task. participants.tsv of the dataset (column EEG_Tasks) lists it for participants of the COCOA project whose sessions fall in this paper's data collection period, and the same laboratory's data descriptor (Isbell et al. 2025) describes it and says the dataset adds it to the tasks of this paper; it is modeled from the descriptor, so every quotation is from there. Not stated in the descriptor: how the target color is shown at the start of a block, the eccentricity of the squares, the response deadline, any instruction about speed or accuracy, feedback, and practice. With 8 blocks and each color the target with probability .5, each color is presumably the target for 4 blocks (computed, not stated). The descriptor warns that saccades toward the target are present for some participants. Dataset: participants.tsv line 44 (sub-043) notes 'Did not complete VS.'; line 36 (sub-035) notes major drift in FL and VS. No dataset file contradicts the descriptor on this task. The viewing distance is 65 cm in the 2025 data descriptor and 95 cm in Isbell 2024, whose collection period these recordings fall in; which one applied to these participants is not known. Sizes are given in degrees of visual angle in both papers, so the settings do not depend on it. Timing: stimulus duration 500 ms; between trials 900-1100 ms."
     },
     {

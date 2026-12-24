@@ -73,7 +73,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a> | inferred | Methods, Calibration: "In this task the vehicle was moving down a straight highway at a constant speed (computer controlled) in the rightmost lane."<br>Methods, Calibration: "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."<br>A rendered highway seen from the driver's seat is a scene; rumble-strip noise is a machine-like sound. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-vehicle-controls">vehicle controls</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | inferred | Methods, Calibration: "that utilized steering wheel and foot pedal controls"<br>Methods, Driving: "Current vehicle speed was indicated by a digital speedometer at the bottom of the screen."<br>The driver steers with a steering wheel, which vehicle_controls covers; the pedals were present but the speed was computer controlled, which the rule controlled_dimensions records. The kind of screen is not stated; the driving task's description mentions 'the screen', and computer_screen is inferred. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | inferred | Methods, Calibration: "The calibration task consisted of a single 15 min block and was designed for the acquisition of EEG baseline activity."<br>Methods, Calibration: "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."<br>Methods, Behavioral measures: "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."<br>One unbroken 15-minute drive with the vehicle state logged throughout. There are no trials, so interleaved_trials does not apply; left and right perturbations are mixed at random within the drive, which is recorded under manipulations. |
-| Facet: Feedback | no value fits | stated | Methods, Calibration: "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."<br>The paper calls the rumble-strip noise feedback, but it comes only when the car drifts far beyond the road edge; it is not trial, block or continuous feedback. See not_in_vocabulary. |
+| Facet: Feedback | <a href="../tasks/vocabulary.html#facet-feedback-limit-warning">limit warning</a> | stated | Methods, Calibration: "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."<br>The paper calls the rumble-strip noise feedback, and the noise comes only when the car drifts far beyond the road edge. |
 | Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a> | stated | Methods, Calibration: "The simulated environment was minimal and included no traffic or scenery in order to induce boredom and task fatigue."<br>A simulated highway shown on a screen, which the participant is driven along and steers on. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | stated | Methods: "They ranged in age from 21 to 57"<br>Ages 21 to 57 span the young-adult and adult ranges; no version for a clinical group is described. |
 
@@ -122,15 +122,9 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (256 scalp electrodes, BioSemi Active Two, 1024 Hz), EOG (outer canthus, above and below the right eye)
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| facet feedback | `limit_warning` | A signal given only when control crosses a limit, such as rumble-strip noise when a simulated vehicle leaves the road. It is not right-or-wrong after each trial, not a score after a run, and not a display updated all the time. | Methods, Calibration: "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)." |
-
 ### Game model limits
 
-The rumble-strip noise comes only when the car has drifted far beyond the edge of the road, which is not feedback on each trial, on a block or all the time, so the model gives no feedback value for it (proposed value of the facet feedback: limit_warning). The rule answers also do not say how strong the pushes are or how often they come, which is only in the settings.
+The rule answers do not say how strong the pushes are or how often they come, which is only in the settings.
 
 ### Notes
 
@@ -175,7 +169,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a> | inferred | Methods, Driving: "Current vehicle speed was indicated by a digital speedometer at the bottom of the screen."<br>Methods, Driving: "Speed limit signs were posted at regular intervals with values of either 25 or 45 miles per hour."<br>Methods, Calibration: "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."<br>A rendered highway (scenes); the digital speedometer and the values on the speed-limit signs (numbers); rumble-strip noise (nonvocal_sounds), inferred from the calibration task. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-vehicle-controls">vehicle controls</a>, <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | inferred | Methods, Driving: "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."<br>Methods, Driving: "Current vehicle speed was indicated by a digital speedometer at the bottom of the screen."<br>Methods, Calibration: "that utilized steering wheel and foot pedal controls"<br>A steering wheel and accelerator and brake pedals are stated, which vehicle_controls covers; the paper says only 'the screen', so computer_screen is inferred. |
 | Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a> | inferred | Methods, Driving: "The driving task consisted of 6 blocks of 10 min each with breaks of approximately one minute between blocks."<br>Methods, Behavioral measures: "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."<br>Methods, Calibration: "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."<br>Each 10-minute block is an unbroken drive with the vehicle state logged throughout; there are no trials, so interleaved_trials does not apply; left and right perturbations and the two speed limits vary within the drive, which is recorded under manipulations. The blocks do not hold different conditions, so blocked_trials is not given. |
-| Facet: Feedback | no value fits | inferred | Methods, Calibration: "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."<br>Methods, Driving: "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."<br>The rumble-strip noise of the calibration task is taken to apply. The speedometer shows the controlled state, not how well the participant is doing against a target. See not_in_vocabulary. |
+| Facet: Feedback | <a href="../tasks/vocabulary.html#facet-feedback-limit-warning">limit warning</a> | inferred | Methods, Calibration: "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."<br>Methods, Driving: "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."<br>The rumble-strip noise of the calibration task, which comes only when the car drifts far beyond the road edge, is taken to apply. The speedometer shows the controlled state, not how well the participant is doing against a target. |
 | Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a> | stated | Methods, Driving: "Again, the simulated environment was minimal and included no traffic or scenery."<br>The same simulated highway, shown on a screen, which the participant drives along. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | stated | Methods: "They ranged in age from 21 to 57"<br>Ages 21 to 57 span the young-adult and adult ranges; no version for a clinical group is described. |
 
@@ -226,15 +220,9 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** EEG (256 scalp electrodes, BioSemi Active Two, 1024 Hz; analysed as a 32-channel montage of neighbourhood averages), EOG (outer canthus, above and below the right eye), Vehicle state from the simulator, 100 Hz
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| facet feedback | `limit_warning` | A signal given only when control crosses a limit, such as rumble-strip noise when a simulated vehicle leaves the road. It is not right-or-wrong after each trial, not a score after a run, and not a display updated all the time. | Methods, Calibration: "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)." |
-
 ### Game model limits
 
-The rumble-strip noise is taken over from the calibration task and comes only when the car has drifted far beyond the edge of the road, which is not feedback on each trial, on a block or all the time, so the model gives no feedback value for it (proposed value of the facet feedback: limit_warning). The speedometer shows the state that is controlled and not how well the participant does against a target.
+The speedometer shows the state that is controlled and not how well the participant does against a target.
 
 ### Notes
 
@@ -354,11 +342,9 @@ Not stated: the response device (only 'a button'), any feedback, any emphasis on
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Calibration driving task (dataset BCIT Calibration Driving, label Drive): 1 answers have no value that fits
 - Driving task (dataset BCIT Baseline Driving, label DriveWithSpeedChange): answer 1: options is empty; the form 'ordered_scale' has a number of them
 - Driving task (dataset BCIT Baseline Driving, label DriveWithSpeedChange): answer 2: options is empty; the form 'ordered_scale' has a number of them
 - Driving task (dataset BCIT Baseline Driving, label DriveWithSpeedChange): 2 answers are still `assumed`
-- Driving task (dataset BCIT Baseline Driving, label DriveWithSpeedChange): 1 answers have no value that fits
 - RSVP image triage task: answer 2: options is empty; the form 'ordered_scale' has a number of them
 - RSVP image triage task: answer 3: options is empty; the form 'ordered_scale' has a number of them
 - RSVP image triage task: 3 answers are still `assumed`

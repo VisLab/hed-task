@@ -202,7 +202,7 @@ class TestGames(PaperModelTestCase):
 
     def test_a_game_of_a_named_variant_is_found(self):
         entry = self.entry_from("hedtsk_sternberg_item_recognition")
-        entry["rules"]["study_instruction"]["value"] = "remember_or_forget_by_cue"
+        entry["rules"]["study_instruction"]["value"] = "remember_cued_subset"
         found = paper_models.compare_game(self.vocab, entry)
         self.assertEqual(found["same_as"], ["hedvar_sternberg_item_recognition__sternberg_with_ignored_items"])
 

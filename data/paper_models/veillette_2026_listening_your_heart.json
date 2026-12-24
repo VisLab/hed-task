@@ -530,7 +530,7 @@
             "adaptive_trials"
           ],
           "basis": "stated",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -548,7 +548,7 @@
               "quote": "it picked as the next A tone frequency that at which it was most uncertain about 34 how the par\\cipant would response"
             }
           ],
-          "reasoning": "The two timing conditions are assigned to trials at random. The tone frequency is set after each trial from the answers so far; the fit is nearest because the procedure keeps the sequence ambiguous and does not track difficulty. Whether the next trial waits for the answer is not said."
+          "reasoning": "The two timing conditions are assigned to trials at random. The tone frequency is set after each trial from the answers so far, to keep the two answers about equally likely (adaptive_trials). Whether the next trial waits for the answer is not said."
         },
         "feedback": {
           "value": [],
@@ -886,25 +886,6 @@
         },
         {
           "part": "facet",
-          "name": "trial_structure",
-          "proposed": "adaptive_to_response_balance",
-          "description": "What is presented on a trial is set from the participant's earlier answers so that the two possible answers stay about equally likely. No answer is right or wrong, so no difficulty and no level of performance is tracked. Finding the point at which two answers are equally likely, and keeping an ambiguous stimulus ambiguous, both fall in it. Widening adaptive_trials from difficulty to any stimulus property set from the participant's answers would cover it.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
-              "quote": "the frequency of the A tones was assigned on a trial-by- 30 trial basis by a Bayesian adap\\ve QUEST+ rou\\ne"
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
-              "quote": "it picked as the next A tone frequency that at which it was most uncertain about 34 how the par\\cipant would response"
-            }
-          ],
-          "reasoning": "The method is that of an adaptive threshold procedure, but there is no difficulty to change."
-        },
-        {
-          "part": "facet",
           "name": "task_io_device",
           "proposed": "physiological_recording",
           "description": "Equipment that records a bodily signal the task depends on, such as the heartbeat: here the electrocardiogram is read while the task runs and each detected beat sets when the tones sound. It is cand_facet__task_io_device__physiological_recording of data/vocabulary_candidates.json.",
@@ -918,7 +899,7 @@
           "reasoning": "Without the recording the tones could not be placed in the heart cycle, so the equipment is part of the delivery and not only a measure."
         }
       ],
-      "game_model_limits": "The model says that the participant classifies a sequence, but not that the sequence supports either answer and that the report is of a percept (proposed value of rule_asks: report_percept). It does not say that each tone is timed by the participant's own heartbeat, which is the comparison the study makes; that is only under the manipulations and the proposed device value. It also does not say that the frequency is adapted to keep the percept ambiguous rather than to track performance.",
+      "game_model_limits": "The model says that the participant classifies a sequence, but not that the sequence supports either answer and that the report is of a percept (proposed value of rule_asks: report_percept). It does not say that each tone is timed by the participant's own heartbeat, which is the comparison the study makes; that is only under the manipulations and the proposed device value.",
       "notes": "Not stated: the wording of the instructions, how the answer was given and on what device, any deadline, what starts the next trial, practice, breaks, and what the participant looked at. Timing: sequences last 10 seconds; for each trial tone durations are 1/8 and interstimulus intervals 1/4 of the median inter-beat interval (IBI) of the 10 preceding heart beats; low tones begin about 1/6 of the IBI after an R-peak in the systole condition and at the opposite phase in the diastole condition. The paper also ran 1000 simulated trials of each condition in a computational model; they are not a task. Datasets: the data statement of the paper names OpenNeuro ds007949 (version 1.0.0) only and does not mention ds007895. The two datasets have the same name and authors, and their participants.tsv files list the same 22 participants with the same age, sex, handedness and remarks, so they look like two uploads of one study (inferred; neither the paper nor the dataset files say so) and should not be pooled as different people. The paper does not give the task labels."
     },
     {

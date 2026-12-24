@@ -297,7 +297,7 @@ class TestPaperChecker(PaperTestCase):
         for part, name, noted in (
             ("rule", "cue", False),
             ("rule", "movement", True),  # a rule of another game type
-            ("setting", "stimulus_size", True),
+            ("setting", "no_such_setting", True),
             ("answer", "when", False),
             ("phases", "", False),
             ("facet", "", True),

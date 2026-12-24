@@ -1115,10 +1115,11 @@
         },
         "trial_structure": {
           "value": [
-            "deadline_trials"
+            "deadline_trials",
+            "graded_intensity_series"
           ],
           "basis": "inferred",
-          "fit": "nearest",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1141,7 +1142,7 @@
               "quote": "Brief hesitation was disregarded if the patient answered before stimulation offset."
             }
           ],
-          "reasoning": "Stimulation intensity is raised stepwise at a site until a response or an after-discharge appears, which is set by the clinicians' observation rather than by a fixed schedule or by the patient; no trial_structure value describes this, and the pacing of trials is not stated, so none is given. The nearest value, adaptive_trials, is for difficulty that follows the participant's scored performance, which is not quite what happens here. An answer counted only within the stimulation train of up to 5 s, which is deadline_trials; the stepwise escalation still has no value."
+          "reasoning": "The intensity is raised stepwise from 3 mA up to 9 mA until the investigators observe a clinical response or an after-discharge (graded_intensity_series). An answer counts only within the stimulation train of up to 5 s (deadline_trials); the pacing of trials is not stated."
         },
         "feedback": {
           "value": [],
@@ -1448,23 +1449,8 @@
       "recording": [
         "Observed symptoms at each stimulated site, assessed at the bedside by at least two investigators including a neuropsychologist; iEEG was monitored for after-discharges"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet",
-          "name": "trial_structure",
-          "proposed": "escalating_intensity",
-          "description": "The intensity of the stimulation at a site is raised step by step until the examiners observe a clinical response or an after-discharge; the steps follow the clinicians' observation, not a fixed schedule or a scored response.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.8, Electrical stimulation mapping",
-              "quote": "The stimulus intensity was initially set at 3 mA and increased stepwise up to 9 mA until investigators observed a clinical response or after-discharge."
-            }
-          ],
-          "reasoning": "adaptive_trials is the closest value, an ascending staircase, but it is defined by the participant's performance; here the clinicians decide on the step from what they observe, including after-discharges that are not performance at all."
-        }
-      ],
-      "game_model_limits": "The game model says what the patient was asked to do, answer a question aloud; the point of the procedure, finding which cortical sites disrupt the answer when stimulated, is said only by the stimulus type neuromodulation and the manipulations. The clinicians' stepwise raising of intensity is not a trial structure the vocabulary names, so trial_structure is empty with fit none and the gap is named under not_in_vocabulary.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The game model says what the patient was asked to do, answer a question aloud; the point of the procedure, finding which cortical sites disrupt the answer when stimulated, is said only by the stimulus type neuromodulation and the manipulations.",
       "notes": "Coded from the paper's description of routine clinical mapping (Methods 2.8, citing Nakai et al., 2017); the details may be in that reference, which was not read. That the neuropsychologist spoke the questions during mapping is inferred from the definition of the auditory hallucination symptom (an alteration in the neuropsychologist's voice); the paper does not state it directly. The paper does not say how many trials or sites each patient had, the pacing, or whether answers were recorded. The paper's abstract says all 106 patients underwent stimulation mapping. This procedure is not in dataset on005545, whose files hold the naming task only. Timing: stimulus duration 0.3 ms (one pulse); response deadline up to 5 s (the stimulation train, within which a relevant answer counted)."
     }
   ]

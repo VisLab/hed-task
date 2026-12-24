@@ -56,6 +56,7 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-competitor-preceding-prime"></span>`preceding_prime` | An item shown just before the target favours one response. |
 | <span id="rule-respond-to-rule-competitor-preceding-distractor"></span>`preceding_distractor` | An item shown just before the target, which the player must ignore, calls for none of the responses but can draw attention away (a masked threat word). |
 | <span id="rule-respond-to-rule-competitor-previous-rule"></span>`previous_rule` | The rule that was in force a moment ago still favours its own response. |
+| <span id="rule-respond-to-rule-competitor-salient-distractor"></span>`salient_distractor` | An item elsewhere in the display, as conspicuous as the target, calls for a different response (the square of the other colour in a search display with two colour singletons). Items next to the target are `neighbouring_items`; an item that calls for none of the responses is `distractor`. |
 
 <span id="rule-respond-to-rule-cue"></span>**Does a cue come before the target?** Rule `cue`, default `none`.
 
@@ -178,6 +179,7 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-studied-material-pairs"></span>`pairs` | Pairs of items to be linked. |
 | <span id="rule-study-then-test-studied-material-sequence-order"></span>`sequence_order` | A sequence whose order must be kept. |
 | <span id="rule-study-then-test-studied-material-items-with-context"></span>`items_with_context` | Items together with where or how each was presented. |
+| <span id="rule-study-then-test-studied-material-continuous-episode"></span>`continuous_episode` | One continuous story, talk or film, taken in as a whole. Words, pictures or sentences presented one at a time are `items`. |
 
 <span id="rule-study-then-test-study-instruction"></span>**What is the player told to remember?** Rule `study_instruction`, default `remember_all`.
 
@@ -185,6 +187,7 @@ Rules of the game type `study_then_test`.
 |---|---|
 | <span id="rule-study-then-test-study-instruction-remember-all"></span>`remember_all` | The player is told to remember everything presented. |
 | <span id="rule-study-then-test-study-instruction-remember-or-forget-by-cue"></span>`remember_or_forget_by_cue` | A cue after each item or list says whether to remember it or forget it. |
+| <span id="rule-study-then-test-study-instruction-remember-cued-subset"></span>`remember_cued_subset` | A cue given before or with the material says which part of the material to take in and remember - by place, by a feature or by source - and the rest is to be ignored. A cue after an item that says whether to remember or forget that item is `remember_or_forget_by_cue`. |
 
 <span id="rule-study-then-test-study-job"></span>**What does the player do while studying?** Rule `study_job`, default `view`.
 
@@ -206,6 +209,7 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-test-form-old-new-remember-know"></span>`old_new_remember_know` | Say whether each item was studied and, if so, whether it is remembered or only known. |
 | <span id="rule-study-then-test-test-form-same-changed"></span>`same_changed` | Say whether a display is the same as the one studied or has changed. |
 | <span id="rule-study-then-test-test-form-source-attribution"></span>`source_attribution` | Say where or how each item was studied. |
+| <span id="rule-study-then-test-test-form-content-question"></span>`content_question` | Answer a question about the content of the material: what happened, what was said, who did what. The answer may be open, yes or no, or picked from alternatives. Picking the studied item from a set is `forced_choice`, and saying whether an item was studied is `old_new`. |
 
 ### Recall from life
 
@@ -257,6 +261,7 @@ Rules of the game type `choose_for_payoff`.
 | <span id="rule-choose-for-payoff-option-set-one-option-with-stop"></span>`one_option_with_stop` | One option to keep taking until the player chooses to stop (pumping a balloon). |
 | <span id="rule-choose-for-payoff-option-set-two-stage"></span>`two_stage` | A first choice leads, with fixed probabilities, to one of several second-stage choices, and only the second choice pays; the value of the first depends on where it usually leads. |
 | <span id="rule-choose-for-payoff-option-set-stimulus-dependent"></span>`stimulus_dependent` | Which option is right depends on the stimulus shown on the trial (the card's color, shape or number; the category of the stimulus). |
+| <span id="rule-choose-for-payoff-option-set-equivalent-options"></span>`equivalent_options` | Two or more options whose outcomes are hidden until one is chosen and come from one schedule whichever is chosen, so that no option can be learned to pay more (doors, balloons or cards to guess). Options whose payoffs differ and are learned are `k_hidden_outcome`. |
 
 <span id="rule-choose-for-payoff-outcome-knowledge"></span>**How does the player learn what pays?** Rule `outcome_knowledge`, default `experienced`.
 
@@ -264,6 +269,7 @@ Rules of the game type `choose_for_payoff`.
 |---|---|
 | <span id="rule-choose-for-payoff-outcome-knowledge-experienced"></span>`experienced` | The player learns what an option pays by choosing it and seeing the outcome. |
 | <span id="rule-choose-for-payoff-outcome-knowledge-described"></span>`described` | The player is told what each option pays before choosing. |
+| <span id="rule-choose-for-payoff-outcome-knowledge-described-and-experienced"></span>`described_and_experienced` | The player is told part of what decides the payoffs (the amounts, or how options lead to outcomes) and learns the rest by choosing. |
 
 <span id="rule-choose-for-payoff-tradeoff"></span>**What is traded against what?** Rule `tradeoff`, default `amount_vs_risk`.
 
@@ -275,6 +281,7 @@ Rules of the game type `choose_for_payoff`.
 | <span id="rule-choose-for-payoff-tradeoff-probability-learning"></span>`probability_learning` | Learning which option pays most often. |
 | <span id="rule-choose-for-payoff-tradeoff-amount-vs-delay"></span>`amount_vs_delay` | A bigger reward against a longer wait. |
 | <span id="rule-choose-for-payoff-tradeoff-rule-learning"></span>`rule_learning` | Finding out from feedback which features of the stimulus decide which option is right. |
+| <span id="rule-choose-for-payoff-tradeoff-none"></span>`none` | Nothing is traded: the outcome does not depend on which option is chosen, and the design sets the outcome by a schedule (guessing which door hides the prize). |
 
 ### Play an economic game
 
@@ -735,6 +742,7 @@ What kind of thing is shown, played or delivered: words, faces, tones, pictures,
 | <span id="facet-stimulus-type-pain"></span>`pain` | A stimulus delivered to hurt, whatever produces it. | `Pain` Exact tag, under Somatic-attribute. |
 | <span id="facet-stimulus-type-imposed-movement"></span>`imposed_movement` | Movement imposed on the participant's body or on the surface that supports it: a push or pull, a tilt or rotation, a belt or platform that moves underfoot, a limb moved by a machine or by another person. What moves it is named by task_io_device. | No standard tag; catalog only. |
 | <span id="facet-stimulus-type-neuromodulation"></span>`neuromodulation` | Stimulation applied to the brain or a nerve directly, not through a sense organ: a magnetic pulse, a current through scalp or implanted electrodes, focused ultrasound. It may produce what the participant perceives or does, or disturb a brain region during the task. A current on the skin that is there to be felt is `electrical`. | No standard tag; catalog only. |
+| <span id="facet-stimulus-type-data-graphics"></span>`data_graphics` | A chart, plot, bar or gauge that shows numbers in graphic form: a pie chart of a share, a bar of accumulated earnings, a plot of the participant's own response force. | `Image` Nearest tag; HED has no item for a chart or a graph. |
 
 ### Emotional aspect
 
@@ -821,7 +829,8 @@ How the run of trials is delivered to the participant: one trial after another a
 | <span id="facet-trial-structure-deadline-trials"></span>`deadline_trials` | A response counts only if it comes within a set time; a later response is cut off, lost or marked as too slow. | No standard tag; catalog only. |
 | <span id="facet-trial-structure-blocked-trials"></span>`blocked_trials` | Each condition is run in its own block of trials. | No standard tag; catalog only (Time-block and Condition-variable mark runs in a dataset). |
 | <span id="facet-trial-structure-interleaved-trials"></span>`interleaved_trials` | Conditions are mixed trial by trial within a block. | No standard tag; catalog only. |
-| <span id="facet-trial-structure-adaptive-trials"></span>`adaptive_trials` | Difficulty changes with the participant's performance, as in a staircase. | No standard tag; catalog only. |
+| <span id="facet-trial-structure-adaptive-trials"></span>`adaptive_trials` | What is presented on a trial is set from the participant's earlier responses: difficulty that follows performance, as in a staircase, or a stimulus adjusted so that two answers stay equally likely. | No standard tag; catalog only. |
+| <span id="facet-trial-structure-graded-intensity-series"></span>`graded_intensity_series` | The intensity of the stimulus is stepped in one direction through a series, rising or falling, until a set level is reported by the participant or observed by the examiner (the method of limits). When each step depends on the last response, as in a staircase, the value is `adaptive_trials`. | No standard tag; catalog only. |
 
 ### Feedback
 
@@ -834,6 +843,7 @@ Whether the participant finds out how they did, and when. A task that gives no f
 | <span id="facet-feedback-trial-feedback"></span>`trial_feedback` | After each trial the participant is shown how it came out: right or wrong, what was won or lost, or what the system took their response to be. | `Feedback`, `Correct-action`, `Incorrect-action` Feedback is the exact tag; Correct-action or Incorrect-action is added when the feedback says right or wrong. |
 | <span id="facet-feedback-block-feedback"></span>`block_feedback` | A score or summary at the end of a run. | `Feedback` Exact tag; HED has no tag for the timing. |
 | <span id="facet-feedback-continuous-feedback"></span>`continuous_feedback` | A display that shows how the participant is doing while they act, updated all the time, such as a cursor or gauge driven by their brain activity or another body signal (neurofeedback, biofeedback) or a running score. | `Feedback` Exact tag; HED has no tag for the timing. |
+| <span id="facet-feedback-limit-warning"></span>`limit_warning` | A signal given only when performance crosses a set limit, and not after each trial: a message after three misses in a row, rumble-strip noise when a simulated vehicle leaves the road. | `Feedback` Feedback in general; HED has no tag for a signal given only at a limit. |
 
 ### Experimental environment
 
@@ -940,6 +950,8 @@ the task in one paper gives their values.
 | <span id="setting-target-size"></span>`target_size` | The size of the target, or of the zone the player must stay within: a target width, a lane, a beam, a distance to keep. |
 | <span id="setting-information-completeness"></span>`information_completeness` | How much of the information the choice depends on the player is given: all of it, or a share (a part of the odds masked, one player not told the size of the pot). |
 | <span id="setting-movement-amplitude"></span>`movement_amplitude` | How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length. |
+| <span id="setting-stimulus-size"></span>`stimulus_size` | The size of a presented stimulus, as a visual angle or a physical extent. The size of a target to reach or of a zone to stay within is `target_size`. |
+| <span id="setting-target-duration"></span>`target_duration` | The length of time the player is asked to produce, to reproduce or to judge other lengths of time against. The timing of the trial is given by the other duration settings. |
 
 ## Answers
 

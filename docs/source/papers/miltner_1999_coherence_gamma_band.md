@@ -71,7 +71,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-somatic">somatic</a> | stated | Methods, Training: "Intracutaneous electrical stimuli22 (10-ms duration) were used as painful UCS."<br>Methods, Training: "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities."<br>Electrical stimulation of the skin is somatic. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-pain">pain</a> | inferred | Methods, Training: "Intracutaneous electrical stimuli22 (10-ms duration) were used as painful UCS."<br>Methods, Training: "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities."<br>Methods, Training: "Pain intensity was judged on a scale from 1 (not painful at all) to 12 (unbearably painful)."<br>The intensities rated are those of the intracutaneous electrical stimulus; the series runs up into the painful range, since the threshold is defined by a rating of 5 on a scale that reaches unbearable pain. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-stimulator">stimulator</a> | inferred | Methods, Training: "Intracutaneous electrical stimuli22 (10-ms duration) were used as painful UCS."<br>The stimuli are applied through electrodes on the skin. How the rating was given (spoken, keys, paper) is not stated, so no response device is listed. |
-| Facet: Trial structure | no value fits | stated | Methods, Training: "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities."<br>Intensity is stepped up in one series and down in the next (method of limits), three pairs of series. This is not adaptive_trials, which tracks performance in a staircase, and fixed_time_trials or self_paced_trials would only say the pacing, which is not stated. No value says a series of graded intensities run in one direction; see not_in_vocabulary. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-graded-intensity-series">graded intensity series</a> | stated | Methods, Training: "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities."<br>The current is stepped up in one series and down in the next, three pairs of series, by the method of limits, to find the current rated 5. How each series started and stopped is not stated, and neither is the pacing of the pulses. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | stated | Main text, paragraph 3 (design): "The subjects were 16 (9 female) healthy, right-handed (Edinburgh test of handedness13) student volunteers, aged between 22 and 36 years."<br>Ages 22 to 36 span the young-adult and adult ranges. |
 
 ### Settings and material
@@ -114,16 +114,6 @@ The source says who links the process to the task: the **authors** of the paper,
 **Participants:** n = 16. 16 healthy right-handed student volunteers (9 female), aged 22-36 years; shock to the dominant hand for 8 and to the non-dominant hand for 8.
 
 **Recorded:** None stated for this part; EEG may have been running but is not analysed.
-
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| facet trial_structure | `graded_intensity_series` | Stimulus intensity is stepped in fixed order in one direction per series (ascending or descending), each stimulus judged, until or through a criterion level; the method of limits. It differs from adaptive_trials, where each step depends on the last response (staircase). Another task in the class: an audiometric hearing threshold by ascending and descending tone series. The paper model yucel_2015_specificity_hemodynamic_brain has the same idea as ascending_series; no candidate in data/vocabulary_candidates.json names it. | Methods, Training: "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities." |
-
-### Game model limits
-
-The rule answers do not say that the electrical pulses are stepped up in one series and down in the next, three pairs of series in all; that is only in the procedure and the settings. The vocabulary has no trial structure for a series of graded intensities run in one direction (proposed value of the facet trial_structure: graded_intensity_series).
 
 ### Notes
 
@@ -242,7 +232,6 @@ One experiment; all subjects did both phases. Not stated: what the subjects were
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Pain threshold determination (method of limits): 1 answers have no value that fits
 - Differential classical conditioning with colored room lights and painful shock: answer 1: options is empty; the form 'ordered_scale' has a number of them
 - Differential classical conditioning with colored room lights and painful shock: 2 answers are still `assumed`
 - Differential classical conditioning with colored room lights and painful shock: 4 differences from the base form of hedtsk_pavlovian_conditioning

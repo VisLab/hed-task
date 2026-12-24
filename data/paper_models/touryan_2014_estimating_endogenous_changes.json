@@ -423,9 +423,11 @@
           "reasoning": "One unbroken 15-minute drive with the vehicle state logged throughout. There are no trials, so interleaved_trials does not apply; left and right perturbations are mixed at random within the drive, which is recorded under manipulations."
         },
         "feedback": {
-          "value": [],
+          "value": [
+            "limit_warning"
+          ],
           "basis": "stated",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -433,7 +435,7 @@
               "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
             }
           ],
-          "reasoning": "The paper calls the rumble-strip noise feedback, but it comes only when the car drifts far beyond the road edge; it is not trial, block or continuous feedback. See not_in_vocabulary."
+          "reasoning": "The paper calls the rumble-strip noise feedback, and the noise comes only when the car drifts far beyond the road edge."
         },
         "experimental_environment": {
           "value": [
@@ -698,23 +700,8 @@
         "EEG (256 scalp electrodes, BioSemi Active Two, 1024 Hz)",
         "EOG (outer canthus, above and below the right eye)"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet",
-          "name": "feedback",
-          "proposed": "limit_warning",
-          "description": "A signal given only when control crosses a limit, such as rumble-strip noise when a simulated vehicle leaves the road. It is not right-or-wrong after each trial, not a score after a run, and not a display updated all the time.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "The rumble-strip noise comes only when the car has drifted far beyond the edge of the road, which is not feedback on each trial, on a block or all the time, so the model gives no feedback value for it (proposed value of the facet feedback: limit_warning). The rule answers also do not say how strong the pushes are or how often they come, which is only in the settings.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The rule answers do not say how strong the pushes are or how often they come, which is only in the settings.",
       "notes": "Not stated in the paper: the vehicle's speed, the size and rate of the perturbations (only 'random intervals' and the 8 s rule), the instruction wording, the display (one screen, its size), and whether calibration data entered any analysis; the abstract and results report no calibration result. The paper calls the session's three tasks 'phases'; none is the vocabulary's calibration phase. Challenge rule and settings against other driving studies: challenge is disturbances here, in the driving task, in Cao et al. 2019, and would be the same in the BCIT Speed Control and Traffic Complexity studies (on004122, on004123, which the paper does not cover). Steering-only and steering-and-speed control are told apart by the rule controlled_dimensions. The settings disturbance_interval, disturbance_size and travel_speed hold the rate and size of the perturbations and the vehicle speed. There is no setting for visual or traffic complexity, and challenge takes one value and has none for traffic to avoid, so traffic to avoid on top of perturbations could not be coded. So the challenge rule and the settings are not enough to tell this task from traffic-complexity driving studies; cruise against manual speed control is told by controlled_dimensions. Dataset files that differ from the paper: (1) on004120 README.md:58-59 says the Baseline Driving task was counterbalanced with a Guard Duty task (README.md:88-89 names Basic or Advanced Guard Duty); the paper says the driving task alternated with an RSVP image task. (2) on004120 README.md:69-71 gives Visual Complexity (high vs. low) and Perturbation Frequency (high vs. low) as independent variables for the Teledyne (T2) site, and task-DriveWithSpeedChange_events.json:16 and :73 define a 2 by 2 visual complexity x perturbation rate design; the paper describes a minimal environment with no traffic or scenery and no such factor. (3) task-DriveWithSpeedChange_events.json:24-25 has near-miss and collision events with obstacles; the paper says there was no traffic. (4) on004118 README.md:36-41 and on004120 README.md:37-41 say subjects were APG scientists and engineers or local college students; the paper says recruited from the general population, aged 21 to 57. (5) on004118 participants.tsv has 155 participants and on004120 participants.tsv 108 (three sites); the paper has 25. (6) on004118 README.md:26-27 says sites T1 and T2 used 64-channel EEG and only T3 256 channels, and dataset_description.json (Acknowledgments) says the experiments were performed at Teledyne (T2); the paper reports 256 electrodes. Which site the paper's 25 participants came from is not stated. (7) task-Drive_events.json:50 (on004118) defines a course correction as a heading error over 5.1566 degrees or a steering angle over 4 degrees; the paper says the perturbation stops at a corrective steering adjustment greater than 4 degrees. (8) The READMEs (on004118 README.md:49-51, on004120 README.md:49-53) describe a 10-15 minute practice drive before recording, which the paper does not mention; and both list reaction time to perturbations as a dependent variable (on004118 README.md:65, on004120 README.md:73), which the paper does not analyse."
     },
     {
@@ -1096,9 +1083,11 @@
           "reasoning": "Each 10-minute block is an unbroken drive with the vehicle state logged throughout; there are no trials, so interleaved_trials does not apply; left and right perturbations and the two speed limits vary within the drive, which is recorded under manipulations. The blocks do not hold different conditions, so blocked_trials is not given."
         },
         "feedback": {
-          "value": [],
+          "value": [
+            "limit_warning"
+          ],
           "basis": "inferred",
-          "fit": "none",
+          "fit": "exact",
           "evidence": [
             {
               "source": "paper",
@@ -1111,7 +1100,7 @@
               "quote": "This task was similar to the calibration task except that participants were now given control over the vehicle speed via accelerator and brake pedals."
             }
           ],
-          "reasoning": "The rumble-strip noise of the calibration task is taken to apply. The speedometer shows the controlled state, not how well the participant is doing against a target. See not_in_vocabulary."
+          "reasoning": "The rumble-strip noise of the calibration task, which comes only when the car drifts far beyond the road edge, is taken to apply. The speedometer shows the controlled state, not how well the participant is doing against a target."
         },
         "experimental_environment": {
           "value": [
@@ -1443,23 +1432,8 @@
         "EOG (outer canthus, above and below the right eye)",
         "Vehicle state from the simulator, 100 Hz"
       ],
-      "not_in_vocabulary": [
-        {
-          "part": "facet",
-          "name": "feedback",
-          "proposed": "limit_warning",
-          "description": "A signal given only when control crosses a limit, such as rumble-strip noise when a simulated vehicle leaves the road. It is not right-or-wrong after each trial, not a score after a run, and not a display updated all the time.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "If the vehicle drifted far beyond the edge of the simulated roadway, participants would receive audible feedback (i.e., rumble strip noise)."
-            }
-          ],
-          "reasoning": ""
-        }
-      ],
-      "game_model_limits": "The rumble-strip noise is taken over from the calibration task and comes only when the car has drifted far beyond the edge of the road, which is not feedback on each trial, on a block or all the time, so the model gives no feedback value for it (proposed value of the facet feedback: limit_warning). The speedometer shows the state that is controlled and not how well the participant does against a target.",
+      "not_in_vocabulary": [],
+      "game_model_limits": "The speedometer shows the state that is controlled and not how well the participant does against a target.",
       "notes": "Inferred from 'similar to the calibration task': the perturbations, the 8 s rule and the rumble-strip noise, which are described only for calibration. Not stated: the instruction wording beyond maintaining position and speed, how the perturbations relate to speed, whether speed-keeping was measured (only lane deviation is analysed), and how the speed-limit changes were scheduled beyond 'regular intervals'. The paper found no significant increase in mean lane deviation across blocks but a steeper rise within later blocks. Challenge rule and settings against other driving studies: the only difference from the calibration task (speed control) is carried by the rule controlled_dimensions and the setting travel_speed. BCIT Speed Control (on004122, cruise vs. manual, stronger and more frequent perturbations) and Traffic Complexity (on004123, pedestrians and traffic, perturbation frequency) would code with the same game type and challenge value; perturbation frequency and strength would go under disturbance_interval and disturbance_size, and visual complexity has no setting. So the challenge rule alone does not tell these driving studies apart; controlled_dimensions and the settings do so in part. The README files of on004121, on004122 and on004123 name this paper but describe other tasks (Mind Wandering with audio, Speed Control A/B of 45 minutes, Traffic Complexity with pedestrians and traffic) that the paper does not cover. Dataset files that differ from the paper: (1) on004120 README.md:58-59 says the Baseline Driving task was counterbalanced with a Guard Duty task (README.md:88-89 names Basic or Advanced Guard Duty); the paper says the driving task alternated with an RSVP image task. (2) on004120 README.md:69-71 gives Visual Complexity (high vs. low) and Perturbation Frequency (high vs. low) as independent variables for the Teledyne (T2) site, and task-DriveWithSpeedChange_events.json:16 and :73 define a 2 by 2 visual complexity x perturbation rate design; the paper describes a minimal environment with no traffic or scenery and no such factor. (3) task-DriveWithSpeedChange_events.json:24-25 has near-miss and collision events with obstacles; the paper says there was no traffic. (4) on004118 README.md:36-41 and on004120 README.md:37-41 say subjects were APG scientists and engineers or local college students; the paper says recruited from the general population, aged 21 to 57. (5) on004118 participants.tsv has 155 participants and on004120 participants.tsv 108 (three sites); the paper has 25. (6) on004118 README.md:26-27 says sites T1 and T2 used 64-channel EEG and only T3 256 channels, and dataset_description.json (Acknowledgments) says the experiments were performed at Teledyne (T2); the paper reports 256 electrodes. Which site the paper's 25 participants came from is not stated. (7) task-Drive_events.json:50 (on004118) defines a course correction as a heading error over 5.1566 degrees or a steering angle over 4 degrees; the paper says the perturbation stops at a corrective steering adjustment greater than 4 degrees. (8) The READMEs (on004118 README.md:49-51, on004120 README.md:49-53) describe a 10-15 minute practice drive before recording, which the paper does not mention; and both list reaction time to perturbations as a dependent variable (on004118 README.md:65, on004120 README.md:73), which the paper does not analyse."
     },
     {

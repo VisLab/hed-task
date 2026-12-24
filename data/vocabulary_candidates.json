@@ -1060,9 +1060,9 @@
       "candidate_id": "cand_choose_for_payoff__outcome_knowledge__mixed",
       "kind": "rule_value",
       "definition": "The player is told part of the payoff structure and learns the rest by choosing.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-24 under the name `described_and_experienced`, an `outcome_knowledge` value for a player who is told part of what decides the payoffs and learns the rest by choosing: two paper-model entries proposed it, and the form Two-Stage with Instructed Knowledge has it.",
       "seen_in": [
         "Two-Stage Decision Task :: Two-Stage with Instructed Knowledge"
       ],
@@ -2782,9 +2782,9 @@
       "candidate_id": "cand_study_then_test__test_form__content_question",
       "kind": "rule_value",
       "definition": "Answer a question about the content of what was read, heard or watched.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "Proposed as test_form content_question in paper models with questions about content (Accou 2024, Hollenstein 2018, Nieuwland 2018); in the catalog the nearest value is forced_choice.",
+      "discussion": "Promoted on 2026-12-24 as the `test_form` value `content_question`: seven paper-model entries of six papers proposed it, and the five forms of the Language Comprehension Task have it in place of `forced_choice`. Before that: Proposed as test_form content_question in paper models with questions about content (Accou 2024, Hollenstein 2018, Nieuwland 2018); in the catalog the nearest value is forced_choice.",
       "seen_in": [
         "Language Comprehension Task"
       ],

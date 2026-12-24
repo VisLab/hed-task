@@ -75,7 +75,7 @@ and *no value fits* means the answer was left empty.
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-somatic">somatic</a> | stated | Materials and Methods, Stimuli: "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"<br>Heat and pain on the skin are somatic in the vocabulary's definition. |
 | Facet: Stimulus type | <a href="../tasks/vocabulary.html#facet-stimulus-type-thermal">thermal</a>, <a href="../tasks/vocabulary.html#facet-stimulus-type-pain">pain</a> | stated | Materials and Methods, Stimuli: "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"<br>The laser heats the skin (thermal), at temperatures meant to hurt (pain). |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-stimulator">stimulator</a> | stated | Materials and Methods, Stimuli: "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"<br>The laser applies heat directly to the skin. How the scale was shown and marked is not stated, so no response device is listed. |
-| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a> (nearest value) | stated | Materials and Methods, Stimuli: "In the ﬁrst part of the calibration procedure, the temperature was increased for each trial (from a minimum of 40C to a maximum of 59C, with steps of 2C for temperatures below 50C and increments of 1C for temperatures above) and participants rated their sensation."<br>Materials and Methods, Stimuli: "(with the order of applied temperatures shufﬂed)"<br>In the second part the ten temperatures are mixed trial by trial. In the first part the temperature rises in set steps until a rating of 90 or the maximum is reached, for which there is no value: adaptive_trials is for difficulty that tracks performance. See not_in_vocabulary. Whether the program or the participant set the pace is not stated. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-graded-intensity-series">graded intensity series</a> | stated | Materials and Methods, Stimuli: "In the ﬁrst part of the calibration procedure, the temperature was increased for each trial (from a minimum of 40C to a maximum of 59C, with steps of 2C for temperatures below 50C and increments of 1C for temperatures above) and participants rated their sensation."<br>Materials and Methods, Stimuli: "This part ended when a trial was rated as 90 or higher or the maximum temperature was reached."<br>Materials and Methods, Stimuli: "(with the order of applied temperatures shufﬂed)"<br>In the first part the temperature rises in set steps until a rating of 90 or the maximum is reached (graded_intensity_series); in the second part the ten temperatures are mixed trial by trial (interleaved_trials). Whether the program or the participant set the pace is not stated. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | stated | Materials and Methods, Participants: "We invited 58 healthy volunteers (33 females, mean age: 26.3 yr, age range: 18–35 yr)"<br>The range of 18 to 35 years spans the young-adult and adult ranges; the volunteers were healthy. |
 
 ### Settings and material
@@ -121,15 +121,9 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Participants:** n = 58. The 58 healthy volunteers who were invited (33 females, mean age 26.3 years, range 18-35 years). Fifteen of them did not go on because of their ratings: they found 53 degrees C too painful or 59 degrees C not painful.
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| facet trial_structure | `graded_intensity_series` | Stimulus intensity is stepped in fixed order in one direction, each stimulus judged, until a criterion level or a limit is reached. It differs from adaptive_trials, where each step depends on the last response. The paper models miltner_1999_coherence_gamma_band (same proposed name) and yucel_2015_specificity_hemodynamic_brain (as ascending_series) have the same idea, so this is a third use; no candidate in data/vocabulary_candidates.json names it. | Materials and Methods, Stimuli: "In the ﬁrst part of the calibration procedure, the temperature was increased for each trial (from a minimum of 40C to a maximum of 59C, with steps of 2C for temperatures below 50C and increments of 1C for temperatures above) and participants rated their sensation."<br>Materials and Methods, Stimuli: "This part ended when a trial was rated as 90 or higher or the maximum temperature was reached." |
-
 ### Game model limits
 
-The model does not say that the temperature rises from trial to trial in the first part until a rating of 90 is given (proposed value of the facet trial_structure: graded_intensity_series). It does not say that one rating stands for the average of two stimuli, except in a note, or that the ratings set the temperature of the tasks that follow.
+The model does not say that one rating stands for the average of two stimuli, except in a note, or that the ratings set the temperature of the tasks that follow.
 
 ### Notes
 
@@ -357,7 +351,6 @@ Not stated in the paper: how the answer was given, what marked the start of the 
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Rating pairs of laser stimuli to set the temperature (calibration): 1 answers use the nearest value
 - Laser stimuli repeated or not repeated in blocks of announced repetition probability (main task): not_in_vocabulary name 'advance_information' is not a rule of experience_passively
 - Laser stimuli repeated or not repeated in blocks of announced repetition probability (main task): 1 answers are still `assumed`
 - Laser stimuli repeated or not repeated in blocks of announced repetition probability (main task): 2 answers use the nearest value

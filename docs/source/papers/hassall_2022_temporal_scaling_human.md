@@ -87,6 +87,7 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-number-of-trials">number of trials</a> | 180 (18 blocks of 10) | trials | inferred | Methods, Production and Perception Tasks: "The experiment was blocked with 10 trials per block. There were 18 production blocks and 18 perception blocks, completed in random order."<br>18 blocks of this task with 10 trials each. |
 | <a href="../tasks/vocabulary.html#setting-reward-magnitude">reward magnitude</a> | +2 for a correct response, -1 for an incorrect one; 0.01 GBP per point | points | stated | Methods, Production and Perception Tasks: "For each task, participants gained two points for each correct response and lost one point for each incorrect response."<br>Methods, Production and Perception Tasks: "At the end of the experiment, points were converted to a monetary bonus at a rate of £0.01 per point." |
 | <a href="../tasks/vocabulary.html#setting-session-duration">session duration</a> | 2 hours for the whole visit, both tasks | hours | inferred | Methods, Production and Perception Tasks: "participants were compensated £20 (£10 per hour of participation) plus a mean performance bonus of £3.23, 95% CI [2.92, 3.55]."<br>The participants were paid 20 GBP at 10 GBP per hour of participation. The length of the recording itself is not given. |
+| <a href="../tasks/vocabulary.html#setting-target-duration">target duration</a> | 0.8 (short), 1.65 (medium), 2.5 (long) | s | stated | Methods, Production and Perception Tasks: "The target interval was either short (0.8 s), medium (1.65 s), or long (2.5 s)." |
 
 ### Procedure, manipulations and measurements
 
@@ -125,15 +126,9 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** 36 channels of EEG referenced to AFz, sampled at 1,000 Hz (CURRY 8 software): 31 electrodes of the 10-20 system, both mastoids, the outer canthi of both eyes and one below the right eye
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| setting target_duration | `target_duration` | The length of time the player is asked to produce or reproduce, or the standard against which the player judges other lengths of time: the interval of a time production, time reproduction, duration discrimination or peak-interval task. It is the content of the judgment, as set size is in a search, and not the timing of the trial. | Methods, Production and Perception Tasks: "The target interval was either short (0.8 s), medium (1.65 s), or long (2.5 s)."<br>No candidate in the vocabulary register has this idea. It is not entered under settings because times within a trial are not settings (provisional). The paper model of Singh et al. 2023 proposes the same setting for its peak-interval task. |
-
 ### Game model limits
 
-The length of the target interval, which is what the task is about, has no setting and is given only as a manipulation and in the notes (proposed: target_duration). The model says that a reference is held in mind, but not that it was given by five example tones before each block.
+The model says that a reference is held in mind, but not that it was given by five example tones before each block.
 
 ### Notes
 
@@ -198,6 +193,7 @@ and *no value fits* means the answer was left empty.
 | <a href="../tasks/vocabulary.html#setting-session-duration">session duration</a> | 2 hours for the whole visit, both tasks | hours | inferred | Methods, Production and Perception Tasks: "participants were compensated £20 (£10 per hour of participation) plus a mean performance bonus of £3.23, 95% CI [2.92, 3.55]."<br>The participants were paid 20 GBP at 10 GBP per hour of participation. The length of the recording itself is not given. |
 | <a href="../tasks/vocabulary.html#setting-target-probability">target probability</a> | 20 | % of test intervals on time | inferred | Discussion: "the mean duration was 75% likely in the prediction task but only 20% likely in the perception task."<br>The paper gives the probability of the mean duration, which is the on-time interval, the middle one of the five. |
 | <a href="../tasks/vocabulary.html#setting-stimulus-similarity">stimulus similarity</a> | five test intervals, very early to very late, each 25% longer than the next shorter one | % of the shorter interval | stated | Methods, Production and Perception Tasks: "Test intervals (very early, early, on time, late, and very late) were set ... such that each subsequent interval was 25% longer than the previous (see SI Appendix, Table 1)."<br>The steps say how far the intervals that do not match lie from the target. The exact values are in the supplement, which was not read. |
+| <a href="../tasks/vocabulary.html#setting-target-duration">target duration</a> | 0.8 (short), 1.65 (medium), 2.5 (long) | s | stated | Methods, Production and Perception Tasks: "The target interval was either short (0.8 s), medium (1.65 s), or long (2.5 s)." |
 
 ### Procedure, manipulations and measurements
 
@@ -238,15 +234,9 @@ The source says who links the process to the task: the **authors** of the paper,
 
 **Recorded:** 36 channels of EEG referenced to AFz, sampled at 1,000 Hz (CURRY 8 software): 31 electrodes of the 10-20 system, both mastoids, the outer canthi of both eyes and one below the right eye
 
-### What the vocabulary could not say
-
-| Part of the model | Proposed | What it means | Evidence |
-|---|---|---|---|
-| setting target_duration | `target_duration` | The length of time the player is asked to produce or reproduce, or the standard against which the player judges other lengths of time: the interval of a time production, time reproduction, duration discrimination or peak-interval task. It is the content of the judgment, as set size is in a search, and not the timing of the trial. | Methods, Production and Perception Tasks: "The target interval was either short (0.8 s), medium (1.65 s), or long (2.5 s)."<br>No candidate in the vocabulary register has this idea. It is not entered under settings because times within a trial are not settings (provisional). The paper model of Singh et al. 2023 proposes the same setting for its peak-interval task. |
-
 ### Game model limits
 
-The length of the target interval, which is what the task is about, has no setting and is given only as a manipulation and in the notes (proposed: target_duration). The model says that a stimulus is compared with a reference held in mind, but not that a duration is what is compared, nor that the reference was given by five example tones before each block.
+The model says that a stimulus is compared with a reference held in mind, but not that a duration is what is compared, nor that the reference was given by five example tones before each block.
 
 ### Notes
 
@@ -256,7 +246,5 @@ Timing: each beep lasts 50 ms; the target interval is 0.8, 1.65 or 2.5 s, given 
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Temporal production: not_in_vocabulary name 'target_duration' is not a name the vocabulary has for the part setting
 - Temporal production: 1 answers are still `assumed`
-- Temporal perception: not_in_vocabulary name 'target_duration' is not a name the vocabulary has for the part setting
 - Temporal perception: 1 answers are still `assumed`

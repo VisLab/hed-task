@@ -1949,7 +1949,7 @@
           "reasoning": ""
         },
         {
-          "setting": "target_interval",
+          "setting": "target_duration",
           "value": "7 (long); 3 (short, per the dataset README)",
           "unit": "s",
           "basis": "stated",
@@ -1965,7 +1965,7 @@
               "quote": "This task presented black instructional text on the center of a white screen that read \"Short interval\" on 3-second interval trials and \"Long interval\" on 7-second interval trials. The researchers never communicated the actual interval durations to the patient."
             }
           ],
-          "reasoning": "The paper gives only the 7-s interval; the 3-s short interval is from the dataset README. Not a setting of the vocabulary; see not_in_vocabulary."
+          "reasoning": "The paper gives only the 7-s interval; the 3-s short interval is from the dataset README."
         }
       ],
       "material": "A text instruction (Short interval or Long interval, per the dataset README), then a solid box in the centre of the screen; per the README, distractor vowels at random times.",
@@ -2172,23 +2172,9 @@
             }
           ],
           "reasoning": ""
-        },
-        {
-          "part": "setting",
-          "name": "target_interval",
-          "proposed": "target_duration",
-          "description": "The duration the participant is to produce, reproduce or judge: the 3-s and 7-s intervals of a peak interval task, the standard of a temporal bisection task. No setting of the vocabulary gives a duration that is the content of the response.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "participants must estimate an interval of 7 s with a keypress."
-            }
-          ],
-          "reasoning": ""
         }
       ],
-      "game_model_limits": "Producing an interval is coded respond_to_rule with rule_asks estimate (MODEL.md:18, provisional, 2026-12-21); the proposed game type produce_an_interval and rule_asks value produce_interval are withdrawn. The text cue that says which interval to time is given as rule_cue, fit nearest (proposed parameter_cue), and the target interval itself has no setting (proposed target_duration).",
+      "game_model_limits": "Producing an interval is coded respond_to_rule with rule_asks estimate (MODEL.md:18, provisional, 2026-12-21); the proposed game type produce_an_interval and rule_asks value produce_interval are withdrawn. The text cue that says which interval to time is given as rule_cue, fit nearest (proposed parameter_cue).",
       "notes": "The paper states only the 7-s interval and that short and long intervals were intermixed; the 3-s short interval, the cue texts Short interval and Long interval, the instruction not to count, the distractor vowels, and that durations were never told are from the dataset README (on004579 README.md:5-13), and a feedback event from the events sidecar (task-IntervalTiming_events.json, level feedback). What the feedback showed is not stated. The paper says the box stayed on for at least 14 s on 7-s trials; the README (README.md:10-11) says 14 s for 7-s and 6 s for 3-s intervals. The dataset README (README.md:3) says 139 subjects, 94 with PD and 45 controls; the paper reports 41 controls and 92 patients completing the task. Practice and payment are not stated. Timing: stimulus duration 1 s (instruction text); stimulus duration at least 14 for 7-s intervals (6 for 3-s intervals per the dataset README) s (box)."
     },
     {

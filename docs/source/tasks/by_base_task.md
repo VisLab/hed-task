@@ -516,12 +516,12 @@ Base game `study_then_test[retention_interval=seconds,test_form=same_changed]`. 
 
 - <a href="hedtsk_change_detection.html#variation-color-square-change-detection">Color Square Change Detection</a>
 - <a href="hedtsk_change_detection.html#variation-single-probe-change-detection">Single-Probe Change Detection</a>
-- <a href="hedtsk_change_detection.html#variation-change-detection-with-filtering">Change Detection with Filtering</a> - another game: study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a> (base: remember all)
+- <a href="hedtsk_change_detection.html#variation-change-detection-with-filtering">Change Detection with Filtering</a> - another game: study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-cued-subset">remember cued subset</a> (base: remember all)
 - <a href="hedtsk_change_detection.html#variation-continuous-report-precision">Continuous Report / Precision</a> - another game: test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a> (base: same changed)
 
 ### [Delayed Match-to-Sample](hedtsk_delayed_match_to_sample.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Language Comprehension Task](hedtsk_language_comprehension.md), [Multiple Object Tracking Task](hedtsk_multiple_object_tracking.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
+Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Multiple Object Tracking Task](hedtsk_multiple_object_tracking.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
 
 - <a href="hedtsk_delayed_match_to_sample.html#variation-picture-dmts">Picture DMTS</a>
 - <a href="hedtsk_delayed_match_to_sample.html#variation-dmts-with-distraction-during-delay">DMTS with Distraction During Delay</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a> (base: nothing)
@@ -555,7 +555,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=free_recall]`. *
 
 ### [Language Comprehension](hedtsk_language_comprehension.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md), [Multiple Object Tracking Task](hedtsk_multiple_object_tracking.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
+Base game `study_then_test[retention_interval=seconds,test_form=content_question]`. *How long is it held?* The material is held for seconds. *What form does the test take?* Answer a question about the content of the material: what happened, what was said, who did what. The answer may be open, yes or no, or picked from alternatives. Picking the studied item from a set is `forced_choice`, and saying whether an item was studied is `old_new`.
 
 - <a href="hedtsk_language_comprehension.html#variation-garden-path-reading">Garden-Path Reading</a>
 - <a href="hedtsk_language_comprehension.html#variation-eye-tracking-reading">Eye-Tracking Reading</a>
@@ -595,7 +595,7 @@ Base game `study_then_test[studied_material=pairs] & prediction_of_own_memory(an
 
 ### [Multiple Object Tracking](hedtsk_multiple_object_tracking.md)
 
-Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md), [Language Comprehension Task](hedtsk_language_comprehension.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
+Base game `study_then_test[retention_interval=seconds,test_form=forced_choice]`. Same base game as [Delayed Match-to-Sample Task](hedtsk_delayed_match_to_sample.md). *How long is it held?* The material is held for seconds. *What form does the test take?* Pick the studied item from a set of alternatives.
 
 - <a href="hedtsk_multiple_object_tracking.html#variation-classic-mot">Classic MOT</a>
 - <a href="hedtsk_multiple_object_tracking.html#variation-identity-mot-mit">Identity-MOT (MIT)</a> - another game: studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a> (base: items); test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a> (base: forced choice)
@@ -686,7 +686,7 @@ Base game `study_then_test[retention_interval=seconds,test_form=old_new]`. *How 
 - <a href="hedtsk_sternberg_item_recognition.html#variation-visual-digit-sternberg">Visual Digit Sternberg</a>
 - <a href="hedtsk_sternberg_item_recognition.html#variation-auditory-sternberg">Auditory Sternberg</a>
 - <a href="hedtsk_sternberg_item_recognition.html#variation-cross-modal-sternberg">Cross-Modal Sternberg</a>
-- <a href="hedtsk_sternberg_item_recognition.html#variation-sternberg-with-ignored-items">Sternberg with Ignored Items</a> - another game: study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a> (base: remember all)
+- <a href="hedtsk_sternberg_item_recognition.html#variation-sternberg-with-ignored-items">Sternberg with Ignored Items</a> - another game: study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-cued-subset">remember cued subset</a> (base: remember all)
 - <a href="hedtsk_sternberg_item_recognition.html#variation-sternberg-with-delay-distractors">Sternberg with Delay Distractors</a> - another game: interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a> (base: nothing)
 - <a href="hedtsk_sternberg_item_recognition.html#variation-recent-probes-sternberg">Recent-Probes Sternberg</a>
 
@@ -826,7 +826,7 @@ Base game `choose_for_payoff[contingency_stability=drifting,option_set=two_stage
 - <a href="hedtsk_two_stage_decision.html#variation-drifting-reward-two-stage">Drifting-Reward Two-Stage</a>
 - <a href="hedtsk_two_stage_decision.html#variation-shortened-simplified-versions">Shortened/Simplified Versions</a>
 - <a href="hedtsk_two_stage_decision.html#variation-devaluation-manipulation">Devaluation Manipulation</a> - another game: phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-devaluation">devaluation</a>, <a href="vocabulary.html#phase-test">test</a>
-- <a href="hedtsk_two_stage_decision.html#variation-two-stage-with-instructed-knowledge">Two-Stage with Instructed Knowledge</a>
+- <a href="hedtsk_two_stage_decision.html#variation-two-stage-with-instructed-knowledge">Two-Stage with Instructed Knowledge</a> - another game: outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described-and-experienced">described and experienced</a> (base: experienced)
 
 ## Play an economic game
 
