@@ -110,6 +110,11 @@ Every variation listed here also has, beyond the base form:
     - Also engages: [Discourse processing](../processes/language_comprehension_and_production.md#hed-discourse-processing), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition)
 ```
 
+## Studies compared with this task
+
+- [Accou et al. (2024)](../papers/accou_2024_sparrkulee_speech_evoked.md), Listening to stories and podcasts with a question after each (dataset label listeningActive): new variant of the variant "Cross-Modal Self-Paced Listening"; 6 differences (draft model)
+- [Habersetzer et al. (2025)](../papers/habersetzer_2025_meg_scans_comprehensive.md), Listening to audiobooks with comprehension questions (task-audiobook): new variant of the variant "Cross-Modal Self-Paced Listening"; 4 differences (draft model)
+
 ## Key references
 
 - Frazier, L., & Rayner, K. (1982). Making and correcting errors during sentence comprehension: Eye movements in the analysis of structurally ambiguous sentences. *Cognitive Psychology*, 14(2), 178-210. ([DOI](https://doi.org/10.1016/0010-0285(82)90008-1))
@@ -130,4 +135,11 @@ Every variation listed here also has, beyond the base form:
 ## External links
 
 - BrainMap: [Reading (Covert)](https://www.brainmap.org/taxonomy/paradigms/Reading_(Covert).html) (close match, provisional); CogPO: [Reading (Covert) Paradigm](http://www.wiki.cogpo.org/index.php?title=Reading_%28Covert%29_Paradigm)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- SparrKULee: A Speech-Evoked Auditory Response Repository from KU Leuven, Containing the EEG of 85 Participants: [10.82901/nemar.nm000238](https://doi.org/10.82901/nemar.nm000238) (variation [Cross-Modal Self-Paced Listening](#variation-cross-modal-self-paced-listening))
+- MEG-SCANS - A comprehensive magnetoencephalography speech dataset with Stories, Chirps And Noisy Sentences.: [10.82901/nemar.on006468](https://doi.org/10.82901/nemar.on006468) (variation [Cross-Modal Self-Paced Listening](#variation-cross-modal-self-paced-listening))
 

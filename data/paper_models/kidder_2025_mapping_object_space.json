@@ -10,7 +10,19 @@
         "repository": "NEMAR",
         "id": "on005648",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005648",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "Watches a stream of object images and their silhouettes at five per second while fixating a central cross, and presses a button when a triangle or square appears.",
+            "game_type": "respond_to_rule",
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "kidder_2025_mapping_object_space.md:148, :156: RSVP at 5 Hz (200 ms per image) with an orthogonal task, a button press when a triangle or square appears; watching for certain items is respond_to_rule (hed-task MODEL.md:17, decided).",
+            "history": []
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",

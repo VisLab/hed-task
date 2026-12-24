@@ -1057,10 +1057,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_task",
-        "hedtsk_id": "",
-        "hedvar_id": "",
-        "note": "No catalog task is listening to continuous natural speech for minutes with no judgment during it. The nearest, hedtsk_language_comprehension, is also study_then_test with a question about the content, but its inclusion test needs sentences with a temporary syntactic ambiguity presented word by word. The same gap is recorded for the story listening of brennan_2019_alice_listening; both would be one new task, naturalistic speech listening. Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_test (provisional)."
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_language_comprehension",
+        "hedvar_id": "hedvar_language_comprehension__cross_modal_self_paced_listening",
+        "note": "A story or podcast is heard, nothing is asked while it runs and a question about its content follows, which is the procedure of the catalog task since its review of 2026-12-21. None of its variants is listening to continuous speech: the one compared with is the only heard form, but there each key press plays the next segment of a sentence. The missing form is continuous story listening with questions after each part, as in habersetzer_2025_meg_scans_comprehensive. Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_test (provisional); the relation brought in line with the catalog task on 2026-12-24."
       },
       "processes": [
         {

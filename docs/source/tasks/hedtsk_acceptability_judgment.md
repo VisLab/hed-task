@@ -85,6 +85,10 @@ Every variation listed here also has, beyond the base form:
     - Also engages: [Syntactic parsing](../processes/language_comprehension_and_production.md#hed-syntactic-parsing), [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension), [Reading](../processes/language_comprehension_and_production.md#hed-reading), [Error detection](../processes/inhibitory_control_and_conflict_monitoring.md#hed-error-detection), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
 ```
 
+## Studies compared with this task
+
+- [Emmorey et al. (2025)](../papers/emmorey_2025_assessing_sensitivity_semantic.md), Sentence acceptability judgment (semantic, agreement, double and word order violations): the variant "Acceptability Judgment"; 4 differences (draft model)
+
 ## Further references
 
 - Boyce, V., Futrell, R., & Levy, R. P. (2020). Maze made easy: Better and easier measurement of incremental processing difficulty. Journal of Memory and Language, 111, 104082. ([DOI](https://doi.org/10.1016/j.jml.2019.104082))
@@ -92,4 +96,10 @@ Every variation listed here also has, beyond the base form:
 ## External links
 
 - Cognitive Atlas: [syntactic acceptability judgement task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e7c)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Assessing sensitivity to semantic and syntactic information in deaf readers: An ERP study: [10.82901/nemar.on005296](https://doi.org/10.82901/nemar.on005296) (variation [Acceptability Judgment](#variation-acceptability-judgment))
 

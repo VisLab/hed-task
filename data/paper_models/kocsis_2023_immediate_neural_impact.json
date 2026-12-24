@@ -10,7 +10,49 @@
         "repository": "NEMAR",
         "id": "nm000430",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000430",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "Awake in the operating room, hears a sentence that biases the expected final word, then a target word whose first sound lies on a B-P voice-onset-time continuum; no response is asked.",
+            "game_type": "experience_passively",
+            "where": "sub-01 (P1), sessions pre and post",
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "kocsis_2023_immediate_neural_impact.md:185: a passive version of the semantic prediction task, not required to press buttons; four word pairs with twelve biasing sentences. The behavioural version with B or P responses was run weeks before and months after surgery, outside these recordings (kocsis_2023_immediate_neural_impact.md:178, :179).",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "respond_to_rule",
+                "why": "after step 13 of the conversion, from the paper: kocsis_2023_immediate_neural_impact.md:87, :185, the recordings in the operating room are a passive version of the task with no button presses, so experience_passively; for P2 a tone detection task to keep the patient engaged was interleaved, a second game clearly secondary (hed-task MODEL.md:29, :30, provisional), so the two patients are separate tasks."
+              }
+            ]
+          },
+          {
+            "does": "As P1: hears biasing sentences and B-P target words with no response asked; tone detection trials, answered, are interleaved to check that the patient stays awake.",
+            "game_type": "experience_passively",
+            "combined_with": [
+              {
+                "game_type": "respond_to_rule",
+                "how": "interleaved"
+              }
+            ],
+            "where": "sub-02 (P2), sessions pre and post",
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "kocsis_2023_immediate_neural_impact.md:87: P2 took part in a simple tone detection task interleaved with the speech priming task to ensure wakefulness (24 tone trials before, 24 after). The tone detection is clearly secondary, so it is combined interleaved (hed-task MODEL.md:30).",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "respond_to_rule",
+                "why": "after step 13 of the conversion, from the paper: kocsis_2023_immediate_neural_impact.md:87, :185, the recordings in the operating room are a passive version of the task with no button presses, so experience_passively; for P2 a tone detection task to keep the patient engaged was interleaved, a second game clearly secondary (hed-task MODEL.md:29, :30, provisional), so the two patients are separate tasks."
+              }
+            ]
+          }
+        ]
       }
     ]
   },

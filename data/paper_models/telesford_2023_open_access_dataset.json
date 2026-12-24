@@ -10,7 +10,145 @@
         "repository": "NEMAR",
         "id": "nm000254",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000254",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "Views a flickering radial checkerboard (12 Hz) in five 20-second blocks, each after 20 seconds of rest; recorded outside the scanner, inside with the scanner off, and inside during EEG-fMRI.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "checker",
+              "checkeroff",
+              "checkerout"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "telesford_2023_open_access_dataset.md:118: a high-contrast checkerboard flickering at 12 Hz, 20-second trials after 20-second rest periods, five repetitions, presented in the three settings; no response or instruction is described. Which of checker, checkeroff and checkerout is which setting is a guess from the names (checkerout outside, checkeroff scanner off, checker scanner on).",
+            "history": []
+          },
+          {
+            "does": "Watches a clip of the film Despicable Me (English version) in the scanner.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "dme"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "",
+            "history": []
+          },
+          {
+            "does": "Watches a clip of the film Despicable Me (Hungarian version) in the scanner.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "dmh"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "",
+            "history": []
+          },
+          {
+            "does": "Watches Inscapes, a nonverbal abstract animation, in the scanner.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "inscapes"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "",
+            "history": []
+          },
+          {
+            "does": "Watches a video of monkeys (Movie1 of Russ and Leopold) in the scanner.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "monkey1"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "",
+            "history": []
+          },
+          {
+            "does": "Watches a video of monkeys (Movie2 of Russ and Leopold) in the scanner.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "monkey2"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "",
+            "history": []
+          },
+          {
+            "does": "Watches a video of monkeys (Movie5) in the scanner.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "monkey5"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "",
+            "history": []
+          },
+          {
+            "does": "Looks at dots that appear at set points on the screen, so that gaze direction can be estimated from the fMRI (PEER calibration).",
+            "game_type": "produce_movement",
+            "author_task_names": [
+              "peer"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "telesford_2023_open_access_dataset.md:182: predictive eye estimation regression, participants told to direct their gaze at dots appearing at predefined points; gaze is estimated from the scan. The eye movements to the targets are what is measured, so produce_movement.",
+            "history": []
+          },
+          {
+            "does": "Rests in the scanner.",
+            "game_type": "hold_state",
+            "author_task_names": [
+              "rest"
+            ],
+            "basis": "same_kind",
+            "same_kind_as": {
+              "hedtsk_id": "hedtsk_rest",
+              "paper_model": null
+            },
+            "confidence": "medium",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "",
+            "history": []
+          },
+          {
+            "does": "Watches the short film The Present in the scanner.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "tp"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "",
+            "history": []
+          }
+        ]
       }
     ]
   },

@@ -10,7 +10,19 @@
         "repository": "NEMAR",
         "id": "on005810",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005810",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "Views natural object images from ImageNet (800 ms each, then a fixation cross) and presses a button to say whether the object in each image is animate.",
+            "game_type": "respond_to_rule",
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "zhang_2025_large_scale_meg.md:29, :122: an animacy judgment by button press on every image. The same participants had seen the same images in the NOD-fMRI study (zhang_2025_large_scale_meg.md:24, :122), an earlier study, not a task of this session, so only noted here (hed-task MODEL.md:19 covers an earlier task of the same session).",
+            "history": []
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",
@@ -22,7 +34,19 @@
         "repository": "NEMAR",
         "id": "on005811",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005811",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "Views natural object images from ImageNet (800 ms each, then a fixation cross) and presses a button to say whether the object in each image is animate.",
+            "game_type": "respond_to_rule",
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "zhang_2025_large_scale_meg.md:30: as in the MEG experiment, a button press to indicate whether the object is animate. EEG companion of on005810; the same participants had seen the images in NOD-fMRI (zhang_2025_large_scale_meg.md:24, :122).",
+            "history": []
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",

@@ -249,6 +249,7 @@ The forms of the task that studies use, each described in full.
 - [Isbell et al. (2024)](../papers/isbell_2024_childhood_family_socioeconomic.md), Active visual oddball: new variant; 2 differences (draft model)
 - [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Active visual oddball: new variant; 2 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), P3: new variant; 2 differences (draft model)
+- [Kocsis et al. (2023)](../papers/kocsis_2023_immediate_neural_impact.md), Speech prediction listening with tone detection in the operating room (P2): new task, compared with the variant "Target-Detection Oddball"; 1 difference (draft model)
 - [Lee et al. (2019)](../papers/lee_2019_openbmi_bci.md), ERP speller paradigm: new variant; 7 differences (draft model)
 - [Liebherr et al. (2021)](../papers/liebherr_2021_eeg_behavioral_correlates.md), Auditory oddball, Count task (deviants counted, in Lab, Field and Campus): new variant of the variant "Active Counting vs. Button-Press Response"; 3 differences (draft model)
 - [Nugent et al. (2022)](../papers/nugent_2022_nimh_intramural_healthy.md), Three-stimulus oddball task (dataset label oddball): base form; 0 differences (draft model)
@@ -257,6 +258,8 @@ The forms of the task that studies use, each described in full.
 - [Reinke et al. (2026)](../papers/reinke_2025_hemispheric_asymmetries_eeg.md), Faces task (dataset label faces): base form; 1 difference (draft model)
 - [Reinke et al. (2026)](../papers/reinke_2025_hemispheric_asymmetries_eeg.md), Emotions task (dataset labels emotions and emotios): base form; 1 difference (draft model)
 - [Reinke et al. (2026)](../papers/reinke_2025_hemispheric_asymmetries_eeg.md), Houses task (dataset label houses): base form; 1 difference (draft model)
+- [Rutiku et al. (2024)](../papers/rutiku_2024_assessing_mismatch_negativity.md), Learning-oddball (for P3b): the variant "Active Counting vs. Button-Press Response"; 0 differences (draft model)
+- [Rutiku et al. (2024)](../papers/rutiku_2024_assessing_mismatch_negativity.md), The local-global paradigm (for the local and global effect): new variant of the variant "Active Counting vs. Button-Press Response"; 2 differences (draft model)
 - [Singh et al. (2023)](../papers/singh_2023_evoked_midfrontal_activity.md), Cross-modal oddball distractor task (dataset label Oddball): new variant; 5 differences (draft model)
 
 ## Key references
@@ -291,11 +294,13 @@ Datasets on [NEMAR](https://nemar.org) that run the task, from the task models o
 - ERP CORE: [10.82901/nemar.nm000132](https://doi.org/10.82901/nemar.nm000132)
 - Guttmann-Flury et al. 2025 (P300) - Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms: [10.82901/nemar.nm000136](https://doi.org/10.82901/nemar.nm000136)
 - M3CV: Multi-subject, Multi-session, Multi-task EEG Database: [10.82901/nemar.nm000166](https://doi.org/10.82901/nemar.nm000166)
+- Intracranial recordings before and after left anterior temporal lobe disconnection during a speech prediction task (Kocsis et al., 2023) - derivative: [10.82901/nemar.nm000430](https://doi.org/10.82901/nemar.nm000430) (variation [Target-Detection Oddball](#variation-target-detection-oddball))
 - EEG: Continuous gameplay of an 8-bit style video game: [10.82901/nemar.on003517](https://doi.org/10.82901/nemar.on003517) (variation [Active Counting vs. Button-Press Response](#variation-active-counting-vs-button-press-response))
 - EEG: Three-Stim Auditory Oddball and Rest in Acute and Chronic TBI: [10.82901/nemar.on003522](https://doi.org/10.82901/nemar.on003522) (variation [Active Counting vs. Button-Press Response](#variation-active-counting-vs-button-press-response))
 - Runabout: A mobile EEG study of auditory oddball processing in laboratory and real-world conditions: [10.82901/nemar.on003620](https://doi.org/10.82901/nemar.on003620) (variation [Active Counting vs. Button-Press Response](#variation-active-counting-vs-button-press-response))
 - Cross-modal Oddball Task.: [10.82901/nemar.on004574](https://doi.org/10.82901/nemar.on004574)
 - Pilot data for Loneliness in the Brain: Distinguishing Between Hypersensitivity and Hyperalertness: [10.82901/nemar.on004802](https://doi.org/10.82901/nemar.on004802)
+- Auditory oddball comparison (Optimum-1, Learning-oddball, and the local-global paradigm): [10.82901/nemar.on005429](https://doi.org/10.82901/nemar.on005429) (variation [Active Counting vs. Button-Press Response](#variation-active-counting-vs-button-press-response))
 - The NIMH Healthy Research Volunteer Dataset: [10.82901/nemar.on005752](https://doi.org/10.82901/nemar.on005752)
 - Cognitive Electrophysiology in Socioeconomic Context in Adulthood: [10.82901/nemar.on005863](https://doi.org/10.82901/nemar.on005863)
 - Cognitive Electrophysiology in Socioeconomic Context in Adulthood: An EEG dataset: [10.82901/nemar.on006018](https://doi.org/10.82901/nemar.on006018)
@@ -347,6 +352,5 @@ Datasets that may run the task, not yet checked:
 - Auditory-Visual Shift Study: [10.82901/nemar.on002893](https://doi.org/10.82901/nemar.on002893)
 - EEG data from an auditory oddball task: [10.82901/nemar.on003061](https://doi.org/10.82901/nemar.on003061)
 - The Nencki-Symfonia EEG/ERP dataset: [10.82901/nemar.on004621](https://doi.org/10.82901/nemar.on004621)
-- Auditory oddball comparison (Optimum-1, Learning-oddball, and the local-global paradigm): [10.82901/nemar.on005429](https://doi.org/10.82901/nemar.on005429)
 - Young Adult Resting State and Auditory Oddball Task EEG Data: [10.82901/nemar.on006480](https://doi.org/10.82901/nemar.on006480)
 

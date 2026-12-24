@@ -10,7 +10,19 @@
         "repository": "NEMAR",
         "id": "on004561",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004561",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "Presses a button with the ring finger as fast as possible after a visual cue; in the stimulation block electrical muscle stimulation of the forearm moves the finger first, and after each trial the participant reports whether they or the stimulation caused the movement. Short pretest and post-test blocks have no stimulation and no report.",
+            "game_type": "respond_to_rule",
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "veillette_2023_temporal_dynamics_brain.md:38 to :40: a pretest block (30 trials), a stimulation block (250 trials) and a post-test block (30 trials) of a cue-response reaction time task; stimulation timing tuned by Bayesian optimization so that about half the movements are reported as self-caused. The agency report follows the press on the same trial, an extra answer (hed-task MODEL.md:28); the blocks do not differ in game, so one task.",
+            "history": []
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",

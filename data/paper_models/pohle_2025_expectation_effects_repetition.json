@@ -10,7 +10,35 @@
         "repository": "NEMAR",
         "id": "on006374",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006374",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "In one block before and one after the main task, receives a painful laser stimulus that is repeated after one second on half of the trials, and reports on each trial whether one or two stimuli came.",
+            "game_type": "respond_to_rule",
+            "author_task_names": [
+              "detection"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "pohle_2025_expectation_effects_repetition.md:57, :63: a control task with the trial structure of the main task and a repetition probability of 0.5; pohle_2025_expectation_effects_repetition.md:99: responses scored per trial, participants below 50% correct excluded.",
+            "history": []
+          },
+          {
+            "does": "Receives a painful laser stimulus on each trial, repeated after one second or not, in blocks announced as having frequent or rare repetitions; rates before each block how often repetitions are expected, and after each block the average pain of first and repeated stimuli.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "expsupp"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "pohle_2025_expectation_effects_repetition.md:57 to :62: eight blocks of 24 trials, repetition probability 75% or 25% by block, the block type told beforehand; no response during the trials; the expectancy rating before each block and the pain ratings after it are extra answers. Not conditioning: the told block type only changes how likely a second stimulus is (provisional, 2026-12-21); the announced end-of-block ratings sit against hed-task MODEL.md:16.",
+            "history": []
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",

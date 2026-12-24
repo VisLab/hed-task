@@ -10,7 +10,47 @@
         "repository": "NEMAR",
         "id": "on007895",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on007895",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "After the streaming task, hears 10-second trials of 500 Hz tones timed to fall in systole or in diastole, and after each trial judges whether the tones were in synchrony with or delayed relative to their own heartbeat; 100 trials (heartbeat discrimination).",
+            "game_type": "monitor_self",
+            "author_task_names": [
+              "discrimination"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "veillette_2026_listening_your_heart.md:717 to :759: a modified heartbeat discrimination task (Whitehead et al. 1977) done after the main streaming task to measure interoceptive accuracy; the answer is about the player's own heartbeat, so monitor_self with an answer comparing it with an outside signal (hed-task MODEL.md:22). Same experiment as on007949, which the paper names.",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "respond_to_rule",
+                "why": "after step 13 of the conversion, from the paper: veillette_2026_listening_your_heart.md:731 to :757, the task is a heartbeat discrimination; attending to one's own heartbeat is monitor_self (hed-task MODEL.md:22, provisional)."
+              }
+            ]
+          },
+          {
+            "does": "Hears 10-second sequences of repeating ABA- tone triplets, the B tones timed by the online ECG to fall in systole or in diastole, and after each trial reports whether the sequence was heard as one integrated stream or as two streams; 100 trials.",
+            "game_type": "respond_to_rule",
+            "author_task_names": [
+              "streaming"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "veillette_2026_listening_your_heart.md:576, :621, :640: 100 ten-second trials of ABA- sequences, the A-tone frequency set by QUEST+ from the integrated or streaming responses, which are the stream segregation judgments analysed; veillette_2026_listening_your_heart.md:172: participants classify the sequence as one or more streams. A judgment of each presented sequence, announced, so respond_to_rule (hed-task MODEL.md:16), not experience_passively. The paper names ds007949 (on007949, veillette_2026_listening_your_heart.md:1003); this dataset has the same title, authors and 22 participants, so it is read as the same experiment.",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "experience_passively",
+                "why": "after step 13 of the conversion, from the paper: veillette_2026_listening_your_heart.md:640, a stream segregation judgment follows every trial, so judging is announced; a judgment of each presented sequence is respond_to_rule (hed-task MODEL.md:16, provisional)."
+              }
+            ]
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",
@@ -22,7 +62,47 @@
         "repository": "NEMAR",
         "id": "on007949",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on007949",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "After the streaming task, hears 10-second trials of 500 Hz tones timed to fall in systole or in diastole, and after each trial judges whether the tones were in synchrony with or delayed relative to their own heartbeat; 100 trials (heartbeat discrimination).",
+            "game_type": "monitor_self",
+            "author_task_names": [
+              "discrimination"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "veillette_2026_listening_your_heart.md:717 to :759: a modified heartbeat discrimination task (Whitehead et al. 1977) done after the main streaming task to measure interoceptive accuracy; the answer is about the player's own heartbeat, so monitor_self with an answer comparing it with an outside signal (hed-task MODEL.md:22).",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "respond_to_rule",
+                "why": "after step 13 of the conversion, from the paper: veillette_2026_listening_your_heart.md:731 to :757, the task is a heartbeat discrimination; attending to one's own heartbeat is monitor_self (hed-task MODEL.md:22, provisional)."
+              }
+            ]
+          },
+          {
+            "does": "Hears 10-second sequences of repeating ABA- tone triplets, the B tones timed by the online ECG to fall in systole or in diastole, and after each trial reports whether the sequence was heard as one integrated stream or as two streams; 100 trials.",
+            "game_type": "respond_to_rule",
+            "author_task_names": [
+              "streaming"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "veillette_2026_listening_your_heart.md:576, :621, :640: 100 ten-second trials of ABA- sequences, the A-tone frequency set by QUEST+ from the integrated or streaming responses, which are the stream segregation judgments analysed; veillette_2026_listening_your_heart.md:172: participants classify the sequence as one or more streams. A judgment of each presented sequence, announced, so respond_to_rule (hed-task MODEL.md:16), not experience_passively. The paper names this dataset (veillette_2026_listening_your_heart.md:1003).",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "experience_passively",
+                "why": "after step 13 of the conversion, from the paper: veillette_2026_listening_your_heart.md:640, a stream segregation judgment follows every trial, so judging is announced; a judgment of each presented sequence is respond_to_rule (hed-task MODEL.md:16, provisional)."
+              }
+            ]
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",

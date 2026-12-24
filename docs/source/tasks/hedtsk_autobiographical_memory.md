@@ -115,6 +115,8 @@ Every variation listed here also has, beyond the base form:
 ## Studies compared with this task
 
 - [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 7 differences (draft model)
+- [Corriveau et al. (2023)](../papers/corriveau_2023_sustained_neural_representations.md), Cued recall of personally familiar people and places: new task, compared with the variant "Cue-Word Autobiographical Memory"; 5 differences (draft model)
+- [Wang et al. (2022)](../papers/wang_2022_test_retest_resting.md), Memory task: recalling the events of the day (dataset label memory): new variant of the variant "Cue-Word Autobiographical Memory"; 6 differences (draft model)
 
 ## Key references
 
@@ -142,4 +144,6 @@ Every variation listed here also has, beyond the base form:
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
 
 - Meditation vs thinking task: [10.82901/nemar.on003969](https://doi.org/10.82901/nemar.on003969)
+- A test-retest resting and cognitive state EEG dataset: [10.82901/nemar.on004148](https://doi.org/10.82901/nemar.on004148) (variation [Cue-Word Autobiographical Memory](#variation-cue-word-autobiographical-memory))
+- Sustained Neural Representations of Personally Familiar People and Places During Cued Recall: [10.82901/nemar.on004278](https://doi.org/10.82901/nemar.on004278) (variation [Cue-Word Autobiographical Memory](#variation-cue-word-autobiographical-memory))
 

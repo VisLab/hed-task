@@ -188,6 +188,7 @@ Every variation listed here also has, beyond the base form:
 
 ## Studies compared with this task
 
+- [Kidder et al. (2025)](../papers/kidder_2025_mapping_object_space.md), Orthogonal target-shape detection in rapid streams of intact or silhouette objects: new variant of the variant "Rapid Scene Categorization"; 4 differences (draft model)
 - [Luck et al. (1996)](../papers/luck_1996_word_meanings_accessed.md), Attentional blink task with semantic probe, experimental condition (report both targets): new variant; 4 differences (draft model)
 - [Luck et al. (1996)](../papers/luck_1996_word_meanings_accessed.md), Attentional blink task with semantic probe, control condition (ignore the first target): new variant; 5 differences (draft model)
 - [Müller et al. (2003)](../papers/muller_2003_sustained_division_attentional.md), Divided spatial attention to two of four symbol streams (SSVEP): new variant; 5 differences (draft model)
@@ -214,6 +215,10 @@ Every variation listed here also has, beyond the base form:
 - Cognitive Atlas: [rapid serial visual presentation task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949879)
 
 ### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Mapping object space dimensions: new insights from temporal dynamics: [10.82901/nemar.on005648](https://doi.org/10.82901/nemar.on005648) (variation [Rapid Scene Categorization](#variation-rapid-scene-categorization))
 
 Datasets that may run the task, not yet checked:
 

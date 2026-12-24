@@ -108,6 +108,7 @@ The forms of the task that studies use, each described in full.
 ## Studies compared with this task
 
 - [Chen et al. (2023)](../papers/chen_2023_large_finer_grained.md), Inter-block arithmetic problems: base form; 1 difference (draft model)
+- [Wang et al. (2022)](../papers/wang_2022_test_retest_resting.md), Subtraction task: counting backwards from 5000 by 7s (dataset label mathematic): the variant "Serial Subtraction"; 3 differences (draft model)
 - [Zyma et al. (2019)](../papers/zyma_2019_electroencephalograms_mental_arithmetic.md), Mental serial subtraction (dataset label mentalArithmetic): the variant "Serial Subtraction"; 2 differences (draft model)
 
 ## Further references
@@ -126,4 +127,5 @@ Datasets on [NEMAR](https://nemar.org) that run the task, from the task models o
 
 - EEG During Mental Arithmetic Tasks: [10.82901/nemar.nm000109](https://doi.org/10.82901/nemar.nm000109) (variation [Serial Subtraction](#variation-serial-subtraction))
 - FACED - Finer-grained Affective Computing EEG Dataset: [10.82901/nemar.nm000112](https://doi.org/10.82901/nemar.nm000112)
+- A test-retest resting and cognitive state EEG dataset: [10.82901/nemar.on004148](https://doi.org/10.82901/nemar.on004148) (variation [Serial Subtraction](#variation-serial-subtraction))
 

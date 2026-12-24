@@ -88,6 +88,10 @@ Every variation listed here also has, beyond the base form:
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 
+## Studies compared with this task
+
+- [Veillette et al. (2023)](../papers/veillette_2023_temporal_dynamics_brain.md), Pretest and post-test blocks: cue-response reaction time task: new task, compared with the base form; 3 differences (draft model)
+
 ## Key references
 
 - Dinges, D. F., & Powell, J. W. (1985). Microcomputer analyses of performance on a portable, simple visual RT task during sustained operations. *Behavior Research Methods, Instruments, & Computers*, 17(6), 652-655. ([DOI](https://doi.org/10.3758/bf03200977))
@@ -105,6 +109,10 @@ Every variation listed here also has, beyond the base form:
 - Cognitive Atlas: [PEBL Perceptual Vigilance Task](https://www.cognitiveatlas.org/task/id/trm_50b55d8a6da00) (close match)
 
 ### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Illusion of Agency over Electrically-Actuated Movements: [10.82901/nemar.on004561](https://doi.org/10.82901/nemar.on004561)
 
 Datasets that may run the task, not yet checked:
 

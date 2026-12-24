@@ -5335,144 +5335,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "Views a flickering radial checkerboard (12 Hz) in five 20-second blocks, each after 20 seconds of rest; recorded outside the scanner, inside with the scanner off, and inside during EEG-fMRI.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "checker",
-            "checkeroff",
-            "checkerout"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "telesford_2023_open_access_dataset.md:118: a high-contrast checkerboard flickering at 12 Hz, 20-second trials after 20-second rest periods, five repetitions, presented in the three settings; no response or instruction is described. Which of checker, checkeroff and checkerout is which setting is a guess from the names (checkerout outside, checkeroff scanner off, checker scanner on).",
-          "history": []
-        },
-        {
-          "does": "Watches a clip of the film Despicable Me (English version) in the scanner.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "dme"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": []
-        },
-        {
-          "does": "Watches a clip of the film Despicable Me (Hungarian version) in the scanner.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "dmh"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": []
-        },
-        {
-          "does": "Watches Inscapes, a nonverbal abstract animation, in the scanner.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "inscapes"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": []
-        },
-        {
-          "does": "Watches a video of monkeys (Movie1 of Russ and Leopold) in the scanner.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "monkey1"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": []
-        },
-        {
-          "does": "Watches a video of monkeys (Movie2 of Russ and Leopold) in the scanner.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "monkey2"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": []
-        },
-        {
-          "does": "Watches a video of monkeys (Movie5) in the scanner.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "monkey5"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": []
-        },
-        {
-          "does": "Looks at dots that appear at set points on the screen, so that gaze direction can be estimated from the fMRI (PEER calibration).",
-          "game_type": "produce_movement",
-          "author_task_names": [
-            "peer"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "telesford_2023_open_access_dataset.md:182: predictive eye estimation regression, participants told to direct their gaze at dots appearing at predefined points; gaze is estimated from the scan. The eye movements to the targets are what is measured, so produce_movement.",
-          "history": []
-        },
-        {
-          "does": "Rests in the scanner.",
-          "game_type": "hold_state",
-          "author_task_names": [
-            "rest"
-          ],
-          "basis": "same_kind",
-          "same_kind_as": {
-            "hedtsk_id": "hedtsk_rest",
-            "paper_model": null
-          },
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": []
-        },
-        {
-          "does": "Watches the short film The Present in the scanner.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "tp"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": []
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -11152,48 +11015,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "Awake in the operating room, hears a sentence that biases the expected final word, then a target word whose first sound lies on a B-P voice-onset-time continuum; no response is asked.",
-          "game_type": "experience_passively",
-          "where": "sub-01 (P1), sessions pre and post",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "kocsis_2023_immediate_neural_impact.md:185: a passive version of the semantic prediction task, not required to press buttons; four word pairs with twelve biasing sentences. The behavioural version with B or P responses was run weeks before and months after surgery, outside these recordings (kocsis_2023_immediate_neural_impact.md:178, :179).",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "respond_to_rule",
-              "why": "after step 13 of the conversion, from the paper: kocsis_2023_immediate_neural_impact.md:87, :185, the recordings in the operating room are a passive version of the task with no button presses, so experience_passively; for P2 a tone detection task to keep the patient engaged was interleaved, a second game clearly secondary (hed-task MODEL.md:29, :30, provisional), so the two patients are separate tasks."
-            }
-          ]
-        },
-        {
-          "does": "As P1: hears biasing sentences and B-P target words with no response asked; tone detection trials, answered, are interleaved to check that the patient stays awake.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "respond_to_rule",
-              "how": "interleaved"
-            }
-          ],
-          "where": "sub-02 (P2), sessions pre and post",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "kocsis_2023_immediate_neural_impact.md:87: P2 took part in a simple tone detection task interleaved with the speech priming task to ensure wakefulness (24 tone trials before, 24 after). The tone detection is clearly secondary, so it is combined interleaved (hed-task MODEL.md:30).",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "respond_to_rule",
-              "why": "after step 13 of the conversion, from the paper: kocsis_2023_immediate_neural_impact.md:87, :185, the recordings in the operating room are a passive version of the task with no button presses, so experience_passively; for P2 a tone detection task to keep the patient engaged was interleaved, a second game clearly secondary (hed-task MODEL.md:29, :30, provisional), so the two patients are separate tasks."
-            }
-          ]
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -25163,87 +24985,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "Rests with eyes closed.",
-          "game_type": "hold_state",
-          "author_task_names": [
-            "eyesclosed"
-          ],
-          "basis": "same_kind",
-          "same_kind_as": {
-            "hedtsk_id": "hedtsk_rest",
-            "paper_model": null
-          },
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": []
-        },
-        {
-          "does": "Rests with eyes open.",
-          "game_type": "hold_state",
-          "author_task_names": [
-            "eyesopen"
-          ],
-          "basis": "same_kind",
-          "same_kind_as": {
-            "hedtsk_id": "hedtsk_rest",
-            "paper_model": null
-          },
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": []
-        },
-        {
-          "does": "With eyes closed for five minutes, counts backwards from 5000 by sevens; now and then is paused and asked to say the current number.",
-          "game_type": "solve_problem",
-          "author_task_names": [
-            "mathematic"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "wang_2022_test_retest_resting.md:99: serial subtraction from 5000 by 7s, eyes closed; wang_2022_test_retest_resting.md:63: participants could be probed during the task to say the current number, so answers are worked out and checked (solve_problem).",
-          "history": []
-        },
-        {
-          "does": "With eyes closed for five minutes, recalls the events of the day from waking until arriving at the lab.",
-          "game_type": "recall_from_life",
-          "author_task_names": [
-            "memory"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "wang_2022_test_retest_resting.md:99: retrieval of recent episodic memories, recalling the events of the day from waking until arriving at the lab, eyes closed, repeated if finished in under five minutes; a questionnaire after each cognitive state checks that the participant stayed on task (wang_2022_test_retest_resting.md:63).",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "imagine_action",
-              "why": "after step 13 of the conversion, from the paper: wang_2022_test_retest_resting.md:99, the memory run asks the participant to recall the events of the day from waking until arriving at the lab; remembering from one's life is recall_from_life (hed-task MODEL.md:21, provisional)."
-            }
-          ]
-        },
-        {
-          "does": "With eyes closed for five minutes, silently sings favourite songs in the head, repeating a song if finished early.",
-          "game_type": "imagine_action",
-          "author_task_names": [
-            "music"
-          ],
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "wang_2022_test_retest_resting.md:99: (silent) singing of music lyrics, favourite songs sung in the head, eyes closed. Imagined speech, so imagine_action with speaking; the imagine_action boundary sends one state held through a recording with no cues to hold_state, but hed-task MODEL.md:22 keeps hold_state for rest and fixation, so imagine_action is kept.",
-          "history": []
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -25593,18 +25335,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "In blocks of 10 trials, each opened by five tones that give the target interval (0.8, 1.65 or 2.5 s), either hears a beep and presses a button when the target time has passed, or hears two beeps and judges whether the interval between them matched the target; feedback after each trial, points paid as a bonus.",
-          "game_type": "respond_to_rule",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "hassall_2022_temporal_scaling_human.md:106 to :116: 18 production and 18 perception blocks of 10 trials in random order; before each block five isochronic tones give the target interval; production feedback is too early, too late or on time against a staircased window; perception asks whether the test interval (very early to very late) matched the target, with feedback; two points per correct response, minus one per error, paid at the end. Producing an interval and judging one are both respond_to_rule with rule_asks estimate (provisional, 2026-12-21), so the production and perception blocks do not differ in game and stay one task (hed-task MODEL.md:29).",
-          "history": []
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -25887,24 +25618,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "On each trial reads the written names of two personally familiar people or places, then on a retro-cue (1 or 2) recalls and visualizes the person or place named first or second for about 4 seconds; rates the vividness of each item on a questionnaire after the scan.",
-          "game_type": "recall_from_life",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "corriveau_2023_sustained_neural_representations.md:39: 6 people and 6 places supplied by each participant in a survey before the scan; corriveau_2023_sustained_neural_representations.md:52, :60: two cues of 800 ms, a retro-cue of 500 ms, then a recall period with no visual stimulus; 8 runs of 24 trials. corriveau_2023_sustained_neural_representations.md:62: vividness rated after the scan, an extra answer.",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "imagine_action",
-              "why": "after step 13 of the conversion, from the paper: corriveau_2023_sustained_neural_representations.md:39, :52, the cues name people and places the participant knows from life, listed by the participant in a survey before the scan, and nothing is studied in the session; remembering from one's life is recall_from_life (hed-task MODEL.md:21, provisional)."
-            }
-          ]
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -27861,18 +27575,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "Presses a button with the ring finger as fast as possible after a visual cue; in the stimulation block electrical muscle stimulation of the forearm moves the finger first, and after each trial the participant reports whether they or the stimulation caused the movement. Short pretest and post-test blocks have no stimulation and no report.",
-          "game_type": "respond_to_rule",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "veillette_2023_temporal_dynamics_brain.md:38 to :40: a pretest block (30 trials), a stimulation block (250 trials) and a post-test block (30 trials) of a cue-response reaction time task; stimulation timing tuned by Bayesian optimization so that about half the movements are reported as self-caused. The agency report follows the press on the same trial, an extra answer (hed-task MODEL.md:28); the blocks do not differ in game, so one task.",
-          "history": []
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -32505,18 +32208,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "Reads sentences shown one word at a time (600 ms per word), some with semantic, agreement or word-order violations, and after each sentence judges at a prompt, with one of two gamepad buttons, whether the sentence was acceptable.",
-          "game_type": "respond_to_rule",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "emmorey_2025_assessing_sensitivity_semantic.md:59, :97: a sentence acceptability judgment at an orange question mark after each sentence, good or bad by button, fast and accurate. The paper names only the gamepad; the headset for verbal responses in the dataset README is not mentioned.",
-          "history": []
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -33292,63 +32984,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "Hears an auditory oddball sequence with long intervals, counts the deviant sounds and reports the count at the end.",
-          "game_type": "respond_to_rule",
-          "author_task_names": [
-            "LearningOddball"
-          ],
-          "basis": "same_kind",
-          "same_kind_as": {
-            "hedtsk_id": "hedtsk_oddball",
-            "paper_model": null
-          },
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "rutiku_2024_assessing_mismatch_negativity.md:103: participants concentrate on the sounds and count the deviants, reporting the number after the paradigm; 682 sounds, 96 deviants, about 12 minutes.",
-          "history": []
-        },
-        {
-          "does": "Hears five-sound sequences in the local-global paradigm, counts the rare sequences (global deviants) and reports the count after every four blocks.",
-          "game_type": "respond_to_rule",
-          "author_task_names": [
-            "LocalGlobal"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "rutiku_2024_assessing_mismatch_negativity.md:124: participants concentrate on the sounds and count the rarely occurring quintlets, reporting the count after every four blocks; eight blocks.",
-          "history": []
-        },
-        {
-          "does": "Hears an Optimum-1 sequence (a standard sound with frequency, intensity, duration and location deviants) without attending to it, while watching a silent subtitled movie on a laptop, and gives a short summary of the movie afterwards.",
-          "game_type": "experience_passively",
-          "combined_with": [
-            {
-              "game_type": "study_then_test",
-              "how": "throughout"
-            }
-          ],
-          "author_task_names": [
-            "Optimum1"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "rutiku_2024_assessing_mismatch_negativity.md:101: participants were asked to concentrate on the movie and summarize it after the paradigm; 1450 sounds, about 13 minutes. rutiku_2024_assessing_mismatch_negativity.md:175: no task besides watching the movie. The summary only checks that the movie was watched, so study_then_test may be forced.",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "experience_passively",
-              "why": "after step 13 of the conversion, from the paper: rutiku_2024_assessing_mismatch_negativity.md:101, :175, the sounds are ignored while a silent subtitled movie plays, and the participant is told beforehand to summarize the movie afterwards; watching material with an announced question about its content is study_then_test (hed-task MODEL.md:16, provisional), combined throughout with the ignored sounds, as the movie is in the Mismatch Negativity Task."
-            }
-          ]
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -35101,18 +34737,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "Watches a stream of object images and their silhouettes at five per second while fixating a central cross, and presses a button when a triangle or square appears.",
-          "game_type": "respond_to_rule",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "kidder_2025_mapping_object_space.md:148, :156: RSVP at 5 Hz (200 ms per image) with an orthogonal task, a button press when a triangle or square appears; watching for certain items is respond_to_rule (hed-task MODEL.md:17, decided).",
-          "history": []
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -35679,18 +35304,7 @@
           "found_in": "readme"
         }
       ],
-      "tasks": [
-        {
-          "does": "Views natural object images from ImageNet (800 ms each, then a fixation cross) and presses a button to say whether the object in each image is animate.",
-          "game_type": "respond_to_rule",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "zhang_2025_large_scale_meg.md:29, :122: an animacy judgment by button press on every image. The same participants had seen the same images in the NOD-fMRI study (zhang_2025_large_scale_meg.md:24, :122), an earlier study, not a task of this session, so only noted here (hed-task MODEL.md:19 covers an earlier task of the same session).",
-          "history": []
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -35716,18 +35330,7 @@
           "found_in": "readme"
         }
       ],
-      "tasks": [
-        {
-          "does": "Views natural object images from ImageNet (800 ms each, then a fixation cross) and presses a button to say whether the object in each image is animate.",
-          "game_type": "respond_to_rule",
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "zhang_2025_large_scale_meg.md:30: as in the MEG experiment, a button press to indicate whether the object is animate. EEG companion of on005810; the same participants had seen the images in NOD-fMRI (zhang_2025_large_scale_meg.md:24, :122).",
-          "history": []
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -38009,34 +37612,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "In one block before and one after the main task, receives a painful laser stimulus that is repeated after one second on half of the trials, and reports on each trial whether one or two stimuli came.",
-          "game_type": "respond_to_rule",
-          "author_task_names": [
-            "detection"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "pohle_2025_expectation_effects_repetition.md:57, :63: a control task with the trial structure of the main task and a repetition probability of 0.5; pohle_2025_expectation_effects_repetition.md:99: responses scored per trial, participants below 50% correct excluded.",
-          "history": []
-        },
-        {
-          "does": "Receives a painful laser stimulus on each trial, repeated after one second or not, in blocks announced as having frequent or rare repetitions; rates before each block how often repetitions are expected, and after each block the average pain of first and repeated stimuli.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "expsupp"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "pohle_2025_expectation_effects_repetition.md:57 to :62: eight blocks of 24 trials, repetition probability 75% or 25% by block, the block type told beforehand; no response during the trials; the expectancy rating before each block and the pain ratings after it are extra answers. Not conditioning: the told block type only changes how likely a second stimulus is (provisional, 2026-12-21); the announced end-of-block ratings sit against hed-task MODEL.md:16.",
-          "history": []
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -38618,80 +38194,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "Listens to the first audiobook, a story of about 20 minutes in two parts, and answers three comprehension questions after each part.",
-          "game_type": "study_then_test",
-          "author_task_names": [
-            "audiobook1"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "habersetzer_2025_meg_scans_comprehensive.md:83: two Poe stories read in German, each in two parts; three comprehension questions after each part (results in the behavioral file task-AudiobookQuestions). Three questions after ten minutes of story may only keep the listener attentive. sub-01 was a pilot with other audiobooks (habersetzer_2025_meg_scans_comprehensive.md:139).",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "experience_passively",
-              "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_test (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
-            }
-          ]
-        },
-        {
-          "does": "Listens to the second audiobook, a story of about 20 minutes in two parts, and answers three comprehension questions after each part.",
-          "game_type": "study_then_test",
-          "author_task_names": [
-            "audiobook2"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "habersetzer_2025_meg_scans_comprehensive.md:83: as the first audiobook; three comprehension questions after each part. sub-01 was a pilot with other audiobooks (habersetzer_2025_meg_scans_comprehensive.md:139).",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "experience_passively",
-              "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_test (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
-            }
-          ]
-        },
-        {
-          "does": "Hears 60 short up-chirps (0.1 Hz to 10 kHz sweeps) about 1.2 seconds apart while keeping the gaze on a fixation cross.",
-          "game_type": "experience_passively",
-          "where": "the start of each audiobook recording, before the story",
-          "author_task_names": [
-            "audiobook1",
-            "audiobook2"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "habersetzer_2025_meg_scans_comprehensive.md:83: at the beginning of each audiobook block, before playback, 60 up-chirps with an ISI of at least 1.1 s plus jitter, used to check MEG signal quality; habersetzer_2025_meg_scans_comprehensive.md:58: gaze on a fixation cross. No response is described. sub-01 has no chirps (habersetzer_2025_meg_scans_comprehensive.md:139).",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "experience_passively",
-              "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_test (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
-            }
-          ]
-        },
-        {
-          "does": "The participant hears 120 Oldenburg matrix sentences in noise at intelligibility levels from 20% to 95%.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "olsa"
-          ],
-          "basis": "first_pass",
-          "confidence": "medium",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "habersetzer_2025_meg_scans_comprehensive.md:83: the instruction to repeat the understood words belongs to the adaptive speech reception threshold lists run before the main block; the 120 sentences of the recorded run follow at intervals of about 1.2 s with no response described, and habersetzer_2025_meg_scans_comprehensive.md:58 to :83 list the seven MEG recordings without the threshold lists. Read as listening only; the paper does not say so in words (an inference).",
-          "history": []
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -39820,76 +39323,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "In a VR room, keeps attention on the sound of one named object for each of four 2-minute blocks, with no feedback; rates after each block how focused they were.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "control"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:63, :93: in the control condition no feedback is given, but participants are still asked to keep their attention on the named sound, as in the feedback conditions; the earlier description (observing the room with no task) was wrong. aguilargonzales_2026_eeg_alpha_rhythm.md:77: a focus rating after every block, an extra answer (provisional, 2026-12-21).",
-          "history": []
-        },
-        {
-          "does": "In a VR room, keeps attention on the sound of one named object for each of four 2-minute blocks, believing that attention controls the room; the objects grow dimmer and quieter (scripted feedback penalizing lack of attention); rates after each block how focused they were.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "negative"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:93: at the start of each block a recorded voice tells the participant to focus attention on the sound of one object and ignore the others (Wells' attention training technique); aguilargonzales_2026_eeg_alpha_rhythm.md:85: participants are led to believe that their attention drives the brightness and volume of the objects, but the changes are scripted (sham feedback, the facet deception); aguilargonzales_2026_eeg_alpha_rhythm.md:77: after every block a rating of how focused the participant was (0 to 100), an extra answer. Coded experience_passively by the provisional answer of 2026-12-21; the announced rating sits against hed-task MODEL.md:16.",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "imagine_action",
-              "why": "after step 13 of the conversion, from the paper: aguilargonzales_2026_eeg_alpha_rhythm.md:93, the participant keeps attention on the sound of one object while scripted feedback punishes lack of attention; the provisional answer of 2026-12-21: experience_passively, the focus rating an extra answer."
-            }
-          ]
-        },
-        {
-          "does": "In a VR room, keeps attention on the sound of one named object for each of four 2-minute blocks, believing that attention controls the room; the objects grow brighter and louder (scripted feedback rewarding attention); rates after each block how focused they were.",
-          "game_type": "experience_passively",
-          "author_task_names": [
-            "positive"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:93: at the start of each block a recorded voice tells the participant to focus attention on the sound of one object and ignore the others (Wells' attention training technique); aguilargonzales_2026_eeg_alpha_rhythm.md:85: participants are led to believe that their attention drives the brightness and volume of the objects, but the changes are scripted (sham feedback, the facet deception); aguilargonzales_2026_eeg_alpha_rhythm.md:77: after every block a rating of how focused the participant was (0 to 100), an extra answer. Coded experience_passively by the provisional answer of 2026-12-21; the announced rating sits against hed-task MODEL.md:16.",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "imagine_action",
-              "why": "after step 13 of the conversion, from the paper: aguilargonzales_2026_eeg_alpha_rhythm.md:93, the participant keeps attention on the sound of one object while scripted feedback rewards attention; the provisional answer of 2026-12-21: experience_passively, the focus rating an extra answer."
-            }
-          ]
-        },
-        {
-          "does": "Rests with eyes open, then with eyes closed, about 1.5 minutes each.",
-          "game_type": "hold_state",
-          "author_task_names": [
-            "resting"
-          ],
-          "basis": "same_kind",
-          "same_kind_as": {
-            "hedtsk_id": "hedtsk_rest",
-            "paper_model": null
-          },
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "",
-          "history": []
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -44770,46 +44204,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "After the streaming task, hears 10-second trials of 500 Hz tones timed to fall in systole or in diastole, and after each trial judges whether the tones were in synchrony with or delayed relative to their own heartbeat; 100 trials (heartbeat discrimination).",
-          "game_type": "monitor_self",
-          "author_task_names": [
-            "discrimination"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "veillette_2026_listening_your_heart.md:717 to :759: a modified heartbeat discrimination task (Whitehead et al. 1977) done after the main streaming task to measure interoceptive accuracy; the answer is about the player's own heartbeat, so monitor_self with an answer comparing it with an outside signal (hed-task MODEL.md:22). Same experiment as on007949, which the paper names.",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "respond_to_rule",
-              "why": "after step 13 of the conversion, from the paper: veillette_2026_listening_your_heart.md:731 to :757, the task is a heartbeat discrimination; attending to one's own heartbeat is monitor_self (hed-task MODEL.md:22, provisional)."
-            }
-          ]
-        },
-        {
-          "does": "Hears 10-second sequences of repeating ABA- tone triplets, the B tones timed by the online ECG to fall in systole or in diastole, and after each trial reports whether the sequence was heard as one integrated stream or as two streams; 100 trials.",
-          "game_type": "respond_to_rule",
-          "author_task_names": [
-            "streaming"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "veillette_2026_listening_your_heart.md:576, :621, :640: 100 ten-second trials of ABA- sequences, the A-tone frequency set by QUEST+ from the integrated or streaming responses, which are the stream segregation judgments analysed; veillette_2026_listening_your_heart.md:172: participants classify the sequence as one or more streams. A judgment of each presented sequence, announced, so respond_to_rule (hed-task MODEL.md:16), not experience_passively. The paper names ds007949 (on007949, veillette_2026_listening_your_heart.md:1003); this dataset has the same title, authors and 22 participants, so it is read as the same experiment.",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "experience_passively",
-              "why": "after step 13 of the conversion, from the paper: veillette_2026_listening_your_heart.md:640, a stream segregation judgment follows every trial, so judging is announced; a judgment of each presented sequence is respond_to_rule (hed-task MODEL.md:16, provisional)."
-            }
-          ]
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {
@@ -44839,46 +44234,7 @@
           "found_in": "file_names"
         }
       ],
-      "tasks": [
-        {
-          "does": "After the streaming task, hears 10-second trials of 500 Hz tones timed to fall in systole or in diastole, and after each trial judges whether the tones were in synchrony with or delayed relative to their own heartbeat; 100 trials (heartbeat discrimination).",
-          "game_type": "monitor_self",
-          "author_task_names": [
-            "discrimination"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "veillette_2026_listening_your_heart.md:717 to :759: a modified heartbeat discrimination task (Whitehead et al. 1977) done after the main streaming task to measure interoceptive accuracy; the answer is about the player's own heartbeat, so monitor_self with an answer comparing it with an outside signal (hed-task MODEL.md:22).",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "respond_to_rule",
-              "why": "after step 13 of the conversion, from the paper: veillette_2026_listening_your_heart.md:731 to :757, the task is a heartbeat discrimination; attending to one's own heartbeat is monitor_self (hed-task MODEL.md:22, provisional)."
-            }
-          ]
-        },
-        {
-          "does": "Hears 10-second sequences of repeating ABA- tone triplets, the B tones timed by the online ECG to fall in systole or in diastole, and after each trial reports whether the sequence was heard as one integrated stream or as two streams; 100 trials.",
-          "game_type": "respond_to_rule",
-          "author_task_names": [
-            "streaming"
-          ],
-          "basis": "first_pass",
-          "confidence": "high",
-          "read_from": "nemar_mirror_2026_10_13",
-          "checked": false,
-          "notes": "veillette_2026_listening_your_heart.md:576, :621, :640: 100 ten-second trials of ABA- sequences, the A-tone frequency set by QUEST+ from the integrated or streaming responses, which are the stream segregation judgments analysed; veillette_2026_listening_your_heart.md:172: participants classify the sequence as one or more streams. A judgment of each presented sequence, announced, so respond_to_rule (hed-task MODEL.md:16), not experience_passively. The paper names this dataset (veillette_2026_listening_your_heart.md:1003).",
-          "history": [
-            {
-              "date": "2026-12-21",
-              "was": "experience_passively",
-              "why": "after step 13 of the conversion, from the paper: veillette_2026_listening_your_heart.md:640, a stream segregation judgment follows every trial, so judging is announced; a judgment of each presented sequence is respond_to_rule (hed-task MODEL.md:16, provisional)."
-            }
-          ]
-        }
-      ],
+      "tasks": [],
       "notes": ""
     },
     {

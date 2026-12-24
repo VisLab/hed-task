@@ -106,6 +106,7 @@ The forms of the task that studies use, each described in full.
 ## Studies compared with this task
 
 - [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Observation condition: confidence rating for an observed decision (dataset task label main): new task, compared with the base form; 1 difference (draft model)
+- [Veillette et al. (2026)](../papers/veillette_2026_listening_your_heart.md), Heartbeat discrimination task (dataset label discrimination): the variant "Heartbeat Discrimination (Whitehead)"; 2 differences (draft model)
 
 ## Key references
 
@@ -126,4 +127,6 @@ The forms of the task that studies use, each described in full.
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
 
 - Disentangling the origins of confidence in speeded perceptual judgments through multimodal imaging: [10.82901/nemar.on002158](https://doi.org/10.82901/nemar.on002158)
+- Auditory Streaming and Interoception: [10.82901/nemar.on007895](https://doi.org/10.82901/nemar.on007895) (variation [Heartbeat Discrimination (Whitehead)](#variation-heartbeat-discrimination-whitehead))
+- Auditory Streaming and Interoception: [10.82901/nemar.on007949](https://doi.org/10.82901/nemar.on007949) (variation [Heartbeat Discrimination (Whitehead)](#variation-heartbeat-discrimination-whitehead))
 

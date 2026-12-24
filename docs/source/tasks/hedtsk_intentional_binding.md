@@ -122,6 +122,10 @@ Every variation listed here also has, beyond the base form:
     - Also engages: [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction)
 ```
 
+## Studies compared with this task
+
+- [Veillette et al. (2023)](../papers/veillette_2023_temporal_dynamics_brain.md), Stimulation block: reaction time task with muscle stimulation and an agency judgment: new task, compared with the variant "Involuntary Action Control (TMS)"; 9 differences (draft model)
+
 ## Key references
 
 - Haggard, P., Clark, S., & Kalogeras, J. (2002). Voluntary action and conscious awareness. Nature Neuroscience, 5(4), 382-385. ([DOI](https://doi.org/10.1038/nn827), [PubMed](https://pubmed.ncbi.nlm.nih.gov/11896397/))
@@ -137,4 +141,10 @@ Every variation listed here also has, beyond the base form:
 ## External links
 
 - Cognitive Atlas: [Interval Estimation Task](https://www.cognitiveatlas.org/task/id/tsk_YShVp2KOuWrSS) (related match)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Illusion of Agency over Electrically-Actuated Movements: [10.82901/nemar.on004561](https://doi.org/10.82901/nemar.on004561) (variation [Involuntary Action Control (TMS)](#variation-involuntary-action-control-tms))
 

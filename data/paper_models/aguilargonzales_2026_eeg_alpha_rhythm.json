@@ -10,7 +10,77 @@
         "repository": "NEMAR",
         "id": "on006839",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006839",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "In a VR room, keeps attention on the sound of one named object for each of four 2-minute blocks, with no feedback; rates after each block how focused they were.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "control"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:63, :93: in the control condition no feedback is given, but participants are still asked to keep their attention on the named sound, as in the feedback conditions; the earlier description (observing the room with no task) was wrong. aguilargonzales_2026_eeg_alpha_rhythm.md:77: a focus rating after every block, an extra answer (provisional, 2026-12-21).",
+            "history": []
+          },
+          {
+            "does": "In a VR room, keeps attention on the sound of one named object for each of four 2-minute blocks, believing that attention controls the room; the objects grow dimmer and quieter (scripted feedback penalizing lack of attention); rates after each block how focused they were.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "negative"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:93: at the start of each block a recorded voice tells the participant to focus attention on the sound of one object and ignore the others (Wells' attention training technique); aguilargonzales_2026_eeg_alpha_rhythm.md:85: participants are led to believe that their attention drives the brightness and volume of the objects, but the changes are scripted (sham feedback, the facet deception); aguilargonzales_2026_eeg_alpha_rhythm.md:77: after every block a rating of how focused the participant was (0 to 100), an extra answer. Coded experience_passively by the provisional answer of 2026-12-21; the announced rating sits against hed-task MODEL.md:16.",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "imagine_action",
+                "why": "after step 13 of the conversion, from the paper: aguilargonzales_2026_eeg_alpha_rhythm.md:93, the participant keeps attention on the sound of one object while scripted feedback punishes lack of attention; the provisional answer of 2026-12-21: experience_passively, the focus rating an extra answer."
+              }
+            ]
+          },
+          {
+            "does": "In a VR room, keeps attention on the sound of one named object for each of four 2-minute blocks, believing that attention controls the room; the objects grow brighter and louder (scripted feedback rewarding attention); rates after each block how focused they were.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "positive"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "aguilargonzales_2026_eeg_alpha_rhythm.md:93: at the start of each block a recorded voice tells the participant to focus attention on the sound of one object and ignore the others (Wells' attention training technique); aguilargonzales_2026_eeg_alpha_rhythm.md:85: participants are led to believe that their attention drives the brightness and volume of the objects, but the changes are scripted (sham feedback, the facet deception); aguilargonzales_2026_eeg_alpha_rhythm.md:77: after every block a rating of how focused the participant was (0 to 100), an extra answer. Coded experience_passively by the provisional answer of 2026-12-21; the announced rating sits against hed-task MODEL.md:16.",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "imagine_action",
+                "why": "after step 13 of the conversion, from the paper: aguilargonzales_2026_eeg_alpha_rhythm.md:93, the participant keeps attention on the sound of one object while scripted feedback rewards attention; the provisional answer of 2026-12-21: experience_passively, the focus rating an extra answer."
+              }
+            ]
+          },
+          {
+            "does": "Rests with eyes open, then with eyes closed, about 1.5 minutes each.",
+            "game_type": "hold_state",
+            "author_task_names": [
+              "resting"
+            ],
+            "basis": "same_kind",
+            "same_kind_as": {
+              "hedtsk_id": "hedtsk_rest",
+              "paper_model": null
+            },
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "",
+            "history": []
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",

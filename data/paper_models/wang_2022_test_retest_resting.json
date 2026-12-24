@@ -10,7 +10,88 @@
         "repository": "NEMAR",
         "id": "on004148",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004148",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "Rests with eyes closed.",
+            "game_type": "hold_state",
+            "author_task_names": [
+              "eyesclosed"
+            ],
+            "basis": "same_kind",
+            "same_kind_as": {
+              "hedtsk_id": "hedtsk_rest",
+              "paper_model": null
+            },
+            "confidence": "medium",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "",
+            "history": []
+          },
+          {
+            "does": "Rests with eyes open.",
+            "game_type": "hold_state",
+            "author_task_names": [
+              "eyesopen"
+            ],
+            "basis": "same_kind",
+            "same_kind_as": {
+              "hedtsk_id": "hedtsk_rest",
+              "paper_model": null
+            },
+            "confidence": "medium",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "",
+            "history": []
+          },
+          {
+            "does": "With eyes closed for five minutes, counts backwards from 5000 by sevens; now and then is paused and asked to say the current number.",
+            "game_type": "solve_problem",
+            "author_task_names": [
+              "mathematic"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "wang_2022_test_retest_resting.md:99: serial subtraction from 5000 by 7s, eyes closed; wang_2022_test_retest_resting.md:63: participants could be probed during the task to say the current number, so answers are worked out and checked (solve_problem).",
+            "history": []
+          },
+          {
+            "does": "With eyes closed for five minutes, recalls the events of the day from waking until arriving at the lab.",
+            "game_type": "recall_from_life",
+            "author_task_names": [
+              "memory"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "wang_2022_test_retest_resting.md:99: retrieval of recent episodic memories, recalling the events of the day from waking until arriving at the lab, eyes closed, repeated if finished in under five minutes; a questionnaire after each cognitive state checks that the participant stayed on task (wang_2022_test_retest_resting.md:63).",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "imagine_action",
+                "why": "after step 13 of the conversion, from the paper: wang_2022_test_retest_resting.md:99, the memory run asks the participant to recall the events of the day from waking until arriving at the lab; remembering from one's life is recall_from_life (hed-task MODEL.md:21, provisional)."
+              }
+            ]
+          },
+          {
+            "does": "With eyes closed for five minutes, silently sings favourite songs in the head, repeating a song if finished early.",
+            "game_type": "imagine_action",
+            "author_task_names": [
+              "music"
+            ],
+            "basis": "first_pass",
+            "confidence": "medium",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "wang_2022_test_retest_resting.md:99: (silent) singing of music lyrics, favourite songs sung in the head, eyes closed. Imagined speech, so imagine_action with speaking; the imagine_action boundary sends one state held through a recording with no cues to hold_state, but hed-task MODEL.md:22 keeps hold_state for rest and fixation, so imagine_action is kept.",
+            "history": []
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",
@@ -1178,7 +1259,7 @@
       "game_type": {
         "value": "imagine_action",
         "basis": "stated",
-        "fit": "nearest",
+        "fit": "exact",
         "evidence": [
           {
             "source": "paper",
@@ -1191,7 +1272,7 @@
             "quote": "The present experiment consisted of three subject-driven cognitive states: retrieval of recent episodic memories, serial subtractions, and (silent) singing of music lyrics"
           }
         ],
-        "reasoning": "The participant imagines an act of the voice, singing, and makes no sound; nothing is worked out and the paper describes no answer. The fit is only the nearest because the definition has the player imagine on a cue each time, and here one instruction starts five minutes of singing. The definition sends a state kept through a whole recording without cues to Hold a state; that type was set aside because it holds only rest and fixation, and a song is a run of different acts and not one state."
+        "reasoning": "The participant imagines an act of the voice, singing, and makes no sound; nothing is worked out and the paper describes no answer. One instruction starts five minutes of singing, with no cue for each act; the boundary of the type covers imagining kept up through a whole recording. Hold a state was set aside because it holds only rest and fixation, and a song is a run of different acts and not one state."
       },
       "rules": {
         "imagined_action": {
@@ -1544,25 +1625,6 @@
         "EEG (63 or 64 Ag/AgCl active electrodes, extended 10-20 system, Brain Products; 500 Hz; two channels for electrooculograms; online reference FCz)"
       ],
       "not_in_vocabulary": [
-        {
-          "part": "game_type",
-          "name": "",
-          "proposed": "imagining_without_cues",
-          "description": "The player imagines an action or an event from one instruction and carries on at their own pace for the whole recording, with no cue for each act. Widening the boundary of Imagine performing an action would cover it, with no new game type.",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Released EEG recordings, EEG cognitive state",
-              "quote": "For the music task, participants were asked to sing their favourite songs in their head."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Released EEG recordings, EEG cognitive state",
-              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
-            }
-          ],
-          "reasoning": "The boundary of Imagine performing an action asks for a cue each time, and Hold a state holds only rest and fixation, so the two definitions leave this case between them."
-        },
         {
           "part": "rule",
           "name": "imagined_action",

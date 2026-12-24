@@ -10,7 +10,81 @@
         "repository": "NEMAR",
         "id": "on006468",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006468",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "Listens to the first audiobook, a story of about 20 minutes in two parts, and answers three comprehension questions after each part.",
+            "game_type": "study_then_test",
+            "author_task_names": [
+              "audiobook1"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "habersetzer_2025_meg_scans_comprehensive.md:83: two Poe stories read in German, each in two parts; three comprehension questions after each part (results in the behavioral file task-AudiobookQuestions). Three questions after ten minutes of story may only keep the listener attentive. sub-01 was a pilot with other audiobooks (habersetzer_2025_meg_scans_comprehensive.md:139).",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "experience_passively",
+                "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_test (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
+              }
+            ]
+          },
+          {
+            "does": "Listens to the second audiobook, a story of about 20 minutes in two parts, and answers three comprehension questions after each part.",
+            "game_type": "study_then_test",
+            "author_task_names": [
+              "audiobook2"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "habersetzer_2025_meg_scans_comprehensive.md:83: as the first audiobook; three comprehension questions after each part. sub-01 was a pilot with other audiobooks (habersetzer_2025_meg_scans_comprehensive.md:139).",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "experience_passively",
+                "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_test (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
+              }
+            ]
+          },
+          {
+            "does": "Hears 60 short up-chirps (0.1 Hz to 10 kHz sweeps) about 1.2 seconds apart while keeping the gaze on a fixation cross.",
+            "game_type": "experience_passively",
+            "where": "the start of each audiobook recording, before the story",
+            "author_task_names": [
+              "audiobook1",
+              "audiobook2"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "habersetzer_2025_meg_scans_comprehensive.md:83: at the beginning of each audiobook block, before playback, 60 up-chirps with an ISI of at least 1.1 s plus jitter, used to check MEG signal quality; habersetzer_2025_meg_scans_comprehensive.md:58: gaze on a fixation cross. No response is described. sub-01 has no chirps (habersetzer_2025_meg_scans_comprehensive.md:139).",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "experience_passively",
+                "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_test (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
+              }
+            ]
+          },
+          {
+            "does": "The participant hears 120 Oldenburg matrix sentences in noise at intelligibility levels from 20% to 95%.",
+            "game_type": "experience_passively",
+            "author_task_names": [
+              "olsa"
+            ],
+            "basis": "first_pass",
+            "confidence": "medium",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "habersetzer_2025_meg_scans_comprehensive.md:83: the instruction to repeat the understood words belongs to the adaptive speech reception threshold lists run before the main block; the 120 sentences of the recorded run follow at intervals of about 1.2 s with no response described, and habersetzer_2025_meg_scans_comprehensive.md:58 to :83 list the seven MEG recordings without the threshold lists. Read as listening only; the paper does not say so in words (an inference).",
+            "history": []
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",

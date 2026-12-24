@@ -197,6 +197,7 @@ The forms of the task that studies use, each described in full.
 
 - [Bukach et al. (2021)](../papers/bukach_2021_open_science_path.md), N400 word pair judgment (dataset label WordPR): new variant; 6 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), N400: new variant; 6 differences (draft model)
+- [Kocsis et al. (2023)](../papers/kocsis_2023_immediate_neural_impact.md), Semantic prediction task with button press (laboratory, weeks before and 2 months after surgery): new variant of the variant "Sentence Context Priming"; 4 differences (draft model)
 
 ## Key references
 

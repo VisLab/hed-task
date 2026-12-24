@@ -10,7 +10,19 @@
         "repository": "NEMAR",
         "id": "on005296",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005296",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "Reads sentences shown one word at a time (600 ms per word), some with semantic, agreement or word-order violations, and after each sentence judges at a prompt, with one of two gamepad buttons, whether the sentence was acceptable.",
+            "game_type": "respond_to_rule",
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "emmorey_2025_assessing_sensitivity_semantic.md:59, :97: a sentence acceptability judgment at an orange question mark after each sentence, good or bad by button, fast and accurate. The paper names only the gamepad; the headset for verbal responses in the dataset README is not mentioned.",
+            "history": []
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",

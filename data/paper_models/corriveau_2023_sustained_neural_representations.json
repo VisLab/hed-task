@@ -10,7 +10,25 @@
         "repository": "NEMAR",
         "id": "on004278",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004278",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "On each trial reads the written names of two personally familiar people or places, then on a retro-cue (1 or 2) recalls and visualizes the person or place named first or second for about 4 seconds; rates the vividness of each item on a questionnaire after the scan.",
+            "game_type": "recall_from_life",
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "corriveau_2023_sustained_neural_representations.md:39: 6 people and 6 places supplied by each participant in a survey before the scan; corriveau_2023_sustained_neural_representations.md:52, :60: two cues of 800 ms, a retro-cue of 500 ms, then a recall period with no visual stimulus; 8 runs of 24 trials. corriveau_2023_sustained_neural_representations.md:62: vividness rated after the scan, an extra answer.",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "imagine_action",
+                "why": "after step 13 of the conversion, from the paper: corriveau_2023_sustained_neural_representations.md:39, :52, the cues name people and places the participant knows from life, listed by the participant in a survey before the scan, and nothing is studied in the session; remembering from one's life is recall_from_life (hed-task MODEL.md:21, provisional)."
+              }
+            ]
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",

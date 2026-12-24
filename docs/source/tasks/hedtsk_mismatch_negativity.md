@@ -119,6 +119,7 @@ Every variation listed here also has, beyond the base form:
 - [Isbell et al. (2025)](../papers/isbell_2025_cognitive_electrophysiology_socioeconomic.md), Passive auditory oddball: base form; 3 differences (draft model)
 - [Kappenman et al. (2021)](../papers/kappenman_2021_erp_core.md), MMN: base form; 3 differences (draft model)
 - [Liebherr et al. (2021)](../papers/liebherr_2021_eeg_behavioral_correlates.md), Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus): new variant; 3 differences (draft model)
+- [Rutiku et al. (2024)](../papers/rutiku_2024_assessing_mismatch_negativity.md), Optimum-1 (for MMN): new variant of the variant "Multi-Feature MMN (Optimum)"; 4 differences (draft model)
 
 ## Key references
 
@@ -140,6 +141,7 @@ Datasets on [NEMAR](https://nemar.org) that run the task, from the task models o
 
 - ERP CORE: [10.82901/nemar.nm000132](https://doi.org/10.82901/nemar.nm000132)
 - Runabout: A mobile EEG study of auditory oddball processing in laboratory and real-world conditions: [10.82901/nemar.on003620](https://doi.org/10.82901/nemar.on003620)
+- Auditory oddball comparison (Optimum-1, Learning-oddball, and the local-global paradigm): [10.82901/nemar.on005429](https://doi.org/10.82901/nemar.on005429) (variation [Multi-Feature MMN (Optimum)](#variation-multi-feature-mmn-optimum))
 - Cognitive Electrophysiology in Socioeconomic Context in Adulthood: [10.82901/nemar.on005863](https://doi.org/10.82901/nemar.on005863)
 - Cognitive Electrophysiology in Socioeconomic Context in Adulthood: An EEG dataset: [10.82901/nemar.on006018](https://doi.org/10.82901/nemar.on006018)
 - PURSUE MMN Auditory Oddball: [10.82901/nemar.on007069](https://doi.org/10.82901/nemar.on007069)

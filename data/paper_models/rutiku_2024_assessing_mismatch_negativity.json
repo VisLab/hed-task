@@ -10,7 +10,64 @@
         "repository": "NEMAR",
         "id": "on005429",
         "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005429",
-        "tasks_not_modeled": []
+        "tasks_not_modeled": [],
+        "first_pass": [
+          {
+            "does": "Hears an auditory oddball sequence with long intervals, counts the deviant sounds and reports the count at the end.",
+            "game_type": "respond_to_rule",
+            "author_task_names": [
+              "LearningOddball"
+            ],
+            "basis": "same_kind",
+            "same_kind_as": {
+              "hedtsk_id": "hedtsk_oddball",
+              "paper_model": null
+            },
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "rutiku_2024_assessing_mismatch_negativity.md:103: participants concentrate on the sounds and count the deviants, reporting the number after the paradigm; 682 sounds, 96 deviants, about 12 minutes.",
+            "history": []
+          },
+          {
+            "does": "Hears five-sound sequences in the local-global paradigm, counts the rare sequences (global deviants) and reports the count after every four blocks.",
+            "game_type": "respond_to_rule",
+            "author_task_names": [
+              "LocalGlobal"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "rutiku_2024_assessing_mismatch_negativity.md:124: participants concentrate on the sounds and count the rarely occurring quintlets, reporting the count after every four blocks; eight blocks.",
+            "history": []
+          },
+          {
+            "does": "Hears an Optimum-1 sequence (a standard sound with frequency, intensity, duration and location deviants) without attending to it, while watching a silent subtitled movie on a laptop, and gives a short summary of the movie afterwards.",
+            "game_type": "experience_passively",
+            "combined_with": [
+              {
+                "game_type": "study_then_test",
+                "how": "throughout"
+              }
+            ],
+            "author_task_names": [
+              "Optimum1"
+            ],
+            "basis": "first_pass",
+            "confidence": "high",
+            "read_from": "nemar_mirror_2026_10_13",
+            "checked": false,
+            "notes": "rutiku_2024_assessing_mismatch_negativity.md:101: participants were asked to concentrate on the movie and summarize it after the paradigm; 1450 sounds, about 13 minutes. rutiku_2024_assessing_mismatch_negativity.md:175: no task besides watching the movie. The summary only checks that the movie was watched, so study_then_test may be forced.",
+            "history": [
+              {
+                "date": "2026-12-21",
+                "was": "experience_passively",
+                "why": "after step 13 of the conversion, from the paper: rutiku_2024_assessing_mismatch_negativity.md:101, :175, the sounds are ignored while a silent subtitled movie plays, and the participant is told beforehand to summarize the movie afterwards; watching material with an announced question about its content is study_then_test (hed-task MODEL.md:16, provisional), combined throughout with the ignored sounds, as the movie is in the Mismatch Negativity Task."
+              }
+            ]
+          }
+        ]
       },
       {
         "repository": "OpenNeuro",
