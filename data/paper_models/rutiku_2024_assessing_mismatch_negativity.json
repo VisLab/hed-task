@@ -1,0 +1,2114 @@
+{
+  "template_version": "0.9",
+  "paper": {
+    "citation": "Rutiku, R., Fiscone, C., Massimini, M., & Sarasso, S. (2024). Assessing mismatch negativity (MMN) and P3b within-individual sensitivity — A comparison between the local–global paradigm and two specialized oddball sequences. European Journal of Neuroscience, 59(5), 842-859.",
+    "doi": "10.1111/ejn.16302",
+    "pmid": "",
+    "url": "https://doi.org/10.1111/ejn.16302",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005429",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005429",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005429",
+        "url": "https://openneuro.org/datasets/ds005429",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-24",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, and the page with Figure 1.",
+      "read": "full_text",
+      "read_on": "2026-12-24"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supporting information SI.1 to SI.6: random against predictable deviants, individual counts, separate analyses of the four deviant types and further comparisons; not available.",
+      "read": "not_read",
+      "read_on": ""
+    }
+  ],
+  "sessions": [
+    {
+      "label": "single session",
+      "description": "EEG during three sound paradigms with rests between them, about 70 min, and an additional sound paradigm that is not part of this study; about 85 min of recording in all.",
+      "order": "counterbalanced",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "2.3 Overall procedure",
+          "quote": "The order of the three oddball paradigms was balanced across participants."
+        },
+        {
+          "source": "paper",
+          "where": "2.3 Overall procedure",
+          "quote": "Participants were given specific instructions for each paradigm prior to its commencement."
+        },
+        {
+          "source": "paper",
+          "where": "2.3 Overall procedure",
+          "quote": "They were asked to remain eyes-open during the sound sequences, but could freely rest between paradigms and report their impressions."
+        },
+        {
+          "source": "paper",
+          "where": "2.3 Overall procedure",
+          "quote": "In all, the three oddball paradigms took ca. 70 min to complete."
+        },
+        {
+          "source": "paper",
+          "where": "2.3 Overall procedure",
+          "quote": "Together with an additional paradigm of auditory scene segregation (not related to the purpose of the study at hand) the total recording time added up to ca. 85 min."
+        }
+      ],
+      "reasoning": "The order of the three paradigms was balanced; the place of the additional paradigm is not stated.",
+      "parts": [
+        {
+          "what": "Optimum-1",
+          "task_label": "Optimum-1 (for MMN)",
+          "catalog_task": "",
+          "note": "13.38 min; order balanced across participants."
+        },
+        {
+          "what": "learning-oddball",
+          "task_label": "Learning-oddball (for P3b)",
+          "catalog_task": "",
+          "note": "11.53 min on average; order balanced across participants."
+        },
+        {
+          "what": "local-global paradigm",
+          "task_label": "The local-global paradigm (for the local and global effect)",
+          "catalog_task": "",
+          "note": "33.33 min on average, with a break halfway; order balanced across participants."
+        },
+        {
+          "what": "paradigm of auditory scene segregation",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Only named in the paper, which does not say what the participants did; not modeled. Its place in the session is not stated."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Optimum-1 (for MMN)",
+      "experiment": "",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005429",
+          "author_task_name": "Optimum1",
+          "note": ""
+        }
+      ],
+      "summary": "The participant watches a silent movie with subtitles while a stream of short chords plays through headphones. Every second chord differs from the standard in pitch, loudness, length or direction. The participant is told not to pay attention to the sounds and to follow the movie, and gives a short summary of the movie at the end.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Figure 1 caption",
+            "quote": "The task of the participant is to watch a movie with subtitles and not pay any attention to the sound sequence."
+          },
+          {
+            "source": "paper",
+            "where": "2.4 Behavioral performance",
+            "quote": "There was no task for the Optimum-1 paradigm besides watching a movie."
+          },
+          {
+            "source": "paper",
+            "where": "2.2.1 Optimum-1 (for MMN)",
+            "quote": "Participants were asked to concentrate on the movie and give a short summary of what they had seen after the paradigm was finished."
+          }
+        ],
+        "reasoning": "The sounds are what the recording is about, and the participant is told to ignore them and is never asked about them. The summary that is asked for is about the movie, so watching the movie is a second job and not the main game."
+      },
+      "rules": {
+        "instruction": {
+          "value": "none",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "The task of the participant is to watch a movie with subtitles and not pay any attention to the sound sequence."
+            }
+          ],
+          "reasoning": "The participant is told to ignore the sounds."
+        }
+      },
+      "answers": [],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper names no payment, reward or outcome that depends on what the participant does."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run has one phase; nothing is trained and then tested."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory",
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "The task of the participant is to watch a movie with subtitles and not pay any attention to the sound sequence."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "A movie with Italian subtitles was played without sound on a separate laptop for the duration of the Optimum-1 paradigm."
+            }
+          ],
+          "reasoning": "The sounds are heard and the movie is seen."
+        },
+        "stimulus_type": {
+          "value": [
+            "tones",
+            "video",
+            "text"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "The standard sounds were chords of 523, 1046, and 1569 Hz"
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "A movie with Italian subtitles was played without sound on a separate laptop for the duration of the Optimum-1 paradigm."
+            }
+          ],
+          "reasoning": "The chords are synthesized from three partials, so they are tones and not music. The movie is video and its subtitles are text."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "They were informed about the purpose of the study and gave written consent for participation."
+            }
+          ],
+          "reasoning": "The participants were told the purpose of the study, and nothing says that they were misled."
+        },
+        "task_io_device": {
+          "value": [
+            "headphones",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Overall procedure",
+              "quote": "binaurally via noise-blocking Sennheiser headphones (CX 3.00) at 15% of maximum volume"
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "A movie with Italian subtitles was played without sound on a separate laptop for the duration of the Optimum-1 paradigm."
+            }
+          ],
+          "reasoning": "The movie was shown on a laptop. The summary was given to the experimenter in a form the paper does not state."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "All sounds were separated by a fixed ISI of 500 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "Standard and deviant sounds were presented alternately."
+            }
+          ],
+          "reasoning": "The program sets the pace, and the four kinds of deviant are mixed in one sequence."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1.2 MMN versus local effect",
+              "quote": "We do this in a sample of healthy participants in order to establish a baseline to which clinical populations can be compared in the future."
+            }
+          ],
+          "reasoning": "The paradigms are examined for later use with patients, but the paper does not say that the form was changed to suit patients."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "Their age ranged from 20 to 49 years (m = 28, SD = 9)."
+            }
+          ],
+          "reasoning": "20 to 49 years spans both values."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "12.5 for each of four deviant types; 50 for all deviants together",
+          "unit": "% of sounds",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "Thus, each deviant type constituted 12.5% of all trials (i.e., 180 trials)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "Standard and deviant sounds were presented alternately."
+            }
+          ],
+          "reasoning": "The total follows from the strict alternation."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "1450 (720 standards and 720 deviants after 10 opening standards)",
+          "unit": "sounds",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "The total number of sounds for this paradigm was 1450."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "The paradigm started with 10 standard sounds to introduce habituation."
+            }
+          ],
+          "reasoning": "The split follows from 180 trials for each of four types and the 10 opening sounds."
+        },
+        {
+          "setting": "stimulus_similarity",
+          "value": "pitch: 609, 1218, 1827 Hz or 450, 900, 1350 Hz against 523, 1046, 1569 Hz; loudness: 15% softer; duration: 27 ms shorter than 50 ms; direction: left or right against front",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "The standard sounds were chords of 523, 1046, and 1569 Hz"
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "Half of the frequency deviants were higher than the standards (a chord of 609, 1218, and 1827 Hz) and the other half were lower than the standards (a chord of 450, 900, and 1350 Hz)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "The intensity deviants were 15% softer compared with the standards. The duration deviants were 27 ms shorter than the standards."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "ca. 70",
+          "unit": "dB",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Overall procedure",
+              "quote": "at 15% of maximum volume (corresponding to ca. 70 dB)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "13.38",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "The total duration of the Optimum-1 task was 13.38 min."
+            }
+          ],
+          "reasoning": "One unbroken run."
+        }
+      ],
+      "material": "Three-partial chords of 50 ms, a standard alternating with deviants of four kinds (pitch, loudness, duration, direction), and a silent movie with Italian subtitles.",
+      "combined_with": [
+        {
+          "game_type": "study_then_test",
+          "task": "",
+          "how": "throughout",
+          "note": "The participant follows a silent movie with subtitles for the whole run and gives a short summary of it afterwards, as asked. The sounds, which are measured, are to be ignored."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant is asked to concentrate on a silent movie with subtitles, not to attend to the sounds, and to give a short summary of the movie afterwards.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "The task of the participant is to watch a movie with subtitles and not pay any attention to the sound sequence."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "A movie with Italian subtitles was played without sound on a separate laptop for the duration of the Optimum-1 paradigm."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "Participants were asked to concentrate on the movie and give a short summary of what they had seen after the paradigm was finished."
+            }
+          ],
+          "reasoning": "The sentence of the paper is read as one instruction given before the run."
+        },
+        {
+          "text": "Ten standard chords play first.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "The paradigm started with 10 standard sounds to introduce habituation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Standard and deviant chords then alternate. Each deviant differs from the standard in one feature: pitch, loudness, duration or direction.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "Standard and deviant sounds were presented alternately."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "Each deviant type differed from the standard in only one dimension."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "When the sounds have ended, the participant gives a short summary of the movie.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4 Behavioral performance",
+              "quote": "After the paradigm had finished, participants were asked to give a short recap of what they had seen and all participants were able to describe the movie accurately in a couple of sentences."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Sound: standard, deviant",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.3 Experimental conditions",
+              "quote": "Two experimental conditions were created for the Optimum-1 paradigm."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Kind of deviant: frequency (higher or lower), intensity, duration, location (left or right)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 1 caption",
+              "quote": "Four types of deviant sounds are tested — frequency deviants, intensity deviants, duration deviants, and location deviants."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Mismatch negativity: response to deviants against standards, 0-400 ms after onset, tested for each participant and for the group",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.4 Inferential analysis",
+              "quote": "The MMN and the local effect were assessed within the time window of 0–400 ms after stimulus onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Whether the summary of the movie was accurate, as a check that the movie was followed",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4 Behavioral performance",
+              "quote": "After the paradigm had finished, participants were asked to give a short recap of what they had seen and all participants were able to describe the movie accurately in a couple of sentences."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_mismatch_negativity",
+        "hedvar_id": "hedvar_mismatch_negativity__multi_feature_mmn_optimum",
+        "note": "The sound sequence and the instruction to ignore the sounds are those of the Multi-Feature MMN (Optimum). The one difference of the job is the movie: the participant is asked for a summary of it afterwards, so the combined game is study_then_test and not experience_passively."
+      },
+      "processes": [
+        {
+          "process_id": "hed_acoustic_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_auditory_tone_discrimination",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_pitch_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 15,
+        "description": "Fifteen healthy participants (six male; three left-handed; the first author among them), 20 to 49 years old (mean 28, SD 9), with normal hearing and no history of audiological or neurological disorders. All did all three paradigms."
+      },
+      "recording": [
+        "EEG (62 channels, BrainAmp, 2500 Hz, forehead reference)",
+        "horizontal eye movements (two electrodes at the outer canthi)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "name": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The combined game says only that the movie is taken in and tested; what the test is (a short free summary) has no place in a combined game or in the list of answers. The kinds of deviant, which define this paradigm, show only in the manipulations and settings. The memory for sounds that the authors say the response reflects has no process of its own in the list of processes.",
+      "notes": "Not stated: which movie was shown, whether its length matched the run, and whether the summary was spoken or written. The wording leaves open whether the summary was announced before the run; it is read as announced, because the request stands in one sentence with the instruction to concentrate on the movie. The movie was silent because its sound was off; whether it held people or emotional scenes is not stated, so the social and emotional facets are empty. Timing: sounds of 50 ms, including a rise and fall time of 5 ms, separated by a fixed ISI of 500 ms."
+    },
+    {
+      "task_label": "Learning-oddball (for P3b)",
+      "experiment": "",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005429",
+          "author_task_name": "LearningOddball",
+          "note": ""
+        }
+      ],
+      "summary": "Short chords play one at a time through headphones, mostly the same one and now and then a higher one. The participant attends to the sounds, silently counts the higher ones and reports the total at the end. Half of the time the higher chords come at regular places in the stream.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2.2 Learning-oddball (for P3b)",
+            "quote": "Participants were instructed to concentrate on the sounds and count the number of deviants."
+          },
+          {
+            "source": "paper",
+            "where": "2.2.2 Learning-oddball (for P3b)",
+            "quote": "They were asked to report the number of deviants after the paradigm had finished."
+          }
+        ],
+        "reasoning": "The participant judges every sound by an instructed rule and counts those that meet it."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "Participants were instructed to concentrate on the sounds and count the number of deviants."
+            }
+          ],
+          "reasoning": "All sounds are attended and only one kind of deviant is mixed with the standards."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no signal before a target."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "They were of higher pitch than the standard sounds (chords of 609, 1218, and 1827 Hz) but identical in every other respect."
+            }
+          ],
+          "reasoning": "The deviant always has the same higher pitch, so each sound can be recognized for what it is. The other reading, that each sound is compared with a remembered standard, would give held_in_mind; the instruction as worded to the participants would settle it."
+        },
+        "response_demand": {
+          "value": "covert_response",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "Participants were instructed to concentrate on the sounds and count the number of deviants."
+            }
+          ],
+          "reasoning": "The deviants are counted silently and one number is reported afterwards; nothing is done for a single item."
+        },
+        "rule_asks": {
+          "value": "count",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "Participants were instructed to concentrate on the sounds and count the number of deviants."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "Participants were instructed to concentrate on the sounds and count the number of deviants."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Overall procedure",
+              "quote": "Participants were given specific instructions for each paradigm prior to its commencement."
+            }
+          ],
+          "reasoning": "The counting rule is instructed. That half of the deviants come at regular places is a second matter, and the paper does not say whether participants were told of it."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "Participants were instructed to concentrate on the sounds and count the number of deviants."
+            }
+          ],
+          "reasoning": "One instruction holds for the run; only the spacing of the deviants changes."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "All sounds were separated by a randomly chosen ISI between 800 and 1200 ms."
+            }
+          ],
+          "reasoning": "One sound at a time, each with its own onset, about one a second."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The cycle of eight unpredictable and eight predictable deviants was repeated six times — for a total of 96 deviant trials (14.1% of all trials)."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2.2 Learning-oddball (for P3b)",
+                "quote": "Participants were instructed to concentrate on the sounds and count the number of deviants."
+              },
+              {
+                "source": "paper",
+                "where": "2.2.2 Learning-oddball (for P3b)",
+                "quote": "They were asked to report the number of deviants after the paradigm had finished."
+              }
+            ],
+            "reasoning": "The answer is a count with no fixed set of allowed values."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2.2 Learning-oddball (for P3b)",
+                "quote": "They were asked to report the number of deviants after the paradigm had finished."
+              }
+            ],
+            "reasoning": "One total is asked after the run."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2.2 Learning-oddball (for P3b)",
+                "quote": "Participants were instructed to concentrate on the sounds and count the number of deviants."
+              },
+              {
+                "source": "paper",
+                "where": "2.3 Overall procedure",
+                "quote": "Participants were given specific instructions for each paradigm prior to its commencement."
+              }
+            ],
+            "reasoning": "The instruction to count was given before the sounds began. That a total would be asked is taken to follow from it."
+          },
+          "note": "The total number of deviants, reported once after the run of about 11.5 minutes."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper names no payment, reward or outcome that depends on what the participant does."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run has one phase; nothing is trained and then tested."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "Participants were instructed to concentrate on the sounds and count the number of deviants."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "tones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The standard sounds were the same as in the Optimum-1 paradigm (chords of 523, 1046, and 1569 Hz)."
+            }
+          ],
+          "reasoning": "Chords synthesized from three partials."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "They were informed about the purpose of the study and gave written consent for participation."
+            }
+          ],
+          "reasoning": "The participants were told the purpose of the study, and nothing says that they were misled."
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Overall procedure",
+              "quote": "binaurally via noise-blocking Sennheiser headphones (CX 3.00) at 15% of maximum volume"
+            }
+          ],
+          "reasoning": "No response device is used while the sounds play. How the count was reported is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "All sounds were separated by a randomly chosen ISI between 800 and 1200 ms."
+            }
+          ],
+          "reasoning": "The program sets the pace."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1.2 MMN versus local effect",
+              "quote": "We do this in a sample of healthy participants in order to establish a baseline to which clinical populations can be compared in the future."
+            }
+          ],
+          "reasoning": "The paradigms are examined for later use with patients, but the paper does not say that the form was changed to suit patients."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "Their age ranged from 20 to 49 years (m = 28, SD = 9)."
+            }
+          ],
+          "reasoning": "20 to 49 years spans both values."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "14.1",
+          "unit": "% of sounds",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The cycle of eight unpredictable and eight predictable deviants was repeated six times — for a total of 96 deviant trials (14.1% of all trials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "682 (96 deviants)",
+          "unit": "sounds",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The total number of sounds for this paradigm was 682."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The cycle of eight unpredictable and eight predictable deviants was repeated six times — for a total of 96 deviant trials (14.1% of all trials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_similarity",
+          "value": "609, 1218 and 1827 Hz against 523, 1046 and 1569 Hz",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The standard sounds were the same as in the Optimum-1 paradigm (chords of 523, 1046, and 1569 Hz)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "They were of higher pitch than the standard sounds (chords of 609, 1218, and 1827 Hz) but identical in every other respect."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "ca. 70",
+          "unit": "dB",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Overall procedure",
+              "quote": "at 15% of maximum volume (corresponding to ca. 70 dB)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "11.53 on average",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The total duration of the learning-oddball task was 11.53 min on average."
+            }
+          ],
+          "reasoning": "One unbroken run."
+        }
+      ],
+      "material": "Three-partial chords of 50 ms: a frequent standard and a rare chord of higher pitch.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The participant is told to concentrate on the sounds and count the deviants.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "Participants were instructed to concentrate on the sounds and count the number of deviants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At least 10 standard chords play first.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The paradigm always started out with at least 10 standard sounds to introduce habituation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Eight deviants come at irregular places, with 2 to 10 standards (never 6) between them; the next eight always come after six standards. This cycle runs six times.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The paradigm started out with eight deviants randomly separated by two to 10 (with the exception of six) standards. The following eight deviants were always separated by six standards."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The cycle of eight unpredictable and eight predictable deviants was repeated six times — for a total of 96 deviant trials (14.1% of all trials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the run the participant reports the number of deviants.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "They were asked to report the number of deviants after the paradigm had finished."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Sound: standard, deviant",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.3 Experimental conditions",
+              "quote": "For the learning-oddball paradigm, two conditions were created as well."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Spacing of the deviants: irregular, regular (always six standards between them)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The paradigm started out with eight deviants randomly separated by two to 10 (with the exception of six) standards. The following eight deviants were always separated by six standards."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "P3b: response to deviants against standards, 0-700 ms after onset, tested for each participant and for the group",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.4 Inferential analysis",
+              "quote": "The P3b and the global effect were assessed within the time window of 0–700 ms after stimulus onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Counting error: the reported against the actual number of deviants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4 Behavioral performance",
+              "quote": "For the learning-oddball, 94.6 out of the actual 96 deviants were counted on average."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_oddball",
+        "hedvar_id": "hedvar_oddball__active_counting_vs_button_press_response",
+        "note": "The silent count of rare tones reported at the end. The regular spacing of half of the deviants is an addition that the game does not show; the paper sets its effect aside."
+      },
+      "processes": [
+        {
+          "process_id": "hed_perceptual_awareness",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1 Introduction",
+              "quote": "it is considered a domain-general marker for accessconsciousness"
+            }
+          ],
+          "reasoning": "The authors take the P3b as a marker of conscious access."
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the counting variant."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the counting variant."
+        },
+        {
+          "process_id": "hed_attentional_capture",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the counting variant."
+        },
+        {
+          "process_id": "hed_auditory_tone_discrimination",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "They were of higher pitch than the standard sounds (chords of 609, 1218, and 1827 Hz) but identical in every other respect."
+            }
+          ],
+          "reasoning": "Deviants differ from standards only in pitch."
+        }
+      ],
+      "participants": {
+        "n": 15,
+        "description": "Fifteen healthy participants (six male; three left-handed; the first author among them), 20 to 49 years old (mean 28, SD 9), with normal hearing and no history of audiological or neurological disorders. All did all three paradigms."
+      },
+      "recording": [
+        "EEG (62 channels, BrainAmp, 2500 Hz, forehead reference)",
+        "horizontal eye movements (two electrodes at the outer canthi)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule",
+          "name": "target_predictability",
+          "proposed": "regular_or_irregular",
+          "description": "Whether the place of the next target in a stream can be foreseen from what came before: never, always, or in some stretches of the run. Neither target_stimulus_rate (how often) nor rule_source (where the counting rule comes from) says it.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "The paradigm started out with eight deviants randomly separated by two to 10 (with the exception of six) standards. The following eight deviants were always separated by six standards."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.2 Learning-oddball (for P3b)",
+              "quote": "This regularity made them increasingly predictable"
+            }
+          ],
+          "reasoning": "The regularity concerns when the targets come and not what the participant does with them. The nearest idea among the candidates is cand_census__respond_under_a_rule__regularity_awareness, which is about knowing of a regularity."
+        }
+      ],
+      "game_model_limits": "The game does not say that half of the deviants come at regular places and could be foreseen; that is the feature that gives the paradigm its name, and it shows only in the manipulations and in the row under not_in_vocabulary.",
+      "notes": "Not stated: whether participants were told that some deviants come at regular places, and how the count was reported. The paper found no effect of the regular spacing and analyses all deviants together. Timing: sounds of the same form as in Optimum-1 (50 ms), separated by a randomly chosen ISI between 800 and 1200 ms."
+    },
+    {
+      "task_label": "The local-global paradigm (for the local and global effect)",
+      "experiment": "",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005429",
+          "author_task_name": "LocalGlobal",
+          "note": ""
+        }
+      ],
+      "summary": "Short chords play through headphones in quick groups of five. In each block one group is played most of the time, and a group that differs from it in the last chord comes now and then. The participant silently counts the rare groups and reports the count after every four blocks. The usual group may itself end on a different chord, so the rare group is sometimes the one with five equal chords.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2.3 The local-global paradigm",
+            "quote": "Participants were instructed to concentrate on the sounds and count the rarely occurring quintlets (i.e., task-relevant deviants)."
+          },
+          {
+            "source": "paper",
+            "where": "2.2.3 The local-global paradigm",
+            "quote": "They reported how many deviants they had counted after every four blocks."
+          }
+        ],
+        "reasoning": "The participant judges every group of five sounds by an instructed rule and counts those that meet it."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Participants were instructed to concentrate on the sounds and count the rarely occurring quintlets (i.e., task-relevant deviants)."
+            }
+          ],
+          "reasoning": "In half of the blocks the rare group has five equal chords while the usual group holds a chord that stands out. The chord that stands out is not said to call for anything or to be ignored, so none is given; the other value considered is distractor, which an instruction to disregard the last chord would settle."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no signal before a target."
+        },
+        "reference": {
+          "value": "held_in_mind",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "In another block, AAAAB would be the global standard and AAAAA would be the global deviant."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Each block began with the presentation of at least 10 standard quintlets to establish their regularity."
+            }
+          ],
+          "reasoning": "Which group is the rare one changes from block to block, so a group can be judged only against the usual group of the block, which the participant keeps in memory."
+        },
+        "response_demand": {
+          "value": "covert_response",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Participants were instructed to concentrate on the sounds and count the rarely occurring quintlets (i.e., task-relevant deviants)."
+            }
+          ],
+          "reasoning": "The deviants are counted silently and one number is reported afterwards; nothing is done for a single item."
+        },
+        "rule_asks": {
+          "value": "count",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Participants were instructed to concentrate on the sounds and count the rarely occurring quintlets (i.e., task-relevant deviants)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Participants were instructed to concentrate on the sounds and count the rarely occurring quintlets (i.e., task-relevant deviants)."
+            },
+            {
+              "source": "paper",
+              "where": "2.3 Overall procedure",
+              "quote": "Participants were given specific instructions for each paradigm prior to its commencement."
+            }
+          ],
+          "reasoning": "The rule to count the rare groups is instructed. Which group is rare in a block is learned from its opening groups; the paper does not say that it was announced."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Participants were instructed to concentrate on the sounds and count the rarely occurring quintlets (i.e., task-relevant deviants)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "In another block, AAAAB would be the global standard and AAAAA would be the global deviant."
+            }
+          ],
+          "reasoning": "The rule is always to count the rare groups. Which group is rare changes between blocks, which is a change of target and not of rule."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The groups or “quintlets” were in turn separated by a variable interval of 800 to 1100 ms (in 50-ms steps)."
+            }
+          ],
+          "reasoning": "The item is the group of five, and the groups are separated by about a second. Within a group the sounds come fast, but no sound is answered on its own."
+        },
+        "target_stimulus_rate": {
+          "value": "rare",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "In each block (eight in total), one quintlet was designated to be the standard and this quintlet was played 80% of the time."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The remaining 20% consisted of quintlets with a different 5th sound."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2.3 The local-global paradigm",
+                "quote": "Participants were instructed to concentrate on the sounds and count the rarely occurring quintlets (i.e., task-relevant deviants)."
+              },
+              {
+                "source": "paper",
+                "where": "2.2.3 The local-global paradigm",
+                "quote": "They reported how many deviants they had counted after every four blocks."
+              }
+            ],
+            "reasoning": "The answer is a count with no fixed set of allowed values."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2.3 The local-global paradigm",
+                "quote": "They reported how many deviants they had counted after every four blocks."
+              }
+            ],
+            "reasoning": "The count is asked twice, after blocks 4 and 8."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "2.2.3 The local-global paradigm",
+                "quote": "Participants were instructed to concentrate on the sounds and count the rarely occurring quintlets (i.e., task-relevant deviants)."
+              },
+              {
+                "source": "paper",
+                "where": "2.3 Overall procedure",
+                "quote": "Participants were given specific instructions for each paradigm prior to its commencement."
+              }
+            ],
+            "reasoning": "The instruction to count was given before the sounds began. That a total would be asked is taken to follow from it."
+          },
+          "note": "The number of rare groups of five, reported after every four blocks."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper names no payment, reward or outcome that depends on what the participant does."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "The run has one phase; nothing is trained and then tested."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Participants were instructed to concentrate on the sounds and count the rarely occurring quintlets (i.e., task-relevant deviants)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "tones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The stimuli were chords of either 350, 700, and 1400 Hz (hereafter sound A) or 500, 1000, and 2000 Hz (hereafter sound B)."
+            }
+          ],
+          "reasoning": "Chords synthesized from three partials."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "They were informed about the purpose of the study and gave written consent for participation."
+            }
+          ],
+          "reasoning": "The participants were told the purpose of the study, and nothing says that they were misled."
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Overall procedure",
+              "quote": "binaurally via noise-blocking Sennheiser headphones (CX 3.00) at 15% of maximum volume"
+            }
+          ],
+          "reasoning": "No response device is used while the sounds play. How the count was reported is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The groups or “quintlets” were in turn separated by a variable interval of 800 to 1100 ms (in 50-ms steps)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Each of the four possible combinations of global standards and global deviants was presented for two blocks. Block order was randomized."
+            }
+          ],
+          "reasoning": "The program sets the pace, and which group is the usual one is set for each block."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1.2 MMN versus local effect",
+              "quote": "We do this in a sample of healthy participants in order to establish a baseline to which clinical populations can be compared in the future."
+            }
+          ],
+          "reasoning": "The paradigms are examined for later use with patients, but the paper does not say that the form was changed to suit patients."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 Participants",
+              "quote": "Their age ranged from 20 to 49 years (m = 28, SD = 9)."
+            }
+          ],
+          "reasoning": "20 to 49 years spans both values."
+        }
+      },
+      "settings": [
+        {
+          "setting": "target_probability",
+          "value": "20",
+          "unit": "% of groups of five",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The remaining 20% consisted of quintlets with a different 5th sound."
+            }
+          ],
+          "reasoning": "By design; the counts reported (207 of 1121) give 18.5%."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "1121 on average in 8 blocks (207 global deviants, 914 global standards)",
+          "unit": "groups of five sounds",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Thus, there were a total of 207 global deviants and 914 global standards, on average, for the entire local–global task."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The total number of quintlets for this paradigm was 1121 on average"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "list_length",
+          "value": "5",
+          "unit": "sounds in a group",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "These stimuli were presented in groups of five with 150 ms SOA."
+            }
+          ],
+          "reasoning": "The length of the sequence that is one item."
+        },
+        {
+          "setting": "stimulus_similarity",
+          "value": "350, 700 and 1400 Hz against 500, 1000 and 2000 Hz",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The stimuli were chords of either 350, 700, and 1400 Hz (hereafter sound A) or 500, 1000, and 2000 Hz (hereafter sound B)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "ca. 70",
+          "unit": "dB",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3 Overall procedure",
+              "quote": "at 15% of maximum volume (corresponding to ca. 70 dB)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "33.33 on average, including a short break",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The total duration of the local–global task was 33.33 min on average (including a short break)."
+            }
+          ],
+          "reasoning": "The length of the whole task. No block length is given."
+        }
+      ],
+      "material": "Groups of five three-partial chords of 50 ms made from two chords, A and B: five equal chords, or four equal chords and a different fifth.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The participant is told to concentrate on the sounds and count the rare groups of five.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Participants were instructed to concentrate on the sounds and count the rarely occurring quintlets (i.e., task-relevant deviants)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A block begins with at least 10 of the usual groups.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Each block began with the presentation of at least 10 standard quintlets to establish their regularity."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The usual group then comes 80% of the time, and a group that differs in the fifth sound comes 20% of the time, with at least two usual groups between rare ones.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "In each block (eight in total), one quintlet was designated to be the standard and this quintlet was played 80% of the time."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The remaining 20% consisted of quintlets with a different 5th sound."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "separated by at least two standards"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Eight blocks run in random order, two for each of four pairings of usual and rare group, with 5 s of silence between blocks and a longer break after the fourth.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Each of the four possible combinations of global standards and global deviants was presented for two blocks. Block order was randomized."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Experimental blocks were separated by 5 s of silence to signify block change."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "There was also an additional break between blocks 4 and 5"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After every four blocks the participant reports how many rare groups were counted.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "They reported how many deviants they had counted after every four blocks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Fifth sound of the group (local): same as the first four, different",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The last sound could either be the same as the first four sounds or different. If the last sound was different it was automatically a local deviant."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Place of the group in the block (global): usual (80%), rare (20%)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Global deviance depended on the experimental block."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "In each block (eight in total), one quintlet was designated to be the standard and this quintlet was played 80% of the time."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Chord that begins the group: A, B",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The stimuli were chords of either 350, 700, and 1400 Hz (hereafter sound A) or 500, 1000, and 2000 Hz (hereafter sound B)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The first four sounds in each quintlet were always the same"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Local effect: response to the fifth sound when it differs against when it is the same, 0-400 ms after its onset",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.4 Inferential analysis",
+              "quote": "The MMN and the local effect were assessed within the time window of 0–400 ms after stimulus onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Global effect: response to rare against usual groups, 0-700 ms after the onset of the fifth sound",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5.4 Inferential analysis",
+              "quote": "The P3b and the global effect were assessed within the time window of 0–700 ms after stimulus onset."
+            },
+            {
+              "source": "paper",
+              "where": "2.5.2 Preprocessing",
+              "quote": "Note that the last sound in each quintlet was considered as stimulus onset for the local–global paradigm."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Counting error: the reported against the actual number of rare groups",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.4 Behavioral performance",
+              "quote": "the local–global paradigm, the average counting error was 8.9% (sd = 6, range = 1 to 22%)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_oddball",
+        "hedvar_id": "hedvar_oddball__active_counting_vs_button_press_response",
+        "note": "An oddball with a silent count, in which the rare item is a group of five sounds that is rare only by contrast with the usual group of its block, and in which a deviant sound within the group is crossed with the rarity of the group. The catalog has no such form of the Oddball Task. hedvar_mismatch_negativity__complex_pattern_mmn has a pattern as the regularity, but there the sounds are ignored."
+      },
+      "processes": [
+        {
+          "process_id": "hed_perceptual_awareness",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1 Introduction",
+              "quote": "it is considered a domain-general marker for accessconsciousness"
+            }
+          ],
+          "reasoning": "The authors take the P3b as a marker of conscious access."
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the counting variant."
+        },
+        {
+          "process_id": "hed_selective_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_temporal_attention",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the counting variant."
+        },
+        {
+          "process_id": "hed_attentional_capture",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the counting variant."
+        },
+        {
+          "process_id": "hed_auditory_tone_discrimination",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The stimuli were chords of either 350, 700, and 1400 Hz (hereafter sound A) or 500, 1000, and 2000 Hz (hereafter sound B)."
+            }
+          ],
+          "reasoning": "The groups differ only in the pitch of the fifth chord."
+        },
+        {
+          "process_id": "hed_pattern_recognition",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The remaining 20% consisted of quintlets with a different 5th sound."
+            }
+          ],
+          "reasoning": "The rare item is a pattern of five sounds and not a single sound."
+        },
+        {
+          "process_id": "hed_active_maintenance",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "Each block began with the presentation of at least 10 standard quintlets to establish their regularity."
+            }
+          ],
+          "reasoning": "The usual group of the block has to be kept in mind as the standard."
+        }
+      ],
+      "participants": {
+        "n": 15,
+        "description": "Fifteen healthy participants (six male; three left-handed; the first author among them), 20 to 49 years old (mean 28, SD 9), with normal hearing and no history of audiological or neurological disorders. All did all three paradigms."
+      },
+      "recording": [
+        "EEG (62 channels, BrainAmp, 2500 Hz, forehead reference)",
+        "horizontal eye movements (two electrodes at the outer canthi)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule",
+          "name": "regularity_carried_by",
+          "proposed": "pattern_of_items",
+          "description": "What it is that repeats in a stream and is broken by the rare event: a single item or a pattern of several items, or both at once. It would tell a single-tone oddball from one in which the rare event is a rare sequence of familiar tones.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "1 Introduction",
+              "quote": "The local–global paradigm has two levels of deviance."
+            },
+            {
+              "source": "paper",
+              "where": "2.2.3 The local-global paradigm",
+              "quote": "The remaining 20% consisted of quintlets with a different 5th sound."
+            }
+          ],
+          "reasoning": "The same gap is recorded for the Mismatch Negativity Task as the candidate cand_uncaptured__mismatch_negativity_task__complex_pattern_mmn; this is a second task with it."
+        }
+      ],
+      "game_model_limits": "The game does not say that the stream has two regularities at once, one within the group of five and one across groups, although the crossing of the two is the point of the paradigm. The local effect is a response to a feature the participant is not asked about, and it shows only in the manipulations and measurements. That the rare group is known only from the opening of the block is said by the rule reference in a rough way.",
+      "notes": "Not stated: whether the rare group of a block was named to the participants, whether the count was one total for the four blocks or one for each, how the count was reported, and whether there was practice. The figure and its caption show the groups AAAAA and AAAAB only; by the text the first four sounds may also be B, and there are four pairings of usual and rare group. A task of another paper that is also called local-global (brandmeyer_2020_closed_loop_frontal) uses large letters made of small ones and is not this task. Timing: chords of 50 ms (including 5 ms rise and fall times) in groups of five with 150 ms SOA; groups separated by a variable interval of 800 to 1100 ms (in 50-ms steps); 5 s of silence between blocks."
+    }
+  ]
+}

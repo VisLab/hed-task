@@ -1,0 +1,1692 @@
+{
+  "template_version": "0.9",
+  "paper": {
+    "citation": "Veillette, J. P., Lopes, P., & Nusbaum, H. C. (2023). Temporal dynamics of brain activity predicting sense of agency over muscle movements. The Journal of Neuroscience, 43(46), 7842-7852.",
+    "doi": "10.1523/JNEUROSCI.1116-23.2023",
+    "pmid": "",
+    "url": "https://doi.org/10.1523/JNEUROSCI.1116-23.2023",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004561",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004561",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004561",
+        "url": "https://openneuro.org/datasets/ds004561",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-24",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, and the task figure (Fig. 1) seen in the PDF.",
+      "read": "full_text",
+      "read_on": "2026-12-24"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "the one session",
+      "description": "The strength of the muscle stimulation is set for the participant, and then three blocks follow: the reaction time task alone, the reaction time task with stimulation and an agency judgment, and the reaction time task alone again.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, EMS",
+          "quote": "Before beginning the experiment, we calibrated the stimulation amplitude to the minimum intensity required to reliably move the subject’s finger."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental design",
+          "quote": "Subjects completed three blocks of trials: a pretest block (30 trials), a stimulation block (250 trials), and a post-test block (30 trials)."
+        },
+        {
+          "source": "paper",
+          "where": "Fig. 1 caption",
+          "quote": "Full experiment consists of a short pretest to gauge subjects’ reaction times, a stimulation block, and a post-test block to ensure that true reaction times did not change dramatically over the course of the experiment."
+        }
+      ],
+      "reasoning": "The pretest gives the starting point of the stimulation timing and the post-test checks for change, so the order is the same for everyone.",
+      "parts": [
+        {
+          "what": "setting the stimulation strength: the participant keeps the hand still with the ring finger on the button while the stimulation is raised in steps of 1 mA until 10 pulses out of 10 press the button",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Before the experiment; a calibration of the equipment to the participant, not modeled as a task."
+        },
+        {
+          "what": "pretest block",
+          "task_label": "Pretest and post-test blocks: cue-response reaction time task",
+          "catalog_task": "",
+          "note": "30 trials."
+        },
+        {
+          "what": "stimulation block",
+          "task_label": "Stimulation block: reaction time task with muscle stimulation and an agency judgment",
+          "catalog_task": "",
+          "note": "250 trials."
+        },
+        {
+          "what": "post-test block",
+          "task_label": "Pretest and post-test blocks: cue-response reaction time task",
+          "catalog_task": "",
+          "note": "30 trials."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Pretest and post-test blocks: cue-response reaction time task",
+      "experiment": "The only experiment: the first and the last of its three blocks.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004561",
+          "author_task_name": "agencyRT",
+          "found_in": "metadata",
+          "note": "The one task name of the dataset; the paper does not use the name. The name is linked to both entries of this file because the paper describes one experiment of three blocks and does not say which blocks were recorded under the name; this entry covers the pretest and post-test blocks."
+        }
+      ],
+      "summary": "The participant starts a trial, waits 2 to 4 s with the ring finger on a button, and presses the button as quickly as possible when a visual signal to move appears. The same 30 trials are done before and after the stimulation block to measure the participant's own reaction time.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental design",
+            "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+          },
+          {
+            "source": "paper",
+            "where": "Fig. 1 caption",
+            "quote": "Trials follow a typical cue-response reaction time paradigm, in which subjects are asked to press a button as quickly as possible following a cue to move."
+          }
+        ],
+        "reasoning": "A stimulus appears and the player answers the stimulus under an instructed rule: press when the signal appears. The press expresses that the signal was noticed, and its time is the measure, so the game is Respond under a rule and not Make a movement, where the movement itself is what is measured. The catalog codes the same kind of job this way in the Psychomotor Vigilance Task."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Trials follow a typical cue-response reaction time paradigm, in which subjects are asked to press a button as quickly as possible following a cue to move."
+            }
+          ],
+          "reasoning": "Only the signal to move is shown, and one response is possible, so nothing competes."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            }
+          ],
+          "reasoning": "The visual signal that the paper calls a cue is itself the target of the response. The paper describes nothing that comes before the signal and announces it; the task figure shows only a fixation cross."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Trials follow a typical cue-response reaction time paradigm, in which subjects are asked to press a button as quickly as possible following a cue to move."
+            }
+          ],
+          "reasoning": "The response depends on the present signal alone."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the button was pressed, the trial ended."
+            }
+          ],
+          "reasoning": "Every trial has the signal and ends with a press; no trial without a signal is described."
+        },
+        "rule_asks": {
+          "value": "detect",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            }
+          ],
+          "reasoning": "The participant has only to notice that the signal is there; nothing about the signal is judged."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Trials follow a typical cue-response reaction time paradigm, in which subjects are asked to press a button as quickly as possible following a cue to move."
+            }
+          ],
+          "reasoning": "The participants are asked to press at the signal."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Subjects completed three blocks of trials: a pretest block (30 trials), a stimulation block (250 trials), and a post-test block (30 trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Trials follow a typical cue-response reaction time paradigm, in which subjects are asked to press a button as quickly as possible following a cue to move."
+            }
+          ],
+          "reasoning": "The same response to the same signal is asked on all trials of the two blocks."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the button was pressed, the trial ended."
+            }
+          ],
+          "reasoning": "Each trial is started by the participant and ends with the press."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            }
+          ],
+          "reasoning": "The signal comes on every trial."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design",
+                "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+              }
+            ],
+            "reasoning": "A single button is pressed at every signal and only the time of the press is measured, which the form counts as one category."
+          },
+          "options": {
+            "value": "1",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design",
+                "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+              }
+            ],
+            "reasoning": "One button is named for the task, and the same button is pressed on every trial."
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design",
+                "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design",
+                "quote": "After the button was pressed, the trial ended."
+              }
+            ],
+            "reasoning": "The press answers the signal of each trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "Trials follow a typical cue-response reaction time paradigm, in which subjects are asked to press a button as quickly as possible following a cue to move."
+              }
+            ],
+            "reasoning": "The press is what the participants are asked to do."
+          },
+          "note": "The press at the signal."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructed_emphasis"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Trials follow a typical cue-response reaction time paradigm, in which subjects are asked to press a button as quickly as possible following a cue to move."
+            }
+          ],
+          "reasoning": "The instruction asks for speed only and does not mention accuracy, so speed is put first. No payment that depends on the response is described."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Fig. 1 caption",
+            "quote": "Full experiment consists of a short pretest to gauge subjects’ reaction times, a stimulation block, and a post-test block to ensure that true reaction times did not change dramatically over the course of the experiment."
+          }
+        ],
+        "reasoning": "The two blocks are the same task measured twice, before and after the stimulation block. Nothing is learned in one and tested in the other, so no phase name applies."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            }
+          ],
+          "reasoning": "The signal is seen."
+        },
+        "stimulus_type": {
+          "value": [
+            "words"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Trials follow a typical cue-response reaction time paradigm"
+            }
+          ],
+          "reasoning": "The text says only that the indicator is visual. The task figure shows the word Go! on a white screen in place of the fixation cross on a black screen. The change of the whole screen from black to white may be as much the signal as the word; the paper does not say which was named to the participants."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Trials follow a typical cue-response reaction time paradigm, in which subjects are asked to press a button as quickly as possible following a cue to move."
+            }
+          ],
+          "reasoning": "The task is what it is said to be: press at the signal. Nothing misleads the participant."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Visual stimulus presentation was implemented using PsychoPy (Peirce, 2007)"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EEG acquisition and preprocessing",
+              "quote": "Experiment events were marked in the EEG recording using TTL triggers and later corrected with a photosensor (Brain Products) on the subjects’ screen."
+            }
+          ],
+          "reasoning": "A button box takes the press and the signal is shown on a screen."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the button was pressed, the trial ended."
+            }
+          ],
+          "reasoning": "The participant starts each trial, and the trial ends with the press. No response deadline is described."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say whether the participant was shown the reaction time; none is taken to be given."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants and ethics statement",
+              "quote": "Twenty-five University of Chicago undergraduate students (6 male, 19 female, ages 19-24 years) participated in the study"
+            }
+          ],
+          "reasoning": "The age range of 19 to 24 years lies within the young adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "60 in all: 30 in the pretest block and 30 in the post-test block",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Subjects completed three blocks of trials: a pretest block (30 trials), a stimulation block (250 trials), and a post-test block (30 trials)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A visual signal to move, drawn in the task figure as the word Go! on a white screen after a black screen with a fixation cross.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The participant starts a trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant waits 2 to 4 s for the signal, while a fixation cross is on the screen.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Task design."
+            }
+          ],
+          "reasoning": "The wait is stated; the fixation cross is seen only in the figure."
+        },
+        {
+          "text": "The signal to move appears.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant presses a button with the right ring finger as quickly as possible, and the press ends the trial.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EMS",
+              "quote": "two EMS electrodes were applied to the skin above the flexor digitorum profundus muscle on the right (dominant) forearm, which is an easily accessible muscle that moves the ring finger, which subjects used to press the button during the experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the button was pressed, the trial ended."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Block: before the stimulation block (pretest), after the stimulation block (post-test)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Subjects completed three blocks of trials: a pretest block (30 trials), a stimulation block (250 trials), and a post-test block (30 trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Full experiment consists of a short pretest to gauge subjects’ reaction times, a stimulation block, and a post-test block to ensure that true reaction times did not change dramatically over the course of the experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Reaction time from the signal to the button press",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Statistical analysis, Manipulation checks and outlier removal",
+              "quote": "we then fit a Bayesian multilevel model to the trial-by-trial reaction times in each experiment block"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Mean reaction time of the pretest block, used to set the starting point of the stimulation timing",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "centered 40 ms before subject’s mean reaction time observed during the pretest block"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_psychomotor_vigilance",
+        "hedvar_id": "",
+        "note": "A plain simple reaction time task; the catalog has none. The Psychomotor Vigilance Task asks for the same act by the same rules, but its comparison is fast responses against lapses over several minutes at an unpredictable pace; here the participant starts each trial, a block has 30 trials, and the measure is the mean reaction time, a baseline for the block in between. The nearest variation is Visual PVT, whose counter also shows the reaction time after each press."
+      },
+      "processes": [
+        {
+          "process_id": "hed_response_execution",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            }
+          ],
+          "reasoning": "A prepared press is released as fast as possible at the signal."
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            }
+          ],
+          "reasoning": "The one possible response is known, so it can be made ready during the wait."
+        },
+        {
+          "process_id": "hed_alerting",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            }
+          ],
+          "reasoning": "The participant stays ready over a wait of varying length."
+        }
+      ],
+      "participants": {
+        "n": 25,
+        "description": "25 University of Chicago undergraduate students (6 male, 19 female, 19 to 24 years); 2 were excluded for not following the instructions, one for letting the stimulator do the task and one for pressing continually instead of when cued, which leaves 23."
+      },
+      "recording": [
+        "Reaction time from a Cedrus RB-620 button box",
+        "EEG, 64 electrodes, 10,000 Hz (the paper analyses the EEG of the stimulation block only)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The game key of this task equals that of the Psychomotor Vigilance Task, although nothing about time on task or lapses is studied here. That the block serves as a baseline for the stimulation block, and that its mean reaction time sets the timing of the first stimulation there, is said only in the procedure, the measurements and the sessions.",
+      "notes": "Timing: the visual indicator was triggered 2-4 s, uniformly distributed, after trial start; the trial ended with the button press. The paper does not give the time between trials, a response deadline, what a press before the signal led to, or whether the reaction time was shown. The text calls the signal a visual indicator; its form is known only from the figure."
+    },
+    {
+      "task_label": "Stimulation block: reaction time task with muscle stimulation and an agency judgment",
+      "experiment": "The only experiment: the middle one of its three blocks, and the one whose EEG is analysed.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004561",
+          "author_task_name": "agencyRT",
+          "found_in": "metadata",
+          "note": "The one task name of the dataset; the paper does not use the name. The name is linked to both entries of this file because the paper describes one experiment of three blocks and does not say which blocks were recorded under the name; this entry covers the stimulation block."
+        }
+      ],
+      "summary": "The participant waits for a visual signal and tries to press a button as quickly as possible, but a short electrical pulse to the forearm usually moves the finger onto the button first. After each trial the participant says whether they themselves or the muscle stimulation caused the press. The time of the pulse is adjusted after every answer so that about half of the presses feel self-caused.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Fig. 1 caption",
+            "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+          },
+          {
+            "source": "paper",
+            "where": "Fig. 1 caption",
+            "quote": "After each trial, subjects guess whether the muscle movement resulting in the button press was self-caused or caused by muscle stimulation."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental design",
+            "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+          }
+        ],
+        "reasoning": "On every trial the participant does two things under instructed rules: presses at the signal, and then says which of two causes the movement had. The second is a judgment of an event that has just taken place on that trial, not a report of how the participant is at the moment, so it is an answer of this game and not Assess your own state. The movement is analysed as the event that is judged, not as a movement pattern, so the game is not Make a movement."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+            }
+          ],
+          "reasoning": "The signal calls for one response and nothing on the screen calls for another. The stimulation moves the same finger to the same button, so the stimulation carries out the response before the participant does and does not compete with the response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+            }
+          ],
+          "reasoning": "The visual signal that the paper calls a cue is itself the target of the press. Nothing announces the signal or the stimulation."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "After each trial, subjects guess whether the muscle movement resulting in the button press was self-caused or caused by muscle stimulation."
+            }
+          ],
+          "reasoning": "The judgment is about the movement just made. The participant may compare the felt movement with their own intention to move, but no item is held in memory to compare with."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+            }
+          ],
+          "reasoning": "The participant is to try to press on every trial and to answer the question after every trial."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "After each trial, subjects guess whether the muscle movement resulting in the button press was self-caused or caused by muscle stimulation."
+            }
+          ],
+          "reasoning": "The value is given for the judgment, which is what the study analyses: the movement is put into one of two classes, caused by oneself or caused by the stimulation. It is the nearest value because what is asked is the cause of an event and not a feature of a stimulus, and because the participant's own experience decides: almost all presses are caused by the stimulation, and an answer is not scored as right or wrong. The rule has one value for the entry, so that the press at the signal asks for detection is not said."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Trials follow a typical cue-response reaction time paradigm, in which subjects are asked to press a button as quickly as possible following a cue to move."
+            }
+          ],
+          "reasoning": "The participants are asked to press at the signal and asked to report the cause."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+            }
+          ],
+          "reasoning": "The same press and the same question on every trial; only the time of the stimulation changes."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+            }
+          ],
+          "reasoning": "Each trial has a signal, a movement and a question."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EMS",
+              "quote": "On each trial, muscle actuation consisted of a single, biphasic pulse of constant current stimulation"
+            }
+          ],
+          "reasoning": "The signal and the stimulation come on every trial."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design",
+                "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+              }
+            ],
+            "reasoning": "A single button is pressed at every signal, which the form counts as one category. The participant is told to make this answer although the stimulation usually makes the press before the participant can."
+          },
+          "options": {
+            "value": "1",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design",
+                "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+              }
+            ],
+            "reasoning": "The same single button as in the pretest block."
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+              }
+            ],
+            "reasoning": "The participant tries to press at the signal of each trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+              },
+              {
+                "source": "paper",
+                "where": "Fig. 1 caption",
+                "quote": "Trials follow a typical cue-response reaction time paradigm, in which subjects are asked to press a button as quickly as possible following a cue to move."
+              }
+            ],
+            "reasoning": "The press is what the participants are asked to do."
+          },
+          "note": "The press at the signal; on most trials the stimulation makes the press before the participant does."
+        },
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design",
+                "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+              }
+            ],
+            "reasoning": "One of two answers is given: the participant caused the movement, or the stimulation did. The task figure shows a yes-or-no question on whether the participant caused the button press."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design",
+                "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+              }
+            ],
+            "reasoning": "The participant or the stimulation; yes or no in the task figure."
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design",
+                "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+              }
+            ],
+            "reasoning": "The question is asked after each trial, about the movement of that trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design",
+                "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+              }
+            ],
+            "reasoning": "The question follows every trial of the block and the paper describes it as part of the task; the instructions are not quoted."
+          },
+          "note": "Whether the participant or the muscle stimulation caused the button press."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructed_emphasis"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            }
+          ],
+          "reasoning": "The reaction time task goes on in this block, and its instruction asks for speed only. No payment that depends on the response is described, and the stimulation is called painless, so it is not an unpleasant outcome."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental design",
+            "quote": "Stimulation timing was adjusted on a trial-by-trial basis using a Bayesian optimization procedure designed to apply EMS as close as possible to the stimulation latency at which subjects would report agency with 50% probability (Figs. 1c, 2)."
+          }
+        ],
+        "reasoning": "The block is one stretch of trials of the same kind; the timing is adjusted from the first trial to the last, so there is no separate calibration phase inside the block."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "somatic",
+            "proprioceptive"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "If the subject pressed the button before stimulation was delivered, stimulation occurred immediately on the button press so that the onset of the electrical stimulation, which causes a perceptible though painless tingling sensation on the skin, was always temporally confusable with that of the movement."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "During the stimulation block, however, EMS was applied to the forearm after the cue to move, with the aim of preempting subjects’ selfcaused movement with an EMS-caused movement (Fig. 1c)."
+            }
+          ],
+          "reasoning": "The signal is seen. The electrical pulse is felt on the skin, which the vocabulary places under somatic. The finger is moved by the stimulation, and the feel of that movement is what the participant judges, so proprioceptive is listed."
+        },
+        "stimulus_type": {
+          "value": [
+            "words",
+            "electrical",
+            "imposed_movement"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "During the stimulation block, however, EMS was applied to the forearm after the cue to move, with the aim of preempting subjects’ selfcaused movement with an EMS-caused movement (Fig. 1c)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "If the subject pressed the button before stimulation was delivered, stimulation occurred immediately on the button press so that the onset of the electrical stimulation, which causes a perceptible though painless tingling sensation on the skin, was always temporally confusable with that of the movement."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EMS",
+              "quote": "On each trial, muscle actuation consisted of a single, biphasic pulse of constant current stimulation"
+            }
+          ],
+          "reasoning": "The task figure shows the word Go! as the signal; the text says only that it is visual. The pulse is a current applied to the skin, and the finger movement it causes is imposed on the participant. The fit is nearest because the current is there to contract a muscle and not to be felt: neuromodulation covers a current that acts on the brain or a nerve, electrical a current on the skin, and neither a current that drives a muscle."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Methods summary",
+              "quote": "The goal of our experimental design was to evoke movements using EMS in which ... of such movements were perceived as self-caused (agency) and 50% as EMS-caused (nonagency), although all such movements are indeed EMS-caused."
+            }
+          ],
+          "reasoning": "The paper does not say what the participants were told about how often the stimulation would cause the press. They knew of the stimulation and were asked which of two causes it was, so no false statement is reported; if they were told that about half of the movements would be their own, the value result would apply."
+        },
+        "task_io_device": {
+          "value": [
+            "keys_or_buttons",
+            "computer_screen",
+            "stimulator"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EEG acquisition and preprocessing",
+              "quote": "Experiment events were marked in the EEG recording using TTL triggers and later corrected with a photosensor (Brain Products) on the subjects’ screen."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EMS",
+              "quote": "Stimulation was performed with a RehaStim 1 device (HASOMED)."
+            }
+          ],
+          "reasoning": "A button box takes the press, the signal is on a screen, and a muscle stimulator with electrodes on the skin delivers the pulse. The device on which the judgment is given is not named."
+        },
+        "trial_structure": {
+          "value": [
+            "self_paced_trials",
+            "adaptive_trials"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Stimulation timing was adjusted on a trial-by-trial basis using a Bayesian optimization procedure designed to apply EMS as close as possible to the stimulation latency at which subjects would report agency with 50% probability (Figs. 1c, 2)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Each trial’s stimulation latency was drawn from the posterior distribution (truncated between 50 and 600 ms postcue) of the 50% threshold in the logistic function fit after the previous trial."
+            }
+          ],
+          "reasoning": "The participant starts each trial. The time of the pulse is set anew after every answer, which is what a staircase does, but no difficulty is adjusted and no performance is tracked: the procedure looks for the timing at which two answers are equally likely. So adaptive_trials is the nearest value."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say whether the participant was shown the reaction time or anything about the answer; none is taken to be given."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants and ethics statement",
+              "quote": "Twenty-five University of Chicago undergraduate students (6 male, 19 female, ages 19-24 years) participated in the study"
+            }
+          ],
+          "reasoning": "The age range of 19 to 24 years lies within the young adults."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "250",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Subjects completed three blocks of trials: a pretest block (30 trials), a stimulation block (250 trials), and a post-test block (30 trials)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulation_site",
+          "value": "skin above the flexor digitorum profundus muscle of the right (dominant) forearm, which moves the ring finger",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EMS",
+              "quote": "two EMS electrodes were applied to the skin above the flexor digitorum profundus muscle on the right (dominant) forearm, which is an easily accessible muscle that moves the ring finger, which subjects used to press the button during the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "the lowest current that moved the finger onto the button 10 times out of 10, found for each participant from 1 mA in steps of 1 mA; at most 25 mA",
+          "unit": "mA",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EMS",
+              "quote": "Before beginning the experiment, we calibrated the stimulation amplitude to the minimum intensity required to reliably move the subject’s finger."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EMS",
+              "quote": "Starting at an intensity of 1 mA, we stimulated the subjects’ arm 10 times."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EMS",
+              "quote": "We stopped increasing the intensity on achieving 10 consecutive actuated button presses, or if a conservative safety limit of 25 mA was reached."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A visual signal to move, drawn in the task figure as the word Go! on a white screen; one two-phase pulse of electrical current to the forearm muscle that bends the ring finger; the question whether the participant caused the button press.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The participant starts a trial and waits 2 to 4 s for the visual signal.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The signal to move appears and the participant tries to press the button with the right ring finger as quickly as possible.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After the visual indicator was triggered (2-4 s, uniformly distributed after trial start), subjects attempted to press a button (on a Cedrus RB-620 button box) as quickly as possible."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Between 50 and 600 ms after the signal an electrical pulse to the forearm moves the finger onto the button, usually before the participant's own press.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "During the stimulation block, however, EMS was applied to the forearm after the cue to move, with the aim of preempting subjects’ selfcaused movement with an EMS-caused movement (Fig. 1c)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Each trial’s stimulation latency was drawn from the posterior distribution (truncated between 50 and 600 ms postcue) of the 50% threshold in the logistic function fit after the previous trial."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Bayesian optimization effectively controls the proportion of trials perceived as self-caused",
+              "quote": "we can conclude that movements were usually caused by muscle stimulation rather than the subject, effectively preempting subjects’ volitional movements."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "If the participant presses before the pulse, the pulse is given at the moment of the press.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "If the subject pressed the button before stimulation was delivered, stimulation occurred immediately on the button press so that the onset of the electrical stimulation, which causes a perceptible though painless tingling sensation on the skin, was always temporally confusable with that of the movement."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant answers whether they themselves or the stimulation caused the press.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The time of the next pulse is computed from the answers so far, aiming at the time at which half of the presses are judged self-caused.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Stimulation timing was adjusted on a trial-by-trial basis using a Bayesian optimization procedure designed to apply EMS as close as possible to the stimulation latency at which subjects would report agency with 50% probability (Figs. 1c, 2)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Each trial’s stimulation latency was drawn from the posterior distribution (truncated between 50 and 600 ms postcue) of the 50% threshold in the logistic function fit after the previous trial."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Time of the electrical pulse after the signal: 50 to 600 ms, adjusted on every trial toward the time at which the participant reports having caused the movement on half of the trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Stimulation timing was adjusted on a trial-by-trial basis using a Bayesian optimization procedure designed to apply EMS as close as possible to the stimulation latency at which subjects would report agency with 50% probability (Figs. 1c, 2)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Each trial’s stimulation latency was drawn from the posterior distribution (truncated between 50 and 600 ms postcue) of the 50% threshold in the logistic function fit after the previous trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Block: this task, against the same reaction time task with no stimulation and no question before and after",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Subjects completed three blocks of trials: a pretest block (30 trials), a stimulation block (250 trials), and a post-test block (30 trials)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Full experiment consists of a short pretest to gauge subjects’ reaction times, a stimulation block, and a post-test block to ensure that true reaction times did not change dramatically over the course of the experiment."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Reported cause of the movement, self or stimulation: the comparison of the EEG analysis, made by the participant's answer and not set by the design",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Methods summary",
+              "quote": "we aim to identify patterns in the scalp EEG response to muscle stimulation that robustly predict whether resulting muscle movements are perceived as self-caused or perceived as EMS-caused on a trial-by-trial basis"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Judgment of each trial: the movement was self-caused or caused by the stimulation; share of trials judged self-caused",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Bayesian optimization effectively controls the proportion of trials perceived as self-caused",
+              "quote": "On average, subjects reported that they caused 50.99% (SD: 14%) of movements."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Time of the button press after the signal, compared with the pretest and post-test blocks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Statistical analysis, Manipulation checks and outlier removal",
+              "quote": "If we were preempting subjects’ movements, then reaction times in the stimulation block should be faster than in both the pretest or the post-test block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Accuracy (area under the ROC curve) of a classifier that predicts the judgment from the EEG at each time after the pulse",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Linear EEG decoding",
+              "quote": "to predict agency judgments, and we quantify classification performance using the area under the receiver-operator curve (ROC-AUC)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Fractal dimension and Hurst exponent of the EEG response to the pulse, as predictors of the judgment",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Complexity-based EEG decoding",
+              "quote": "we assessed whether certain complexity measures of EEG response to stimulation (the fractal dimension and the Hurst exponent) could predict agency judgments."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "hedtsk_intentional_binding",
+        "hedvar_id": "",
+        "note": "No catalog task asks who caused a movement of one's own body. The Intentional Binding Task studies the same experience, but through a judgment of time about an action and its later effect; here the participant is asked about the cause directly, about the movement itself, and no effect such as a tone follows. The nearest variation is Involuntary Action Control (TMS), in which a movement is also imposed. The Body Ownership Illusion Task asks whether a body part is one's own, not who moved it."
+      },
+      "processes": [
+        {
+          "process_id": "hed_sense_of_agency",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "to tune the timing of electrical muscle stimulation so as to robustly elicit a SoA over electrically actuated muscle movements in male and female human subjects."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+            }
+          ],
+          "reasoning": "The judgment asked after each trial is the explicit form of the sense of agency."
+        },
+        {
+          "process_id": "hed_self_other_distinction",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "After each trial, subjects guess whether the muscle movement resulting in the button press was self-caused or caused by muscle stimulation."
+            }
+          ],
+          "reasoning": "The participant tells a movement of their own from one made by a machine."
+        },
+        {
+          "process_id": "hed_proprioception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "After each trial, subjects guess whether the muscle movement resulting in the button press was self-caused or caused by muscle stimulation."
+            }
+          ],
+          "reasoning": "The finger movement is felt and its feel is evidence for the judgment."
+        },
+        {
+          "process_id": "hed_somatosensory_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "If the subject pressed the button before stimulation was delivered, stimulation occurred immediately on the button press so that the onset of the electrical stimulation, which causes a perceptible though painless tingling sensation on the skin, was always temporally confusable with that of the movement."
+            }
+          ],
+          "reasoning": "The tingling of the pulse is felt at about the time of the movement."
+        },
+        {
+          "process_id": "hed_motor_preparation",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+            }
+          ],
+          "reasoning": "The participant prepares a press that the stimulation usually makes first."
+        },
+        {
+          "process_id": "hed_response_execution",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+            }
+          ],
+          "reasoning": "The participant tries to release the press as fast as possible at the signal."
+        }
+      ],
+      "participants": {
+        "n": 25,
+        "description": "25 University of Chicago undergraduate students (6 male, 19 female, 19 to 24 years); 2 were excluded for not following the instructions, one for letting the stimulator do the task and one for pressing continually instead of when cued, which leaves 23."
+      },
+      "recording": [
+        "EEG, 64 electrodes (2 placed below the eyes), 10,000 Hz, actiCHamp (Brain Products)",
+        "Button press time from a Cedrus RB-620 button box",
+        "Agency judgment on each trial"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule",
+          "name": "rule_asks",
+          "proposed": "attribute_cause",
+          "description": "Say what caused an event, or whether the player or something else caused it: a movement of one's own finger, a tone after a press. The answer is about where the event came from, not about a feature of the event, and it may have no correct answer that is scored.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+            }
+          ],
+          "reasoning": "classify asks for a category or feature of the stimulus and evaluate for an opinion of an item; neither says that the source of an event is judged. The class would also cover judgments of agency over a tone or a moving cursor."
+        },
+        {
+          "part": "rule",
+          "name": "rule_asks",
+          "proposed": "question_per_answer",
+          "description": "One trial asks for two answers under two different questions, here to detect the signal and then to classify the movement. The rule takes one value for the entry, so one of the two questions goes unsaid.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "In the stimulation block, subjects still attempt the reaction time task, but their natural movements can be preempted by muscle stimulation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
+            }
+          ],
+          "reasoning": "The list of answers has a line for each answer but no part that says what the answer is asked about in the terms of the rule. The note of the line carries it in words only."
+        },
+        {
+          "part": "facet",
+          "name": "stimulus_type",
+          "proposed": "muscle_stimulation",
+          "description": "An electric current applied to a muscle, or to the nerve that drives the muscle, to make the muscle contract and move the body.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "During the stimulation block, however, EMS was applied to the forearm after the cue to move, with the aim of preempting subjects’ selfcaused movement with an EMS-caused movement (Fig. 1c)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EMS",
+              "quote": "two EMS electrodes were applied to the skin above the flexor digitorum profundus muscle on the right (dominant) forearm, which is an easily accessible muscle that moves the ring finger, which subjects used to press the button during the experiment."
+            }
+          ],
+          "reasoning": "electrical is a current on the skin and neuromodulation acts on the brain or a nerve directly. Widening the definition of neuromodulation to muscles would do as well; imposed_movement says that the finger was moved but not by what kind of stimulus."
+        },
+        {
+          "part": "facet",
+          "name": "trial_structure",
+          "proposed": "adaptive_to_response_balance",
+          "description": "What is presented on a trial is set from the player's earlier answers so that two answers become equally likely, as in finding a point of subjective equality. No answer is right or wrong and no difficulty is tracked.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design",
+              "quote": "Stimulation timing was adjusted on a trial-by-trial basis using a Bayesian optimization procedure designed to apply EMS as close as possible to the stimulation latency at which subjects would report agency with 50% probability (Figs. 1c, 2)."
+            }
+          ],
+          "reasoning": "adaptive_trials speaks of difficulty that follows performance. Rewording it to say that a property of the trials follows the player's responses would cover both cases."
+        }
+      ],
+      "game_model_limits": "The model does not say that the participant's own answer, the press, is usually made for them by the stimulation; this is said only in the note of the answer and in the procedure. The rule on what is asked has one value, so it gives the judgment of the cause as the nearest value classify and leaves out that the press asks for detection. That the cause is judged from the participant's own experience, with nearly every press in fact caused by the stimulation, is not coded. The stimulus type and the trial structure are nearest values, for a current that drives a muscle and for a timing adjusted to balance two answers.",
+      "notes": "Timing: the visual indicator was triggered 2-4 s, uniformly distributed, after trial start; stimulation latency was between 50 and 600 ms postcue; muscle actuation was a single biphasic pulse lasting 900 microseconds. The paper gives the parts of the pulse as 400 ms positive, 400 ms negative, separated by 100 ms, where microseconds must be meant. The paper does not say how the judgment was entered, the wording of the instructions, the time between the press and the question, or what the participants were told about how often the stimulation would act. The analysis leaves out trials in which the press came before the stimulation, came more than 600 ms after the signal, or did not follow the pulse at the usual lag (30.8 trials per participant on average)."
+    }
+  ]
+}

@@ -1,0 +1,1374 @@
+{
+  "template_version": "0.9",
+  "paper": {
+    "citation": "Veillette, J. P., Joshi, A., Li, Y., & Nusbaum, H. C. (2026). Listening with your heart: The heartbeat shapes auditory object formation by suppressing the early neural response to sound. bioRxiv.",
+    "doi": "10.64898/2026.08.17.745255",
+    "pmid": "",
+    "url": "https://doi.org/10.64898/2026.08.17.745255",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on007895",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on007895",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds007895",
+        "url": "https://openneuro.org/datasets/ds007895",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on007949",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on007949",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds007949",
+        "url": "https://openneuro.org/datasets/ds007949",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-24",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "read": "full_text",
+      "read_on": "2026-12-24",
+      "description": "The bioRxiv preprint; full text extracted from the PDF. The extracted text is damaged: line numbers of the preprint stand inside sentences and the letters ti came out as another character. Quotations keep the damage. The paper refers to no supplement."
+    }
+  ],
+  "sessions": [
+    {
+      "label": "recording session",
+      "description": "One session in a soundproof Faraday cage with EEG and ECG recorded throughout: first the auditory stream segregation task, then the heartbeat discrimination task.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+          "quote": "all par\\cipants completed a modiﬁed version of the heartbeat 8 discrimina\\on task afer they completed the main streaming task to measure their interocep\\ve 9 accuracy (Whitehead et al., 1977)"
+        }
+      ],
+      "reasoning": "The heartbeat discrimination task came after the main task for every participant. The paper does not say outright that both were done on one day, and it names no practice, rest or questionnaire.",
+      "parts": [
+        {
+          "what": "auditory stream segregation task",
+          "task_label": "Auditory stream segregation task (dataset label streaming)",
+          "catalog_task": "",
+          "note": "100 trials of 10 seconds."
+        },
+        {
+          "what": "heartbeat discrimination task",
+          "task_label": "Heartbeat discrimination task (dataset label discrimination)",
+          "catalog_task": "",
+          "note": "100 trials of 10 seconds."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Auditory stream segregation task (dataset label streaming)",
+      "experiment": "Main task, first in the session",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on007895",
+          "author_task_name": "streaming",
+          "note": ""
+        },
+        {
+          "dataset_id": "on007949",
+          "author_task_name": "streaming",
+          "note": ""
+        }
+      ],
+      "summary": "Participants listened to 10-second sequences of high and low tones in a repeating high-low-high-rest pattern and said after each one whether they had mostly heard one galloping rhythm or two separate steady rhythms. Without their knowing it, the low tone was timed to fall in one of two phases of their own heartbeat.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+            "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Bistable auditory stream segregation paradigm",
+            "quote": "paradigm, in which par\\cipants classify sequences of two or more repea\\ng tones as coming 3 from one or more streams"
+          }
+        ],
+        "reasoning": "The participant works out, from the sequence just played and by an instructed distinction, which of two ways it was heard. The answer is about a presented item and given trial by trial, so it is not Assess your own state, although what is reported is the participant's own percept. The heartbeat that times the tones is not mentioned as something to attend to, so the game is not Monitor yourself."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Bistable auditory stream segregation paradigm",
+              "quote": "one or two streams in a mutually exclusive manner"
+            }
+          ],
+          "reasoning": "The two percepts compete with each other, but neither answer is the correct one, so nothing competes with a correct response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no cue before a sequence."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "which percept they had experienced more by the 15 end of the trial."
+            }
+          ],
+          "reasoning": "The answer is about the sequence just heard. The participant sums up ten seconds of listening, but compares the sequence with nothing kept in memory."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "which percept they had experienced more by the 15 end of the trial."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "par\\cipant were expected to switch between the two percepts 13 spontaneously over the course of the trial"
+            }
+          ],
+          "reasoning": "The participant picks one of two given categories. The fit is nearest because the category is not a feature the stimulus has: the same tones can be heard either way, no answer is correct, and the percept can switch during the trial, so the participant says which percept prevailed."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+            }
+          ],
+          "reasoning": "The two percepts to choose between are named in the question put to the participant."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+            }
+          ],
+          "reasoning": "The same question follows every trial."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Each par\\cipant listened to 100, 10-second trials of repea\\ng ABA- tone sequences"
+            }
+          ],
+          "reasoning": ""
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+            }
+          ],
+          "reasoning": "Every sequence is answered."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+                "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+              }
+            ],
+            "reasoning": "One of two named percepts is picked."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+                "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+                "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+              }
+            ],
+            "reasoning": "The question comes straight after each 10-second sequence."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+                "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+                "quote": "which percept they had experienced more by the 15 end of the trial."
+              }
+            ],
+            "reasoning": "The same question follows every trial and names two percepts that have to be explained; the instructions themselves are not quoted."
+          },
+          "note": "Which of the two percepts was heard more during the trial."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper names no reward, loss or score."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+            "quote": "Each par\\cipant listened to 100, 10-second trials of repea\\ng ABA- tone sequences"
+          }
+        ],
+        "reasoning": "One set of trials of one game; no learning or test phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "All tones were played to 20 par\\cipants over Etymo\\c Research 3C insert earphones"
+            }
+          ],
+          "reasoning": "The heartbeat only sets the time of the tones and is not presented or mentioned as information, so somatic is not listed."
+        },
+        "stimulus_type": {
+          "value": [
+            "tones"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "were pure sine waves 24 windowed with a 5 ms Hanning taper at onset and"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Bistable auditory stream segregation paradigm",
+              "quote": "high (A) and low (B) tones are presented in a repea\\ng ABA- panern"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [
+            "purpose"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Par\\cipants were not told about the cardiac phase manipula\\on in advance; 16 instead, they were told that we were recording ECG because we were interested in whether their 17 percep\\on inﬂuences their heart rate (i.e., the opposite causal direc\\on from that in which we 18 were actually interested)."
+            }
+          ],
+          "reasoning": "The participants were given a reason for the heart recording that is the reverse of the real question."
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "All tones were played to 20 par\\cipants over Etymo\\c Research 3C insert earphones"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "detected occurrences of the ECG R-peaks (see Fig. 36 2a) in real \\me (see Electrocardiography (ECG) recording and online R-peak detec$on), around 37 which we \\med the presenta\\on of the tones."
+            }
+          ],
+          "reasoning": "Insert earphones are headphones. The fit is nearest because the online heart recording that triggers the tones has no value. How the participant gave the answer is not said, so no response device is listed."
+        },
+        "trial_structure": {
+          "value": [
+            "interleaved_trials",
+            "adaptive_trials"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "50 trials were randomly assigned to the 36 systole condi\\on and 50 to the diastole condi\\on"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "the frequency of the A tones was assigned on a trial-by- 30 trial basis by a Bayesian adap\\ve QUEST+ rou\\ne"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "it picked as the next A tone frequency that at which it was most uncertain about 34 how the par\\cipant would response"
+            }
+          ],
+          "reasoning": "The two timing conditions are assigned to trials at random. The tone frequency is set after each trial from the answers so far; the fit is nearest because the procedure keeps the sequence ambiguous and does not track difficulty. Whether the next trial waits for the answer is not said."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participant recruitment and ethics",
+              "quote": "ages ranged 30 between 18 and 21 years."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participant recruitment and ethics",
+              "quote": "We recruited University of Chicago students"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "100 (50 systole, 50 diastole)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Each par\\cipant listened to 100, 10-second trials of repea\\ng ABA- tone sequences"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "50 trials were randomly assigned to the 36 systole condi\\on and 50 to the diastole condi\\on"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "65-70",
+          "unit": "dB SPL",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "they were played at an amplitude of 65-70 dB SPL"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "B (low) tone 500; A (high) tone set trial by trial within 510-5000",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "B tones were always of frequency 500 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "the next frequency in the range 510-5000 Hz"
+            }
+          ],
+          "reasoning": "The frequencies of the pure tones."
+        }
+      ],
+      "material": "Sequences of pure sine tones in a repeating high-low-high-rest (ABA-) pattern, with the low tone at 500 Hz and the high tone at a frequency chosen to keep the sequence ambiguous.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "At the start of each trial the time between the last heartbeats is measured, and the length and spacing of the tones are set from it.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "calculated the median inter-beat interval (IBI, i.e., dura\\on between consecu\\ve R2 peaks) of the 10 preceding heart beats."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Tone dura\\ons for that trial would be set to 1/8 of the 3 IBI and inters\\mulus intervals to 1/4 of the IBI."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A 10-second sequence of high and low tones in a repeating high-low-high-rest pattern plays through insert earphones, each tone triggered by the participant's detected heartbeats.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Each par\\cipant listened to 100, 10-second trials of repea\\ng ABA- tone sequences"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "detected occurrences of the ECG R-peaks (see Fig. 36 2a) in real \\me (see Electrocardiography (ECG) recording and online R-peak detec$on), around 37 which we \\med the presenta\\on of the tones."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "All tones were played to 20 par\\cipants over Etymo\\c Research 3C insert earphones"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Figure 1: The auditory stream segrega3on paradigm and contemporary theory."
+            }
+          ],
+          "reasoning": "Panel a of the figure shows the high-low-high-rest pattern and the two ways of hearing it."
+        },
+        {
+          "text": "After the sequence the participant says whether they heard, for more of the trial, a single galloping rhythm or two metronome-like rhythms.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "which percept they had experienced more by the 15 end of the trial."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The frequency of the high tone for the next trial is chosen from the answers so far, to keep the sequence as ambiguous as possible.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "the frequency of the A tones was assigned on a trial-by- 30 trial basis by a Bayesian adap\\ve QUEST+ rou\\ne"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "it picked as the next A tone frequency that at which it was most uncertain about 34 how the par\\cipant would response"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Phase of the heart cycle at which the low (B) tone sounds: ventricular systole, ventricular diastole; 50 trials each in random order",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "50 trials were randomly assigned to the 36 systole condi\\on and 50 to the diastole condi\\on"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "In the systole condi\\on, B tones were triggered 4 by each subsequently detected R-peak to onset (1 + 1/6)*IBI seconds later, or approximately 1/6 5 of the IBI afer the following R-peak—roughly the middle of ventricular systole."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "On diastole trials, 8 the B tones were instead triggered to onset during diastole at (1/6 + 3/2)*IBI following each 9 detected R-peak—directly an\\phase to their posi\\on on systole trials"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Figure 2: Simula3ng the eﬀect of cardiac aﬀerent input on auditory stream segrega3on."
+            }
+          ],
+          "reasoning": "Panel b of the figure shows the low tone inside and outside systole, with the high tones at the same phases in both conditions."
+        },
+        {
+          "text": "Frequency of the high (A) tone: chosen trial by trial within 510-5000 Hz to keep the percept ambiguous",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "the frequency of the A tones was assigned on a trial-by- 30 trial basis by a Bayesian adap\\ve QUEST+ rou\\ne"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "the next frequency in the range 510-5000 Hz"
+            }
+          ],
+          "reasoning": "It is a control of ambiguity, not a comparison the study makes."
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Share of trials on which two streams were reported, in each timing condition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Statistical analysis: Auditory stream segregation task",
+              "quote": "judgments were coded as 1 for streaming and 0 for integrated"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Power of the EEG frequency-following response to the low (B) tone, pooled over the two tasks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Electroencephalography (EEG) recording and preprocessing",
+              "quote": "to measure the frequency-following response (FFR)"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Electroencephalography (EEG) recording and preprocessing",
+              "quote": "around the onsets of all B tones presented across both tasks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no auditory stream segregation task and no other task of reporting which of two percepts an ambiguous stimulus gives, such as binocular rivalry, so no task is named and no differences are computed. The tasks that share its game key classify stimuli that belong to a category; the other auditory tasks, Mismatch Negativity and Oddball, need a rare deviant, which these sequences do not have."
+      },
+      "processes": [
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Bistable auditory stream segregation paradigm",
+              "quote": "paradigm, in which par\\cipants classify sequences of two or more repea\\ng tones as coming 3 from one or more streams"
+            }
+          ],
+          "reasoning": "The paper is about how a sequence of tones is parsed into auditory objects; the catalog has no process for auditory scene analysis as such."
+        },
+        {
+          "process_id": "hed_perceptual_awareness",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Bistable auditory stream segregation paradigm",
+              "quote": "conscious percep\\on of the ABA- sequence is bistable"
+            }
+          ],
+          "reasoning": "The paper treats the reported percept as the content of conscious perception."
+        }
+      ],
+      "participants": {
+        "n": 20,
+        "description": "University of Chicago students without diagnosed or suspected hearing loss; 22 recruited, two excluded and replaced because of high electrode impedance, 20 analyzed (12 male, 8 female; 18 right-handed; mean age 19.4 years, range 18 to 21)."
+      },
+      "recording": [
+        "EEG (one channel at Fz, reference on the left mastoid, ground on the right mastoid, 20,000 Hz, for the frequency-following response)",
+        "ECG (Lead II, on the same amplifier, with R-peaks detected online)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule",
+          "name": "rule_asks",
+          "proposed": "report_percept",
+          "description": "Say which of several possible ways of perceiving an ambiguous stimulus was experienced, or prevailed. No answer is correct, because the stimulus supports each percept. Hearing one or two streams, binocular rivalry and ambiguous figures fall in it. Classify asks for a category the stimulus has, estimate for a magnitude and evaluate for an opinion. No candidate in data/vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "Afer each trial, par\\cipants were asked whether 11 they heard a single, galloping rhythm (coherence) or two, metronome rhythms (streaming)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Bistable auditory stream segregation paradigm",
+              "quote": "one or two streams in a mutually exclusive manner"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Bistable auditory stream segregation paradigm",
+              "quote": "is usually assessed 22 via self-report, as we do in the present experiment"
+            }
+          ],
+          "reasoning": "What is asked for is the participant's own percept, which changes while the stimulus stays the same."
+        },
+        {
+          "part": "facet",
+          "name": "trial_structure",
+          "proposed": "adaptive_to_ambiguity",
+          "description": "The stimulus is adjusted from the participant's answers to hold the answers evenly divided between percepts, where no answer is right and so no level of performance is tracked. Widening adaptive_trials from difficulty to any stimulus property set from the participant's answers would cover it.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "the frequency of the A tones was assigned on a trial-by- 30 trial basis by a Bayesian adap\\ve QUEST+ rou\\ne"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "it picked as the next A tone frequency that at which it was most uncertain about 34 how the par\\cipant would response"
+            }
+          ],
+          "reasoning": "The method is that of an adaptive threshold procedure, but there is no difficulty to change."
+        },
+        {
+          "part": "facet",
+          "name": "task_io_device",
+          "proposed": "physiological_recording",
+          "description": "Equipment that records a bodily signal the task depends on, such as the heartbeat: here the electrocardiogram is read while the task runs and each detected beat sets when the tones sound. It is cand_facet__task_io_device__physiological_recording of data/vocabulary_candidates.json, seen so far in the heartbeat detection task only.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "detected occurrences of the ECG R-peaks (see Fig. 36 2a) in real \\me (see Electrocardiography (ECG) recording and online R-peak detec$on), around 37 which we \\med the presenta\\on of the tones."
+            }
+          ],
+          "reasoning": "Without the recording the tones could not be placed in the heart cycle, so the equipment is part of the delivery and not only a measure."
+        }
+      ],
+      "game_model_limits": "The model says that the participant classifies a sequence, but not that the sequence supports either answer and that the report is of a percept (proposed value of rule_asks: report_percept). It does not say that each tone is timed by the participant's own heartbeat, which is the comparison the study makes; that is only under the manipulations and the proposed device value. It also does not say that the frequency is adapted to keep the percept ambiguous rather than to track performance.",
+      "notes": "Not stated: the wording of the instructions, how the answer was given and on what device, any deadline, what starts the next trial, practice, breaks, and what the participant looked at. Timing: sequences last 10 seconds; for each trial tone durations are 1/8 and interstimulus intervals 1/4 of the median inter-beat interval (IBI) of the 10 preceding heart beats; low tones begin about 1/6 of the IBI after an R-peak in the systole condition and at the opposite phase in the diastole condition. The paper also ran 1000 simulated trials of each condition in a computational model; they are not a task. Datasets: the data statement of the paper names OpenNeuro ds007949 (version 1.0.0) only; it does not mention ds007895, which is linked because it has the same title and authors. The paper does not say how the two datasets relate, and it does not give the task labels."
+    },
+    {
+      "task_label": "Heartbeat discrimination task (dataset label discrimination)",
+      "experiment": "Control task, second in the session",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on007895",
+          "author_task_name": "discrimination",
+          "note": ""
+        },
+        {
+          "dataset_id": "on007949",
+          "author_task_name": "discrimination",
+          "note": ""
+        }
+      ],
+      "summary": "Participants heard 10-second trains of tones timed by their own heartbeat and said after each one whether the tones were in time with their heartbeats or delayed.",
+      "game_type": {
+        "value": "monitor_self",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+            "quote": "In a heartbeat discrimina\\on task, par\\cipants are asked to 10 judge whether a s\\mulus is synchronous to or delayed rela\\ve to the sensa\\on of their heartbeat."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+            "quote": "afer each 10-second trial, par\\cipants were explicitly asked to judge whether 22 they thought the tones played in synchrony with or delayed rela\\ve to their heartbeats."
+          }
+        ],
+        "reasoning": "The tones are presented, but the judgment needs the participant's own sensation of the heartbeat: the tones alone cannot answer it. Judging tones by an instructed rule would be Respond under a rule; here one side of the comparison is a signal of the participant's body."
+      },
+      "rules": {
+        "attention_on": {
+          "value": "bodily_signal",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "In a heartbeat discrimina\\on task, par\\cipants are asked to 10 judge whether a s\\mulus is synchronous to or delayed rela\\ve to the sensa\\on of their heartbeat."
+            }
+          ],
+          "reasoning": "The participant has to sense the heartbeat to compare the tones with it; an instruction to attend to the heartbeat is not quoted."
+        },
+        "answer_asked": {
+          "value": "compare_with_outside_signal",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "afer each 10-second trial, par\\cipants were explicitly asked to judge whether 22 they thought the tones played in synchrony with or delayed rela\\ve to their heartbeats."
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+                "quote": "afer each 10-second trial, par\\cipants were explicitly asked to judge whether 22 they thought the tones played in synchrony with or delayed rela\\ve to their heartbeats."
+              }
+            ],
+            "reasoning": "In time or delayed."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+                "quote": "afer each 10-second trial, par\\cipants were explicitly asked to judge whether 22 they thought the tones played in synchrony with or delayed rela\\ve to their heartbeats."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+                "quote": "afer each 10-second trial, par\\cipants were explicitly asked to judge whether 22 they thought the tones played in synchrony with or delayed rela\\ve to their heartbeats."
+              }
+            ],
+            "reasoning": ""
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+                "quote": "afer each 10-second trial, par\\cipants were explicitly asked to judge whether 22 they thought the tones played in synchrony with or delayed rela\\ve to their heartbeats."
+              }
+            ],
+            "reasoning": "The same question follows every trial and the task cannot be done without knowing it; the instructions are not quoted."
+          },
+          "note": ""
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper names no reward, loss or score."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+            "quote": "There were again 100 20 trials, with 50 randomly assigned to have a systole onset and 50 randomly assigned to a diastole 21 onset."
+          }
+        ],
+        "reasoning": "One set of trials of one game; no learning or test phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "auditory",
+            "somatic"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "In a heartbeat discrimina\\on task, par\\cipants are asked to 10 judge whether a s\\mulus is synchronous to or delayed rela\\ve to the sensa\\on of their heartbeat."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "All tones were played to 20 par\\cipants over Etymo\\c Research 3C insert earphones"
+            }
+          ],
+          "reasoning": "The tones are heard and the heartbeat is felt from inside the body. The earphones are described for the experiment as a whole."
+        },
+        "stimulus_type": {
+          "value": [
+            "tones"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "on each trial, 500 Hz “B tones” were played with the same two possible cardiac"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "In a heartbeat discrimina\\on task, par\\cipants are asked to 10 judge whether a s\\mulus is synchronous to or delayed rela\\ve to the sensa\\on of their heartbeat."
+            }
+          ],
+          "reasoning": "The fit is nearest because the heartbeat, the other half of the comparison, has no value."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The false reason for the heart recording is reported for the main task. The paper does not say whether it was corrected before this task, where the question itself is about the heartbeat."
+        },
+        "task_io_device": {
+          "value": [
+            "headphones"
+          ],
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "All tones were played to 20 par\\cipants over Etymo\\c Research 3C insert earphones"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "detected occurrences of the ECG R-peaks (see Fig. 36 2a) in real \\me (see Electrocardiography (ECG) recording and online R-peak detec$on), around 37 which we \\med the presenta\\on of the tones."
+            }
+          ],
+          "reasoning": "The earphones and the heart recording are described with the main task, whose tone timing this task repeats. The fit is nearest because the online heart recording has no value. The response device is not said."
+        },
+        "trial_structure": {
+          "value": [
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "There were again 100 20 trials, with 50 randomly assigned to have a systole onset and 50 randomly assigned to a diastole 21 onset."
+            }
+          ],
+          "reasoning": "The two timings are assigned to trials at random. Whether the next trial waits for the answer is not said."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Here an answer can be right or wrong, and the paper does not say whether the participant was told."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participant recruitment and ethics",
+              "quote": "ages ranged 30 between 18 and 21 years."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participant recruitment and ethics",
+              "quote": "We recruited University of Chicago students"
+            }
+          ],
+          "reasoning": ""
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "100 (50 systole, 50 diastole)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "There were again 100 20 trials, with 50 randomly assigned to have a systole onset and 50 randomly assigned to a diastole 21 onset."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_frequency",
+          "value": "500",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "on each trial, 500 Hz “B tones” were played with the same two possible cardiac"
+            }
+          ],
+          "reasoning": "The frequency of the pure tone."
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "65-70",
+          "unit": "dB SPL",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "they were played at an amplitude of 65-70 dB SPL"
+            }
+          ],
+          "reasoning": "The level is given with the main task, for all tones."
+        }
+      ],
+      "material": "Trains of 500 Hz tones, one for each heartbeat, at one of two phases of the heart cycle; the participant's own heartbeat.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Tones of 500 Hz play for 10 seconds, timed by the participant's heartbeats exactly as the low tones of the main task were, with no high tones.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "on each trial, 500 Hz “B tones” were played with the same two possible cardiac"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "in the absence of A tones."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "afer each 10-second trial, par\\cipants were explicitly asked to judge whether 22 they thought the tones played in synchrony with or delayed rela\\ve to their heartbeats."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the tones the participant says whether they played in time with their heartbeats or delayed.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "afer each 10-second trial, par\\cipants were explicitly asked to judge whether 22 they thought the tones played in synchrony with or delayed rela\\ve to their heartbeats."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Phase of the heart cycle at which the tones sound: ventricular systole, ventricular diastole; 50 trials each in random order",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "There were again 100 20 trials, with 50 randomly assigned to have a systole onset and 50 randomly assigned to a diastole 21 onset."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "on each trial, 500 Hz “B tones” were played with the same two possible cardiac"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Sensitivity (d-prime) of the judgments to the timing condition, as interoceptive accuracy",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Results, Cardiac afferent effect on auditory stream segregation does not require awareness of the heartbeat",
+              "quote": "par\\cipants were able to report on when tones were presented rela\\ve to 5 their cardiac cycle with slightly above-chance sensi\\vity"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Power of the EEG frequency-following response to the tone, pooled over the two tasks",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Electroencephalography (EEG) recording and preprocessing",
+              "quote": "to measure the frequency-following response (FFR)"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Electroencephalography (EEG) recording and preprocessing",
+              "quote": "around the onsets of all B tones presented across both tasks."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_interoceptive_detection",
+        "hedvar_id": "hedvar_interoceptive_detection__heartbeat_discrimination_whitehead",
+        "note": "The paper calls it a modified version of this task and cites Whitehead et al. (1977). The job is the same; what is modified is the timing: the two tone onsets are fractions of the participant's own inter-beat interval, matched to the main task, in place of a tone at once or after a delay."
+      },
+      "processes": [
+        {
+          "process_id": "hed_interoceptive_awareness",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "all par\\cipants completed a modiﬁed version of the heartbeat 8 discrimina\\on task afer they completed the main streaming task to measure their interocep\\ve 9 accuracy (Whitehead et al., 1977)"
+            }
+          ],
+          "reasoning": "The task is there to measure how accurately participants perceive their heartbeat."
+        },
+        {
+          "process_id": "hed_self_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_metacognitive_monitoring",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_auditory_perception",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 20,
+        "description": "University of Chicago students without diagnosed or suspected hearing loss; 22 recruited, two excluded and replaced because of high electrode impedance, 20 analyzed (12 male, 8 female; 18 right-handed; mean age 19.4 years, range 18 to 21)."
+      },
+      "recording": [
+        "EEG (one channel at Fz, reference on the left mastoid, ground on the right mastoid, 20,000 Hz, for the frequency-following response)",
+        "ECG (Lead II, on the same amplifier, with R-peaks detected online)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "facet",
+          "name": "stimulus_type",
+          "proposed": "bodily_signal",
+          "description": "A signal from inside the participant's own body, such as the heartbeat, that the participant is asked to judge. It is cand_facet__stimulus_type__bodily_signal of data/vocabulary_candidates.json.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "In a heartbeat discrimina\\on task, par\\cipants are asked to 10 judge whether a s\\mulus is synchronous to or delayed rela\\ve to the sensa\\on of their heartbeat."
+            }
+          ],
+          "reasoning": "The heartbeat is half of what is compared."
+        },
+        {
+          "part": "facet",
+          "name": "task_io_device",
+          "proposed": "physiological_recording",
+          "description": "Equipment that records a bodily signal the task depends on, such as the heartbeat: here the electrocardiogram is read while the task runs and each detected beat sets when the tones sound. It is cand_facet__task_io_device__physiological_recording of data/vocabulary_candidates.json, seen so far in the heartbeat detection task only.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
+              "quote": "detected occurrences of the ECG R-peaks (see Fig. 36 2a) in real \\me (see Electrocardiography (ECG) recording and online R-peak detec$on), around 37 which we \\med the presenta\\on of the tones."
+            }
+          ],
+          "reasoning": "Without the recording the tones could not be placed in the heart cycle, so the equipment is part of the delivery and not only a measure."
+        }
+      ],
+      "game_model_limits": "The model does not say which phases of the heart cycle the two timings are, or that they are set as fractions of each participant's inter-beat interval to match the main task. The heartbeat has no value as a stimulus type and the online heart recording none as a device.",
+      "notes": "Not stated: which of the two timings counts as in time, the wording of the instructions, how participants were kept from feeling for a pulse, how the answer was given, any deadline, feedback, practice, and whether participants had been told by then why the heart was recorded. Timing: tones play for 10 seconds, with the same cardiac onsets and tone durations as the low tones of the main task. Datasets: the data statement of the paper names OpenNeuro ds007949 (version 1.0.0) only; it does not mention ds007895, which is linked because it has the same title and authors. The paper does not say how the two datasets relate, and it does not give the task labels."
+    }
+  ]
+}

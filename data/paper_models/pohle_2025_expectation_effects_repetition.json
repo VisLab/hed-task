@@ -1,0 +1,2250 @@
+{
+  "template_version": "0.9",
+  "paper": {
+    "citation": "Pohle, L.-M. G., Nickel, M. M., Nierula, B., Ploner, M., Horn, U., & Eippert, F. (2025). Expectation effects on repetition suppression in nociception. Journal of Neurophysiology, 134, 1244-1256.",
+    "doi": "10.1152/jn.00359.2025",
+    "pmid": "",
+    "url": "https://doi.org/10.1152/jn.00359.2025",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on006374",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on006374",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds006374",
+        "url": "https://openneuro.org/datasets/ds006374",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-24",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, with Fig. 1 read from the PDF page.",
+      "read": "full_text",
+      "read_on": "2026-12-24"
+    },
+    {
+      "id": "supplement",
+      "kind": "supplement",
+      "description": "Supplemental Material at Zenodo (https://doi.org/10.5281/zenodo.17046475). The paper refers to it for results from all eight blocks and for the responses to omissions, not for methods.",
+      "read": "not_read",
+      "read_on": ""
+    }
+  ],
+  "sessions": [
+    {
+      "label": "laser stimulation session",
+      "description": "One session: the temperature of the laser is set from ratings, the recording is prepared during a longer break, and then come one block of the control task, eight blocks of the main task and a second block of the control task.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental Procedure",
+          "quote": "The experiment started with the aforementioned calibration. This was followed by a longer break for the preparation of the data acquisition setup."
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental Procedure",
+          "quote": "The main experiment consisted of one block of a control task, followed by eight blocks of the main task and by another block of the same control task; each block lasted 4–5 min"
+        },
+        {
+          "source": "paper",
+          "where": "Materials and Methods, Experimental Procedure",
+          "quote": "The order of blocks was always alternating between the two types with the condition of the ﬁrst block being balanced across participants."
+        }
+      ],
+      "reasoning": "The parts come in the same order for everyone. Within the main task the two block types alternate, and which comes first is balanced across participants. The paper does not say outright that everything took place in one visit; the break and the order given suggest it.",
+      "parts": [
+        {
+          "what": "calibration of the laser temperature",
+          "task_label": "Rating pairs of laser stimuli to set the temperature (calibration)",
+          "catalog_task": "",
+          "note": "Two parts; before the preparation of the recording."
+        },
+        {
+          "what": "longer break to prepare the data acquisition",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Not a task."
+        },
+        {
+          "what": "control task, first block",
+          "task_label": "Saying whether one or two laser stimuli were felt (control task)",
+          "catalog_task": "",
+          "note": "24 trials, 4-5 min."
+        },
+        {
+          "what": "main task",
+          "task_label": "Laser stimuli repeated or not repeated in blocks of announced repetition probability (main task)",
+          "catalog_task": "",
+          "note": "8 blocks of 24 trials, 4-5 min each, high and low blocks alternating."
+        },
+        {
+          "what": "control task, second block",
+          "task_label": "Saying whether one or two laser stimuli were felt (control task)",
+          "catalog_task": "",
+          "note": "24 trials, 4-5 min."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Rating pairs of laser stimuli to set the temperature (calibration)",
+      "experiment": "The calibration before the experiment, in two parts.",
+      "dataset_tasks": [],
+      "summary": "Two brief laser heat pulses of the same temperature are applied to the back of the left hand, one second apart. The participant then gives one rating, the average of the two, on a line that runs from no percept through pain threshold to unbearable pain. The temperature first climbs from trial to trial and then varies in shuffled order; the ratings set the temperature used afterwards.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Stimuli",
+            "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+          }
+        ],
+        "reasoning": "After every trial the participant judges the sensation the stimuli caused, on a scale they were given. A rating of the sensation of a stimulus delivered on that trial is an answer about a presented item and not a report of the participant's state in general."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "During calibration, only repeated stimuli were used: ﬁrst, one stimulus was applied at a random position within the stimulation area, which was then followed by an interstimulus interval of 1 s in which the laser beam was shifted 1 cm distal and a second stimulus with the same characteristics applied at the new position."
+            }
+          ],
+          "reasoning": "Only the two laser stimuli of the trial are presented."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no cue before the laser stimuli of a trial."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The answer is about the stimuli just felt; nothing kept from earlier trials is compared with them."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+            }
+          ],
+          "reasoning": "A rating is asked after every trial."
+        },
+        "rule_asks": {
+          "value": "estimate",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "In the ﬁrst part of the calibration procedure, the temperature was increased for each trial (from a minimum of 40\u0014C to a maximum of 59\u0014C, with steps of 2\u0014C for temperatures below 50\u0014C and increments of 1\u0014C for temperatures above) and participants rated their sensation."
+            }
+          ],
+          "reasoning": "The participant judges how strong the sensation was that the two stimuli of the trial caused."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+            }
+          ],
+          "reasoning": "The scale and its ends are given by the experimenter."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+            }
+          ],
+          "reasoning": "The same rating is asked in both parts of the calibration."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+            }
+          ],
+          "reasoning": "Each trial is one pair of stimuli followed by a rating."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+            }
+          ],
+          "reasoning": "Every trial is rated."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "continuous",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli",
+                "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli",
+                "quote": "(middle, converted to 50), and “Unbearable pain” (right, converted to 100)."
+              }
+            ],
+            "reasoning": "A visual analogue scale is a line on which any place can be marked; the paper converts the place to 0 to 100 and names no steps."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli",
+                "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+              }
+            ],
+            "reasoning": "One rating follows every trial; the item is the pair of stimuli."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Stimuli",
+                "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+              }
+            ],
+            "reasoning": "A rating follows every trial, and the scale has to be explained before it can be used."
+          },
+          "note": "The average of the two stimuli of the trial, in one rating."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost by the ratings. The laser stimuli are the thing rated, not an outcome of anything the participant does."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Stimuli",
+            "quote": "The temperature used for each participant was determined in a pre-experimental two-step calibration procedure."
+          }
+        ],
+        "reasoning": "The two parts of the calibration ask for the same rating and differ only in which temperatures are applied. The phase value calibration of the vocabulary is about setting up a decoder and does not apply."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "somatic"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "Heat and pain on the skin are somatic in the vocabulary's definition."
+        },
+        "stimulus_type": {
+          "value": [
+            "thermal",
+            "pain"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The laser heats the skin (thermal), at temperatures meant to hurt (pain)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "stimulator"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The laser applies heat directly to the skin. How the scale was shown and marked is not stated, so no response device is listed."
+        },
+        "trial_structure": {
+          "value": [
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "In the ﬁrst part of the calibration procedure, the temperature was increased for each trial (from a minimum of 40\u0014C to a maximum of 59\u0014C, with steps of 2\u0014C for temperatures below 50\u0014C and increments of 1\u0014C for temperatures above) and participants rated their sensation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "(with the order of applied temperatures shufﬂed)"
+            }
+          ],
+          "reasoning": "In the second part the ten temperatures are mixed trial by trial. In the first part the temperature rises in set steps until a rating of 90 or the maximum is reached, for which there is no value: adaptive_trials is for difficulty that tracks performance. See not_in_vocabulary. Whether the program or the participant set the pace is not stated."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "We invited 58 healthy volunteers (33 females, mean age: 26.3 yr, age range: 18–35 yr)"
+            }
+          ],
+          "reasoning": "The range of 18 to 35 years spans the young-adult and adult ranges; the volunteers were healthy."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_intensity",
+          "value": "Part 1: rising from 40 to at most 59, in steps of 2 below 50 and of 1 above; part 2: 10 temperatures evenly spaced between the estimated pain threshold and the temperature rated 90, at most 59",
+          "unit": "degrees C",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "In the ﬁrst part of the calibration procedure, the temperature was increased for each trial (from a minimum of 40\u0014C to a maximum of 59\u0014C, with steps of 2\u0014C for temperatures below 50\u0014C and increments of 1\u0014C for temperatures above) and participants rated their sensation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "The space in between those two temperatures was then divided evenly to end up with 10 different temperatures, each of which was applied twice on different skin spots"
+            }
+          ],
+          "reasoning": "The extracted text drops the degree sign."
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "20 in part 2 (10 temperatures, each applied twice); not fixed in part 1, which ends at a rating of 90 or at the maximum temperature",
+          "unit": "trials of two stimuli",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "The space in between those two temperatures was then divided evenly to end up with 10 different temperatures, each of which was applied twice on different skin spots"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "This part ended when a trial was rated as 90 or higher or the maximum temperature was reached."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulation_site",
+          "value": "dorsum of the left hand, 5 x 5 cm area",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "spatial_separation",
+          "value": "1 between the two stimuli of a trial",
+          "unit": "cm",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "During calibration, only repeated stimuli were used: ﬁrst, one stimulus was applied at a random position within the stimulation area, which was then followed by an interstimulus interval of 1 s in which the laser beam was shifted 1 cm distal and a second stimulus with the same characteristics applied at the new position."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Pairs of 125-ms CO2 laser heat pulses, 6 mm across, of one temperature per pair, on the back of the left hand.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A laser heat pulse is applied to a random place on the back of the left hand; the beam moves 1 cm, and one second later a second pulse of the same temperature is applied.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "During calibration, only repeated stimuli were used: ﬁrst, one stimulus was applied at a random position within the stimulation area, which was then followed by an interstimulus interval of 1 s in which the laser beam was shifted 1 cm distal and a second stimulus with the same characteristics applied at the new position."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "The beam diameter was set to 6 mm and the stimulus duration to 125 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rates the average of the two pulses on a visual analogue scale from no percept through pain threshold to unbearable pain.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "(middle, converted to 50), and “Unbearable pain” (right, converted to 100)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the first part the temperature rises from trial to trial until the participant gives a rating of 90 or higher or the maximum temperature is reached.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "In the ﬁrst part of the calibration procedure, the temperature was increased for each trial (from a minimum of 40\u0014C to a maximum of 59\u0014C, with steps of 2\u0014C for temperatures below 50\u0014C and increments of 1\u0014C for temperatures above) and participants rated their sensation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "This part ended when a trial was rated as 90 or higher or the maximum temperature was reached."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "In the second part ten temperatures between the estimated pain threshold and the temperature rated 90 are each applied twice, in shuffled order.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "The space in between those two temperatures was then divided evenly to end up with 10 different temperatures, each of which was applied twice on different skin spots"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "(with the order of applied temperatures shufﬂed)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The temperature that corresponds to a rating of 65 is estimated from the ratings and used for the rest of the experiment.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "another linear regression was ﬁtted to determine the temperature equivalent to a rating of 65, which was the aimed-for target in the main experiment"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Laser temperature: rising steps from 40 to at most 59 degrees C (part 1); ten evenly spaced temperatures in shuffled order (part 2)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "In the ﬁrst part of the calibration procedure, the temperature was increased for each trial (from a minimum of 40\u0014C to a maximum of 59\u0014C, with steps of 2\u0014C for temperatures below 50\u0014C and increments of 1\u0014C for temperatures above) and participants rated their sensation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "The space in between those two temperatures was then divided evenly to end up with 10 different temperatures, each of which was applied twice on different skin spots"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "(with the order of applied temperatures shufﬂed)"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Rating of the sensation on the visual analogue scale, converted to 0 to 100",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "(middle, converted to 50), and “Unbearable pain” (right, converted to 100)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Temperature estimated to be rated 65, by linear regression of the ratings on temperature",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "another linear regression was ﬁtted to determine the temperature equivalent to a rating of 65, which was the aimed-for target in the main experiment"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task in which painful or other somatic stimuli are delivered and rated trial by trial. The nearest in kind is hedtsk_affective_stimulus_rating, whose items are emotional pictures, clips and sounds and whose comparison is pleasant or unpleasant against neutral items."
+      },
+      "processes": [
+        {
+          "process_id": "hed_somatosensory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The participant judges the strength of heat and pain on the skin."
+        }
+      ],
+      "participants": {
+        "n": 58,
+        "description": "The 58 healthy volunteers who were invited (33 females, mean age 26.3 years, range 18-35 years). Fifteen of them did not go on because of their ratings: they found 53 degrees C too painful or 59 degrees C not painful."
+      },
+      "recording": [],
+      "not_in_vocabulary": [
+        {
+          "part": "facet",
+          "name": "trial_structure",
+          "proposed": "graded_intensity_series",
+          "description": "Stimulus intensity is stepped in fixed order in one direction, each stimulus judged, until a criterion level or a limit is reached. It differs from adaptive_trials, where each step depends on the last response. The paper models miltner_1999_coherence_gamma_band (same proposed name) and yucel_2015_specificity_hemodynamic_brain (as ascending_series) have the same idea, so this is a third use; no candidate in data/vocabulary_candidates.json names it.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "In the ﬁrst part of the calibration procedure, the temperature was increased for each trial (from a minimum of 40\u0014C to a maximum of 59\u0014C, with steps of 2\u0014C for temperatures below 50\u0014C and increments of 1\u0014C for temperatures above) and participants rated their sensation."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "This part ended when a trial was rated as 90 or higher or the maximum temperature was reached."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The model does not say that the temperature rises from trial to trial in the first part until a rating of 90 is given (proposed value of the facet trial_structure: graded_intensity_series). It does not say that one rating stands for the average of two stimuli, except in a note, or that the ratings set the temperature of the tasks that follow.",
+      "notes": "Not stated in the paper: how the scale was shown and marked, how long the participant had for the rating, the interval between trials, and the instructions. The figure of the experiment (Fig. 1A) names the calibration as two steps and does not show a calibration trial. No recording of the calibration is described. Timing: stimulus duration 125 ms; interstimulus interval of 1 s between the two stimuli of a trial."
+    },
+    {
+      "task_label": "Laser stimuli repeated or not repeated in blocks of announced repetition probability (main task)",
+      "experiment": "The main task of the main experiment, eight blocks between the two blocks of the control task.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006374",
+          "author_task_name": "expsupp",
+          "note": "The dataset's task name; read here as short for expectation and repetition suppression, the subject of the main task. The paper does not use the label."
+        }
+      ],
+      "summary": "A painful laser heat pulse is applied to the back of the left hand on every trial and, on some trials, is repeated one second later. Before each block the participant is told whether repetitions will be frequent or rare and rates how often they expect them. Nothing is asked during the trials; at the end of the block the participant rates the average pain of the first pulses and of the repetitions.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Abstract",
+            "quote": "we developed a paradigm in which healthy volunteers received brief CO2 laser stimuli, while we acquired electroencephalographic (EEG) and peripheral physiological data."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental Procedure",
+            "quote": "The main task trials could either be repetitions as described earlier (i.e., two stimuli being applied per trial) or omissions (i.e., only one stimulus being applied per trial)."
+          },
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Pain ratings",
+            "quote": "(a choice motivated by the necessity to not interfere with the recording of autonomous nervous system responses)"
+          }
+        ],
+        "reasoning": "The painful stimuli are delivered and no response is described during the trials; the main measures are the EEG and bodily responses to them, and the ratings are asked before and after a block. This is a ruling for this study (provisional, 2026-12-21): the ratings are extra answers. It is in tension with the boundary of the game type, which excludes a report the participant was told of in advance: the pain ratings come after each of eight blocks, so from the second block on the participant could expect them. The other reading is respond_to_rule with rule_asks estimate and response_demand covert_response. The game is not undergo_conditioning: the announced block type only changes how likely a second stimulus is, and no cue or setting stands for the painful event, which comes on every trial of every block."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper gives no instruction for the time during which the stimuli are delivered. That the first stimuli and the repetitions had to be rated apart supposes that the participant attended to them, but no such instruction is reported."
+        }
+      },
+      "answers": [
+        {
+          "expectation": {
+            "value": "continuous",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "before the start of each block of the main task we asked them to rate how often they expected to experience repeated stimuli in the upcoming block."
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "(left, converted to 0%) and “Always” (right, converted to 100%)."
+              }
+            ],
+            "reasoning": "What the participant expects to come is asked, on a visual analogue scale; a place on a line is converted to 0 to 100 percent and no steps are named. That the scale was used is stated."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "",
+            "basis": "stated",
+            "fit": "none",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "before the start of each block of the main task we asked them to rate how often they expected to experience repeated stimuli in the upcoming block."
+              }
+            ],
+            "reasoning": "The rating is asked before the block that it is about has begun. The values cover an answer on each item, an answer after the material has ended and an answer at moments during the run, and none means before. See not_in_vocabulary."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "before the start of each block of the main task we asked them to rate how often they expected to experience repeated stimuli in the upcoming block."
+              }
+            ],
+            "reasoning": "The paper does not say whether the instructions named this rating before the first block; from the second block on it was to be expected."
+          },
+          "note": "How often repeated stimuli are expected in the block about to start, after its type has been announced; asked before each of the 8 blocks."
+        },
+        {
+          "own_state": {
+            "value": "continuous",
+            "basis": "inferred",
+            "fit": "nearest",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "at the end of each block we asked participants to rate their average pain perception across the block (using the earlier-described VAS for pain ratings)"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "they had to provide two separate ratings for the ﬁrst stimulus of each trial and the repetitions."
+              }
+            ],
+            "reasoning": "The rating is of the pain felt from the first stimuli of the trials, averaged over the block that has just ended. The label own_state names pain, but as how the player is right now; this is the sensation that delivered stimuli caused, looked back on. No other label is nearer: opinion_of_item is an opinion and content_presented a question about what was shown. See not_in_vocabulary. The form is a visual analogue scale, a place on a line."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "at the end of each block we asked participants to rate their average pain perception across the block (using the earlier-described VAS for pain ratings)"
+              }
+            ],
+            "reasoning": "The rating is asked at the end of the block that it is about."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "at the end of each block we asked participants to rate their average pain perception across the block (using the earlier-described VAS for pain ratings)"
+              }
+            ],
+            "reasoning": "The paper does not say whether the instructions named this rating before the first block; from the second block on it was to be expected."
+          },
+          "note": "Average pain of the first stimulus of each trial; asked after each of the 8 blocks."
+        },
+        {
+          "own_state": {
+            "value": "continuous",
+            "basis": "inferred",
+            "fit": "nearest",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "at the end of each block we asked participants to rate their average pain perception across the block (using the earlier-described VAS for pain ratings)"
+              },
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "they had to provide two separate ratings for the ﬁrst stimulus of each trial and the repetitions."
+              }
+            ],
+            "reasoning": "The same rating as the one before, for the second stimuli; the label is the nearest one for the same reason. See not_in_vocabulary."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_later",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "at the end of each block we asked participants to rate their average pain perception across the block (using the earlier-described VAS for pain ratings)"
+              }
+            ],
+            "reasoning": "The rating is asked at the end of the block that it is about."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "at the end of each block we asked participants to rate their average pain perception across the block (using the earlier-described VAS for pain ratings)"
+              }
+            ],
+            "reasoning": "As for the rating of the first stimuli."
+          },
+          "note": "Average pain of the repetitions; asked after each of the 8 blocks."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "outcome"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            },
+            {
+              "source": "paper",
+              "where": "Results, Preparatory Analyses",
+              "quote": "the individually calibrated stimuli were perceived as painful on average"
+            }
+          ],
+          "reasoning": "A painful stimulus is delivered on every trial and nothing is asked about it at the time, so the pain is something the participant undergoes. The paper model yucel_2015_specificity_hemodynamic_brain answers the same way for painful stimuli that are only received."
+        },
+        "sign": {
+          "value": "loss",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The only thing delivered is unpleasant."
+        },
+        "earned_by": {
+          "value": "nothing",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "The order of trials within each block was pseudorandom, with the constraint of always having at least three standard (or expected) trials between unexpected repetitions/omissions."
+            }
+          ],
+          "reasoning": "The schedule of the stimuli is set by the design; the participant can neither bring them on nor avoid them."
+        },
+        "what": {
+          "value": [
+            "aversive"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The stimuli are painful heat."
+        },
+        "real": {
+          "value": [
+            "paid"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The stimuli are really delivered."
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental Procedure",
+            "quote": "The main experiment consisted of one block of a control task, followed by eight blocks of the main task and by another block of the same control task; each block lasted 4–5 min"
+          }
+        ],
+        "reasoning": "The eight blocks play the same game; no learning, test or other phase is described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "somatic"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "Heat and pain on the skin are somatic in the vocabulary's definition."
+        },
+        "stimulus_type": {
+          "value": [
+            "thermal",
+            "pain"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The laser heats the skin (thermal), at a temperature set to hurt (pain). The announcement of the block type is an instruction before the block and is not listed; the fixation mark of Fig. 1B is not task material."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Before the beginning of each block, we informed participants about the type of the upcoming block, without disclosing the exact repetition probability"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "We varied the repetition probability between blocks, with high blocks consisting of 75% repetitions and 25% omissions, and vice versa for low blocks"
+            }
+          ],
+          "reasoning": "The announcement that repetitions will be frequent or rare is true. That the exact probability was not disclosed misleads no one."
+        },
+        "task_io_device": {
+          "value": [
+            "stimulator",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Each trial started with the application of a 125 ms stimulus followed by an interstimulus interval (ISI) of 1 s, after which the stimulus could either be repeated or not repeated."
+            }
+          ],
+          "reasoning": "The laser applies heat directly to the skin. Fig. 1B shows a cross on a dark screen between the stimuli, which the text does not mention. How the ratings were given is not stated, so no response device is listed. The eye tracker records pupil size as a measure and is not part of how the task is delivered or answered."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "blocked_trials",
+            "interleaved_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Trials were separated by an interval chosen randomly from the range 8–12 s (uniform distribution) during which the laser beam was shifted to a new random position"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "We varied the repetition probability between blocks, with high blocks consisting of 75% repetitions and 25% omissions, and vice versa for low blocks"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "The order of trials within each block was pseudorandom, with the constraint of always having at least three standard (or expected) trials between unexpected repetitions/omissions."
+            }
+          ],
+          "reasoning": "The program sets the pace. The announced repetition probability is constant within a block and changes between blocks; repetition and omission trials are mixed within each block."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "The ﬁnal sample size thus consisted of 36 participants with complete datasets (17 females, mean age: 26.7 yr, age range: 18–35 yr)"
+            }
+          ],
+          "reasoning": "The range of 18 to 35 years spans the young-adult and adult ranges; the volunteers were healthy."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "24 per block, 192 in 8 blocks (4 blocks of each type)",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Each block consisted of 24 trials, and every trial started with the delivery of one laser stimulus, which was either repeated after 1 s (repetition trial) or was not repeated (omission trial)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "The main experiment consisted of one block of a control task, followed by eight blocks of the main task and by another block of the same control task; each block lasted 4–5 min"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "The order of blocks was always alternating between the two types with the condition of the ﬁrst block being balanced across participants."
+            }
+          ],
+          "reasoning": "192 is printed in Fig. 1A; four blocks of each type follow from eight strictly alternating blocks."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "75 in high blocks, 25 in low blocks",
+          "unit": "% of trials with a repetition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "We varied the repetition probability between blocks, with high blocks consisting of 75% repetitions and 25% omissions, and vice versa for low blocks"
+            }
+          ],
+          "reasoning": "The setting covers the share of trials of a type set by the design; the type here is the trial with a second stimulus."
+        },
+        {
+          "setting": "block_duration",
+          "value": "4-5",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "The main experiment consisted of one block of a control task, followed by eight blocks of the main task and by another block of the same control task; each block lasted 4–5 min"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "the temperature estimated to be rated 65 on the scale from 0 to 100, at most 59",
+          "unit": "degrees C, set per participant",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "another linear regression was ﬁtted to determine the temperature equivalent to a rating of 65, which was the aimed-for target in the main experiment"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulation_site",
+          "value": "dorsum of the left hand, 5 x 5 cm area",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "spatial_separation",
+          "value": "1 between the first and the second stimulus of a trial",
+          "unit": "cm",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "During this interstimulus interval (ISI), the laser beam was shifted 1 cm anterior irrespective of the occurrence of a repetition"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Painful CO2 laser heat pulses of 125 ms, 6 mm across, of one temperature per participant, on the back of the left hand, one or two per trial.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Before each block the participant is told that repetitions will occur frequently or rarely in the block, without the exact probability.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Before the beginning of each block, we informed participants about the type of the upcoming block, without disclosing the exact repetition probability"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rates on a visual analogue scale from never to always how often they expect repeated stimuli in the block.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "before the start of each block of the main task we asked them to rate how often they expected to experience repeated stimuli in the upcoming block."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "(left, converted to 0%) and “Always” (right, converted to 100%)."
+            }
+          ],
+          "reasoning": "The rating comes after the announcement if it is meant to check that the announced expectation was formed; the paper puts both before the block and does not state their order."
+        },
+        {
+          "text": "On every trial a painful laser pulse is applied to the back of the left hand, which the participant cannot see being targeted.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Each block consisted of 24 trials, and every trial started with the delivery of one laser stimulus, which was either repeated after 1 s (repetition trial) or was not repeated (omission trial)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "The beam diameter was set to 6 mm and the stimulus duration to 125 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Participants’ vision was shielded, so that they were not aware of the exact stimulus location."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The beam moves 1 cm, and one second after the first pulse a second one follows or does not.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Each block consisted of 24 trials, and every trial started with the delivery of one laser stimulus, which was either repeated after 1 s (repetition trial) or was not repeated (omission trial)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "During this interstimulus interval (ISI), the laser beam was shifted 1 cm anterior irrespective of the occurrence of a repetition"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "During an interval of 8 to 12 s the beam moves to a new random place, and the next trial begins. No response is described during the trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Trials were separated by an interval chosen randomly from the range 8–12 s (uniform distribution) during which the laser beam was shifted to a new random position"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "At the end of the block the participant rates the average pain across the block, once for the first stimuli of the trials and once for the repetitions.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "at the end of each block we asked participants to rate their average pain perception across the block (using the earlier-described VAS for pain ratings)"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "they had to provide two separate ratings for the ﬁrst stimulus of each trial and the repetitions."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Repetition probability of the block, announced beforehand as frequent or rare: high (75% repetitions), low (25% repetitions); blocks alternate, the first one balanced across participants",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "We varied the repetition probability between blocks, with high blocks consisting of 75% repetitions and 25% omissions, and vice versa for low blocks"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Before the beginning of each block, we informed participants about the type of the upcoming block, without disclosing the exact repetition probability"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "The order of blocks was always alternating between the two types with the condition of the ﬁrst block being balanced across participants."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Trial type: repetition (two stimuli), omission (one stimulus); with the block type, expected or unexpected",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "The main task trials could either be repetitions as described earlier (i.e., two stimuli being applied per trial) or omissions (i.e., only one stimulus being applied per trial)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "We varied the repetition probability between blocks, with high blocks consisting of 75% repetitions and 25% omissions, and vice versa for low blocks"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Stimulus position in a repetition trial: first stimulus, second stimulus",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EEG Data Analysis",
+              "quote": "we compared responses to the ﬁrst stimulus and to the repetition by means of paired-sample t tests"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Repetition suppression in the EEG: N1, N2P2, and alpha, beta and gamma power to the first against the second stimulus",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EEG Data Analysis",
+              "quote": "we compared responses to the ﬁrst stimulus and to the repetition by means of paired-sample t tests"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Repetition suppression in high against low blocks (expected against unexpected repetitions)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EEG Data Analysis",
+              "quote": "those differences were then compared between the high and low blocks, translating to expected and unexpected repetitions, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "EEG responses to expected against unexpected omissions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, EEG Data Analysis",
+              "quote": "we compared the responses to omissions between the expected and unexpected condition (low vs. high blocks)"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Skin conductance and pupil dilation to expected against unexpected repetitions, for the whole trial",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Peripheral Physiological Data Analysis",
+              "quote": "test whether expected and unexpected repetitions differ by looking at the difference in the combined response between those trial types"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Expectancy rating by block type, against 50%",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Expectancy ratings",
+              "quote": "Ratings on the VAS were averaged per participant and block type (high vs. low) and then assessed to be above or below the chance level of 50%"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Pain rating by block type and stimulus position",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Pain ratings",
+              "quote": "average ratings per participant, block type (high vs. low, i.e., more or less overall stimuli), and stimulus position (ﬁrst stimulus vs. second stimulus) were calculated"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task in which the participant only receives painful stimuli and no task whose comparison is a repeated against a first stimulus. Compared and set aside: hedtsk_mismatch_negativity, where a stream is ignored and a deviant differs in kind from a standard; hedtsk_unexpected_event, where nothing is asked and the expectation comes from what the participant knows about objects or people and not from an announced probability; hedtsk_pavlovian_conditioning, where a cue or a setting is paired with the event."
+      },
+      "processes": [
+        {
+          "process_id": "hed_somatosensory_perception",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "Repetition suppression, the reduced neural response to the repeated presentation of a stimulus, is a fundamental phenomenon of sensory processing"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The authors study repetition suppression as a feature of sensory processing in the pain system. The process that the comparison of the blocks is about, expectation of a coming stimulus, has no entry in the process list."
+        }
+      ],
+      "participants": {
+        "n": 36,
+        "description": "36 healthy volunteers with complete data (17 females, mean age 26.7 years, range 18-35 years), of 43 from whom EEG was acquired; seven were excluded: three for poor performance in the control task, three who did not finish and one for poor data quality."
+      },
+      "recording": [
+        "EEG (32 channels, passive Ag/AgCl electrodes, international 10-20 system, nose reference, 2 kHz)",
+        "EOG (two electrodes, at the outer canthus of the right eye and below the right eye)",
+        "Pupil diameter of the left eye (EyeLink 1000, 1 kHz)",
+        "Skin conductance (thenar and hypothenar eminences of the left hand, 1 kHz)",
+        "Cardiac and respiratory data (acquired, not analyzed in the paper)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "answer",
+          "name": "when",
+          "proposed": "answer_beforehand",
+          "description": "The answer is asked before the material or the stretch of activity that the answer is about begins, such as an expectation of a coming block. An expectation rated once before a treatment or a prediction of one's own score before a test would also fall here. No candidate in data/vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "before the start of each block of the main task we asked them to rate how often they expected to experience repeated stimuli in the upcoming block."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "answer",
+          "name": "label",
+          "proposed": "sensation_caused",
+          "description": "How strong or how unpleasant a sensation was that delivered stimuli caused, asked as an answer beyond the game's own: pain ratings after a block of painful stimuli, a loudness rating after a passive tone run. own_state is how the player is right now, whatever was delivered; opinion_of_item is an opinion with no correct answer. No candidate in data/vocabulary_candidates.json is the same idea.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "at the end of each block we asked participants to rate their average pain perception across the block (using the earlier-described VAS for pain ratings)"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "they had to provide two separate ratings for the ﬁrst stimulus of each trial and the repetitions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "part": "rule",
+          "name": "advance_information",
+          "proposed": "event_probability_told",
+          "description": "Experience passively has no rule for what the player is told beforehand about what will come. The value: the player is told how likely an event is in the block about to start. Respond under a rule has the related cue value demand_probability_cue, which is about having to respond; the candidate cand_experience_passively__instruction__contingency_told is about a told link between a cue and an event. A tone run announced as mostly repeated or mostly changing would also fall here.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Before the beginning of each block, we informed participants about the type of the upcoming block, without disclosing the exact repetition probability"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "We varied the repetition probability between blocks, with high blocks consisting of 75% repetitions and 25% omissions, and vice versa for low blocks"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The model cannot say that the participant is told before each block how often repetitions will come, which is the manipulation of the study; it is only in the manipulations and as a proposed rule (advance_information). The rating of what is expected has no value for being asked before the block (proposed: answer_beforehand), and the pain ratings have only the nearest label, own_state (proposed: sensation_caused). The game type is a working choice for this study (provisional, 2026-12-21): it carries that nothing is asked during the trials, and not that the participant could expect to rate the pain of the block.",
+      "notes": "Not stated in the paper: what the participants were told to do while the stimuli were delivered, whether they were told before the first block that the ratings would come, whether the rating of expectation came before or after the announcement of the block type, how the scales were shown and marked, and how the announcement was given. Fig. 1B shows a cross on a dark screen between the stimuli; the text does not mention it. The paper describes the beam as moved 1 cm distal in the calibration and 1 cm anterior in the main experiment. Participants wore protective goggles and could not see where the laser was aimed. The analyses of the main text use the first four of the eight blocks because the responses habituated. Timing: stimulus duration 125 ms; ISI 1 s between the first stimulus and the possible repetition; interval between trials 8-12 s, chosen at random."
+    },
+    {
+      "task_label": "Saying whether one or two laser stimuli were felt (control task)",
+      "experiment": "The control task of the main experiment, one block before and one block after the main task.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on006374",
+          "author_task_name": "detection",
+          "note": "The dataset's task name; read here as the detection of repetitions in the control task, the only other task of the main experiment. The paper does not use the label."
+        }
+      ],
+      "summary": "A painful laser heat pulse is applied to the back of the left hand and, on half of the trials, is repeated one second later. Shortly after the trial the participant says within two seconds whether they felt one stimulus or two.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental Procedure",
+            "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+          }
+        ],
+        "reasoning": "On every trial the participant judges by an instructed rule how many stimuli were delivered."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Each block consisted of 24 trials, and every trial started with the delivery of one laser stimulus, which was either repeated after 1 s (repetition trial) or was not repeated (omission trial)."
+            }
+          ],
+          "reasoning": "Nothing else is presented that calls for another response."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no cue before the laser stimuli of a trial."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The answer is about the stimuli just felt; nothing kept from earlier trials is compared with them."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+            }
+          ],
+          "reasoning": "An answer is asked after every trial."
+        },
+        "rule_asks": {
+          "value": "count",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+            }
+          ],
+          "reasoning": "The participant says how many stimuli the trial held, one or two."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+            }
+          ],
+          "reasoning": "The participants had to say whether they felt one stimulus or two, which supposes that they were told so."
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+            }
+          ],
+          "reasoning": "The same question is asked after every trial of both blocks."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+            }
+          ],
+          "reasoning": "Each trial has its own stimuli and its own answer."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+            }
+          ],
+          "reasoning": "Every trial is answered by its category; the equal share of trials with one and with two stimuli is given under the settings."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+              }
+            ],
+            "reasoning": "The answer is one of two: one stimulus or two stimuli."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+              }
+            ],
+            "reasoning": "The answer is asked after every trial."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Materials and Methods, Experimental Procedure",
+                "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+              }
+            ],
+            "reasoning": "The answer is asked on every trial within a short window, so the participant has to know of it beforehand."
+          },
+          "note": ""
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Nothing is won or lost by the answers. The laser stimuli are painful, but here they are the thing judged and not an outcome of anything the participant does."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Materials and Methods, Experimental Procedure",
+            "quote": "The main experiment consisted of one block of a control task, followed by eight blocks of the main task and by another block of the same control task; each block lasted 4–5 min"
+          }
+        ],
+        "reasoning": "The two blocks are the same task given twice."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "somatic"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "Heat and pain on the skin are somatic in the vocabulary's definition."
+        },
+        "stimulus_type": {
+          "value": [
+            "thermal",
+            "pain"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": "The laser heats the skin (thermal), at temperatures meant to hurt (pain)."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "task_io_device": {
+          "value": [
+            "stimulator",
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "we used trials with the same structure as in the main experiment but set the repetition probability to 0.5."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "Each trial started with the application of a 125 ms stimulus followed by an interstimulus interval (ISI) of 1 s, after which the stimulus could either be repeated or not repeated."
+            }
+          ],
+          "reasoning": "The laser applies heat directly to the skin. The trials have the structure of the main task, for which Fig. 1B shows a cross on a dark screen between the stimuli. How the answer was given is not stated, so no response device is listed."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials",
+            "interleaved_trials",
+            "deadline_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "we used trials with the same structure as in the main experiment but set the repetition probability to 0.5."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Correct response rates",
+              "quote": "If no response was given in the prespeciﬁed time window this was counted as a wrong response."
+            }
+          ],
+          "reasoning": "The answer has to come within two seconds and a missing answer counts as wrong; the trial then moves on. Trials with one and with two stimuli are mixed within the block; their order is taken to be mixed because the trials have the structure of the main task."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Participants",
+              "quote": "The ﬁnal sample size thus consisted of 36 participants with complete datasets (17 females, mean age: 26.7 yr, age range: 18–35 yr)"
+            }
+          ],
+          "reasoning": "The range of 18 to 35 years spans the young-adult and adult ranges; the volunteers were healthy."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "24 per block, 2 blocks",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "A: general timeline of experiment."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "The main experiment consisted of one block of a control task, followed by eight blocks of the main task and by another block of the same control task; each block lasted 4–5 min"
+            }
+          ],
+          "reasoning": "Fig. 1A gives 24 trials in one block for the control task before and after the main task."
+        },
+        {
+          "setting": "proportion_congruent",
+          "value": "50",
+          "unit": "% of trials with a repetition",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "we used trials with the same structure as in the main experiment but set the repetition probability to 0.5."
+            }
+          ],
+          "reasoning": "The setting covers the share of trials of a type set by the design; the type here is the trial with a second stimulus."
+        },
+        {
+          "setting": "block_duration",
+          "value": "4-5",
+          "unit": "min",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "The main experiment consisted of one block of a control task, followed by eight blocks of the main task and by another block of the same control task; each block lasted 4–5 min"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "performance_criterion",
+          "value": "at least 50% correct for trials with one and for trials with two stimuli; participants below were excluded",
+          "unit": "% correct",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Correct response rates",
+              "quote": "achieving less than 50% correct answers in either of the conditions across both blocks were excluded from further analysis"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulus_intensity",
+          "value": "the temperature estimated to be rated 65 on the scale from 0 to 100, at most 59",
+          "unit": "degrees C, set per participant",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "another linear regression was ﬁtted to determine the temperature equivalent to a rating of 65, which was the aimed-for target in the main experiment"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "stimulation_site",
+          "value": "dorsum of the left hand, 5 x 5 cm area",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Stimuli",
+              "quote": "Painful heat stimuli were delivered to a 5 Â 5 cm area on the dorsum of the left hand via a CO2 laser"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "spatial_separation",
+          "value": "1 between the first and the second stimulus of a trial",
+          "unit": "cm",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "During this interstimulus interval (ISI), the laser beam was shifted 1 cm anterior irrespective of the occurrence of a repetition"
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "we used trials with the same structure as in the main experiment but set the repetition probability to 0.5."
+            }
+          ],
+          "reasoning": "Stated for the main task, whose trial structure the control task has."
+        }
+      ],
+      "material": "Painful CO2 laser heat pulses of 125 ms, 6 mm across, of one temperature per participant, on the back of the left hand, one or two per trial.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "",
+          "how": "",
+          "note": ""
+        }
+      ],
+      "procedure": [
+        {
+          "text": "A painful laser pulse is applied to the back of the left hand; one second later a second pulse 1 cm away follows on half of the trials.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "we used trials with the same structure as in the main experiment but set the repetition probability to 0.5."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Each block consisted of 24 trials, and every trial started with the delivery of one laser stimulus, which was either repeated after 1 s (repetition trial) or was not repeated (omission trial)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "During this interstimulus interval (ISI), the laser beam was shifted 1 cm anterior irrespective of the occurrence of a repetition"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After a pause of 1.5 s the participant has 2 s to say whether they felt one stimulus or two.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The next trial follows; no feedback is described.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "we used trials with the same structure as in the main experiment but set the repetition probability to 0.5."
+            }
+          ],
+          "reasoning": "The paper mentions no feedback."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Trial type: one stimulus, two stimuli; equally likely",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "we used trials with the same structure as in the main experiment but set the repetition probability to 0.5."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Percentage of correct answers for trials with one and with two stimuli; a missing answer counts as wrong",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Correct response rates",
+              "quote": "The percentages of correct responses in the control task blocks were calculated for each participant and condition (i.e., one stimulus or two stimuli)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Correct response rates",
+              "quote": "If no response was given in the prespeciﬁed time window this was counted as a wrong response."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task in which the participant says how many stimuli were felt. The nearest in kind is hedtsk_sensory_masking, where a target is reported that is made hard to perceive; here nothing is masked and the second stimulus is as strong as the first."
+      },
+      "processes": [
+        {
+          "process_id": "hed_somatosensory_perception",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The answer rests on what is felt on the skin."
+        },
+        {
+          "process_id": "hed_perceptual_decision_making",
+          "source": "coder",
+          "evidence": [],
+          "reasoning": "The participant decides between one and two stimuli from sensory evidence that the accuracy shows to be uncertain."
+        }
+      ],
+      "participants": {
+        "n": 36,
+        "description": "36 healthy volunteers with complete data (17 females, mean age 26.7 years, range 18-35 years). The control task was also done by some of the seven excluded participants, three of whom were excluded for their performance in it."
+      },
+      "recording": [
+        "EEG (32 channels, passive Ag/AgCl electrodes, international 10-20 system, nose reference, 2 kHz)",
+        "EOG (two electrodes, at the outer canthus of the right eye and below the right eye)",
+        "Pupil diameter of the left eye (EyeLink 1000, 1 kHz)",
+        "Skin conductance (thenar and hypothenar eminences of the left hand, 1 kHz)",
+        "Cardiac and respiratory data (acquired, not analyzed in the paper)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "",
+          "name": "",
+          "proposed": "",
+          "description": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "game_model_limits": "The rules say that the participant counts the stimuli of a trial, but not that the two stimuli come one after the other, a second apart and 1 cm apart; that is only in the procedure and the settings. The motivators do not say that the stimuli are painful, which only the stimulus type does.",
+      "notes": "Not stated in the paper: how the answer was given, what marked the start of the answer window, the interval between trials, the order of the trials and the instructions. Whether EEG was recorded during the control task is not said outright; the paper says that EEG data from the eight experimental blocks were processed. Timing: stimulus duration 125 ms; interstimulus interval 1 s; pause of 1.5 s after the trial; time-window of 2 s for the answer."
+    }
+  ]
+}

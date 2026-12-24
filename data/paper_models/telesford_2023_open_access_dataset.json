@@ -1,0 +1,2619 @@
+{
+  "template_version": "0.9",
+  "paper": {
+    "citation": "Telesford, Q. K., Gonzalez-Moreira, E., Xu, T., Tian, Y., Colcombe, S. J., Cloud, J., Russ, B. E., Falchier, A., Nentwich, M., Madsen, J., Parra, L. C., Schroeder, C. E., Milham, M. P., & Franco, A. R. (2023). An open-access dataset of naturalistic viewing using simultaneous EEG-fMRI. Scientific Data, 10, 554.",
+    "doi": "10.1038/s41597-023-02458-8",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-023-02458-8",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "nm000254",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000254",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-24",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, and Table 1 and Table 2 seen in the PDF. It refers to no supplement.",
+      "read": "full_text",
+      "read_on": "2026-12-24"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "Day 1",
+      "description": "About three hours with the preparation: one checkerboard run outside the scanner, one in the scanner while it is off, then simultaneous EEG and fMRI.",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Table 1",
+          "quote": ""
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants and procedures",
+          "quote": "Participants attended two sessions between 2 and 354 days between scans"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task data/stimuli description",
+          "quote": "structural data was collected during the middle of the scan (see Table 1 for details)"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, EEG acquisition",
+          "quote": "The entire procedure of data collection takes approximately three hours."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Eye tracking acquisition",
+          "quote": "The eye tracker was calibrated using a 9-point grid before recordings in the MRI scanner. Participants were asked to direct their gaze at dots presented on the grid."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants and procedures",
+          "quote": "also provided demographic information and behavioral data, including information on their last month of sleep (Pittsburgh Sleep Study)23, the amount of sleep they had the previous night, and their caffeine intake before the scan session."
+        },
+        {
+          "source": "paper",
+          "where": "Data Records, Data organization",
+          "quote": "questionnaires regarding sleep patterns, caffeine intake, and thoughts and feeling during the experiment"
+        }
+      ],
+      "reasoning": "Table 1 lists one sequence of runs for the day and the text points to the table for the place of the structural scan, so the order is read as the same for everyone. The paper does not say so in words.",
+      "parts": [
+        {
+          "what": "EEG cap placed",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 45 minutes."
+        },
+        {
+          "what": "Flickering checkerboard outside the scanner",
+          "task_label": "Flickering checkerboard outside the scanner, in the scanner while off, and during EEG-fMRI (dataset labels checkerout, checkeroff, checker)",
+          "catalog_task": "",
+          "note": "200 s, EEG only."
+        },
+        {
+          "what": "3D scan of the head for the electrode positions",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "Eye tracker calibration: the participant looks at dots on a nine-point grid",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Before the recordings in the scanner; its place relative to the scanner-off run is not stated. Setting up of the equipment, so it has no entry."
+        },
+        {
+          "what": "Flickering checkerboard in the scanner while it is off",
+          "task_label": "Flickering checkerboard outside the scanner, in the scanner while off, and during EEG-fMRI (dataset labels checkerout, checkeroff, checker)",
+          "catalog_task": "",
+          "note": "200 s, EEG only."
+        },
+        {
+          "what": "Flickering checkerboard during EEG and fMRI",
+          "task_label": "Flickering checkerboard outside the scanner, in the scanner while off, and during EEG-fMRI (dataset labels checkerout, checkeroff, checker)",
+          "catalog_task": "",
+          "note": "200 s."
+        },
+        {
+          "what": "Rest",
+          "task_label": "Rest with eyes open on a fixation cross (dataset label rest)",
+          "catalog_task": "",
+          "note": "600 s."
+        },
+        {
+          "what": "Inscapes",
+          "task_label": "Inscapes viewing (dataset label inscapes)",
+          "catalog_task": "",
+          "note": "600 s."
+        },
+        {
+          "what": "The Present, first showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "258 s."
+        },
+        {
+          "what": "PEER calibration",
+          "task_label": "PEER eye gaze calibration (dataset label peer)",
+          "catalog_task": "",
+          "note": "90 s."
+        },
+        {
+          "what": "Monkey 1, first showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "300 s."
+        },
+        {
+          "what": "Despicable Me (English), first showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "600 s."
+        },
+        {
+          "what": "Structural MRI scan (MPRAGE)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "600 s."
+        },
+        {
+          "what": "The Present, second showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "258 s."
+        },
+        {
+          "what": "Monkey 1, second showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "300 s."
+        },
+        {
+          "what": "Despicable Me (English), second showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "600 s."
+        },
+        {
+          "what": "Questionnaires: sleep over the last month (Pittsburgh), sleep the night before, caffeine intake",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Their place in the session is not stated, nor whether they were given on both days. The Data organization section also names a questionnaire on thoughts and feelings during the experiment, with no further account."
+        }
+      ]
+    },
+    {
+      "label": "Day 2",
+      "description": "The same as Day 1 with three other videos, 2 to 354 days later (median 11 days).",
+      "order": "fixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Table 1",
+          "quote": ""
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants and procedures",
+          "quote": "Participants attended two sessions between 2 and 354 days between scans"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Task data/stimuli description",
+          "quote": "structural data was collected during the middle of the scan (see Table 1 for details)"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, EEG acquisition",
+          "quote": "The entire procedure of data collection takes approximately three hours."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Eye tracking acquisition",
+          "quote": "The eye tracker was calibrated using a 9-point grid before recordings in the MRI scanner. Participants were asked to direct their gaze at dots presented on the grid."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Participants and procedures",
+          "quote": "also provided demographic information and behavioral data, including information on their last month of sleep (Pittsburgh Sleep Study)23, the amount of sleep they had the previous night, and their caffeine intake before the scan session."
+        },
+        {
+          "source": "paper",
+          "where": "Data Records, Data organization",
+          "quote": "questionnaires regarding sleep patterns, caffeine intake, and thoughts and feeling during the experiment"
+        }
+      ],
+      "reasoning": "Table 1 lists one sequence of runs for the day and the text points to the table for the place of the structural scan, so the order is read as the same for everyone. The paper does not say so in words.",
+      "parts": [
+        {
+          "what": "EEG cap placed",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "About 45 minutes."
+        },
+        {
+          "what": "Flickering checkerboard outside the scanner",
+          "task_label": "Flickering checkerboard outside the scanner, in the scanner while off, and during EEG-fMRI (dataset labels checkerout, checkeroff, checker)",
+          "catalog_task": "",
+          "note": "200 s, EEG only."
+        },
+        {
+          "what": "3D scan of the head for the electrode positions",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "Eye tracker calibration: the participant looks at dots on a nine-point grid",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "Before the recordings in the scanner; its place relative to the scanner-off run is not stated. Setting up of the equipment, so it has no entry."
+        },
+        {
+          "what": "Flickering checkerboard in the scanner while it is off",
+          "task_label": "Flickering checkerboard outside the scanner, in the scanner while off, and during EEG-fMRI (dataset labels checkerout, checkeroff, checker)",
+          "catalog_task": "",
+          "note": "200 s, EEG only."
+        },
+        {
+          "what": "Flickering checkerboard during EEG and fMRI",
+          "task_label": "Flickering checkerboard outside the scanner, in the scanner while off, and during EEG-fMRI (dataset labels checkerout, checkeroff, checker)",
+          "catalog_task": "",
+          "note": "200 s."
+        },
+        {
+          "what": "Rest",
+          "task_label": "Rest with eyes open on a fixation cross (dataset label rest)",
+          "catalog_task": "",
+          "note": "600 s."
+        },
+        {
+          "what": "Inscapes",
+          "task_label": "Inscapes viewing (dataset label inscapes)",
+          "catalog_task": "",
+          "note": "600 s."
+        },
+        {
+          "what": "Monkey 2, first showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "300 s."
+        },
+        {
+          "what": "PEER calibration",
+          "task_label": "PEER eye gaze calibration (dataset label peer)",
+          "catalog_task": "",
+          "note": "90 s."
+        },
+        {
+          "what": "Despicable Me (Hungarian), first showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "600 s."
+        },
+        {
+          "what": "Monkey 5, first showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "300 s."
+        },
+        {
+          "what": "Structural MRI scan (MPRAGE)",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "600 s."
+        },
+        {
+          "what": "Monkey 2, second showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "300 s."
+        },
+        {
+          "what": "Despicable Me (Hungarian), second showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "600 s."
+        },
+        {
+          "what": "Monkey 5, second showing",
+          "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+          "catalog_task": "",
+          "note": "300 s."
+        },
+        {
+          "what": "Questionnaires: sleep over the last month (Pittsburgh), sleep the night before, caffeine intake",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "Their place in the session is not stated, nor whether they were given on both days. The Data organization section also names a questionnaire on thoughts and feelings during the experiment, with no further account."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Flickering checkerboard outside the scanner, in the scanner while off, and during EEG-fMRI (dataset labels checkerout, checkeroff, checker)",
+      "experiment": "The visual task of the study: three runs in each of the two sessions, one in each recording setting.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "checkerout",
+          "note": "Taken to be the run recorded outside the scanner; the paper does not explain the label."
+        },
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "checkeroff",
+          "note": "Taken to be the run recorded inside the scanner with the scanner off; the paper does not explain the label."
+        },
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "checker",
+          "note": "Taken to be the run recorded during simultaneous EEG and fMRI (scanner on), because the other two labels name the other two settings."
+        }
+      ],
+      "summary": "The participant looks at a round checkerboard that flickers for 20 seconds, after 20 seconds of rest, five times in a run. Nothing is asked about it. The same run is done outside the scanner, in the scanner while it is off, and during scanning.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Checkerboard stimulus",
+            "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Checkerboard stimulus",
+            "quote": "A high-contrast flickering checkerboard was used to stimulate the primary visual cortical regions."
+          }
+        ],
+        "reasoning": "The checkerboard is shown to drive the visual cortex and the brain response is the measure. The paper describes no judgment, response or report."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper gives no instruction for this task. Being told only to look at the screen would be attend; being told nothing about the checkerboard would be none."
+        }
+      },
+      "answers": [],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no reward or loss tied to the run and no payment. The other value would be nothing_asked, for a person who receives stimulation with no task; what the participants were told would settle it."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Checkerboard stimulus",
+            "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+          }
+        ],
+        "reasoning": "The same 40-second cycle is repeated through the run."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "flickering_pattern"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+            }
+          ],
+          "reasoning": "A checkerboard that flickers at a set rate."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports nothing about which the participants were misled."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG acquisition",
+              "quote": "participants completed a single run of the flickering checkerboard experiment in the “Outside” scan condition viewing a 19-inch LCD monitor."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Simultaneous EEG-fMRI recording in the MRI scanner",
+              "quote": "The screen is rear projected at the end of the MRI scanner at 1300 mm to the mirror mounted on the head coil."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "For recordings collected inside the scanner, eye position and pupil dilation were recorded using an infrared-based eye tracker"
+            }
+          ],
+          "reasoning": "A monitor outside the scanner and a projection seen through a mirror inside it are both computer_screen. The eye tracker was used only for the recordings inside the scanner."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+            }
+          ],
+          "reasoning": "Flicker and rest each last a set time, whatever the participant does."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "The scanning protocol consisted of three recording settings."
+            }
+          ],
+          "reasoning": "A room of the imaging center or its MRI scanner is a laboratory setting, which carries no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Simultaneous EEG-fMRI was collected in twenty-two adults (ages 23–51"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Participants enrolled in this study have no history of psychiatric or neurological illnesses."
+            }
+          ],
+          "reasoning": "Ages 23 to 51 cover both groups; the participants were healthy."
+        }
+      },
+      "settings": [
+        {
+          "setting": "stimulus_frequency",
+          "value": "12",
+          "unit": "Hz",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_trials",
+          "value": "5",
+          "unit": "20-second trials per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "block_duration",
+          "value": "200",
+          "unit": "s per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": "Table 1 gives 200 s for every checkerboard run, which is five times 20 s of rest and 20 s of flicker."
+        }
+      ],
+      "material": "A high-contrast radial checkerboard flickering at 12 Hz.",
+      "combined_with": [
+        {
+          "game_type": "",
+          "task": "hedtsk_rest",
+          "how": "interleaved",
+          "note": "A 20-second rest period comes before each 20 seconds of flicker; the rest periods are the condition the flicker is compared with. What was on the screen during rest is not stated."
+        }
+      ],
+      "procedure": [
+        {
+          "text": "The participant rests for 20 seconds.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A radial checkerboard flickers at 12 Hz for 20 seconds.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Rest and flicker alternate five times.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant makes no response.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+            }
+          ],
+          "reasoning": "No response, judgment or report is described for this task."
+        },
+        {
+          "text": "The run is done three times in a session: outside the scanner after the cap is placed, inside the scanner while it is off, and inside the scanner during EEG and fMRI.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "The checkerboard stimulus was presented outside the scanner after cap placement, inside the scanner with the scanner off, and inside the scanner during a simultaneous EEG and fMRI."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Block: flickering checkerboard, rest",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Statistical analysis",
+              "quote": "Multiple permutation testing was performed on the flickering checkerboard task to identify differences between the two task conditions: the rest and flickering checkerboard blocks."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Recording setting: outside the scanner, inside the scanner with the scanner off, inside the scanner during scanning",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "The checkerboard stimulus was presented outside the scanner after cap placement, inside the scanner with the scanner off, and inside the scanner during a simultaneous EEG and fMRI."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "These three recordings were collected to measure the impact of the MRI scanning sequence on the recorded EEG."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "EEG power at the flicker frequency and its harmonic (12 and 24 Hz) at the Oz electrode, against rest",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, EEG data validation and quality",
+              "quote": "Comparing the checkerboard versus rest condition, the checkerboard shows peaks at 12 Hz and 24 Hz, representing the driving frequency of the checkerboard and its harmonic, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "BOLD activity in the group, mapped with the EEG signal from Oz or with the block design as the regressor",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 8 caption",
+              "quote": "Checkerboard task group activation map either using the (A) group average EEG signal from Oz as a regressor or (B) a block design to generate the hemodynamic response function."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Correlation of the fMRI time series of brain regions within and between participants and scans",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, fMRI data quality",
+              "quote": "For the checkerboard experiment, we looked at the correlation between ROIs within and between subjects and across scans"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Quality of the EEG: share of good channels, of good trials, and of independent components that come from the brain",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data quality control",
+              "quote": "This approach yields three metrics related to data quality: (i) percent of “good” channels; (ii) percent of “good” trials; and (iii) number of independent components (ICs) related to brain source activity."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Head motion during the fMRI run (median framewise displacement)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, fMRI data quality",
+              "quote": "To assess the quality of fMRI data, median framewise displacement (FD) was measured for all scans."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task in which a flickering pattern is only watched to drive the visual cortex."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "A high-contrast flickering checkerboard was used to stimulate the primary visual cortical regions."
+            }
+          ],
+          "reasoning": "The authors name the brain regions driven, not a process."
+        }
+      ],
+      "participants": {
+        "n": 22,
+        "description": "Twenty-two healthy adults (ages 23-51 years; mean age 36.8; 50% male) recruited from the Rockland County, NY community, with no history of psychiatric or neurological illnesses."
+      },
+      "recording": [
+        "EEG (64-channel MR-compatible BrainCap MR: 61 cortical channels, two EOG, one ECG; 5 kHz) in all three settings",
+        "fMRI (BOLD, 3 T Siemens TIM Trio, 12-channel head coil, TR 2100 ms) in the scanner-on setting only",
+        "Eye tracking (EyeLink 1000 Plus, left eye; eye position and pupil dilation) inside the scanner",
+        "Respiration (BIOPAC MP150 belt) inside the scanner"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The model has no answer for the recording setting, which the study varies on purpose: whether the participant sits outside the scanner, lies in it while it is off, or lies in it during scanning stands only under the manipulations. The rest periods are carried as a second game, although the paper treats them as the baseline of one task.",
+      "notes": "Timing: 20-second trials of flicker, each following a 20-second rest period. Not stated: any instruction, whether there was a fixation mark, what was shown during rest, and the size of the checkerboard."
+    },
+    {
+      "task_label": "Rest with eyes open on a fixation cross (dataset label rest)",
+      "experiment": "Resting state: one run in each of the two sessions, during simultaneous EEG and fMRI.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "rest",
+          "note": "The ten-minute rest scan; the rest periods between the checkerboard trials belong to the checkerboard entry."
+        }
+      ],
+      "summary": "The participant lies in the scanner and rests for ten minutes with the eyes open while a white cross is shown on a black screen.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Rest",
+            "quote": "The participant is presented with a white fixation cross in the center of a black screen and instructed to rest with eyes open."
+          }
+        ],
+        "reasoning": "The participant is told to rest with the eyes open and nothing is asked; the cross gives nothing to process."
+      },
+      "rules": {},
+      "answers": [],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no reward or loss tied to the run and no payment."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Rest",
+            "quote": "Participants had one rest scan per session, and each scan had a duration of 10 minutes."
+          }
+        ],
+        "reasoning": "One unbroken run."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Rest",
+              "quote": "The participant is presented with a white fixation cross in the center of a black screen and instructed to rest with eyes open."
+            }
+          ],
+          "reasoning": "Only the fixation cross is shown."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Rest",
+              "quote": "The participant is presented with a white fixation cross in the center of a black screen and instructed to rest with eyes open."
+            }
+          ],
+          "reasoning": "Only a fixation cross is shown, and fixation marks are left out of this facet."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports nothing about which the participants were misled."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Rest",
+              "quote": "The participant is presented with a white fixation cross in the center of a black screen and instructed to rest with eyes open."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Simultaneous EEG-fMRI recording in the MRI scanner",
+              "quote": "The screen is rear projected at the end of the MRI scanner at 1300 mm to the mirror mounted on the head coil."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "For recordings collected inside the scanner, eye position and pupil dilation were recorded using an infrared-based eye tracker"
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Rest",
+              "quote": "Participants had one rest scan per session, and each scan had a duration of 10 minutes."
+            }
+          ],
+          "reasoning": "One ten-minute run with no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "The scanning protocol consisted of three recording settings."
+            }
+          ],
+          "reasoning": "A room of the imaging center or its MRI scanner is a laboratory setting, which carries no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Simultaneous EEG-fMRI was collected in twenty-two adults (ages 23–51"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Participants enrolled in this study have no history of psychiatric or neurological illnesses."
+            }
+          ],
+          "reasoning": "Ages 23 to 51 cover both groups; the participants were healthy."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "10",
+          "unit": "min per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Rest",
+              "quote": "Participants had one rest scan per session, and each scan had a duration of 10 minutes."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A white fixation cross in the center of a black screen.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "A white cross is shown in the center of a black screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Rest",
+              "quote": "The participant is presented with a white fixation cross in the center of a black screen and instructed to rest with eyes open."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant rests with the eyes open for ten minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Rest",
+              "quote": "The participant is presented with a white fixation cross in the center of a black screen and instructed to rest with eyes open."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Rest",
+              "quote": "Participants had one rest scan per session, and each scan had a duration of 10 minutes."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Session: first, second (different days)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Rest",
+              "quote": "Participants had one rest scan per session, and each scan had a duration of 10 minutes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Participants attended two sessions between 2 and 354 days between scans"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Quality of the EEG: share of good channels, of good trials, and of independent components that come from the brain",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data quality control",
+              "quote": "This approach yields three metrics related to data quality: (i) percent of “good” channels; (ii) percent of “good” trials; and (iii) number of independent components (ICs) related to brain source activity."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Head motion during the fMRI run (median framewise displacement)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, fMRI data quality",
+              "quote": "To assess the quality of fMRI data, median framewise displacement (FD) was measured for all scans."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "base_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "A ten-minute resting-state recording with the eyes open and a fixation cross on the screen: the Resting-State Recording of the catalog. It is not the Fixation Cross Block, because the instruction is to rest and not to keep looking at the cross, and the run is not a baseline for other blocks."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_consolidation",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 22,
+        "description": "Twenty-two healthy adults (ages 23-51 years; mean age 36.8; 50% male) recruited from the Rockland County, NY community, with no history of psychiatric or neurological illnesses."
+      },
+      "recording": [
+        "EEG (64-channel MR-compatible BrainCap MR: 61 cortical channels, two EOG, one ECG; 5 kHz)",
+        "fMRI (BOLD, 3 T Siemens TIM Trio, 12-channel head coil, TR 2100 ms)",
+        "Eye tracking (EyeLink 1000 Plus, left eye; eye position and pupil dilation)",
+        "Respiration (BIOPAC MP150 belt)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "The paper does not say whether the participants were told to look at the cross or to stay awake."
+    },
+    {
+      "task_label": "Inscapes viewing (dataset label inscapes)",
+      "experiment": "One run in each of the two sessions, during simultaneous EEG and fMRI.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "inscapes",
+          "note": "The ten-minute version of the animation."
+        }
+      ],
+      "summary": "The participant lies in the scanner and watches a ten-minute computer animation of abstract shapes that change slowly. Nothing is asked about it.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Inscapes",
+            "quote": "Inscapes is a computer-generated animation featuring abstract 3D shapes and moves in slow continuous transitions."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Inscapes",
+            "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
+          }
+        ],
+        "reasoning": "The animation is shown and watched; the paper describes no judgment, response or report. Something is presented throughout, so it is not Hold a state."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper gives no instruction for this run. Being told to watch would be attend; being told nothing about the animation would be none."
+        }
+      },
+      "answers": [],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no reward or loss tied to the run and no payment. The other value would be nothing_asked, for a person who receives stimulation with no task; what the participants were told would settle it."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Inscapes",
+            "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
+          }
+        ],
+        "reasoning": "One unbroken animation."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Inscapes is a computer-generated animation featuring abstract 3D shapes and moves in slow continuous transitions."
+            }
+          ],
+          "reasoning": "The paper describes only what is seen and does not mention sound."
+        },
+        "stimulus_type": {
+          "value": [
+            "video",
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Inscapes is a computer-generated animation featuring abstract 3D shapes and moves in slow continuous transitions."
+            }
+          ],
+          "reasoning": "An animation is video; what it shows is abstract rendered shapes. If the shapes are not simple geometric forms, abstract_patterns would take the place of shapes; the animation itself would settle it."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports nothing about which the participants were misled."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Simultaneous EEG-fMRI recording in the MRI scanner",
+              "quote": "The videos are shown on a projector screen with a size of 440 × 330 mm with a 1024 × 768 resolution."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Simultaneous EEG-fMRI recording in the MRI scanner",
+              "quote": "The screen is rear projected at the end of the MRI scanner at 1300 mm to the mirror mounted on the head coil."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "For recordings collected inside the scanner, eye position and pupil dilation were recorded using an infrared-based eye tracker"
+            }
+          ],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Inscapes is a computer-generated animation featuring abstract 3D shapes and moves in slow continuous transitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
+            }
+          ],
+          "reasoning": "The animation moves without a break for the whole run."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "The scanning protocol consisted of three recording settings."
+            }
+          ],
+          "reasoning": "A room of the imaging center or its MRI scanner is a laboratory setting, which carries no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [
+            "children"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "The video was originally developed as a 7-minute video for children to watch during brain scans as a means to provide stimulation to keep them engaged while minimizing some cognitive processing that may be engaged"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
+            }
+          ],
+          "reasoning": "The paper says the video was developed for children to watch during scans. The form shown here was lengthened and was given to adults; the paper gives no group for the longer form."
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Simultaneous EEG-fMRI was collected in twenty-two adults (ages 23–51"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Participants enrolled in this study have no history of psychiatric or neurological illnesses."
+            }
+          ],
+          "reasoning": "Ages 23 to 51 cover both groups; the participants were healthy."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "10",
+          "unit": "min per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Inscapes, a computer animation of abstract 3D shapes in slow continuous transitions, in an extended ten-minute version.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "A computer animation of abstract shapes that change slowly plays for ten minutes.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Inscapes is a computer-generated animation featuring abstract 3D shapes and moves in slow continuous transitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant watches and makes no response.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Similar to the rest scan, the Inscapes video was viewed once per scan session."
+            }
+          ],
+          "reasoning": "The video is said to be viewed, and no response is described."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Session: first, second (different days)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Similar to the rest scan, the Inscapes video was viewed once per scan session."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Participants attended two sessions between 2 and 354 days between scans"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Quality of the EEG: share of good channels, of good trials, and of independent components that come from the brain",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data quality control",
+              "quote": "This approach yields three metrics related to data quality: (i) percent of “good” channels; (ii) percent of “good” trials; and (iii) number of independent components (ICs) related to brain source activity."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Head motion during the fMRI run (median framewise displacement)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, fMRI data quality",
+              "quote": "To assess the quality of fMRI data, median framewise displacement (FD) was measured for all scans."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is free viewing of a video with no judgment and no report. The Rest Task is the nearest in purpose, but there nothing is presented."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Inscapes is a computer-generated animation featuring abstract 3D shapes and moves in slow continuous transitions."
+            }
+          ],
+          "reasoning": "The participant takes in a moving display; the authors name no process."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "The video was originally developed as a 7-minute video for children to watch during brain scans as a means to provide stimulation to keep them engaged while minimizing some cognitive processing that may be engaged"
+            }
+          ],
+          "reasoning": "The video is meant to keep the viewer engaged."
+        }
+      ],
+      "participants": {
+        "n": 22,
+        "description": "Twenty-two healthy adults (ages 23-51 years; mean age 36.8; 50% male) recruited from the Rockland County, NY community, with no history of psychiatric or neurological illnesses."
+      },
+      "recording": [
+        "EEG (64-channel MR-compatible BrainCap MR: 61 cortical channels, two EOG, one ECG; 5 kHz)",
+        "fMRI (BOLD, 3 T Siemens TIM Trio, 12-channel head coil, TR 2100 ms)",
+        "Eye tracking (EyeLink 1000 Plus, left eye; eye position and pupil dilation)",
+        "Respiration (BIOPAC MP150 belt)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The model gives this run the same game as the movies. It does not say that the animation is made to hold the viewer while asking for as little processing as possible, which places it between rest and a film.",
+      "notes": "Not stated: any instruction, and whether the animation had sound."
+    },
+    {
+      "task_label": "Naturalistic viewing of movies and monkey videos (dataset labels tp, dme, dmh, monkey1, monkey2, monkey5)",
+      "experiment": "Naturalistic stimuli: three videos in each of the two sessions, each played twice, during simultaneous EEG and fMRI.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "tp",
+          "note": "Taken to be The Present; first session, two runs."
+        },
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "dme",
+          "note": "Taken to be the English clip of Despicable Me; first session, two runs."
+        },
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "dmh",
+          "note": "Taken to be the Hungarian clip of Despicable Me; second session, two runs."
+        },
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "monkey1",
+          "note": "The first video of the monkey video database; first session, two runs."
+        },
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "monkey2",
+          "note": "The second video of the monkey video database; second session, two runs."
+        },
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "monkey5",
+          "note": "The fifth video of the monkey video database; second session, two runs."
+        }
+      ],
+      "summary": "The participant lies in the scanner and watches videos of four to ten minutes: the film The Present, two clips of the film Despicable Me, and three monkey videos. Each video is shown twice in a session. Nothing is asked about them.",
+      "game_type": {
+        "value": "experience_passively",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Naturalistic stimuli (Movies)",
+            "quote": "Participants viewed three movies twice in one scan session."
+          },
+          {
+            "source": "paper",
+            "where": "Background & Summary",
+            "quote": "most of the tasks performed by the participants are naturalistic viewing tasks"
+          }
+        ],
+        "reasoning": "The videos are viewed; the paper describes no judgment, response, report or question about their content."
+      },
+      "rules": {
+        "instruction": {
+          "value": "attend",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper says the participants viewed the videos but gives no instruction. Being told to watch would be attend; being told nothing about the videos would be none."
+        }
+      },
+      "answers": [],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no reward or loss tied to the run and no payment. The other value would be nothing_asked, for a person who receives stimulation with no task; what the participants were told would settle it."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Naturalistic stimuli (Movies)",
+            "quote": "Participants viewed three movies twice in one scan session."
+          }
+        ],
+        "reasoning": "Each run is one video; the second showing repeats the first and tests nothing."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual",
+            "auditory"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Naturalistic stimuli included “The Present” [4m18s] (uploaded to YouTube 7 Feb 2016)30, two 10-minute clips from “Despicable Me” [clips taken from Russian Blu-Ray with exact times 1:02:09-1:12:09 (English) and 0:12:12-0:22:12 (Hungarian)]31, and three 5-minute monkey videos"
+            }
+          ],
+          "reasoning": "The two clips of Despicable Me are told apart by language, which implies that they were heard. The paper never mentions sound, so whether the other videos had any is not known."
+        },
+        "stimulus_type": {
+          "value": [
+            "video"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Naturalistic stimuli included “The Present” [4m18s] (uploaded to YouTube 7 Feb 2016)30, two 10-minute clips from “Despicable Me” [clips taken from Russian Blu-Ray with exact times 1:02:09-1:12:09 (English) and 0:12:12-0:22:12 (Hungarian)]31, and three 5-minute monkey videos"
+            }
+          ],
+          "reasoning": ""
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [
+            "social_stimuli"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not describe what the videos show. The two films are taken to show people as characters, which is general knowledge of the films; the monkey videos show animals."
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports nothing about which the participants were misled."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Simultaneous EEG-fMRI recording in the MRI scanner",
+              "quote": "The videos are shown on a projector screen with a size of 440 × 330 mm with a 1024 × 768 resolution."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Simultaneous EEG-fMRI recording in the MRI scanner",
+              "quote": "The screen is rear projected at the end of the MRI scanner at 1300 mm to the mirror mounted on the head coil."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "For recordings collected inside the scanner, eye position and pupil dilation were recorded using an infrared-based eye tracker"
+            }
+          ],
+          "reasoning": "How any sound reached the participant is not stated."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Videos varied between 258 s and 600 s."
+            }
+          ],
+          "reasoning": "Each video plays through; there are no trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "The scanning protocol consisted of three recording settings."
+            }
+          ],
+          "reasoning": "A room of the imaging center or its MRI scanner is a laboratory setting, which carries no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Simultaneous EEG-fMRI was collected in twenty-two adults (ages 23–51"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Participants enrolled in this study have no history of psychiatric or neurological illnesses."
+            }
+          ],
+          "reasoning": "Ages 23 to 51 cover both groups; the participants were healthy."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "258 (The Present), 300 (each monkey video), 600 (each clip of Despicable Me)",
+          "unit": "s per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Videos varied between 258 s and 600 s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "6",
+          "unit": "videos, three in each session",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Naturalistic stimuli included “The Present” [4m18s] (uploaded to YouTube 7 Feb 2016)30, two 10-minute clips from “Despicable Me” [clips taken from Russian Blu-Ray with exact times 1:02:09-1:12:09 (English) and 0:12:12-0:22:12 (Hungarian)]31, and three 5-minute monkey videos"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Participants viewed three movies twice in one scan session."
+            }
+          ],
+          "reasoning": "One short film, two clips and three monkey videos."
+        },
+        {
+          "setting": "number_of_repetitions",
+          "value": "2",
+          "unit": "showings of each video, in one session",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Participants viewed three movies twice in one scan session."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The Present (4 min 18 s), two 10-minute clips of Despicable Me (one English, one Hungarian), and videos 1, 2 and 5 of a database of monkey videos (5 minutes each).",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "A video plays from start to end on the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Participants viewed three movies twice in one scan session."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Simultaneous EEG-fMRI recording in the MRI scanner",
+              "quote": "The videos are shown on a projector screen with a size of 440 × 330 mm with a 1024 × 768 resolution."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant watches and makes no response.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Participants viewed three movies twice in one scan session."
+            }
+          ],
+          "reasoning": "The videos are said to be viewed, and no response or question is described."
+        },
+        {
+          "text": "The three videos of the session are shown once, the structural scan is made, and the three are shown again.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Video: The Present, Despicable Me (English), Despicable Me (Hungarian), Monkey 1, Monkey 2, Monkey 5",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Naturalistic stimuli included “The Present” [4m18s] (uploaded to YouTube 7 Feb 2016)30, two 10-minute clips from “Despicable Me” [clips taken from Russian Blu-Ray with exact times 1:02:09-1:12:09 (English) and 0:12:12-0:22:12 (Hungarian)]31, and three 5-minute monkey videos"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "for this study, Monkey 1, Monkey 2, and Monkey 5 represent the first, second, and fifth videos in the database, respectively."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Showing: first, second",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Participants viewed three movies twice in one scan session."
+            },
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Quality of the EEG: share of good channels, of good trials, and of independent components that come from the brain",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Data quality control",
+              "quote": "This approach yields three metrics related to data quality: (i) percent of “good” channels; (ii) percent of “good” trials; and (iii) number of independent components (ICs) related to brain source activity."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Head motion during the fMRI run (median framewise displacement)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, fMRI data quality",
+              "quote": "To assess the quality of fMRI data, median framewise displacement (FD) was measured for all scans."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is free viewing of film clips with no judgment and no report. The six dataset labels are one game; the video is material, not a rule."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_perception",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Participants viewed three movies twice in one scan session."
+            }
+          ],
+          "reasoning": "The participant takes in a moving picture; the authors name no process."
+        },
+        {
+          "process_id": "hed_sustained_attention",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "movies have been found to have high intersubject correlation and reliability16,17, hold subjects’ attention"
+            }
+          ],
+          "reasoning": "The authors say of movies in general that they hold attention."
+        },
+        {
+          "process_id": "hed_discourse_processing",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "Naturalistic stimuli also contain narrative structure and provide context that reflects real-life experiences"
+            }
+          ],
+          "reasoning": "Following a story applies to the two films; whether it applies to the monkey videos is not said."
+        }
+      ],
+      "participants": {
+        "n": 22,
+        "description": "Twenty-two healthy adults (ages 23-51 years; mean age 36.8; 50% male) recruited from the Rockland County, NY community, with no history of psychiatric or neurological illnesses."
+      },
+      "recording": [
+        "EEG (64-channel MR-compatible BrainCap MR: 61 cortical channels, two EOG, one ECG; 5 kHz)",
+        "fMRI (BOLD, 3 T Siemens TIM Trio, 12-channel head coil, TR 2100 ms)",
+        "Eye tracking (EyeLink 1000 Plus, left eye; eye position and pupil dilation)",
+        "Respiration (BIOPAC MP150 belt)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The model has one game for all six videos. That some tell a story and others show animals, that the two clips of one film differ in language, and that every video is seen a second time in the same session stand only under the settings, the material and the manipulations.",
+      "notes": "Not stated: any instruction, whether and how sound was played, whether the language named for a clip is that of the sound track or of subtitles, and whether the participants understood Hungarian or had seen the films before."
+    },
+    {
+      "task_label": "PEER eye gaze calibration (dataset label peer)",
+      "experiment": "Eye gaze calibration scan: one run in each of the two sessions, between the first showings of the videos.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "nm000254",
+          "author_task_name": "peer",
+          "note": "The 90-second calibration scan."
+        }
+      ],
+      "summary": "Dots appear at set places on the screen and the participant looks at them. The scan is used to work out from the brain images where the eyes point.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+            "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+          }
+        ],
+        "reasoning": "Each dot calls for a look at it, and a look that a cue calls for is a response under the instructed rule (provisional, 2026-12-23). The other candidate is Make a movement, with an aimed movement to a cued target, because nothing has to be worked out."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": "Only the dot is described."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": "The dot is itself the target; nothing is said to come before it."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": "The place to look at is in view."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": "Every dot is to be looked at."
+        },
+        "rule_asks": {
+          "value": "localize",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": "The look goes to the place where the dot is."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": "One instruction holds for the whole run."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": "Each dot has its own place and its own time."
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": "Every dot calls for a look."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+                "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+              }
+            ],
+            "reasoning": "The look goes to one of a set of fixed places."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+                "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+              }
+            ],
+            "reasoning": "The participant looks at each dot while it is shown."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+                "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+              }
+            ],
+            "reasoning": ""
+          },
+          "note": "The answer is given by looking at the dot; the number of places is not stated."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no reward or loss tied to the run and no payment."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [
+          "calibration"
+        ],
+        "basis": "inferred",
+        "fit": "nearest",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+            "quote": "Predictive eye estimation regression (PEER) is an imaging-based calibration scan used to estimate the direction of eye gaze"
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+            "quote": "The PEER method estimates eye gaze from the collected scan using support vector regression (SVR)."
+          }
+        ],
+        "reasoning": "The run is played to set up a method that estimates gaze from the scan. The definition speaks of a phase that sets up a decoder for the phase that follows; here the whole run is the calibration, no later phase of the same task follows, and the estimate serves the other runs."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "shapes"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": "A single dot as a target is a simple form, not a field of dots."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports nothing about which the participants were misled."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "eye_tracker"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Simultaneous EEG-fMRI recording in the MRI scanner",
+              "quote": "The screen is rear projected at the end of the MRI scanner at 1300 mm to the mirror mounted on the head coil."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Eye tracking acquisition",
+              "quote": "For recordings collected inside the scanner, eye position and pupil dilation were recorded using an infrared-based eye tracker"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "can be used as a complement to the optical eye tracking of the Eyelink 1000"
+            }
+          ],
+          "reasoning": "The gaze is recorded by the eye tracker and is also estimated from the fMRI scan."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say what moves the run from one dot to the next; a set time is the usual form of a calibration scan. If the program waited for the gaze, the value would be self_paced_trials."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "The scanning protocol consisted of three recording settings."
+            }
+          ],
+          "reasoning": "A room of the imaging center or its MRI scanner is a laboratory setting, which carries no value."
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults",
+            "adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Simultaneous EEG-fMRI was collected in twenty-two adults (ages 23–51"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants and procedures",
+              "quote": "Participants enrolled in this study have no history of psychiatric or neurological illnesses."
+            }
+          ],
+          "reasoning": "Ages 23 to 51 cover both groups; the participants were healthy."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "90",
+          "unit": "s per run",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": ""
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Dots at predefined points on the screen.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "A dot appears at one of a set of fixed places on the screen.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant looks at the dot.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Place of the dot on the screen",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Direction of gaze at each fMRI volume, estimated from the scan by support vector regression",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "The PEER method estimates eye gaze from the collected scan using support vector regression (SVR)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "The algorithm estimates the direction of eye gaze during each repetition (TR) in the fMRI time series."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task is a calibration of gaze. The nearest form is Prosaccade (Control Condition) of the Anti-Saccade Task, which has the same answer to every rule; but that form is a baseline for looks away from a target, and this run makes no such comparison."
+      },
+      "processes": [
+        {
+          "process_id": "hed_saccade",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
+            }
+          ],
+          "reasoning": "The gaze is moved to each dot; the authors name no process."
+        }
+      ],
+      "participants": {
+        "n": 22,
+        "description": "Twenty-two healthy adults (ages 23-51 years; mean age 36.8; 50% male) recruited from the Rockland County, NY community, with no history of psychiatric or neurological illnesses."
+      },
+      "recording": [
+        "EEG (64-channel MR-compatible BrainCap MR: 61 cortical channels, two EOG, one ECG; 5 kHz)",
+        "fMRI (BOLD, 3 T Siemens TIM Trio, 12-channel head coil, TR 2100 ms)",
+        "Eye tracking (EyeLink 1000 Plus, left eye; eye position and pupil dilation)",
+        "Respiration (BIOPAC MP150 belt)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "phases",
+          "name": "",
+          "proposed": "calibration_run",
+          "description": "A run whose only purpose is to set up a measuring method or a decoder that is then applied to other tasks of the session, not to a later phase of the same task. Widening the definition of the phase calibration would do as well.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
+              "quote": "Predictive eye estimation regression (PEER) is an imaging-based calibration scan used to estimate the direction of eye gaze"
+            }
+          ],
+          "reasoning": "The phase calibration is defined by the phase that follows it, and this run has none."
+        }
+      ],
+      "game_model_limits": "The model has no plain way to say that the run is a calibration that serves the other runs: the phase calibration is only the nearest value. It also makes a simple look at a dot a judgment under a rule, although nothing has to be decided.",
+      "notes": "Not stated: the number and the order of the places, how long each dot is shown, and whether the participant looks at a central point between dots. The nine-point grid the paper mentions belongs to the calibration of the EyeLink eye tracker, a separate step before the recordings in the scanner."
+    }
+  ]
+}

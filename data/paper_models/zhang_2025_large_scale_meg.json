@@ -1,0 +1,999 @@
+{
+  "template_version": "0.9",
+  "paper": {
+    "citation": "Zhang, G., Zhou, M., Zhen, S., Tang, S., Li, Z., & Zhen, Z. (2025). A large-scale MEG and EEG dataset for object recognition in naturalistic scenes. Scientific Data, 12, 857.",
+    "doi": "10.1038/s41597-025-05174-7",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-025-05174-7",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on005810",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005810",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005810",
+        "url": "https://openneuro.org/datasets/ds005810",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "NEMAR",
+        "id": "on005811",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on005811",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds005811",
+        "url": "https://openneuro.org/datasets/ds005811",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-24",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published data descriptor (Scientific Data 12, 857); full text extracted from the PDF, and the page with Figure 1 looked at.",
+      "read": "full_text",
+      "read_on": "2026-12-24"
+    },
+    {
+      "id": "nod_fmri_paper",
+      "kind": "paper",
+      "description": "The descriptor of the earlier fMRI experiment on the same participants and images (Gong et al. 2023, Scientific Data 10, 559), which the paper extends. Not read and not used.",
+      "read": "not_read",
+      "read_on": ""
+    },
+    {
+      "id": "task_code",
+      "kind": "task_code",
+      "description": "The code of the experimental design, which the paper says is at https://github.com/BNUCNL/NaturalVisionProject. Not read and not used.",
+      "read": "not_read",
+      "read_on": ""
+    }
+  ],
+  "sessions": [
+    {
+      "label": "MEG sessions, nine participants",
+      "description": "Four MEG sessions of the animacy judgment, 4000 images in all.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, MEG experiment",
+          "quote": "Among the 30 participants, 9 completed 4 MEG sessions, each viewing a total of 4000 unique images (four images/category)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, MEG experiment",
+          "quote": "These four sessions comprised ses-ImageNet01 (2 runs), ses-ImageNet02 (2 runs), ses-ImageNet03 (8 runs), and ses-ImageNet04 (8 runs)."
+        }
+      ],
+      "reasoning": "One task, repeated in every run. How the images were ordered within and across runs is not stated.",
+      "parts": [
+        {
+          "what": "animacy judgment of images",
+          "task_label": "Animacy judgment of naturalistic images",
+          "catalog_task": "",
+          "note": "20 runs of 200 trials: 2, 2, 8 and 8 runs in the four sessions."
+        }
+      ]
+    },
+    {
+      "label": "MEG session, 21 participants",
+      "description": "One MEG session of the animacy judgment, 1000 images.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, MEG experiment",
+          "quote": "The remaining 21 participants completed only 1 MEG session, namely ses-ImageNet01 (5 runs), and each viewed 1000 unique images (one image/category)."
+        }
+      ],
+      "reasoning": "One task, repeated in every run. How the images were ordered within and across runs is not stated.",
+      "parts": [
+        {
+          "what": "animacy judgment of images",
+          "task_label": "Animacy judgment of naturalistic images",
+          "catalog_task": "",
+          "note": "5 runs of 200 trials."
+        }
+      ]
+    },
+    {
+      "label": "EEG sessions, nine participants",
+      "description": "Four EEG sessions of the animacy judgment, 4000 images in all.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, EEG experiment",
+          "quote": "Among the 19 participants, 9 completed 4 EEG sessions (ses-ImageNet01-04),"
+        },
+        {
+          "source": "paper",
+          "where": "Methods, EEG experiment",
+          "quote": "each consisting of eight runs and 4,000 unique images (four images/category) viewed per participant."
+        }
+      ],
+      "reasoning": "One task, repeated in every run. How the images were ordered within and across runs is not stated.",
+      "parts": [
+        {
+          "what": "animacy judgment of images",
+          "task_label": "Animacy judgment of naturalistic images",
+          "catalog_task": "",
+          "note": "8 runs of 125 trials in each session."
+        }
+      ]
+    },
+    {
+      "label": "EEG sessions, ten participants",
+      "description": "Two EEG sessions of the animacy judgment, 2000 images in all.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, EEG experiment",
+          "quote": "The remaining 10 participants completed 2 EEG sessions (ses-ImageNet01-02), also with eight runs per session and 2,000 unique images (two images/category) viewed per participant."
+        }
+      ],
+      "reasoning": "One task, repeated in every run. How the images were ordered within and across runs is not stated.",
+      "parts": [
+        {
+          "what": "animacy judgment of images",
+          "task_label": "Animacy judgment of naturalistic images",
+          "catalog_task": "",
+          "note": "8 runs of 125 trials in each session."
+        }
+      ]
+    },
+    {
+      "label": "structural MRI",
+      "description": "A structural image of the head for every participant; nothing to do.",
+      "order": "not_stated",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, MEG experiment",
+          "quote": "Additionally, we also collected MRI structural images for each participant to facilitate source localization of MEG signals."
+        }
+      ],
+      "reasoning": "When the image was taken relative to the MEG and EEG sessions is not stated.",
+      "parts": [
+        {
+          "what": "structural MRI",
+          "task_label": "",
+          "catalog_task": "",
+          "note": "A measurement, not a task."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Animacy judgment of naturalistic images",
+      "experiment": "NOD-MEG (30 participants) and NOD-EEG (19 of the same participants). The job, the images and the trial are the same; the display, the length of a run and the number of sessions differ.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on005810",
+          "author_task_name": "",
+          "note": "The MEG recordings. The dataset has no task name; the whole of it is this one task."
+        },
+        {
+          "dataset_id": "on005811",
+          "author_task_name": "",
+          "note": "The EEG recordings. The dataset has no task name; the whole of it is this one task."
+        }
+      ],
+      "summary": "Photographs of objects in natural scenes appear one after another, each for 0.8 seconds, followed by a fixation cross. For each photograph the participant presses a button to say whether the object in it is animate or not. No photograph is repeated within the MEG or within the EEG experiment.",
+      "game_type": {
+        "value": "respond_to_rule",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, MEG experiment",
+            "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, EEG experiment",
+            "quote": "Consistent with the MEG experiment, participants were required to press a button to indicate whether the presented object was animate."
+          },
+          {
+            "source": "paper",
+            "where": "Usage Notes",
+            "quote": "the task in NOD asked participants to actively indicate whether each presented image was animate or inanimate"
+          }
+        ],
+        "reasoning": "On each picture the participant works out, from the picture and what they know of the object, whether the object is animate. That is a judgment by an instructed rule on every item, so the game is this one although the study is after the brain responses to the 1000 object categories and uses the judgments only to check engagement."
+      },
+      "rules": {
+        "competitor": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Each trial of NOD-MEG lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 ± 200 ms."
+            }
+          ],
+          "reasoning": "One picture is shown alone, and nothing in the description calls for a different answer. The scene around the object is part of the photograph and is not said to compete."
+        },
+        "cue": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "(b) In the experiments, an image was presented for 0.8 seconds, followed by a fixation cross for 0.7 seconds, with a jitter of ± 0.2 seconds."
+            }
+          ],
+          "reasoning": "The trial is a picture and then a fixation cross; the cross says nothing about the next picture."
+        },
+        "reference": {
+          "value": "none",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+            }
+          ],
+          "reasoning": "The answer depends on the present picture alone."
+        },
+        "response_demand": {
+          "value": "always_respond",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "the task in NOD asked participants to actively indicate whether each presented image was animate or inanimate"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+            }
+          ],
+          "reasoning": "The usage notes say that the participant actively indicates animate or inanimate for each image, which is an answer on every trial. The methods sentence could also be read as one button pressed only for animate objects, which would be withhold_on_some; the paper names no buttons, and the task code or the recorded responses would settle it."
+        },
+        "rule_asks": {
+          "value": "classify",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "the task in NOD asked participants to actively indicate whether each presented image was animate or inanimate"
+            }
+          ],
+          "reasoning": "The answer is which of two categories the object belongs to."
+        },
+        "rule_source": {
+          "value": "instructed",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+            }
+          ],
+          "reasoning": ""
+        },
+        "rule_stability": {
+          "value": "fixed",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "Consistent with the MEG experiment, participants were required to press a button to indicate whether the presented object was animate."
+            }
+          ],
+          "reasoning": "The same question is asked in every run of both experiments; no other rule is described."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Each trial of NOD-MEG lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 ± 200 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "Each trial of NOD-EEG lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 ± 200 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        "target_stimulus_rate": {
+          "value": "frequent",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "the task in NOD asked participants to actively indicate whether each presented image was animate or inanimate"
+            }
+          ],
+          "reasoning": "Every picture is answered by its category, so every picture calls for the main response. The share of pictures with an animate object is not given."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "categories",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Usage Notes",
+                "quote": "the task in NOD asked participants to actively indicate whether each presented image was animate or inanimate"
+              }
+            ],
+            "reasoning": "The answer is one of two allowed ones, animate or inanimate."
+          },
+          "options": {
+            "value": "2",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Usage Notes",
+                "quote": "the task in NOD asked participants to actively indicate whether each presented image was animate or inanimate"
+              }
+            ],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_each_item",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Usage Notes",
+                "quote": "the task in NOD asked participants to actively indicate whether each presented image was animate or inanimate"
+              }
+            ],
+            "reasoning": "One answer for each picture."
+          },
+          "told": {
+            "value": "told_in_advance",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, MEG experiment",
+                "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+              }
+            ],
+            "reasoning": "An answer given by button on every picture has to be explained before the first one; the instructions themselves are not quoted."
+          },
+          "note": ""
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+            }
+          ],
+          "reasoning": "Participants are asked to judge the pictures; nothing is described as won or lost."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, MEG experiment",
+            "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, EEG experiment",
+            "quote": "Consistent with the MEG experiment, participants were required to press a button to indicate whether the presented object was animate."
+          }
+        ],
+        "reasoning": "The same job runs throughout; no phases are described."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Participants viewed the visual stimuli on the projection screen via a mirror reflection."
+            }
+          ],
+          "reasoning": ""
+        },
+        "stimulus_type": {
+          "value": [
+            "pictures"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli",
+              "quote": "a three-stage procedure was utilized to select 60,000 candidate stimuli from ImageNet Large Scale Visual Recognition Challenge 2012 (ILSVRC2012)"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+            }
+          ],
+          "reasoning": "Photographs from a set labelled by the object they show, and the question is about the object. The value scenes, a photograph of a place, was left out: the paper calls the images naturalistic scenes, but they were chosen by object category and not as places."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes nothing that misleads the participant, and does not say what participants were told about the purpose."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen",
+            "keys_or_buttons"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "projected onto a screen with a resolution of 1024 × 768 pixels via a DLP projector"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "displayed on a screen with a resolution of 1440 × 960 pixels"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+            }
+          ],
+          "reasoning": "A projected image seen in a mirror (MEG) and a screen (EEG) are both the same value. The kind of button is not given."
+        },
+        "trial_structure": {
+          "value": [
+            "fixed_time_trials"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Each trial of NOD-MEG lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 ± 200 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "Each trial of NOD-EEG lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 ± 200 ms."
+            }
+          ],
+          "reasoning": "The program sets the length of the picture and of the fixation period, so the trials move on whether or not the participant answers. Whether a late answer was discarded is not stated, so deadline_trials is not listed; nor is it stated how animate and inanimate objects were ordered, so interleaved_trials is not listed."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper mentions no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "A total of 30 healthy participants (18 females, mean age ± standard deviation [SD], 21.23 ± 1.98 years) took part in the NOD-MEG experiment."
+            }
+          ],
+          "reasoning": "The mean age and its spread put the participants between about 18 and 30."
+        }
+      },
+      "settings": [
+        {
+          "setting": "number_of_trials",
+          "value": "200 in an MEG run; 125 in an EEG run",
+          "unit": "trials",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Each run of the experiment consisted of 200 trials, lasting approximately 390 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "Each run of the experiment consisted of 125 trials, lasting approximately 190 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "number_of_distinct_items",
+          "value": "MEG: 4000 (9 participants) or 1000 (21 participants); EEG: 4000 (9 participants) or 2000 (10 participants)",
+          "unit": "images per participant",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Among the 30 participants, 9 completed 4 MEG sessions, each viewing a total of 4000 unique images (four images/category)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "The remaining 21 participants completed only 1 MEG session, namely ses-ImageNet01 (5 runs), and each viewed 1000 unique images (one image/category)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "each consisting of eight runs and 4,000 unique images (four images/category) viewed per participant."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "The remaining 10 participants completed 2 EEG sessions (ses-ImageNet01-02), also with eight runs per session and 2,000 unique images (two images/category) viewed per participant."
+            }
+          ],
+          "reasoning": "No image is repeated within an experiment. The images come from 1000 object categories, one to four images from each."
+        },
+        {
+          "setting": "block_duration",
+          "value": "about 390 in an MEG run; about 190 in an EEG run",
+          "unit": "seconds",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Each run of the experiment consisted of 200 trials, lasting approximately 390 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "Each run of the experiment consisted of 125 trials, lasting approximately 190 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "MEG: 4 (9 participants) or 1 (21 participants); EEG: 4 (9 participants) or 2 (10 participants)",
+          "unit": "sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Among the 30 participants, 9 completed 4 MEG sessions, each viewing a total of 4000 unique images (four images/category)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "The remaining 21 participants completed only 1 MEG session, namely ses-ImageNet01 (5 runs), and each viewed 1000 unique images (one image/category)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "Among the 19 participants, 9 completed 4 EEG sessions (ses-ImageNet01-04),"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "The remaining 10 participants completed 2 EEG sessions (ses-ImageNet01-02), also with eight runs per session and 2,000 unique images (two images/category) viewed per participant."
+            }
+          ],
+          "reasoning": "The number of sessions; how long a session lasted is not given."
+        }
+      ],
+      "material": "Up to 57,000 colour photographs from ImageNet (ILSVRC2012), each showing an object of one of 1000 categories in a natural scene, near square, shown at 600 x 600 pixels (16 degrees of visual angle).",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "A photograph of an object in a natural scene appears on the screen for 0.8 seconds.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Each trial of NOD-MEG lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 ± 200 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "Each trial of NOD-EEG lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 ± 200 ms."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant decides whether the object is animate and presses a button to say so.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "Consistent with the MEG experiment, participants were required to press a button to indicate whether the presented object was animate."
+            },
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "the task in NOD asked participants to actively indicate whether each presented image was animate or inanimate"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "A fixation cross is shown for 0.5 to 0.9 seconds, and then the next photograph appears.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "(b) In the experiments, an image was presented for 0.8 seconds, followed by a fixation cross for 0.7 seconds, with a jitter of ± 0.2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Each trial of NOD-MEG lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 ± 200 ms."
+            }
+          ],
+          "reasoning": "The range is worked out from the mean and the spread the paper gives."
+        },
+        {
+          "text": "The run goes on in this way for 200 photographs in the MEG and 125 in the EEG.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Each run of the experiment consisted of 200 trials, lasting approximately 390 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "Each run of the experiment consisted of 125 trials, lasting approximately 190 seconds."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant does 5 or 20 runs in the MEG, and those who also took part in the EEG do 16 or 32 runs there, spread over one to four sessions.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "These four sessions comprised ses-ImageNet01 (2 runs), ses-ImageNet02 (2 runs), ses-ImageNet03 (8 runs), and ses-ImageNet04 (8 runs)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "The remaining 21 participants completed only 1 MEG session, namely ses-ImageNet01 (5 runs), and each viewed 1000 unique images (one image/category)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "Among the 19 participants, 9 completed 4 EEG sessions (ses-ImageNet01-04),"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "each consisting of eight runs and 4,000 unique images (four images/category) viewed per participant."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "The remaining 10 participants completed 2 EEG sessions (ses-ImageNet01-02), also with eight runs per session and 2,000 unique images (two images/category) viewed per participant."
+            }
+          ],
+          "reasoning": "The totals are added up from the runs per session."
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Category of the object: 1000 ImageNet categories, with one, two or four images of each per participant",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "Among the 30 participants, 9 completed 4 MEG sessions, each viewing a total of 4000 unique images (four images/category)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "The remaining 21 participants completed only 1 MEG session, namely ses-ImageNet01 (5 runs), and each viewed 1000 unique images (one image/category)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG experiment",
+              "quote": "The remaining 10 participants completed 2 EEG sessions (ses-ImageNet01-02), also with eight runs per session and 2,000 unique images (two images/category) viewed per participant."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Animacy of the object: animate or inanimate, which sets the correct answer",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "the task in NOD asked participants to actively indicate whether each presented image was animate or inanimate"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Recognition accuracy",
+              "quote": "The average recognition accuracy for all participants was 83.69%, with no recognition accuracy lower than 70% in all sessions (Fig. 5a)."
+            }
+          ],
+          "reasoning": "The judgments are scored for accuracy, so each image has a correct answer. The paper does not say how the images were labelled for animacy and reports no comparison of animate with inanimate images."
+        },
+        {
+          "text": "Face or object in the image, labelled afterwards by a program",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Temporal dynamics of face representation",
+              "quote": "To this end, we first used InsightFace48 to label the stimuli image set into face or object categories."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Recording method: MEG or EEG, on the same images and, for 19 participants, the same people",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli",
+              "quote": "Both the NOD-MEG and NOD-EEG experiments used the same stimuli as the NOD-fMRI data."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Among them, 19 participants (8 females, mean age ± SD, 21.26 ± 2.00 years) were involved in the NOD-EEG experiment."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Accuracy of the animacy judgments for each participant and session, as a check of engagement",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Recognition accuracy",
+              "quote": "the recognition accuracy for each participant in each session was calculated to evaluate their task engagement"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Recognition accuracy",
+              "quote": "The average recognition accuracy for all participants was 83.69%, with no recognition accuracy lower than 70% in all sessions (Fig. 5a)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "How well the MEG or EEG pattern over the occipitotemporal sensors at each time point tells faces from objects (decoding accuracy)",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Temporal dynamics of face representation",
+              "quote": "we constructed a linear support vector machine (SVM) with the spatiotemporal patterns from occipitotemporal sensors at each time point as the input to perform face versus object decoding"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "How alike the dissimilarities among the 1000 categories are in MEG, EEG and the earlier fMRI, at each time point",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, M/EEG-fMRI fusion analysis",
+              "quote": "The Spearman correlation coefficients between the RDMs from fMRI, MEG, and EEG were computed at each time point to reveal the temporal dynamics of VTC processing naturalistic stimuli"
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "No catalog task asks for the category of a pictured object. Nearest by game is the Face Processing Task (hedtsk_face_processing), whose forms with a judgment on each face are the same game with the same kind of answer, but its material is faces and its comparison is faces against other images or face against face. The Rapid Serial Visual Presentation Task has a form about scene categories, but it is a fast stream with a target to detect. The Picture Naming Task shows pictures of objects but asks for their names. A general catalog task would be the classification of pictured objects or scenes by an instructed category."
+      },
+      "processes": [
+        {
+          "process_id": "hed_visual_object_recognition",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract",
+              "quote": "We believe that the NOD dataset will serve as a valuable resource for advancing our understanding of the cognitive and neural mechanisms underlying object recognition."
+            }
+          ],
+          "reasoning": "The object has to be recognized from the photograph before it can be judged, and recognition is what the authors study."
+        },
+        {
+          "process_id": "hed_categorization",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Usage Notes",
+              "quote": "the task in NOD asked participants to actively indicate whether each presented image was animate or inanimate"
+            }
+          ],
+          "reasoning": "Each object is put into one of two broad categories."
+        },
+        {
+          "process_id": "hed_semantic_knowledge",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG experiment",
+              "quote": "In the experiment, participants were asked to press a button to indicate whether the object presented in the image was animate."
+            }
+          ],
+          "reasoning": "Whether a thing is animate is known about it, not seen as a visual feature."
+        }
+      ],
+      "participants": {
+        "n": 30,
+        "description": "30 healthy participants in the MEG experiment (18 females, mean age 21.23 years, SD 1.98); 19 of them (8 females, mean age 21.26 years, SD 2.00) also in the EEG experiment. All had normal or corrected-to-normal vision and no history of psychiatric or neurological disorders, and all had taken part in the earlier fMRI experiment."
+      },
+      "recording": [
+        "MEG (275-channel CTF whole-head system, 3 channels not used, 1200 Hz)",
+        "EEG (64 channels, NeuroScan, 500 Hz)",
+        "Structural MRI (T1w, 3 T)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The answers describe the animacy judgment, which the study uses only to check engagement. What it is after, the brain responses to 1000 object categories, is said only in the manipulations and the measurements. The model also has no answer that says the participants had met the same images in an earlier fMRI experiment, and may have met them again in the second of the MEG and EEG experiments; the authors warn that this may have made them familiar.",
+      "notes": "Timing: each trial lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 +/- 200 ms, in both experiments. Figure 1b shows the picture with ON 0.8 s and OFF 0.7 +/- 0.2 s; it shows no response screen, no cue and no feedback, and the figure legend, not the methods, says that the fixation period holds a cross. Familiarity: the later MEG and EEG recordings may show familiarity and repetition effects, by the paper's usage notes. Lengths that do not add up: 200 trials of about 1.5 s are 300 s, but an MEG run is said to last about 390 s; what fills the rest is not said. The EEG run does add up. Not stated: the wording of the instructions, whether there was one button or two and which hand, any time limit for an answer, whether speed was asked for, how animacy was defined and labelled, the share of animate images, the order of the images, whether the gaze was to be held, practice, feedback, breaks, payment, whether the MEG or the EEG came first and how long after the fMRI."
+    }
+  ]
+}

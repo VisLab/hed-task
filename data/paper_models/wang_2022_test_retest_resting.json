@@ -1,0 +1,2111 @@
+{
+  "template_version": "0.9",
+  "paper": {
+    "citation": "Wang, Y., Duan, W., Dong, D., Ding, L., & Lei, X. (2022). A test-retest resting, and cognitive state EEG dataset during multiple subject-driven states. Scientific Data, 9, 566.",
+    "doi": "10.1038/s41597-022-01607-9",
+    "pmid": "",
+    "url": "https://doi.org/10.1038/s41597-022-01607-9",
+    "datasets": [
+      {
+        "repository": "NEMAR",
+        "id": "on004148",
+        "url": "https://nemar.org/dataexplorer/detail?dataset_id=on004148",
+        "tasks_not_modeled": []
+      },
+      {
+        "repository": "OpenNeuro",
+        "id": "ds004148",
+        "url": "https://openneuro.org/datasets/ds004148",
+        "tasks_not_modeled": []
+      }
+    ]
+  },
+  "coding": {
+    "coded_by": "Claude; not reviewed",
+    "coded_on": "2026-12-24",
+    "status": "draft"
+  },
+  "sources": [
+    {
+      "id": "paper",
+      "kind": "paper",
+      "description": "The published paper; full text extracted from the PDF, and Fig. 1 seen in the PDF. It refers to no supplement and has no figure of a single task.",
+      "read": "full_text",
+      "read_on": "2026-12-24"
+    }
+  ],
+  "sessions": [
+    {
+      "label": "First visit, time 1",
+      "description": "Consent and questionnaires in the testing room, then in the EEG room two rest recordings and three cognitive tasks, each followed by questionnaires.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Testing procedure",
+          "quote": "Participants first had a five minute of eyes-open rest EEG recording and filled in the Mini New York Cognition Questionnaire (mini NYC-Q). Then they continued to have a five minute of eyes-closed rest EEG and filled in the mini NYC-Q."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Testing procedure",
+          "quote": "Immediately after the resting-state EEG recording sessions, they filled in the Amsterdam Resting-State questionnaire 2.0 (ARSQ), Stanford Sleepiness Scale (SSS), Karolinska Sleepiness Scale (KSS), Positive and Negative Affect Schedule (PANAS)."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Released EEG recordings, EEG cognitive state",
+          "quote": "The order of the three cognitive tasks was counterbalanced during the recording."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Testing procedure",
+          "quote": "To make sure the participants were taking part in the experiment carefully, they also received relative questionnaires after each cognitive state."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Testing procedure",
+          "quote": "Similar to the resting state EEG recording sessions, participants also filled in the mini NYC-Q right after each cognitive state EEG recording session."
+        }
+      ],
+      "reasoning": "The rest recordings and the questionnaires come in a fixed order, eyes open first, and the three cognitive tasks are counterbalanced after them.",
+      "parts": [
+        {
+          "what": "Briefing and consent",
+          "task_label": "",
+          "catalog_task": "",
+          "note": ""
+        },
+        {
+          "what": "Demographic questions, Self-rating Anxiety Scale, Self-rating Depression Scale and Epworth Sleeping Scale",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Rest with the eyes open",
+          "task_label": "Resting state with eyes open and eyes closed (dataset labels eyesopen, eyesclosed)",
+          "catalog_task": "",
+          "note": "Five minutes."
+        },
+        {
+          "what": "Mini New York Cognition Questionnaire on the rest with eyes open",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "12 items, each rated from 0 to 10."
+        },
+        {
+          "what": "Rest with the eyes closed",
+          "task_label": "Resting state with eyes open and eyes closed (dataset labels eyesopen, eyesclosed)",
+          "catalog_task": "",
+          "note": "Five minutes."
+        },
+        {
+          "what": "Mini New York Cognition Questionnaire on the rest with eyes closed",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Amsterdam Resting-State Questionnaire 2.0, Stanford Sleepiness Scale, Karolinska Sleepiness Scale, and Positive and Negative Affect Schedule",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Memory task",
+          "task_label": "Memory task: recalling the events of the day (dataset label memory)",
+          "catalog_task": "",
+          "note": "Five minutes; its place among the three tasks is counterbalanced."
+        },
+        {
+          "what": "Music task",
+          "task_label": "Music task: silent singing of favourite songs (dataset label music)",
+          "catalog_task": "",
+          "note": "Five minutes; its place among the three tasks is counterbalanced."
+        },
+        {
+          "what": "Subtraction task",
+          "task_label": "Subtraction task: counting backwards from 5000 by 7s (dataset label mathematic)",
+          "catalog_task": "",
+          "note": "Five minutes; its place among the three tasks is counterbalanced."
+        },
+        {
+          "what": "Questionnaire that checks whether the participant stayed on the task",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After every one of the three tasks. The paper does not name it or give its items."
+        },
+        {
+          "what": "Mini New York Cognition Questionnaire on the task just done",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After every one of the three tasks."
+        }
+      ]
+    },
+    {
+      "label": "First visit, time 2",
+      "description": "The same EEG recordings, tasks and questionnaires again, 90 min later.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Testing procedure",
+          "quote": "After 90 minutes as indicated in Fig. 1, participants had the same testing procedure as time 1 in the EEG recording room."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Released EEG recordings, EEG cognitive state",
+          "quote": "The order of the three cognitive tasks was counterbalanced during the recording."
+        }
+      ],
+      "reasoning": "The rest recordings and the questionnaires come in a fixed order, eyes open first, and the three cognitive tasks are counterbalanced after them.",
+      "parts": [
+        {
+          "what": "Rest with the eyes open",
+          "task_label": "Resting state with eyes open and eyes closed (dataset labels eyesopen, eyesclosed)",
+          "catalog_task": "",
+          "note": "Five minutes."
+        },
+        {
+          "what": "Mini New York Cognition Questionnaire on the rest with eyes open",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "12 items, each rated from 0 to 10."
+        },
+        {
+          "what": "Rest with the eyes closed",
+          "task_label": "Resting state with eyes open and eyes closed (dataset labels eyesopen, eyesclosed)",
+          "catalog_task": "",
+          "note": "Five minutes."
+        },
+        {
+          "what": "Mini New York Cognition Questionnaire on the rest with eyes closed",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Amsterdam Resting-State Questionnaire 2.0, Stanford Sleepiness Scale, Karolinska Sleepiness Scale, and Positive and Negative Affect Schedule",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Memory task",
+          "task_label": "Memory task: recalling the events of the day (dataset label memory)",
+          "catalog_task": "",
+          "note": "Five minutes; its place among the three tasks is counterbalanced."
+        },
+        {
+          "what": "Music task",
+          "task_label": "Music task: silent singing of favourite songs (dataset label music)",
+          "catalog_task": "",
+          "note": "Five minutes; its place among the three tasks is counterbalanced."
+        },
+        {
+          "what": "Subtraction task",
+          "task_label": "Subtraction task: counting backwards from 5000 by 7s (dataset label mathematic)",
+          "catalog_task": "",
+          "note": "Five minutes; its place among the three tasks is counterbalanced."
+        },
+        {
+          "what": "Questionnaire that checks whether the participant stayed on the task",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After every one of the three tasks. The paper does not name it or give its items."
+        },
+        {
+          "what": "Mini New York Cognition Questionnaire on the task just done",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After every one of the three tasks."
+        }
+      ]
+    },
+    {
+      "label": "Second visit, time 3",
+      "description": "One month later: a longer set of questionnaires in the testing room, then the same EEG recordings, tasks and questionnaires.",
+      "order": "mixed",
+      "evidence": [
+        {
+          "source": "paper",
+          "where": "Methods, Testing procedure",
+          "quote": "They again filled in the Self-rating Anxiety Scale, Self-rating Depression Scale and Epworth Sleeping Scale. Different from their first lab visit, they also filled in Pittsburgh Sleep Quality Index (PSQI), Munich Chrono Type Questionnaire 2.0 (MCTQ), Reduced version of Morningness-Eveningness Questionnaire (rMEQ), Eysenck Personality Questionnaire (EPQ) and Sleep Hygiene of College Students."
+        },
+        {
+          "source": "paper",
+          "where": "Methods, Released EEG recordings, EEG cognitive state",
+          "quote": "The order of the three cognitive tasks was counterbalanced during the recording."
+        }
+      ],
+      "reasoning": "The rest recordings and the questionnaires come in a fixed order, eyes open first, and the three cognitive tasks are counterbalanced after them.",
+      "parts": [
+        {
+          "what": "Questionnaires on anxiety, depression, daytime sleepiness, sleep quality, chronotype, personality and sleep hygiene",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Rest with the eyes open",
+          "task_label": "Resting state with eyes open and eyes closed (dataset labels eyesopen, eyesclosed)",
+          "catalog_task": "",
+          "note": "Five minutes."
+        },
+        {
+          "what": "Mini New York Cognition Questionnaire on the rest with eyes open",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "12 items, each rated from 0 to 10."
+        },
+        {
+          "what": "Rest with the eyes closed",
+          "task_label": "Resting state with eyes open and eyes closed (dataset labels eyesopen, eyesclosed)",
+          "catalog_task": "",
+          "note": "Five minutes."
+        },
+        {
+          "what": "Mini New York Cognition Questionnaire on the rest with eyes closed",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Amsterdam Resting-State Questionnaire 2.0, Stanford Sleepiness Scale, Karolinska Sleepiness Scale, and Positive and Negative Affect Schedule",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": ""
+        },
+        {
+          "what": "Memory task",
+          "task_label": "Memory task: recalling the events of the day (dataset label memory)",
+          "catalog_task": "",
+          "note": "Five minutes; its place among the three tasks is counterbalanced."
+        },
+        {
+          "what": "Music task",
+          "task_label": "Music task: silent singing of favourite songs (dataset label music)",
+          "catalog_task": "",
+          "note": "Five minutes; its place among the three tasks is counterbalanced."
+        },
+        {
+          "what": "Subtraction task",
+          "task_label": "Subtraction task: counting backwards from 5000 by 7s (dataset label mathematic)",
+          "catalog_task": "",
+          "note": "Five minutes; its place among the three tasks is counterbalanced."
+        },
+        {
+          "what": "Questionnaire that checks whether the participant stayed on the task",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After every one of the three tasks. The paper does not name it or give its items."
+        },
+        {
+          "what": "Mini New York Cognition Questionnaire on the task just done",
+          "task_label": "",
+          "catalog_task": "hedtsk_take_questionnaire",
+          "note": "After every one of the three tasks."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_label": "Resting state with eyes open and eyes closed (dataset labels eyesopen, eyesclosed)",
+      "experiment": "EEG recording room: the same procedure in each of the three recording sessions.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004148",
+          "author_task_name": "eyesopen",
+          "note": "The five minutes with the eyes open on a fixation point."
+        },
+        {
+          "dataset_id": "on004148",
+          "author_task_name": "eyesclosed",
+          "note": "The five minutes with the eyes closed."
+        }
+      ],
+      "summary": "The participant sits still and relaxed for five minutes looking at a fixation point, and then for another five minutes with the eyes closed, staying awake. Nothing else is asked while the recording runs.",
+      "game_type": {
+        "value": "hold_state",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Released EEG recordings, EEG resting state",
+            "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Released EEG recordings, EEG resting state",
+            "quote": "They needed to keep still, quiet, and relaxed as much as they can, and try to avoid blinking3 for Eyes Open (EO) session and stay awake for Eyes Closed (EC) session."
+          }
+        ],
+        "reasoning": "The participant keeps still, relaxed and awake while looking at a point or with the eyes closed. Nothing is said about where to keep attention and nothing is answered during the recording."
+      },
+      "rules": {},
+      "answers": [],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Every participant was compensated for participation (around 30 dollars)."
+            }
+          ],
+          "reasoning": "The only payment is for taking part in the study; nothing is won or lost in the task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Released EEG recordings, EEG resting state",
+            "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
+          }
+        ],
+        "reasoning": "The two eye states are conditions, not phases of learning."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [
+            "visual"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG resting state",
+              "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
+            }
+          ],
+          "reasoning": "Only the fixation point is seen, and only in the eyes-open part; the eyes-closed part has nothing presented."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG resting state",
+              "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
+            }
+          ],
+          "reasoning": "Only a fixation point is shown, and fixation marks are left out of this facet."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports nothing about which the participants were misled."
+        },
+        "task_io_device": {
+          "value": [
+            "computer_screen"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Testing procedure",
+              "quote": "Participants were instructed to sit quietly in front of the computer in a comfortable position."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG resting state",
+              "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
+            }
+          ],
+          "reasoning": "The participants sat in front of the computer, so the fixation point is taken to have been on its screen; the paper does not say so. It holds for the eyes-open part only."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG resting state",
+              "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
+            }
+          ],
+          "reasoning": "Each eye state is one unbroken recording of five minutes."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The average age of all the participants is 20.01 years old (range 18–28) and the median is 20 years old."
+            }
+          ],
+          "reasoning": "Undergraduate students aged 18 to 28."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "5",
+          "unit": "min for each eye state",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG resting state",
+              "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "session_duration",
+          "value": "3",
+          "unit": "sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The dataset includes electroencephalogram (EEG) data from 60 participants with all three recording sessions, including the present (session 1), 90 min later (session 2), and one month later (session 3)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "A fixation point in the eyes-open part; nothing in the eyes-closed part.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The participant sits in front of the computer and looks at a fixation point for five minutes, keeping still, quiet and relaxed and trying not to blink.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Testing procedure",
+              "quote": "Participants were instructed to sit quietly in front of the computer in a comfortable position."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG resting state",
+              "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG resting state",
+              "quote": "They needed to keep still, quiet, and relaxed as much as they can, and try to avoid blinking3 for Eyes Open (EO) session and stay awake for Eyes Closed (EC) session."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant fills in a short questionnaire on the thoughts they had (mini NYC-Q).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Testing procedure",
+              "quote": "Participants first had a five minute of eyes-open rest EEG recording and filled in the Mini New York Cognition Questionnaire (mini NYC-Q). Then they continued to have a five minute of eyes-closed rest EEG and filled in the mini NYC-Q."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant closes the eyes for another five minutes, keeping still, quiet and relaxed and staying awake, and fills in the same questionnaire again.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG resting state",
+              "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG resting state",
+              "quote": "They needed to keep still, quiet, and relaxed as much as they can, and try to avoid blinking3 for Eyes Open (EO) session and stay awake for Eyes Closed (EC) session."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Testing procedure",
+              "quote": "Participants first had a five minute of eyes-open rest EEG recording and filled in the Mini New York Cognition Questionnaire (mini NYC-Q). Then they continued to have a five minute of eyes-closed rest EEG and filled in the mini NYC-Q."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Eye state: open on a fixation point, closed",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG resting state",
+              "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Recording session: first, 90 min later, one month later",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The dataset includes electroencephalogram (EEG) data from 60 participants with all three recording sessions, including the present (session 1), 90 min later (session 2), and one month later (session 3)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Power spectrum of the EEG, and alpha power at Fz, Cz and Pz, compared between the five states and the three sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Power spectrum of five states at three sessions",
+              "quote": "we then calculated the power spectrum of each electrode using Welch’s method"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Power spectrum of five states at three sessions",
+              "quote": "A 3 × 5 (Experimental session [session 1, session2, session3] × state [eyes-open, eyes-closed, music, memory, subtraction]) ANOVA was conducted for the alpha power of Fz, Cz and Pz separately."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Ratings of the content of thought during the eyes-closed state (mini NYC-Q), compared with the subtraction state",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, mini NYC-Q",
+              "quote": "we have plotted the evolution of the answers for the eyes-closed and subtraction states over the period of the two visits (see Fig. 5)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "base_form",
+        "hedtsk_id": "hedtsk_rest",
+        "hedvar_id": "",
+        "note": "The Resting-State Recording of the catalog: still, relaxed and awake, eyes open on a fixation point or closed, for several minutes. It is not the Fixation Cross Block, because the recording stands in its own right and half of it has the eyes closed."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mind_wandering",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, mini NYC-Q",
+              "quote": "There is a high variance between as well as within participants, consistent with the nature of mind wandering."
+            }
+          ],
+          "reasoning": "Also linked to the matched catalog task."
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": "Linked to the Resting-State Recording of the catalog; the questionnaire after the recording has an item on thoughts about oneself."
+        }
+      ],
+      "participants": {
+        "n": 60,
+        "description": "60 undergraduate students (32 females, 28 males; mean age 20.01, range 18-28), right-handed, with no current psychiatric or neurological disorder, no use of psychiatric drugs in the three months before the recording and no history of head trauma."
+      },
+      "recording": [
+        "EEG (63 or 64 Ag/AgCl active electrodes, extended 10-20 system, Brain Products; 500 Hz; two channels for electrooculograms; online reference FCz)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "",
+      "notes": "The two eye states are one entry because the game is the same in both; they are always run in the same order, eyes open first, so eye state and order cannot be told apart. The questionnaires on the content of thought after each recording are parts of the session and not lines of the list of answers. Not stated: whether the participants knew in the first session that the questionnaire was coming, what the fixation point looked like, and whether gaze was checked."
+    },
+    {
+      "task_label": "Memory task: recalling the events of the day (dataset label memory)",
+      "experiment": "EEG recording room: the same procedure in each of the three recording sessions.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004148",
+          "author_task_name": "memory",
+          "note": ""
+        }
+      ],
+      "summary": "With the eyes closed, the participant silently goes back over what happened that day, from waking up until arriving at the lab, for five minutes, and starts again if they reach the end early.",
+      "game_type": {
+        "value": "recall_from_life",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Released EEG recordings, EEG cognitive state",
+            "quote": "For the memory task, participants were asked to recall the events of the day from when they awoke until they arrived at the lab."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Released EEG recordings, EEG cognitive state",
+            "quote": "The present experiment consisted of three subject-driven cognitive states: retrieval of recent episodic memories, serial subtractions, and (silent) singing of music lyrics"
+          }
+        ],
+        "reasoning": "The participant is asked to remember events of their own day, which life and not the experimenter supplied. The game type allows the memory to be held in mind while the recording runs."
+      },
+      "rules": {
+        "what_is_recalled": {
+          "value": "event",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the memory task, participants were asked to recall the events of the day from when they awoke until they arrived at the lab."
+            }
+          ],
+          "reasoning": "Events of the participant's own day are asked for, not facts."
+        },
+        "specific_event": {
+          "value": "not_required",
+          "basis": "stated",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the memory task, participants were asked to recall the events of the day from when they awoke until they arrived at the lab."
+            }
+          ],
+          "reasoning": "No one event at one time and place is asked for, but neither is any memory accepted: the events must come from one set stretch of the day. The value is only the nearest; the missing one is proposed in not_in_vocabulary."
+        }
+      },
+      "answers": [],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Every participant was compensated for participation (around 30 dollars)."
+            }
+          ],
+          "reasoning": "The only payment is for taking part in the study; nothing is won or lost in the task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Released EEG recordings, EEG cognitive state",
+            "quote": "For the memory task, participants were asked to recall the events of the day from when they awoke until they arrived at the lab."
+          }
+        ],
+        "reasoning": "One recording with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "Participants were instructed to keep their eyes closed during each of the self-driven cognitive states."
+            }
+          ],
+          "reasoning": "The eyes are closed and the paper describes nothing presented during the recording."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "Participants were instructed to keep their eyes closed during each of the self-driven cognitive states."
+            }
+          ],
+          "reasoning": "Nothing is presented during the recording; the task runs from the instruction alone."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports nothing about which the participants were misled."
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Segmentation of EEG data",
+              "quote": "The recorded EEG data of each experimental session was further segmented into five parts according to the markers of the onset time of the state, which is corresponding to the five states (eyes-closed, eyes-open, memory, music, and subtraction)."
+            }
+          ],
+          "reasoning": "One stretch of recording for the state, with no trials described."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The average age of all the participants is 20.01 years old (range 18–28) and the median is 20 years old."
+            }
+          ],
+          "reasoning": "Undergraduate students aged 18 to 28."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "5",
+          "unit": "min",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            }
+          ],
+          "reasoning": "The length is given only through the words on what to do when a participant finishes before five minutes are over."
+        },
+        {
+          "setting": "session_duration",
+          "value": "3",
+          "unit": "sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The dataset includes electroencephalogram (EEG) data from 60 participants with all three recording sessions, including the present (session 1), 90 min later (session 2), and one month later (session 3)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Nothing is presented; what is recalled is the participant's own day from waking to arriving at the lab.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The participant is asked to recall the events of the day from waking until arriving at the lab.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the memory task, participants were asked to recall the events of the day from when they awoke until they arrived at the lab."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant closes the eyes and recalls the events for five minutes, starting again if they finish early.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "Participants were instructed to keep their eyes closed during each of the self-driven cognitive states."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            }
+          ],
+          "reasoning": "The five minutes are implied by the words on finishing early."
+        },
+        {
+          "text": "After the recording the participant fills in a questionnaire that checks whether they stayed on the task, and the questionnaire on the content of their thoughts (mini NYC-Q).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "In addition, participants received corresponding questionnaires after each cognitive task state to check whether they stayed in the task state as instructed."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Testing procedure",
+              "quote": "Similar to the resting state EEG recording sessions, participants also filled in the mini NYC-Q right after each cognitive state EEG recording session."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Recording session: first, 90 min later, one month later",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The dataset includes electroencephalogram (EEG) data from 60 participants with all three recording sessions, including the present (session 1), 90 min later (session 2), and one month later (session 3)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Power spectrum of the EEG, and alpha power at Fz, Cz and Pz, compared between the five states and the three sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Power spectrum of five states at three sessions",
+              "quote": "we then calculated the power spectrum of each electrode using Welch’s method"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Power spectrum of five states at three sessions",
+              "quote": "A 3 × 5 (Experimental session [session 1, session2, session3] × state [eyes-open, eyes-closed, music, memory, subtraction]) ANOVA was conducted for the alpha power of Fz, Cz and Pz separately."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_variant",
+        "hedtsk_id": "hedtsk_autobiographical_memory",
+        "hedvar_id": "hedvar_autobiographical_memory__original_form",
+        "note": "No catalog variation is this form. All of them give a cue for each memory and have the memory described and scored; here one instruction names a stretch of the participant's own day, the events are gone through silently for five minutes, and nothing about them is reported. The rules of Recall from life cannot code that difference, so the relation is given for a change of job that the computed differences do not show."
+      },
+      "processes": [
+        {
+          "process_id": "hed_retrieval",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "The present experiment consisted of three subject-driven cognitive states: retrieval of recent episodic memories, serial subtractions, and (silent) singing of music lyrics"
+            }
+          ],
+          "reasoning": "Also linked to the matched catalog task."
+        },
+        {
+          "process_id": "hed_episodic_memory",
+          "source": "authors",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "The present experiment consisted of three subject-driven cognitive states: retrieval of recent episodic memories, serial subtractions, and (silent) singing of music lyrics"
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_autobiographical_memory",
+          "source": "catalog",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the memory task, participants were asked to recall the events of the day from when they awoke until they arrived at the lab."
+            }
+          ],
+          "reasoning": "The events are of the participant's own life, though only hours old."
+        },
+        {
+          "process_id": "hed_recollection",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_self_referential_processing",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 60,
+        "description": "60 undergraduate students (32 females, 28 males; mean age 20.01, range 18-28), right-handed, with no current psychiatric or neurological disorder, no use of psychiatric drugs in the three months before the recording and no history of head trauma."
+      },
+      "recording": [
+        "EEG (63 or 64 Ag/AgCl active electrodes, extended 10-20 system, Brain Products; 500 Hz; two channels for electrooculograms; online reference FCz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "rule",
+          "name": "specific_event",
+          "proposed": "set_period",
+          "description": "The player is told to remember what happened in a set stretch of their life, such as today, last weekend or childhood, and not any memory and not one single event.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the memory task, participants were asked to recall the events of the day from when they awoke until they arrived at the lab."
+            }
+          ],
+          "reasoning": "The two values say that one event is required or that any memory will do. The candidate cand_census__report_on_yourself__time_period_constraint (childhood, recent, specific decade) is the same idea."
+        }
+      ],
+      "game_model_limits": "The model does not say that the memories come from one set stretch of the same day, gone through in order; the value for a specific event is only the nearest one. It does not say that recalling fills five unbroken minutes from one instruction, with no cue for each memory, or that the events are only hours old.",
+      "notes": "The list of answers is empty because the paper describes no answer about the memories. It says that participants were probed during the specific cognitive state task and gives only the subtraction task as an example, so it is unclear whether there were probes in the memory task. The questionnaire on staying on the task and the one on the content of thought come after the recording and are parts of the session. Not stated: the content of that first questionnaire, and whether the events were to be recalled in order."
+    },
+    {
+      "task_label": "Music task: silent singing of favourite songs (dataset label music)",
+      "experiment": "EEG recording room: the same procedure in each of the three recording sessions.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004148",
+          "author_task_name": "music",
+          "note": ""
+        }
+      ],
+      "summary": "With the eyes closed, the participant sings favourite songs in their head, without a sound, for five minutes, repeating the song if they finish early.",
+      "game_type": {
+        "value": "imagine_action",
+        "basis": "stated",
+        "fit": "nearest",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Released EEG recordings, EEG cognitive state",
+            "quote": "For the music task, participants were asked to sing their favourite songs in their head."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Released EEG recordings, EEG cognitive state",
+            "quote": "The present experiment consisted of three subject-driven cognitive states: retrieval of recent episodic memories, serial subtractions, and (silent) singing of music lyrics"
+          }
+        ],
+        "reasoning": "The participant imagines an act of the voice, singing, and makes no sound; nothing is worked out and nothing is answered. The fit is only the nearest because the definition has the player imagine on a cue each time, and here one instruction starts five minutes of singing. The definition sends a state kept through a whole recording without cues to Hold a state; that type was set aside because it holds only rest and fixation, and a song is a run of different acts and not one state."
+      },
+      "rules": {
+        "imagined_action": {
+          "value": "speaking",
+          "basis": "inferred",
+          "fit": "nearest",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the music task, participants were asked to sing their favourite songs in their head."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "The present experiment consisted of three subject-driven cognitive states: retrieval of recent episodic memories, serial subtractions, and (silent) singing of music lyrics"
+            }
+          ],
+          "reasoning": "The authors speak of singing the lyrics, so words are imagined as said. The value does not cover the melody, which is what makes it singing; the missing value is proposed in not_in_vocabulary."
+        }
+      },
+      "answers": [],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Every participant was compensated for participation (around 30 dollars)."
+            }
+          ],
+          "reasoning": "The only payment is for taking part in the study; nothing is won or lost in the task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Released EEG recordings, EEG cognitive state",
+            "quote": "For the music task, participants were asked to sing their favourite songs in their head."
+          }
+        ],
+        "reasoning": "One recording with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "Participants were instructed to keep their eyes closed during each of the self-driven cognitive states."
+            }
+          ],
+          "reasoning": "The eyes are closed and the paper describes nothing presented during the recording."
+        },
+        "stimulus_type": {
+          "value": [],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "Participants were instructed to keep their eyes closed during each of the self-driven cognitive states."
+            }
+          ],
+          "reasoning": "Nothing is presented during the recording; the task runs from the instruction alone."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports nothing about which the participants were misled."
+        },
+        "task_io_device": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Segmentation of EEG data",
+              "quote": "The recorded EEG data of each experimental session was further segmented into five parts according to the markers of the onset time of the state, which is corresponding to the five states (eyes-closed, eyes-open, memory, music, and subtraction)."
+            }
+          ],
+          "reasoning": "One stretch of recording for the state, with no trials described."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The average age of all the participants is 20.01 years old (range 18–28) and the median is 20 years old."
+            }
+          ],
+          "reasoning": "Undergraduate students aged 18 to 28."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "5",
+          "unit": "min",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            }
+          ],
+          "reasoning": "The length is given only through the words on what to do when a participant finishes before five minutes are over."
+        },
+        {
+          "setting": "session_duration",
+          "value": "3",
+          "unit": "sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The dataset includes electroencephalogram (EEG) data from 60 participants with all three recording sessions, including the present (session 1), 90 min later (session 2), and one month later (session 3)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "Nothing is presented; the songs are the participant's own favourites, sung from memory.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The participant is asked to sing their favourite songs in their head.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the music task, participants were asked to sing their favourite songs in their head."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant closes the eyes and sings silently for five minutes, repeating the same song if they finish early.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "Participants were instructed to keep their eyes closed during each of the self-driven cognitive states."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            }
+          ],
+          "reasoning": "The five minutes are implied by the words on finishing early."
+        },
+        {
+          "text": "After the recording the participant fills in a questionnaire that checks whether they stayed on the task, and the questionnaire on the content of their thoughts (mini NYC-Q).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "In addition, participants received corresponding questionnaires after each cognitive task state to check whether they stayed in the task state as instructed."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Testing procedure",
+              "quote": "Similar to the resting state EEG recording sessions, participants also filled in the mini NYC-Q right after each cognitive state EEG recording session."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Recording session: first, 90 min later, one month later",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The dataset includes electroencephalogram (EEG) data from 60 participants with all three recording sessions, including the present (session 1), 90 min later (session 2), and one month later (session 3)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Power spectrum of the EEG, and alpha power at Fz, Cz and Pz, compared between the five states and the three sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Power spectrum of five states at three sessions",
+              "quote": "we then calculated the power spectrum of each electrode using Welch’s method"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Power spectrum of five states at three sessions",
+              "quote": "A 3 × 5 (Experimental session [session 1, session2, session3] × state [eyes-open, eyes-closed, music, memory, subtraction]) ANOVA was conducted for the alpha power of Fz, Cz and Pz separately."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "new_task",
+        "hedtsk_id": "",
+        "hedvar_id": "",
+        "note": "The catalog has no task of imagined singing, speech or music. Its tasks of the game type Imagine performing an action are the Motor Imagery Task and the Episodic Future Thinking Task, which imagine a movement and a future event. The nearest modeled task is the imagined speech of he_2025_vocalmind_stereotactic_eeg.json, where a shown word or sentence is imagined as said on each trial."
+      },
+      "processes": [
+        {
+          "process_id": "hed_retrieval",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the music task, participants were asked to sing their favourite songs in their head."
+            }
+          ],
+          "reasoning": "The song and its lyrics are brought back from memory, since nothing is presented."
+        },
+        {
+          "process_id": "hed_speech_production",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "The present experiment consisted of three subject-driven cognitive states: retrieval of recent episodic memories, serial subtractions, and (silent) singing of music lyrics"
+            }
+          ],
+          "reasoning": "Lyrics are sung without sound; the planning of speech is engaged and its articulation is not."
+        }
+      ],
+      "participants": {
+        "n": 60,
+        "description": "60 undergraduate students (32 females, 28 males; mean age 20.01, range 18-28), right-handed, with no current psychiatric or neurological disorder, no use of psychiatric drugs in the three months before the recording and no history of head trauma."
+      },
+      "recording": [
+        "EEG (63 or 64 Ag/AgCl active electrodes, extended 10-20 system, Brain Products; 500 Hz; two channels for electrooculograms; online reference FCz)"
+      ],
+      "not_in_vocabulary": [
+        {
+          "part": "game_type",
+          "name": "",
+          "proposed": "imagining_without_cues",
+          "description": "The player imagines an action or an event from one instruction and carries on at their own pace for the whole recording, with no cue for each act. Widening the boundary of Imagine performing an action would cover it, with no new game type.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the music task, participants were asked to sing their favourite songs in their head."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            }
+          ],
+          "reasoning": "The boundary of Imagine performing an action asks for a cue each time, and Hold a state holds only rest and fixation, so the two definitions leave this case between them."
+        },
+        {
+          "part": "rule",
+          "name": "imagined_action",
+          "proposed": "making_or_hearing_music",
+          "description": "The player imagines singing, playing or hearing a tune, with or without words.",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the music task, participants were asked to sing their favourite songs in their head."
+            }
+          ],
+          "reasoning": "The value speaking covers words and sounds said, and thinking covers what is neither movement nor speech; neither says that a melody is imagined. No candidate in the candidates file has the idea."
+        }
+      ],
+      "game_model_limits": "The model says that speech is imagined and not that it is sung, so the melody is lost. It does not say that the participant picks the song, that the song is a favourite, or that the singing runs for five minutes from one instruction with no cue for each act.",
+      "notes": "The paper says both singing favourite songs in the head and silent singing of music lyrics; the second is why speaking is given and not thinking. An instruction to hear the music in the head would settle it the other way. That a favourite song is pleasant is not used in the design, so no emotional aspect is given. The paper says that participants were probed during the specific cognitive state task and gives only the subtraction task as an example, so it is unclear whether there were probes in the music task. The process list has no process for musical imagery. Not stated: how many songs were sung, and whether the same song was used in the three sessions."
+    },
+    {
+      "task_label": "Subtraction task: counting backwards from 5000 by 7s (dataset label mathematic)",
+      "experiment": "EEG recording room: the same procedure in each of the three recording sessions.",
+      "dataset_tasks": [
+        {
+          "dataset_id": "on004148",
+          "author_task_name": "mathematic",
+          "note": "The paper calls the state subtraction, and Math in the figures."
+        }
+      ],
+      "summary": "With the eyes closed, the participant counts backwards from 5000 in steps of 7 in their head for five minutes. The participant may be stopped during the count and asked to say the number they have reached.",
+      "game_type": {
+        "value": "solve_problem",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Released EEG recordings, EEG cognitive state",
+            "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
+          }
+        ],
+        "reasoning": "Each number has to be worked out by subtracting from the last one; the definition sends a count worked out in the head to this game and not to Imagine performing an action."
+      },
+      "rules": {
+        "what_is_produced": {
+          "value": "one_answer",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Testing procedure",
+              "quote": "Moreover, they would have got probed during the specific cognitive state task (e.g., pause and let them say the current number in the Subtraction task)."
+            }
+          ],
+          "reasoning": "Each subtraction has one result, and the number reached is what is asked for."
+        },
+        "attempts": {
+          "value": "single_attempt",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
+            }
+          ],
+          "reasoning": "The participant is not described as being told whether a number is right, so there are no tries with feedback."
+        },
+        "problem_in_view": {
+          "value": "held_in_mind",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "Participants were instructed to keep their eyes closed during each of the self-driven cognitive states."
+            }
+          ],
+          "reasoning": "The start and the step are given once, the eyes are closed, and the running number has to be kept in mind."
+        },
+        "what_is_worked_out": {
+          "value": "result_of_operations",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
+            }
+          ],
+          "reasoning": "Repeated subtraction, an operation the participant already knows."
+        }
+      },
+      "answers": [
+        {
+          "game_answer": {
+            "value": "number",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Testing procedure",
+                "quote": "Moreover, they would have got probed during the specific cognitive state task (e.g., pause and let them say the current number in the Subtraction task)."
+              }
+            ],
+            "reasoning": "The participant says the number reached. That is the result of the game itself and not an answer beyond it."
+          },
+          "options": {
+            "value": "",
+            "basis": "",
+            "fit": "",
+            "evidence": [],
+            "reasoning": ""
+          },
+          "when": {
+            "value": "answer_when_probed",
+            "basis": "stated",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Testing procedure",
+                "quote": "Moreover, they would have got probed during the specific cognitive state task (e.g., pause and let them say the current number in the Subtraction task)."
+              }
+            ],
+            "reasoning": "The count is paused during the run and the current number is asked for."
+          },
+          "told": {
+            "value": "not_stated",
+            "basis": "inferred",
+            "fit": "exact",
+            "evidence": [
+              {
+                "source": "paper",
+                "where": "Methods, Testing procedure",
+                "quote": "Moreover, they would have got probed during the specific cognitive state task (e.g., pause and let them say the current number in the Subtraction task)."
+              }
+            ],
+            "reasoning": "The paper does not say whether the participants knew beforehand that they could be stopped. From the second session on they would have known."
+          },
+          "note": "The number reached so far, said aloud when the count is paused; the numbers in between are not reported."
+        }
+      ],
+      "motivators": {
+        "incentive": {
+          "value": [
+            "instructions_only"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Participants",
+              "quote": "Every participant was compensated for participation (around 30 dollars)."
+            }
+          ],
+          "reasoning": "The only payment is for taking part in the study; nothing is won or lost in the task."
+        },
+        "sign": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "earned_by": {
+          "value": "",
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "what": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "real": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        }
+      },
+      "phases": {
+        "value": [],
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Released EEG recordings, EEG cognitive state",
+            "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
+          }
+        ],
+        "reasoning": "One recording with no phases."
+      },
+      "task_facets": {
+        "stimulus_modality": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper does not say whether the start number and the step were spoken or shown; during the count the eyes are closed and nothing is presented."
+        },
+        "stimulus_type": {
+          "value": [
+            "numbers"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
+            }
+          ],
+          "reasoning": "The start number and the step are the material of the task, given once before the count."
+        },
+        "emotional_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "social_aspect": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "deception": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper reports nothing about which the participants were misled."
+        },
+        "task_io_device": {
+          "value": [
+            "examiner"
+          ],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Testing procedure",
+              "quote": "Moreover, they would have got probed during the specific cognitive state task (e.g., pause and let them say the current number in the Subtraction task)."
+            }
+          ],
+          "reasoning": "Someone stops the count and hears the number; the paper does not say who asks or whether a microphone or an intercom is between them."
+        },
+        "trial_structure": {
+          "value": [
+            "continuous_recording"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Segmentation of EEG data",
+              "quote": "The recorded EEG data of each experimental session was further segmented into five parts according to the markers of the onset time of the state, which is corresponding to the five states (eyes-closed, eyes-open, memory, music, and subtraction)."
+            }
+          ],
+          "reasoning": "One run of counting with no trials; a probe can pause it."
+        },
+        "feedback": {
+          "value": [],
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The paper describes no feedback."
+        },
+        "experimental_environment": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "participant_state": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "designed_for": {
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
+        },
+        "population": {
+          "value": [
+            "young_adults"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The average age of all the participants is 20.01 years old (range 18–28) and the median is 20 years old."
+            }
+          ],
+          "reasoning": "Undergraduate students aged 18 to 28."
+        }
+      },
+      "settings": [
+        {
+          "setting": "block_duration",
+          "value": "5",
+          "unit": "min",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            }
+          ],
+          "reasoning": "The length is given only through the words on what to do when a participant finishes before five minutes are over."
+        },
+        {
+          "setting": "session_duration",
+          "value": "3",
+          "unit": "sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The dataset includes electroencephalogram (EEG) data from 60 participants with all three recording sessions, including the present (session 1), 90 min later (session 2), and one month later (session 3)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "setting": "problem_size",
+          "value": "start 5000, step 7",
+          "unit": "",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "material": "The start number 5000 and the step 7, given once; no problems are presented after that.",
+      "combined_with": [],
+      "procedure": [
+        {
+          "text": "The participant is asked to count backwards from 5000 by 7s.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "The participant closes the eyes and counts in their head for five minutes, starting again if they finish early.",
+          "basis": "inferred",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "Participants were instructed to keep their eyes closed during each of the self-driven cognitive states."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Testing procedure",
+              "quote": "Moreover, they would have got probed during the specific cognitive state task (e.g., pause and let them say the current number in the Subtraction task)."
+            }
+          ],
+          "reasoning": "That the count is silent follows from the need to stop the participant to hear the current number; the five minutes are implied by the words on finishing early."
+        },
+        {
+          "text": "During the count the participant is stopped and says the current number.",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Testing procedure",
+              "quote": "Moreover, they would have got probed during the specific cognitive state task (e.g., pause and let them say the current number in the Subtraction task)."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "After the recording the participant fills in a questionnaire that checks whether they stayed on the task, and the questionnaire on the content of their thoughts (mini NYC-Q).",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "In addition, participants received corresponding questionnaires after each cognitive task state to check whether they stayed in the task state as instructed."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Testing procedure",
+              "quote": "Similar to the resting state EEG recording sessions, participants also filled in the mini NYC-Q right after each cognitive state EEG recording session."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "manipulations": [
+        {
+          "text": "Recording session: first, 90 min later, one month later",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Overall design",
+              "quote": "The dataset includes electroencephalogram (EEG) data from 60 participants with all three recording sessions, including the present (session 1), 90 min later (session 2), and one month later (session 3)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "measurements": [
+        {
+          "text": "Power spectrum of the EEG, and alpha power at Fz, Cz and Pz, compared between the five states and the three sessions",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, Power spectrum of five states at three sessions",
+              "quote": "we then calculated the power spectrum of each electrode using Welch’s method"
+            },
+            {
+              "source": "paper",
+              "where": "Technical Validation, Power spectrum of five states at three sessions",
+              "quote": "A 3 × 5 (Experimental session [session 1, session2, session3] × state [eyes-open, eyes-closed, music, memory, subtraction]) ANOVA was conducted for the alpha power of Fz, Cz and Pz separately."
+            }
+          ],
+          "reasoning": ""
+        },
+        {
+          "text": "Ratings of the content of thought during the subtraction state (mini NYC-Q), compared with the eyes-closed state",
+          "basis": "stated",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Technical Validation, mini NYC-Q",
+              "quote": "we have plotted the evolution of the answers for the eyes-closed and subtraction states over the period of the two visits (see Fig. 5)."
+            }
+          ],
+          "reasoning": ""
+        }
+      ],
+      "catalog_match": {
+        "relation": "variant",
+        "hedtsk_id": "hedtsk_mental_arithmetic",
+        "hedvar_id": "hedvar_mental_arithmetic__serial_subtraction",
+        "note": "The Serial Subtraction variation: a start number and a step are given once and the participant counts down for a block of time. There the count is said aloud and every number is heard; here the count is silent and a number is said only at a probe. That is a difference in the game's own answer, not in the rules."
+      },
+      "processes": [
+        {
+          "process_id": "hed_mathematical_reasoning",
+          "source": "coder",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
+            }
+          ],
+          "reasoning": "Repeated subtraction of numbers."
+        },
+        {
+          "process_id": "hed_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_verbal_working_memory",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_working_memory_updating",
+          "source": "catalog",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
+            }
+          ],
+          "reasoning": "The running number is replaced after each step."
+        },
+        {
+          "process_id": "hed_retrieval",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        },
+        {
+          "process_id": "hed_strategy_use",
+          "source": "catalog",
+          "evidence": [],
+          "reasoning": ""
+        }
+      ],
+      "participants": {
+        "n": 60,
+        "description": "60 undergraduate students (32 females, 28 males; mean age 20.01, range 18-28), right-handed, with no current psychiatric or neurological disorder, no use of psychiatric drugs in the three months before the recording and no history of head trauma."
+      },
+      "recording": [
+        "EEG (63 or 64 Ag/AgCl active electrodes, extended 10-20 system, Brain Products; 500 Hz; two channels for electrooculograms; online reference FCz)"
+      ],
+      "not_in_vocabulary": [],
+      "game_model_limits": "The rules of Solve a puzzle do not say that each result is the start of the next problem, or that the count goes on for five minutes; that is only in the procedure and the settings. The list of answers says that a number is given at a probe, but nowhere that the steps in between are silent.",
+      "notes": "Not stated: how often and when the count was paused, whether the numbers given were checked or scored, whether the time of a probe was marked or cut out of the EEG, and whether speed or accuracy was asked for. The paper reports no behavioural result of the count."
+    }
+  ]
+}
